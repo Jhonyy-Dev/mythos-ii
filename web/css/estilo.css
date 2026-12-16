@@ -343,4 +343,4 @@ body{background:#08080a}
 
 .tema button.sin{text-decoration:none;opacity:.62;cursor:default}
 .tema button.sin::before{content:"🔒 ";font-size:11px;opacity:.8}
-.tema button.muestra::after{content:"muestra";margin-left:8px;font:9px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brasa);border:1px solid #e0102b55;border-radius:4px;padding:2px 5px;vertical-align:2px}
+.tema button.muestra::after{content:"video";margin-left:8px;font:9px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brasa);border:1px solid #e0102b55;border-radius:4px;padding:2px 5px;vertical-align:2px}

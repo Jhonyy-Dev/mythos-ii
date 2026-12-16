@@ -1,0 +1,271 @@
+{
+ "slug": "aws-lambda",
+ "nombre": "AWS Lambda y API Gateway",
+ "id": 1429,
+ "imagen": "d697acab-dd70-4964-a37f-63d073596648.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Serverless en AWS: Lambda - Básico",
+   "descripcion": "Aprenderás a crear e invocar código desde tus funciones lambda.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción al curso",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "LlhtTTK_jXEjjzSrYAv3t0f4FjZEMfWkTMSdDBYtPOZZ5ScrQDoDGTx_0OuIbmIlbeP3Vqeo3GAIum8ShGf8k5RE_VqZYPtD-g52ob0AbETHD9DDgZ9L1U5d6N0RkEo5mXWTfPe1OFCbkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción al mundo Serverless y a AWS Lambda",
+     "duracion": "0001-01-01T00:16:16Z",
+     "token": "-_75ppU6hyvb7omosOQw-gEKAGZ6s3pgRWQDxMErYNL2VEXZzENUSATlOfZZoIKsUGLVDmXjKBl3jv9vREZtikshDBG3JpfKni0elD0HaFG4-HJ0DPg0BlzQ7PJDZAPokNgSSqrKkMbzag",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Crea tu primera función AWS Lambda",
+     "duracion": "0001-01-01T00:31:45Z",
+     "token": "GEOM13TlP9PHnO-H0aMshiRhVP3dUGXyWfBXAB_vMgHsT4Xbrz3z85rLWjzncw9cUDrnz9XtJUyTeQLC8kZzOFf-TVcZ50QR_W9HK7LYZVlbY-9z-l22IMC3hI-xL9wdgolYF-B-1NuJUA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Invocaciones síncronas de tu función Lambda",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "V0Yb1EZoy4ZaR4uIS0Lz40H2K1P6eKbb_oueM-vf5OEGxYWUSKLNxkmVYtgVRsXJJXm5Tg7DlaXPSa4HPx6PJQV0AqHBdEjadTWsgROVOMHr4gx5c6LyapTrReq53eysKTJa_bzcU-KfnQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Lambda como target de un balanceador de aplicación (ALB)",
+     "duracion": "0001-01-01T00:18:18Z",
+     "token": "XgQ-wcn-18vdsyZ971gFVT_J1xayB22kk6Y7BEPEo55XfsOmxyfXGIi-ZhbjVgN5urpHk_ql9tC6aLO4LMGPhjuEX7BYdz3vEhLUlrxi1DLxo7Hsd7TU5Sh-cQty3mhLTLnHsU-KjaPx3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Invocaciones asíncronas de tu función Lambda",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "j29v0bL7k0dfFdKsRgeqPeFeZTWzl9BD1jBxehvLmSnzgL8udaO9VdAODvVxmFi_K5REFUd0fFV2j4fNsrLeVLjMSOHOG1-eJA_-Qk5MySibiqMzX1WvMuWJRM_jVgvoHrF2f4OYBAR2Ng",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 -  Configurar DLQ en SQS para invocaciones asíncronas",
+     "duracion": "0001-01-01T00:17:52Z",
+     "token": "Ay6hEYI_qsCTQO0ZPNZ1zEUj17-p4fBd9vV_2qotgdPRYgBiz4H3NRUoWryYqfvp8sjesIxcwLrnxhz7X5T0zIakV10cFq_UMAKq4yRV0u2ICugEAqChaxl5UwLBq6Mnjn_yTX6UcFF59w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Como usar Lambda y Cloudwatch EventBrigde",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "2MiaXzKe_5tkrHZaxaCVJyXpOeG_6YUHeo9hkv9S-tgw7LZhK2BNnc78kjzfDC4npAXXaIiePYbSaLsfQpDGp7AcnSKLzth7OxnKmVfFLGRoXR3YR2WPhZFw9HFmBXP0YYpHH78IuxF1Gg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Serverless en AWS: Lambda - Intermedio",
+   "descripcion": "En este módulo, aprenderás a usar características más relevantes que todo desarrollador en AWS debe saber como mínimo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Cómo usar Lambda y S3 Event Notifications",
+     "duracion": "0001-01-01T00:13:45Z",
+     "token": "ceezTnb0CKybOgwdO7EsRS8gpjwovckhVV9L9MZ2SX0-ow-Ms5UGstzD8RpsqryyQS4-HLwxIUuHP7bWGzeibfrAFJOcSA0dfNmqMTRcVJsI7tWRWOjtqCp4xS31pHCL9YbFMVhLSx7_Kg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Lambda Event Source Mapping 1",
+     "duracion": "0001-01-01T00:22:31Z",
+     "token": "bxI5C34SHss8t07epaYA7as1zsSETemx4-QOvcfRM91iY_DL1oYtjGsdNXC5BQbefVDufz2gTzFkId4_EGQP-Y-rv1OVxnV2kCKRBUSQ4Y-cB1kaVABBdcm3pEfuCMk4sNhmrsdySAZudQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Lambda Event Source Mapping 2",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "Xn2A2jtd3KyTP9boaO_xoieART2d0mAhQANqpzzPfDNWYDTn4fmBCcZL9HIhSp0mp259OrQ01R6lzoYLnvlNIiQyClDycDwvaIJz9WVjqKU_n7MKuAeIsIM4ft3X6Ejv3UDgTynqPu2Uxw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Lambda Destinations",
+     "duracion": "0001-01-01T00:26:03Z",
+     "token": "1kTOFXEaFgVgLQJnDTtG88YMwCcGE5mseEcgoDl762up62_a7j7sAJb7gIu8zFckbMc8dqWZJYqOAId5xGX_5z55RJZqNQkQ8pHPw4AsBkLjHOXxCg10z7brgxYzUDcInvVXtQgXdYYhzw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Cómo gestionar los permisos IAM en tu función lambda",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "-JU6s3Xz1p_YQ0LZZTgST9A-XJnKveNICihz4f63xKRSAk2qhXZu0CkLvA4EkFW8co0Evo4UwruB6Q6I_S0W2Jq5ltkjSdxQLBAYFZWjJXoG5b9EA37tAI9WHQleMKjLsJ2Oda-akU2qAw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Variables de entorno en Lambda",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "HCUhLk5aQndvDVUMHe33IBZZC1Ebl5vh-DHyHyGpy6YAF9TGQwTn84QzvXGcj4AyS-q2P_DJknclMQ0IIv5A9gf6DITWcLweM3AzRnBJDO47vrCnBZSLMt3bSOHsfYtRd3INE3leK8butQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Introducción a X-Ray y cómo monitorear tu función lambda",
+     "duracion": "0001-01-01T00:16:52Z",
+     "token": "IOMbYhWymEKywDk_BjuxMAD-pdyehDA0qGhvRx0UCVfArpztjxVCGGpyYcO8UozUXD7KFjkmsg18cGem6jLD3q9XrneZTmC6FFJRt6FjnTcKVendGJZ_IO7m0usoWXwO0660u7Po5nNO6w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Serverless en AWS: Lambda - Avanzado",
+   "descripcion": "Aprenderás a construir tus funciones dentro o fuera de tu VPC así como el saber manejar las dependencias del código.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Ejecuta tu función Lambda dentro de una VPC",
+     "duracion": "0001-01-01T00:18:34Z",
+     "token": "wVP-Eqk1zmgeRnKTRlscTEcjnWbrFaQsg_ghv-LHQgMHQnQzx1WMxZJEBOeJwgnlOo_5KnE8TkixCDZExP1NOLeCH0e1aRE22K0N3ugnP5ISAjAjU3TwZ0A06AGw7hr_c1zAkbyp6m-79A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo mejorar el rendimiento de ejecución de tu función lambda",
+     "duracion": "0001-01-01T00:16:53Z",
+     "token": "umzsDiy_Dbg6wSUVtZIrN2csuKmtUH36Ft_bIuxpWzX78GmupY3ehpy1Q9t6tSbX8qlHdAMVaKpdttCqobPL3fA7RRzJYUKNcbtsx91rgynLaMNMBafJEPIS2qNG-1-IXJSyiYBQUyoKCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Concurrencia en Lambda",
+     "duracion": "0001-01-01T00:19:19Z",
+     "token": "MFv1SxhiPGQ3HopErKZiAw_49IkkTsW3XvY7SbCjT2RAg618ITv-lseiNgr9pu83pUKnwUZM5TR_BFFJScioXLQzY2kuHGPn1X6ycq20A_g4nUN_Db7g6xFSQ_Y8QH1lDmOOZSTBbDDIFA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Cómo manejar las dependencias externas a tu función lambda",
+     "duracion": "0001-01-01T00:02:41Z",
+     "token": "Du4-tH46Fyl6fRilc5r2SOT2d_PJHOZNibiREy46riPEhtyfHGG9jYHliMhwAxDKg17g8eKWVw64s2kLCHQd7GXOhcgQcSh64fUCORbO5DCeHxX1nGc2D-QfnTprPj6mGgagK2uTrxzJSg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - ¿Qué es Lambda Layer?",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "qCwtvdbhVPLmqHIqPP2jno5iuM5-opKGqxekq0Yt0YruBULhSLOB7pcgWQa5UF7k7rQFxYjkuH-qfThBPAeOyNl6sLg2HJB0RE9ztqHKHmYbWe_0K8TPDMAW6vndxSTPUkGrGbSyVc97kA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - ¿Qué es Lambda Container Images?",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "li-pdjgT-HqdrT-Vhne2deswm7HUsf3WRZYqCLXpqzJFbEQK0FKqfPDd8_xqZMEwsRyEoqBrL9Qh3CpsLYs8nMQtGVbLX3qLxwtrkOjC7WouM9Z1O_R8f4Se9-9WngNTT33f9ZbJhxAqag",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Manejar Versiones y Alias en tu función Lambda",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "egxp7rLm3URqt4BffrgNyktzf93DdDEXES6gzEKYJ1VaYjLNlkjnOScpy47DYjF2io-ZSoID7qvWjDhlscOZAn_3e-9SCChebz3tjE59_UQwvYPNUbMYJbohgDcjtapfGTPicWrhNbdLBA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Serverless en AWS: API Gateway - Básico",
+   "descripcion": "Aprenderás como crear tus API del tipo REST en AWS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Crea tu primera API Rest con API Gateway (Parte 1)",
+     "duracion": "0001-01-01T00:14:17Z",
+     "token": "sU1kVkqMTZJxANTgNW29bbNXERYbCIpm1_cG4j79Hx27vz0bEd8Dgykl0buRFE_8LwOROEQJ0rS1Dk1XMlOus47o0nlacXDnsLyyZPCK7-0qCPxK7xwm8LcjCYHl81IAC9qwD_K_aauL0w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Crea tu primera API Rest con API Gateway (Parte 2)",
+     "duracion": "0001-01-01T00:17:44Z",
+     "token": "l5OiQoC6ERcz_1FRhFYWqBtkDArQ2cHw1X-7f3miN8A7WXpfgP9M2kqDaVJmlAAoW1Fj9lOjjTEZB1mtnJK1A0KVHFdAhqC5BO0UstlJewH6sOp-caL16bMqjQT5kbY67JChKNtWo6DWCw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Maneja los estados y despliegues en tu API Gateway (Parte 1)",
+     "duracion": "0001-01-01T00:16:58Z",
+     "token": "fAoJEycrQq3JBIpU0YjeFequzhPjGw30n47m_DSMfwu0XkF6DoPA3dk0lS5KBcOUC8TVuMLT3v8IomuFaj0KtBRb-gqnFm0CMhX3PNGRFY1RPCUpIAwjygCTTFwMQliGVlH31NZ--byntQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Maneja los estados y despliegues en tu API Gateway (Parte2)",
+     "duracion": "0001-01-01T00:19:21Z",
+     "token": "NEqeEDCo7Y25dCAed_W4wPCmM3JNcI0QWYRVf4PnDmbAlgR7esocEoEUSo5Xd-bCvpR5gKrbjSxqrH6bNZEXz5DXAC3phQ_xpsOB2F--4ReAiSCFqzZwDguXlgwtMcvS9fMkyaAE9_rL6A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Despliegues Canarios en API Gateway",
+     "duracion": "0001-01-01T00:14:38Z",
+     "token": "yqGmWP9QzfPXnk3-eFSVqso1G3qfEiWAWJVEtPAghzRERC8n4ToBtuVKXakEzTGjZVrc_9dBQDEJ_RR1disAnL6xFS-EB-J8JEPFUzWpxnJJWZPVRnEmH1M3f28ONUw2ERn9xd_ynUfcbA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Tipos de integración y Mappings con API Gateway ",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "Tac5FRezf8JyQUfMzarHxqBgjrZ9fIfbSteQvPpjpL_ZDGmauYxD1GsJJOEPKzE0Kq9pu-5RLyv5KxieWyyO361q-yywCnmJ8noOQ64y4ynRtf7QTL8f7CjzI2V1RIrHP_NGNSeWNonTng",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - API Gateway Swagger & OPEN API 3.0",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "yVP9Dn8jq2vHdpHS6qPaIvROW7kE65FujBDfiQbC95cl-xhxabusSWjn_fcnxnpThRkXFJnf_6Bpq3NymHJEXcauexkscZ789nNFOxJtW2neMcLAeFZ_1nwZ4G1VBopa6lSDrjT_G1t7iQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Serverless en AWS: API Gateway - Avanzado",
+   "descripcion": "En este módulo nos sumergiremos a tal punto de empezar a construir arquitecturas serverless usando API Gateway y Lambda.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Caché en API Gateway",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "WnQN7jnInRxsXXoqvo57Rvh4ykzrv5gsxCJwxGYOw0U9xvzy6g1P6JaKYr5PQat-_HM9Nzoglf9_zc6R2zTGj9h1kP0Eiv-B_94o1-gjGoR43neE6DAAUjs7_xmqfGgznLC9-lYRl8opvA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Planes de uso y API Keys",
+     "duracion": "0001-01-01T00:15:32Z",
+     "token": "_luUJCYzy1vrePXs0HYKLm138vQfpYQwxiLMLrLybnzvBluh1mp_SfkhqXUP7yylgBJrOkZu5JgCvpvNBt2evzRNGYlmEZo27TRogbW3KZlbd--Hh3F_jgLH2PM9Ut3eM_TX9XMZSFvS_w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Monitoreo, registro y rastreo en API Gateway",
+     "duracion": "0001-01-01T00:13:57Z",
+     "token": "4N1l7PBC0bowxE2K-LnS4buD0aq-xHZ26xdUBMihWWwVBqKr-iD1P-7fWE88b1yt5Hp4OQmEMF08CDOiAq0DYUVslR_ToIl1YSUXY-ub8IiAwqV-gSGAvFXk-V8KnBG7OND8YVxodhLnUg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - CORS en API Gateway",
+     "duracion": "0001-01-01T00:15:02Z",
+     "token": "eC5u6GZnALHm718keHJjic4sOLnTwyGYqrGaaHPkVPMOOPYEGI9ttas7Ha2xNLSyEObORXkB_3UlYqjloQndETXWE2x2Kt-orpHULE76FTq5V2JrzJUyeNAY9nYHqIc5x9xcApEBeGOiZg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Autenticación y Autorización en API Gateway",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "Ld9Cmbe-OVvDt33e1nfP9NAV3sRxHEKGW5N8nLbwG6HTYowQPtnPdd8hT7U3IJ3H_Zl2lnKf2Rc8EM8sOsp3Nu9M0l4mD_1RzO9k30P1SD8Cs5feQLTWJx38t7jx3nUiEWbYA0hbGxIDjw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - REST API vs HTTP API",
+     "duracion": "0001-01-01T00:02:27Z",
+     "token": "uEsctacLXVblMRmFX8C_WhlJxAoylLFE_-Ju3pNvet0aZPWg1vlvyKlJDJWNVv1zPCz-__1_9Kt5HGVRk8u3qPkF9DnXtr-npBfNpccIXasJ7ntWREy9a-Im6nI6GeEor0t9IrQWG5tkdQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Websocket API",
+     "duracion": "0001-01-01T00:30:59Z",
+     "token": "mSeah8m3E1q7fLCV6sZfniua4In432XrxByiviheIQjt35RvYVOoTBliYF0mBhng_2Cz_lgzYhriSUQMWqIlMpCrbBSoNLyojDqCz9Nqoh5q7mtPBuwKqlgApeTqwSgNq6oO5GrcvVRa8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Despedida del curso",
+     "duracion": "0001-01-01T00:01:23Z",
+     "token": "V8RliUjKNe27ioOT9gRE-W3LzzRZaUEK6uOLvyvIhlLvYpcjOt8LPUZkJrF8bKeMR2KYuKY8iL-q0j3KoFjO3-9cqXOJw_3SPM-gdKFttfHZvAiDRX5dmAiMPV72AaNJSuxlmjeeUcDClQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-07-15T16:06:51.102023Z"
+}

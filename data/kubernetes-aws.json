@@ -1,0 +1,323 @@
+{
+ "slug": "kubernetes-aws",
+ "nombre": "Implementa una infraestructura de Kubernetes con EKS en Amazon Web Services",
+ "id": 2187,
+ "imagen": "09570cd3-9666-4fa6-8aaa-173cf4571224.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a EKS",
+   "descripcion": "En este módulo introductorio aprenderás a configurar tu ambiente de trabajo para crear y lanzar tu primer clúster de Kubernetes en AWS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Flujo de trabajo de Elastic Kubernetes Service",
+     "duracion": "0001-01-01T00:27:05Z",
+     "token": "BBoTuFADmy26ktVZRZGw93mXU4QN0Gh8fqChONzV61K2TIwBZIRMrt_5HZFNbLx3nXNAkuYMg5yt1KtU4bdPLtkdLYGxjAGYAlQlVyRiCVKJ5Mn5XV756RINrk_NRwVo46DogdS37nYHeb7pDR0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creando un workspace con Cloud9",
+     "duracion": "0001-01-01T00:15:24Z",
+     "token": "OCapQChuVQLG3pK5NK51p6d342ECeitzsDrJjXKuwawX1wRLTheCjAmQ5ATY2JLTWfzV9_gBGiZrZGhURr0YVSTlFTIyninTh-comnqVeDLwWgcqau-lXepO_do0VOCf2ML8IqIUqAjRphwQEHg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalando herramientas kubernetes",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "IyhpQioKake-uYBm6ZIV67NNswCzWkgmBbHor-4N4NGQGm35lyxoYkRR727WiittCWEaXiYwTits0dg9EQsLQjKZ7Ai3zCNBVjzPqVhT04n_pR_Dzn6u3LwRoEmeANWm81-BpCfD_lRfS9UTYW4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Configuración IAM en nuestro workspace Cloud9",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "_ac0ciy8zkzphKsAcTjUeOck7IPv4_a23onmRakfdwpzhTdp5sF5jQFvC39t6wskUo0JI6XIqkJGEgvzTE9hj7vlGKEz19c8YVN2dpegX17OSNHyypR0xMwYQXY_6EQ3hoS9zSsvndE2JjlJW7M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configurar una llave de cifrado AWS KMS Key para almacenar tus secretos k8s",
+     "duracion": "0001-01-01T00:02:12Z",
+     "token": "z7aoNoMsZYy32m2yZCqERStbZs-vAIAlDtpDYXxXiZOk-pcDzZWSR83-IV2QE_h2L0zp1dVrDjUU-HL4HuXF-ioGZ3yxDSnqi5mlAYh1a9ln3r_q8lFDalDzT7Mdvj8vVGpr8buFLgmUiqtIDtA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Crea tu primer clúster EKS usando eksctl (Parte 1)",
+     "duracion": "0001-01-01T00:16:34Z",
+     "token": "9w2QncQCgSui7lTY2hiruRWR23KBqmDbKrNSY4k69v9QiyRG0nLrvl-8YYXb-Kkh4Q9-Ghb0H-TXBtthoJ9vMG8NCgE6ayEgkQW4XkzX_yJlNn4t6zq7wslBkUQ2r1rNiSB0_GoLrlwLaj1rB7k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Crea tu primer clúster EKS usando eksctl (Parte 2)",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "1Jcs5u2RFSZWwSmcR9gXP6A50xOCr7XXu19TGcaK4z_rxQ7tzVjOu5qUBtvetqpQI64fdZ78yczuRuu10d9wefAkg4FkQkOjiHL3MGeHwoxmQC0_Phg7sTk0aVjyJiPCHFrysQLmJrPvnUWoOdA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Despliegue de microservicios y cómo observar sus estados",
+   "descripcion": "Dominarás como hacer el despliegue de tus servicios usando Helm y cómo observar el comportamiento de tus pods a través de un monitoreo oportuno.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Despliegue el Dashboard de Kubernetes",
+     "duracion": "0001-01-01T00:15:09Z",
+     "token": "XpaPzQMVpojcbBY9tFk_Bzsgal_VXi80HfKEmCLrsa68UI-eEPDEcTSJ5Dflo05g2xC0fxjlVXEMEeqjjxgt7t66bCcX1E08JR9txYAw8m7Lh5BgQrTzNHa6I_0REWlGT-NcSfTKjX0UpsJjv20",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Despliegue de microservicios",
+     "duracion": "0001-01-01T00:19:42Z",
+     "token": "IAFWjBnDjfzg_dAhraA9p_5F1h616XwBqCxqrhibKGQnTrN-FpvUGSY_vpvV5PzT-KXEOuPgmK83iZKQQyG9dsIYxWIbhljv9-IwZGuPOkuecZn1_gB421vP9DviU4yV3GA75qQCPklR_cDvlDU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Cómo usar Helm para desplegar un servidor nginx y un microservicio (Parte 1)",
+     "duracion": "0001-01-01T00:20:10Z",
+     "token": "65EkP3U0jLHEkph-Ul-XhShup6OuUEOgzUDRy3pCgbi0pCd8oT1pZMMzO7o6A0SZ0LG8cxzcou880TMQZs5SaqgnHQBuFBZL3JOEcgjOYGUN9NBVvKIRXqMnU5AyADSRwvZkjUbPzzxrs5TYGEQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Como usar Helm para desplegar un servidor nginx y un microservicio (Parte 2)",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "io8PDLxj-X8RMpexfg0bkt8atpwCmIBrbwSzitTm-dXi5WZvgZ-sp_-TRjgZUZvtxt6Jygz4zEbENrrOAjOAV-PvFy4cbCL3BQprHL9q7hTtp_eZ-0uZyQ7FFmuz1EMxwwFsa5PkhI5N9JWW3eo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 -  Como comprobar la salud de estados de nuestros pods (Parte 1)",
+     "duracion": "0001-01-01T00:19:08Z",
+     "token": "taT3bg8mRioSJNPMCVPwn64hpTTO7CrYTanhPE07Fj3radYsAYwLqkNMYpxIeXPXrl8-VXKOc0OIZPeQS7V_nHFYFidQ9-z1iD2sjRhSBuJMtA9jp_VmEmoIOLy7V6dASKgUsJhZzkIFHC58Vm0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Como comprobar la salud de estados de nuestros pods (Parte 2)",
+     "duracion": "0001-01-01T00:20:25Z",
+     "token": "sFZKz_FHFe0osuO1m5oh7Wm9T6-ZHkyB7NHHT9lr-SB9LD0togMrKZNjzrCRxaQxsDSPyq-KJ86Hib1PETW1jZ4sTTSTTLMcuVWruvSTQhEKVB0x3n-8O-mMJANUraVAw4GBfKmBAHNp8xGAgHY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Cómo autoescalar nuestra aplicación en EKS",
+   "descripcion": "En este módulo, mostraremos los 2 patrones para escalar sus worker nodes y como hacer despliegues automáticos de nuestras aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Configura un Horizontal Pod Autoscaler (HPA)",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "G-buYo-s4AZZBx7cm787J71kY0MZRCy9uvTJYZFumxwCc-Rhepx0HP2UyGRJzPehdwMrSr1naWEJo_jLF0rvL2T5iL0YPb22V4lwIjj7BXdof-aIfuVXSkiLfDUKzRjpxGkR6DGkSksLA07RW-c",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Escala tu aplicación con HPA",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "Gc3GqG2Cn_HvkV76x_8CyaQyCs7FfhghSrb767TgOlqzBEdQLMEZz2TyKoufg6BKvdBWCAM1o4UALTmkfx7oqSA3ZBNxe4zj9uHaOxNcTBhCGEKEkyxhpUPliVJ8l6BE1jaqtrW3FcgxbgIMSfI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Configura un Cluster Autoscaler CA (Parte 1)",
+     "duracion": "0001-01-01T00:15:10Z",
+     "token": "6HHoM-9GE3_PixgvbOpbs_DAZ54I6GVauEe4m1h8WPOI2brXgeeJyMUmY8X0GDY8tw0NhwXNEnPPOhqRVz_J0PXqDuZtqwjZQ2W2KLlYwLRSyq7yMIRPa5CE3-FTYDtcCYjGBpb0HP3HvLVyDHg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Configura un Cluster Autoscaler CA (Parte 2)",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "8x0hSHuVwXai9l3SQEQ4Ose3ZkHT8TCHlzhg6e6fV5_yazXrpRHdmPUcuBo18EE_rqKsKNGmLQAS_WH9BKoHgsjaplA-K2WT3p0C3bmnE2ufmvahtu-e2t-i-4eCgB1GLZ2Y4jFITubXrN4mNLI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Escala tu clúster con CA\t",
+     "duracion": "0001-01-01T00:17:16Z",
+     "token": "vVg_rQ4MPNAGYROeY_4vgxn6RvmS1BNjHnRXBbmcYROmpN1asNg1JcmJWfRMSwkFyK9q9EucGJMsWKl9F1M1aTXIBtFJ5o-eLMJ53E4j5EGcQVQ-MSKduIcdIFQevXif_SmRtKw_8NVzaCJt4WQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Cómo asegurar tu cluster EKS y aplicar RBAC",
+   "descripcion": "Aprenderemos cómo funciona el control de acceso basado en roles (RBAC) en kubernetes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Aplicando el método RBAC de k8s",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "CFdnBNzG0H2bmjYn_f5kDaBn9RMEtZxEHZQ38BTMWxrUdfIEH3CMFwG0GVMZNtr9jyLCvErUF423Ts0GrWkyFl81MPHCdjGgKJz3uh4gywtXP1rx8X8EqOM4npWy1Q5M7iawvQ3WOQ3vXYN0tOI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Instalando pods de prueba",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "fmD-HCROGL-kkJCDp7wyaK8WhKI9LLr04lrVj5xvehnZ_NoE7dKbD2WdTPQy56xFpmnCtC78Bzx4qHToUsXd8qqNaAWUI_1oditdStp6w9CfuDaS0C518WPhqidHcRFVl9cqjqJzghDO5EqAwCI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Crea y asigna un usuario a nivel de k8s\t",
+     "duracion": "0001-01-01T00:20:12Z",
+     "token": "dj2nc_VBJPXsUIq0nbje00xS6OXAPC8OMUmI78vIKE6GcxUpdMI86HVoHWhyOJ00JaQWlPdDTpSjgTPbq9SSldwM56brdcmAhEk2NecnRaJCTQwRq1U730VpD2Kfi0Vx5K-0PeNBYfiNEsx7sKA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Crea y vincula un role en k8s",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "tLca9DLIDw8zh2iAbVUkGUPCF1tmoRfhSqnPmv4GKnkohTOOyP8rr9fFMxjKIsN-_53p2-Z5qTAbB5Opsk6gpOfsKIiquWmDbCajbBW-4stl_XKhqQuLfvJpleuxaaAwQKUvGVqQsAmSbqB4DoE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Creación de las entidades IAM: Grupos, Usuarios y Roles",
+     "duracion": "0001-01-01T00:14:47Z",
+     "token": "XKqF6E4IwhQklGjI4cqfcqkGKHX0BkDwR2chhWTAmduD39rqgJA3SwKMLaa8EVfkLcb9n7jNhUQbEQerYv1ZJBMvP9iFHx7a_EhOOBAt7FHDgobYvfQ0vhbUtn46RuZB2elOBT5ZioQ1Gi3rVCI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Configura Kubernetes RBAC y Kubernetes Role",
+     "duracion": "0001-01-01T00:21:53Z",
+     "token": "fce_9mniXk0s9tB9P1gwHldSFVqcTKF2-9yzx_4uCAiqJtZs-lmLI8d4FsXNHBeS1DtfioP4m3hepconN0zgM_wI3FVbF1hDE0MrnHljq3wppF58eU5GIFKXx72NGEz-dZ-8LDj5wrq1Yi8j9So",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "IAM Roles para cuentas de servicios K8S, Grupos de seguridad y CNI",
+   "descripcion": "Aprenderemos como configurar un proveedor OIDC que nos permita asumir roles IAM con cuentas de servicios kubernetes para un control de acceso más detallado. También veremos como controlar y administrar el tráfico de red por grupos de seguridad y cni.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Configurando un proveedor de identidad OIDC e IAM Roles para la cuenta de servicio k8s ",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "mKqTKrKF_NQ82-P3hQZWr_GuBXnkbj5twJqWHY_glD-eABuUT3axr26FZiMEbAKZMOSVqlAkgG0T8rrin98aiejICywrJvUntW6OiNUNgeQ6WaNeB6Ytcfy_Xwl8EC57I9rIL6xtqqNzAFpybzM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Desplegando un pod de prueba para validar el acceso por federación OIDC",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "CxcFy7TMRnWoPKiO7kSqbFuoFIWyYX1tcjSwWgF-QLsH1mhMQ0hjzY2YBvzUTxpul2411AjREt4pEff6ajK3rLB_sDC8HAwbMVVK6zCKUuhFBo6q74GDpm6mInaa634ehN1NTVxYjR50kDCGW2c",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Configura Grupos de Seguridad para controlar el acceso y tráfico de red en los pods",
+     "duracion": "0001-01-01T00:16:15Z",
+     "token": "BANuQThmzBh26LdqA6CiITPPwgDK0fkZe_Dyl2rieweRLQ9O5CWbtvMWnO2GdBTXe1Y0SzKBaQtSUKNUYD-Ea6jXPM-3yLfYOkUC4vE0eOa1A5mO9p15eLYWU_Sg-lHNu8pmSwa5qOyedEuUoFk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creando y configurando una instancia RDS para la prueba de concepto",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "DW178tUJk1aWEQkBf8PTerP5Wb95TK8pO5L2netC3lry-2ohh3g-jQ1tPYfNbwk389jnYeaGmtkdCpArEr9XIPuaJYKHe1egXy6mlXntmFA6YotlOaExxRzC1uDrRZZzQI-TgR8wHxnT9ds5Vx8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - ¿Qué es el Container Network Interface (CNI) y como configurarlo? ",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "Dlb0PBrHtM_7hUcu4Asl5y4pbH-ZJoiq4GNx4dANpNz6tha48q7JaA76P-gLRYE1zpG_5lvnsE_lfEbn3Y_j1MpkPNhvJLkq8t3FA_b31dJZjljfz3qye3i9iCihfnDxcNEK-8sUrAyE2VlRunE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Configurando una política de grupo de seguridad para nuestros pods green/red",
+     "duracion": "0001-01-01T00:22:38Z",
+     "token": "6603FQndfECwJ4MsJg0vzlXkm_KRHBZuyODN3CPyJN_7Q4apoCsq2jffHKbYqZs7WUHyV4tXWYRnMGvPWA5EvPPK6MZqsPKvaxxntIdCR531oHUIHtyit_rf0jNrVIM8ST3-An8dVXSGAKZcrd4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Cómo exponer nuestros servicios a producción",
+   "descripcion": "Revisaremos cómo configurar un Servicio, Implementación o Pod para exponerlo fuera de nuestro clúster. También repasaremos las diferentes formas de hacerlo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Conectando aplicaciones con servicios (Parte 1)",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "kxs4GqfvepEbTS5uyXN3wygBThwhhm_x7geHc_a1SUxa3ety-sGLsGkDt81BQozRLiua08rTMc4NycvPyE1cJW8-d7rd5p13i4c7_eZMOxONtrIzLSKmCeRYQJh3abF-ZT_a8JniItGBLXNC3hQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Conectando aplicaciones con servicios (Parte 2)",
+     "duracion": "0001-01-01T00:14:04Z",
+     "token": "kgvJ3OUJiSymaKKkhNJdu-_2xD-6zYmwa-7b2SvliCGrH2rmXqhXGeRGmVAs2_aCtNsIwLyHAyjsMIGOg_9LkKy0i_HqA2Qy_GGnLfJetgANj0ap1ewvqqZz47IZmPj5GkxX8YBppgZ0Zh-3RMk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Accediendo al servicio",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "4Gohdr_JTU5Odh121UKz8J9w5kjuJOwJndEUOX87ZBNUP0xSvO9RkYIa3UPmrPAUlPEd8zAxTcax7gSWY_bq82fLYYqI7QVtOAE3nR0jD52wOZP3vd7U3oaFqLEQ-kwfBQA_B3VDBAest2pZrZU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Exponiendo el servicio",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "NBVy2HwPPK69kIXbfQm_BzLXFv4_XRmHIja1D8GpPZ0xHgTj1SRjLuObtU4tVOe2OQHADLjzRyQbuxHTeh-E04xNfnJ9vWG5-JI6-vK5-8ty7F_yzUw1gWvHklQSOLkUcuo_V6sCB7aALg1b6lI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 -  Como usar Ingress Controller (Parte 1)",
+     "duracion": "0001-01-01T00:20:38Z",
+     "token": "IfNiej9mQRD6t6HZkAdZ4ySUgSQ5C-oR_ae9WwPi-y4wXmnIkumk2YYSSrXEwPkZREsr6tbeRTyKcUMCDrdjT8tKMoC57VR2UhwpoIe4Y__U_XHdEjXFoRAKbYco7Z2e6visrJ-jvO3lHsJna_U",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 -  Como usar Ingress Controller (Parte 2)",
+     "duracion": "0001-01-01T00:26:40Z",
+     "token": "RNJ6x3qFYObkm0y2M2DyHzq7BBkCyMPNKjoFzu6oR-5wsTsHfDXGViPWXPAbY8WsyT1gLDYxurCIjWZOiJWVGUX9C-fBSl8BGnQOulOV-EMgjd1oKxNyt-_YKPsLAxDJbViVKA5TOh_qcecCWjA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Automatizando el despliegue con Github actions",
+   "descripcion": "Aprenderás como montar un sitio web estático dentro de un clúster EKS y a automatizar los cambios del sitio con GitHub Actions.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Instalando y configurando el proyecto (Parte 1)",
+     "duracion": "0001-01-01T00:13:36Z",
+     "token": "ZN5aB1OXJh0GF-WQ426q6A1AHKy4nzHdX0Jsae6MpBFK_tHBTuJaaekoEtAjhWC3JhWCYKFVHPcXOU17o_rsFXU59yf9aFudVglUGKtM1rhn7vo9lN-yussqc7MDqYPgzgdrQbJn_4mbY2UACEY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 -  Instalando y configurando el proyecto (Parte 2)\t",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "oBHEM4CYwTc430hOhhAoN95MZ8okmu9DSZotl_DYABsYRw-23b4iZ_OEC0h3V3fnthZ1dcz_wq0a4ZOHnrbmANDC86dT_D5lRQnTxzfAvecpYzog85WQeqffCWAjV0zmf_PI3dMixLlOYUOlc9I",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 -  Creando el cluster eks y seteando el archivo de configuración",
+     "duracion": "0001-01-01T00:16:26Z",
+     "token": "TAcT7V80Tfgnw6ykz7dHt0XVhErZRLGCBoND_mEqVmbox7KrAaHiD2DJb-dmOviAawEpWJiVOqDJU-jizTzDGMPC2mzmda0xisAcbQ9UVNg0yoKxpRQxbPK3N24CrTplCgURYIABaQoSuaQtjpM",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Desplegando GitHub Actions (Parte 1)",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "Tplc6vqttl6HrE7FVFORGAQZzhaJbZMYySTYmFncArmJw2MGFFCfR3z7663SNAI_UAYxvhVZyaGCT1SfK06FrP3wYWaiPfFJkC3tcMcukLk1LDQS2PzeP5JIogpE9b7Sfkn1CEndszv7P72RjEc",
+     "vivo": true
+    },
+    {
+     "titulo": " 7.5 - Desplegando GitHub Actions (Parte 2)",
+     "duracion": "0001-01-01T00:24:28Z",
+     "token": "luL_uClxBRRazU3w6arr7dKp0d2hDl3Tvnhh-_Pkl_8CHAwbtgP8lChBgIFtGQ4Uf0Wjn-SH9ropzUL9hqbhBpCcKgugZ64ZMFL3g_z3sOp2QqYVW9aH0jLY7qoK15EtJjqC8sXd65iNIKzEA6M",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Actualizando el sitio web y validando pipeline de automatización (Parte 1) ",
+     "duracion": "0001-01-01T00:15:30Z",
+     "token": "GSCNgZjBZ1uXI-BVatc-0OdJvD_VGF5xXh2eYE2W71dPPPtDQFXuIsBYn1blrDcpGQALl-H1qpIcbMXxRCxlibP1FNHJK2_lqDp_osetbMhN6ABPZMGT5QfAKh1tUtcPXswqbvM-JO3qMReRh4M",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Actualizando el sitio web y validando pipeline de automatización (Parte 2)",
+     "duracion": "0001-01-01T00:20:20Z",
+     "token": "dxdXqn2bSp9luwdD6U16orrQ_4b0fyQbOdSw0WE_tiNLEbaVHa3hu2s2X1DVHhXY2af3UB-PviAoofAdHkmyT-_Sr2tJC_7Atq3jfZ-ZmWI0PQb1pBrRasMBMMRB9c_2NMBMdmtBQEA1bbFvPLI",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-01-21T16:49:18.405856Z"
+}

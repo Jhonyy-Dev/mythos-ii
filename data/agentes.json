@@ -1,0 +1,227 @@
+{
+ "slug": "agentes",
+ "nombre": "Agentes de IA para todos",
+ "id": 10270,
+ "imagen": "0b5ce9f2-8c69-4a30-996f-a9967178ff4b.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "¿Qué son los agentes de IA?",
+   "descripcion": "Aprende qué es un agente de IA, cómo funciona y en qué se diferencia de un chat o asistente personalizado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:01:31Z",
+     "token": "wrSFpnxeKmfPdd0ubzQLlHftNJZzH4avb9__UEpE3NN3_aPFqzXvFCnzk9SmqesrcAICTI3sSGpru2eVDhqG8EM8YFfC8EQ5u1XQNprNcw5mAgBFUo_ybVwSNZWoP3jJxM0LsiaRmm4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Cuál es la diferencia entre un chat y un agente de IA",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "4V1K4Rw_IdM98Yzu-M6ntzpee9IZ63d3q4b3J0aJK_DBvVtEhJ1IGjQOpkL60X4dd2dfw8MyGMsSdA-lvTVVIVKJ_C3-lEW8E5QpKiFTYTTrkzz2jI_TNNBlMpq5TAWc8jEg8xxEZNg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Cómo funciona un agente",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "IN5pB7dQctP6xWk9Gi60ulVy6PKF1g_SXqFJJmNH13fnqtzevHmVC0_RIFj8ibb2726ey2q1ixUj4ZXgntlC1c1JQ2EQWNIQZYigJ_126vK5hvZ00iMM8nlngqHaGvruZfw27tQ0Smc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Los cuatro niveles de agentes",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "kxQW7Z44sjG11TTe2vgBydR9-GS_Bf7CNbnADZGlPeou7mLQU6LZrbTkOV7AdQyfOIaX_bHPLDvp7Z-qgle0DD1oIS6JdDJyxJh6-Jzu80TPL6aNitZe78qDenrGRUG95Dor7-Lnjv4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejemplos prácticos de los cuatro niveles de agentes",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "sM31_u64UoTFz-q0blQSeOOsLUSs0M6_O5w6C2uvGfIDP8EEl8Rrlmzr-dmiDqoqunY-PRlzRe8t4PVuUH6xQhdJC7S8y0zkOjzN1YPJVk-CWbjjcgMxeIA91DTjIr6qHGnDD8EFV2Y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Asistentes personalizados (GPTs, Gems) vs agentes de IA",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "h21H7zF-7IOKovN4SPJzIjGd-N96D7qRCUYXJtDizk-zLWaRPIuGKdGe4ywSP8nBEivUmILSeyVmAXY2w6DHHbO2oqHa2pn0FIrinn5NYBB03fKe1LbiGMc-WRFpDDWhgdSgwyT1Fek",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Dónde viven los agentes",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "nTcL5iKUqz--LGSpksKiaDuyG7vyYspIWySg4J7oEcjQ7Zv0KEzASLFby1xr08-OAcAN_n-fPNRVNkSns82lLozhVlYJmJtA_SxejkyIPWctIYHmYeOXUvYxtR4BS5VHj0JKtQe09UQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Skills, la base de los agentes",
+   "descripcion": "Aprende qué son las skills, cómo crearlas, mejorarlas y usarlas como base para construir agentes más útiles.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es una skill?",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "wEvMeHh3ZuubNsK3B_8cRFkv774m9P0LTsyD1bgEPP568rA1Z6Yc6jH1Jsjp7C6cDdfU4dpl3JOg2t8-L2zurEeSXGrvRIAUrZLdch8Y18MoYU3_Mbav6nhRRQ-2S0RqZp0x02OeJqw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿En qué se diferencian las skills de los prompts?",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "GRHqY5KBLl5VUW1Nt19mgK4IxtxQ3Q0712QIAmYh7KH4o9Kj2JcZqg6GzPjbdDTkilKuBhHUA6lfFuE3jCq9hioaG7V56zmhW0AyScLVq-yQUZgy1D_PsSPJ8-nscoT7apDY_NU9lno",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ¿Cómo crear tu primera skill?",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "YczUhmeVZwAeBIsztbAOP4wAhMQnL6YdDHb9Ew_u8NFq0RiI_NHgiwmPjus4tvGnaNuhNGxggIU7FP47wYHoEYgYnwcPS46KqCiYo8x7S5ENwxOQoitBsX5nvqQqNjrCMecSxYig8Ag",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Cómo mejorar tu primera skill?",
+     "duracion": "0001-01-01T00:03:12Z",
+     "token": "MpfKnlvx_jbg4St66Qj7nXINsN8P4ubqBeL0ewiiJmw6K2bWGVk1IAY0XIbwsQHGAejGkd1rakr9G1QyNZlfjI54lHfhrxahczbhJnfdm13J83Alpv0pvRpDrjxKoXCfOQQW6gKaeWI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Buenas prácticas para crear skills",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "KniF42eV7r9eWaSuuYDhlMldOffpI54geOglx0FJVhdNf829D1YjFL14n7RAsFIt_ySCR-LJDtPBrWcb8kPaG517fxFYqMcMcpGZ7rC7zkRgh9BtLk5m5Cwt063XCj8a3tT98hRjWlA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - ¿Cómo iterar y mejorar skills?",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "EYpQS9GdQJdPFtL97dDkDbbjoYh6LV17ymOLdYyK1w2cA8z9D8h5gmuonR1sT7LvX75qwL7vErpZlhcsDduSuEY5uRtCvIohRoSx_-gmCzk1zfJOW5LEyxSesSpZhXyCgjVUkOVQEp4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - ¿Dónde encontrar skills?",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "z4ZPpIRB6XDwZaki5Sz6h1zsHHZRTXroGhuXwvFYL4zRjRhm1D5DX-fk60fLduXGrHwabVvASt7NyjQT6_yUdwc4HE6dxqlQu3bTQO92R4552dbyM4AxTOaqd5YoNELf72lwTay93Fk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Cómo usar proyectos y skills",
+     "duracion": "0001-01-01T00:03:10Z",
+     "token": "BJzo5jfWKDF_1aGCRbbUdVmnceQkDDev6NAM3RqJIqfPLm6oChmAHXcFvR5T7yOK3TLqXCG-f_d5-eT0xLwwS33C6i5izecthTrQwLrtful8-bagclp4x7NyVyJIl0xwvs-osUcO9uM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "¿Cómo implementar agentes?",
+   "descripcion": "Aprende cómo implementar agentes en herramientas como ChatGPT, Claude, Notion, Perplexity y Grok.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Agentes en ChatGPT",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "H_eSX9JFsrVlCnYDaclK-AtkrJDYN8GlE3i7fcjuPtM43pk8KpO3RFJlhYhhWGlMW40Amp25PEENgqHh0UgVkwSywRzC1vtW1h_z9RJwcLxa41xGJo788MUc_RfwIYYbHDkCzWDpuYw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Crea skills propias en ChatGPT",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "k_dL5xWjtsbxJvcgvm82WD19lYaP5_SrFVmBl7khOdQRUZRyVMntnJzJygHcA1b6TvSOBbtci5mxSohEvh8-kQpBHbaBwEr3hGVqsIwYw_VZazEGAPRPPVLszLO44NFqF8TC_a3fPEc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Agentes en Claude",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "4MURxMXv7O1EWMA2kWkrX1zT2iSKE0TZMgae54tRDoCCjVdUL6cNH80VAFhtF_4AW242ayCba0MMC7_hJ-RbS54LQ1fYg1bn3YPeCTSpnU8ZeCRDK_MIvSovhgneFzxJ4EN4UoDQI8k",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Agentes en Perplexity",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "stkytjE7eOtG_Az8SDC-YYHF2uudDXP1Tov0I0WXATNpeXyxJIXcfAxP0OtRv4c5tu5Zspb9QwjJxvVVRO6TNev3bxE6juUpK7qFiZa1qt1J4EUlhBhpEMjOhBFhtsiErMU9ha2L-dw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Crea skills propias en Perplexity",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "EIs39hf07X_YhWhH2I_pyKJFI9GwsOWL8N5J6_bLwNGfkEGPrA9xVSj4pUkMk6orDkzMln13hLRhC0tJP0yHqjlt0_SUiFLjJnFI_u3-rgeTi4BaWsofzscywNsF2y1f5c_R-GiCnEo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Agentes en Notion",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "sMif8qZsxeo1Y7UdJEa9wEWsczZF056Q-Gk0mV6z42B22dze1vSv_4j7g7xDMiBMxRfffeP1WlU012lRQzdaJb78K5H68JFsAUWzsmu6oiCvAh88uq24HqrSr82AE5IsDXnpZycaZFI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Agentes personalizados en Notion",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "4UF5DMn47n4d0cyfDX99-PB3vkLVhZE70vPVpeXEUVL9256tByWJpk85DD2p29jVKTwDJ8enwshUpSyE7VzWWi8EucRKobmDex4V1TtpK5XPbAz9Q4e9CaKs63pk9DZ9PJGO7eIYuL8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Agentes en Grok",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "QixeLJz3kHGYT9mWfvRNQksJyApI4DbvWBnZ5WaSnByLdNxTdEr9ku-YMXpR6tozI37qewiT48UeO1dWTHIstovQpcqv66FHAkvIR5A4YXsV_mvleSxGeo1O7sTY9AImMy_BDhAnv3s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Agentes en el navegador, automatizaciones y Claws",
+   "descripcion": "Aprende cómo usar agentes en el navegador, automatizar tareas y aplicar buenas prácticas para trabajar con permisos y riesgos.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Agentes en el navegador",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.2 - Agentes que controlan la computadora",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.3 - Automatizaciones en ChatGPT",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.4 - Automatizaciones en Codex",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.5 - Automatizaciones en Claude",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.6 - Automatizaciones en Zapier",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.7 - Agentes de tipo Claw",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.8 - Riesgos, permisos y buenas practicas",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  }
+ ],
+ "creado": "2026-06-30T17:30:15.805015Z"
+}

@@ -1,0 +1,267 @@
+{
+ "slug": "solid",
+ "nombre": "SOLID y arquitectura hexagonal ",
+ "id": 4957,
+ "imagen": "19f46b2a-03f5-4c65-bf7e-fd2f5c648119.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué son los principios SOLID?, su importancia en el código de calidad y Principio S (Single Responsability)",
+   "descripcion": "En este módulo se explican los principios SOLID y el principio S (Single Responsability), con ejemplos en Golang y Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Invitación al curso",
+     "duracion": "0001-01-01T00:02:52Z",
+     "token": "TkUiVGMB_Q1TvIxuXw_LR2cGS1gS7zbyIYK-gggeJz3fBeJKAWtfwjmk3nx2EkBX3gcmygvoopU3zK9Nuu3WPSFz_5GQmm_c3phGSECYeU9ASWS4qioRk9FIxyq7xcKixQhy674",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es el Clean Code?",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "S44I-MRlYPrJzR8zAhwhZWH__pGcYrSGuxTmKfcOoPQvP-qtSDMtnwsa8Td5pLsmLohogoQD3Kh7chZrINRaIwEl-7e3J3KDgV3cucQcq6-c30fhhji9r24bX0cCFen0FTZCpjY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué son los principios SOLID?",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "9aula1q6r_WWTssn1Osc7MqR9xqqW8mnwmcT_hU96vkGw5x6V03TeDxCx-wRgZnJjP0tMIu-0T2-eL99aokhhTHAAzS2Pzzo0-zw8ucajFQ4vYVOrsF_30N8U90k0OwnjYTxbCI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es el principio S?",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "gHH2KlOAXqo9Lt5L0aHNP93_IudcRJOHGkqHGF12tCQN2Os4835ju7LyveNO2ppIWfoByZ5wON3IOfl9ZIUW8fpzh1_bphKxqo5r0dF_yECd14ekp2XYEHXHSnoSURFEbXcXfE8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Principio S en golang, con ejemplos",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "BbJJA9PBzrE8GoLFSeYVSk1rlIc4QDlsNQMe0auezKGOJ_bzQ7dJvwMTtDNmdQS-xpPzGTBBs3G_HXneEhFJKmrA5vBaR6ak2FOeUunSvMgGQ-G1EvO9Vkt2ErbpShmWxH84uEE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Principio S en Python, con ejemplos",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "7KJ3MRia7smkkKamUwzZqJlRaUZM9lGD5tItvhOfBxtRUeoeJAB3hr0svvzDdMhdXuZ8eSklvl_TeDTMkUymTDOzAZdorRnPtoMOgz6SgANw5-cFwPkhkgctbmiyDU4ZHRQC8oo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Principio O (Open/Close) y L (Liskov substitution)",
+   "descripcion": "En este módulo se explican los principios 2 y 3 de SOLID (Open/Close y Liskov substitution), con ejemplos en Golang y Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es el principio O?",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "A-qBkttC8FXzL8yzkswwcdXyBh2FNTSaBtnYWL1H3R-NcBr9XVZLq0wQkZMH8lb3mXZgBEnuUeOpgi-VXSA2T7tIA8ZJA2RquVFZsKNw67IcWLww8hJcO4Nqds7SGszCI9W5pOo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Principio O en golang, con ejemplos",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "vE7C2xllYApWvULdgDISxpv_u7afig6LHNTAX9my-YRXyTS3AEu2YikjTTIqVSiFVnFd38MCYYHEBITuOhcpjJsGySw42DGY4xrcpFGJ2IHKg-7-f4NnPWjfVXAIyg6zbbfWDL0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Principio O en Python, con ejemplos",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "XD4V-djEsDf-qmMIpwnHkp8IkFWy6yzOHeJ12Vr3sAZHdDJGk8Ss4F19orZ2u56bnCqTaARUzkJRDXZlR9k4d3vyOAYaOC0eKvYSGF1yPrwh7VUVGXAIlzZ8ekLXytuTIRYE0KY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué es el principio L?",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "8bkSeuZ2-ork1iwm1UHaEqbI8g2GdmDRnv8F9EmW9wtq8d6cIO1gb3SLki0QIFOs1SoSTv6BKgNbQS0VW-r3VOF3FNS8v3531tqcn908aEJffJrNJaUHkizRrbDx6AVDBUqxM2E",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Principio L en golang, con ejemplos",
+     "duracion": "0001-01-01T00:10:13Z",
+     "token": "AArP2-G_HtTK2VvvNzjJcrpS9VaVjEPL9NdrpnwC4cCtHdxWq2DFyNllU2d7CS9zljd6Wu6H-w-wPv3PUkYqtPf8KewYU1_ntB5u1q8GRvFqa0hMTBhWrbjiUpTeV7FS-9MMnyI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Principio L en Python, con ejemplos",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "Vdc-MGQtrwy8HkArgnI_J8W94qaUNKfC8H-iicvVkm5E4NOETx8_qy7pAquWWTCAP9b0JhC9-ZKSjNxGuQCN4bxGC4bjA3J5oB-4_minI30awetuCxb9tnzQMmfi53EdYegVDi4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Principio I (Interface segregation) y D (Dependency inversion)",
+   "descripcion": "En este módulo se explican los principios 4 y 5 de SOLID (Interface segregation y Dependency inversion), con ejemplos en Golang y Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es el principio I?",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "S04fvFkxGc9oOLPLDYOnZiwar3JvI9bc4mMjXplOTlTsIfDV-WZf5_iqOncrMsImFmZMHjd9gVV3LQ0sP6mqNxmqxU34epUhWit99n3Aq1E0vJAK8YeZtMjzsqePDKcjzGXgXD8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Principio I en golang, con ejemplos",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "6s_Mn5ZXvzo-1h61-ia0a3hp4HbK7jt1KXT-v1dBxjn6Ms3mYsIbdgCUp2hXwk2zG6GQ2YFy9H6WmGM_I3SrENU0g8r-r-yl9LrB3_1bGUqp4IVbSth_pGgV7GNkkTLfRraZlwc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Principio I en Python, con ejemplos",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "7k6ls3GcOFNy7jZ1avGfS5s31QTLECY-fZGc5H74nO-LnX6yxVLE3oaRs1wwTnDtEKCTOe4aDVRMV5xsNoqcHI2Ll6FQjRHeuxPtvJ9n8fkfkxhbyyLmxZTWxKxbXviD5SuKGzU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ¿Qué es el principio D?",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "358aKO2neJNJ_cB-QIepInFwBzNTAnxhTxeilSzbVXNsH9y7KWp4iCaAK6bTbP4gqxqnv0AdYo7SsHY4-8bx77w2DexLBGkKbSCAJVU0dDjNjVyX_PilTe7cZCjYmn5C33Wxai0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Principio D en golang, con ejemplos",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "OznxuCu2V1Go3AuXWHUYj63_-VBEsiT_GGhQlUd74eSLEpFkwx4ToJyQ0TT1GJ7vchxty77LTCVEEEKPCPlhJKRuBLc0my_laNCS80lBahJAHZHmlxcXNpAopzJyhNbM3yNB9Ew",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Principio D en Python, con ejemplos",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "OVNzdZq1IRpf-02uKEg_hwoi1VtMYcTB532EZqkOI5KgEcnjl5o4gKa7-969iSSuFv_5dzACeDugihUSUT12L5tgDh1K8RZk8wS1QkF90X0Bo18U6L3oHWn_YENaQl-SP2sKMoI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Arquitectura Hexagonal - Creación de una API en Golang (Parte 1)",
+   "descripcion": "En este módulo, introducimos la arquitectura hexagonal y sus principios SOLID a través de un proyecto en Golang. Demostraremos la importancia de estos principios al crear un adaptador que conecte capas de la arquitectura hexagonal, respetando SOLID y resaltando sus ventajas en testing y modularidad..",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es la arquitectura hexagonal (De puertos y adaptadores)?",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "K6TzkT-KIFMOr59DwsNWTOp2IDukb5hgDaaHyYy6PipYvd-sNeDRaTapjr_SgAKec7dJORPDsHNZ30T-5POiwDbjOKPvXl9Cy_o8jPrgvOLHXIdd_UFz9ZNM16ofO8hL3YRKFlo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Vertical slicing para organizar las carpetas",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "EW0SjBhUPc-05vqlxxXnYwfu8LYD6J8G74SswWCP-RsQ1ucPWRgc6QOwivqMzo43DrhNSzNT30obYwZqe10seTeqZemQ-EpmTHqlJ95J4oH1pT5ktGkzCtIrX9b0QaDoeZSDmcw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Presentación del proyecto (Parte 1)",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "dU1caAMLxHN_IYLY07td1ccjOuslJxL8P1lfFKdmEs-Js__YkeO6tGaBYNNwURJowkPikh5PUdyYOa7XqOLy5Y_eYGLMTgxTHHpROX5kslqSwaiCCabTlQU5XlSUI7uS5t5ANg8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Presentación de proyecto (Parte 2)",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "Ww772kShMYB8WwWUdRkQcyGxxlnxvlLPQ19nv51MFhRytUVB1zMM5-R0_Qiq-ngaqpHQkkZ6IZ-_-Md3xf0TEnC3ZT92ZE5t5HvmmTSvpWoN4fGBfAyuAQ3AjMEE0dJpC6BxlYY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Handlers (Parte 1)",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "S0sBzLEUVuc0UKx0OUDNR5sTYqVRxea6JU7cTSU-uWRt6QHU-Egy0b2DZtjQnbMwJ5Nh-OQVZ0O9ahsOgCDa7s0SdvgiutsJZi74L3_7hShh1xMWjanvd-ULlQWZuSPlzkd1TqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Handlers (Parte 2)",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "E-1ry55WFWYQZLQGvzN2IKnbvWl99JTSYdfpen5CnE-dLm0iKX7bo-72bwqtAmeXSTVN0o2BGKICMpkfN0tjndiK05AzcZTJJP13Vjx04IEAGrrSU10ododkDJW03KJZ4mNvAY0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Arquitectura Hexagonal - Creación de una API en Golang (Parte 2)",
+   "descripcion": " Arquitectura hexagonal y Creación una API de Estudiantes y clases en Golang",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "\t5.1 - Capas del proyecto (Parte 1)",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "4OewGy6g9hcLXITWZFSLOJqqk2KNCa8PW1XR2eSm9e-SlHQAFSf3iuMwlIpUhmeQVYefWONaZ2Lw8j2UfIvXOA4GB4cfnhUaR-XXsz2r8VvKoEIvYaEDcdf0VsnD_jfwixBqNlE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 Capas del proyecto (Parte 2)",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "yVYxUUjYwtkvNjBDQ0itmi6Nt-zYfidYn1268HmB3Gs4h9B4FHhRowPlS_4S4ptBbvusRMkM32krHkOOXUuQHSWxWxdKIwBysyWi0QguUhH_lugR8Wh_bIcoOMxwKGShpUoVEk8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Inyección de dependencias",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "lBNydKqqKODZkMmtpRRgbAwUS_yzGSqxoiGiKqc3cSOC7Yd_fUE_S9d_a4TS5zBYCFRNOjMEghyeX520E5ky5evFwsESJMU18cQkUn979tSIp1-IW9UBUqetvmb4gJr_ig4n7kE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Testing (Parte 1)",
+     "duracion": "0001-01-01T00:12:43Z",
+     "token": "a0oXgV8gFMAU60MkvghDMu7kLaojf7yKJ943CLRIjUbGg74OG_BmuinmovOWDJGC7CFTS5vEitnuWHCDV0dOm4TL4afjZvEO_2Io59M_js73wgbte7Oaklrr52s4Q88UH2OJJtg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Testing (Parte 2)",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "rQ1X_qpFN_1MO18KLAe9aMuSVW13Mo7LlYhtoDw6bkta73gW4QRgQXDhBOolXsdbPYX8kgUQ928A8D0hOxbpawdaBQNytTtBZmBGr4Uny2JiD6w94ZEpWATwbLlCJI4HfVSeR4U",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Testing (Parte 3)",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "CwzdTWaVCdoIIoN8NoYrZY_MQFtgsRNjLcrG3FbQIlmQXaHfMfGAAOnKdCGwDy0rdpBnaH5D97PxCSFqY0nIikuqFGxVJAftDixZJIBhYW6ioV_4hNhsK08p8FOEgSz_pHsJb-I",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Creación una API de Estudiantes y clases en Python e introducción a DDD (Domain Driven Design)",
+   "descripcion": "En este módulo, exploramos SOLID, arquitectura hexagonal y Domain Driven Design en Python, a través de un proyecto de adaptador que enfatiza la modularidad y el testing.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Presentación del proyecto",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "hZ4Qxh2jO9z4yVLERt51QFh9gMAk6eO7dOLDcXix88XnqQl73FWQatzpVlXmS7AZbs6SxHwQEoNxMt_eM_oggNhnJ40yehXZzTqZvKo5AZxlgHA9821B-JqPpwP8lPRGfLFRhgc",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Handlers (Parte 1)",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "8Hk7bGsULDMLqIshaMxbJz1v_p7zCQXXExpZQB5qlDnCYUtk-b0w-uV1NL4OnWb9iqN4r-OyURT0FEpooSdSbu2xBW31dyeSxx7piTwCD9v6K8hFskYBJLQ5xc9_HD5bKJir0Ok",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Handlers (Parte 2)",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "TpRXa6fBwQ01gKIaXNyD2nT-yyva6KK2KKai9ILg5wWT3pXWry2eJFHmjptmVxmMCgVdeTQSNdHyYfMdI1DchVfauLnzUbXl_mfVBq422yhD4X5UQQRMtg7atBdBl0Inm14ItQc",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Introducción a Domain Driven Design (DDD) (Parte 1)",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "tVzBvVoRKGjwlsi0ibtH5mX9UatIXiChpIYk2OZVn6kZRrcZnxRhtGwhJE0xcA7j2KJicguscy_DMtXfC6tBHv0NXlK2bqBDb-9XJU9eMJTLzETINUbpYkhEhPBJF0GEJYBhuKk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Introducción a Domain Driven Design (DDD) (Parte 2)",
+     "duracion": "0001-01-01T00:06:36Z",
+     "token": "VKwBw_ShDdzC3eBpvzW_a3SiaB7cctF24c7HoZoS6itkGiEYzVoEIrymfe5jNqAAy9vUl5op8tiFVCcnpzCfd5Z6Mlai5Ne6WKrXG95HKGrC6ZY1GjmVEK_m6Kl1kECI5CFPkjA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-09-07T09:11:59.268692Z"
+}

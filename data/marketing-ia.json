@@ -1,0 +1,223 @@
+{
+ "slug": "marketing-ia",
+ "nombre": "Marketing con IA para emprendedores",
+ "id": 10437,
+ "imagen": "6860f272-b8fd-4ab1-859f-9f7ffd593e9a.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Qué es el marketing y cómo construir tu embudo",
+   "descripcion": "Aprenderás qué es el marketing, cómo se conecta con el propósito del negocio y cómo representar una estrategia completa mediante un embudo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Qué es y qué no es el marketing",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.2 - El paso a paso del marketing",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.3 - ¿Qué problema resuelves y para quién?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.4 - ¿Cómo posicionarte en el mercado?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.5 - ¿Qué es un embudo de marketing?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.6 - Taller: crea tu propio embudo con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Construye una oferta que conecte con tus clientes",
+   "descripcion": "Aprenderás a identificar a tus clientes, comprender qué necesitan y construir una oferta clara que conecte sus problemas con tu propuesta de valor.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Quién es tu cliente ideal?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.2 - ¿Dónde están tus clientes?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.3 - ¿Cómo ayudas a la vida de tus clientes?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.4 - Los elementos de una oferta irresistible",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.5 - Taller: construye y valida tu oferta irresistible con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Atrae clientes con contenido en redes sociales",
+   "descripcion": "Aprenderás a crear un sistema de contenidos que atraiga al público correcto, genere confianza y lo conduzca hacia el siguiente paso del embudo.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - El papel de las redes sociales en tu estrategia de marketing.",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.2 - La estrategia de contenido para definir qué hablar en redes sociales",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.3 - El paso a paso para crear videos cortos en redes",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.4 - ¿Cómo diversificar tu contenido para llegar a más personas?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.5 - Cómo ampliar el alcance con distribución pagada",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.6 - Taller: crea tu estrategia y tu primer contenido con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Crea un sistema para convertir desconocidos en clientes",
+   "descripcion": "Aprenderás a captar el contacto de las personas atraídas y mantener la relación hasta que estén preparadas para conversar sobre la compra.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Cómo convertir a tu audiencia de redes en posibles clientes?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.2 - El onboarding para dar una excelente primera impresión",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.3 - Email marketing para mantener el contacto",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.4 - Mantener el contacto por otros canales",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.5 - Estrategias de venta automáticas",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.6 - Taller: crea tu sistema de seguimiento con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Cómo vender y mejorar tu embudo",
+   "descripcion": "Aprenderás a conectar marketing con ventas, reconocer dónde pierde clientes tu embudo y probar mejoras cuando los resultados comiencen a disminuir.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - Diferencia entre marketing y ventas",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.2 - Cuándo usar personas para vender y cuando usar sistemas automáticos",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.3 - El secreto de las ventas: vencer objeciones",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.4 - El terror de las ventas: el seguimiento",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.5 - ¿Cómo optimizar tu embudo?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.6 - Taller: mejora tu seguimiento y tus cierres con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  }
+ ],
+ "creado": "2026-08-26T14:42:48.984981Z"
+}

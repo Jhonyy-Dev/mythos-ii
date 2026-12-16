@@ -1,0 +1,105 @@
+{
+ "slug": "hacking-etico",
+ "nombre": "Hacking ético",
+ "id": 3241,
+ "imagen": "4fd4f7cb-51bb-4997-a9e9-fbf1fefe9b52.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Reconocimiento ",
+   "descripcion": "Identifica y analiza resultados de diferentes herramientas para encontrar vulnerabilidades. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Creación del laboratorio ",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "tAbtmwTS5bjKXIYRwtA4jiUUA76b4z0ggmMWfKYe6oX_N22He9mcRJnT54g025CM5hD02GldjPyYfQquTXrSIPN5JJb_cG29AzuxdqCj8ac0C9Vav8lsodkABOQ1OqQsKJPCOzVaxFfYt6nKvA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Identificación de servicios - nmap",
+     "duracion": "0001-01-01T00:19:27Z",
+     "token": "KfAkP24kyMz5hWIOd76NkXq6W0V4G6EqZD_evRLQ8rFz7zhuJbUcQlfn_1BHBMcmi2tpjRCUdUJ7aXb2mq85IHD3LYdDQMwTOw3P7kUFj0dyUe67Yg8vlRWxBPAo3ToMrzEHo0XB3ONhvbnPVw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Reconocimiento HTTP- Dirsearch/Wfuzz",
+     "duracion": "0001-01-01T00:16:31Z",
+     "token": "rKOa4O0PAQ_TRAqQ1XFerR2jIJSPs0MoMGfhoIIT2R-yPq8mhrU-02Okbpf93Ajx14sf2BAR0V9f2-s4P2jZeDa5CL788wlV0CFarXpUJSlE3tsqxiM18K3SfJRWlVnN6ZwLNq-K9KkmsTEdLg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Análisis de resultados ",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "EmKZaGlqbNwYd3tNWV_vrk2g0Zj02tJKFfn2_iT46KriAaW1gCS-nYiagAWuUmFcim2SduwdXnR9J1SNTrsfcZX07MyU7kajO2WP67NvDE6SfK7GFMIjYhZymzpzFVSgG2OSq-Et6ZB39NBK5Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Explotación y Post Explotación",
+   "descripcion": "Explota diferentes vulnerabilidades para obtener acceso el equipo remoto y eleva privilegios en sistemas linux, para tener un usuario con los mayores privilegios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Análisis  de explotación ",
+     "duracion": "0001-01-01T00:18:39Z",
+     "token": "4-XZqAgMDsJs_Yvn20YbcGilIH-Tsi2dyu_73ShTqEGggOxK-De8suxtJgjsS9W_M4qd4xzB5lln6s8PY-xUPRBsznSMMScoVn0ccPGmKC-hcEIZmm984ukmbJ_Jc_OJB15fWtW3jQMLPjVStQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 -  Explotación de servicios, ataques de fuerza bruta",
+     "duracion": "0001-01-01T00:14:15Z",
+     "token": "DA3sKgciUnI88DXA54wRy0bBsRkbpkUICDQ8aWgW1DCVIrBTB_3uDqu3LLwTi4FMSV6n2ju2U-XtXuYQvnl34wZVu1z1VSjBU2AdgZeH1akn502KtPvet7lJ8UANNZ3rOoN0V4ITN8ViwxLjgw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Escalar privilegios - Linpeas",
+     "duracion": "0001-01-01T00:14:42Z",
+     "token": "vb_Dp7j0PKLuSp_VIEnJ70WKwoO1HmYzEvvfEs-O0pztrPkniRVplftq_MXvYFHBsOr-Sf3RuZ7l3K8cC8UlJVT8_Tio19jVCd85p_XC3MpzyHow15XdzmqC109qNw7twlOqMiBmvc8MZEuoIg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Post Explotacion con LXD",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "pt9tq7m01vWkKKnjYrO_eCjlOFugrin0f3foSdgDljpTsxlrz3Vx6S9MyQhClJsyJkHyQYgmpeSg_b22u8fVquiphvpYNaOj3pKR5L1X8Uc1z_98AZdE4MRmZiaQXdL_3bJByHzQtnw7DTNOfw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Identifica y explota diferentes vulnerabilidades",
+   "descripcion": "Pon a prueba todas tus habilidades como pentester e identifica vulnerabilidades, explotalas y eleva los privilegios para obtener usuario administrador. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Reconocimiento de servicios ",
+     "duracion": "0001-01-01T00:14:10Z",
+     "token": "8iyLsMVLTvV0y5FBCSPK6UGoAXHkWue5vonhLvbweS0bmw9SgLiua6RakMmBvVK21LLEItEBdTuvnrxUQiPivkIkpeFdyIDUMqKFTsP1_Ksoj4Der4ovu4OkBvYoApuM7nTnsa-ds6ndJYYKBw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Explotación de servicios web (Parte 1)",
+     "duracion": "0001-01-01T00:25:08Z",
+     "token": "95dQyJJd1x2oDMtzdXuaol_2nZM52T5GDerybywF0y5PJa8q1t3IG7L_W87R_uzzy0ghj3bLSI_e2x6w-cP-OS5Yxj7GYnym3dAn_ZkrYQjEAgjcw3nTeJtmBaRwYNe7dm4NxWDzpYV6cnSJ8w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Explotación de servicios web (Parte 2)",
+     "duracion": "0001-01-01T00:14:32Z",
+     "token": "VrD3HSSDJPJ_-qe701X34wj3uTkAyONpWlDPhnnoU6yUCOnwP7F41RHvejYHHbKKT0pOsiGRiPqTdwZIUzxMY7FCaIok44zVN1ml6bCB5HE2pfgJkrAO1KIg6Wwj2WXTwPgWTQ_ojHEOaMMbtA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Post-Explotación de contenedores",
+     "duracion": "0001-01-01T00:13:26Z",
+     "token": "3qZ_JLk44wHlmRDKFEfavICdW0WYKLdbhNa4a7KopNJgTvnEWBR7QXhscRI1LJy3X35sYxMYFugN5KPhONzcbhqgNujg-el7HmZmN99VVycupdLu5w_wr_YL38aKWy2Q0H4cXrKZOC_VKWC9_Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-07-26T21:24:41.528763Z"
+}

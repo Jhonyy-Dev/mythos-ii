@@ -1,0 +1,191 @@
+{
+ "slug": "ai-imagenes",
+ "nombre": "Creación de imágenes con IA",
+ "id": 4726,
+ "imagen": "c817b88f-435c-4251-812a-99e55de842d3.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de visión por Computadora",
+   "descripcion": "Introducción a los temas necesarios para entender los parámetros y funcionamiento a nivel general de los diferentes modelos generadores de imágenes que se tienen hoy en día.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "6GECZ5bgEHX9ESG5jSha2qUvryYvcOngULGzzpul9O9KDPgX_Hs2MV3jykZn1JzIBPy0njgccmZ5Fnz3H4MT8agrsi-yEPrejkJqxkzAmEuRIm_hHEqI4UGVR6wK1IC5AanhswDkBxb654Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Prerrequisitos del curso",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "Np5l_KJaehxozTz0ydNkORauJOQG3t8Rkv8mKFy--1Zmg4KOd7TwGckU_oSHwuOCngsx47Vhxzz7L7c8aq4CP6CxgebySgWwqGrpCZf1QzpP2RkCcMzPM5XTbFFjQhvmRLPbMpgo-2sl_R0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es una imagen y cómo procesarla?",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "Kza3ow2nIo9phZDrKncCU4x_GPy50CUbXgKMJcoRNedToQyHEwE_dluv72oDMWaLkhjMl2sMOgXYtNm3u-m6Kr-Xiw000IfrSLpZ75xuQedEkV_zbIFl1DC37xjEJ4zqqY7VjeBDxX98PnI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ML, DL y redes convolucionales. Parte 1",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "1boIujq0f3jnDuhhn4RlmlXAMq0dnLLVW_8cKpyvNl5-D3-G__maZ-yMv_N2iMXwTYgoT6Qw6bGsaKD3SlzlCGaJwHvYPWCod-Qs9IUblMaCM1zzzNJftRjslaDkbLooq1pBPKJI1YuSiYM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ML, DL y redes convolucionales. Parte 2",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "hBrnQD_H9-OU04AkkpWY2uxC7WRwTbRCm2Nu4QU4Rlaa6hcd7shsb0w-26mu45DoUy3qMM7YkpSM7ztcOKjnW7fqOWCI7wlej8PXvwffxZyVJ9lm1ufoIQAhs-I5S8tSDdcDSazDFTyzEGo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - ML, DL y redes convolucionales. Parte 3",
+     "duracion": "0001-01-01T00:06:19Z",
+     "token": "gB38k2emuceWLKGSfItx5xZIzDAu6kweDvode4O8hjywIwtKySK_I_RPpgEDbeyB4inhlpLxJJi8kJjcsF_jCubqbAJzXsHS-CtuSKSFIR_o43bnB7lXaokLW5Z0V7Jq1954A8D61XJAKwU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Modelos Exponentes (DALLE2, Midjourney, Stable Difussion)",
+     "duracion": "0001-01-01T00:02:17Z",
+     "token": "96OFTZFkperpdmK2_hsJgZbxFgQfA9GNuFkED1g7Tiu0NzgbDFK4z7KIEIdcPCNpkl0J0jSVqFJzLaGHtt-uaVgEP8Vrv5Ux3AYpCpOv-iA-1sZz_JiBUVV5dx-bkOLs3QXnUNfiXWxxQ9U",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "DALLE 2",
+   "descripcion": "Descripción del funcionamiento general del modelo DALLE-2 junto con un taller de generación de imágenes con este modelo, preparando el entorno, desarrollando el entrenamiento y generando predicciones (imágenes).",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es DALLE-2?",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "aEuzCw2Pin75iCKuwnefGK3mkQVOm2yNmOfx3A3NCN3R9o-rmdQdERg-yZ7R5_imO_InOC_oy730z_TeI9K2w7SiByzpZLQw0XMDNpZ29Vb1DJzjHKCXRObIwGuEwExnjd1LvQMP0TErpR4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Leer imágenes en Python (Notebook bonus)",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "VbfeynWPX966psw_AXfWAHClKy6WZhhhQtsUWnhlFgimxXtzDqS5WRwwbbV61Vt03S-0afu_6RpR9umVjjOS68AvpdNcuWbNoZGljCOvsPKojZPJc1FxTrt3tHwJUCDlUCKmSf7pIEDXGw0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Preparando el entorno",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "VfhiZpZxoranIYnKjPq9WTtpkPoPBz9x8rryqoonu_K3iAbdcwcqJ7Abe8BST6XViwEB9njDOiqnoCX-Zkl-UZbQFfX3SaSYdWv3wqFtK8SnQJTLybOOXQThe1iuYDDleh_XZMzV0Key7Dc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Usando la API de DALLE 2 P1",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "c2iUVjRXUs-pyC0CGQ19H3je3CKIuPN8lPSXdJ4NdqhAL_OfSuhX4mH6OQgZ4A0cxnUusHLAy6_xPYXE2jxmWCfLTZiuq9QrxL4jjLIItP8eEI2IL4cDgrm3PNksFvXchvruOKkA5LksmrY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Usando la API de DALLE 2 P2",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "LEYh_sNJF4egHfjihJH08sD13ALJTPmPALqbLQUKHncvmEbOtaCgUd8Li5kOL4sdVLuDGuwoFVGzVjJW5vz0IpYNVUweTtyAnQduEH65y-tQUKOosXDVCIT5VMtEBqxK3QA8QU-Vppzr-p0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Usando la API de DALLE 2 P3",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "srkgAVyLkppZsFz5PI5-C3qW_aE6x8vMcrJMOZdr-GFM4KbBIkbuwZJDpI4b3VwAE6eUHerGfWeeLy2blJid_xHI8Ks2lplrprvylCg1osK9hxpVsNEZg85yqthdUgkB262wNY5lNekhLXI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Midjourney",
+   "descripcion": "Descripción del funcionamiento general del modelo Midjourney junto con un taller de generación de imágenes con este modelo, desarrollando un bot que se conecta a la aplicación discord y genera imágenes.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es Midjourney?",
+     "duracion": "0001-01-01T00:02:51Z",
+     "token": "V_6cfZQA-7OP2WKe9aM5qvsvYRI2q3W6S7CelMYHag_Q1tdUsL0XyIJRLhnu-repHz5vHOZ1q2IaaNMk2MmCSh_ukGzlRBFMvMRIfQ7kpS94VvycNyb4k6cSvP_WAvH9INFV5375kVy8kzU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Cómo instalar discord para usar Midjourney?",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "pVeMlYIfoNv52LRHJxjr_7mf_FPlC-nhhVURf_jjJhvFmEqYBLtgAkFxUHvns4nnVSmzbgqgipJ94tY_ip4RLm9gNz4YCCp3ySTVPXRGu4wkwEnDUvtXbJfhPO-D7NEtEWvWSenu_o0834s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Cómo enlazar tu discord con el servidor de Midjourney?",
+     "duracion": "0001-01-01T00:02:04Z",
+     "token": "GDcEDRcNYLF9I8BfWSJIjOTX9KgeGr_dxkFi8TBnoYh3E5zDVUbIdh1CLOKt0IbmeeMx1kifhm6hf7i7B98AugpuOUr8UW3lIBBdn6jRMJHBZqAPxwcr88ZpNVEG09sOHnfXB6eS60-rba0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ¿Cómo funciona el  servidor de Midjourney?",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "sR-0wkhmtDHD5unySETC5-2qncKU-4bRrCX92c8JV6Y0izgsNaIlQkJ1N8PmUaN5-AVFRTsQLc06GbqOdGGv8mtXc48mxOQSRUWYWmRoILXfA7EZIu0n_qurTVAJzih_r_PYit7dtC6d1VI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - ¿Cómo crear buenos prompts? Parte 1",
+     "duracion": "0001-01-01T00:06:55Z",
+     "token": "7iTui3c_EaUfw5s3R9hgeo1y1Ec6i4Dir_mSaz_lT8aJEyJ-LdjW71GNIDPKtjOqrCcKLx2Z2EqJWjof-KQ8vPGZHtmfL35iKcO0nn9QIMdYAeBlKWY8BQ0otBSDe9vlcGXmhuVUOL1RmvM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - ¿Cómo crear buenos prompts? Parte 2",
+     "duracion": "0001-01-01T00:05:02Z",
+     "token": "n0_9m3xFYU6ZcEn9v44kD2uwWTK7xMGHb-OwKjawsiU6tt2u1YlivLcdXFh7vOZUALll-M1q5Lfi0lf3v3XHffUY6ORcah7bwuipih8jarpmJ4GkxZPli8W6wCwVBIe6bPiiVD-0aHgA6ZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Aplicación práctica con el bot de Midjourney",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "LeCezdqvIjr_YE-2jRgeCNPJnqMiX7ZEqxRk3QR9_q6WtwliNAB3V9DPZ1z9Vu_Q9zQD8gvVRnYIG4Ug73hynkYpAPdit9lSC-TcV4um8o3gId3QB4mdYmUDgAfs6rPPbyi2AZlfUwUAoF4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Stable Difussion",
+   "descripcion": "Descripción del funcionamiento general del modelo Stable Difussion junto con un taller de generación de imágenes con este modelo, desarrollando el entrenamiento y generando predicciones (imágenes).",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es Stable Difussion? Parte 1",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "vHZlXeyHYXSVaRl7hICb5upNzNSSS3bs0lgfA9ccAYm-r8e1Rlj4ctDu6jnaGiCPnP8-pX-UA62jzF5F1p6-g_o3KRk5WYUvSquKVWVpEsPSwH_ypCES2kGFsmyST4QJ_0NUeZmYn7-A7KM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué es Stable Difussion? Parte 2",
+     "duracion": "0001-01-01T00:08:00Z",
+     "token": "WbKvmmHVJeugLKGi_31AXLTM-uQoUbOGTFnA6Du0h__dc1zfwCELt73T92r4vqmzxdnETHniAgE6DGpjQHazlm7tiPzZq7hlP3gvCJiTpun5xm0kNIAKasR6hNbeyATSllgDuR_wDpHMqpI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Stable Difussion + Dreamstudio",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "PIbfJTG6TnBANl4mMk01pO206s0r_PyLFPW6yVH8d0NnR8vVVDJ-edwjdQ0nr7kT5B9jgJELmIwlOPuVGr1ow9LRO7d6I0ORcezrvS4NEg9Bkeyno3JEPPGam2dARJbkaqh_ocjPDj2FXVM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Generando imágenes personalizadas. Parte 1",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "eBLyPZJwXpArHy5zXwsY8kFvg9HrDPXVX6ktxTGyweGGl_PbcbG6y-6YAVe1o5-LRLUKohdFBLxQfopqaDdPqcwSWFKLN3ld00e9mljk19gEOYoPL-ViWWsEAFVbe5tjXulT7XMqtIlHvt4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Generando imágenes personalizadas. Parte 2",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "lWfP0qWgcf6FxMStsbjN4DccLLg_1v5aRa7HMuKSe0yyf3U1qKGcJNRBf6JxMTMHxjXCWicTSlbxv4nNCaME0WGMandcYB-29MhQR_mjXghxVMrPE5N7eUSFFDwAcgtluKiZlxdgVtGG0b0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-06-22T16:41:43.690648Z"
+}

@@ -1,0 +1,179 @@
+{
+ "slug": "flask",
+ "nombre": "Desarrollo web con Flask",
+ "id": 2614,
+ "imagen": "69b5402f-9991-4af3-814f-0c23f124c1c5.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Flask",
+   "descripcion": " Configurando, preparando e instalando Flask en los distintos entornos de trabajo (Windows, Linux, MacOS)",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Qué es Flask",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "hQ_N7-DnXKd0BZtYyFP1xuPvyYPncaNJhX0iXYMI2ISW1ijH6aaVaPbrWUd76O5gm62N1ZY_b7rRsMTKNyeLC18ZH98BF-dF96UySkfF5tCH98jpwTf70XslriJuXWh2DGcJ2Po",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Configurando nuestro entorno (Windows 10)",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "iqRxqEfISSskOq3Ac1HIpwToniRusvIEoC-j2kHJcTnURrBZvm_9EM1lLuCq9K5xNh_o9Tbco6Mqx7lb5N8wXDu90pplMb7APKC91wqGJzVnUqZ7hpLM3knFWZaoQEtjMYDsKR0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Configurando nuestro entorno Linux (Ubuntu, MacOS)",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "UATEHWvEd69Eg9fy6rPOWiHvZrrezAifU4PMAxT-dEpVotzbooDP9vZTeljc_XURx3C30nQbLBat_oBZG9Nzfd1vXRl0RlSKxks_4kbHbjbICl8zWFx_X79Pud93qIK0n3JxVbo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creando un entorno virtual ",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "5SjtRtmRKyHpNuxZnQ1udjwWU1IO9gBA4JKqQzJ7tSv-sWG8Bjo3UBNqaiRk2tAnCk-Ucsqqjwdf1SDXg3iOrQtPUYwaNxIZyYSdVXe_lck3-96cB_GDN7tNXnhgiBYsHGhPGRk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Instalación de Flask",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "wwU4My_8yk6Ea3DW6OuOkqotmasbR56Hf-9LQ1ycRPAJ8jJOngMrtkv01TgsFUaqZMUL8SHi5niiECXzVaN1eiWTnFunuHnxN76qxI-JN12iqo_esMNJk431i7L8fcGMzkpFsn4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Mi primera aplicación con Flask (Hola EDteam) ",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "pqobf0qZgciqYoIE7Vrc9thqh2BsyODTlpf9v6qVuKbYlDnCIBXOfzCP7JHOiVXRADO_GsFyA_R3B9ql-_VNqkTHUHRgqKXotnxpDjwy90_fWvCLuzdUmVYkrTJQIr8MLva8YVs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Manejando Rutas: Flask Routes",
+   "descripcion": "Creando distintas URLs dentro de nuestra aplicación web con Flask.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Generando nuestras URLs ",
+     "duracion": "0001-01-01T00:16:02Z",
+     "token": "sBGOT0TXw10O07cTq_w31kVAhbRXCnICFGx4DNtxLNWFeJl4tgtEH8lE_nE3geEOA_Rh5er2bHA3Ck-gL1Jrw32zDQv9o3-3mGVP71JA7KJ_p-cGhG5qsnfG4t5XxWL3MrRrWWg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - URLs dinámicas con Flask ",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "S3ew6y5rXwjWJRoW8d-n4_ktVGw2DwTCRsIRz_aZIGu4X2r5PPHEKhLTIkf9SlEhjyv9ni7tqsY7uzfqT3_QGWx327iPLXsLXhCYpA-asyBkR4FBvdTKy0kY73UEl30lkNQu7SM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Redireccionando rutas (Redirect) ",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "UEHQuSE3Mh73AOXbjB5_owoLwAku854b7-K2TYXqx6eI9Sl5H6VQQXwl1-uqyXES10xEpyquM656d27st8vaip4UkZ_HjYyDLKwr2XSKx-opwMMqujpeO6k8od1YLusDs5Gb3D8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de URLs (url_for) ",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "KNGTLfBx-IRCIBlHbRpXMXzIjc8P33pyxwkrD6spLDwDTzmpfWPgHWf_eygOpxgceMFPvyG8709VgCzH4QdI9ycT7Lf4QanpGxMKiZ8EFBB31agouhctJKzDIrwxbyk-RwQqw9o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Métodos HTTP en nuestras rutas",
+     "duracion": "0001-01-01T00:18:21Z",
+     "token": "CZblEXcfidjsnnsu0OKF8Pe8zxv661Vsz8uA8QhP1vg9YzAQszWYDOglZkkdXjRtWIY7RwyV9nd1AmEN-J2_EKOjsEWQ5_XtGtX9C7yjwXiWbLxWaxtmBJr5Q0ZxSOQE7qfpjeo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Renderizando HTML en nuestra aplicación web: Jinja2",
+   "descripcion": "Renderizando nuestras páginas HTML y sus respectivos estilos con el servidor integrado de Flask.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a Jinja2",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "ghpwtK-AN5lN4GNhvvtBDP7aFKVQtwb7iLi17UpzP-_M7rcGqp04bkIyW5Ms-SoRbQPKRydxjeIeZQ0jHaXtgRfLjA630G7xGo-AqIE5gbTR_tCT32tc5X8o-txwt05Ql6oG10s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Renderizando nuestra primera página HTML",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "wTi7RhOOcDKyjyqfFE8Fdup20XuzlwKVI4e7-dxAkS99d5ao9CIQDitMF5DsFouEGkLBFEB68sqYk6Dmw81PWVFsRtWG6Kk1RFXPmjwVZgewTZ7fr_-A17Qg9aAl6XpB7sj8BXI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Manejando archivos estáticos (JS, CSS, IMG)",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "d1e2AvjtWyYBwNd3wsfc0I_knYzdk_bMxHN7TJRbOhVTZAVpANftpwxFCcYJJZ3IUgVb8boYpcx9xP_4Jm8A4Uf92eCH_KwUkOIQnft5clBeH9pwLTqe-Fr-HKCxVfIw6pycfsU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Generando HTML dinámico (Jinja2)",
+     "duracion": "0001-01-01T00:16:42Z",
+     "token": "CMwNjM3bvK1k5na9BVnQSUYKg5lDxybWiFoUO8mhtWtzRnUm97Zf9QqKXifZEwXZ_Jze-SN0M33OA-lc1rdbvBPOZ3BOGCCDIUIeNMlox2mujlo2ATfu1DbGf2PWht8nhGaKa_c",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Mensajes Flashing (Exito, Error, Info) ",
+     "duracion": "0001-01-01T00:14:37Z",
+     "token": "JLok5SRji2ChaAlUYVUXw8ID_kVPJuXCOCV1HkZ9S5yLSQZ63defX5oafUFC5-PxSLENK3u5Rwa-m3r6ej6KKJ4B2pjaxq-I2IZnAwN58MEKSPB7E0obL4AubK3GhQohNUmmJP0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Heredando plantillas HTML (DRY)",
+     "duracion": "0001-01-01T00:16:34Z",
+     "token": "F9aIPiCa1d26E6JqlG-z3k-cg3bpIr6zmZ416FOntAvRQBTMQkQgYGiUgm9be9qYOeDCS7im-Ue4nHZvUhhg1nrbhSy2I_Mk4JV0oYtp_AuWyprklPqFWsKRy-ZWMte0P_Ubvrc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Manejando Formularios y Peticiones: Flask-WTF",
+   "descripcion": "Aprendiendo a generar, administrar y securizar los datos en nuestros formularios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a Flask-WTF",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "tZ5vaiIoOo8Iqk0BN03azSnbrBQAk7u3OhFJC1Lr-ybVlymlVpCOIp5GAN60f2DBvq8VIb7TblO5OmMlDeDCUBmkJHIa8ngCOkKUGIngeCy91hRswjxrBI1wVHw4TZ61UUqqVuQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creando nuestras clases de formularios",
+     "duracion": "0001-01-01T00:12:23Z",
+     "token": "DOBgck5eJ57sZdAlPlfDJhUCJKWPrd_PsH3v23VC6aLLwnZRPXi4BkNhIGvju2CtYKu7HgR90Grx086jctF8KDdOoz3GWkcmj_R2T6grLB1AnqqgB9niADN1FVVliNh0O2p-Tfc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Renderizando nuestros formularios",
+     "duracion": "0001-01-01T00:16:25Z",
+     "token": "8ZPWxqvDShYenGqXEkUYq3SmZRrILqUHConjASCwN7Q_JsimuWTcucC56CYXslsSbVeWQ3suYYV0h14vpOeiR8lF02rq3KihWxp1BGd5mMsVq8CSKRGMmKtoSLS40nPailX3QHw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Conociendo el objeto Request de Flask",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "DVvmQhJh70DNN-Fe5_kLQdMmbRwUnZqAVhO6D_bF2Z5k6Id1ntXARypMaz_vkeCZbbmfvaZgDPJTe6MuW27OaHlGaAQOtVHPRglgeiVWlRkNTz159UbOezvqCtiPIopyN2yYOog",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Procesando formularios Flask-WTF",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "3Ld_4fVbO5qhu_suHGp6rgVtM3sQaufVc05of2gHfOdpn-iKBLp97qYLOd5SqtlLhrz9xM4z7ZBnQJnUwXgs1dpie5ba68c-swrV8NX3gmKxRMlf_whvt2Ljv88aPO0NpIEqIiM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Agregando estilos a nuestros formularios Flask-WTF",
+     "duracion": "0001-01-01T00:13:38Z",
+     "token": "Q9Ff0uJJMZ3c_bc_KUKFESewoM7jzBLD0NUHMgUHd7-AitDi4Prw9I-cnAVjNsK0sEE7ThRfkWY3OPjX4jGK2MZEc1VUahQ6WFFSqGSScz_9Dv5qyreovDTYzq9wuKgbvLOXxzs",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-03-08T20:15:33.267493Z"
+}

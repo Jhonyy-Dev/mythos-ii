@@ -1,0 +1,279 @@
+{
+ "slug": "react",
+ "nombre": "React desde cero con IA (2026)",
+ "id": 9346,
+ "imagen": "ff432ae3-00a6-4102-b6a4-aa7194564967.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Las bases de React",
+   "descripcion": "En este módulo aprenderás qué es React, para qué se usa y cómo empezar un proyecto desde cero. Conocerás cómo se estructura una aplicación, cómo se muestran datos en pantalla y cómo reaccionar a acciones del usuario.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es React?",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "7-ney3nvqOpkIwVd1YxaHV2E1DCWtO3wcECkJsfV2YiBDKAtTxZ6IEz1BuR1BTSTy2o6KNaDnsY99DadlPkSgrm1nqDlZV3cxsTmY_sPH1dhkWZNwDNwg5C-mKzaIEL6Ia792fk4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Por qué escoger React?",
+     "duracion": "0001-01-01T00:04:31Z",
+     "token": "SaI31PGtgrjVrQCWvXa1J6i4d_W5JVZsoqk8U-Q_AqgEDHRyN7VApYvCTytkZIDIkXAgad1S9-g29n9eQIkxpE6EznTWQAP-L0dNsbM1oxd1oa3gAzt5oJYz2pdNDBnIBFWkVcfK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Iniciando tu primer proyecto con IA",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "MheVIwiRxL9d5gHOBDVqvOoqpf31pZFyYCTQUw4rAB8PzAUUSCkOl1berjHni7vqK1zqcS1_qDXFCJng1t1LaMFWwiyT3JcdbujDGSm3vBvYwaTlhnU0VlFOWEAsFErmEhc0gsj6",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Entendiendo el proyecto en React",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "k_IlHrkxSbAKDXeaf6Y0aYyit6s9QHBSqJBPscfgmVXQJ0IPMcInZTBvVzH9l53C4XCxd6rKqX1UZHdXCr7zY3Dj67JI74rFP8PwffDeTUmXxeOGYXQGJFmk-RD_WL6y3S6cZeha",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando UI usando componentes",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "tcbySXG6KUe_OgnFQpXY1qSCbt9jyvKY_bVIFHk8Hcl4Qh2qTl-BtTjtETgeUqU4KY9YROmmE8JFuJwo7hLg5AuyandxgVHl8lwM98hAArfZIbga-Ens4A31D4E0CBCn0orDDcrO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Armando un header con componentes estáticos",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "X3gbZTtvXKaIR5PYH-28wNnRt2x8XdOQ28LfcawJOkrhAHC3Ds1UlAhMFO-4oknSSf2B2HS5Lo_r5-x_yZHHlehRy58zp2t0b4Bc1le8Zd-9p1XtO1LDQEZwp7__cOknlTOj8ZGO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 -  Mostrar información dinámica en la interfaz",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "4Ytev8s68zk-lJ6nVPJ5UVk8vB5d-OcEs8mw5knJPiRugi41Ram3T0XyrrEcQ_5XD5H27iWOTQlBsOwtk8EHtiZB6uzpda8Xd1LkDWGluBfir3bPXNkl9UycLYTHI7kbkCHh4iNl",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Guardar y actualizar información en pantalla",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "wgdP0Au-19SkjSoT3XasFA7ChHoQoTGOpWuKXKZTHTkY7QTprcysHlXL3dEBn7LxAyicDtTmdvKpJQxbtgCUgG98wNEG_5cuZ1wTBCchCxpc78xqCSubJ5YCKbf-G6ZHuyApypSl",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Manejo de estado básico",
+   "descripcion": "Aquí aprenderás a manejar información que cambia con el uso de la aplicación. Verás cómo mostrar listas, reaccionar a cambios del usuario y compartir información entre distintas partes de la interfaz.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Manejo de información que cambia en interfaz: preparación de datos",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "-HhOQAHzWjGthHUBUYkF__azAAyiG1NobmD6Lw01VPD14XGyX6H6bVEkfnje5q5dfcCtHfbKOnvsbz1_Clt4Bx2ylKAIi4MzROjhm4XBWzvYsr4NUSr7Z28XkAtoBeehckVsyoli",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Manejo de información que cambia en interfaz: renderizado dinámico",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "ZsyrZrN4W8UEJ1RvxN8grRD9aLgrzIXwn_NBH-wTOhCsXz3IkyIlqHtpQ7qfAEQHMIa09tdkeVtHzJxD4iFCzm4SqlNoaOgBV4rmiB_folX8TyHhju6fveivvX193kIS6B6fffsy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Mostrar u ocultar contenido según la situación",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "GWp5gle3M2xKGsYcO4qXA3fqZD_Wtjq9NeeeOr7CqW3UPUVwsqn1gfAc7BRHw1xn_-wuq7A68zeQGC8mhjGVDp5tM1jUQf_ezI-ZJF8iaHgL_lYvNeFxkK9YnF1osDVQMf2qlC6y",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Listas de información",
+     "duracion": "0001-01-01T00:09:03Z",
+     "token": "ncggD1Md0uSmfIDmfdO5jeIa3U0UzqDN9cijA393BfFXL6MUnKsvdvEWy07O_5U7ezlcLGppGqz7UwwYli9YHhOJiAmI6J6wJ8R60sKi7jqR_7RHwurm2A0C7S6JKHuR5RJxShBY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Compartir información entre componentes",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "QOkpVuiDY3M5tIo3r-gaTHJcCU2g4giLzFiv1doHrdqah3mtuSnMMPN68lnK5exWhF_l0s4K_SNyei9C9ua5mqUpsmolnx67MdUD4cyHR3-WMc0V-9Xi_155miqRMV5vzmygqBJM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Organización clara del estado de la aplicación",
+     "duracion": "0001-01-01T00:04:14Z",
+     "token": "NykayCsRx9hPD1rCgKxP2EGyJ0hDsvNRm9Dti0FlsyABXCauDMhNGcPLUmDv4f7UOxkiXuwEhlFUrhsxGU264yeEcpIGwKwxWqRrHYz3Vo1Qa96_e4nV74mHePmJ8Sjw4mspnJvd",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Efectos y ciclo de vida de los componentes",
+   "descripcion": "En este módulo aprenderás cómo y cuándo ejecutar acciones automáticas en la aplicación, cómo cargar información o reaccionar a cambios. Entenderás el momento exacto en que React actualiza la pantalla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Cómo hacer estilos con CSS",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "yEl1mTOsOkViyUm2ol2W1JfLlbU0HB2yKA6VbicFSbCnJjiVKWTjLZ9CUIw4DzneOHu_5SEMxlGNyynXc1exWAMPrOgdVOotnZoY1TkZbWmauv7-JsPDOp3UffxYMCwjYYUVymJy",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo se instala tailwind en un proyecto",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "oD52enLX8D-IoyoqRDO8FB5-wmbdnf7q1BoIrzoXHvl4r8L3j7KzntDKckTo8tBKBFd7LrUcmhZmmcSrJ6S2HcXQosngwAUooE4pHWF3QMXkbV3WN2UkrUlXSF52QI50u5EvZi0R",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Acciones al cargar una vista",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "M3gJtNaAk70FYPZ2QNGddy1cavXs6KjULH4ED1WgsSpXDpGfRTaEgLYEHLPkf40AhjGvgs1lijVdZdlDcAWgVlRgLGxQWbGjTJAWq9OzSEL1Dr_dd82HJM5Ab5JyAPDtQ3Nt0pth",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Reacción a cambios específicos en la aplicación",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "mQ3jQeypCK0WEHifSnLinHeEUsoc_pMalWkYSL4Gdxv31tmzxnp6ogP9KrE5oK_8XRWQsE13g9w2llb36KmmTu7ukGyFDNdMxYj5V1x-nMAw1hSzn4HtRDyEnWA8XT6gTmOVSPBG",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Dando nombre en la tabla",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "G5jZp7_6FUCV8kIxlKLlF_GPgUY-mqUZzFB1u8bPxQIe3DgmI_nFBNO4oOMv9OQfQeLU6OAjy0X43MmWn8BQoem8C50zKbgH7cKtuUq5bzeKGZASxIXIR2PwytXpcosTcBM9wGDB",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Control de ejecuciones innecesarias",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "m5e5SgHPfeCx6D8wnySyWbB9JAM6VPigcyxaJWa3ZEL8TibJPNKzS-daGko4UkNL5IcwPuGuB8NfumDI8Jt-0JNX1cNw2W3lLff-lS8j4MvPu1WwC6DHR2FCqIrqhIoXv6Qy9TAB",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Renderizado condicional",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "lPoNhU0C5NyaIXMKUOIze_nbS6-8tSgPLKob7GHn5p_VM-010J6mHfIi6LpyIuEzLaBXZ8SWt-OBacSDEMlIRjYY_X_LJKX2WDdaJ-GUc_yZLoNz4Cj5w4cAIbAG7PUr-1GZTBAB",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Consumo de APIs",
+   "descripcion": "Aprenderás a obtener información desde servicios externos y mostrarla en pantalla. Verás cómo manejar tiempos de espera, errores y cómo preparar los datos para que la interfaz los use correctamente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Qué es una API y por qué es clave en una aplicación",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "WcNyrKMuVakBjeGHtJ2ycW9AYSjRVqGfJ5A4WVdCbr1fNJh-_ckPwfjqHfHSGTSD7beI7bG_hK7gg0xIla0E2OaOBcZO0PhoRe3A8vM0yFzCWm-daFkOt-F4d0EqkOsDNTfnZ-rj",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Solicitud y recepción de información externa",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "z6XBooevpOGzTKR90WqNIvtOA8vJ1O0T9uHsTtp_0bYWHDeE804jGNVVvxg-KSXp1ChfmM421zjwSKBZJI_aadYntfyFGr7wdXkg8KGPhcQ7NJjHcpULYL1WwVuu9jOCjb31n6XC",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Gestión de estados y obtención de datos en React",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "cHQ2f-hmoKMO2vnCumPYfzmMgpt6SGo7fbqv3OelmwSm-DCUOkqBLybnXnZBMwFC8dua-8a5QRvReMaC4i9J34iTecpBdCCO3310RtoGwAlzzbEOCnLpGZwO_xEoogsTd7gkkJUM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Corrigiendo errores comunes",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "n9SDyqqzL5RiH0JVYFm7hdiX0R9tAMhAnxKEIXezk8DnJ5M5DYXMr3aLiXT9Iu1c5UdK1zuSq8xA19LxEkqZDfA-IcdpMdWQWlN9gJC1cyxF8ce0c_X6KB-CadAVI7EunsXT6BMT",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Estados de cargo y manejo de errores",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "G3BlcAg2b2aYxPjFVMayvi4T6paWn1juhSAJ5ZKqNNd26xrezrON8tLQiq0YqWpLzebEsVjeXVaiNS5IiLt5uBL8rKokpIAdeYp3-O8QHPxHQzwCfOAApLuyL25FHYveRQIiGNdL",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Manejo de variables de entorno",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "6NnqKwZfr6KEM5DmtXqDzKxEdysoel1LydWd3PNxyQ8XPHtaSEGHII5ko0cBjG9MA4mzOnYO4CglpvRPok8X7djglGd3tVPZ7FitYLctPNmuVb23cJ3ttoSOQMXsj-VTGzqZmBQO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Routing",
+   "descripcion": "En este módulo aprenderás a crear aplicaciones con varias pantallas sin recargar la página. Verás cómo moverte entre vistas, leer información desde la URL y organizar la navegación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Muchas rutas en una página - SPA",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "ZuugwRi-_seVt79_AzSEfwheJKkhZWEWtzOu7xpe_wAztJaLuZl6VHh5syWjfS7uKQM1iZlAoXVTpYmatXCuGg-le11hDspCN8XrLNPp1dhooC2UJKFl-_zvMtQnJR8UbkJI2G9P",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Navegación fluida entre vistas: Introducción",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "Gm1oCzA29P7uKuNP3R-SScjpUYBirAuW2rNJbNA3J33XrEVENZIfSrUwYJcLaZKanhU66Xj5DM_HahOohFO0vtE-ETH_a1zQb6vCan_FoQW6qEU7-U0PNP3SzEQi0jIbBVA7-qdc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Navegación fluida entre vistas: rutas y layout",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "adUjbYhr5w_LHTwEVHs7b0CHjcpG_9vhYPcjlZRRRz0vKxX57Xk8q-xzYcGTAsVL-K364AUoSjxutO3cUHuOFhaU0_KmwUfSFm-pWbR8zF6I7e6uvGmd6j1to3TylLMm9oZL3642",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Uso de rutas para mostrar información",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "DBuUB5B87eejp_qHgmSYOQ1VHufmruwU0Tol42VKxMj_MpsHnvTceOZOMPNtcUJWjjrSZ_8bxa22cHLL692qYUfJGxmiEo2IF6irrIioHJvamZ7FaK-DaSrQDL51znFjxqnnBhbM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Estructuras reutilizables entre pantallas: lógica compartida",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "f6jj4iVHKIauq4_CtIV1thQMxRx67SN6YIi-1lXryJuLIkJfhyuTENVZbyEK18vDrreF78y9E8Y1AA4BX3tyGxCHDg8iEyomuXzJHEtzJG7Z5wv_zfshoxNsZMKg_vcMYgK0jVTt",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Estructuras reutilizables entre pantallas: interfaces por vista",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "A8J_eWjPMiIQG6Irn23RJFVwTvgEPZW4AFZDqZrxyyrztzEdBG2AVYdEAaLgrPsVQ3UilEBUYijF6xomnnkqF3BV8eQFcy1mD8tQqvIygS7xiFt6o5eFMEuRyb8TwubXopiA7O67",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7- Mejora de la experiencia de navegación",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "QV2ca4YPoyrCabFuFeiaJTEV7xfhxX8-ySAV8miJDBXqVHEwCFf8O4PgN3f0yREAKVVSxkWsKNTrSRW-VOgn-xR2Ig5cOzNcaKG0lB-VM4T98UMn_HMT1NhQtPWVf4qii-qJ9nCn",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Formularios y publicación de la aplicación",
+   "descripcion": "Aprenderás a trabajar con formularios de forma correcta, capturando información del usuario, validando datos y mostrando mensajes claros. Este módulo conecta toda la lógica aprendida hasta ahora.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Preparación del proyecto para publicación",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "pQtK2wLPO5r0-yHyKZq5SfcLJZZ5OMJLVTRQIdBu8JUuiiQixGW71nkub4fohAsMAddQ0a7C5h-4cSMWbjkxNJB08fwRJ9cnVZGwnq0idPwPEE_wjMtvTtRkgOAnut8P3mGCbQol",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Publicación de la aplicación en GitHub y Vercel",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "Wdk_f11gHhInDHKrKwuTrZd8Ah0ZCVLe1AMBoM1YeC0ongBNu3W_MVnhzR0LTgHDI6EY2oOaYECBDfOuqw9EwzBLFviTtzpO4wODicYqkrJNVaSjCYa2Rr-GRMvvC0XeinJPpzqV",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Diferencias entre Netlify y Vercel",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "_E-Bcxsz0IiIl7YCGE5JPgNjCcosSgNHvYLfifL6zkH5-Y46CkmuosJ221o460lQIYT8F4bh-xTKJpj6QbR5zdGMBTUdkS52c4vEzw1i4Q0NnSXGnaAdHTsxykwpNGndvVTI8QZe",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-01-07T17:20:10.286323Z"
+}

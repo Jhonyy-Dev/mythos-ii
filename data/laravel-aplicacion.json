@@ -1,0 +1,159 @@
+{
+ "slug": "laravel-aplicacion",
+ "nombre": "Desarrolla un Sistema de pedidos con Laravel 11",
+ "id": 6442,
+ "imagen": "809bbf0b-a5f6-4a69-acff-230178f8f0a5.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Setup inicial",
+   "descripcion": "En este módulo se llevará a cabo la configuración inicial necesaria para comenzar a desarrollar la aplicación. Se cubrirán desde la configuración del entorno de desarrollo hasta el modelado de la base de datos y la maquetación de la interfaz gráfica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "i8m6QCrrwR4Fm2sAvpFUE_42hZPVC34Bv4DuMrh3vZnLRiFBb5aC3Xyy8klj6Lztg60BI6dDYzi7KJY61a8iYpKwEDHdorvSHzntHh6BiFllZ450Sx9J-9Kw0vq7KENCDDgiLYBk6X4dFCSfvd-DonKc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Inicialización del proyecto",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "5jbKZzYFx60cBSkCdNdD1o2LXosecgIPzH1TP01S_VGAaXDFGoByLWufTV14nl7X8z3e6_raMr49DXJwfV4ttDY92mizs0BmAmylvpZASXtgnkvTOrAxAoh04XJp7VvXRqMxTTB8PU9j3D-JnKnw0X3A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Definición de reglas y estructura general de la App",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "OOvs5ICEwpADCCdvoEe_D6T1AKaABCJrMmIrZOUAtPAsnpe67FOBQ1EAHu54IijTqz6diZSgzRW2NJ2rDbgiRtV5SuSKLe3UFf9zE4xRJ5RC0DzekrEezlsJ1Hk8JMdn4cZ7E-8qKa-mn5HFjMRVOfeI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Modelado de base de datos",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "Qe0pKa4jAvVDH9eM7a3xTF_PWh-shPf3vGPRZyUMTQOfw9Qrz9rOrtbKQ7ZcEfeKNlU5Ac8VTzujTtpbRYVfeC4BnBecciQK38_IQ-aSadz6MJ0ul21FBcFkQXgxgdKS4UUIxqC7sZ7cvFxQxpKYbPrf",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Maquetación general de la interfaz gráfica de pedidos",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "IUWEb0XkBZ5F7h82nU-RwZBjomCJseys4ZhLhC0ROFjCGhPiyg4zeHCYfKQaRB0kG5YEJ_j8df0Zx-9bcjMOgy9Vy0sYfeSRHOJamEew80wnKeR28o7WEi1319IeRcjtIi5qmxtQYYG56_6TWttO-ZdL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Maquetación general de la interfaz gráfica",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "Dq0U4G23ycVHONYGNOVsbHCkK8SeEQFgMrx6rrm4YO2Q20vhHv6ap8k1nOi-OFPbo3ZtNGQ9bM9O83WSILoz6LzTZ5oZPm1wG4OpWXtrsia5xtYHoC2NW_6_FQ2PsADDCpdY2lVk7039hBc4psEhLJ60",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "tm_6uKH2mMPQciGATMZzWwb6RUQ0Tm0YbVZwI0lnr6jWOCt51UdPUtaxChZlNrM48c72QEhK3c933YjPO9jwep6WDutjpz6KmUS8VrGczT8XH0Ad9GUcRXSqW1bWJB5OpfAAo5DQT7DDPNxqpOdjQ65L",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Funcionalidades para cajeros/meseros",
+   "descripcion": "Este módulo está enfocado en el desarrollo de las funcionalidades específicas para los cajeros/meseros del restaurante. Se construirán formularios para el registro y la gestión de pedidos, permitiendo a los usuarios gestionar los pedidos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Lista desplegable de mesas y cambio de contexto",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "wAQXIKlEUyLPM-rsdh6cuqIFyoAzjWFtyeubiJTYemWINyXp9VsYU5DfkHqUyJvjOh0mNT13BY9_s2KLuEExR5iTrlcGao0Bun4o5xabEydvL4GVfRamDuXylv7n7dsyKIYPd6lknUuV_Myjt6au0lEw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Mostrando items del menú",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "a3RfZWkHSfpHHDw1aT2439KkxsOEAX_o0MohpJHWYl_5TEKesDnWes4GkmvcrZ8X7n_0OEansVO_H8ZXYBnvYx8rnm-Dl8gNmW_MZTooU2D_jbE6RmUoiXBKmUhkqn2XSqk5qCNhwW6my3_Jrzp9jdra",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Añadir items del menú a la orden",
+     "duracion": "0001-01-01T00:13:43Z",
+     "token": "EjcT_mcCJJH9Zb1i6igj2fn8qvgTYkQY2iZXY9RUdu2q_2afd_PonZ9N1GiC1VlBPUvJaF0M-U9VNkTqhEQnZizklfMY-KRKN_3oZJHBKAhSJDCiWKDBmzM005xE5QoC0viGvl8WxQ-Vypnyeb6Pk3Ox",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Actualizar en tiempo real los items de la orden",
+     "duracion": "0001-01-01T00:18:08Z",
+     "token": "_2UkqiyEzGUejTyN7YHU7R1sfnYZWlr9o_NNw7U-KRSz1xuTjCLr9s2vwO1723xGZsiEsdbzFkwcIkOP4awvI1Jo9WmMPaI6sTF2MWhaI_O12zJ8OB4DFUSiAI073r0FXqyOUtJBC9FBVGcU0UgaeCim",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Notas de los pedidos",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "K8-bc9S-ZWuOHU8IxfiUwux8OLhw48Eiqg6Wusvw6VhAOVDahfEwd6TwmIakGGPtm2sv-lYq2ceBBfJYlf_eAPqpGyuYsrgffEhVmvjEVPar9R9b4JBJZi0ely08QYL-uDUZuecWUyIjoG-ZMA9i8Zne",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "2885fz0CQ0qN_QwzpUDTak3HSqwUMCvTuZan07jTepySTouuvWbR8HAFesGftUqUNs2dTC7PhlwYwXG-4e_e9naRrQVGfsgRMmpgIelm4CR1ejB3ho2PxzrxG9KCmBfy9oE9l5IQULnjJw9wIMQjtDqm",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Funcionalidades para el personal de cocina",
+   "descripcion": "En este módulo se desarrollarán las funcionalidades para el personal de cocina. Esto incluye la recepción y actualización de pedidos en tiempo real, el cambio de estados de los pedidos y la gestión de notas y aclaraciones entre cocina y cajeros/meseros.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Proteger rutas dependiendo del rol de usuario",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "E4aJw45V5A903WCEpL7ZAt87kayVskLvVWvM_iGHMOEXhUjZycuIBAqYD7kUpS7xl-D9DHri0ae7aVNjMxOE2jGbfvMfnKKIgkVEIl3mS3BLdfmGvEeZkPMAlJ8g-9dBh4VKlh3OHIIjV9dfSEKsIbQc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Pantalla de recepción de pedidos",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "2GlSlIwxuVw9ojZetTkKta4iLSGSgnuXys3B-jBvv5ae36-LFN3tWjG-WYUTJKLnqzLJQL6RYTLqueWdaUIaPoLKnFXYczGo2q8I20-SZIUzA-a6qVV9-uvkOtTmIUGcGiQYHv0LCInnMgS8HIeEpDbU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cambio de estados de pedidos",
+     "duracion": "0001-01-01T00:14:18Z",
+     "token": "4OiXjE7iwZI2wl7PDPv0tAmQXDaKYyN58ve7bgH-kvuG88GmWmYSe4i_lgpTguXJ13FmCQqxbKVLPw5X1MXwx7l3nVTCQM3rw_ZkTrh05VqzPBppjrSwhOx32Pzd2mTWQ2j9GglshjnJS3-881Ey1t2D",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Actualización en tiempo real de pedidos",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "0V_fmoOBAixjSribjFsPFz4nOGiax__LI8uE2FtWyVA-WQ72ObMRV14OlmQV9JuoMR2mGWoogta8jnjAs0paVQWnsT8La9ekfz9SGGXc-sLa-WsrkJtoZLriGDRn1dA6l4gfFGvjpZzk6Iwl_AWX2BLH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Avisos, notas y aclaraciones",
+     "duracion": "0001-01-01T00:11:37Z",
+     "token": "ZT9f_F3SW-psbmo9wBBkeJRlSirOQprRn_DMr0uIY6ROhpY4bnRD1lE7jq2NbW218HwNlXCxMu5x59EEuE4EPrhAz5GVTvG4Zsmx0kceijxpssnbz0HveefptBeTCNW8g-tWbHK9X49BJXsDPYZXeUSz",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Recepción de notas y aclaraciones entre cocina y cajeros/meseros",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "cLpYzpDmA2GKwtXrxQOp0vLGGFUS_gYg-6G8UKVDD8UWaXC_Mr8H_q3wj9jLye6axcEuh8dvOx1vLVzMulKM-HaANoZXE0cysDQnd7iVBBpxl_8NnwxFF7UWUqfu49MiaO6jWWAvFfDoFHwtWWMshWdk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Comentarios y recomendaciones finales",
+     "duracion": "0001-01-01T00:07:42Z",
+     "token": "ZUAuLV7ad6hze5rNXIsEZgqwV-zyc3K0RKJJfHBPwZcMJ5mFYwJgcwVBOmrwQZ8bsHaxFqfkHguZNEzP5J_66l0viXENZsb_pqRhSlpxEpABVhNVYeGKf9yhkgEV-_8gkzaaoSxNcNGUu8o1tDaa4lWg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "CbMVYhSh_Eot_G78GftY2-lJPxln6PV-8o7WyCZ4MCYtHvwQ35y2CeKgOvjt8exP3bzCh5vc2wSqu206FGP66cxkeAsvP02EEfbCPoYlDTBgbvVCP7sf3uoTJRoxTp4VPJPL0S7SAQF-po7ZP4NmRcw0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-07-17T18:07:52.919417Z"
+}

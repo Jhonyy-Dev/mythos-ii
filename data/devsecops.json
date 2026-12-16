@@ -1,0 +1,227 @@
+{
+ "slug": "devsecops",
+ "nombre": "Devsecops con IA",
+ "id": 9611,
+ "imagen": "a2f9d45c-0344-471f-bc51-684f9e8c2274.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción y Preparación",
+   "descripcion": "Este módulo ofrece una introducción clara al curso para un onboarding suave, evitando que los estudiantes se pierdan al inicio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y Objetivos del curso",
+     "duracion": "0001-01-01T00:08:57Z",
+     "token": "n4HO_2u86QC3E4lzwE7iHDrTWtJiF5Al6pwU7M0svaETpdL6BBLhnih-Q6-8jeFN60IBoAbP0eJYcFHJbcBvaXOR1MJaVei9D7nfKJp_48_hniJBiJdDau3qdHH19pUzpzgEivqQFLn5XA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Optimiza costos y calidad con DevOps",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "61_vP61eSYNRm_GefGoftpNNjGEd_w0d-E2vl9Y-JPQFCPEhAm_URToyJaMOQj_5w6AaActp3H4uYVCQ-nOd7ABWChlQYZtDs613ZcyOOpshlfGTNVc8uana9NGXZZNQf9Oev-oNe5Q11w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es DevSecOps?",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "GljPnwu8VXL8EVeV-K_dTZKvg7CiI_3xkhwYARwXXbKwotfLP_np58kjJELxHmZtVaKjoS_bJI6mZqAzEY4k2ZkOzLunh2R6F7bzZCEfAmLXzoY9XQWFxbDW4CC6vvNchbZ8x-2KjNygGw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ciclo de Vida DevSecOps",
+     "duracion": "0001-01-01T00:07:49Z",
+     "token": "_JA8IX1_ukwAepXqtf_ypAj4zTollH8rbBUmOrEoLDwUlJEAZB3hEYy6H_jWi9MwZSu-7w7K4mLKbcoEYWRWtDn4TrSS6u0ZrEgnj1_nV5gEyqf99gPIyOxtEjySDTJkKTWKe52uDCAO0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Herramientas básicas para DevSecOps (GitHub + Azure + AWS)",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "7TKqWLV9WXmIyB48klynzru4GaILHeyRizBLXLQcAUIC6zQAZJh7Yy7uh473Hz2Wm6hfC7gq7f67Okg99oADlibCIn1vmFszjEyTTMh4MVAyOVhjKuEkdWTa37LzwQDjLdrFh9jn75kUvg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Tu primer ejercicio: clonar, ejecutar y auditar con IA",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "WhseF9b67VXAlDbfsIlCE1fGyndOR4bJBiOv9txgKOO070Td4DLDBsvQe-QgJPE1u1BO3YU3HoUJbXy_pAXaUWzIrzX7t0mTo0OSpnZlHwOjPNIjp8h3DZkEoeIRDwlhQHWYRrvaQlCCUw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "2nUc2Ueufa7RL5k6AJu2BckuLRBh-MbFPd9OsYmrbhho_9vrNhbDWKy_iK7a95fpNK8TeOwSYImYSXwWDjs5Hh1vMdAi9oBoK8e5ZjiLZWKIU9wHoa9odLVL7q9MdXlugBxD73STYAwYUQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Integración Continua Segura con GitHub Actions y Azure ACR/AWS ECR",
+   "descripcion": "Aprende a automatizar chequeos de código con seguridad integrada, usando GitHub Actions y Azure ACR/AWS ECR para un flujo principiante.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Conceptos básicos de automatización en CI con seguridad",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "-9RYTEAnmdefinOPuXfp4MTFvdJPNjz-EW_9B6LUguzehWu_j_X8hkkj7T2yOUhgXVGuh_aUU6fasPmYG_rdVNer2m1A_r-5241kGuWu_zxAxOlOSVXKZFgDFFcpHGKAmw-v2Kqq7DREqg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - CI con Detección de Vulnerabilidades",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "oReqBS79VZb1h_czZS7S70BSSDA-5qZ0Ow7gwI_g5L4KfozSRaZjRVIS2b4DuBt6krwUOhLBn8ZoRlG8FdNNpRJYvET_EzsCprOAYg5VN4uiiizs5U3oaKy0gc2scVkyLbOrVFLWZmLkXg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Go Multicloud: CI/CD y Seguridad",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "hSYwd2hrCvpG0_i-F016yaRmkaWcTZ2lSS4LBqOpdpPbazLESIiWXXpUjEsspClpHPPJRjCdYpzPMOPFchkmXtIkYpEzazPcvW08PLQ_aH_3ZRkxBjqBetNujFHnReelreb5jORWsNO9cQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué es Integración Continua Segura?",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "eLtIXpTzdBOjoe-7PZDId1M6R5_k__tN1WT-8V4zBqlo9k4UZAKPiUTKNUpANjl8-fJlSKT6MpiZB5EkQ7cEGbrxVaMCkvZTtMns7GgS2nyD6LpDav_5RixgszFHM-r6iq6kVdDJ0tMKtg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Pruebas automatizadas de código en Go",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "Jo6e8mxIBqyztI00xW1NWF84KzgIbqAq1hCiNzyiK48Fh3LNWeEptR1YMT7YcwISf6VuI-FbquzS7f_MtlSNRBRotRjbJg-f30DYPZLThhdPJQYd_K-QvZ0TcXY39WWQS0WXzj8QwWK4DQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Docker Primeros Pasos Seguros",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "3g3h6P-yLKks9vJDxS3ZyIpaAAHP3QEh6o5yI3NJh-6pBCU_L_JKrrnfqJACZrE2gPqLUxvgV5fVEzI5HOZDO3PjiTdoTy8iWABB_tauu2tKHnfdcoyMZ8egSOEOOx-8jnmvOJ11pz028w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Container Registry Seguro (ACR y ECR)",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "MIUUs8EhBm8QszNB07SlQfP4Bqk07Tao5SqYgJsR52VeKdA6JdSd8PoxugdHYu5_rxRS6bONVrpsleDo1yMbKfJLWCNWiArcgSG6C85UGHjp4kA-T4ac6xGFqAQL7cCWNI5YZeT4yWWyLA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Automatización con GitHub Actions Multi-Cloud",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "HvbsLYeb6ID3DbbJWpUS54d11QeMuGQqBKlDssKmOHYQopaM2lD4OQuvsqmCVcQN9-qb5L8JlKRCzKCsla4OVbf6Hv9ElnXrjatYwQ2wsVR7x_F11k6hvS3VeI2DJdcqAIezxOOHtATrlQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "_X9GyPNm6__vNhxdc43fc_4aFvqAFBDEnBjN_AJThfONriFuV5PrndmnnYM98YhwQF2Gi2GLBEqKgqEc2aMkliyzhy2cEJ5i9p0mHC4fYqaOTIyHPKY2Fj-Kv-xkNKpGQFte1UQquXo_fQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Despliegue Continuo Seguro con énfasis en seguridad",
+   "descripcion": "Explora el despliegue automatizado con énfasis en seguridad, conectando GitHub Actions directamente a Azure AKS y AWS EKS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Estrategias y Automatización Práctica",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "XTHYsdyEyi4zPXtgnTpsqT65z4aFk60kQPd1TXvTjjCCgtMfQQ-7BttJ1cleopwHy7sjmMllYotPmocGOSOoSZo0RM9ls7_4eYPGXht8UuaeIS83BIizQSoY-6JpId5SX6mvmWJiHU-DGA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Automatiza pipelines CI/CD paso a paso",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "BPi5di8jQrydMzilLYuw_9Z_tUleEXckIXqO9ztLzPtnP9qchNFB6tRZi6XBmq9zpE6onUEvlH9cpcdnzOx2LmwNhOeM4OtUy7qwSR72YhclvfRribhtPmmcK_8mvuzgrT6LrYwnvd5l7g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Qué es Despliegue Continuo Seguro?",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "sZMj-ULEe5Xf4vPCny0lGdGH--v26K491T2O8dasDOd2zz-DYTIn7F6C3vS_2fRp7_ZaUdy8Wv_mTqVBYfvylmQ_7QKCn9mZFr4wCy-geGZ-0Mq3E5dlruHPcINGdIu4VN4TF6SW7QU5JA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Estrategias de Despliegue",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "pCRSSBXpfMH9iSEwwoKvGdeu3GgKAEzP7m6jJO79QmRWoe-h2TkvKbHx-ZVSlpnJYrpoMY0eavuCiNMM4cvAUMKX-dYPLN9Ej_b3ckJmli5InXgCqXUWg4QI3oY2lTfaEHOkVWuk02fxVg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Automatizando el Despliegue Multi-Cloud",
+     "duracion": "0001-01-01T00:08:54Z",
+     "token": "KAmX-tAPwQHWvcTAGBrqKOp3k_B2SJZ-77yAY6H5TKQ6rfHMiq3I6wYwhzosiG9RDEQwZI1ws63sVMVYO-YGyXAcG1FfBy12w__BTjgWwNSyXL0fpKJZdkLERId8fqoSeAsVx6PAulK39Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Automatizando despliegue: validación con IA y manejo de errores",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "cZmxJuROjSYThhXKL3EzBiq5t-uu_68DFh37Vq9327mlQebrNCAmayGjVUUtJLZaWFktYktFHniowN78AokfH1I6uhoOTrXUJyPlJGXdmQlJH6vfkLEEvy29kRW7PFBHTGNR-2cpZhMJdw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "qrNM--Vny0PN7xeKAVUD7ea8WRgXv_zJVr9Wz3vF9mf0zv1JxAUV-cVVl36qNW1bv-m03F32tr5nA-H3w-CAVc-N72ADJMVTwKtPHudQM9wWltF-HW2Ds5v-7lyLS0jWelO2MTupx2ewuQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Automatización de Operaciones Seguras en Azure y AWS",
+   "descripcion": "Cierra el ciclo con automatización de infraestructura y configuración segura en Azure y AWS, usando GitHub como orquestador central.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Inicia la automatización de operaciones Multi-Cloud con GitHub",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "SoHBHW3jXTLjdFQD9GtIL1qKn2__0ZWfnbWFAPhwn3tbcFJuWnFp0LSdBq_70YgskCqlE1gLGTIxkCIfdSufbK_l3ltDH7a5c7jR-_mH72axyTKC6MnwdXpPDilZysJGRlQE1Vg2Bx95DQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Infraestructura como Código (IaC) Segura",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "Nm-mnm8_qWI6XRoPFR_tHxhONwqqc1afN3C4-Mh6ex8xfagaQoNAOVeUMVbeQWeeQY44n2zvtU7n8LFxicv-n8BMzFzEr4oZO_aLLJPc-WqdWjdVK9bQmmlKkR3Fp4rDLTiDtA-YyV7BuQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Automatizando infraestructura: provisiona clusters y registros",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "ESNCQU13Wodn_FyEYc5VB1F22ecsy2rqhBPJohA87I3rLofcrJJUhU7hcUUKxM1uljv6ZQ70668kwnWXRi0ge48G3BelfavqDQLpcV527k7XtTEMiarRheIDHns7LkzO21cfjaQLmqWXXA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Provisiona clusters y registros",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "HXxS7oDXtoYgcnB3CmO3er5MWpTEXKNoskrx2E5E5weXmzBxfKSOlZS13IGyxK7Y7KI-zA286UeX7emNfHpHs6JiflQPA5It1xGh9EFMeBh8W5FHNa7Iqp4pBvgRhFuvcyn6wTZHUCJf7A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 -  Automatizando infraestructura Hardening y RBAC",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "ep2csWfry6txPnfERo8olcC4ROldYLE2bmS_dzA99PUgO5PchXr6tgPV6YySw4PjrUbIp-NruzndS9VZsMWHLSiR9w7tngG04vvXBRcyU4OrYFgUzQqnbXqfMYSzo-GC_cY7OHz5GJ5vqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Manejo de Configuración y Observabilidad con IA",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "wXoAHEYXQfdi-oDKZAgmZN8XwrSxocci3j17ct5-NCicNfyV-CkdPslD3ZyEEGpZFIh9WksP1L9qzw-AYYgLq4dDQSZ-DjT81F0-tiJOgj7-tmPAX8QrVxF5oM1mbnL3tF1ToemilCOrLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 -  Cierre y Próximos Pasos: Resumen",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "wc6bjpRSzCiTrmdugh_wly7X0kQPd7SAtunLbbB7YW1fYkUte5rFxovujNULgbALU4vxzGDgwTEA4vAPvEJLSh8qtnhXhXpCHFQbO8wPecRDFDF8mE25VJbpI1a23t0dEPl9MYxmVonX2g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "Js7T4e7cZlf3sObgd79sX1JF4aDpRinpelyRT0AdxPf88S4_9j78g48fT2o7NbtXtqIpEWxAOxdlSwU-ZZ1hRvJRtv7OUsNahxP9ZF7Pixq67PFdb1q4C9swqTbmz7ujNMynVG4JBz47lg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-03-11T18:23:50.164657Z"
+}

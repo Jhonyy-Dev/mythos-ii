@@ -1,0 +1,217 @@
+{
+ "slug": "django",
+ "nombre": "Desarrollo web con Django ",
+ "id": 3670,
+ "imagen": "a55eedcb-5dcc-4007-aa00-5b596fb286c8.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al desarrollo web con Django",
+   "descripcion": "En este módulo aprenderás los fundamentos del desarrollo de aplicaciones web con Django, aprenderemos desde algunos conceptos importantes hasta levantar tu primera aplicación web con Django en cuestión de minutos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación y Bienvenida",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "sG4xe1EEVib9jC-1uHYw9hoZckAjmLuAhH_Z2cFfC9vvHRLsW6zpR0KWXsZStCfkZEfNwDqAlLoncbwAWZx8WJKWH-pSQ7Nfk0277UtqWgtbHt4_JHjhhcIW9Gz_14ojclH8S-ZF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué es, porque usarlo y cómo iniciar con Django",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "L2G3O6HisQ7niDob_HjdKeKjLdsLk7nVa17_wi10GfPy2PFl3o7enh0s7JjcpsBKNg8PV937lpzRWDZwBOGaBpSSVKTy6QxnFx86jl4lmTK2vIpXXtc6zlivAlN411o2uz2EP6iV",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creación de Entorno Virtual",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "BgXJYGoG1wKswmi5LAiTRsAKKJ8KPRU-P_ZDps60yXklecfFffzu7HXTH4PtYqpsYnzSjHfQpAQpVOdDZz4BAVNE7vLzO951sBFZirPfKKKOH3R74PAS3lhfOhy4GwJYjHv1fdlr",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de un proyecto con Django",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "CD0uqh3Gs09oG4hI25iZvvwmFPdg5sRniu7anP6pVnD_-EdaDdZN1YCVKBstylS0iU8D9E7JcxKWPyPkst57yIY0yEMGmucEueiBYnDLZlTZlMNv0yCEsr75Dlj4NKD7j3PK-rTJ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación de  una aplicación real en minutos",
+     "duracion": "0001-01-01T00:17:19Z",
+     "token": "l3OSYeaqjvlzkMl_hvwEtvj9Ti79d3tzf2VS2Mh8S4B7V9pR7aD2FTdGGR8Gruuw5BNzhFLd3_9_9HfBB3Iuwq2FWkBMprIgJ69F1Ax4jnL9A6tc6_eTl-DNCUZsdMEF_nhY8tEM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Primeros Pasos con Django",
+   "descripcion": "En este módulo veremos los primeros pasos para trabajar con Django, aprenderemos sobre la estructura de carpetas que crea, cómo se configura adecuadamente, así como el manejo de request y response.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estructura de carpetas creadas por Django",
+     "duracion": "0001-01-01T00:16:23Z",
+     "token": "krV7aVyy94iFH8MKhevTuu-obJVFiiN_UerAMdDOOoUUGazcDS9xm314E3-befVke8ocgvk8ObVm7CgtJwGHoDknVa_LiaceIenxTe116sxVxH8JhmJhCfyl8qb1iVgdFNCiDbnd",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Conociendo el archivo settings.py",
+     "duracion": "0001-01-01T00:17:39Z",
+     "token": "fReAA1VH6tOGmIrKrIgnP_PUgqVNr6LJUKG506mCYhyd4lP6f7D8Wj1W5oJHYv7KLElX8zeLcVou4i4IosyNAa0s1cZGJetWT6uTNKIv0yPKfdYg7HN9HxnAc8syJpp2VVOdwYWO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conociendo el archivo urls.py",
+     "duracion": "0001-01-01T00:13:27Z",
+     "token": "y3xdsC6g22QAb6qn3EiY9HNT7DzykheMHPZ3PSl6L01da4WkGnNOBk1wzvtHjkjpduhZGyDLUz0sqLfRzI9E3W5srngy2gxoR7O4zqWn7ZDx56G2oIkqB0gpAHrcztFTfxelhifB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Manejando Request y Response",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "bCDFBwEodjY3yUIuWkB32W9ea_LDTumDlu0dtWI1irh2hSsRMjo1ZUD0VUb_na0gysMOtfvpYIuz1ZdMxJ7TQChMdIRRwBc_YViKTa-jlemRwdeGFihowyDO87TQk5tMvGXOLY8u",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Paso de variables por metodo GET",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "6z5h27Nfug6fBRoqUrJH9LviCWbW-8FAgWUQKwXsc_beoOtrkV5engKGXowIQ6mj_3HcWSLi0QthuRAMqkhTdkk4qGe8YfF2w5Jn8R-4fJcxj4qrYCawPv9Bl1IBzB0k30rN4DuF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Paso de variables por metodo POST",
+     "duracion": "0001-01-01T00:15:13Z",
+     "token": "ur2e1LskZbVAuAxbgv7U9Y5pzswxFUBrEFri0NwQRPzEDwuxQH466fZ-2pI86YEza3SUR24H-QCc9MAV-T6stHM35ja4sG62Y5Zq70nGs34iGgzVDSAPL2_yUvE7piD26Re33lj5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Patrón Modelo Vista Template ",
+   "descripcion": "En este módulo aprenderás sobre el patrón de diseño Modelo Vista Template el cuál es utilizado en django para la creación de aplicaciones web, veremos desde los conceptos iniciales hasta la creación de tu primer App usando este patrón de diseño",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción al patron MVT",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "A6IzDF-ULwuHMMV1CFmm0V-F2Nm1eqILmNo4I6X1_gMIQ4adI4sqSwIFdEtsQ5CESLMMUQ-dUquRmjiqXpxozFOFhPafGDRv2beDszE3UaoC6vjPE52DS1tf416kAQFxSzP8kz3a",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de tu primer App con patron MVT",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "xXxe5GnR4rDqb0YP7X_ZW_kDuUaib1USRHz74GzoG1NpZz-BXjyboQZkgYftLXrjSS0GyXPz1PBcSBDqY1WVbahySPGkfOGm2enpcDgvqNjAVFsDJ2wt2I1F8D3MiJsu-EfBodR_",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Configuración de  Vistas del App",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "Bmy-laCE3hUlyNde9CqgiBPeP_gghiwJmQR2jQncV5dNB-R6bhW6ovbaQ3v2KFWzfzgomKemq3Assu-VvaM_ZP3b15PZ2SFs1LbWTrl8ixiwc_gMa2wCXhrVIh_UJZWFluwizt5G",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Configuración de Plantillas del App",
+     "duracion": "0001-01-01T00:15:23Z",
+     "token": "wsCCiRQGZbXo8Oow6awWtw5of7vo7MFOju_tx9gf1-iO7M9zghk5CEJCxCbgdOSRDDTVhOL7QIm8aZwHn_2mYaTkktWnEyjJIksWc1YZb0bHCi74oVAHPUmdNFp6Y1nMzklu3WnZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Configuración rutas del App",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "C0VZuWi5Vrc84mM7RD2LJ6MAq_6H0oISFzZUwAgN5Ngt79EL_X8wundoHBY06YUz1GW-hMtCy5TIv8GCSIyeGIAy2oHgGUylVttLCcjEuZZzTKe6TkaXbB2ks78Ly-OjDl6dzBFI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Modelos y Migraciones",
+   "descripcion": "En este módulo conoceremos sobre el poderoso ORM (Object Relational Model) de Django y como este te permitirá interactuar con una base de datos de una forma muy sencilla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción al ORM de Django",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "oQrnMSbUdqGu9bIliP47ZdcwTqTA4I4N_kgQyphYZgkpA3vE-d0FVblkwuqA6D1UOs6LwUEbNaiu8m06t_iTsTfASTc7oCvtYwFP8hGl-8dmJl1_jrTTAhPkKq4vV3rzFFJS7lNZ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación de modelos",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "R4ABiaYeRgIYyV7ZZprgT7vgGRPAexomtOkI8N6T7h06g8Dqx9046YECof5QxETdDPeQi0OrDzybmqr-n-T6VdI8_7L7v__mp7HnglVa8esgi7R1CS6J_4etHyg3QRIDdZgZ7ez7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Migraciones con el ORM",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "aTZ-97kaX_L6Uh3dWMAK4qdSKR--KUeTEqfQNOekSgxbJxcZTKO6TqOmsb3ZdLW_5wApVcoCTNhzvE-mdh7PwX0l6T0oeZwyhX4x8O01FsoxBwtAQsgvkabElrgLaZVtXLED1Axl",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Ejercicios con el shell de Python",
+     "duracion": "0001-01-01T00:15:43Z",
+     "token": "FqLNjJC6ejdV0ezf60of3RFf1FxKlYQolcS5sy3Cjdp0_azwgJaSZyKbswTxpYdOcb4dLOPBtU7PFUW4O5FAfAQi6pra5UG_9yaMpChzxf1lBwhi8lw-x5AGxHqDRQoUaTKWX_k3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Configuración del modelo Users",
+     "duracion": "0001-01-01T00:16:56Z",
+     "token": "ziZrlXm1wy4TOk141FK0D6bP8LY9md4yX8qGXGdXG_t3hUyIcdHgjaEMkYgD3g7Lgg1S-o4fkZAFXkCla0PXLHO3rqMiWe-8f9dIY_rfJeMI2Gl2OnDnJMpsPdfpETVcyfLsQM7I",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Django Administrator",
+     "duracion": "0001-01-01T00:17:09Z",
+     "token": "gM0qjsJboKaIKq-_lVqmcmaRULLGYw2VMfyPb4gnw2PcobVORh2GLYs2LSMGJe68jQZ8oEti9oUH7IlEM12JEfR4AvdNk14fkFYG79XhrX46AuTCNgP5YyYZLHzzhhDr_xHGiv41",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Trabajando con archivos estáticos",
+   "descripcion": "Finalmente veremos cómo integrar un diseño html y css real con django para darle interactividad con todo lo aprendido en el curso",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Herencia de Plantillas e Integración de archivos estáticos",
+     "duracion": "0001-01-01T00:12:39Z",
+     "token": "VpBTAJdMFHyiqCY68I-qZzgOzu6ASoJRp8H_oO9Ccj99EK1qOkoYTTV4J8WxpmuBMV2bh_so5muYUbbXxSle9fP05o4uLPpEzHnT4BsgDSpjVUJWGgTznBaL6IGoIgWS5wB-wBcI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Comunicación de la vista con los modelos",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "lvg3kPcytIL8jY1HaE11L02fJI4cfKhI3lvXcXTO_jaYPbYNe2_idCrrCKYWjQtrH2z55BKegr0kMrvZFg9zyBwVPbL1aKVzosSHri4EWTvjMOkrmBFEPNo0cN92QjIm6TUsrsAP",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Presentación de datos en la plantilla",
+     "duracion": "0001-01-01T00:16:37Z",
+     "token": "1SsWP0SnABDBwex97gPDtzooey6GXp6UfXmDnty5qd3kb-yF1aa60PGYP01kwboQbWJHkIEgbwZftyd2uXBknnK7sYb7LlgCqwDZNk5AY10WuwN5oIPu07JLj9ZiucsBzPY5Zpt_",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 -  Manejo de Formularios",
+     "duracion": "0001-01-01T00:19:40Z",
+     "token": "uomUlbMqkqgaNUlxFlqL_wtGMdpMy9Oi9j_J0lxHnNVrVVCT-MjNDlnXk8n5zNm15tB3DErkftzSJeAOpYKyjLLVN3ZlDwfkFFVJ7azKq1bB4oGyRaNpMeNe1VqoZ-j1i10um3GV",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 -  Creación de cuenta en digital ocean y despliegue de droplet",
+     "duracion": "0001-01-01T00:15:17Z",
+     "token": "-vuXbtTDaG7eWbG6MjgQ1zSQZGFiXGkZxUk8kYIVAr2iWmuHMKZHIyyU6gYR-nbppbXqhLuQjVpLVQOkX88w8U-KiepruENNfvyhanLJYXjGTMrGSZnr9BPdV_PB13rJYT4X12sG",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Configuración de proyecto final en digital ocean",
+     "duracion": "0001-01-01T00:31:23Z",
+     "token": "vJJKxQKT3kDPLUA0PLLXFfmLQ3qIskI4C50p-FIW7YijU9KHer3ISBCa1cFQ6au3AYajGETKlnzSVYHcAuRGIOOHGHJDx26OU6K5t3JG9P_LwUzUfLlnm8pys0CFUxeiTKS_B2xB",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-11-21T15:07:45.379766Z"
+}

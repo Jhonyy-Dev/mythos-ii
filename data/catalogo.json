@@ -1,0 +1,2298 @@
+[
+ {
+  "id": 10468,
+  "name": "EDcamp XI",
+  "picture": "b17079c2-45ee-4be3-96b5-57cc1004da36.png",
+  "slug": "edcamp",
+  "visible": true
+ },
+ {
+  "id": 10437,
+  "name": "Marketing con IA para emprendedores",
+  "picture": "6860f272-b8fd-4ab1-859f-9f7ffd593e9a.png",
+  "slug": "marketing-ia",
+  "visible": true
+ },
+ {
+  "id": 10436,
+  "name": "Graph y Loop Engineering",
+  "picture": "dab540af-4049-435c-b9b9-476d32c4ae64.png",
+  "slug": "loop-graph",
+  "visible": true
+ },
+ {
+  "id": 10435,
+  "name": "Arquitectura Multiagente con ADK",
+  "picture": "a4f9013b-0a91-4af6-8efb-a387147f8e12.png",
+  "slug": "multiagente-adk",
+  "visible": true
+ },
+ {
+  "id": 10633,
+  "name": "MLOps con Python: lleva modelos a producción",
+  "picture": "f72eac78-8561-4141-be35-6c97ac439914.png",
+  "slug": "mlops",
+  "visible": true
+ },
+ {
+  "id": 10567,
+  "name": "Productividad en la empresa con ChatGPT",
+  "picture": "20d26abf-275c-4233-b841-2e6ca2a540ba.png",
+  "slug": "chatgpt-empresa",
+  "visible": true
+ },
+ {
+  "id": 10534,
+  "name": "Agentes de IA con Spring AI",
+  "picture": "339dc63e-9a84-4bef-aee3-efaefe6cf434.png",
+  "slug": "spring-ai",
+  "visible": true
+ },
+ {
+  "id": 10501,
+  "name": "Power Automate con IA y Copilot",
+  "picture": "007be322-d364-4faf-8d89-5f64a27465ae.png",
+  "slug": "power-automate",
+  "visible": true
+ },
+ {
+  "id": 10369,
+  "name": "MCP para todos",
+  "picture": "6b1a82f3-7ca9-4645-b662-b2fb9d2e9c5b.png",
+  "slug": "mcp-apps",
+  "visible": true
+ },
+ {
+  "id": 10336,
+  "name": "Google AI Studio: crea tu app con IA",
+  "picture": "111f1890-d430-4955-a2a0-2ac5e1b13c9b.png",
+  "slug": "google-ai",
+  "visible": true
+ },
+ {
+  "id": 10402,
+  "name": "Creacion de agentes IA con EVE y Vercel",
+  "picture": "40c8669a-fa66-4392-aef7-a9e9b24e7069.jpeg",
+  "slug": "eve",
+  "visible": true
+ },
+ {
+  "id": 9940,
+  "name": "Playwright: Testing end‑to‑end con IA",
+  "picture": "d54ba701-d290-448c-8d3b-1e08cfecf73c.png",
+  "slug": "playwright",
+  "visible": true
+ },
+ {
+  "id": 7696,
+  "name": "Diseño con IA en Canva",
+  "picture": "db346896-1833-4829-9bd1-2c3ba7078080.png",
+  "slug": "canva-ia",
+  "visible": true
+ },
+ {
+  "id": 10303,
+  "name": "Adopción de IA en las empresas (Gobernanza)",
+  "picture": "79bc95a8-dc2d-4392-9569-bafefa99cb49.png",
+  "slug": "adopcion-ia",
+  "visible": true
+ },
+ {
+  "id": 10171,
+  "name": "Apps empresariales sin código con Power Apps",
+  "picture": "6494dd98-7dbf-4027-9b9f-66aaf66ea34d.png",
+  "slug": "power-apps",
+  "visible": true
+ },
+ {
+  "id": 9973,
+  "name": "OpenClaw: Automatiza tareas reales con IA",
+  "picture": "4221e8de-bd75-4fa1-ac8e-2c0957df17d2.png",
+  "slug": "openclaw",
+  "visible": true
+ },
+ {
+  "id": 10270,
+  "name": "Agentes de IA para todos",
+  "picture": "0b5ce9f2-8c69-4a30-996f-a9967178ff4b.png",
+  "slug": "agentes",
+  "visible": true
+ },
+ {
+  "id": 10204,
+  "name": "Quality Assurance (QA) con IA",
+  "picture": "29ea2106-f484-4aa3-8829-66d1c8d642d9.png",
+  "slug": "qa",
+  "visible": true
+ },
+ {
+  "id": 10237,
+  "name": "Codex: programación y automatización con IA",
+  "picture": "4fdb3b8e-6623-41af-a3b7-7a0bd8ed2603.png",
+  "slug": "codex",
+  "visible": true
+ },
+ {
+  "id": 10006,
+  "name": "Modelos de IA en local",
+  "picture": "b3991645-216b-48b1-b0e3-f9a6a00d9bf1.png",
+  "slug": "ia-local",
+  "visible": true
+ },
+ {
+  "id": 9874,
+  "name": "OpenCode: comandos, agentes y MCP",
+  "picture": "6e948be2-1ef6-48ab-9a7c-72be561c245a.png",
+  "slug": "opencode",
+  "visible": true
+ },
+ {
+  "id": 10105,
+  "name": "Claude para todos (De cero a experto)",
+  "picture": "c2cd1949-2537-4970-a64c-5319e4017750.png",
+  "slug": "claude",
+  "visible": true
+ },
+ {
+  "id": 9478,
+  "name": "¿Cómo emprender desde cero? (con Inteligencia Artificial)",
+  "picture": "e8cf1fb5-7185-487f-b543-02055e36c044.png",
+  "slug": "empresa",
+  "visible": true
+ },
+ {
+  "id": 9907,
+  "name": "Gemini Enterprise Agent Platform",
+  "picture": "1c33fa7d-cdf7-4fa5-9b2f-026da9e1fc36.png",
+  "slug": "vertex-ai",
+  "visible": true
+ },
+ {
+  "id": 9841,
+  "name": "Programación con IA con GitHub Copilot",
+  "picture": "0e06d164-a020-43d0-b1d0-784f853ef007.png",
+  "slug": "github-copilot",
+  "visible": true
+ },
+ {
+  "id": 9742,
+  "name": "Creación de agentes con Copilot Studio",
+  "picture": "eb569f9a-af39-4d6f-90ee-b3e27a90d236.png",
+  "slug": "copilot-studio",
+  "visible": true
+ },
+ {
+  "id": 9775,
+  "name": "Skills y rules de IA para programadores",
+  "picture": "e0252632-b696-46d2-8ac0-e8b728bbe8af.png",
+  "slug": "skills-rules",
+  "visible": true
+ },
+ {
+  "id": 9808,
+  "name": "Cursor: programación asistida con IA",
+  "picture": "62f3fa14-418a-4b3c-8df7-0cb94e43aafc.png",
+  "slug": "cursor",
+  "visible": true
+ },
+ {
+  "id": 9676,
+  "name": "Affinity Studio para ilustración vectorial avanzada",
+  "picture": "f100f9af-5ac1-4804-a10f-92dc8e421951.png",
+  "slug": "affinity-vectorial",
+  "visible": true
+ },
+ {
+  "id": 9677,
+  "name": "Next.js desde cero  con IA (2026)",
+  "picture": "321a482e-d4e5-4b83-b4a0-44f65b343c30.png",
+  "slug": "next",
+  "visible": true
+ },
+ {
+  "id": 9709,
+  "name": "Spec Driven Development (SDD)",
+  "picture": "7bd10b7a-8510-4a29-9f3c-abfcb2655552.png",
+  "slug": "sdd",
+  "visible": true
+ },
+ {
+  "id": 9643,
+  "name": "Desarrollo para Iphone y Apple Watch con IA",
+  "picture": "9ddc2312-589a-4ba5-99b1-ce52de28b62f.png",
+  "slug": "ios-watch",
+  "visible": true
+ },
+ {
+  "id": 9611,
+  "name": "Devsecops con IA",
+  "picture": "a2f9d45c-0344-471f-bc51-684f9e8c2274.png",
+  "slug": "devsecops",
+  "visible": true
+ },
+ {
+  "id": 9610,
+  "name": "Copilot integrado en microsoft-365",
+  "picture": "8d0feefb-8412-4f97-b96d-d74cae4a8b24.png",
+  "slug": "copilot-microsoft",
+  "visible": true
+ },
+ {
+  "id": 9544,
+  "name": "Explotación de sistemas Windows",
+  "picture": "bfe09e90-4327-45f2-9578-4199bb398869.png",
+  "slug": "seguridad-windows",
+  "visible": true
+ },
+ {
+  "id": 9577,
+  "name": "Community Manager",
+  "picture": "5b3956b7-9a8a-403e-b56c-a6033297e471.png",
+  "slug": "community",
+  "visible": true
+ },
+ {
+  "id": 9445,
+  "name": ".NET desde cero (2026)",
+  "picture": "ea21e09c-eaf6-4624-aeff-384129b2638a.png",
+  "slug": "puntonet",
+  "visible": true
+ },
+ {
+  "id": 9511,
+  "name": "Control del estado y los datos en React",
+  "picture": "448fc1f6-7e2c-47eb-933f-6e2f2e8ecf7f.png",
+  "slug": "estado-react",
+  "visible": true
+ },
+ {
+  "id": 9412,
+  "name": "Affinity studio: diseño profesional sin suscripciones",
+  "picture": "82eed562-f290-485c-97b7-14ce6f237737.png",
+  "slug": "affinity-studio",
+  "visible": true
+ },
+ {
+  "id": 9280,
+  "name": "Ingeniería y análisis de datos con Databricks e IA",
+  "picture": "4351b7cd-49ca-4966-a8b9-959d8c3293c9.png",
+  "slug": "databricks",
+  "visible": true
+ },
+ {
+  "id": 9346,
+  "name": "React desde cero con IA (2026)",
+  "picture": "ff432ae3-00a6-4102-b6a4-aa7194564967.png",
+  "slug": "react",
+  "visible": true
+ },
+ {
+  "id": 9379,
+  "name": "Agentes de IA en local con Docker y MCP",
+  "picture": "f46ebec2-6d02-403f-b835-b4dc5ec68e31.png",
+  "slug": "docker-mcp",
+  "visible": true
+ },
+ {
+  "id": 9314,
+  "name": "Inteligencia Artificial para todos (2026)",
+  "picture": "4e37d843-e906-4694-89a5-7c310d965740.png",
+  "slug": "ia",
+  "visible": true
+ },
+ {
+  "id": 9181,
+  "name": "C# desde cero",
+  "picture": "35a6374d-63b3-4086-9cfa-aed775c08d82.png",
+  "slug": "csharp",
+  "visible": true
+ },
+ {
+  "id": 9115,
+  "name": "Agentes MCP con LangChain",
+  "picture": "d1982a8c-203e-4ff8-a7e3-0142ed4a33b3.png",
+  "slug": "mcp-langchain",
+  "visible": true
+ },
+ {
+  "id": 9082,
+  "name": "Crea agentes de voz con n8n",
+  "picture": "b71f4ad6-fb36-453c-9f56-d9342b25bcfa.png",
+  "slug": "agentes-n8n",
+  "visible": true
+ },
+ {
+  "id": 8983,
+  "name": "Ingeniería de datos para programadores",
+  "picture": "004f479a-8e91-4f85-aafd-196324973549.png",
+  "slug": "data-engineering",
+  "visible": true
+ },
+ {
+  "id": 8950,
+  "name": "Notion desde cero con IA",
+  "picture": "87a4ecb8-c5f8-4bcd-a4f5-63607e3b9353.png",
+  "slug": "notion",
+  "visible": true
+ },
+ {
+  "id": 8785,
+  "name": "Desarrollo full stack con IA",
+  "picture": "f57dc235-48f3-4c9a-a128-b16d2d61e50d.png",
+  "slug": "fullstack-ia",
+  "visible": true
+ },
+ {
+  "id": 8885,
+  "name": "Claude Code",
+  "picture": "c598aa9b-f894-41f9-bf1e-09e3d022bf14.png",
+  "slug": "claude-code",
+  "visible": true
+ },
+ {
+  "id": 8653,
+  "name": "Cómo crear tu propio LLM",
+  "picture": "3f81b8b6-d13e-4e38-83d1-3adbff73cad6.png",
+  "slug": "llm",
+  "visible": true
+ },
+ {
+  "id": 9148,
+  "name": "ChatGPT para todos. De cero a experto",
+  "picture": "9068f7df-a71a-4550-8ce5-ef1d134ccc2b.png",
+  "slug": "chatgpt",
+  "visible": true
+ },
+ {
+  "id": 9049,
+  "name": "Domina Hugging face desde cero",
+  "picture": "398f3a3b-4426-4515-ad8c-2edfa3cae3a8.png",
+  "slug": "huggingface",
+  "visible": true
+ },
+ {
+  "id": 8851,
+  "name": "Servicios de IA en Azure",
+  "picture": "3505dbcd-846d-4315-9b46-4eaafc87b30d.png",
+  "slug": "azure-ai",
+  "visible": true
+ },
+ {
+  "id": 7993,
+  "name": "Ingeniería de prompts para todos",
+  "picture": "bb60335f-7ab4-44f1-b935-28fd235c7744.png",
+  "slug": "prompts",
+  "visible": true
+ },
+ {
+  "id": 8818,
+  "name": "Aprende Machine Learning desde cero con Scikit Learn",
+  "picture": "b96ef0ed-f853-4805-842d-bb0f3c78834d.png",
+  "slug": "scikit-learn",
+  "visible": true
+ },
+ {
+  "id": 8752,
+  "name": "CI/CD con IA y GitHub Actions",
+  "picture": "3d92edff-6077-4cd6-86c2-62c186e0c334.png",
+  "slug": "github-actions",
+  "visible": true
+ },
+ {
+  "id": 8719,
+  "name": "Automatizalo TODO con n8n",
+  "picture": "d268bccc-a88a-4f39-9809-b94de94f134c.png",
+  "slug": "n8n",
+  "visible": true
+ },
+ {
+  "id": 8224,
+  "name": "Supabase, Backend as a Service",
+  "picture": "b323f870-5797-4e85-8945-ec5d202d20fe.png",
+  "slug": "supabase",
+  "visible": true
+ },
+ {
+  "id": 8489,
+  "name": "Microsoft Azure desde cero",
+  "picture": "c67a90f2-bdfc-40ce-9f47-df37d5a813e6.png",
+  "slug": "azure",
+  "visible": true
+ },
+ {
+  "id": 8521,
+  "name": "Domina las estructuras de datos con Inteligencia Artificial",
+  "picture": "f3994b40-4b03-4e97-8875-e236387caa1c.png",
+  "slug": "estructuras-datos",
+  "visible": true
+ },
+ {
+  "id": 8455,
+  "name": "Canva para negocios y marketing digital",
+  "picture": "682671c7-7d96-4efa-aed9-d5cd530e8845.png",
+  "slug": "canva-negocios",
+  "visible": true
+ },
+ {
+  "id": 8554,
+  "name": "Big Data con Apache Spark ",
+  "picture": "bdb2e22c-eba6-4c45-850d-6ac1f878d933.png",
+  "slug": "apache-spark",
+  "visible": true
+ },
+ {
+  "id": 8422,
+  "name": "Crea aplicaciones Angular del lado del servidor (SSR)",
+  "picture": "a63977c5-ce95-4a40-b3c8-deb0bd38d613.png",
+  "slug": "angular-ssr",
+  "visible": true
+ },
+ {
+  "id": 7894,
+  "name": "Programación desde cero con Inteligencia Artificial",
+  "picture": "8a182918-ab98-43ac-8882-07b273922985.png",
+  "slug": "programacion",
+  "visible": true
+ },
+ {
+  "id": 8389,
+  "name": "Análisis de Series Temporales en Negocios e inversiones",
+  "picture": "665f0dc1-5454-4b84-8e71-6f1d343c6360.png",
+  "slug": "series-temporales",
+  "visible": true
+ },
+ {
+  "id": 8158,
+  "name": "Fundamentos de Ingeniería de Datos",
+  "picture": "5d090793-2ebb-463a-bf0d-19bde93de508.png",
+  "slug": "ingenieria-datos",
+  "visible": true
+ },
+ {
+  "id": 8257,
+  "name": "RAG: Adapta la IA a tu información",
+  "picture": "f55dfaee-4461-49e2-a309-b479624747a0.png",
+  "slug": "rag",
+  "visible": true
+ },
+ {
+  "id": 7927,
+  "name": "Concurrencia y manejo de hilos en Java",
+  "picture": "05b0e717-4ff8-4482-9052-02219364f186.png",
+  "slug": "java-concurrencia",
+  "visible": true
+ },
+ {
+  "id": 8092,
+  "name": "Enrutamiento de redes (2025)",
+  "picture": "094c4985-1a3b-41d9-b0e8-d4af363a142f.png",
+  "slug": "enrutamiento",
+  "visible": true
+ },
+ {
+  "id": 8125,
+  "name": "Crea una app de reseñas para iOS con SwiftUI e Inteligencia Artificial",
+  "picture": "b29b7716-b25a-4d42-a1b5-cba1fb7b919f.png",
+  "slug": "app-swift",
+  "visible": true
+ },
+ {
+  "id": 7729,
+  "name": "Introducción a las arquitecturas limpias",
+  "picture": "532ccd1a-48ae-4012-97aa-0160bf8b2fe2.png",
+  "slug": "arquitectura-limpia",
+  "visible": true
+ },
+ {
+  "id": 7762,
+  "name": "Arquitectura hexagonal en Node.js",
+  "picture": "abf5fc87-093a-4aff-9736-417c333a8514.png",
+  "slug": "arquitectura-hexagonal",
+  "visible": true
+ },
+ {
+  "id": 7795,
+  "name": "Tu primer portafolio web profesional con Astro",
+  "picture": "3b6415b6-03ed-40c4-92a1-1b775b8f2a5d.png",
+  "slug": "astro-portafolio",
+  "visible": true
+ },
+ {
+  "id": 7960,
+  "name": "Vibe Coding para programadores",
+  "picture": "bde72ae2-beab-4356-b316-5d230be7d295.jpeg",
+  "slug": "vibecoding",
+  "visible": true
+ },
+ {
+  "id": 7564,
+  "name": "Creación de Apps con React Native ",
+  "picture": "183dbb3b-014f-44f3-b1ca-e9b348e1adbb.png",
+  "slug": "react-native",
+  "visible": true
+ },
+ {
+  "id": 7630,
+  "name": "Crea aplicaciones IA con Python y LangChain",
+  "picture": "31091a83-3d82-4fb3-8fb6-010b9af4d857.png",
+  "slug": "langchain",
+  "visible": true
+ },
+ {
+  "id": 7597,
+  "name": "Terraform desde cero",
+  "picture": "fe14b8a1-a743-4243-85a8-36f3d8b98857.png",
+  "slug": "terraform",
+  "visible": true
+ },
+ {
+  "id": 7828,
+  "name": "MCP: Conecta la IA con todo",
+  "picture": "f18b3237-9a34-4b2f-a113-1b45995664eb.png",
+  "slug": "mcp",
+  "visible": true
+ },
+ {
+  "id": 7498,
+  "name": "Desarrollo multiplataforma con Kotlin",
+  "picture": "61c94ddf-ccc2-4f59-928d-dc208f7721b9.png",
+  "slug": "kotlin-multiplatform",
+  "visible": true
+ },
+ {
+  "id": 7531,
+  "name": "Procesamiento de datos en Java con Streams y Lambdas",
+  "picture": "77d55f84-a996-4941-a67c-3c62c0b269be.png",
+  "slug": "java-streams-lambdas",
+  "visible": true
+ },
+ {
+  "id": 6904,
+  "name": "Creación de interfaces con SwiftUI",
+  "picture": "b76045e9-7746-4c56-986a-36e2b043708f.png",
+  "slug": "swiftui",
+  "visible": true
+ },
+ {
+  "id": 7399,
+  "name": "Hacking ético: Elevación de privilegios en Linux",
+  "picture": "7d810773-b366-4445-b890-f825eaa26cb9.png",
+  "slug": "seguridad-linux",
+  "visible": true
+ },
+ {
+  "id": 7432,
+  "name": "Crea y publica librerías en NPM",
+  "picture": "7fabf6d5-ff30-4a2c-a1f9-3bd7cd417b36.png",
+  "slug": "npm",
+  "visible": true
+ },
+ {
+  "id": 7234,
+  "name": "Canva desde cero (2025)",
+  "picture": "c6dea1c1-1439-4ed2-8c67-5de592531a22.png",
+  "slug": "canva",
+  "visible": true
+ },
+ {
+  "id": 7135,
+  "name": "Manejo de eventos en laravel",
+  "picture": "a1dd95a0-a13c-4275-a2ad-ad54922c6f29.png",
+  "slug": "eventos-laravel",
+  "visible": true
+ },
+ {
+  "id": 7267,
+  "name": "Astro desde cero",
+  "picture": "0334386e-87ce-4585-9f5b-34da1224c7af.png",
+  "slug": "astro",
+  "visible": true
+ },
+ {
+  "id": 7102,
+  "name": "Gestión reactiva en Angular con RxJS",
+  "picture": "bba18082-d847-4022-a873-6eda59047d22.jpeg",
+  "slug": "gestion-reactiva",
+  "visible": true
+ },
+ {
+  "id": 7069,
+  "name": "Análisis de datos en Python con NumPy y Pandas",
+  "picture": "259e30f7-691b-4f91-af97-cd3f5c924761.jpeg",
+  "slug": "analisis-python",
+  "visible": true
+ },
+ {
+  "id": 7003,
+  "name": "Pipelines CI/CD en Azure DevOps",
+  "picture": "6a313186-949a-483c-87e4-6baa444bf242.jpeg",
+  "slug": "ci-cd-azure",
+  "visible": true
+ },
+ {
+  "id": 6937,
+  "name": "Programación reactiva con Spring Boot",
+  "picture": "72cd181c-c5e2-4016-97e6-af0e28f9a263.jpeg",
+  "slug": "spring-boot",
+  "visible": true
+ },
+ {
+  "id": 7036,
+  "name": "Desarrolla apps interactivas con Nuxt y Gemini",
+  "picture": "0439999b-6c78-4aa3-865a-8600d8683576.jpeg",
+  "slug": "nuxt-gemini",
+  "visible": true
+ },
+ {
+  "id": 6970,
+  "name": "Microservicios con Nest.js",
+  "picture": "3295fa13-5a3c-48ef-8574-0befd6804f22.jpeg",
+  "slug": "microservicios-nest",
+  "visible": true
+ },
+ {
+  "id": 6739,
+  "name": "Desarrollo de apps Android con APIs REST ",
+  "picture": "4754fbff-50b4-414f-8237-5ce2bc5227b1.jpeg",
+  "slug": "apis-rest-android",
+  "visible": true
+ },
+ {
+  "id": 6543,
+  "name": "EDcamp 2024: Tu primera app con IA",
+  "picture": "d1044058-1867-4e3c-b412-75900b470528.jpeg",
+  "slug": "edcamp-2024-ia",
+  "visible": true
+ },
+ {
+  "id": 6872,
+  "name": "Automatización de servidores con Ansible",
+  "picture": "2d514f60-b9c2-4852-8ef8-a4837a375b49.jpeg",
+  "slug": "ansible",
+  "visible": true
+ },
+ {
+  "id": 6838,
+  "name": "Data science para negocios ",
+  "picture": "cd1f4b9a-2a29-4d71-845d-be8bc8004b0c.jpeg",
+  "slug": "data-science",
+  "visible": true
+ },
+ {
+  "id": 6805,
+  "name": "Redes Neuronales con PyTorch ",
+  "picture": "49bcb25e-14aa-479d-a261-1114dfbecfbb.png",
+  "slug": "pytorch",
+  "visible": true
+ },
+ {
+  "id": 6640,
+  "name": "Desarrolla un sistema de reservas con Spring Boot y Angular",
+  "picture": "77f0da3b-ece5-4bff-ad67-500ad15f3584.png",
+  "slug": "apis-spring-angular",
+  "visible": true
+ },
+ {
+  "id": 6706,
+  "name": "Creación de imágenes en Midjourney",
+  "picture": "af740bdf-650a-422a-b7be-6e0220471f23.jpeg",
+  "slug": "midjourney",
+  "visible": true
+ },
+ {
+  "id": 6607,
+  "name": "Angular avanzado ",
+  "picture": "f53bdf5e-bdf6-413b-80d4-2e58ed023591.jpeg",
+  "slug": "angular-avanzado",
+  "visible": true
+ },
+ {
+  "id": 6475,
+  "name": "Adobe Firefly, la IA generativa de Adobe",
+  "picture": "c3b16037-8c2b-40d7-814c-2e520f6f898b.jpeg",
+  "slug": "firefly",
+  "visible": true
+ },
+ {
+  "id": 6574,
+  "name": "Nest.js desde cero (2024)",
+  "picture": "32517612-e615-4d3c-88a7-feafa53f08c8.png",
+  "slug": "nest",
+  "visible": true
+ },
+ {
+  "id": 6442,
+  "name": "Desarrolla un Sistema de pedidos con Laravel 11",
+  "picture": "809bbf0b-a5f6-4a69-acff-230178f8f0a5.jpeg",
+  "slug": "laravel-aplicacion",
+  "visible": true
+ },
+ {
+  "id": 6508,
+  "name": "Introducción al Testing E2E ",
+  "picture": "ce567549-ae8f-4ceb-a0b0-860259a7f21a.png",
+  "slug": "testing-java",
+  "visible": true
+ },
+ {
+  "id": 6377,
+  "name": "Crea tu primer videojuego con Construct 3",
+  "picture": "0ad71cb0-8168-4c41-bbb7-07d48d3a358b.png",
+  "slug": "construct3",
+  "visible": true
+ },
+ {
+  "id": 6343,
+  "name": "CI/CD con CircleCI y Jenkins",
+  "picture": "e0ec088b-2473-4d40-b6f9-8b639a293e54.png",
+  "slug": "jenkins-circleci",
+  "visible": true
+ },
+ {
+  "id": 6310,
+  "name": "Pruebas de carga y rendimiento con JMeter",
+  "picture": "efd02050-68b5-44b2-b170-b351005b84a8.png",
+  "slug": "jmeter",
+  "visible": true
+ },
+ {
+  "id": 6409,
+  "name": "Kubernetes desde cero (2024)",
+  "picture": "bb72beb5-6864-4aa3-be05-3efd6b0db358.png",
+  "slug": "kubernetes",
+  "visible": true
+ },
+ {
+  "id": 6277,
+  "name": "Manejo de datos con Swift",
+  "picture": "dbb7a392-d3cd-4622-a896-582f2cac90d4.png",
+  "slug": "swift-datos",
+  "visible": true
+ },
+ {
+  "id": 6244,
+  "name": "¿Cómo publicar tu app en Google Play?",
+  "picture": "10287510-9ee7-46d9-9958-da2498596034.png",
+  "slug": "google-play",
+  "visible": true
+ },
+ {
+  "id": 6212,
+  "name": "Angular desde cero (2024)",
+  "picture": "6789cdfc-a48d-46ce-878e-02b2c3939dba.png",
+  "slug": "angular",
+  "visible": true
+ },
+ {
+  "id": 6178,
+  "name": "Introducción a la Arquitectura de Eventos",
+  "picture": "7524b475-7e2d-47e5-af91-d82b76b36589.png",
+  "slug": "arquitectura-eventos",
+  "visible": true
+ },
+ {
+  "id": 6145,
+  "name": "Nuxt desde cero",
+  "picture": "d2891f36-8bfe-4e8f-aaa6-ada802b312ea.png",
+  "slug": "nuxt",
+  "visible": true
+ },
+ {
+  "id": 6079,
+  "name": "Informática forense en servidores",
+  "picture": "a57f41cd-a211-44b6-95f4-b0801e915e56.png",
+  "slug": "informatica-forense",
+  "visible": true
+ },
+ {
+  "id": 6046,
+  "name": "Docker desde cero (2024)",
+  "picture": "5cb9f406-db17-43b0-92f2-895e338f0869.png",
+  "slug": "docker",
+  "visible": true
+ },
+ {
+  "id": 6013,
+  "name": "Conmutación de redes (2024)",
+  "picture": "ae22ffec-78dd-426e-8fbb-077cc2ebfbef.png",
+  "slug": "lan",
+  "visible": true
+ },
+ {
+  "id": 6112,
+  "name": "Introducción a Chrome DevTools ",
+  "picture": "c30af74e-44cc-4b5f-8f1d-96dd6d834418.png",
+  "slug": "chrome-devtools",
+  "visible": true
+ },
+ {
+  "id": 5980,
+  "name": "Gestión de bases de datos con AWS: DynamoDB, RDS y Aurora",
+  "picture": "c1b254c7-6c79-42f2-9e22-0c64707e5e06.png",
+  "slug": "db-aws",
+  "visible": true
+ },
+ {
+  "id": 5816,
+  "name": "Java desde Cero 2024",
+  "picture": "348e49ff-3209-4338-901b-fd61bcf2f20e.png",
+  "slug": "java",
+  "visible": true
+ },
+ {
+  "id": 5947,
+  "name": "C++ desde cero",
+  "picture": "c498682a-3622-4f5e-80bc-2cc299a47f89.png",
+  "slug": "c-plus-plus",
+  "visible": true
+ },
+ {
+  "id": 5881,
+  "name": "Pruebas de integración con Java (Wiremock y TestContainers)",
+  "picture": "017687e1-3ba9-4e1b-b2a8-2a352ce65295.png",
+  "slug": "int-testing-java",
+  "visible": true
+ },
+ {
+  "id": 5783,
+  "name": "Swift desde cero",
+  "picture": "9646c64a-c008-4f99-82f0-e7c263ef7561.png",
+  "slug": "swift",
+  "visible": true
+ },
+ {
+  "id": 5848,
+  "name": "Tu primer sitio web sin código con Framer",
+  "picture": "0850b7e7-765a-4ade-aa63-cb0a86df1e80.png",
+  "slug": "framer",
+  "visible": true
+ },
+ {
+  "id": 5749,
+  "name": "Manejo del estado con Pinia, el sucesor de Vuex",
+  "picture": "05f873d7-b463-4536-be76-55ea91c6ecbd.png",
+  "slug": "pinia",
+  "visible": true
+ },
+ {
+  "id": 5321,
+  "name": "CSS desde cero (2024)",
+  "picture": "656d4405-191d-40c1-a168-2723dfeacc45.png",
+  "slug": "css",
+  "visible": true
+ },
+ {
+  "id": 5650,
+  "name": "Concurrencia en Python",
+  "picture": "b5e7fe62-69fc-40f3-88d6-5a8d93d70e1f.png",
+  "slug": "python-concurrency",
+  "visible": true
+ },
+ {
+  "id": 5716,
+  "name": "Amazon EC2 (AWS Elastic Compute Cloud)",
+  "picture": "1c7b4a55-954a-4deb-9d29-aaee955adf1e.jpeg",
+  "slug": "ec2",
+  "visible": true
+ },
+ {
+  "id": 5683,
+  "name": "Extracción de Datos con Web Scraping en Python y Node.JS",
+  "picture": "3f70f84d-3839-4236-b364-b7e90b338906.jpeg",
+  "slug": "webscraping-python-node",
+  "visible": true
+ },
+ {
+  "id": 5584,
+  "name": "Pruebas unitarias con Java (Junit y Mockito)",
+  "picture": "9f096b9d-0399-4fb0-a89b-f67e6d904283.png",
+  "slug": "unit-testing-java",
+  "visible": true
+ },
+ {
+  "id": 5485,
+  "name": "Interfaces nativas en Android con Jetpack Compose",
+  "picture": "2d58ce63-3af4-4dc7-86b1-c767627c1caf.png",
+  "slug": "jetpack-compose",
+  "visible": true
+ },
+ {
+  "id": 5452,
+  "name": "Crea tu primera App con MIT App Inventor",
+  "picture": "72d6f740-e904-41f6-834a-adf6bd5217e8.jpeg",
+  "slug": "mit-app-inventor",
+  "visible": true
+ },
+ {
+  "id": 5419,
+  "name": "Sistemas de diseño desde cero",
+  "picture": "8f721424-28b4-49be-926c-fb594102680c.png",
+  "slug": "sistemas-diseño",
+  "visible": true
+ },
+ {
+  "id": 5353,
+  "name": "Vue.Js desde cero 2024",
+  "picture": "70e0dde8-b0c3-4814-bc3a-51f3f33c5bad.png",
+  "slug": "vuejs",
+  "visible": true
+ },
+ {
+  "id": 5254,
+  "name": "Domain Driven Design (DDD)",
+  "picture": "4f55c006-21c4-4b91-b1ce-8ba4d5721874.png",
+  "slug": "ddd",
+  "visible": true
+ },
+ {
+  "id": 5287,
+  "name": "Bases de datos con Java y Spring Data",
+  "picture": "b5c0ee4c-304b-4cc9-b8f1-3be8baa89594.png",
+  "slug": "db-java",
+  "visible": true
+ },
+ {
+  "id": 5221,
+  "name": "¿Cómo desplegar tus aplicaciones web? (deploy)",
+  "picture": "f28ec44d-4c0a-46eb-9310-c14fdc5616b9.png",
+  "slug": "deploy",
+  "visible": true
+ },
+ {
+  "id": 5122,
+  "name": "HTML desde cero  (2024)",
+  "picture": "c32aad4d-6dd6-4ae5-aa86-8254069988df.png",
+  "slug": "html",
+  "visible": true
+ },
+ {
+  "id": 5188,
+  "name": "Desarrollo de apps con Firebase",
+  "picture": "d660fb87-83de-4890-ab7d-84ee9371ddd0.png",
+  "slug": "firebase",
+  "visible": true
+ },
+ {
+  "id": 5089,
+  "name": "Autenticación con JSON Web Tokens (JWT)",
+  "picture": "cd224d97-9f7a-41b5-a34c-9593255a3e39.png",
+  "slug": "jwt",
+  "visible": true
+ },
+ {
+  "id": 5056,
+  "name": "Microservicios con Java y Spring Boot",
+  "picture": "d60325fc-9670-423c-9329-baf9e73e2540.png",
+  "slug": "microservicios-java",
+  "visible": true
+ },
+ {
+  "id": 5023,
+  "name": "Testing en PHP con Laravel",
+  "picture": "b2e8af66-34f9-4c7d-b57c-5c002b7a81fd.jpeg",
+  "slug": "testing-laravel",
+  "visible": true
+ },
+ {
+  "id": 4990,
+  "name": "Three.js desde cero",
+  "picture": "15235fa0-15ae-4ed9-86eb-fa3389f89607.png",
+  "slug": "threejs",
+  "visible": true
+ },
+ {
+  "id": 4957,
+  "name": "SOLID y arquitectura hexagonal ",
+  "picture": "19f46b2a-03f5-4c65-bf7e-fd2f5c648119.png",
+  "slug": "solid",
+  "visible": true
+ },
+ {
+  "id": 4924,
+  "name": "Python avanzado ",
+  "picture": "56bf36ea-e182-4f0c-b2b8-3383d91db18b.png",
+  "slug": "python-avanzado",
+  "visible": true
+ },
+ {
+  "id": 4891,
+  "name": "Dart desde cero 2023",
+  "picture": "c67d116f-4327-4872-ac11-53bffa0b410a.jpeg",
+  "slug": "dart",
+  "visible": true
+ },
+ {
+  "id": 4858,
+  "name": "Gramática del Inglés: ¿Cómo mejorar tu comunicación?",
+  "picture": "12c8d71c-a714-454f-929c-8c39ae52fd81.png",
+  "slug": "ingles-intermedio",
+  "visible": true
+ },
+ {
+  "id": 4826,
+  "name": "Node.Js desde cero",
+  "picture": "f6bce450-f6c2-4c83-8d1a-ff48c1cb8b1a.png",
+  "slug": "nodejs",
+  "visible": true
+ },
+ {
+  "id": 4792,
+  "name": "Git desde cero (2023)",
+  "picture": "1b0ca9a1-6c36-4d2f-906d-b632ac9d7ea2.png",
+  "slug": "git",
+  "visible": true
+ },
+ {
+  "id": 4726,
+  "name": "Creación de imágenes con IA",
+  "picture": "c817b88f-435c-4251-812a-99e55de842d3.png",
+  "slug": "ai-imagenes",
+  "visible": true
+ },
+ {
+  "id": 4694,
+  "name": "Tiempos verbales en inglés",
+  "picture": "18f85e62-e9dc-4114-9778-6944aaa7f485.png",
+  "slug": "ingles-gramatica",
+  "visible": true
+ },
+ {
+  "id": 4660,
+  "name": "Introducción a la Programación Orientada a Objetos (Gratis)",
+  "picture": "90315420-a800-492c-8a82-a72f49d6588f.png",
+  "slug": "poo",
+  "visible": true
+ },
+ {
+  "id": 90,
+  "name": "Test Driven Development (TDD)",
+  "picture": "a7e195d6-4d6d-4563-bcd6-1bddb6d69a48.png",
+  "slug": "tdd",
+  "visible": true
+ },
+ {
+  "id": 4594,
+  "name": "Programación Orientada a Objetos con Python ",
+  "picture": "e1c9a6e9-4345-46db-afeb-eb36cac82877.png",
+  "slug": "poo-python",
+  "visible": true
+ },
+ {
+  "id": 4241,
+  "name": "Fundamentos de AWS 2023 ",
+  "picture": "28a9af3c-ebc6-4672-9c06-94efaacf3c49.png",
+  "slug": "aws",
+  "visible": true
+ },
+ {
+  "id": 4495,
+  "name": "Creación de API Rest con Django",
+  "picture": "43781be1-3adc-4a63-9956-17f7ee1da5d0.png",
+  "slug": "apis-django",
+  "visible": true
+ },
+ {
+  "id": 4462,
+  "name": "Power BI con DAX: Análisis de datos avanzado ",
+  "picture": "a49c221a-256b-4404-9cfa-a7c8a4311f82.png",
+  "slug": "dax",
+  "visible": true
+ },
+ {
+  "id": 4429,
+  "name": "Crea un clon de Spotify con Tailwind",
+  "picture": "90f34110-863f-429e-ae13-6ab9c45fa1dc.png",
+  "slug": "tailwind-clon",
+  "visible": true
+ },
+ {
+  "id": 4396,
+  "name": "Visualización de datos con Tableau",
+  "picture": "f1c1a233-d2b5-4b78-af30-ff3a3b9d2e17.png",
+  "slug": "tableau",
+  "visible": true
+ },
+ {
+  "id": 4363,
+  "name": "Base de datos con PostgreSQL ",
+  "picture": "0158e333-f232-426f-8923-b351ac0fd49f.png",
+  "slug": "postgresql",
+  "visible": true
+ },
+ {
+  "id": 4330,
+  "name": "¿Cómo conversar en inglés? ",
+  "picture": "a548d03b-1b82-4412-b630-8c9841986470.png",
+  "slug": "ingles-conversacional",
+  "visible": true
+ },
+ {
+  "id": 4198,
+  "name": "Manejo del DOM con JavaScript ",
+  "picture": "74dc65c9-09a9-4464-b741-33b3da8a9323.png",
+  "slug": "js-dom",
+  "visible": true
+ },
+ {
+  "id": 4168,
+  "name": "Go desde cero (2023)",
+  "picture": "e2c5d9bc-1a79-4d37-9077-d69c7d61767b.png",
+  "slug": "go",
+  "visible": true
+ },
+ {
+  "id": 4099,
+  "name": "Fundamentos de redes ",
+  "picture": "e529dbb7-d9da-4e5c-a2f8-10aa52b2c190.png",
+  "slug": "redes",
+  "visible": true
+ },
+ {
+  "id": 4000,
+  "name": "Crea un ecommerce con Django",
+  "picture": "7cff4aee-8de9-4fc6-b1df-af45de7b0df7.png",
+  "slug": "django-ecommerce",
+  "visible": true
+ },
+ {
+  "id": 4066,
+  "name": "Automatización de pruebas con Cypress",
+  "picture": "24ee4f36-bed5-4011-819e-3c921c95a5aa.png",
+  "slug": "cypress",
+  "visible": true
+ },
+ {
+  "id": 4033,
+  "name": "Python desde cero 2023 ",
+  "picture": "22b4eb1a-aa12-435b-9537-7b88911506c6.png",
+  "slug": "python",
+  "visible": true
+ },
+ {
+  "id": 3804,
+  "name": "Android desde cero 2023 ",
+  "picture": "bf604a66-3986-4483-86c6-3ecd9db26aaf.png",
+  "slug": "android",
+  "visible": true
+ },
+ {
+  "id": 3934,
+  "name": "Desarrollo de apps con Vue 3 y TypeScript ",
+  "picture": "7f85dd19-d72e-4e25-98fb-97856147c89f.png",
+  "slug": "vue-typescript",
+  "visible": true
+ },
+ {
+  "id": 3872,
+  "name": "Introducción a la ciberseguridad  (2023)",
+  "picture": "2ff3a7e6-965b-4898-b75a-48450580edaf.png",
+  "slug": "ciberseguridad",
+  "visible": true
+ },
+ {
+  "id": 3903,
+  "name": "Creación de APIs en PHP con Laravel",
+  "picture": "8f0b773e-25ea-49d7-9a98-b68ad43eb16f.jpeg",
+  "slug": "apis-laravel",
+  "visible": true
+ },
+ {
+  "id": 3967,
+  "name": "Photoshop desde cero ",
+  "picture": "961080be-37ba-4888-b267-143e8392eaa4.jpg",
+  "slug": "photoshop",
+  "visible": true
+ },
+ {
+  "id": 3836,
+  "name": "Componentes de Figma",
+  "picture": "c7279366-3a9a-439a-9ad9-af036b62178a.png",
+  "slug": "figma-componentes",
+  "visible": true
+ },
+ {
+  "id": 3670,
+  "name": "Desarrollo web con Django ",
+  "picture": "a55eedcb-5dcc-4007-aa00-5b596fb286c8.png",
+  "slug": "django",
+  "visible": true
+ },
+ {
+  "id": 3769,
+  "name": "Crea aplicaciones de escritorio con Electron.js ",
+  "picture": "058b0c7c-aa2f-4d22-902b-0abbed87f4cc.png",
+  "slug": "electron",
+  "visible": true
+ },
+ {
+  "id": 3736,
+  "name": "Gestión de proyectos Scrum con Jira ",
+  "picture": "899f0208-2f12-40cb-8ea4-87a18a05a9c2.png",
+  "slug": "scrum-jira",
+  "visible": true
+ },
+ {
+  "id": 3704,
+  "name": "Flutter desde cero ",
+  "picture": "3d535c9e-e812-4f6a-afc2-be7107c992b9.png",
+  "slug": "flutter",
+  "visible": true
+ },
+ {
+  "id": 3473,
+  "name": "Tu primer ecommerce con Go",
+  "picture": "dad40280-02d8-4cd3-b665-6491a3f40acd.png",
+  "slug": "ecommerce-go",
+  "visible": true
+ },
+ {
+  "id": 3638,
+  "name": "Introducción a DevOps",
+  "picture": "1d29c9be-3911-4ef2-aa20-55fffe00eef2.jpg",
+  "slug": "devops",
+  "visible": true
+ },
+ {
+  "id": 3472,
+  "name": "Crea una tienda online con React",
+  "picture": "a7ba403e-624f-417e-bd49-bae3b557ca17.jpg",
+  "slug": "ecommerce-react",
+  "visible": true
+ },
+ {
+  "id": 3604,
+  "name": "Crea tu sitio web sin código con Webflow",
+  "picture": "6d08b5aa-2ce5-4c5c-bdde-33c89431f867.jpg",
+  "slug": "webflow",
+  "visible": true
+ },
+ {
+  "id": 3571,
+  "name": "PHP 8 desde cero ",
+  "picture": "10caad5c-6b94-410c-921e-0f341d4e6115.png",
+  "slug": "php",
+  "visible": true
+ },
+ {
+  "id": 3441,
+  "name": "Figma desde cero ",
+  "picture": "2552912c-f922-4ec5-b221-3ab9dd5eca9b.png",
+  "slug": "figma",
+  "visible": true
+ },
+ {
+  "id": 3538,
+  "name": "Gestión de trabajo en equipo con Jira",
+  "picture": "3b96d130-ada0-4c9a-af68-2d5ce89830fb.png",
+  "slug": "jira",
+  "visible": true
+ },
+ {
+  "id": 3406,
+  "name": "Creación de API REST con Node.js",
+  "picture": "2a9110bb-f14e-45f7-a6e5-6caecd8267d6.png",
+  "slug": "apis-nodejs",
+  "visible": true
+ },
+ {
+  "id": 3341,
+  "name": "TypeScript desde cero",
+  "picture": "d5a5ad33-b630-4edb-a098-167ccd5b7207.png",
+  "slug": "typescript",
+  "visible": true
+ },
+ {
+  "id": 3307,
+  "name": "WebSockets desde cero",
+  "picture": "a7d55229-1fb8-4646-9cb7-86d6c6b41379.png",
+  "slug": "websockets",
+  "visible": true
+ },
+ {
+  "id": 3241,
+  "name": "Hacking ético",
+  "picture": "4fd4f7cb-51bb-4997-a9e9-fbf1fefe9b52.png",
+  "slug": "hacking-etico",
+  "visible": true
+ },
+ {
+  "id": 3274,
+  "name": "Consumo de APIs en Python con Request",
+  "picture": "fb482f57-1e9b-4075-87db-067cab0660a3.png",
+  "slug": "consumoapis-python",
+  "visible": true
+ },
+ {
+  "id": 3208,
+  "name": "Técnicas predictivas para análisis de datos",
+  "picture": "2e77899c-a8cd-4954-8950-23404648fc2c.png",
+  "slug": "predictiva",
+  "visible": true
+ },
+ {
+  "id": 3175,
+  "name": "Inglés para todos",
+  "picture": "5e2aab04-d7f4-418a-8eb0-171194531d5d.png",
+  "slug": "ingles",
+  "visible": true
+ },
+ {
+  "id": 3143,
+  "name": "Crea tu primera app con Laravel",
+  "picture": "3bb833f6-d6f6-4aef-848d-922dcaa9402a.png",
+  "slug": "app-laravel",
+  "visible": true
+ },
+ {
+  "id": 3043,
+  "name": "Affinity Photo desde cero",
+  "picture": "5a1562e9-3090-4091-bbac-63a683ca8870.png",
+  "slug": "affinity-photo",
+  "visible": true
+ },
+ {
+  "id": 3011,
+  "name": "Desarrollo web avanzado con Flask",
+  "picture": "c28c4792-2a8d-4987-a361-0f3ced1e6562.png",
+  "slug": "flask-avanzado",
+  "visible": true
+ },
+ {
+  "id": 3076,
+  "name": "Ajax desde cero",
+  "picture": "13728245-c59d-4f37-966d-eca63fc08248.png",
+  "slug": "ajax",
+  "visible": true
+ },
+ {
+  "id": 3010,
+  "name": "GitLab para programadores",
+  "picture": "abc74b10-3313-432d-bece-726182a3835b.png",
+  "slug": "gitlab",
+  "visible": true
+ },
+ {
+  "id": 2977,
+  "name": "Comunicación efectiva en equipo con Slack",
+  "picture": "64ca5637-f25b-470d-b2c0-37802f09c98e.png",
+  "slug": "slack",
+  "visible": true
+ },
+ {
+  "id": 2878,
+  "name": "¿Cómo presentar reportes de datos?",
+  "picture": "376483c8-630d-47f6-8966-045284c34296.png",
+  "slug": "data",
+  "visible": true
+ },
+ {
+  "id": 2944,
+  "name": "GitHub para programadores",
+  "picture": "f881dc4b-0a5e-4398-8e42-0a080c6c4238.png",
+  "slug": "github",
+  "visible": true
+ },
+ {
+  "id": 2680,
+  "name": "¿Cómo planificar la estrategia de tu negocio?",
+  "picture": "c9fd410c-feb2-40c5-8e25-092323e0e966.png",
+  "slug": "estrategia",
+  "visible": true
+ },
+ {
+  "id": 2911,
+  "name": "Bases de datos SQL con Oracle Database",
+  "picture": "f9fb04aa-f55d-41f3-ab10-cae1cd73344e.png",
+  "slug": "oracle",
+  "visible": true
+ },
+ {
+  "id": 2482,
+  "name": "Marketing digital desde cero",
+  "picture": "09d0d5f4-a01a-4a69-8960-94aea15e91f2.png",
+  "slug": "marketing-digital",
+  "visible": true
+ },
+ {
+  "id": 2713,
+  "name": "Email marketing: ¿Cómo vender más con el correo electrónico?",
+  "picture": "6cb350bd-1e3d-4971-91c7-bd78dd093270.png",
+  "slug": "email-marketing",
+  "visible": true
+ },
+ {
+  "id": 2845,
+  "name": "Creación de APIs en Python con FastAPI ",
+  "picture": "be61a409-128e-47c9-a7bf-f05ca2986318.png",
+  "slug": "apis-python",
+  "visible": true
+ },
+ {
+  "id": 2812,
+  "name": "React Hooks con TypeScript",
+  "picture": "24cf4d03-6a43-4a73-b2b9-338a4a62e2d2.png",
+  "slug": "react-hooks",
+  "visible": true
+ },
+ {
+  "id": 2614,
+  "name": "Desarrollo web con Flask",
+  "picture": "69b5402f-9991-4af3-814f-0c23f124c1c5.png",
+  "slug": "flask",
+  "visible": true
+ },
+ {
+  "id": 2779,
+  "name": "Código JavaScript estandarizado con ESlint y Prettier",
+  "picture": "c6e5399d-bcbd-4677-85e0-5302a24d75a4.png",
+  "slug": "codigo-estandarizado-js",
+  "visible": true
+ },
+ {
+  "id": 2746,
+  "name": "Laravel desde cero",
+  "picture": "5379038f-72ff-42a8-8ce7-e4ca0e47a04b.jpeg",
+  "slug": "laravel",
+  "visible": true
+ },
+ {
+  "id": 2548,
+  "name": "Conecta apps y automatiza tareas con Zapier",
+  "picture": "ad524a17-37d6-4feb-af4f-763c3cf9be28.jpg",
+  "slug": "zapier",
+  "visible": true
+ },
+ {
+  "id": 2647,
+  "name": "Programación Reactiva con RxJS",
+  "picture": "57aaa16c-d494-4db8-b6b9-bb7297afe4ee.png",
+  "slug": "programacion-reactiva",
+  "visible": true
+ },
+ {
+  "id": 2581,
+  "name": "¿Cómo crecer en tiktok?",
+  "picture": "5505f19a-0653-4a24-82e6-04038190f104.jpg",
+  "slug": "tiktok",
+  "visible": true
+ },
+ {
+  "id": 2449,
+  "name": "Crea tu primer videojuego con Unity y PlayFab",
+  "picture": "62ec1232-f4aa-4996-b563-bfbdd5e6ee26.jpg",
+  "slug": "amongs-us",
+  "visible": true
+ },
+ {
+  "id": 2416,
+  "name": "Pentesting: Detecta y explota vulnerabilidades ",
+  "picture": "7ce8701f-5c15-4589-8e12-b6d8f56bc45e.png",
+  "slug": "pentesting-avanzado",
+  "visible": true
+ },
+ {
+  "id": 2350,
+  "name": "Realidad aumentada con Spark AR Studio",
+  "picture": "3023eb63-6396-48b9-969a-2c50a3819b24.png",
+  "slug": "spark",
+  "visible": true
+ },
+ {
+  "id": 2351,
+  "name": "Testing con Vue 3",
+  "picture": "75715d17-7b33-40a0-8520-e3b760c4dfb4.png",
+  "slug": "testing-vue",
+  "visible": true
+ },
+ {
+  "id": 2317,
+  "name": "Creando una app de películas con React y TypeScript",
+  "picture": "7ba3833d-90eb-4846-9960-680f12b78114.png",
+  "slug": "react-typescript",
+  "visible": true
+ },
+ {
+  "id": 2186,
+  "name": "Introducción al Pentesting",
+  "picture": "a66a6b13-cab8-4297-8d9e-284b3e809c97.jpg",
+  "slug": "pentesting",
+  "visible": true
+ },
+ {
+  "id": 2251,
+  "name": "Fundamentos de Big Data",
+  "picture": "31314027-11e6-4d45-b87e-34311cc04b4c.png",
+  "slug": "big-data",
+  "visible": true
+ },
+ {
+  "id": 2218,
+  "name": "Excel desde cero",
+  "picture": "506ead68-9257-44c7-8ff8-2d0c320b99dd.jpg",
+  "slug": "excel",
+  "visible": true
+ },
+ {
+  "id": 2187,
+  "name": "Implementa una infraestructura de Kubernetes con EKS en Amazon Web Services",
+  "picture": "09570cd3-9666-4fa6-8aaa-173cf4571224.png",
+  "slug": "kubernetes-aws",
+  "visible": true
+ },
+ {
+  "id": 1954,
+  "name": "¿Cómo funciona la tecnología? El software y la programación (Gratis)",
+  "picture": "cdd6d2b5-2d50-49f5-8cbd-9e17f29e9ed8.jpg",
+  "slug": "tecnologia-programacion-2022",
+  "visible": true
+ },
+ {
+  "id": 2153,
+  "name": "SQL Server para programadores",
+  "picture": "f36ce005-2c52-4d15-b4b8-e11290c81142.jpg",
+  "slug": "sql-server",
+  "visible": true
+ },
+ {
+  "id": 2156,
+  "name": "Tailwind CSS desde cero",
+  "picture": "44201488-a2cc-4e19-9ba2-f13c407a0622.jpg",
+  "slug": "tailwind",
+  "visible": true
+ },
+ {
+  "id": 2087,
+  "name": " Liderazgo para principiantes",
+  "picture": "701a7931-90a4-472d-a33d-1153a47a966a.png",
+  "slug": "liderazgo",
+  "visible": true
+ },
+ {
+  "id": 2086,
+  "name": "Miro, la pizarra digital para trabajo remoto",
+  "picture": "e80b752a-cd89-40f7-8815-f37d8c83b424.jpg",
+  "slug": "miro",
+  "visible": true
+ },
+ {
+  "id": 1987,
+  "name": "Inteligencia Artificial con IBM Watson",
+  "picture": "64ea23f2-e4cc-4d00-a2c0-cf862475c50e.png",
+  "slug": "ibm-watson",
+  "visible": true
+ },
+ {
+  "id": 1825,
+  "name": "Introducción a la arquitectura de microservicios",
+  "picture": "a828ca2b-c413-4cb9-9382-395a02197a4c.png",
+  "slug": "microservicios",
+  "visible": true
+ },
+ {
+  "id": 1894,
+  "name": "Testing con JavaScript",
+  "picture": "0ee9349f-f9c3-4a83-93f7-d697fba965b4.jpg",
+  "slug": "testing-js",
+  "visible": true
+ },
+ {
+  "id": 1922,
+  "name": "¿Cómo cotizar tus proyectos? Parte 2",
+  "picture": "8ffa02cf-4297-4af8-9d45-5cf44c6bb019.png",
+  "slug": "cotizar-proyecto2",
+  "visible": true
+ },
+ {
+  "id": 1757,
+  "name": "Ejercicios de lógica de programación",
+  "picture": "4f22b6c4-8cbf-43fb-a6b2-0fb6dd2924b4.png",
+  "slug": "logica",
+  "visible": true
+ },
+ {
+  "id": 1822,
+  "name": "Power BI desde cero",
+  "picture": "becf0223-167f-4b5d-acbe-db1e7cc93453.png",
+  "slug": "power-bi",
+  "visible": true
+ },
+ {
+  "id": 1855,
+  "name": "¿Cómo funciona la tecnología? 1. Computadoras y Smartphones (Gratis)",
+  "picture": "90220572-022a-4dcf-b664-555782c845ab.jpg",
+  "slug": "tecnologia-computadoras",
+  "visible": true
+ },
+ {
+  "id": 1789,
+  "name": "Fundamentos de ciberseguridad",
+  "picture": "aa74b7be-edba-4f7f-b6b6-56f20fa310aa.png",
+  "slug": "ciberseguridad-empresas",
+  "visible": true
+ },
+ {
+  "id": 1723,
+  "name": "Introducción a la terminal (Gratis)",
+  "picture": "fd3a82f9-16e7-496a-8e05-b3f5ee4b7f93.png",
+  "slug": "terminal-linux",
+  "visible": true
+ },
+ {
+  "id": 1361,
+  "name": "Google App Engine desde cero",
+  "picture": "375befd4-5198-45a8-9288-a4ba751ef045.png",
+  "slug": "gae",
+  "visible": true
+ },
+ {
+  "id": 1525,
+  "name": "Diseña tu E-commerce con la metodología UX",
+  "picture": "0ab79f0f-b1fc-4134-a043-3a4a2d03a3ed.png",
+  "slug": "practical-ux",
+  "visible": true
+ },
+ {
+  "id": 1756,
+  "name": "Redes neuronales con TensorFlow",
+  "picture": "18718a50-fe59-4f06-9042-3f2c88320717.png",
+  "slug": "tensorflow",
+  "visible": true
+ },
+ {
+  "id": 1132,
+  "name": "Preparación y limpieza de datos para análisis",
+  "picture": "28e1dd5c-b52d-4e21-8aa7-fe0411685b0f.png",
+  "slug": "data-cleaning",
+  "visible": true
+ },
+ {
+  "id": 1624,
+  "name": "Formularios con React",
+  "picture": "bea68093-bc25-4492-8244-b9c2a1b31e26.png",
+  "slug": "react-formularios",
+  "visible": true
+ },
+ {
+  "id": 1558,
+  "name": "Crea y prueba tus APIs con Postman",
+  "picture": "1c2ff3b5-8420-4f6b-abd0-18dc22667705.png",
+  "slug": "postman",
+  "visible": true
+ },
+ {
+  "id": 1460,
+  "name": "Fundamentos de GCP (Google Cloud Platform)",
+  "picture": "33d0ca7f-ae71-4a0b-834f-93540b957442.png",
+  "slug": "gcp",
+  "visible": true
+ },
+ {
+  "id": 1430,
+  "name": "IoT desde Cero",
+  "picture": "be73737b-0afd-4135-81fb-acc7d07ffd94.png",
+  "slug": "iot",
+  "visible": true
+ },
+ {
+  "id": 1429,
+  "name": "AWS Lambda y API Gateway",
+  "picture": "d697acab-dd70-4964-a37f-63d073596648.png",
+  "slug": "aws-lambda",
+  "visible": true
+ },
+ {
+  "id": 1492,
+  "name": "Fundamentos de Azure DevOps",
+  "picture": "896b2f77-b7a5-4cc3-80e8-c528886b54c9.png",
+  "slug": "azure-devops",
+  "visible": true
+ },
+ {
+  "id": 1360,
+  "name": "Análisis y presentación de datos con Python",
+  "picture": "1ef9e79a-7f1b-40ab-b441-02d782b2a23d.png",
+  "slug": "python-datos",
+  "visible": true
+ },
+ {
+  "id": 1162,
+  "name": "Almacenamiento, seguridad, monitoreo y optimización con Microsoft Azure",
+  "picture": "d05768f9-9950-4562-a8e1-d1f9a09d453c.png",
+  "slug": "azure-solutions",
+  "visible": true
+ },
+ {
+  "id": 1131,
+  "name": " Crea tu primer podcast",
+  "picture": "0dcafc38-c1e0-4efc-bd7f-7b07c8e09433.png",
+  "slug": "podcast",
+  "visible": true
+ },
+ {
+  "id": 832,
+  "name": "Estadística desde cero",
+  "picture": "35f5a075-d887-4d3c-82ed-1fe1fa04eaa1.png",
+  "slug": "estadistica",
+  "visible": true
+ },
+ {
+  "id": 1097,
+  "name": "Concurrencia en Go",
+  "picture": "93b594bb-a011-4c43-a39d-5ab3e9240e8b.png",
+  "slug": "go-concurrency",
+  "visible": true
+ },
+ {
+  "id": 1294,
+  "name": "Finanzas personales: ¿Cómo lograr tu bienestar económico?",
+  "picture": "4c6fa20f-831e-476d-b493-65032b7eb07f.png",
+  "slug": "finanzas-personales",
+  "visible": true
+ },
+ {
+  "id": 1096,
+  "name": "Bases de datos SQL desde cero",
+  "picture": "ee2d8a6e-b1df-4f4d-8fca-47d0ffe135dc.jpeg",
+  "slug": "sql",
+  "visible": true
+ },
+ {
+  "id": 1030,
+  "name": "Curso avanzado de Amazon Cloudfront",
+  "picture": "2c52dd24-07af-40f0-9b42-3be0545bf493.png",
+  "slug": "tallercloudfront",
+  "visible": true
+ },
+ {
+  "id": 964,
+  "name": "Auditoría en seguridad para aplicaciones Android",
+  "picture": "0a3b0e18-6059-4f74-b2b3-7f88ea3fcadb.png",
+  "slug": "auditoria-android",
+  "visible": true
+ },
+ {
+  "id": 931,
+  "name": "Empresas eficientes con gestión por procesos",
+  "picture": "6e5d2491-63f4-4189-8355-3c63ae5ed813.png",
+  "slug": "procesos",
+  "visible": true
+ },
+ {
+  "id": 800,
+  "name": "Algoritmos en la programación",
+  "picture": "65966ad6-7ba4-4362-8f33-53ca344e95ca.png",
+  "slug": "algoritmos",
+  "visible": true
+ },
+ {
+  "id": 837,
+  "name": "Tu primera tienda online con Woocommerce y Wordpress",
+  "picture": "8df6b98c-5562-4ae0-9a2e-abf1da80e89f.png",
+  "slug": "woocommerce",
+  "visible": true
+ },
+ {
+  "id": 898,
+  "name": "Introducción al Machine Learning",
+  "picture": "1c13c67e-6070-471f-a6fe-0c8ce67f0fa3.png",
+  "slug": "ML",
+  "visible": true
+ },
+ {
+  "id": 802,
+  "name": "Crea un clon de Twitter con MERN",
+  "picture": "794217d7-a896-4a2e-ac48-1445a9769227.png",
+  "slug": "mern",
+  "visible": true
+ },
+ {
+  "id": 767,
+  "name": "AWS Cloudfront, Route 53 y Certificate Manager",
+  "picture": "63cb9032-661f-4b23-8729-4baf1d6a5e10.png",
+  "slug": "cloudfront",
+  "visible": true
+ },
+ {
+  "id": 700,
+  "name": "UX para principiantes",
+  "picture": "a5bb51e3-b3af-470d-a643-c84e9dd963af.png",
+  "slug": "ux",
+  "visible": true
+ },
+ {
+  "id": 733,
+  "name": "Finanzas para emprendedores",
+  "picture": "546af931-9fb8-4eb5-bada-51714e34438c.png",
+  "slug": "finanzas",
+  "visible": true
+ },
+ {
+  "id": 635,
+  "name": "Copywriting: ¿cómo escribir para vender más?",
+  "picture": "8c70f310-47b0-40e2-a779-5c3a54f719d9.png",
+  "slug": "copywriting",
+  "visible": true
+ },
+ {
+  "id": 568,
+  "name": "Raspberry Pi desde cero",
+  "picture": "d9b4688a-4959-4b57-af76-836504a94ba8.png",
+  "slug": "raspberry",
+  "visible": true
+ },
+ {
+  "id": 610,
+  "name": "Azure Compute Solutions",
+  "picture": "5f643fb1-fc5b-4b0f-8b6f-13ce58d1aa5b.png",
+  "slug": "azure-compute",
+  "visible": true
+ },
+ {
+  "id": 613,
+  "name": "Express desde cero",
+  "picture": "ef0d92b3-74d6-4bec-bc4f-baa18dcf558e.png",
+  "slug": "express",
+  "visible": true
+ },
+ {
+  "id": 604,
+  "name": "Introducción al análisis de datos con R ",
+  "picture": "9c2f3d16-62a9-4a5a-a576-9305c7a993e6.png",
+  "slug": "lenguaje-r",
+  "visible": true
+ },
+ {
+  "id": 601,
+  "name": "Amazon S3 (AWS Simple Storage Service)",
+  "picture": "006e4505-35cf-452f-8fbb-38ad86b3f3e9.png",
+  "slug": "s3",
+  "visible": true
+ },
+ {
+  "id": 538,
+  "name": "Expresiones regulares (REGEX) desde cero",
+  "picture": "2749490f-acde-46b8-8c57-ac6e948b77e2.png",
+  "slug": "regex",
+  "visible": true
+ },
+ {
+  "id": 505,
+  "name": "Roles y permisos en AWS con IAM y Organizations",
+  "picture": "15438488-81ad-4ae5-9568-e7b84e6e9951.png",
+  "slug": "iam",
+  "visible": true
+ },
+ {
+  "id": 569,
+  "name": "Introducción al Testing",
+  "picture": "5c7a8ada-4656-44d1-bc5e-b5fde2a5602c.png",
+  "slug": "testing",
+  "visible": true
+ },
+ {
+  "id": 539,
+  "name": "VIM desde cero (Gratis)",
+  "picture": "30d6040d-2d14-4e0c-84c3-5ec22c31117d.png",
+  "slug": "vim",
+  "visible": true
+ },
+ {
+  "id": 439,
+  "name": "Diseña e implementa una arquitectura en AWS",
+  "picture": "dd7bcebe-4e99-4b50-a75a-ff47eb6dad1a.png",
+  "slug": "arquitectura-aws",
+  "visible": true
+ },
+ {
+  "id": 445,
+  "name": "Scripting - Bash / Shell",
+  "picture": "bdf0b692-eef2-411b-8502-56d1d93fa85d.png",
+  "slug": "shell",
+  "visible": true
+ },
+ {
+  "id": 449,
+  "name": "Kotlin desde cero ",
+  "picture": "d793ee5a-9dd1-4a3a-9c82-9b08a5f89a52.png",
+  "slug": "kotlin",
+  "visible": true
+ },
+ {
+  "id": 407,
+  "name": "Arduino desde cero",
+  "picture": "1bada4e8-4bab-4be8-8f2e-83e285515187.png",
+  "slug": "arduino",
+  "visible": true
+ },
+ {
+  "id": 392,
+  "name": "CI/CD con Gitlab",
+  "picture": "455a57bb-543a-4736-8354-771a536d4ce8.png",
+  "slug": "ci-cd",
+  "visible": true
+ },
+ {
+  "id": 405,
+  "name": "La ruta del desarrollador web (Gratis)",
+  "picture": "9a955bab-6581-4204-8803-f30699d0850b.jpg",
+  "slug": "web",
+  "visible": true
+ },
+ {
+  "id": 398,
+  "name": "Programación para niños con Scratch",
+  "picture": "a1a1984b-d7c7-4fdd-b176-6647819d3d2e.png",
+  "slug": "scratch",
+  "visible": true
+ },
+ {
+  "id": 396,
+  "name": "Linux desde cero",
+  "picture": "5ffc4c77-cbc3-476d-9c18-e180882a52c9.jpg",
+  "slug": "linux",
+  "visible": true
+ },
+ {
+  "id": 394,
+  "name": "Latex desde cero",
+  "picture": "df5d119d-6485-4fe1-8457-4e51d78c795e.png",
+  "slug": "latex",
+  "visible": true
+ },
+ {
+  "id": 391,
+  "name": "Server Side Render con Go",
+  "picture": "e737f2e3-92b3-400e-8d82-1b19e0277012.png",
+  "slug": "go-ssr",
+  "visible": true
+ },
+ {
+  "id": 390,
+  "name": "Tu primera Progressive Web App (PWA)",
+  "picture": "084a20f8-e327-47ce-a073-1df1f90e4a74.jpg",
+  "slug": "pwa",
+  "visible": true
+ },
+ {
+  "id": 382,
+  "name": "Introducción a API REST (Gratis)",
+  "picture": "bcdbc60b-33bf-419d-9a13-8611b21df19e.png",
+  "slug": "api-rest",
+  "visible": true
+ },
+ {
+  "id": 380,
+  "name": "Electrónica desde cero",
+  "picture": "47766c2e-6ef7-40a9-8c92-50939fe9bfd0.png",
+  "slug": "electronica",
+  "visible": true
+ },
+ {
+  "id": 377,
+  "name": "JavaScript desde cero",
+  "picture": "1fc49db5-2454-43e5-b94b-bed0d98719f2.png",
+  "slug": "javascript",
+  "visible": true
+ },
+ {
+  "id": 378,
+  "name": "Mi primera página web",
+  "picture": "2de9581c-a182-44a5-aaf7-a2a5b0ddb2bc.jpg",
+  "slug": "pagina-web",
+  "visible": true
+ },
+ {
+  "id": 372,
+  "name": "Testing con GO",
+  "picture": "a9913502-8af2-400b-8095-7b78f52200dc.png",
+  "slug": "go-test",
+  "visible": true
+ },
+ {
+  "id": 306,
+  "name": "WordPress desde Cero",
+  "picture": "82dfe34a-4e3b-4904-bdb5-03f45112fcd2.png",
+  "slug": "wordpress",
+  "visible": true
+ },
+ {
+  "id": 276,
+  "name": "Creando APIs  con Go",
+  "picture": "69017329-98f5-4975-9bd7-91165a45822b.png",
+  "slug": "api-go",
+  "visible": true
+ },
+ {
+  "id": 275,
+  "name": "Bases de datos con Go",
+  "picture": "4d60ef81-2e58-457f-97c7-ee8847663985.jpg",
+  "slug": "database-go",
+  "visible": true
+ },
+ {
+  "id": 235,
+  "name": "Programación Orientada a Objetos con Go",
+  "picture": "bd8b449c-d796-440e-9b2d-d9c7cbd79862.png",
+  "slug": "poo-go",
+  "visible": true
+ },
+ {
+  "id": 236,
+  "name": "MySQL",
+  "picture": "3aa59acc-3472-4875-b9c6-216825be755b.png",
+  "slug": "mysql",
+  "visible": true
+ },
+ {
+  "id": 227,
+  "name": "Marketing para emprendedores",
+  "picture": "d87ca85c-ebbb-4fd7-a2da-5b35a9bbc11d.jpg",
+  "slug": "marketing",
+  "visible": true
+ },
+ {
+  "id": 234,
+  "name": "Trabajo remoto (teletrabajo)",
+  "picture": "17d9f0e8-d8b7-43df-9ac5-e3590d5d4326.png",
+  "slug": "remoto",
+  "visible": true
+ },
+ {
+  "id": 219,
+  "name": "Scrum desde cero",
+  "picture": "d9a528dd-99d0-41d9-ac8e-de3a2f5505ca.png",
+  "slug": "scrum",
+  "visible": true
+ },
+ {
+  "id": 218,
+  "name": "Desarrollo personal",
+  "picture": "04e65652-1e8c-4c22-8ecd-3d455c9c0981.jpg",
+  "slug": "desarrollo-personal",
+  "visible": true
+ },
+ {
+  "id": 217,
+  "name": "Diseño UI",
+  "picture": "a2d8f5c6-3cc5-4ffd-bea7-5b8b8b174db6.png",
+  "slug": "ui-design",
+  "visible": true
+ },
+ {
+  "id": 213,
+  "name": "Programación  orientada a objetos con JavaScript",
+  "picture": "cbe73fb7-2693-4e9c-a6c5-6cdd94b695e0.png",
+  "slug": "js-poo",
+  "visible": true
+ },
+ {
+  "id": 193,
+  "name": "Crea tu primer video para internet",
+  "picture": "24b5cb21-7319-4fe1-a0de-e9e7887d415c.jpg",
+  "slug": "video",
+  "visible": true
+ },
+ {
+  "id": 179,
+  "name": "Infraestructura de Redes",
+  "picture": "317a14ee-c682-4be1-94ba-51bdcd53d2bf.png",
+  "slug": "infraestructura",
+  "visible": true
+ },
+ {
+  "id": 131,
+  "name": "Crea tu propia caja registradora con Java",
+  "picture": "af11d2f1-82c6-474c-99a5-db787ccefe55.jpg",
+  "slug": "java-cashbox",
+  "visible": true
+ },
+ {
+  "id": 106,
+  "name": "Diseña bases de datos relacionales con buenas prácticas",
+  "picture": "00f8d194-fc8d-4281-a05b-8f2780e16d71.png",
+  "slug": "database-design",
+  "visible": true
+ },
+ {
+  "id": 101,
+  "name": "Markdown desde cero (Gratis)",
+  "picture": "59e86529-71d1-4016-b0c8-c181a05443e9.jpg",
+  "slug": "markdown",
+  "visible": true
+ },
+ {
+  "id": 93,
+  "name": "¿Cómo cotizar tus proyectos? Parte 1",
+  "picture": "03324994-34ec-4ee0-b677-2b213b6bffae.png",
+  "slug": "cotizar-proyecto",
+  "visible": true
+ },
+ {
+  "id": 63,
+  "name": "Patrones de diseño - Comportamiento",
+  "picture": "3ebc9e71-549f-48d9-b572-c423e1b60c92.jpg",
+  "slug": "patrones-iii",
+  "visible": true
+ },
+ {
+  "id": 62,
+  "name": "Patrones de diseño - Estructurales",
+  "picture": "a85c8943-81f4-4c6a-bda9-f49faa33c9c7.jpg",
+  "slug": "patrones-ii",
+  "visible": true
+ },
+ {
+  "id": 75,
+  "name": "Responsive Web Design",
+  "picture": "42ed9c99-efd7-4018-bae3-93c3c467dfca.png",
+  "slug": "rwd",
+  "visible": true
+ },
+ {
+  "id": 61,
+  "name": "Patrones de diseño - Creacionales",
+  "picture": "baae9bc0-92da-4646-8669-6ba3db00c116.jpg",
+  "slug": "patrones-i",
+  "visible": true
+ },
+ {
+  "id": 73,
+  "name": "Sass desde cero",
+  "picture": "c0aff6b9-9197-4c28-a20f-7934f916da99.png",
+  "slug": "sass",
+  "visible": true
+ },
+ {
+  "id": 60,
+  "name": "Paradigmas de programación",
+  "picture": "4deaabf4-7c62-4392-b93b-6f679402a368.jpg",
+  "slug": "paradigmas",
+  "visible": true
+ },
+ {
+  "id": 71,
+  "name": "Flexbox y Grid",
+  "picture": "869ae7a8-767c-4d9c-a5c6-3b078e78ad77.png",
+  "slug": "flexbox-grid",
+  "visible": true
+ },
+ {
+  "id": 64,
+  "name": "Fundamentos del diseño",
+  "picture": "242a3c4d-0182-4164-afc2-4649ce119c5b.jpg",
+  "slug": "design",
+  "visible": true
+ },
+ {
+  "id": 46,
+  "name": "Variables CSS",
+  "picture": "5692921c-f5f1-419e-bd29-11e61bcafdf5.png",
+  "slug": "variables-css",
+  "visible": true
+ },
+ {
+  "id": 32,
+  "name": "Administración de servidores Linux",
+  "picture": "81dee8dc-1dbf-4bbc-b415-70f43d102bc1.png",
+  "slug": "servidores",
+  "visible": true
+ },
+ {
+  "id": 30,
+  "name": "SVG desde cero",
+  "picture": "088ef848-0f28-42dd-8da6-3bc4584e60b8.jpg",
+  "slug": "svg",
+  "visible": true
+ },
+ {
+  "id": 6,
+  "name": "Animaciones con CSS",
+  "picture": "394b4acc-434f-4c64-819b-be965d48fda7.png",
+  "slug": "css-animaciones",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Arquitectura Multiagente con ADK",
+  "picture": "a4f9013b-0a91-4af6-8efb-a387147f8e12.png",
+  "slug": "adk",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Crea apps sin código con AppSheet",
+  "picture": "6c7e010d-e33a-4f40-9b48-ceb043c09cd6.png",
+  "slug": "appsheet",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Arquitectura de Software con IA",
+  "picture": "c5488190-fe5a-4558-8e00-908f8362440d.png",
+  "slug": "arquitectura",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Desarrollo de web apps con ChatGPT Sites",
+  "picture": "0a087a79-267f-4884-a7b6-df92cef787d9.png",
+  "slug": "chatgpt-sites",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Productividad en la empresa con Claude",
+  "picture": "859041d9-a88e-4bf8-9c27-3a7653907e76.png",
+  "slug": "claude-empresa",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Productividad en la empresa con Gemini",
+  "picture": "bfe8a8d6-57ab-477e-a458-51e150a3634a.png",
+  "slug": "gemini-workspace",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Grokbot para todos",
+  "picture": "735f9642-ca83-4908-be59-1da014f28ad2.png",
+  "slug": "grokbot",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Migra tu monolito a microservicios con IA",
+  "picture": "a3a57925-3384-4f9a-92c5-51c8af917ed7.png",
+  "slug": "legacy",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Software con la API de OpenAI y Claude",
+  "picture": "f13e20c5-471d-4825-9c58-357bde11fc38.png",
+  "slug": "openai-claude",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Pentesting web con IA",
+  "picture": "869b388b-c18c-4e45-9e46-9f7e6aa35e3e.png",
+  "slug": "pentesting-ia",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Platform Engineering",
+  "picture": "f1097912-0603-48be-972d-24747a8ea14c.png",
+  "slug": "platform-engineering",
+  "visible": true
+ },
+ {
+  "id": null,
+  "name": "Google Workspace Studio",
+  "picture": "75299017-183a-49dc-8ae6-8b5aa7552a62.png",
+  "slug": "workspace-studio",
+  "visible": true
+ }
+]

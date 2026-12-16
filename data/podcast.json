@@ -1,0 +1,263 @@
+{
+ "slug": "podcast",
+ "nombre": " Crea tu primer podcast",
+ "id": 1131,
+ "imagen": "0dcafc38-c1e0-4efc-bd7f-7b07c8e09433.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es el podcasting y por qué es tan interesante?",
+   "descripcion": "Descubre por qué el podcast está en boca de todo el mundo y cómo se ha convertido en un fenómeno mundial que no para de crecer (y las oportunidades que eso implica).",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es un pódcast?",
+     "duracion": "0001-01-01T00:13:47Z",
+     "token": "3RvUtKvAqm1YF4ALgVCPhNff0jns6Cztxpp9HCl0EQQKAgvFEqFmI2hhC_TrZE_8CgpnqB1GaOrf6Pu1dVen8AdEpbV0yAuRuctQ1oiWnl7nUeuco256o9CEZw_wfSvecXisYUf5oA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué tipos de podcasts existen?",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "duqicKnNo9PYGBYbtRl_kZVUongy1VLglN2LPG1QT4lVMJod-NRDsY_S-smrrpfgpqgiO-JSOvxriGzIIsAhnugPCf9WF-9_paC2Vx0cFaAsCWoJqP6TIk3jNvOpJEu65oypXTIeUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Por qué es el mejor momento de la historia para tener un pódcast?",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "21sPlm_Ujb4ihKX4pWVCS3DF8B4yxA1iPg7srZMp2YcFeQnUy02KVKXELEYUqUQOlSgMohPTP1gMdzhHCn4HV6nBiWDZuXgrozAni19s2uK7WmljUFcl05NIOb0JuBHFqUfuDeuaPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Cuáles son los motivos por los que alguien como tú debería de abrirse un pódcast?",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "7A5otJjffynaikUnWIZT60UMx7VS5_GOxVpb9lUEF7osibcIpjg5iIA391iZtEbfBVMn9x1jQma2yyUTy624nqBVAV4z6HLL-hAT84CKKRe8VIvRPqeE3j6N5VnbKMOLXtz30gQgJw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "¿Qué necesitas para lanzar tu propio pódcast?",
+   "descripcion": "¿Quieres lanzar un podcast pero te asustan las herramientas que necesitas? Esto es lo que requieres para empezar a trabajar desde hoy.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Empecemos por el principio: de una idea a un pódcast",
+     "duracion": "0001-01-01T00:02:48Z",
+     "token": "xkcIGJjx6fkouCZ-wYXTCNcJKUOJDEZ9GcVFIQCbDRE2X_yUc5OstGDIuY0brCBVjcIoF691KJaBNCuP0u3_QVuL1Xr8pJHkw0Y7DLVM2F40c5mw8V_XapnUJs8NGZ5UrU0gGI1Cmw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Qué hardware necesitas para grabar tu pócast?",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "PuoZLyQsZbagCKd6Zg7EhHMtBWWz8G3CoEKuobv3iS-Q8rHeJrt_olS2n9Uh18NwsWZ1RO4ploBxiuwxaSebH1g8TDlFVFI7c40FX1lNPuOx-Sgt7GFm3ZKg_zd_wBgdnv5uy_fYiw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ¿Qué software necesitas para grabar tu pódcast?",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "9bRtyCpTiNdzbeq4tVQmh0xYhPR-jWjVDQaWgPSFWIfwxa8PW8blZojq7M4miMZGJnP4oTeOiGJEhWjuYi8pA-8ZrPz2Lk1JNcacR_-rA1lwnfzEPl4vqO0enAiJC-7-zecbmWAcag",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - De amateur a profesional: no necesitas parecer la radio al principio",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "y6ER307WWGF9PXHE06mVHDz9XmdQdR_CgBqe7VecyEs--c0dAPV2qaFhGc3xwPdZiu8TFzGzTUbcGD6o9tazBTpNlc-aqplHUG_LHMni9WXCLZsA_6HExLm5DXpMEN5lFkPKd4tBBA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Hostings",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "NlJRilw9VZAiZCk6mEFYh6JkUucrknWlCzfVIISy8sT6UKZqy9Pd7EcRBqFOBuyv7eFgKYUIKYQ1nuhj4SnWCIT9QOqZFB_8prhtmXQg_qo5aSWiv7Px3b4HBjfCcQMn5ma7h0kADQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Cómo editar tu pódcast (incluso si nunca lo has hecho)",
+   "descripcion": "Aprende las mejores herramientas y consejos para editar tu pódcast, incluso si nunca antes has hecho nada parecido.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Los mejores programas para editar tu pódcast",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "5Sf2aUQRIW-xrZpzGE8UkGM_L-ojrhLwJHF_oXToIWZfkkKQ5fsjsIAni_dRtUIi3RwOxNtOxFTS-cWlE-JHRp1W5hYBYCNEbwovBNYKmcVUWLmdEr3_5cUPLfIyZHjTDR2atOhZJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Música sin derechos para tu pódcast",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "8yLuPQm9EPcV60y1U2qXy4io0gbVkrzbtx8m6vvU1mj7nJYKa2lfsEpnyfoXXXLE2GlA0s3b1Unv4TBO4G0_olSJXKvmiUhIGIZxzga_br5tRPpUHkCzmHKG9--3CscOjQi5I0I7VA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿A qué formatos exportar tu pódcast?",
+     "duracion": "0001-01-01T00:04:53Z",
+     "token": "-0oE9AIIrx0jg-Cwep-KCgw1-VLepdb1CNR56ftwzY3nQpF1vEvQXtcphsOAyagg5RhNQncW8Cs5a5ECFK5cBi7os3R1zJnQVwuxEIe-syksgFKehpz9vdlRhhiqKDflwZdeUvph3w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ¿Necesitas una edición profesional para triunfar con tu pódcast?",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "0ARwm8Pdj2x9pmvYypCkEpv-uIAGR7dCtfEmLoS_XSYQSviQV0_EDAQAhFxaepPSvpNynYdn3Oirs0cY4X0kvMB0SKUmS4JYmBpdCMGTx9qX6s_PPfmiaNI1ekBBT5JJEEjWbxx0uA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Cómo llevar tu pódcast hasta tu audiencia",
+   "descripcion": "Descubre las mejores herramientas y estrategias para asegurarte de que tu audiencia escucha tu programa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Feed RSS: ¿qué es y dónde lo encuentras?",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "q1Pz3aQ2og_-jabnop--N7922Q9r0LeWDoIBjANrbKNRCMue17kG_uYtnKdtrSDoT6sr3LqHf0wS1tijDz6AW7lSHZeYdU7bCAtUuxOMnABOGlJHgufwsMb3eC3psFH5vWiLefzGTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Spotify",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "P9LecRzyZidd3xt7ZNhm6LTFmg9OY1qus_N-qC_jb9FrylHHRhkVr2lG2nuKQ05_an3Id6GbIGu6HMofA99neMf81dU5ns779Wf2c0WAzgfCLuF6wgKIrHpNndKnMcCX7YJtenbm6A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - iVoox",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "KO_3rysPOQ62c8R82wbsI8avxYD5lnMQm8NsX82zoipwcHIUgManebaPKmapLYwb22E80ZZaAo5V5KuT3xf2XxJUjQEOYJnJH5Ylfhr_o9CHt_uuDQAaVApU4p2k2ZC1fQ2ZYQkGpA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Apple Pódcast",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "6rz9PU4WP75ARLiFmb-MKICZ2-mL7IV02Dxeoe1Krl2EnIgK78KAvXiQCKUhwOTpbgUJlbQU_vJfK8y8kegjIHkmMu4l8r4lldETPwpeQUOVKgAj1Hr_seHBEWLitAvIISoQyQAa9A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Google podcasts",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "HFx8NFBusfG42B8MLiL0tew2DfpKrDE8_hnvIt10UvlUTE2LpQ0EC5DtecU1RAGPZJaQB7bBRsz9TNRl2VNm91VDuu6GkuHwCC8rvG9fjZAIcjhyfT53BdtNanOv-a2XQXnU-3erdg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Las grandes decisiones sobre tu pódcast",
+   "descripcion": "¿Te sientes preparado para lanzar tu pódcast? Ha llegado la hora de tomar decisiones fundamentales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Cuánto debe durar tu pódcast?",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "7epxsQTzK-dERuDq-eJ49PWWM3a07faGCMhqtL2Cv2LfSKa5VS0uveIeDxo2mghXu4HqrPHueGF8srzxrHAbxgZAK1-Es79M4B9mMI4MGW7z7vbtM2T6r8GvLFECvaPzMHgWCoVWIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - El guion de tu pódcast: cómo conseguir que el público se quede",
+     "duracion": "0001-01-01T00:09:17Z",
+     "token": "s6V6W-GVczdgqpCt5QFvpco5YTWZ57mkcwPZ21KDXbYjqbNcBZoZYjYYoVnEF-yy1sLFYtQmWB244MvEAR0It2spSG6F4Kc4zcBc1E1fU8K8WKqKgKjVf5ovlrQLn3_wps3jIvX_JQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 -  SEO en podcast / Cómo posicionar tu podcast",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "60CZR7jNVDJxppjsxuhMGCH7b9zDKkkIfjyZt5TnYUAlrp_MQ9KOslGoJiFjPs6kB064-T7JULTZDYdoAku_veYucUoJs9Q7LMB8EX62leUDVCRdfDI1R830sqNZpoNH6EWpC_jd_g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Estrategia de difusión de tu pódcast",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "viHjlU84CYGZnLrDWRZtwU0RFo_0Rz18FSCwE9A9cmGcWOnmwkk7tqmfIxxwGDddCb-xzpvXSPYqApwBwIKIo9LKzUefMrMTm82EM_PQ6eURjG4KpWD70s2rH0cHIwlCVhXbYHphGA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Publicidad para tu pódcast: ¿merece la pena?",
+     "duracion": "0001-01-01T00:02:39Z",
+     "token": "RyvgOFPxM98bz7fNxl5KK1oeu-RhR0UxcUAbI6W94gthlV-YPxp7t8y2Y50yCAGB3esYP7QdBJDTZuO3C9siQXuyLiOvd27gZq7eY-_WpB-QRXKEwDICTfZyr7IyGnZPt1BpOrMIVg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Tipos de formatos de contenidos para tu pódcast",
+   "descripcion": "Tienes la idea, tienes las herramientas... ¿y ahora qué? Descubre los posibles formatos que puedes utilizar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Pódcast en solitario",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "3auPfxWpkcXV3xiIrZLnaTZWAhCI_Ypq1Z66Ft6uybk7fEQLiQRE8AMqz7QbXzd4ZCF7VR6hvdMFc0iHz7hmTtk1J_QDKQvHbU3FGzThz1d_6vevhQBV1-1CdHuBjzzx9wVY5vojoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Tertulias",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "YFV6lO-1SDrRhYXGMSD-2BMX9ZKrYU0HeMamMUngNlxXbKLKwnonj5I7vwMh7eJ5N3JCrmWXnG8LncRTcQhYefC1cpCQwyG1wOFpai4xviU1FzkcMhMng3sDjMydYxE473PbaIZTDg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Entrevistas",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "c5OQdeN1d5Qcb6ZXcAxcci6UdEuQGk4h68D54BmtqMF9vyPVFhCYwE9DUzrrxvxDycH5u4Nqj6-OWNQ_zZ76t-zEpfWyDwrkOaIHOTFU2nOt26Wns72O6gv7bkH11TrlX5QvfpRxkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Masterclass con invitados",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": "IPFBH1kOYrG5S0gvnFyiwsJzZKgiTT_ypXWQtYYMGMxMrk_cnowqP3TvlW1y4ZtP1wIRyZgFsazGZva6w8Xc9LqmXz56HBPDXfy8ePEio4OPUd1UAFAE_U3q2LB8ZWjQ1KsGlw2Amg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Videopodcasting",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "XMTO1Own-5j1945_YBun5mXjnl1qOAPOm-I7shlyqh1YzdSYK7rAj3j8owhDcbYaL2XiEKQlCxmOTSpXnwrXSJ28tsx-0tZSRjT584pZRQJBd-tp2rWguQiWAjr70muCimTjuS2qEQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "¿Qué objetivos tiene un pódcast?",
+   "descripcion": "¿Qué puedes conseguir con tu pódcast? ¿Cuáles son las metas que puedes tener delante? ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Hobby",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "gw1Iy4o2lPExq55hk4mpt9Uw9XcWw6Pu1o1z8Va-7OpNFyu7rtIqcTFDyd175Gbz_bVf8yMhcphJmuOQ2uRNrI-957MlRCzqSjG-_6-8OhIsX99U1sc0w2plP0nwltbVeQOF8ESdhQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Monetizar tu pódcast",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "QmB4S15j4qLW6vAUopIVqPl1vl8HE-WJ_5V0-WEDt_atTWPD6tXyTVOrlVEDfLaI8mlTuBUwZesuQ3LyMPqw6FhZux7O09hzeeDtu9QQ1DvFWij3BSj9nLvb8AILtaW6IymhLexBvQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Atraer clientes",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "_jZ4_zUso4cJCTDx329NeAcnq96xJlvb20biOgb-UyCgiTQTFn98KAU9QUXfF5EYgWtAjF4JoWDIGZp9LJkn2fW_0vWm1qnO7Oy7Bi3nD3d9IZP4ZCG1lI-VQ04b8p6nCFs-KZa0NA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Marca personal y corporativa",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "lE5kqttHwBWtNJxyaL6nUxqSK-0r6ce9O6WfNuNAu4_cdDw0ZfvsM0hU1jDN09zpgxt-ziOrLZPv7KlAAJX33XJxuhsoLEdHiqFAxA5GmEPOyUZ78RdjIcROgJc78Lo_3oHMiC8Juw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Networking",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "IKXLNib3lF_KOrXnPl_vB48RnFnTEx-OCMnbH_6mAwzd_vY803Axf28JhwPITQkvIm25LUys6LRoht4_i8oUZLU5xnLzz2kruOy3blMsjZn2djH3X1T-OLT0ZH9faJnVbF0WS7x-eQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-06-02T14:55:58.894635Z"
+}

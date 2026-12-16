@@ -1,0 +1,219 @@
+{
+ "slug": "go-test",
+ "nombre": "Testing con GO",
+ "id": 372,
+ "imagen": "a9913502-8af2-400b-8095-7b78f52200dc.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos de testing",
+   "descripcion": " Describiremos los conceptos básicos del testing y veremos las convenciones usadas en Go.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:25Z",
+     "token": "Sr6tjJJcs5UGQHw7m-J5lRunwRiAf0yi2uTZwEDo2XiMDsE2SYD6CuI73CXcj5v4ZqX1QWRjB_EhoaU1Mm71ixm4SbH6Y0RVWEJx4fN8fTRHTN1_3uVzfVd7PUCGo56zW1TPkP8HEw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Conceptos de testing",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "wWd7TPgacgzJuRXDzzmQzzUW1tQ5ONwVNfCfqDZXufscN-CkA75xPBcIwbKE-H_Bjr72yPxPRWAPNo1QBnmx77ylRIqHpzn7RemqIMZARD_E8CYi00Irba-boHAKloIaWXTUr4nz3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El paquete testing",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "lNRIJ9Oda8-f2m9-IQSwBAFAiCvv2c99b6AAajCwfz9HIQ_c9Wf30vx5MVYsQDn_rXg6FOuJF01fqk-NaOJMZ-XKUl-NkaZnJ9kz2mMhjxZ6-t5bGb_E1hq0My3-RqeS4JsqeOFVsA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conversiones de archivos y funciones",
+     "duracion": "0001-01-01T00:14:40Z",
+     "token": "xVRvGqkHXg9NVAwLWoT6vV646dBAFDx-4AgrSKN1Ch93yWmsr0rTUOIwGCc6opb1yfha9UqxyLxaFqoDRkU2z6mSnH35HVjfQRj2b1DCZVMyJJZ04wb0bzVcFVsugKKDMuabqCY_2A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejecutar pruebas específicas",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "dPDGZ0nqveRDS36OBP-n8kmcrxDZtlCQd-ekrDM9E_MQ11viHCRkC_0oIgOyv15N2LQ0qyVkjokxwG85XhzrzpHk5aMeTa1QVH4NvQVb-ZqjzGYG0sRVcpafUePaN7dAQF3xKeOnJg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Logs, Errores y rendimiento",
+   "descripcion": " Veremos cómo mostrar lo que sucede en nuestras pruebas y mediremos el rendimiento de nuestras funcionalidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Log",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "mvPUqK4M3OX4X_C4YUCr0iT8Y6CB27PH_dZcobeDcXg1t3Nves4DuIN7G0qchOJvdZcLAzk9UbKBjkx_ZtC_av_JWCqeEMwdtabmWT8GYvr56pzbiblkZA_uVxYFSnjsQ7CjJ8bu0w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Error",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "-Eh_H7r1HScpS7aII6HHxcUjrv9zffjI_XOUjtFtrZUmErrcqXrBYXBCHmwqoxAf9x9Y0u8qKOarZ_o5s-sfnFrnZViZ1bBDaRV4rjaUFnrpFGrf5CIBovKmoSaRa63Jnnff6Kn2QA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Prueba de rendimiento",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "VP40q-sRgzBjiGYKBJVwh30xZiu7RauHd81_JMVa8ub-HYC9qOpklV_yI3Gxr_yFw74Lc_GbgXV5xC6x9Ez_1PKNuXfIEtHStOui5az8CJbhaBJc76KiiiRVRDl04x30eqZwC0BW2g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Hacer test masivos",
+   "descripcion": " Aprenderemos a crear listas de pruebas masivas para validar nuestras funcionalidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - TableDriven test",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "1oGyLjiy629rvLAgAXvYk7j_a2oJMDf1OAdkPwVk3iJYuzL0hKqnqsgjAbP5F-AE7xyTKpgBQjN1n17WBpG08Vgxli6R-r1k47dp4MucRvIcP1YouWUezXRo1pzQsavGRal1r19Qww",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Subtest (nombrando las pruebas)",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "h7qfoRwi1ylici_D6ZB2KZ5Rj4q313MmcffU2D7sRuqt6IV-pPX0HD25CYmPSutkUp750CgPgD8a6CdKV8yxkHZaT1GTbm-cO4PbVWrUV4RCujOM0NYogB1-D8xdllZ7n8rSRZ7-rw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Simular paquetes externos",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "Z4fQORVSF__Pv2CAwXLdsHIewBygzjdgvTg8J2hk5RArH040i1MduU1IlNFH8ArOZYFk7eE63kRyL2Kyr31aL2aklIWDigMupU1ZQX-PuLE7WBSqXo9MvqoPqhrnse6F8Gs3ZA_YVA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Comparar objetos",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "GPJLdWDu9HeoXkXU6FWuSpTWF_5S7Ph2Yg47URyKBURrMYLWlqRa4U-IgfQ6yBain2xevqAndsPWF2kqyhi7URQEBEDzCsCI8WNsrqrv-MoKWiNPHNKCAZByUzDFgkw4olmeXvEv1A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Test a APIs",
+   "descripcion": " Aprenderemos a usar los paquetes de test para nuestras APIs.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Test a endpoints",
+     "duracion": "0001-01-01T00:13:15Z",
+     "token": "O6HB5qfkrf9l0eheVa2RJnR04KJztX2vDYdJKcRAqGLUZb4QJNROVytJMqabMof6XGH1rXwFJwGWkDy9i_0EvqMcwfcLIs9yGrLiILu7FkkdaLTCBxZIjnXwMbrZLxInyXk5qfZ02A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Test a endpoints creados con echo",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "iFZIAL1dvJYT7cjDDg8hQE66dzIl6PZeEEU_t5qXoIyNXihLx4Zva2PK5VXoGfxFzn65rDNk6Ph_sUMGLEmv6X_AygctFmUESt2PRdeDph9fGqZg2B9Lsqs2haJpFrMO9l3vzVc-AQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Conceptos de test unitario y de integración",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "9yzTBMxPb07-1lge3LEVKuB3CEiJqaPkeTx76Kdp4J8GuryFG_xbEHvvZYkaKyKJYWc-YG9voaaRXvdgCtmCEbx5NB55oQKDPIOLmX8gID0wz9NP0Uj_tvUiWdBlR37X-0d9A9KmpQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Conceptos de Mock",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "V8BcsHfoCdpk2M_yuWCWJi7FVPvuPyaiOgA2THnpJpOmuOrmbROn9aQGU4WjIPbTR746hBfEuE4LS5LfMDxu0ANb1Np8K1Y5YRRE7xAuOlS_aISWZWgFe8WWtoh7bl_TSSuRM_soIA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Aplicando test al proyecto de APIs",
+   "descripcion": " Crearemos los test para probar la API creada en el curso de APIs con Go.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Test unitario a la funcionalidad Create",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "dIq8oCbHI9NM2oZLTdqftdC8WoSZlUnzWGbeLCkytimLMoZERQzRdP4KroArW-d8yv4_6ZIl1qvu-LcL0nZTqXGsBGzWPa9v2QNdtyDjsORT-NuzQMLrQHUDMpak5eNXlCmCzYIzbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Refactorizando a table driven test",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "MSA0VgqZo2jqcdV01a8WslZvvUPgr4p3p7X42L9wWcRqgcaAtUC22HVE4zp_QhKHgFkWo-Y0zLk2OpOGhDEtkAxI5Tmqr80rJ6-UbhIsQ5T4rCIo46SeXIcab4HzWvMV-5-KUCaw4w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando mocks de storage",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "5rA4_WVdyYG1_7ojvNqTzXco8ZQCdXI6A2BMUw0j49P4JKGOQcj5xlCam-qNzFiF46lvvX8C2gYXx-CfuZtIqICIwjPKpUzUwTVkY0vQA_Xqe5cUuMNZgHyADSK3rmIHQ05YJ1redg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Testeando el código de respuesta del handler",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "3DJOBlinEPI--pbniU95uRS0Z63vZvzaf_cmFNGdwsdVYKeZ3gj8GDcdV-AEg-yG-fc54sDwTj7JIpXjIt-ZZqHgiv-h5ztoCdojQNOwOt4qJW6ra0lzyyNPQ99v1Y7884jcwMssnA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Validando el body de la respuesta",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "2VHF9nFaP-1-fxBT2oo6VEWWDBJ8jISbtXOkSqRNE6aYFXEb4nV4p5FGf5zh74aAbNlPeOjxfuJtVI7brmRVZth2yWpuzZvGD0GSFZ7U9Ubk8mYUNPyofm-PY3Iq4ASGCa6rSTEI9A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Validando la creación correcta",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "B1qJB-ddt2bRZoEksAWeGL0qqA9Dutco3MGn8nmUvmjejC9ayGz5wSJPfWRY4ces3Pdkmd4Dg3mpYNKXFD7ry-s_O8H1ZXvW0qXwCrF7bQDAnYAXNBKGyet2a5ssCNcd8HQt62zfFw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Test de integración y comandos útiles",
+   "descripcion": "Integraremos los test con el servicio externo de base de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Creando el test de integración",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "Og0jS3z2qPDj8ozJoFn4YLvb7dG-gtrO2tk9anyekZ3xYPRTx7mb0xfD-StBrdpTxPIB3_CaaMeQkX6EJBEoneKE8FpBGirM0r9t1jZwAuOGRvk23cqKPo0N2BsH2bt9augZ1MFeJg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Limpiando la data de pruebas",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "xA0L-yeRyVr2ncM9mRjScLPGiQnnbQCpRXYteICmFjsL4X3Bgx9U0hTC4nVCmZ8jvhFdTOnMVKqQWDhLM4bA8JcezP68ilzRP8eSrN3Jux32qeHR_Pe6SkYCn2WNBBRNL7OFlW-QgA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Probando la funcionalidad GetAll de nuestra API",
+     "duracion": "0001-01-01T00:15:08Z",
+     "token": "QFGPp0EGy1Qi0dElmzd6G5Luv3ISGrARGpxKoxNgfFbojP-2Z1x4zVv5psR3eHZje0b7s_Jov1nJekcnbD1tT3ZHPIzOlR4oZ8nMb7z6RQ1n48PdQW6M463BIcYHvDkGtRmGX0xOCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Ejecutando todos los test de manera recursiva",
+     "duracion": "0001-01-01T00:14:45Z",
+     "token": "4MErZvAAeDpORugMEbPse-6EeTAmHIiPzHg7CmG6KE32NAnYZ9lz7JaEshKwJxFcZUf5NGUDNONBXNh1mhvRgYcpnKGuOsa-0CLqSXpWKpZykSfrgi7YTU4CyipV7JUkkxN3Wlb8DA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Cobertura del test y despedida ",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "Honw2ByTcradXcoEr99Ww95SJA2oCBFGZARxPIJly2ik-JGdaxZK982XrcKpWucbpErARUNAkywjDmNKCUYsbqS8JLyWJnGKG5qUUa8-7_Oa-EbuFHq_yIJ2i0L_TvNLpDmC4HgDlQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-08-07T12:00:44.066069Z"
+}

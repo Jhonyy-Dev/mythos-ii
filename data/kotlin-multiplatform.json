@@ -1,0 +1,185 @@
+{
+ "slug": "kotlin-multiplatform",
+ "nombre": "Desarrollo multiplataforma con Kotlin",
+ "id": 7498,
+ "imagen": "61c94ddf-ccc2-4f59-928d-dc208f7721b9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Kotlin Multiplatform  ",
+   "descripcion": "Este módulo presenta Kotlin Multiplatform, una tecnología que permite compartir lógica de negocio entre Android e iOS, optimizando tiempos y mejorando la mantenibilidad. Los estudiantes aprenderán los fundamentos, configurarán el entorno de desarrollo y desarrollarán su primera aplicación multiplataforma funcional para ambas plataformas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:04:24Z",
+     "token": "REEbKEZkaptHDZor9ofEQ5HcUxjmZAaEaGIHzC_VbIgUrge-sP0zS7ZkrMNpw762WpQw4NhIUWGLbfOje42Z9ab-mQmGNvwXfp9XcavO1axJNuR8JaqqWSCo5GeqnEqAz0g9RU9v7jt6uD1Gs5jkugwIFan3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción de Kotlin Multiplatform",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "za6ROZ0SsGO0KuI6n3zxwBKQh8w1nutLjgiMg-APR7sUy8LK7MQNwp9jnyxTMM8VQ2PRc0DYzUF8IpMxpvZvO9gUwncmG5kl-auqlHUddWc2EZiwmPyphT31_wZ2YLPQuDuer0EMChyygIfPoVQBwdxhGQpH",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Preparación de entorno",
+     "duracion": "0001-01-01T00:12:04Z",
+     "token": "507R4M88G9AWyLDnkUR_WN0TFyvluvD1Jlu3PgQyKbrJJLBBoxqL-m0eOIagUhI8U2TNizwCbOVS6S5rulfsne6h0seLRDhT4GekWV33VltOZmCTdq6-g_hAbcCEUXrGAo6zhlhjJS2sZ-o3eKPVb-LJnDIF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación y estructura de mi primer proyecto con Kotlin Multiplatform",
+     "duracion": "0001-01-01T00:16:40Z",
+     "token": "xJwE8xrdX7QKKW_ar4NQAgDSlXvuaKs_VIuOMPhEEMGcE3L--17KXZpYyOItDkF_gzd4lyCQdFR6TbeYvXKAxuwfWMhlRIS7qtwfS-Du4k8cYR8aFUQx3V2TsbggQ5RgUUoFFi25yeZ6xCNp3v3ruapPBdcQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Mi primera aplicación en Android y iOS",
+     "duracion": "0001-01-01T00:16:18Z",
+     "token": "dESWMlFaOKZEQfQkmsweeOFEYU-CH-R-X62Op0JzzU5Iy-Z4MFIQNfzC-Wt7PZNW6LZO3fzv5fALo9bIRsog98cjsxdSd3htppx16xo7Fsq6HT8uiQcNa20XgXlirIAdJsH4eFxkqHV5tEAdt-k0sD8BWOJE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "QNc_ip4Ts8YZ7gIJRXCbNjiC_QSkvdJ-iRHLNQPxXFQdDySB7a8kv6Ej0VR2XWm7HnrwwS6QB2Jp-_29OHArn7bkcA032nc9dXphNKezB4GGAm2csM0GrbvV-1pW63LcTrtJjugnkAy6FTgYfm_W64D5Qmso",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Aplicación \"SuperHeroes\": Navegación y Consumo de APIs ",
+   "descripcion": "En este módulo, los estudiantes iniciarán el desarrollo de la aplicación \"SuperHeroes\", explorando la estructura del proyecto, la organización de pantallas y la navegación. Usarán KTOR para integrar un API y mostrar un listado de superhéroes en su primera pantalla. Además, aprenderán a usar Compose Multiplatform para interfaces y a implementar servicios web para obtener datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Conociendo el proyecto a desarrollar ",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "Id-c6AWQgEFFHCjilf7y9BdunihER6VUUE6XZ9XCrTfueMOQplr0rvdtvvRwlheIEnfiNDU_8-8ZKZuhtsxGvMPwUjyOQRXIFNjqMeyxeOc-zzZeSopwvjcZPXrGVzsN9jkJ9eRqrZL8qENpXeoygqoeeArc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Navegación entre pantallas",
+     "duracion": "0001-01-01T00:21:32Z",
+     "token": "q-x8CkNc75JtacQEizOlYzt3q2OwKyqmJ9NB_2pf7usESfc89FHpG_jgO5EO0E8mAUsl0uJAvghmdF-QheSsIInoQUWnM3Y_eea_jq7UPT_womcwohVAnYLvTWwCmoA_CyNzKEkgy2IJ7TcCOUMSCCj_93iX",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Implementación del API con KTOR y diseño de capas",
+     "duracion": "0001-01-01T00:23:31Z",
+     "token": "2cnDMdDKlqUky4PTyo6r-uexHd9g7GEdKN3DY5OUadv1dld11DUBItr8TBS18FDuo_1v-YCR7jF3rSAGDubG7QjSOOvLzAXa3xFZz8oYKz19s1HnAXIJwcS8vyDSGyaMKqsV6X9r1sVymOseuM3gKKZRo_P8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de la pantalla de “Listado de SuperHeroes” (Parte 1)",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "RzibMyHmHh2xujPc2O6QQGCnHDCtO0mbPkH7HT48zmL-1x_gB2IXSLXD4iH6dSvQbK-SWORsL4CrTP7qS7Yt79ztYjb5JB7_TUiufOo_4qOeF_Y3xk_hcXvzKH85mSMM9gqWDDdBwSeBRc2DK3TVEFkyLMt-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creación de la pantalla de “Listado de SuperHeroes” (Parte 2)",
+     "duracion": "0001-01-01T00:16:33Z",
+     "token": "wfe8I88Z-ItDPbqB7iuRPuegC3PENF6FtWT9I62ZyChdGDIg75iUrexZyo9Hucz9b1BMyPMtIpJMx0zb5IrOFXkMn6kuAhCs73xw_AGbAjx0Zvo6mait8UbBA9bKeym94AccMedvdK_UIcspOl-A7H1mpmFy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "AdO9beGCtcNKp_DohVu7Jse-l2dztZ4k00LzQjaklj22odlwHGWYqtELT0hECV6kjSyxNYF1GKWAjUGYnD9ixRCJc2ZyXPxOc9eSnI6-Je2i1cva5GB0xnlQbv_IPsDIQsXSA3l_775W5IKqtTaUAOJfqvgj",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Aplicación “SuperHeroes” : Manejo de persistencia local  ",
+   "descripcion": "En este módulo, los estudiantes aprenderán a implementar persistencia local en una aplicación multiplataforma con Room Database. Explorarán su configuración, diseño de entidades y tablas, y operaciones CRUD (crear, leer, actualizar, eliminar) mediante DAOs, optimizando el almacenamiento en Android e iOS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a Room Database en Kotlin Multiplatform",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "QcwT2TI046mle1MlsetGVoZg-sL2vkLGA2JNAi8HaLyExloEX2ga7yPkmchA5tmaiZrn_joprBdqQZ2SxyiZax8scv3AxYOF9K3k90AFOhUneCL_NxlQ2A2VLbkiNkoLgRDmJ5Pu2y2_aLgfjVrg5Wu4lbOW",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuración de Room en Gradle",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "hB62BxSeeN6PW4QokJWmVZKLIM9n340bk4Qjs0T0p1ITqHNWabHGiQzuXhRbSosmR9a3RPqBC2osimRozXpZCd9BG1NudYMXUVuqf1YVu8cSeTvSOR1iHu8AuhzfBMMz7wQugKoigv6rHbW8J3cg1Fy5skCe",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Diseño de Entidades y Operaciones en base de datos local",
+     "duracion": "0001-01-01T00:19:26Z",
+     "token": "SK184ZA6DYlSR5OAw9teB2zHmdyOz4WqEYL_2LY4UnxTPxKn2oaVVZgMML8u2s8KoWm22eTpj1HlyMB9TqtxMMkPEIlVskiNb14S3euovSYsVDhk2CUqTwPDHUooclinrzo7ch893kgJG9AAfshkGCTyOhTJ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Implementación lógica de la funcionalidad \"Me gusta\"",
+     "duracion": "0001-01-01T00:19:32Z",
+     "token": "Hg32Xpal5Tn4XKuynHAES9X_c_uumsLmJVBHDXPYtpe9TzGQxg5H0xngJ-_TttsP_kcduaIyHicKRk97YNx18sFGZ-NmqauUlB38Vw4Ntns0mDGzTg3wKTutlN8kh8IZapsUgovYSmlhrXhTthdhAq9--_-A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación e integración de la pantalla \"Me gusta\"",
+     "duracion": "0001-01-01T00:16:19Z",
+     "token": "pVj30u7PSgeqHV2T4xEua52pWSRRykH-9aK5_RyzLArc5rpKKITQxDi7itBdwMcTekFHhudOj6LoRbDI8weXt-8yhMxzchocefLc1BuHdGe_HJYzJDUODaeRIw7kKTj6vzd3-L_wik209teH0yhh2fsTs5Cw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "z0nSWq6sVZTLZLSjGI_IJVOdrxi-_3aendGR3_cHJ6vm8lI8CAPvQOnr7XNhwud-OBwqGb44vOEJfixVv3496mPXUADBBv0J7yfaZT5SsxX5drftaJIrzuyyP6_W1TFu4NGLSI3w6koEIAwHoDT-69dSi5qm",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Aplicación SuperHeroes: Adaptación, dependencias y distribución ",
+   "descripcion": "En este módulo, los estudiantes ampliarán la aplicación “SuperHeroes” añadiendo soporte para Desktop y mejorando la arquitectura. Configurarán el entorno para escritorio, adaptarán la interfaz, integrarán lógica compartida y usarán inyección de dependencias con COIL. Finalmente, abordarán el empaquetado y distribución en Android, iOS y Desktop.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Configuración del entorno Desktop",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "gVAeFXkgg0TkLavqeogGgctwiD8p4SBAecAwnjaWQpWFUOh5BDPhGGLtlu0w5M8tmpT2X_NdbT44JfR2CvaZ4N_k84tmgPYtsbU4YcuNG2neNB3T3UreovHCH1XjbjcvOMRdZYNiSNvcocv0rgWec7Ly3I0O",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Adaptación de la interfaz multiplataforma",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "qZuZ5bnHWGTjlwmnBu3NfZr_cZAEgpC3438At8rMQB_mhlY74vu_HZlGNTa5l0WKZ-kiPCvdVZRbjTP1f1DEoJSdOAZiBWam4G6WrtXaXUK4VnWZMLdCL7vLjX0Bjk2-Qu6UlcDWP3ycr-t6n983pNQ81cbg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Inyección de dependencias con KOIN (Parte 1)",
+     "duracion": "0001-01-01T00:21:11Z",
+     "token": "k-Bf5HZDJAnRRGoL2nXd3RL6uq2pVdkGymd2RTm6Uw5viBb9DfLKHkp0LqYeWVpldyu3HbQXATjGwwls8wEmwNCkXYZd-N1SyUt_Gy0jeP31rBtcykGj7fORZ5QX0tonZLMAcZSAfozSF1JoX0tKoOe7mPZr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Inyección de dependencias con KOIN (Parte 2)",
+     "duracion": "0001-01-01T00:23:43Z",
+     "token": "6yZHq2g1Hg0TsyxRxlX9ceernEph0cpnNc-QBonEl_C5Uclr5x1S6iOSKrReInM-QchKFqi-HIg1K6N5M2IiN0hNNnMq6zdxVxPypwIX4tuHUgGqkWpA5gFdUMk7owC3BXI3Nmmz_lZbKcy5nVY8rAZMiNkf",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Empaquetado de la aplicaciones para distribución (Android-IOS-Desktop)",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "xbbhDiDL4mknYK40cNp2NIEr2kpbv_kfwAmTKKRkriFi_M942IhaT56t3odTptC3WIxLODo7ti_7-KU9N0frIp-6Bbt8vdeFR11f92l-fwE_-BJTU8stZDi_sU4a7mrWVSmdC0m1AdgnzulLRU6EQvH0Y_RB",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "ZNnpGdXt8aCw_DzatY8hg4voUunHZguQllBreStHAajmH4YQGCZgx7kr61vD86Qxr_e76tEChStZHlL5lCYQCqmCnJTZ9r8C3dh5saPFE0jhIN8kRYrKUAINN0BN1Jmr8ue3WFOLUvA1rltePw_lA-5XxJ5g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-01-22T17:18:27.250421Z"
+}

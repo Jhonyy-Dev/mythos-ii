@@ -1,0 +1,183 @@
+{
+ "slug": "agentes-n8n",
+ "nombre": "Crea agentes de voz con n8n",
+ "id": 9082,
+ "imagen": "b71f4ad6-fb36-453c-9f56-d9342b25bcfa.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a los Agentes de Voz con Retell AI",
+   "descripcion": "En este primer apartado se introduce un nuevo paradigma con la inteligencia artificial, los Agentes de Voz! Daremos una breve introducción a las herramientas y configuraremos un AI Voice Agent básico al final del módulo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y contexto del curso",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "l0Drp-SWk1CSZ2B0WlCAagldFZa7I_TDTyMw_mRaMCzzZng7zKdOf3j1wUbeFcXxFgwcVIVBuT3-gbzvC5h145_YtlyroWyc9vyTMS6m9JELnQZ6k8NEJ48V7XxQMLuJDUyO_ZPNmY9Hu1BX",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Demo del agente de voz que construiremos",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "P6TKtr6SKvWYpPbttkvr8t6SMYZyqo_o4cEXZL-1aHS_RhSEHNCK87uc23EKQDF1MM9lrxmNzw9XCM--3oRMykalZKdK791NjDLXteyO04UkDRLBiWFFNVFGbwjxqg-q8Db5t4KOhmRNQiRo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Explicación de herramientas para la creación de Agentes de Voz",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "bqWZhB9gEZ8FP651n5qGt5Y9wJg8suqGHRnEhkC7pKAtWKHIv2e6cKQnYxCqU5lwl8EPVPB3C99v-LuQRnFCsI54EQb2uVWmzn9GS8XZ6d54hNYPU3a-gmq-J00MiP7A-Cahk6PSoAdqOi62",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Arquitectura y llamadas de un Agente de Voz",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "8JejR4yI3sRvizRB7ViC6FuXO528-iZKoTLZ0pHunp_zFCpOMYjl_RLnPulJf026eYRhKk7sj2PDKzDAPklwFY4ZOlhVSN_nlYfufcth1tyRwms9BS_AF0c-MOD1wh39ZynYQhPxGOrmr5md",
+     "vivo": true
+    },
+    {
+     "titulo": " 1.5 - Empezamos a crear nuestro Agente",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "vcsK8zftCQuHJoXqWjZdXjsDZWmC1BjR0yOGtpvFWeghTHmhQoU29FYThBPEYhBodpmmD1Bm91wooPpurvspKyXe5_OArVEZ9L8AaJV8quUxZvW7rJaoUJ0Vtd5nn0V5rKmesT_rwicArF01",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Agregamos personalidad y Voz",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "boSTkX6_vGxcxycjmXoK3RJ3WskMaUO85HB5Sl3JzW7rp8q4zbY03FijVNkxtKPeVUKMS9SN4ke2witaUtL4Lu54W_xmgfEAXJ42SmVEd6sDYfFODJiJWLw2o0wM-1_1Jwgtwp-P4fcBAB9_",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "E-aGNIKFhUdZ8FNJ7ZRAAP0FU2dvPzCqFMAVFMW4zrp-hvbZLYQpZzExL73N2gYlrvYNHAt9enwM3Du1dPQfZc2KFMQCeDLWg4vWA305PCaExsyVvMZ_HgEMlkWP8NXbff_SwDZ3ELONAdni",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Llamadas Inbound y Outbound",
+   "descripcion": "Este módulo está diseñado para que entiendas la diferencia estratégica entre los tipos de llamadas y aprendas a configurar la infraestructura necesaria para que tu Agente de voz reciba o haga llamadas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - La Tecnología Detrás de las Llamadas por Internet (VoIP)",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "FZ0LMZIU4zNdwuDVie2aTCon_aZC5Xu_Qm0AicizzKxu4j4SlvgTSBQlbga_w8Ylt2y24qUwsY9avva2ZTYD8vtskjSP_ksueaihFWsDNqTMywSbkEWeT4XNN7ngm9Jdy8RMw3JLla0Tx7HB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Compra de un número en Twilio",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "NwW47x5Z4wu16nsaC_4ncj1DyaVS_z08bD3on179U8MMGWsAC_swVowgv9Rz-g3RzEHjzGcWiaklSchD6GEMhhZRjem_ERevHJ8x_Z-DzFsq4M60iIVdyE4wHPtIwYqM0F--Dn7o6N7rSO07",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Configuración de un número en Twilio",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "9A-WLu8EaG9WfsvdgAy8b_SAHDHZQX7IP2PTi5DsLPW6f_ICb2XGtqcyZw-mEeZrxbT0y8DMZsO4KU5HvBu80IOFThHW6pP3OjmchiVPlb_HiqrSzwrffqtJ9Uw-4piytkwH3Na5EhGgCGbC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Configuración del número de telefono en Retell",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "_NZI0SmhfYjmGF7mhvYmWEahfYmNEzaO9PtYfJ6rxxojlg_tLlwFQM77h3c0kBQUiDXbF2VQe79DNqK2uqAf7k6zdHd0bXqgPjJ6pFljRARj08WqqQIaLawKPlnyFDB5cWXSOGTU1QJ_YnIn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Detección de información en llamadas entrantes con n8n",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "Vk-NVPOHy0UCJqux0WnUlHvKDdRCr8usBcW23KmOHTCaM5Iy1JOtjT8C6QSBr7rtWsrkyEqkzrbDFJ01hm--o6WeCY2-zTc9FyDl8P8526VdPnLYTNiaM6w6uJpV8obugMxgdK330sbh--6J",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Llamadas Outbound desde n8n y eventos",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "ThAt88m-nz1yu9ue2UWKmYyizCO8Dncvsgk-Hp06er7yT2D1K_KsoqD5F97OuAQMpxY7K58OqZjj3bYcQTJV275F8jRQNh4thUsHfD5MnyQDw5uB11HrfEj2xmaO-_7Bg9YUrFbd8xUbhdsV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Knowledge Base y Batch Call",
+     "duracion": "0001-01-01T00:08:20Z",
+     "token": "d2sGezvAe3K9q75WuNhIiMatsRfm7yu779fXlgcNtJrbLDW7B61sgfIeddSFZ-Gvdpy86VJS4mOeCw4zjoP45jy_yhC7nJh0Fj7bL-RUI2_wzj8tCuNsipRUmpAVfgOEMO0zF0qpNzRxqjD1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "1wteh9KhOfv5h-ZNSLtiul9PzyxiMh_ypW95C5xIvvN6fk5zsAd9ztEAk6ebu310WNbPvnaJ0LhOn-I6oifm1JdxoVkSzy6NUoTd8ffsXNzPbcy_sVyk64YzpsCBSAWOwRspGAuf0zlv_Mle",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Terminamos nuestro agente de voz",
+   "descripcion": "En este módulo vamos a meternos en custom functions de Retell (para integrar n8n). Estas permiten que pueda ejecutar acciones reales. Vamos a ver los tipos de funciones que existen, cómo crear una propia, enviar información en un JSON hacia un webhook en n8n. Al finalizar tendremos una primer versión de un agente agendador de citas!",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Variables dinámicas para nuestro agente de voz ",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "KcSldXEDhjOoKyMBKYwhXiwcA_CeDWv-bzPafYUAAUmSWnqHp5Yx8naDL9SlYTuy8UT8mKkZwSWGHbb_IYnOAP7nIwcAtiISMYFrWnHolpc1S6yFmaW6Uz_sDv4BLidDIkXSUKy7HzfWyK8p",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuraciones adicionales para nuestro agente de voz",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "gfPAV5_LNfpLaypGUS6Zw5e_e6inYnnB_wCjFd2wbGilvndTV9pZGJFAZSREdXxFyhIGNHh3zrdZwZotPsXWVTIw-Hao6TyuHhfKRieqKSnAJJBAVQsQk_UbtXKFFy6AYguiGmOey9TlFLaq",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Funciones y Custom Functions",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "6u5v5McxyqWOY2vZXClHxQbBMk3y2t-s_yHiwyJNFWgejcnRY-EzAO4-JYzODHf6kTKuPOiE5Y1yPGngcDTL7qyOKAAhwHccIAIR5hJvJPPDv22Fy7EYLT8KVJh_8mMBVUGm03GFb2yKmr1t",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Probando Custom Functions en nuestro agente de voz",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "Z5v3I3UExmC5bzBzUKBHUO3-aoevAPoPVJ5wR_S8oRCnDyVkTsA4rsifiGF7i1jqXZ_MYj_Xd4vNjZq3f70Qvy5VNN7oUNI-NELgSV2jt81JowurK-MLJVQy6OBHMEl7cKdg310QsRZ5RJsv",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Sistema de citas y setup en n8n",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "LSY642h9OaYQPXf-l9r5NOywsSPoKFzlFHN4O-U3w9dYlV1VTlZooLvaKljRoa-FrYRb2qlxJTF_LzEccTfp4uIoxSmSPRVCB7bpxB1lop5qHMeWTf7LvXCKjuM_RErxeNX0dpxgSRjeWEwg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Agendando citas con Google Calendar",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "jG4sOqjECFhIUKcten6X3KZ6EcGw5DRe70DhRPOUAcOwBmwuhTQ-Gf8FUbcdeq8xdyCKeWrBBpSN3vgGldzRcljDbhNYZj24liUhF7_1N1-eFklB2FJ6RUSyWs7i9-0r3i1jXiYhkD807se3",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Agendando citas con Google Calendar: Identificadores y disponibilidad",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "QNAm5aVzDc2twx8nqlcJOs-2MCzwTWxWyy_qGMPo9WFHZUhNjR6ffT8a23A10sW-uL0Z0m2sSo3hYtcH8C-Sr94ITBtDW3tTrr3qnDzZ-hyb48eLVxyw5bI6ahN4B148NjLWrGeFAtQwvOoN",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Probando y corrigiendo nuestro agente ",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "BnQA2Vuu0C17wDvClSo3zinr22cc96RohhY7X-AoiA7ixPTliz4MUNj7UvkqSbLmfvjU3fKvKVGxVLRsaBeG2OAUbbxqM6VZQuZjfDsc8wLxuvBDcnFjqXxWRH4DzTS6exoCwS5MTdmvOMoT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Próximos pasos y que más se puede hacer ",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "e_XcFqYY3LLyCOh130WelOdZkz8b499dNGz5B8OBonbjIcztb6TcH2s0fjQPYilwhIdGpCYOdqPFnSJUKeOtXKCG5V0kXV2dbXM0yoeGjOqy6atq3fA3oAK4CnGW6eHyE54ShZ1Yvtn9Vtz0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "gD1yF3Adx83k1azHHJHR0DmN8Ekc2S5s5kgjwqxsi0YJQ9ReQg-u8a0IlFCqnus1qMub-M-e3mAivoWRxYWhmz9t2TriCc9lqujlZGNnaihbGLR_5C9sHuEVav5cgrygvqTFjb0TKFXCZzJq",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-10-28T18:03:04.78313Z"
+}

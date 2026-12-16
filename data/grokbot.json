@@ -1,0 +1,128 @@
+{
+ "slug": "grokbot",
+ "nombre": "Grokbot para todos",
+ "id": null,
+ "imagen": "735f9642-ca83-4908-be59-1da014f28ad2.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Conoce lo que puede hacer GrokBot",
+   "descripcion": "En este módulo conocerás qué es GrokBot y cómo empezar a trabajar con él. Aprenderás a crear y organizar bots, conectar aplicaciones y utilizar la computadora y el correo de tus agentes. También establecerás permisos básicos y convertirás una tarea en una skill reutilizable.",
+   "semana": 1,
+   "slug": "01",
+   "temas": [
+    {
+     "titulo": "1.1 - Qué es GrokBot y cómo empezar",
+     "slug": "01",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "demo:grokbot"
+    },
+    {
+     "titulo": "1.2 - Crea y organiza tus primeros bots",
+     "slug": "02",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": null
+    },
+    {
+     "titulo": "1.3 - Conecta tus herramientas (Notion, Slack, Drive, Gmail, etc)",
+     "slug": "03",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": null
+    },
+    {
+     "titulo": "1.4 - Usa la computadora y el correo de tus bots",
+     "slug": "04",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": null
+    },
+    {
+     "titulo": "1.5 - Enseña una tarea a tus bots y conviértela en una skill",
+     "slug": "05",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": null
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Que los bots hagan tu trabajo",
+   "descripcion": "En este módulo pasarás de encargar tareas a obtener entregables que puedas revisar y utilizar. Crearás informes, videos y dashboards a partir de instrucciones y archivos de trabajo. Después configurarás rutinas por horario y automatizaciones por eventos. Cerrarás gestionando credenciales con Vault y definiendo permisos para controlar las acciones de tus bots.",
+   "semana": 2,
+   "slug": "02",
+   "temas": [
+    {
+     "titulo": "2.1 - Tipos de entregables y creación de informes (PDF, xls, etc)",
+     "slug": "01",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": null
+    },
+    {
+     "titulo": "2.2 - Crea videos con GrokBot",
+     "slug": "02",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": null
+    },
+    {
+     "titulo": "2.3 - Convierte tus datos en un dashboard",
+     "slug": "03",
+     "duracion": "0001-01-01T00:04:46Z",
+     "token": null
+    },
+    {
+     "titulo": "2.4 - Rutinas y automatizaciones",
+     "slug": "04",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": null
+    },
+    {
+     "titulo": "2.5 - Vault, permisos y seguridad",
+     "slug": "05",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": null
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Dirige tu empresa de agentes",
+   "descripcion": "En este módulo diseñarás un equipo de agentes con responsabilidades concretas dentro de una empresa. Definirás su organigrama, crearás bots para cada puesto y adaptarás bots preconfigurados disponibles en Guides. Después los reunirás en grupos para coordinar un flujo de trabajo y establecerás puntos de revisión humana para aprobar, corregir o detener acciones.",
+   "semana": 3,
+   "slug": "03",
+   "temas": [
+    {
+     "titulo": "3.1 - Diseña el organigrama de tu empresa de agentes",
+     "slug": "01",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": null
+    },
+    {
+     "titulo": "3.2 - Crea bots personalizados para cada puesto",
+     "slug": "02",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": null
+    },
+    {
+     "titulo": "3.3 - Incorpora bots preconfigurados desde Guides",
+     "slug": "03",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": null
+    },
+    {
+     "titulo": "3.4 - Coordina el trabajo con grupos de agentes",
+     "slug": "04",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": null
+    },
+    {
+     "titulo": "3.5 - Human in the loop: tú diriges y apruebas",
+     "slug": "05",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": null
+    }
+   ]
+  }
+ ],
+ "pendiente": false,
+ "fuente": "ed.team",
+ "creado": "2026-12-16T12:00:00Z"
+}

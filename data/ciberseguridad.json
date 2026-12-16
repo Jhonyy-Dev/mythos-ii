@@ -1,0 +1,161 @@
+{
+ "slug": "ciberseguridad",
+ "nombre": "Introducción a la ciberseguridad  (2023)",
+ "id": 3872,
+ "imagen": "2ff3a7e6-965b-4898-b75a-48450580edaf.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la Ciberseguridad ",
+   "descripcion": "Se presentan los conceptos básicos y claves para entender los requerimientos y controles de ciberseguridad, así como un roadmap para introducirse en el mundo de la ciberseguridad repasando hackers y malwares.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Objetivos del curso",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "MOGE4FR0e7vOuUbvoMfSK4pZbp9J7e_krpZyzR0xr4FlEkMpVa0v9SflEtErn38MjYB5hXKF6r0_oirD3BGneSAV4zD2fuF3wkMr6UPd6TINI9b053sn3Prp1jqU0fUWqqN1MMLRXIn419ekKZ4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es la Ciberseguridad?",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "Jj0Mq-dHtgB8Xl2t4c5ssYHq0F0COaO-oYg0G0O9sd2BVVeqwKTnZ4T8CwmdlYjtONKatweOyOk5acA5gQoEac9bE6fYAZuKo5PlXvHRRfoKwXup1Qn3XMeq9zlpp2qtIA3kTHZUCO_0RBLIs48",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Por dónde empiezo?",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "z1FmBUfaSbFrS7xCy7u8iZW1ZJ94OovHsK8kV4YeqFPW1JlRHQf8Rb6idgEsstqahI_seeTDYa802b9AJipraiWlGmXY3jwuXrm__jLsweN3ueThxpxJBulBMlAmYsu0R8pCDgFnTJhqzSxy7zo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Hackers",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "KppddsW3Fa2CKJ7coBGUjGsjZbpOBbiSRmjM4LgJdIdGEdHSiajXS1iX8BEwE-8cJQYayi4BvabKlR0jMQK0IYDyCEv9HJfgAO_Ah3dq4h5q1s3KDuGHB9lhi4evd4VG2qypkWcf8C-9Cl-RN5w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Malware",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "fdMJF-DBujFoATmtHS0014onh_XVk_DrmyMwKOo16O_2pZSKX9JpUd3lVHcB2jJbXcDrngDdRPtZ5RDQe6zVwQV5vYvU8f0RYWu9RFhiDWf1jJTx0BXntwjSaO9zt5aYq5uuyZHjX1m2O68SIX8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - ¿Qué buscan los hackers?",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "slmkPb3Jr_UvmRoVnvppnijCGN0FEbp4cMNN_ioWu4gaXZ6SaA4QrtAtDwk0ZdZVPN1tIIZzwV4qi6FkDXvJRwl-rveTTYRLLxEYK6J52MdiumlDTE5P9qf09gFrdB9g5BaPhFLZ112OFgYLDb8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Ciberseguridad por Capas ",
+   "descripcion": " En este módulo se presentan conceptos básicos de amenazas  y cómo proteger las principales capas de la organización.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción al módulo",
+     "duracion": "0001-01-01T00:01:50Z",
+     "token": "c9kxV72lareG_q_pUsQIhbEZFvSEZvVEjCauDGmhFhGPw0NdxX6FH4e4xYah3BKnWdckXhnhiDIdIn9UKIWexIor5sdlCO8DkwvzdEGiuhfBrXrtRMJgt8M2y9ZxthjF0RQ5pQZ5b_xVubkTocE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Asegurando la Infraestructura",
+     "duracion": "0001-01-01T00:19:49Z",
+     "token": "ks-ehXZxVAhhvMgJutvG9cHNVz4hlAs_rShFfxiYP_NKlYZCaFmLGNz_eJNIuO9tH8TzVf724Ci5kunIF4sH8q3fwNdIZeH5o1Jov_uXOytEq3SBNnzb2lJfLbUKeKFGkfDR3q9sy8Oh2PgKwQA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Asegurando las Redes",
+     "duracion": "0001-01-01T00:13:32Z",
+     "token": "raKsIz5OKFpxDciYzN3jpFQiVAVxCzjHUx9M--ikW9QTyJyAcLa3gHyv8xCehx91TWCM5HYVy_7SapohTM4ERLVOikpsPJNECN1fRJ8L0c1G3HB1NRQn9xglrtkiDrYXZXDQsvAphgfKdi_btj0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Asegurando las Aplicaciones",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "S6XEc7u-zyvmS7bO3IKhy68xEk6zDz5pTHeaAu5p0w15zkexTcKx92v3HKAcOsrCU0aI9XnKphbZdBje6zaI2GPPx2ny5bkuoPOCELqDhVSswQ0EKF4-tJGVwsn7aYjXmITwqZbguiQ4U7g81MA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Asegurando los Datos",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "snn5ZFwsBQcoVVk2gdVacEoqIAlqiS3p6EbRfZSq08XwdzMQRuUK2AKyNmmnZUzIOs7von-gGk5guu0uMaJ5aj_KbpMc4_wr3ntAH5EmITWYk8THvT_JBZmPaDjgcZg_FjHUGIYoalCJ_MElPNM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Controles Básicos de Ciberseguridad ",
+   "descripcion": " En el presente módulo aborda controles básicos y soluciones para lograr un adecuado diseño de una arquitectura segura, cómo garantizar las operaciones y cómo afrontar los distintos incidentes de ciberseguridad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conceptos Básicos",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "zOm1jvza3YfaQoYQmCNJHgO8kba_A0XEGThzz977Khm78STFHnE1T7NLhoOAUTb2Xc1CU4CWsEZUM3Br3G7hwc4IYMkEOrqXAZsofbdzSLbMAYxNWG3ksGbcFs4cXladj5s28WJbpY-EBOu-fx0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Arquitectura Segura On Premise",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "hnLhQAbD68yseBOhZ2MMq50fblY-dMtQZbkfPJBHC8-8h14PyS1bXcktUK5u_P2XrguRBtgz0s6325SeBtQ1rB7zHaR_koc_su5FEWVo0J1G2osJBvj4QiDXpm0i3aalsTp7q7PM00P8YGvoV-g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Arquitectura Segura en Cloud",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "FICuoPyhQU8Yb12enqsYW3jV_AVks6L46gEdlzdYje2UxYvbRmVzZhzODWKPIL2WsGapeS3mt42tlcUr6tgiGowwnALzXvdNZaJYSaKz3-Ch78FL4X5pZUdVbFp__NOo1Te-zewQiJv8L_5I094",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Operaciones de Ciberseguridad",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "ScP1iiV-6xRAFiUh9x7MkmaVmisDLO9o-ZIcl9TwAYLTsjdj_IrrkREesoBAKo3hA8Is1nYpa3aVKNyF4YURlDupamsTMCyDfXTk1t4Ubvil0VZtoCpXBIVxXVdozhUeooLga-wz2R0j_8WcsT8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Respuesta a Incidentes",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "aUlC0CfBK5EdCkQw0EnmjwnV9-jHI5Hubo9J7yliTwJbmN5a6zccf7OSN-V7bk8Lru_1jebDmuJyw1wO6ArD6k7ZTWehtEvVe2hkcEH2igRZPxM13VSJRlmZySPr39y1h1BiT1F71-OCWLtZ5rA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Caso Práctico ",
+   "descripcion": "En el presente módulo se aborda casos prácticos de ciberseguridad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Ciberseguridad actual ( Detalle de casos y herramientas)",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "N2qOR2G4xseGyCSD7mVt1bDMfAEqSQx838xVM5YxcwVJBmujYtqk7nLX_JPPkpyX7xR239bvHxZ7dsmqmJRv9RTQGcU2NSSbGC059o_Sm1QB2h0_7OEHmx_M3H9-3U8bDV69QCok_cD3bwNtUBc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Cómo proteger tu red WiFi",
+     "duracion": "0001-01-01T00:14:48Z",
+     "token": "b4IEhr6zUl2aEOv2BP4BiUB_XkmGKhmbH21pN49Pw71370-CDFobPwT76HPxPj4XvWQv6Rtd8n-BYoCtwV3UPj7I6Z0dBGtpPmPwQR2-blCPwiTPhYmuHB3qKdo7xt2JQFGhMx_Ye4sJWAEMTxk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Cómo no ser víctima de fraude (Tarjetas de Crédito)",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "rruaBf9aDXc9HWPxiQTOQjQfW-d3DtTi_UPgpiygB9R1JDK89IFOH46N4VWNkl6mSBbCq6xIGysLnNDNsfzRjetQ_rqGlTB_RzjiEaYTk34sNHYNFitMI2pEhA_jWgq6KCZ7c1fzae4kJk3Sbag",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Me hackearon ¿Ahora qué hago?",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "w7uW4I4yaszQQYNV5RpWHWvrB5XwpcV9thbxT7yDUFxLPMw-97HQlYCLpxIINlLjDySlrDqsp0aeYHAEq86mTM1ZdWMku5kwH-GiPLSAawSAA072nPOCOhiucQg5pnyCTOhr4piYlBIBkg7HFG0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-12-15T21:23:17.201892Z"
+}

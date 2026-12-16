@@ -1,0 +1,235 @@
+{
+ "slug": "threejs",
+ "nombre": "Three.js desde cero",
+ "id": 4990,
+ "imagen": "15235fa0-15ae-4ed9-86eb-fa3389f89607.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Desarrollo 3D en la web",
+   "descripcion": "Este módulo servirá como inicio para entender los fundamentos que usaremos a lo largo del curso, exploraremos algunas demos y configuraremos nuestro entorno de trabajo usando codepen un editor online para desarrolladores creativos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso de Introducción a Three.js",
+     "duracion": "0001-01-01T00:02:04Z",
+     "token": "FrbeN0hYLQvvGiR6uSWIYauGKVdDpzT4ID4npT0rity2qpTCPAJS2GZfEWXQSnJ59DaFbeDGinIVCEA5lrLfps12F0HSA-02xSbm6UPGBXJ5t5eJez18gwktS6p91rQn7W3yH2G0WA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Three.js?",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "Ds7UMHpaY9b5QE2aAX7vM_V502aAL4s7Gi6ceQcgAOyGTCgp6lts-C8GG6UCgN_mCoo9WI4COT4w9tiR0ZQbPs8qIDEmJhb2QHbC7ez6UvWRXHKOS5sdiEWyI3hX-JQlOXfwrK1XnQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué puedes hacer con Three.js?",
+     "duracion": "0001-01-01T00:05:51Z",
+     "token": "J9WXrxJJPLXXq7xnyuwl9C_w1NfdKSzratwRDaieKbJSq-D2jbvLcoXzDb0UTH5UccyfxTIFECqAiGnQiqMACogXvpUqmGKPY55MwWETROuaOTdfQ-yJhP4uthNM1BvgnghfroKV2A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Codepen y configuración de nuestro entorno de trabajo",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "V5lKENGPraGZCNu131k61dTZgCs_aybZWPiDRKm2bzx3m7WgSLsBCeu7UiZfNlZvUeGRtBjFW-M2SCFU5rb_AhfoGH7tQOx-iueuM7VsQKq8dt5WEX64Q5zWLtfth62MmSoue0y_Yg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Elementos principales de toda experiencia con Three.js",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "I463Wqr8rJIBVVi5qlKIeC1AAvXFDVVt69v5HVD23aze_Gw_3smy-cfgvwZ4HEb4XeiBSXHgimf0Va2ioTch58pYrXhaC5g_EbhqrJR4eBimukypFbiD2VxbDaLq58ApoknNW-3H1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - El componente Scene",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "VhF5Sd3_LFCzF_pZAMUhLV-NOKcoWvZ9NAZ5yFF8uVA-YzVgEToxHq-pNUbQPF3jREB8QlVQFm6bc7YSamJJVrOU_1ithAs3PQTcOjzjnAKfzqm47l2mK1zhJwNG7-ZO1ytnl5j92w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Nuestra primera experiencia 3D",
+   "descripcion": "En este módulo crearemos nuestra primera experiencia 3D en la web, pondremos en practica los conceptos fundamentales, y crearemos un témplate que nos servirá no solo para el resto del curso, sino también para nuestros futuros proyectos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Cámaras",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "0GnxhquHFtqk4pcP-bkMJIhZNxrJPlyL5HCjb3D4vXpVCzXl3iU4Mza9vAl9ISz2zexStfv7pROhfUpBEcMLma2gUF9YKy-hFqmZFet4FhkFEjbpkogy67vUslcfrr76RYridZ-kTg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Renderer (Parte 1)",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "5BaOX62YJffPn2Y5O3IPXWHgU_nITfSw4Wk_6M9zYU1brP6-pttwOc_Covlz7R9woi9FD0ZABxT1SzGzaNACJmTme8WbhJhC_KImtMhSaBWYk3gDCf30gyxTsB6TBQrI6qNZhO0H0w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Renderer (Parte 2)",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "ychOrJvl3bWcJD76jQqU4cjvr4uin1fiPi6QqfMW3Da0RXSIJwbH_iGA-zC-uSZT-7bmOxkpiy9kiRjEq0rkQ3Bst25Uss_Hty1dQ6SW7bjc8OhETTsqbw4IVS_jqdok07iBaojXbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Mesh",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "pxfU83yDw1y1njZMZ4CXGl1N3WuUks83n4ha5yTSdmS47Iwjl_sXQSW1KvotQJfnub_ZG2lWFBvq2cY-DKcGLUR41Rq6E5gWTrSmvZcpIfMMoPEKudQ5oycE5A1IA3uzba_omlqNPg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Vectores",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "2wBJ6uw4vpqEJnhL3Fr2Duxmj-oyf31AZuwS-AGHDecq1met_zL9aOeXlHu_pw5-janfXDgziBQgJ_VaXTfOcdIWmSmJjwsxOgRy3kuo-7o2mz3gDPfvHsJ_4enaxHlmLPBuYuvrdA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Animaciones con ThreeJs",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "7uMrDdOhTiO3Fq1J89fW2DVB3aR8Z-PGAKw5hW2_6FAoyxsRXEl9YSJ5lHkCBQHUwfbpQr_q45r9QdRNH4fJ1HPuPeWDNskcr2dy4eERnTafclTJ0qJVXuGCVX8kulJgovlJferhjg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Evento resize",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "-yT9TER12Ze5wkISFhEp73xklne-kpSQoZQAA4pMK702TnjDhDEzr2vHOIA9A-denug0Gq54Uew4z_SPThBo3GGcTJBwWY8rFo3QcuvwkUYfoRYzbJy3KSL9Wz9OAH3EsO1h_Bw7XA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Fundamentos del desarrollo 3D",
+   "descripcion": "En este módulo continuaremos aprendiendo conceptos fundamentales de todo ambiente 3D.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Geometrias (Parte 1)",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "KoiL1Ov8xU9au9mKJggyNHK6JbCGblT5rVKlC-Rqm7PhguWL0W9h3u_PTOzxla2EigOljU0vV3Bn1qKv_8duzY_zwxPsCOFzTCo7mMAXRT9u_21re6fTMpQwTTN2BbARtUXxTImJYg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Geometrias (Parte 2)",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "3RgsdFdigQsVFzD8LfbEWYeIwoF8rHRgNKuYa2klWBASLPByEA9XaSqarRInNT5fZ3aMG18S6pW57PqNo1PqDni2n-Fd7z0Ptti0pOLTq-C8BK6fV3rW9jxuWw7AGeLXCHUUbDkF5A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Materiales",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "RCXQUSn3OI9QgdEXOACZWQuB-F1eK3YJUoQVrRBiLLtZ_bfL3BrHEFL9QDXt4DnrUGCEBYhHUBVML87noS6tHzofo_6B9pb_NmT_OHSrGjT9m4B7brrfOjn155dihzRgI6YXz-Ie_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Iluminación",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "Jhn2APoLFLJaTpEbw4YAuooqItarHMbzVvU1TSS_huZqGqev5Uwp4-mawAewvQGoSsuP56GcosnUlt9P0UtRZZW0SVllUTh7lsOhqcRwPNneW__qntTQZ1QdzS0qQzPafbJsyon4Tg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Controls",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "lVYPuDMy-9FBKZfVy9eYp0hMgUA6u6SV9OwrTp46eVJnSM8CmiJEnP_JRT-IlLt-ZDFye5YW7XYBpEOooRH1m6QRbPpvH62IR6ukCTIotcAtDPFmwLOHzWw6Pfsu5Q1wuxY5QTgSfg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Ayudas y texturas",
+   "descripcion": "En este módulo continuaremos aprendiendo conceptos fundamentales de todo ambiente 3D.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Helpers (Parte 1)",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "qFpB1qDjautji2sKSiXb95DVYbZ2c72oJb6P91bo-DUswzH70lJxzIJMZjB4bjgWFt7_aogeW1n5kLcdasJxhdJvYUL262wgv26GMYI3divQx8MrKJFGYkrJrCEhH4AXEY5K3VzfDA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Helpers (Parte 2)",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "1D3VavB89yiemtgaMft9dkuF_u62nY5CEbPcPOQ5lsXnikP5O6FmrOk9ZGmO3QT4eTtsVV1VBC_VhopPZIq9Rf6gf5JlAi4ocQ9Bli48dodLVOEKfwl7_maeiS74-a3TUyKei7w5CA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  Tu escena configurable con Tweak pane (Parte 1)",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "8ma9rrGTFmKJBIMdPXnKOkb69bTO3nOBSdmdHfdNPZpQVh25PhVcp6p9Sci5P38_euJnCcS_4Olzycn1g0fuOkVUdGw4sEMQXYnR18Bpmh9Rc1PTJxmPe5mTvCwsOLNx894ZQ_VS2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Tu escena configurable con Tweak pane (Parte 2)",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "uTvi-UsBHMicZPXoBcK77tBHqqpcwq3SwPnIvgEjcCv4AhPg65FnVMxli5JWZg4dPws_frhVUPjlvQXEElaiIk6AwMDcNQc0VKiKu2e7uFGvDIrkDdNDW4DAp4BCXxEviTw7oODvmA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Texturas (Parte 1)",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "uV4SkYf3pV684jLm_TwL85s00wHgdS0aP94qcuqhx6vh-patS6MgMkIrpWAP1fQ9bXSQ03sYYerXjra88_pXU_SgYk1jJSJTi9W3A1Md4j6HpHCANZCUK1UNhmrElWSSIXTXPwePjw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Texturas (Parte 2)",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": "RV9XN8X0wbeIIW8UE3vm_xGFH9L-87Y1ytpqX0VzK-jie6A_Azw-t-cgYLCGmCuzsD986ghLPgBhdyWWe9ePzuSyWQH_dlHaLYvFODq4QH57wOm7cF21nio5JSMS47VGYhGEGAcqrg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Practica: planeta tierra con marcadores",
+   "descripcion": "En este módulo pondremos en practica todos los conceptos aprendidos y crearemos un proyecto real: un planeta tierra con nubes, efecto parallax con el mouse y además !tendrá marcadores en la ciudad que desees¡",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Planeta tierra en 3D (Parte 1)",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "V9_DZD7BuvrRef59GJYqRVS3BpAIsCrKcklstQ5ocI6DPaPC2KiLsHueZlmGf_hWbksnA9sS__QjewSYlXz1Kc7WKwQwSZkcMTDckRWT3VHXrMRWndogu3Xit1hcQL5OIu1mRmxn1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 -  Planeta tierra en 3D  (Parte 2)",
+     "duracion": "0001-01-01T00:01:52Z",
+     "token": "PjIYCS8ocaGwOTkv0GCGpwmC9HMTm5D293IunKIGoLh6f9v5SbW8_A9DqU0gqu2miSLK8aDktpoLmmnDLn4EMep6y0IAw1XK5PA-ttdZ8tQmK1yAuqoz0IVgLtIEIKiPFz87fI0ipg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Planeta tierra - markers (Parte1)",
+     "duracion": "0001-01-01T00:11:41Z",
+     "token": "QEo3Y21oehDUL1Ddc-4VsCvsLe99rkPgCpqKUSi_6gQAPQl5xeGvkdvlxMEkYfKJrUHaBYi34hzp7EYjSz6SsAXgYPPqW-WX8_2-tpDJzEA9o1lR_e3yjKTyU4wfRQlvjHaR6nvvwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Planeta tierra - markers (Parte 2)",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "ZE9qCWi4bJ40b-6FEIOPmdkWHD-c-m7WpTkZ3CO739VtDkqSIpjHfiCLuedPcqVfdudWDFbdugIJzcSYhkMZH3OpTNZJ9GAfk890RaLXFMjAP7nKzGFmEoYQXxSgG8B58aAvddIv-A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Planeta tierra  - animaciones",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "weFkPM8j-IxuLwpRYrmQTz0hzEDsZQZ1vqZ5Ppt_pG6AXCgL20FlJFJLnZtGyBDEz1kXpAZdPU4BFAAb4QEOFaL95XhBjP2CH-YgwDb21HcaTE4rpMQCQbXDJC_zNfqj_rap8usx2w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Bonus efecto mouse parallax (Parte1)",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "uLGC8tXKnZACU72xvpMYX0QcPRBxrp5Wi1h63mi_ltBD1NoRPwmEjoIhAgSR_bT3hqweNdhvr0iiWD_GuedVnEh89G7eLadYUcCA0rtF081fMDBKCCBooxrlsnCx_C2M9HRueFh4Qg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Bonus efecto mouse parallax (Parte 2)",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "-wDsfMrXGB6e1iMEnUlsATZ527wHhtqPKkU-0k8xeA2H0paEr13nU1Aq19zxflb8ZePdSQvXOgBJjZc6dNS1nyU6dqL_V5kYXaCLAK3P7RSL6cHGr0Rtl3rsVhmsL9BcWUiiStkBQQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-09-08T11:59:19.461978Z"
+}

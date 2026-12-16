@@ -1,0 +1,149 @@
+{
+ "slug": "regex",
+ "nombre": "Expresiones regulares (REGEX) desde cero",
+ "id": 538,
+ "imagen": "2749490f-acde-46b8-8c57-ac6e948b77e2.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Definiendo expresiones regulares e introducción a la herramienta de trabajo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción al curso",
+     "duracion": "0001-01-01T00:05:42Z",
+     "token": "LmQwcxrcrOU7N4tAaMWjnBvxKatdRlti-czZ7Wyz4uJqdTDoWTv89oc03vRtCWwUg-yg-7qDf81OQ5rSvyJDjAqRJWoD5E3AZJkUj4n1kgYsCLT1YGXAlicrGZ0-jdr3y51Wohk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué son las expresiones regulares y cuando usarlas?",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "Ix00K2ekWTZ8oijj2IcyJrDeAa6pfuYlENbZqXyPSD8YycO1KBv9sq7uunIhGWtPgVrMVl20PuxDwBB-4Ki07lTcw2HKsayh6AFSBxuxjyAzViBDMj4iLwc98KkK8EvR7sRfuyQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conociendo los caracteres alfanuméricos - ASCII",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "iND4JXNgm-YIOcg12EmRsHV30TIGtc3qMCfIGHeSDJPWBQYSWnETM9sQBJ9AEOsQ-nXQInF1t3HXUlNJ8hcfGAFT_GLx4ZO591oKrhazXIZhl35oJUkjC6o4ulqYkM6bCOumI70",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Herramienta de trabajo Regexr",
+     "duracion": "0001-01-01T00:02:34Z",
+     "token": "vebgCWadx4C2cIKu_Avmw0a2qrI5qVc1MGfxAzV1F1SWCvE8JcSX5dIq0tVrz-4LKohV0YLe32xFMb72ViER7OfcqbRfxuLhzZE-_Cbxq7by--w1beuTE-1wm0SUmEucDsF5VY8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Primeros pasos con Regex",
+   "descripcion": "Crearemos nuestros primeros patrones de búsqueda usando las clases básicas de regex.        ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Haciendo Match con DOT (.)",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "36ig79ueDWZq5jI00zfuz0UGUN2u7BkmAVkwJw88XYpgnTQI61U9u3_s82RlpZmI7uSe-K5jjh3iuyxQwf6pmmBnq6zpx9h7WYEdpBDC1poxePJVog3wlr5mmOrFsLOS3V0b2ug",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Filtrando caracteres",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "oU6jGqGc_sdQRR90c9Z_FA-kU5J7WrI3Z5-cUy1RUgupVB6x6V-8JSGA9Jz0BuEljMQf3doT_2z-lmxAgIrc-RH161fUOlkyPaScMxXAoTIQjHU_d9uzP1En1vtZcOB7t1g5Fd4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Filtrando números",
+     "duracion": "0001-01-01T00:03:55Z",
+     "token": "W7yTH9Kkc-Dr3y_0k2hWIWwaSyW5w9ze6O2LNEGlKz11z1aAj5xSxI85A2BML-xvBJzJGVHidycTKF4_vdk8qrHX1CZp7zBMxmX1m2E5f69km52c7ljv9vaS45KmJp5yQwivF14",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Combinando los rangos",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "FjE1ZA3rTEOEhsW2miFKOh8g6DNDcXv49t90ZgIIqaCfsMC0e5eOiQnVug9OUjUvmDhKdiBix6Qs3HOQ_a2FPGz2aMgt7v9J21Xce4sy2R-4BIeeFK4zrUgQDfzVqtTic3gB4Gg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Escapando caracteres",
+     "duracion": "0001-01-01T00:02:52Z",
+     "token": "Z5w9Mop_z1Il1vbGnKaRAs9_zem0MQvzsdjCrwaRa5YlTbAAqbPmjmhLRt4LPt7llMcV5NhDJwXxn334Yay71tcCsRX3c-XOOBUHsvgAz71QHasLypG1FNXt0HBhfXH9hl-I8UA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Mi primera expresión regular",
+     "duracion": "0001-01-01T00:04:12Z",
+     "token": "jH9nEku8Ghr9Tkf68eTWPwUK9KDhfysi46cWlBLWImHVgA-3J4UQZi23k-fxXlEtn5E1DSa4ETuXtBC1cp3WB3HELQ2ceXyA1JsX28_nwrmi_HiHtcE9m1zcrKTDU4JqNkl4-yc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Delimitadores",
+   "descripcion": "Limitemos nuestras coincidencias con los delimitadores. Creemos patrones aún más exclusivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a delimitadores",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "_jH9EDH3Ag4dFhU6lkaGOQsqoi9dh2G3nVhhaSun7UgSNxqcwbSsjzIFXBnU0bjRKQ3WKH2ogfTAHiNRgp-oCOPGAtDcuPxdaJNqh8sREw_TPMtrvGvjBv5DRHTa3YSbvG7fIq0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Conociendo los delimitadores",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "iaidgs3JbXW1QBNmP1OTmXpg8oeMTQwiWPhOkVPHWV45RYXxsEmhv4j6tIctJHUQ8Yki1Ux_d75nhJFGyqN4lcJNzAhfwTyYdFCIFY23aLOj73ItHtPf3KxsF5uuM5DoN7lywGA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Limitando nuestras búsquedas",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "tgvHC2bBpLO9L3t8hSUBXrBrJX1iwgxYuzYubZwg2V8aFdRTSr4cWiqLB8hnRnQxHBqqFk2mBEFC5mNhHykWBQArPJxl5JQhvHBOAps0LmeaUuJPcO5SdCVm_eCiPgHtfdZnK_4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - La negación",
+     "duracion": "0001-01-01T00:03:57Z",
+     "token": "55MIK4SdW_POVeazyTmVM3zcmogG7j4ZtAHck9FvY2TF37ue2mNj8Sk85zNL7o7ucTF0GMYNVtXuhjqCdMDg5bYLOamWom1SlTn4Ap7oPcqQ295KIs61z4fTYkpU7-rL8VfNChE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Regex en la práctica",
+   "descripcion": "Pongamos en práctica lo aprendido. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Principio y final de la cadena",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "zOnvhOTcKkLPySYF_Rdwxbn5clfz92HbhmdfhT68JQX4yUuaZ0zk6QSXeMAYNvGF0RH8GWjXuZsqRxYpZ5eaUdB8dncfpIRwbVPTx41aYn2u8ftW9YtraxLjN_QIw5LGQ1ypXrw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Match de teléfonos",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "jzYZF5MBJqrWS_rPJogcWpbCOyZV4yL9RXUcQZnsmM37xyBcarVAiTt35RvnSz4qvf5ukFCKq3EeKPTu6bVBsMvOrTV05pvyUlPpyyKuoC-Qc0ZYPJcU3TW2FODigSN26lPKvlY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Match de URL",
+     "duracion": "0001-01-01T00:03:48Z",
+     "token": "_jvp_OZRR3ZSkJyY3ExE7ljyFyl0vJJ3bob28oL573rtEyrgKerK_y5AM6Gx2Sd5TIeC19_DnAdxVKhN7-YRpDdt2GYVGJXPC_pqpwzjLm946F5PaozvArt5uDgGolqAX3cjsI8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 Conclusiones y fin del curso",
+     "duracion": "0001-01-01T00:01:15Z",
+     "token": "h3-whv2e694zqw2mpVtX1_ofy-aqcvbSDYVheIG3Izeq7EJUrcY4H_uNv6ck3UjXH_1lkOX0ntfJUj8mvlqJBx3QckrdMtN7c9953gU7CnnS_g0WFA7yvDXYYXfu0viAYjaCehA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-01-15T17:45:35.998991Z"
+}

@@ -1,0 +1,235 @@
+{
+ "slug": "app-swift",
+ "nombre": "Crea una app de reseñas para iOS con SwiftUI e Inteligencia Artificial",
+ "id": 8125,
+ "imagen": "b29b7716-b25a-4d42-a1b5-cba1fb7b919f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Presentación del Proyecto y Preparación del Entorno ",
+   "descripcion": "En este módulo conocerás el proyecto para buscar reseñas de películas mediante la AI, configurarás el entorno y te familiarizarás con las herramientas que usaremos durante todo el curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "j_ZRl6NvNdX-6ZQEP-CAuisBi45stT7vFr6vaFTMuNE6oHpn6iMlZb61bdJYmX17cOwuGqBSLY408IF38ZqzEGqwjphB8AYd9sc413aldWn0OhbOqgZt6AFybm9u9OI-PROns54SZkO55A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creando el proyecto y configuraciones iniciales",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "VGl2RlcA6HOYGYzgwXOCkBi5C6eW99HSgVpLR2bTJmV74UsHyl-3TqnuGXO-yjQbI01D72rbiweF8zH12EY5sjT8sD5gYCE_AMgg9yIDCcKQvd64KZ3ORB1UA4M8FhRrqE9vTXB6LrA9CA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Xcode y su conexión básica con VertexAI",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "oJ39apHGPK_bhAn6QhK6eriyObLBFlQUb9XptbF01DbWoHw2Z4sAARHs1_DrD06qel4-K0FAec_ES9MGaqlLYJrMDDPbUTqrea2olTsHXWqe3CvqN8u6W71p7MFipc9BVBZQ14a3GDbUig",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Uso de CoreData",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "RfNeWhAxiZlttFGVimcwcgZYVOzClc-FBexfJ0V65NJ6pK_cNaD5iqnUQ8lTtr5RjQTmc1t-jVfFFqjiKBOlR8B2iSzLIP07g4gNYD5p0dX7Nrx3M6VY9f7a7UV5uQCclK2ew3RFKtfZog",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configuración de Firebase",
+     "duracion": "0001-01-01T00:14:08Z",
+     "token": "BCyaMlaZlCua1a33fPpg_LrvgxcR_piVni9p73rhsBsK0VVQtZy-vcegklj6Z3x3lSYKVnjPNIz8Umd45RdDmQBXe66Kr1nY6xa2QkIkT6mpk_oPg_xyAqBJWstGA2IVbWv8yqrv1N6ymg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Demo",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "1EXoAyHXDrksdmTWGHcdJVM0e5qt1dvfNopPhI9D3LIH-_4-dbZfrLSM9mZs9YsMNrXE8mhsJknwKd4nyAfksrULztCznGeT0Zd583W-lYzWfT6SUeub2bwwNVjSljU8o0bXVssuXaPPOA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "6n-kk0KYiB5jinpb6EsCPbO744_k-STfpmPV8u-hB-qnaOqer79HsQC8XX5NEmj44h28hzHKu3kpDmk-VtYc3elp_KI3tPt-a3l1pAH2PBclIFUiP_cGgtnb0zvYa_o2VsNMgKG3QwKJow",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Lógica para consumir y mostrar reseñas con IA ",
+   "descripcion": "En este módulo implementarás la lógica principal para conectar con la AI, consumir datos de las reseñas de películas en tiempo real y mostrarlos en la interfaz. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creando la interfaz de búsqueda",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "356xljw5clF5p9HsEOLRAbR4at-XLOVz6W_474MBSp_RJWOaFMogRsbobWtJ2ykvNxfQ35MUGlcDgMlDI2wgVaroGDSDlnkRUULMi0dEJmTF4j5pY6Fic9hA1mtigNpN-rlzX0nN5wr9Wg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Procesamiento y visualización de reseñas",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "-FwPOntnp_UJ20mulweCXoJBibZI-0AD3DeWFoP6uhslXQGWlKYzLBUve2VeQTb80Cx1CzRB1iISjXXuXgzoOoI3UzJ-slgJouKEK4JTIUIUxwYVXXGEEh-3Fuhg6TNACvu72ihKvO8K_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Guardar reseñas en CoreData",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "vMDWiZXQ9yS76H0dn8ldXMblu7-kMm8F3kiq0Ebbd_qzacVDP7X_Kn70Dk2vaOzumPGJoYql4Dm4iTiBloYGdPNyY0TNq2O397Ohjvyh-FBaQl4SjxtsE2QkmtD86sCAk6QZQTdknUOXtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Autenticación con Firebase",
+     "duracion": "0001-01-01T00:11:09Z",
+     "token": "MzuL2CWL5zKRDHy74LvizaSYR80Rno9Hk7QUJVixTsAaVHxhd1b2mjJTS1MrIrlxm1Cmy59JRkiEhPnoIl4GRzf_V0ZSqmb8yeTtph4SzQGBFIn1zuGkL2rynyDlLHV-NRSvCizXNepkNw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Pruebas y manejo de errores",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "TbZ4NuAFfZrxV1T-_IrT8mzCDfZVf4G9oYXfucwXPNJ7uYCSQgmhBHTnRpNiPpBBasz_slgKIihVKgBhHZgr23EB4MYmdqBG5CKWge3kjaezMRBwOLniAbNNj7InnV_TZnRQb-hiCg4Akg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:10Z",
+     "token": "1V_YTGednvY1fgAln2F6HDuM7tC6e0w2mt0zLyQfHf8GlWBtiSInKGT60Z8Lsv3IKDS5OYPGN6664pi1aZt1ix9SfiT8O8CSyLzJz_4n9pTnum-GCO5uDuV1Oe3yJ2ijlOJEFOhGGckJoQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Mejora de la experiencia de usuario (UX) ",
+   "descripcion": "Este módulo se enfoca en mejorar la interfaz, la navegación y la interacción con la aplicación de reseña de películas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Navegación avanzada",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "ma9CBWERvvfZ3RMGVc_Lw4vaVLfIW482mI8uA4TZ6GlY6aoPusEnxA_pUuZW06NnzySBDp8vcmgq_F8zwAqOsMlm_1UEjZrfz9vTdbuDcKTlec-0BaaaMM3-p6FnNUe1b5EcMV70y026RQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - UI personalizada con SwiftUI",
+     "duracion": "0001-01-01T00:16:06Z",
+     "token": "zdQNIDIvnAjQkWja8LgrdHEZVQzvHQOj9u2ZN5IbFH7_il9nMSkC3wfsdMdFr7du4atLfGzjL13Ss7wyDDP8x3jWxG8T0l0JaU6X7vO3XBD3wQXxwHSLB45QaMLqwH_6s5LkDE_daH7ggQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Filtrado y ordenamiento",
+     "duracion": "0001-01-01T00:15:11Z",
+     "token": "z30H2JP-pRKzrPYMqq9Cdic1aRG5zqmH-o7XCTEJ_RXnyZR996WIqk1SM7TSG0ZgGuz17O1itnWxGpqA6pYZOpFxH_BivNLAebt_9ifhgLu02FMRd6uSesqPKoTgfIEdvnw0IoejaswOuw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Perfil de usuario",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "XOvoz--vP0gjm7KxIU2ZNrU2Fox5mJ9T9__IUgilV-uX6gj1Ws1WeCgFMTegJHrKWWDP7VFe6H-cvtZKLo6CuqvF_c320ZwleNtvhb7KztC9KoMYwTfy1_ZAnwJbjYaX8H9JBH93P9tJXw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Compartir y exportar",
+     "duracion": "0001-01-01T00:14:34Z",
+     "token": "HF9Gn_LQTKmFnqu0PPPdMO7WjPDkUYVbzzc8mKF53DIm7orJnACxFFmEn_GL2vvBwy4UEc-vrJFZxFsywL27TkAY2rng14sxx78oOIqlnULPjrv_kXcg5xXt9s2JIz8gQA_HpxRc_3sAwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "ddWXkdXx4V2SzS3viY8_rYfMVG1WnuEkKJxTh31s7PaL1OjhHJ_xaoEVy5eW0SVQtSGIKcLdBZMzSWF8H2uQ9IvPI_TUPQmTVBytQenglRYGl7pLoAVe940-IN05uoWwj72QnW9cvkE-ig",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Arquitectura limpia y escalable con SwiftUI ",
+   "descripcion": "En este módulo aprenderás a estructurar correctamente tu aplicación de reseñas de películas usando buenas prácticas de arquitectura, separando vistas, lógica, servicios y modelos para que el proyecto sea escalable y mantenible.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Separación de responsabilidades",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "2z0h32zo4zVU0D09Epn6xsHqKyJFA6EyFxcPWJ5ywAcClqjZSLET3vlvjN9kJldPRrWkZFgcgmavuLYQ23Yg12coPBUfC0c85ROR-BycasdaqIEgC7h2EuDdpj6ay1CgLf2ePrLO4jOunQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Arquitectura MVVM en la práctica",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "skvlV-VMreNbcIFbwEajf5Ue2Oa7O_oVItQayotAhOVr8uG4sz5r6ha9VglmkJ3rk-OHzsO_LS8HHO7AbqSZV0C2EArTFZI28UGr8gxBpClcSFtAYKN5MgZaX3_3zs4k1eMDbO-4W4z2cg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Capa de servicios y API",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "cvKQnAWXZzq0JgfI8uTjmToupYJ-ubyIecNFBGusTNEixqcRIgmrjj_mkiWkt9Uz97Bz8cnnGSh1E5LJzmsUEZ0apgsuAdKq_x3Rk6n-lkWOQndprnETeE2QlMw21lFREcFHhch_6pK20A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Manejo de estado global",
+     "duracion": "0001-01-01T00:13:14Z",
+     "token": "qdZlGuSUQWlqDdQlII8lZoZIfcgf89JrGmcLm2G5XZfYzkv0L4oquwB6Y6oVss5koRTkIMN2hn1JRcCixRQV4HUt3soQMqAGsEzbmIE28ZcUtQ977KSy9mjBKSfIXenmAlip-cKvcg-WuA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Escalabilidad y preparación para producción",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "P-oZ9A02NjZ1fcWfpEtwP7ZBGAS_fRQ2LeB1erMPtuZu62W9zk68PrAesFjvr9ARnq-HUEAkxh7mS1xEyfJl5oqoeB3GMl-rTlxA_glxvF0G-sDcir7X85w-xF0sOMOvSLehKLuqdMwxKg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "f8WbOKaMhnIyATIemoZKDn5NS0lQLGXFApyD3OhRiMEB0Senm3PYq3_gBPV62tiSSbmTOCjHxVeGyIzxm8T9UCeubW4DlDnHk87Au34YC1fd42a7bb20COFu_qQ_Ua9J_Y40P8tRl2YHow",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Expansión de la app para iPad",
+   "descripcion": "Este módulo adapta toda la aplicación de reseñas de películas para pantallas grandes como iPads, aprovechando el espacio, navegación SplitView y multitarea. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Aplicando Firestore en nuestra aplicación",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "lOq5SLiX_hQEoEGUUIuXXUOYpzQ4hLrlrVjZtmUsHFHBBGw-Sy-Pv1RVEGS6fwDljcuXqZOxtuSI5UVREGxgwKhzT92KIJQDsuiecBoWP7aoHHGM62nuiFrjnAkl1oqCv_M7hjzvblJmCw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Extender a iPad y Mac",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "IbunWhCwUed6oYLIo7k700s9Jq56k6AowTxlA_08tez3Hq5oi7_zc7Hm_5OgDhDnCVvyi6AdpyX_qP2nTemQ8NgksmXajPI0H1LL3JnP-05UoPsuKmWYQC0jHSGGwSrgtp76LPVEH2XH3w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Agregar Íconos, imágenes y assets",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "tTeDsYetpUl3kWuw40m1b0YNIhxs_EXH9eFpQcfIFT-SefP-3H0EFaeKtVZD6gcKAK0Bvn4X4SBiTPdQVjKR8xcxorct5_-OdbOve1LXbLQ7jXWU4lRKkV09rf4MNxGj0Kl-yH-snfox7w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Navega al AppStore tu aplicación",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "XLsXBT0ejwdSR01FakJ0xjNM6vKJd-pub2UMNwGs1Kr46xfhPKETVctdRbDNemyWBXTtmQdIaPeXPE9tjumThnrebkJFD_x8Dtpxhyll7VsxC-7pqTKsmuEmHCJI5nxTla76mgIXC2xCMw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Subida de aplicación a la tienda",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "Ilm7F_piDgwiD8riziuJkcSy2vFfDQdxkMgm1EUrxlJmhhxwIEHwQijRsga3NUz-TCghDT29Jw9K9zjaRvx1a1er2E5A0yG5Aj-gm9KRpu0a5CkWH7aXXvcolM2W3bTDnaO9BBcZ-whVdw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "KTutSnVXoxQbkvl1tPLFD_-QNNz_32eH96s1lVg6KuIns0d8YgnCQNhjjqzJtXS3Ca8H_DfWoTaGVDqJBpO4QzaUmx1E_w6TQXHT1v60PDA2UmM7bhe2vopb1_GS_r-ycbUrE5rvVtOUxQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-05-07T14:33:31.223852Z"
+}

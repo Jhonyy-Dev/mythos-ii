@@ -1,0 +1,155 @@
+{
+ "slug": "data",
+ "nombre": "¿Cómo presentar reportes de datos?",
+ "id": 2878,
+ "imagen": "376483c8-630d-47f6-8966-045284c34296.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la visualización de información",
+   "descripcion": "En este módulo conocerás que es visualizar información, cuál es su utilidad e importancia, así como la metodología que se debe implementar al desarrollar visualizaciones de datos. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a la visualización de información",
+     "duracion": "0001-01-01T00:14:50Z",
+     "token": "dyB8p7EVSXb1iyU-yRY54bTVcaSLV1z-Wsq0I1rD2eNkCM_wpbWyd-B4eEsaH8Ja3COWo7vAZgsSvJUR0GviZlaJz3ebbilaM_1F5LFRi9BRtRzERX8ol8PjFxcAvB5ooqVANw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Proceso para visualizar información ",
+     "duracion": "0001-01-01T00:18:27Z",
+     "token": "ihJq8zj8DfO9A2SQeDTQoIdUROU82obApP-nPMuAa2CgjnerfpOfH57r0qrnw3jdYpb1n3OG6qWsmf0ABuWQCGsqoFTJbD09dFBP-JzW6Sdvcs2M5V4h4XALCBIeFN7uJDTjnA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Herramientas y ejemplos",
+     "duracion": "0001-01-01T00:14:36Z",
+     "token": "wG82g5ypAeQaVjKsqwUqEEJ0LZTPn4VlHU9dek51zX9BbSpd-ua5zCITWUKlI7RAGSNzbCcW75A4JB5WHianQOTJwg9inMTdUwKBSeGsrh-lUSXleWKD6-12FZ9SavDBCbs4Vw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Cómo lograr visualizaciones efectivas ?",
+     "duracion": "0001-01-01T00:16:25Z",
+     "token": "jjkv7AZ_XsIvMLmEwlYCHlsrkLko9YJ3LJsclcFoIq8zkvmITrsbdok4Qtitecj3sKQvtio8sZK2ZM3VuO5E9lIsZz-27vrPBvklYTT-ysnswrhE-wf6_aEQoDeJ3nySnMhlJg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué aprenderás en este curso?",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "YAYkTgh-OXeQpxOLD9hiOxff7gR8OpiRlBlAuFeqJYcx6D8yZoTROTUegqMSbYbWo7xSuxYlclTAmxZOX1qzuLNxpesqYcUoK0Qv3wmbQgfxB1TfitNeyJZwkuU9o6Oy4-ff9w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Abstracción de datos",
+   "descripcion": "Este módulo explica el concepto de abstracción de datos, que permite entender los diferentes tipos de datos y atributos que existen, así como categorizarlos según su estructura.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es la abstracción de datos y porque es importante al visualizar información?",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "i2afk64xbSIQknGtTwvPFnwg2vckbF_oi54tPof7kK2hbIsW-nS5rmip4s6hWLxAlboeSN785f9Jzse9VjChxESjmmVyQD6WfRVeT8srYUufpY3F0AxUW2xb2pQFuM95PBCZtw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Tipos de datasets y de atributos",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "9Git_VT6CWelj68zDMi8_AQdAlZ8ZQeBK3rcISMKBS0VB72cy07POvLsI5k2prVCjEoGhv4nDX3GelWR5eVxoCFLLFSzAVGc8ln7u9a2lc8Uo21NaI0jc2vTkLvjhVFcXwG-wg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Semántica de los atributos",
+     "duracion": "0001-01-01T00:14:23Z",
+     "token": "ERYNqTv0MJR_XvF34PHsXFpDirnmjTNqYiZrQXHbxLEmvxYoQeldPSeC9P561UqnlndCB7OidznAi1WmXfIx-NZ-1KGZp3pcIWc96JpGWhyzqFxSVE2BO_-fhuTyoeXPLXp5XA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Qué visualizaciones escoger según los tipos de datos y su semántica",
+     "duracion": "0001-01-01T00:14:40Z",
+     "token": "v2761sRRod28nmPqloHdZFfYtk4sN6VsVunz3OUb-fosxJOA9sZcnHITQMjuE5qszQAMrPatKAQv1nSRJyafNtKBHeUY4P3vSmDtHGWt4iJlctrFB3R0eyYY6iGf1ZO-pAXzfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Perfilamiento y calidad de datos",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "BYjUuJr3cCNlmKsf5kfxzDEwUNhsfdiPeU2mEZlVNszZSgvZD5nXwfASr3JmJ_UqIKXB12txA_Nss7CWrYvzGt_G1wVWHGT97Z3edij4-ZHrgqm4VJW-r8wecMqtGzUIRx23wA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Tipos de gráficos y transformaciones de datos ",
+   "descripcion": "El módulo presenta las características de algunos tipos de gráficos, haciendo énfasis en el mejor momento que se pueden usar dependiendo del tipo de datos que se manejan. Adicionalmente se aclara la necesidad de realizar transformaciones de datos al desarrollar visualizaciones. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Cómo visualizar?: gráficas fundamentales",
+     "duracion": "0001-01-01T00:14:52Z",
+     "token": "K3bTDzviN0JJhcN9jPbL1Up2pfLteZs4IjCP7-nXkR_mGDrKZPYz3aHfIHzxHXjVqbEMiGpbbqdF3Ync_pzFfe_EwMf6n7fxibjg4kvxNtRqvZ5as-KKEEpgLNwscQeT7ue3uQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Otras representaciones y sus características",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "FdvMZxbgYIcOG84TPxjz25LNmYKy-Hb6-0zCua421dePxTebz31ogeLXtebB-IZEk6X5JwgGTvyG4kFgOtbDmrXlIKj_WiM3B65szcPFrDsK2UnaZnK05Tmzq9Ukt1zeC6T0HA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Escogiendo el tipo adecuado de gráfica",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "ogJzYyfx6mzeFOLSlPr-3RziilU2UkEYEhCm3nTYwg4Bb3Il52vjT0F88qujJypzS1CKW2JLLlsyzV8tqAiIT-9jB1v6s9bHeUEthMb43DJfnE-gMTLXPCNDqeSuqIEH2fjiCA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Las transformaciones de datos más comunes",
+     "duracion": "0001-01-01T00:21:19Z",
+     "token": "7K64gy6F0wyDpm7iA48bafNu2luaBlsaz2L6UZHFXIUl8-UaW46NkpG0-e58mVk_wBMY25IIq66OpltS-cAmy4pGZIBcJDhCx3zSyAVKk4wncMiop8hbviSsz5Rrq5H4T7HIzg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Componentes de los gráficos, calidad de la visualización y producto final ",
+   "descripcion": "En este módulo se detallan los componentes adicionales de una visualización, así como los principios que se deben seguir para diseñar visualizaciones efectivas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Componentes de una visualización",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "0Z9WtviFhZ-eUHCy7R8QFvqMGfsdFc8t2xKORIq9X5Gin-mu67y2bX-WoD53uZ_g1Us3asifRuD5oZt2sXjXfzZHZM_5KeHdywnSBKw2lyYYfQ5CShEBDRn8bQvpaipoZdzckg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Principios de expresividad y eficacia",
+     "duracion": "0001-01-01T00:16:49Z",
+     "token": "Flm36Dxz6GEku08ThrNY2GQYEGGItB6w2TOXVaMav1zfWmbNloZAnb1x12R3rJr368D9OGI0nwHaW6wZs9JRr0KZBfUiPgCfHZnfVDTj9E7u3h3HM-vDlLc1hrAtBHTbyDLJCg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Evaluando la calidad de la visualización",
+     "duracion": "0001-01-01T00:13:30Z",
+     "token": "Oyp_0wtgmx7Ytd0CQBifnuuvgI7Sw9ZiXuYa3YpsRnYZus-Yxq-gPK4o9AleFxAYddm9whDGGgTxg5us59I_2fEfR1VQjE9sC3Ryv_Lot4EIr1YTGD-wEZif9HhMYbJOaj0zMA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Componentes contextuales de un gráfico y sus usos",
+     "duracion": "0001-01-01T00:18:53Z",
+     "token": "HGpmHLj28gxOaxwYocRnlj5U1l2E-2VGH8b2NFIxpy_JcPyUZ8pSd7T7mfNJ49GCp5wabe_47Oxv-HLtYu5wKmBdrwtmBkGdRiJI2vRlYsw9FW0OaMjxuqjz_u4jn_YayzOXPg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Contar una historia",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "GcoyHe8m6W0JY8_aDR8rfOLhjizSM3vT-7CSn8lwXxvYgmJ8YbA4cFTyFTKcW3fVSSXqbRU0WA2Ib1DYBJUbLM7tMp4XhubbfoBTRciFBzQCA87xur9m00oNes3T7TwaiiNT6g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-04-11T20:27:31.112168Z"
+}

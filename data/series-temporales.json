@@ -1,0 +1,141 @@
+{
+ "slug": "series-temporales",
+ "nombre": "Análisis de Series Temporales en Negocios e inversiones",
+ "id": 8389,
+ "imagen": "665f0dc1-5454-4b84-8e71-6f1d343c6360.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Series Temporales: Caso ventas en Negocios Europeos ",
+   "descripcion": "En este módulo, aprenderás los fundamentos de las series temporales aplicados a un caso real de ventas en Europa. Exploraremos y prepararemos datos para detectar patrones, y aplicaremos métodos estadísticos que te permitirán tomar decisiones estratégicas con impacto comercial.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:02:58Z",
+     "token": "FZ7BF7xqdKPbgdKcMboQj44-Eg_NU1zq-S_BrI6GgZx9Svyooddti5i8TxcyzaAdhaVEELemaKJsDia4pEyg4MXBC4piAYF08kymELfBtyGIJHfmgN3HQKrKCVNl6nmpKA0fyevJvgnOAjJrSCHuzSQK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Análisis exploratorio de datos (EDA)",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "ffLFLe_Qmy-8URHfGMQs26cLLX-uO091vPzvMeDr214328gD0eHagJrwptW4Wmxwvx_8KmlJ--YX4EqeHzHUBGVCIy4hJCP68k4-LOPasGDe5SHfFmqtwFt3SrOf2E9u1gRJsPacJs2eUzHlgee7rVd8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Preparación de los datos y Revisiones estadísticas",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "nnZYEco9MspMDBEgwFtJqDimNgiM0bBiAiUmSmXd5N88a3q0wg-RdfaAq4kmMHeO8lmjfzeXYnRB-h7K9ID4cAWzx8q1bavZNZHBImrTi5w03xmEl8Yn02S50Nykov2Hggxfve0_g734EX3X2o5nAYSF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Aplicación matemática y estadística de la serie",
+     "duracion": "0001-01-01T00:13:45Z",
+     "token": "-zI4R31vgPYcCyH3k24lzOcvY6Mkh4CJL7zn2lD_G-VUe0F8QRktwdYQCbiRQeyy3NDiaQt09XvG0UeoYzrZmdAGpoATsW64kuqM4RI-cA0sB5xuFZF1KHt_IJPcsRj2WB5vZfobw_-oEaPKPM5OKNyY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 -  Evaluación de resultados y conclusiones del caso empresarial",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "AV_7s206hBsrZkj31G5WOM3uGn7RfHQ38yPPDMhaXVxE7jdJLJTldKt12dBDhagE0ElMwCq03rfjLCacOru2bpBUSH4ds5-8sWu1D7CBxcOyo3Pa11gohdI_X9TrbtJkbMKdAAfphAg9EQIEmnX7fwj3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:44Z",
+     "token": "rpTb_7GnWzegyxk-KOkCdODQ4ffgBkrWoHcr7JvQH9Ss5EXvpnoTHLZmFcTfTsQ9mG3tUTRLUUuFvIt94ECh2WUhhoq9-soAQSntJHVI7ldqm5JtQK8T2NP5K2sviKrxIDT6WSW5TZmwZKFUMvrG0jPG",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Construcción y Despliegue Inicial de Series Temporales en Inversiones Bursátiles  ",
+   "descripcion": "En este módulo, desarrollaremos una serie temporal basada en un caso real de inversiones en una compañía destacada de Latinoamérica. También exploraremos un enfoque de trabajo distinto e introduciremos brevemente MLOps para el despliegue de modelos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Fundamentos teóricos del despliegue de modelos del Machine Learning",
+     "duracion": "0001-01-01T00:11:10Z",
+     "token": "UvXRHj-Es4PPExlJlcAiRQzNwK15PSFDtm2fw795KxkLEFaFhaPZqaGZ_kn4octlrQHSikH4g207R27K7GuM-jjz68EgvPhUWZi_aJw35GSo49FdSKKPBb5bSw6-BGaK7qkPFnvpwNM49lsXBjjfgb4e",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - MLOps: Despliegue y Perspectivas Futuras",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "SfR7cw5xzKTiTUgMsUHYqm_xZi1FDD0SJ7oVoLukRqRxtEO2_qDBe3EgbUo0gtjz-ANI0S-7Rw_mELvqZiF4s3bk0eGeqO9_9S4uTok31oxYpGQgbc9Jn8Zln8gR0d4nSExOrZPWuwgOz3Scnb6jk-vS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Series temporales en inversiones: contexto y beneficios",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "V71aeU0n9tlOikAStWOdB-6_2-q_U5vaUsOrm38kIRqLT8XTPbjMNQuSiEsc7CuA_83DgJbgacTqFQJIf5efuRwJuZoPFpqI56Grn_ctvI_Cxu09JqdrN4qDSzvC7VQ5WG-zOKpBz0yUIDJFReK2xbJc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - EDA del ejercicio a realizar",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "iXyFEsJrgtzXKyblsw_v_JTuPbQFqSXfWMPfbFhg8gisRpM7MMN38k6WE_lrQ2xzcjkeo2z-ruUpw2XP68NhCz5sdtFbR63kmgq0pMuy3HfGs3JnxZ3evMG-sQOj98gkYTfB4uPGC919lx65i5MjTcJ3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Pruebas estadísticas y validación de la serie temporal",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "_PutMqKUv-V9Qprs7MB5RTCgnDD7-VYjtZ5G0ZHkcyvUK0LJaakz4uEjhS4RgaBbRw6cKFTPjZMyq3OugjPNJLxUgbYw-D2luR65Rs9SOzQe6B_PLG4X88DJXn70dM7IepXHFv-DkcOmsaU9z0kHTV9L",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "Lw9OavfTvvsO8c1Yw7vhnUCDppXNfbKjkXFJ1B26TSX6IySFiDGZW7vGtRqZbCnvgyR1SjC4MARsrmhXCYLA5oBw-SC9CDPEgXYB2wudq1LcuEKS2Zu-8pxccu9C2xJioUcuV1av0AZmkclHiq68_x-R",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Análisis Económico y Despliegue Final de la Serie Temporal en Inversiones Bursátiles  ",
+   "descripcion": "En este módulo, cerrarás el análisis avanzado de series temporales con foco en patrones estacionales y métricas económicas. Además, desplegarás modelos en un entorno MLOps y aplicarás los resultados para la toma de decisiones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Análisis avanzado y patrones estacionales en series temporales ",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "sZXvn5DrZdQZWxyNGa6076QDGE2X9VGJ5hjy8mtE2V86VH03cY6kibfNJqkgnXDxAs6ANUH-iT6as3ZLDkhPJQzeAenja5ZtAQ_wtYHxxxFS9VI-yIpYdbs_uTKivFG4S6oXjGGMoaskUrRSfwSGwU_q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Descubrimiento de patrones y análisis preliminar de resultados",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "7qXKEwQkmOc6QQDrJ1eIboijUnBn1b3l6Hk4BxdgsWQ9rZehDiUekfPwR553SU51798yhoScXNJ2Wx9BSOapy_UBEjUxLjpr3nofTb4OXYqPy6B9kS5U4SS6eQm-fAkM321hkaogxRzAcq82UiKC6qCL",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Fundamentos teóricos que respaldan los resultados ",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "RvGqDIYDe6zN37eE8f1yxEyDBf-ecIntYX4ocOrCGjKUKqR5-VmLxXYjOefQvmxGDccu7H1I7ag_wT1QbmGgwFtlHWUDyCvjpiJ2-558lNb85J52kdO_0RnZYaFOmd9tZ78OuXKBtuaub01G76STmNbY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Evaluación de métricas y análisis económico del modelo",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "fJAImCw-FByRGWhA3kcrml2gjjnCopPHzL_TtxavT3QBzfCYz52AY1vUEIkYhnLoiiGTl88DSMhN6qGc5tpk4hBm2ii20wiiFA4bBDbQEaq_6MkK9bMOsn3wmWLnYbtkZsAEx4EnFc-lZW-Ce8O1s54M",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Despliegue de la serie temporal mediante MLOps",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "C-D-Re2jptnZKKSV6sHiyBm3D_VvidEte7jB9GfF6wIvOx2N_vpvfT5hDj-iogs3xKTb-McAatsyNoI602tHjrcuCrQotkZ4V_4KahPsxk-ddr84PdoRyL5MSSJC3VQKiuGX-hV2XG9HOyRykweBWA0w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "FSVYDsIvEn5vKeJ8BIQVkWNZXw4sPb0F_92u57Jlwe-bWoAaJ0i5bfPdnm739Pw5an2yhPw_DUcR5ny0MxCKVSZj-w7-bzlg5gVcR2RPEhr4iQT-rU-mt4hkJTcpLj9WHBMkm-8ajiv4DnKPV3xcdq_V",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-06-25T18:07:13.405765Z"
+}

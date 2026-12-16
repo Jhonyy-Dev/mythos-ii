@@ -1,0 +1,169 @@
+{
+ "slug": "edcamp-2024-ia",
+ "nombre": "EDcamp 2024: Tu primera app con IA",
+ "id": 6543,
+ "imagen": "d1044058-1867-4e3c-b412-75900b470528.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Preparación del proyecto ",
+   "descripcion": "En este módulo, identificarás las necesidades de IA de tu negocio, seleccionarás la IA adecuada, y aprenderás conceptos clave para implementarla en tus apps. Además, explorarás la API de ChatGPT y verás una demostración de su funcionalidad en una aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué necesita nuestro negocio de la IA?",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "aZYe4Z3V1AcLHyqaoWWqNvikoRFanXtLoOP4y4-qU8Qb55Zr8i-vRnPUIzEeR1JEoPmDUxw6J9wH7UMNZIgnzH5rJ604CO6cwfALlkF42DKtyjpHmapgBXVcsSxmgYM1ISZkAnXoFuY3FdrsP7zJ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué IA usar?",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "tURw8-Qec6hpKK19yg2MnaZsFzTkX7m73_K4114VN89_dljFjFGpJHXe5XXoRuuR_UNnd6Cbw4iU6BESHJc_bHKwBbWTzGW0C7jL9ZGt4IxdJObIYhDg9gH9ItOHsV57EP-ScWTmDFBIEpFg1Ej4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conceptos de IA para utilizar en nuestras apps",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "Y8ch_N0XRRVE-6QW4uwL_DA1u7hU7C7govI2mKPb_7tziW4jBDsa_HXSOGEzLcJ419TaA2D_oltUZPgeYrLi0Y09lRLZpa0GjTI4U88m_Zyz9IiKaqwJfhDVmEyCRxLPfb30r9Gslkb4seFfr-f8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conociendo la API de ChatGPT",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "dGXrjS3t15lpefFczEi9eLeO1ucgANkU-lJE3JbHlrZZqcTbgwNlLD_4w961rE7EEmDbBqcrk_H2lDRshAjW9kaYTQrm3q-_Psbv6hqEhyleEdXIS0r_xKQGnxfy6LJqergCbwKI_DHKQ92-vmgP",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Muestra de la funcionalidad de la IA en nuestra app",
+     "duracion": "0001-01-01T00:04:25Z",
+     "token": "QfzwpFfJTRwpCTPlBQdVEwv-t531nei8qwOSJT954xYhCuwVCfYjK3sNmAcs3-0Qzx6qgdGYs3kKrI_MuDzrecF7-z_Z8dcU-28Aej2tTuZvGgzW2h7-0bkEkkujLCid8N6GuPptasCe0su_9XuY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creando el asistente de la IA ",
+   "descripcion": "En este módulo, crearás un asistente en ChatGPT para una aplicación de ventas, aprenderás sobre su arquitectura, configuración y cómo revisar su contenido para mejorar la interacción con los usuarios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Arquitectura de la aplicación de ventas",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "ddC2mFdQc9nvvpQ2BBtozqBExhvfaWTA3rguT1xTidiWOWaHrhbqZz-8Dj8ZrPC6RfPOTT5xWNdIBlCU7aWtJBWE5zMAjXB3msjtdKTOk_p2aGS1PoTZ4zMWpA7KVHLqUiBgbAhswEelib6inNn3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Cómo crear un asistente en ChatGPT",
+     "duracion": "0001-01-01T00:15:55Z",
+     "token": "57XU47crjs6--jLS4hrFApRcEEf0WaWD8hr1GS6TYQyi0OSsFOxxo95f5IW-hcOhlhRmDCfNll_R2NYjpra-ngeyTKY51FtOIbtfiOTZ8FDPXQILEvQTcucG5IW5UpaaGPy0d4uPeTXP-HNamyGV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Revisando el contenido del asistente de chatgpt",
+     "duracion": "0001-01-01T00:03:54Z",
+     "token": "eO2GBbTqrVU3ivTM2QZtuCVdkL4-qaTITHDXmG0n3tGZh8eGjJLhbFmH31qvsuqWO84mRRNaO_hoTuLV8GlXhg9WcnLIRvP4D3hQeljoU7ZRvbyQoGvf3NOMg2xcxh9gd3LBAIFBINOOVP5v8b3P",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Microservicio de IA  ",
+   "descripcion": "En este módulo aprenderás a crear un microservicio con endpoints para enviar información a analizar, validando usuarios y creando perfiles para ejecución local o en otros entornos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación del microservicio",
+     "duracion": "0001-01-01T00:20:09Z",
+     "token": "enxhJJGr5nd9PHeZQdgl5zV_UWxKHO9SsWrlkPaY6nfkluQEmYEvq3hg-z5WeN4g4c_5egNw2D8dR_wI167LK3pxmIxwCRxWGbwsS8b8X70rIiqFs048-I-QkLiAgztjfaKq9HxkpFxZmTKdCI0T",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Validaciones de seguridad",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "X99DyBh-1PcwG5EmiigP_mHHZwV-jUOFBq38YLYzt1iuP9AeNAJN2drmks39iq4p71XHViSb4TljXCxRVQfDUFdZu6ldt7AltI8bKzU1xPA4t2w2aRVjfL2LlyQA3A5pDNNFWnCLzKPjM56-hBVc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Conexión con la API ",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "BU_H7Dj1V9JMm9pLfC--qMaan4dyp5EDGS5e7JTZ43z28zx_rYrCCggNyW6ptUIelvjBNRxXwHbp3QQ_c5kabE3oSHP4Ff8Qwohh-asNAgM7ULAGnD5-sKIC4l0JxaSTkKEy9KSMWEzfErx5qgac",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Lógica del microservicio de IA ",
+   "descripcion": "En este módulo se configurarán los modelos de IA y la lógica para enviarles datos. Finalmente, se creará un mecanismo de caché para entregar la misma respuesta a usuarios que hagan la misma pregunta con el mismo conjunto de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Configuración de los modelos de AI",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "GIwbzyCfNYxUrD83TljQGIrEnI7hJRwf_bJzm5Yz7ULbrhOjTvC0K081eACknY0hr4p1uTbRVK8vFitN798mchmtloHlr24kAThvA-aZqq9GqNSpUYMkQDSN1EqTFKmNapl-1CW6wcsPfJRbv6GD",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Envío de los datos a procesar",
+     "duracion": "0001-01-01T00:17:01Z",
+     "token": "O8MWYrpb0OOoqiRlTEw-Ye-VV3pdDatW4K0feH5JyJP4fosie2Sk5JHpp2A2xMRCARdK8RM-IKSiH0bip0zlpycwm1eHCyAuDu5s29VoMll_LR_p6KG17r5LZMFlyrl7Yyj83RRmtMeoZNOTk-RS",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Mecanismo de caché",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "aJZhpFRD5DoXipL-mVx04_nZbv4m75_IG8w_7hOn0ddof1Sax6sPBtflCdBsokkNckDXFQ9GJmPt05gsLUNlkMm6wtUb3zO7244ynMnKXsb1nLQFxBx65w6AP2g5-Iz6UobDk7t73K7zbz73AKAV",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Generación del deployable",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "SKB9PRmqlaoRmlV3VjsTpK86DfCYDDEmTSPNSrLv31gy9kEAtuJB4ShGmgt5zLV_1tzCjMWkEoNvangHP-Adys7bIKVqOQG43HmYsIZ4iuLGkWgLx87WYFMQ1yz_ABS4a91gfjphC-I-4VJn8KLN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Frontend: Interfaz de usuario y conexión con la API ",
+   "descripcion": "En este módulo, aprenderás a desarrollar el frontend con React, maquetando desde Figma, y conectar la interfaz con la API para manejar datos dinámicos. También cubrirás la arquitectura del proyecto y el despliegue.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Presentación del módulo",
+     "duracion": "0001-01-01T00:01:11Z",
+     "token": "8j37DBj_bmk9ptl4TeBZvDwaZv9B_huNgg_4tAbYZtcXJxm6cRUBEfqXPjnMYpdiWbhbXE-V7D33h3sBaSp8tXpKeT5qbqWntMrsgrVUDZZfrOVPIV1nu6KrylidmYVOlREnD5I6zpLGI4Z_wABm",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - De Figma a React - Maquetación",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "GWi-rErk2rFt-YtCdprda_HGjQHCtV5NNlUzAJlX1VpGgoeRK8XSgV33OECfuH3Im-_1u-TLYy9kP5IbOTMrBDFPpLlWUFeHSYkWhgAQ4n8_mXJ4eq_fCjk-MeHi25DMoK6M9vQWyXHj2jQVq6kt",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Arquitectura y lógica del proyecto",
+     "duracion": "0001-01-01T00:12:04Z",
+     "token": "aX1MzG1GmWkBaWeRoLfOxh6OSQQ3WwpYCrLZckXc1nl2Gp2xzcjejm5Ev3BS0UR3dbFjINTm1WhvRzPI2bl0e3FrDYLsBDkX3wcgZvAnKW7TdN9G0SFBqrdy7yzaGWe5eQ1CQfoLvqlctmsGFQ51",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Conexión con la API",
+     "duracion": "0001-01-01T00:16:48Z",
+     "token": "CwcaLJXdpb3HosEbk_cuIWCZbm8QjP9cLAw2nmZyshvl0Gh3igQl1xMfJU9kUgO4PnfesWCU5_wBMYUrc3bxqr3_CM5jO1vKqg9nci8kCaqTUQSgzI9Qf7iC_0YqFqHsl_D5P4dpxT0oXRyiaJUG",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Presentación de la data y Despliegue",
+     "duracion": "0001-01-01T00:13:53Z",
+     "token": "oDjtsm2hu2s4q6ZFnZtZ9WURbynSM-W9UvI3xCA8tFZQT2oB9EgzaD5tNmOotw-kpCiK4DLHldWblg0GS-AsVVdp_Zf9lyko0yV_BT5j5IYHlzjr_WHXPMXtKhJhBSl6ZKW2HtOUEJI8OPv682QS",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-10-25T17:53:14.694954Z"
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "zapier",
+ "nombre": "Conecta apps y automatiza tareas con Zapier",
+ "id": 2548,
+ "imagen": "ad524a17-37d6-4feb-af4f-763c3cf9be28.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Crea tu primera automatización ",
+   "descripcion": "Aprenderemos qué son las automatizaciones y como pueden simplificar tu vida y ahorrarte mucho tiempo y dinero.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué son las automatizaciones y por qué usarlas?",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "x_avXeQikxwgilmspcDodXtO7CQcG6wdonqJf4sjkL2MNhNYK3ofZPr8HKbgE-PgoT5g8j8wLvVAe0iZZsOmemk64-rcgddpT9SX0V7fHEO_GrwgmbdDBgevJq7mi1f-mFmyJwj7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 -  Cómo funciona Zapier",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "J9K9rpfUxCzLNPEc4ZDf-wryfl3i1pJAqApNGZFOQmNUFe32jeD7AQqJQYqaVmVanAz09P2t6pLq8VYdiKciSPiftRcq6x5ZzIqbiRxSGSG-5koVGCxjnLYl6OikSI1N0JYtDH4w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Casos de uso",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "P5aMCl68SDsWRbvEKHo0MWeUYoZDWml5qk48e10TdbXuY0qqHR7dxEbOCV34mVmxTKnhPNOEuxnknwy2fZLBkmNTAoX-wcSkEFLdSsYiv91e9xrVb_KcGN7ixuoTlt_PAS1vB5DZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Crea tu primera automatización (tu primer zap)",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "4daakCMLxB7QP5ZBGPsDVeg5O4yzeiEwh1rVyEAuUWB5eVkDKFjgjitOKsIDH_Iblou8pUUkNpMH-dnRGmLx4CqEAgSIAtNfqBvmmUtmmzkhjl3rIsAvM_wt5J7fcMsFIb5OuV11",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Planes y precios de zapier",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "hsddAU5brLW9EFgZ02k3YOp-che363mJXCKKPeCcskupITNjztKfmEjOG3D1xeC2PxCaPPSPG3owvG0tqYXStn_GFb-B_j8Tp9T2240BfI1ud2bIwV7Ag3grv7CE7Vym6t-NCE7t",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Zaps personalizados",
+   "descripcion": "Aprenderemos en detalle como personalizar las automatizaciones, enviando datos de una aplicación a otra.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Crear un zap personalizado",
+     "duracion": "0001-01-01T00:12:56Z",
+     "token": "Z2vG6umjLGKivjS-I9q7BxhS0K6W48O-eCuJ9J_-ja4qzp3u-1AlQn8RQOMb-GbWIZanBxPIZmZZxATBWB9ZzozNyh2fesySTIpSpNYNfNMiXfxORuLPs6Gy6dZY_ETQgFNvjEbc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Conociendo el editor a fondo",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "yXz2cilEbo-Xgo1H_CJfi2tZO7Wj2fNe__G5YjeZc_AqXQNmTmQPcNj5F39ItrMT--S32oSW0Kjb5oiDVUlDP_nTaDs6xiu9RmDFbplPmC2fRBnQ5NpsXX1rHKK5HJ-sUSpXuhD0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Compartir un zap",
+     "duracion": "0001-01-01T00:03:23Z",
+     "token": "aAAgAfOinzUJMpeV-IbYBsP5rU5oANFwKdJ0lyh32MddYF0KfO9EE-WgFQ1HXxJK7XlF8oV4zf28aDt9QrEJTptCadFatBz6Uwy7bqp6M_JcWeHQGpLROtzZbkKo3eWWEM-aV3KO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Historial de zaps ",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "bwqgGJJZGIe-VOYZ0WESwNrD03UoQoKRtixxcQtCHaUlGQB-3yKY5J2ZuneEkOonHLACbmnmWo6B6v9w2Ubz_CRSrpjNHKxGcFu0RRD2xwhkth_HbVTa79tgV9_dVpQka8diBRbO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Opciones avanzadas",
+   "descripcion": "Aprenderemos como personalizar a fondo nuestras automatizaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Zaps multi steps",
+     "duracion": "0001-01-01T00:08:02Z",
+     "token": "f0nPSLCbCXUgCRDyv5yNzFtANpCRnLwbKWtxWE9bVvrh3nqQwbNfaeS7lv2O8X5iG1aGoH6f_uWo77HIM7-EnbjMcT54DgJOMeQfVn0DXOSvnyJUvsuyLUUQXvIxUkDIeXmb-hmH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Formatear contenido",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "Ioauma9L1edDCsySE645c42GUGY2XQcc_CaF7EVOe467PMeqXiGHQrojW8iA80eipTU6kiEtClNU98yT4K5MXAVqqmdI6MTVSgjLbjvYrbwKEKRsbmtw2jpT7e2v3IK_SZjyb8Fb",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Filtros (Condicionales simples)",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "yPKsopMCvmA8mBWet1vydgL9nx7ikYAyjoUO6MPa8glOvJowwE4EeefPKOJuIFnnX8JtQIpVHBi_LWBZ9IygiewWhtDqqI6Po7k40oM2x3bgKfU8JSbqyHUIoCCa3ekdtJnKjK8S",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Paths (Condicionales múltiples)",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "-qjuTeh05Eq6Ww1Ef0ie7CRbb51xigFQplNLilXTTh-x97uFAymhxtRcpYsGFNkRtGx9coxKbQ-DLKgngsuh69YTOwghmt2TDBCgy_Xox4WzvlfufX1xCiQH4hfXoR0ikOWWIDxL",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Programar acciones (Schedule)",
+     "duracion": "0001-01-01T00:02:24Z",
+     "token": "z9cnhcbotg4UnIo4XW0etyJuM_dRWmn78gRPD2D-ATX7xodKQGsuU6lyE79a2YiyC0tScd0I9kBZyoLkSZeKTJxJqH_b4bieP1IBukuOxEEGiMg_wIVabviXU2p6197HSWMXoarZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Retrasar acciones (Delay)",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "Io75zwZUw1xEYmAe8JfpYrOP0EXV_jOkqw2AMvdmX3IOwE5dCc-ROzN4YwOzrHr-RBAUWhZOr_Gkw0RucEoJG_4YlXyJ3f7AGnobsdeUHxi0WytZGpq_ly6uQqfff0lGSwjYzEvt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Errores comunes en Zapier",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "_030eRScnrvZ6ZY1mpyFwS4gcQjmqXAyJMSsNzGNOFFbgwLWFbwmkpTrBerm7ac7JElAZ-CQA6-T6ecNPm47NDHzvvpzF6DbdG0upU3lSI3AQQmMNa3g0kT6Fiv6dlIeMERn47k3",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-02-17T16:13:34.138903Z"
+}

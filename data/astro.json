@@ -1,0 +1,303 @@
+{
+ "slug": "astro",
+ "nombre": "Astro desde cero",
+ "id": 7267,
+ "imagen": "0334386e-87ce-4585-9f5b-34da1224c7af.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción ",
+   "descripcion": "Conoce a Astro.js, porque tienes que aprenderlo,  sus principales ventajas y crea tu primer proyecto de Astro.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida",
+     "duracion": "0001-01-01T00:02:43Z",
+     "token": "aqM_V3OAw1WzSsyCm8jD36ZkH-Ox9gRHkYR5FHVmrWi-74yC-1GeCpAIGvwVFtwIHDlcxXCKK_yt-R0KaiMk8sD1UaWz0PxzElgrOhgPpV2kZN_QgjcxyWym0FUuQ60jjNJ2Jl8a",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Astro?",
+     "duracion": "0001-01-01T00:02:01Z",
+     "token": "wJxaEZ_6KGUPLTY6gEvVuWwOn5j4ecOtvZk1icZk3FQrvOvTlvGQG2JUD48uG1G41nOFzlB9FcylEDwj5qyZ3LHx9mIU7VS8y-N6CKGML84kAK-CcadM4u5BR7NiIBQXJBkiI6XD",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Ventajas de Astro",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "Uk7HMwtpoq3gGV8JT0GAwXzhYL_GoVBsDqPWUsnROD8QJLCa0oVOPjampBt_wOLUQZvKWlKbZvheSCFwwOKFXm_oePMDr9hMeLs1fV-WzxSXH2b_yUGB3oQ3ifttQGBVaX_q_s3d",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalaciones ",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "OP2lJ1-ke1iXGc23BukJYpE0aA0pmRDoH3x-JF-jLpbQjv1Vni65cxBqO6AQXBcPYs-E9dLYS0UotiwZuAumug_qtORuU7KrpgjCCKYEMC1OY8yhn7RLIM-FN4Kbr9QdWZr3qMvM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Crea tu primer proyecto",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "ZYqbiGl1idLUdv1XzKLa9Kee4Myn0v21Hgx0qxh43FVVDElTyGfQ1ZqBoFq7PCSEamvA2DDILqMfjphwF18_5hb-NMifOlaXNDrA_It0dyWdL7IqnCgZe_052rIgCmlKXH78MZnh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Demo: Proyecto final",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "I9GQWcb8lqAsCCtSEoqKkjAoFcmsnkRW3-gAQWu19rLUK9KfhKUZXi4V7MrqNoBKuku5GIFEPTljHLa8WWoCW0yv436yU1KQ2v7LdUfyNzwugj98FvV58f7MfjbL3DZkVIQA1iUv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo ",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "Eeitpu7Ycm3Nz86EwUrDNpNX4TH1yYvOZyf2XB08u8piDFeuocBk6gfV27qCaby3KnHVttXJORukHyndK_4KGdB6kCII6zjnT8TeBqL_fWVrjuhWR-PceLxPM-pY3CpxCDjmfMVY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos Básicos ",
+   "descripcion": "Aprende los aspectos fundamentales de Astro, todo lo necesario para empezar a hacer tus paginas web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estructura de un proyecto de Astro",
+     "duracion": "0001-01-01T00:05:42Z",
+     "token": "AXpEnpKbqd5P6BgjFBI794bYpKhP2tIfGeZws2EGYfNx95srJ1hVsfKlUTuYp73S3Q1M3fUe0g1yggohXtw3vkzUQE65MZrgpXHIimKtFukWJC7rDNtjqAlrq_mVjoas9z48YxTx",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Sintaxis",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "ipSrtdxoG9kIbHZctt29RdTDLwS8ttcpgZvT21daC-05MKcP-1IDFOeUDgpIPdtJGgUsHYnWMpnW79EK_K7NDe607eZ0vxDp1v8_nvR-Dp7oBSnn7_arU2BBg-J09o0bjCORdQ2W",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Páginas",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "dic2Acm6SxCZQYiDPz7uyxsJyNfSQCCxs0qegnbzMa7fi3gQ9Fz07QVTI7Y7ndTsgzgYpGNSjNNuWchkoLHto7HOVXz_LVZ5nWQD-59upq6u8O1PFpiVA887BjAWsNoKsyVpkq_m",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Componentes",
+     "duracion": "0001-01-01T00:16:49Z",
+     "token": "XZCiJTh_iPBc9xOP33iAa8eh44mZSKEa_FCRcwtcPn07bmPbu7A3kPBbAJZtRTEIc1n3j61OwAB1BkMOWx3K8i9gpAs0Nzitq7aCIkTMTTx0q_cvO3T4olsicn5l3w7ST-B7pbNW",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Plantillas",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "xQu0KabRZOul-XHj2YlqfvmK_XcvB5oYMcHhCdxMzmffcMmXxuMPTREB8fTdW7q5DdsbkmbTPaKMGGYq-tecCENgE08tM7ozTNxao1Rw_iyihBgJS9NnxGMuoFMNJ0PjhNzhRnft",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Imágenes",
+     "duracion": "0001-01-01T00:20:05Z",
+     "token": "qQRdkmgr3BZC5bl1plh5bfJCF7ws7ves7V2R4-Kf-EG6QnHXY-f25uaZVvgM-KT8eAQjiv4Pr-tJUxR9QDO4UmxpZCd6RrJ9SowysFmLuGUvtDvN7pqZD1-EB3QUkqkjGLxPHKWG",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Modos de renderizado",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "3XBz_Q3xchWcsGrYZQRdE2WWMtAuDNpOupM4Us4fgbfSH9XGH-uMSwdpf-F1M9Sso7DUM0Y93TX3DeRBYLhNh0n4vKHA6jn8Wt9rUOpusMiiwotCS1p4PLt4A-WdBlPH6X7M1Hmi",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:34Z",
+     "token": "26WCrd3f0Qm74rcJCgmimDWkLlNJKcqPbEHxyHGODXcytFAXE4HMyq2FDxuYOt_9bbGO7jt9Tk4g7WTcI_bWNFMgAfctTIYmaihX4flwZyKV8e4X6rR7mlmXOvXPaewe5YmW9M33",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Navegación y ViewTransitions ",
+   "descripcion": "Domina el enrutador de Astro, crea páginas dinámicas e implementa las ViewTransitions en tu proyecto para darle un toque único a tu sitio web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Enrutamiento en Astro",
+     "duracion": "0001-01-01T00:01:44Z",
+     "token": "uvppUrDmMVrFR1quzNcnrM6iVNEUEajLIKPU-KGmXr09DOjAwaHi-B6YRcItVUy5IoOWOk6RLfz_m9I2R-D0fbSsZ9PsJk8G311XR5iRzjeIjthwkX9KzJpcp7H1YGPyVgxpFSKQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Rutas dinámicas con generación estática (SSG)",
+     "duracion": "0001-01-01T00:13:17Z",
+     "token": "avyNMj2beKyJIC2qPtGZEnfznZFvWn-31lMhqYdgGQxiQ0HD_UXTbZD61OfDk8VXY4E6ECZTbSqX5MN18868If_7GoZ7uRYkttRtArrhpL-9rKAxr_lWQYd353BfkZSDMloPw1Vn",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Rutas dinámicas con renderizado en servidor (SSR)",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "O8MoRio-n4SIHyDMiVzATVN9qrAU9gFX9bOL0Ybm7PfjrGd0zjpNHLKUVbQAE1uEs5Reo11n0ETHP3rFAgARGSXrWdlMQK4ehwtiwhUT7jWzB7T0Eh-WHRNgHj3yseZEHSn6I-gZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Redirecciones",
+     "duracion": "0001-01-01T00:15:28Z",
+     "token": "uhdU9vdttVapNs-iGY5yvrxhUs6KfDWy22L_cp_FtadLSsmhJtWVlicY1cBXcCBxVtdkFqJaj8aEiOkvJpZ0coWPbi5r9YoA2l7z_FowmH_LCOkVnpOGdtQU0jt4S01ICPZtJ2Wh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Precarga de paginas",
+     "duracion": "0001-01-01T00:14:08Z",
+     "token": "3MGa91BLWsm6s8RxWhYBsWC2RM-9YjmMF_mHQ4IqlJ85L-CBl-373wqbrEaGADMbIuUCpLe6nEinW3cT5w0vISZ0K_jtKiHarXG1Tl803EfV_SVY1zFyG-aCrbGAP9wcdDOCybby",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Implementar y personalizar ViewTransitions",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "5tUfuM1PhQBvE6fFyjzpXqbQYaZRsMLY4i9XjhVjdhWuLLWA6efM6DxSiy5sFNmZTyap5Y6EC7hCYO5WJrcO6Vyhe6rh_kmmU3_eZuDcSHN9f-Ln_cEwY4-g7Wb46bir-chQsYyM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Scripts y Ciclo de vida de las ViewTransitions",
+     "duracion": "0001-01-01T00:08:37Z",
+     "token": "Zx650Cj4xeJ_4cB42Mf2WX0CGD4_roHujvNwb4HHffOP2HiA2VI7KvCcJiIL4MU4YwSYF4pNpYcXF2yXacRkNudXFpnxcr1CWLDImeesrkPUh7laqDGkaFqBzWYu25_QS638xlYD",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:35Z",
+     "token": "kuG3Fo1-7mMsrW_csuBUlMEAlHOFAHBA6qHu7xCi6BrcW8kkQP72RRLkbgNSSt3qNjQrWOqHglvzlEzYY68VUvZKa-BfyE3Sj7ZN5a2raFxqJOVT6ragXL64srikIatGWutsGrD7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Astro Islands e Integraciones ",
+   "descripcion": "Aprende a hacer sitios web interactivos usando las mejores prácticas para usar JavaScript dentro de Astro, e integrar frameworks UI a tu proyecto para llevarlo al siguiente nivel.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Interactividad y manejo de scripts en Astro",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "5YA-3YDf3pzF5P_3qJxg35qcN1uBlMi1M9at1qeW6LaRzA-jHGw2d6Dlt27g_NRaHFDT2rwNxlakyhQHrvdOWhT4cAizYID5tTC4reEWdU0tXDvFQ5G3i0nXrr0KT8w9pLzxwer3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Astro Islands e integración con frameworks",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "9pjZwXpMbgG4t6l28cjFIue5Lz1hfwm1tUu9EHW8Y7F72ip82Q-QHrLW1GcxeG-KyBz_wmTELRrADqeoZNRuePb9RF_fkwpFxUYhcDf1lRim5-njvAGltBmf25qEPBh2rzExKDn9",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Directivas de hidratación",
+     "duracion": "0001-01-01T00:04:19Z",
+     "token": "6EOxVhem2JiRHoipy8rnOBcu2UIBoFmijNvp3JJGF8683OV2zpda_LNrD8P7acDOqPzGB5DzS7IHbvo7IjSz54hq3HfV_v9qXpfJzIl-amy2l6PWV9PZdc2To2lIJNlNgg8omQDX",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Integrado múltiples Frameworks UI",
+     "duracion": "0001-01-01T00:15:42Z",
+     "token": "GXSqkrD016qe0SV0fEuBmWtGqgdglOkiglJW3KAv7wEZJhsRaJ5-ZKD1gMeNEAsuVbTNwoB5KlIty2QR7DlQCw7iLJBvKd78HAO9fB7Ap10JPYOCWEZLotHkRkhJnhCd9rZZpE5S",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Server Islands (Parte 1)",
+     "duracion": "0001-01-01T00:15:48Z",
+     "token": "ExBRd71gWEX__M9lfua8fP2YHQTHl1A8Wysygn6lidwmxvIakI4-Sm2mjXjsmQN-9mBYzqho32emp5uEiHqiJq3FMzyuk_GNFUxMrF3SaXcsRwCVwcg1kGDUWgrd2nzcWAWpVNbS",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Server Islands (Parte 2)",
+     "duracion": "0001-01-01T00:15:17Z",
+     "token": "eoURCv3vjwyCLmU6wTP_FcKTa2edlGavb9bDIj19u2blkvQNhXNhC9477-S_pL7VrsOWK3V7MLn9yXy0C8Ab6zRiohxRsZ9j_JqbVkDBa9_q-Xyr1LSCyA54t7kJjzoCUC86fASF",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "JaHqWQT2h-leV36Ztay1uVhylwpvBWXjTiyqQJJ8JQ6rNMl5zFGl01isZWcJP-ksesTtzLHH9mtNxEmJDbCCK1Xy9ykKW1GyVguq6setszGA10hc_erI1jDDH5eKxZdv-4UZe1rO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Content Collections ",
+   "descripcion": "Administra y crea el contenido de tu sitio web usando la poderosa herramienta de Content Collections e implementa las mejores integraciones para tu estrategia de contenidos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Qué son las Colecciones de contenido",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "XRTr3_2RVFMCBWPNue_F4C_XdJKpgHpiZsBZgEz2iZ7WUQpp-49OrKP135Ij_wVBJ9sS6LhMETCoLTyR_4Zv21IPLPJpYRNLnoaBUDzdD3ENgZt0JLegdYLt0OgYLMUH6Lz80DbX",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Crear y configurar Content Collections con Markdown y MDX",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "63h14ETMaQfmdq6Gsx0rBs0AibExPXgyNADzz-wreDhhhTe0x6crb2hDyBVtJYTra9d7nyZKnulZJ1M-z5lrFi6iQNMoMRqI8nglZWZfAcvKFgA-aoSVk0S5s0ZvQO6acP40AZ-e",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Crear las paginas de las colecciones",
+     "duracion": "0001-01-01T00:16:21Z",
+     "token": "rfGs9M9TVsBE7IDyGr5WJn-S7fPw7s3p_4vBgOROmQg0a1_-LO7VWPnUODpA_uye2BtsyFt18ApAAy5CnBJd_Onm1AXgosujEIjHQZMrW22ycHhNsOTG1VuuzkTPYNEO5sR74_rY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Filtrar contenido de colleciones",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "6lwvwhz_cAN7Hb6KdBCstwU3ktcVfOAA7g8rCb0GbjINiY2jtkPvEhlSIAM6cmMsY9G3oV3F3PxTcuM_QIXZq9puUbX0XqhATjHLa51OZ-ghDgEwm15PgON7mXpkg8L38bnaIH0u",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:48Z",
+     "token": "S2VocThR9oJ9Q1B7v-3YxNdKfRZBDbJaAcINmJrpnrcZqkWN7nnWJ0bC31LMPiZFRUAXYMMbMTGeiVr1-KqvQzR6QKiZwBX9XWsPSAi6y0ZI_vJPRri6cwjhudtUrcnOgYwVev3u",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Proyecto del curso MiniBlog ",
+   "descripcion": "Usando todo lo aprendido haremos un miniblog implementando: Viewtransitions, Content Collections, Integraciones de frameworks UI, páginas dinámicas  y finalmente desplegar tu primer proyecto de Astro para que lo vea todo el mundo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Inicializando el proyecto",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "CZRRNxDozaj4nFSyP91KNWp4tJeLbKBF1SeYR27TAx_4bsvy2ZS7D3v_MDXDZztzzVdqpPAJsFEB9-7rsqdt8LuCJQqMD-J9A74gjpDSS6zuGNof6f8CzbChuQMREb2LCLjzdldi",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Crear y configurar una colección",
+     "duracion": "0001-01-01T00:12:53Z",
+     "token": "OiXNVmGHv7Or9ZeO4XtdAUjucs1kjTGQ4-B_zo_HW05qXA0N1o_3tTJv1mdDmzmZY7jYfEzHUC_a6U5fhgeIsvXLw3_2Di8TLvZwVlqtHZN0oKn90MfLURKNCA0nlHBzbREDlWw6",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Creamos pagina de inicio",
+     "duracion": "0001-01-01T00:06:04Z",
+     "token": "2vesldNcTALu2CatBK3uDEulOP7KbJq41utUTtUEPrgmZYonKnNU31I0uqJ-eAaNUyylLCzy2sJ0QUMJl9C3PLzxn76MucqmuldQ0uITLtiaPl0uSQ7gM7zRxTAm-svuTrDAQAOI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Creamos las paginas dinámicas",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "ng38aAuYtLVhQK6Ak46-LUXvG0_HI_7mutRaxxPLgfjRKtJyakoWOONk8A0S96JJgCMQxkLvphH9gyqhNsuZ4Qtwg2uZTj5uPnO1tkjsyH3hNaHnxhNfI9OifBFXvG8SQoeu4Q8s",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Implementar ViewTransitions",
+     "duracion": "0001-01-01T00:15:57Z",
+     "token": "VfcTFwhU3Koh-0VTNOMZikRvizqiINAbAZrkUtN8PD-PjSa9yvWtdfUCxDSoMLv_iigCcvS8LRGXsv6iptLboleIrGwiixDQtypOkIRajh30THG4_w66Zm00J6bHFIVs2LNYBstT",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Despliegue del proyecto en Netlify",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "98IYsCA5UCI93oUSSTWSKgwRxgEK7xR-wdSmrOOSDyRZxAoDGl-NfU-xWmLtBnIhmA68u9DQMymGRm4A7tJVHrM7hjSGI2qa2h3LRjaZP1MSd4x__kY-nLqtY0DZaFKhDuGmsxJK",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-12-12T18:37:11.124266Z"
+}

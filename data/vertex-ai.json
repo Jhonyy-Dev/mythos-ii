@@ -1,0 +1,109 @@
+{
+ "slug": "vertex-ai",
+ "nombre": "Gemini Enterprise Agent Platform",
+ "id": 9907,
+ "imagen": "1c33fa7d-cdf7-4fa5-9b2f-026da9e1fc36.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de AI y uso práctico de Agent Platform",
+   "descripcion": "En este módulo se cubren los fundamentos de Google Vertex AI enfocados en configuración y uso real. El objetivo es que el equipo salga pudiendo consumir modelos (Gemini) correctamente y entender cómo estructurar prompts efectivos dentro de un flujo de desarrollo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y presentación del curso",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "HW2hIT6w6kS1WAqfqfPhdW9kFLECPa7DXqZio8Gs-ZSEgKmcuxtyhXOG4x6PaPtx6ZFhtDmRqPV8Cxn5yCJVwvfkp8kxKi1a2e_4P1qVpKDjssu1mzysx_NscQcwmoQGQ_YQQNT_gq9_LA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es vertex y casos de uso?",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "Ep0OHWnWAbOmbZlM9TkV8b67Xo7GTtfht4iA0FOtGRngYttdngEPYy8mXJMLWnPgvqCFHujASGwh0OSjoRfTja9fKrBAX2avUyLnMkBjUKsS41UgWZ33294uaixdgNz6GwCG1tm-pt7Gmg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Setup de Vertex: Configuración inicial",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "10Jw_fMsa-CjrzIAYzlEoinUWvIjcIgScPwtabsVLTH6dyHyADh7PnpwjdYo_Y_VM1Z6ikrpizbTxuexfq39UNphmsuJtMDD6irjcD1ySmtKW0DjAB0CytdGhT1BSG7KYo6xrH4Paj13nw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Setup de Vertex: Studio y modelos",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "P1td2cZud2ru5U8OoCiO78IwkuNCcRtYKUKneQAcCPSFO65LSw52xkhx0PMuqHzPFTytRA75kgom_n3YvyxMIM1vdhmfoW7uQGrnlHyGfFWTFiCgB-TbH6osLT0z74Qm8pX-iZDhqwcmrw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Modelos Gemini + prompting efectivo",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "Sld4vsUFF8yriYvmj457wcGeje_m8lFfWD416zg1wzFspXaL9Kjl8MHudWb4kwu4D1KjFlqiWGJTJCNa2KwoYYPMPWdIZP1HF8crs8dH4sxpcfajsvGkYq7wQAzcrUgDNSY-cy1J2UYjMA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Flujos básicos con Genkit",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "Wxahy1YCHcnDU8Img25oHjBoj5WTqgwGtTnvratvAhy3E_pbCj1nWU4Ue2m_EC-WmM1m8eOKR5YXkIrMOZ9bZLW4XeKtzHklPewVa3OxiVAFsuqdKjqfK7e-C8-B_s97Nac5zi1LCJlcdw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Miniagente con Genkit: prompt, reglas y contexto ",
+     "duracion": "0001-01-01T00:01:01Z",
+     "token": "c_2--HFbDXUoqbMQgFMF4rvX4lOxDcYRkazgi1Gc6Kdthke9xqqaaJ_13uJI4rRf3C8Gq0fqq4F7GlYMEq5ES9obumB2zOTAQHYAhQyP_5TDgwj3ajxKgM-WJiQdqwvh_aZolbqeDUtm3g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "nrg9RzWwHQcgG9I69VJzd-9-Cfj_pop0wz6UFZ52Ppgk-1xQF2X-KkQ1P0CtvgQzIA9EYHbRSwZCl6jGSrf8VKrDhV2s2hQPK1mX9iTSe2ko9U4IHBTaluqwlw1nbF1zyTdAAO89cvAbDw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Diseño de agentes e integración en aplicaciones reales",
+   "descripcion": "En este módulo se profundiza en el uso práctico de Vertex AI en escenarios reales: AI Logic, agentes e integración en aplicaciones. Se construye un flujo funcional listo para producción.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Diseño de AI Logic en aplicaciones",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "2e6G6aFzFvL4Jr4K0lHK96-zHHP1BciE4ycpPAUTw78iorTI9DpenL3WzgBcFW_XwsfvP_nWPtxlk5TkEKsCkP9NDjnJYEgao0O-py1lSlLYDqdwHIDipMzJeiAkoBvH6iRaKL7YlwMLqg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Diseño de agentes con Agent Platform",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "pI5vKuUB-dIKK57kt0wRvqvO_slKz_Ht3pobukKbUPOEYSfg5YCawORIDAmCH9xUcWKtQE-UnG_ieqerFEW6N_MJZOd4yE5kO62dRXl2hE6NCBUgpS6T45JI6sD6c8g_e3xBuDrO_sOMpA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Integración en aplicaciones reales",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "MvC89UL11DfH6l4dkeBhR5LMXSxViy6syjyHeOvz_UnAHT2tbShpAAmui9EceWMepco_f92GeW2-V9rOOpW8X_ceIbgYoZr8aJSa6gYkkI8tehu9jbaAq5WNYyOLaBECAwFj1eZSpOjOvw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Producción y buenas prácticas",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "-JH8_802e4eIEVFNOWH0Iy3YA5O4uZLKfWudg2jmyx2wotQU3T2RrJcCAWvWM36bwwQVnKzRlXe_uj65p1q_y8_8hKOu5IXNPykfVa0SfhyYN3JmYF5F7n9WjDLxMns-GvBsI4TSpTz69w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Proyecto final: app con IA integrada",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "bi1qgc-KQQk3HKB3vT2w3dCujguniSZyXvWi66s-36JxScUvULIk7yr6ePxaedq1sxhMe9ubguksoBx_kU80SU89tvJ82LP6s_4Jz2ng3-eTA0MtXWtumFdWz420PG-NwVKDhDh1Z8Aaqg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:13Z",
+     "token": "07MY5lZIzCkl20i2_bnp3nJXzyESvn2rIptH1vT0k535ofn0eQZAKbsxPuGRhF24nL_VnP6Ebjf5cfIgWnbwXBjiXK5d9lt_34URX4pXLVjXUfvRokZ1ENuaMijCz-8mZMXM9OVBOfHAww",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-05-08T14:58:14.611097Z"
+}

@@ -1,0 +1,217 @@
+{
+ "slug": "iot",
+ "nombre": "IoT desde Cero",
+ "id": 1430,
+ "imagen": "be73737b-0afd-4135-81fb-acc7d07ffd94.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al Internet de las cosas IOT",
+   "descripcion": "En este módulo entenderás que es el internet de las cosas IOT, conocerás sus características y tendrás un panorama mucho más claro con ejemplos prácticos de donde y como aplicar IOT en tus proyectos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso IoT",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "KlbyAteJ_eAx726DE9fSwgB9zZtv942FFTkVa3liboPVlNEg98xMrHzzBlxnCyhspYNeFSulL1n22GRSvlLjYKEWwW7FgBP17M8cqx-zFnNHy7_AA84yRChPMTXtQJcHBgKN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción al IoT",
+     "duracion": "0001-01-01T00:02:31Z",
+     "token": "sE-FJHBJWxHE5QhULBc3lFvMpxuLjFKC1ttcbnsMkoKNmb5RMVWR6XPhtew66a5q7afQhgSwR1za3xs2q6p4dD3PJrJRkTT4_enGjGdJJQp8K_pxTTfW2-AIaAe1nL2Em12J",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es IoT? - Ejemplos y Características (Parte 1)",
+     "duracion": "0001-01-01T00:01:41Z",
+     "token": "fYyT2PZoTh2UjAvn2nNam2LhNq2wzhGlvrn--vpjH6QHaJREtWxr5Urdfnhogl2eD9UBQ7iTNjZDCfks2NPNmC9Ccktvya_ymmpFcZUjwpRxDwo5xG22mnoJrAheh0e5wKEo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es IoT? - Ejemplos y Características (Parte 2)",
+     "duracion": "0001-01-01T00:16:34Z",
+     "token": "tnHmT1dPuMo_cQpj3DUu3MTzq83jBlsrpxzHctPRXgDlnzFSSoQcEE_ukY3aWc-cvySXb18QvTCPgHFmYkgdg7mZnD1BRnFBCGtQ967SFBwR7kgfZXqywNt-oeHzSdNCt5BQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Tecnologías en hardware IoT",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "lyFVkNHqtKd1ByGisYcxvJ_I4kitjqcA8sqEDBD49Se-VwLZXibx5T5xGfOvexDCCRGL67FPGa7T-RxvsWWr0QQmY3JMfmVKUHuCv6gQsQrWQjQ9wHBkIvMwXpKsk3zoxmSx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Protocolos de comunicación en IoT",
+     "duracion": "0001-01-01T00:08:57Z",
+     "token": "yzaHSJcUuj53-QcXHlRvj6POwxVxH8MhrLSkvnlyqZX-MNYhmxhTgkrfbt1YKrK-QixROm_xXq3Swy5BTatanfRsFmtKer4VDAXNPKQM9zCz2yaBqr1BS-fRqPI-bJ0YuuzN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "IOT sobre HTTP",
+   "descripcion": "En este módulo aprenderás como usar el protocolo HTTP y como aplicarlo en los proyectos IOT, daremos los primeros pasos con el framework Flask y realizaremos la implementación de un servidor web en la RaspberryPi.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - HTTP usado en IOT",
+     "duracion": "0001-01-01T00:14:26Z",
+     "token": "iowACQBzIOuYmmbnDJv_23NqVGzhtwTqg_Z_1eYdDWe5mozCPGRsgorqLlMdqXQdZSZdLxeSPsh7IqR2ZHypKcM41pjJxS554YXDxoxhwOnYBqoArUFr3fwHpjFVMhiYC8L4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - RaspberryPi como Servidor Web con Flask",
+     "duracion": "0001-01-01T00:15:22Z",
+     "token": "jgUKRGi5hngLBn-IMk5nSW6QWNXH4cLy3Pnv8sbgUD9optxNnTRQnh9swST6IXhfiIa27zNdRhuX3YIWtEHhrOB6m42K3ObwBPyyy6LGmezR3JoOIpDp6HdJZpUBaDLDuOdY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Html templates en Flask",
+     "duracion": "0001-01-01T00:21:35Z",
+     "token": "LO4FPoCXZ46DlFBFYozbi0UiSdMu-LMpFS_lZMxckL7OibgiAiz-D291rvRQdLDxUL7b-StOklPbONf28m90lhClhXkIZ6YBjr3HtimnSSf_UnDMylkqwhMe7qAFhl0Xovxe",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Implementación de Funciones para control de pines GPIO",
+     "duracion": "0001-01-01T00:11:55Z",
+     "token": "UztBXWZLBDfqrRjCpKQkn1vB0M33JkMdXRF2zmYqqdSC2mHUguSA-0px7Bq3JciCrZghk8V549xCUSODOAxlM8DHrOGyg9AwPZwn7FWhsq_MhBUYI-fWAUkbQ69z8OQamSP4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Ejecutando Flask App en RaspberryPi",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "Yk5SePi6YvdPE5nzTXxDlOgAafxVVIBIKyq8s9opsHVQKmyHEtNJ5tL9mGl7gOpxQO_Yu5kvD0Rsb4Of17aPAVY6XFPILird6_sdJDxypOQPX2SYfqNtuApcKAE3e3t-YC7J",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Base de Datos en IOT",
+   "descripcion": "En este módulo realizaremos una implementación práctica en la RaspberryPi usando un ORM o gestor de base de datos con Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Instalación de SQLlite en RaspberryPi",
+     "duracion": "0001-01-01T00:25:54Z",
+     "token": "fsvI9GMJY8DGm94llmeBnA684rX_PeY41xD1lcqc-kOZE2VzgPRoWBSVV6tjfk-DDTVv1qfhljktdQDWcZYWDbVrF8HKVXY9W4NG5zALbybMIAinomR2BSguVnIX6fTVDsGF",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - SQLlite en modo grafico con DB Browser",
+     "duracion": "0001-01-01T00:15:02Z",
+     "token": "qJQyVR3QU8a_-j5DHp2jVus-AlVmIgwQ34pmc6_BPRz_26MWFXhrgFquySXd2P_Mw0b-EOMkd4NHkfTy8LFwLBLzo0spluk8p1_qNDQuMcFVrFypFhaIKkm8cP6LhZaRqrz2",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Base de Datos usando ORM - Peewee",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "QemnRCSrwRL7cHhfY4QGVlXstPFf1Aofpmg958qb-XFKs4f5m7AwAnPQeXrec0jFIAVcgCwoEzQQYXD8QsuBNtlrsuwAr-o155Jmnu94nkzpiJpYYwzRoSvU4A0DyYnV0dsZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de DB y Tablas usando Peewee",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "Ub3Bjl7bAU0potwpqhPBcBGuuUDuuFzAxst9z4dF9383dkyYf8pggzioJwT8gWKwRYF-yliXEFrvcsmgxuOE5n5McO18iHTlbvhs6_-_ENeF4IDh0fzbXn--P32vDv7ke5X2",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Lectura de Sensores",
+   "descripcion": "En este módulo aprenderás a capturar datos del mundo físico y los almacenaremos en una base de datos usando RaspberryPi.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Sensores en Proyectos IOT",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "v3jmKWrZ8-xip2tTrnrDEdNq_Ra81agq8RBJGmK_YdcceizEoTM4cqe-VoWSdb0uePR3hsKmHnadmC8-H6-DI2bMJDXdD3NeCYA17-fg5mpTyozjyOBU8plaUuLc_yFa0TD5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Como conectar Sensor de Humedad y Temperatura en RaspberryPi",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "ak4PoI_FLJidQyPskImo8a_7qi9LBJP2hgdHjAm4sqGRex_ibw-I7mO_8UotuAR52_ut7KIZZdyO4Wf0Q781SGt5rTZbEGk8-D7gSvXVax8SRKUfkjgyqNU6GWo3jjhoUZju",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Como instalar la Librería del sensor de Humedad y Temperatura",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "lKnnA_Pnz9mqZB6DG1N2QwjRMEoTHe60qPybUCguZk1POV4yemL1VBUkc8oRMiVTqCLyS3022PJBusbSwFfDmzeixs0WRbO_aZdtc8BBYw5Wv-RBLRbO7tG5MgN3nKxVGq92",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Visualizando datos de Humedad y Temperatura con Python",
+     "duracion": "0001-01-01T00:15:17Z",
+     "token": "fxJjWCLPW48XoJ4lNRLjrEszodAPc2ui13AvlU7fxCaBjGga1zDgZtfYN37HqIvakt3n-aaum74H5XMb3C8EjYN25xsvDtWOj7j8kzHEgtl2FBivUBC2Zqh2tD7PWpE_NCus",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Como almacenar datos del sensor en una Base de Datos",
+     "duracion": "0001-01-01T00:15:09Z",
+     "token": "Egbf1XrQoG1x8_8jPRcJXFEvAiEV59VA3oW8GEIpESQxTuRfpvaEPWwx7vsL2ZrjjPNHM0DMPwU6v3NUnHQ9KZRkA6uI9DBz_wKMrKiMlX0VKFkwval-m0hbwqCYpOwh8Ssz",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Aplicación Web con Base de Datos",
+   "descripcion": "En este módulo desarrollaremos un proyecto IOT real, donde implementaremos lo visto en los módulos anteriores y pondremos todo junto en una aplicación web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Estructura del Proyecto",
+     "duracion": "0001-01-01T00:23:20Z",
+     "token": "_4Td1K0o0K4FmNrSV7HNPb-aXV8s6NjfvRwEndB8N8-PFD0gbTnHoPiFOo_83TwM7OIv4Am16B6UUN-bHCjifXeNboOMhPKpRc6IskT_0bXikEdk6QFh7714lYtrvUxyWYfA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Iniciando con Flask-Admin",
+     "duracion": "0001-01-01T00:17:32Z",
+     "token": "w1N4zThTVW1loiFT50yv3vOFRD-J6j1qAHZxNADAoFyhWMDLPnRVxjVkKe8vRKFvGZVgFh-knNTnE57Zy4VG_ZtD3wepNfz9-e_Ut1aGPGAd4_HxKFVFdo4TQZR58MO3KZkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Acceso al DB desde la Aplicación Web usando Flask-Admin",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "vVRC--g3hkPubV2RDP4AisZVoPNB7n64Pa4WftyFxp_ik91C1BdP3D3Z-tMRnO-w33WJyjn1yswsPG0gtrPA90n43KWm00AwLazPzj4guKsDdhnKCzew32NKAaOztH8Q5tCr",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Implementación del Dashboard del Proyecto",
+     "duracion": "0001-01-01T00:17:42Z",
+     "token": "jETCVls2_qthvlPlsGhi1dxxwW6MXHjJ67ILmnurM47vPcmbmAHd0PMAUEdBUs7tz2qmuCZQNdhbcUHQy6D9zD_hiJMA8XdeN7v3uSkyJtj9_UqShHGgHvVKgigBbfmEPBZB",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Graficando Datos en el Dashboard (Parte 1)",
+     "duracion": "0001-01-01T00:18:06Z",
+     "token": "C-aN48eveDnN9TQJh_NvfRbN-qvW8En5PmuMpYKtHENj-CBZ5-p5ejWuodQLwCKwzOlZmuXGalHQk4aQVCAPZ69ODsTHuUPmBwNazD2CA590-rBQ4zoiHeh870GfMvMfDCS1",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Graficando Datos en el Dashboard (Parte 2)",
+     "duracion": "0001-01-01T00:22:11Z",
+     "token": "cPQ-9QU6dzHDpVWjkw_80iNfahFKJtryR4Y2LZjc3Bj7TQHRdxehI3ajgItrmIoSC-HGXXD219VF0ej9oqAH0fHqHFe9xcqVCnQwyDegpzqxTuWZrm3K8yaf7SEKh6WT5pUv",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Graficando Datos en el Dashboard (Parte 3)",
+     "duracion": "0001-01-01T00:13:10Z",
+     "token": "hQoqT3IdD0nfvGWXjsEr5ODT2VXuHTGTS1l-gtgjjye-H0DynBroHu3MKpevccE4kznNvbFezW3D3uziJPi65T_Bn-Rwi835wjS9chN6hfPMITZmLl4Pf-md498B8LxB3SEu",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Despedida del Curso",
+     "duracion": "0001-01-01T00:01:30Z",
+     "token": "o2AiqHda65UIE3Su5QNZc-9rItbAjOkq1j_G02NngQvhm7I-PXh6yA7UKUtG0cfaBx2dgcupRWypKpygraiPY1hJWYF_9b2sYHne8tzV8l1wAzC70QRXWcqCn7s88kwDulKN",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-07-15T18:02:02.158389Z"
+}

@@ -1,0 +1,241 @@
+{
+ "slug": "swiftui",
+ "nombre": "Creación de interfaces con SwiftUI",
+ "id": 6904,
+ "imagen": "b76045e9-7746-4c56-986a-36e2b043708f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a SwiftUI ",
+   "descripcion": "Este módulo introduce los conceptos básicos de SwiftUI, su sintaxis declarativa y cómo crear aplicaciones simples con esta nueva tecnología.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "zqX-FEnrqbpQjEWjJktZ_FGueiXHHplUYsi9EQsDuMWXMMLiUHc6o87_BZVX8abTL3zJrPzhVk0nexXksJYmVV7x4XdzOUyjOIIKSWpbT0bc_5t9-2CbwhZGUJ3xCXChF9rOAoKhYXs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es SwiftUI?",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "s7nKUy_9CsjOGkKtnMlFhEnZJTTXgfsPSt1hbEAudbGWw1H4f-r6TomfmZM_tZum5iHKVaGWEu_PSzNwEBpL865VGIRUaKgZ5U_dyLK5EzN6G1RNk18j2bXr0lcrA4J00ttGzvh39Uo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Vistas y Controles Básicos",
+     "duracion": "0001-01-01T00:15:50Z",
+     "token": "Ilu7g7lWy6b_6e_5hb5cxEvd-DBoQt46GdEgY4E-_BrlS9KC8E3p5HvJuSaRVQUhKv6GOFiPdX3T21V7Kf-45mo7zVdr6HdLMZkqEcNzWqEmymqhTsKIgkgEXRZeYhxnBZCmC8IVPu4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Estructura de Layouts en SwiftUI",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "j1XLa2jXX7rDcXQazN-1Va9cPaoN4ZjdLsMRGR8fKJ3S_En_hBVMV3fiO9Juc2kDl2oZ7_myneciyNOQ6q5ZoyEhiawbzNNA3E2-X-6bTLi1Zd4wm5u-zK0MECpLLfoLwq714VhX3Vc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Navegación y Navegadores",
+     "duracion": "0001-01-01T00:14:16Z",
+     "token": "-RQlGYB3uanIoQW56ojo3zZvmsL8CnUlIZzH0kWo5UtsrdcBN9DMZikW0lAKZv1axjJE6JCJiZGBPf5wycurSrjJSGgAWN85PJkqA3Mf7N2KGG4QeiyLVepNtu9FV9D3PdZbry8KLJw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Manejo de Estados y Datos Básicos",
+     "duracion": "0001-01-01T00:12:52Z",
+     "token": "r69a-rtCO4oimzjgjD-ZRk2Sv9ldNpqwwjb6UvWctL0PYDfVCWl8fTui00l-17V5rSXPiXrRuJsiLWvXkp4li47SYqmOA3eQ2k7kaMo0-oRCeBHAqPdDFzIfrOgEG5W4Tq7r6i_a8Fc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Visualización proyecto final: Mi primera app en SwitUI ",
+     "duracion": "0001-01-01T00:21:05Z",
+     "token": "r-LqAky_d4XNVhvn2ntfmxTyYJbNIOTrZRJI036F2E32bmd_dC1r2m8XHNaIhLL5VoEeDwHfqfrRfMBXdjAH2FBEN4Kl0hol4pSqzBFwN44KhlfpbncKoZbO7YWNG7U9-kJydSJOTuA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:12Z",
+     "token": "FuGPJb2oH3wCXddfYZCFLf8WliKO7-LKmebfVyJln81rzrQ7_FEyXI4C0Libfjvphd2cmn-89EsJNerGvNnxEitvmy997DafhG7xXAIPy20_bLD--Fx7kYYux704buvtkKSWRCUMJk4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Construcción de Interfaces de Usuario ",
+   "descripcion": "En este módulo, los estudiantes aprenderán a construir interfaces más avanzadas, entendiendo los patrones de diseño y mejorando la experiencia de usuario en sus aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Trabajando con Listas y Colecciones",
+     "duracion": "0001-01-01T00:09:43Z",
+     "token": "9zS6W-nKMxNPjUIv_JLZlsymn2KRHr5oWdUwHpOXcPAQWa6F26-BqHxK_sSVApjTXtjkJmVUrZ0aF-Y0j8DvjYOSAIScb-ppgKexx-CbDDN7Z7pf6lk_Ltstr8boM9l4PELsylWZJ6s",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Formularios Avanzados y Validaciones",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "KTA0W1ZcTzBoJKoUCfEdmXkPJCvxZhN6JiPi1YcPsBRNrbfaT6T27KmrP5tfmjcQi6VTTIF56watd3H-cJfSIiHbuJHJ6dGPv5jYwoSG2tieTjg8jJyi7pt4R_4evMd4EOTdKHPHqkI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Animaciones y Transiciones",
+     "duracion": "0001-01-01T00:11:03Z",
+     "token": "65nYaGKzRoAosmfzMrVFpjYaU9-tN9wnaoYG6AAuBb-8it2F6ULpsDwiBhZpqZrHboMH-MaC-syWlYFf_T2q9dtEsQLggaom-_WLZnQ8xH1ZPdrOHePvcHus2FiULzzeXiEp-juYjN4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Manejo de Gestos y Eventos",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "mIaIbULt2ULNiudn5LYpC5YTaY7UxquodgBu2Fem5hjpg65LfT8RtwvPJYCUjCJa_P7cuIyKp5YXiyspRZRc0DGxKAcYbLauqbdzYKQR_yQzYyy1l8LH54OMWtT2OcwEWh5JyFCr-R4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Diseño Responsivo en SwiftUI",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "jqX6-c3h3bodMFi8H_ry2wKUiY8AgSV9y7mJvOjQ2hDA7FpwkrxBpaI0ULxD0bN2vx0QmjazjGsRw2fHOJDVc7qeHCTQF5lSdbCcJgCBUxIptXMRtmC3-DIMqdD8PWjTBcIIi7o0sm4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:37Z",
+     "token": "-DwFOt_U-XN2I0_R_VEwTe3cegY6hW-azkaVYGt06bMU4HJSUQOAHA2X3of4B_SVytjd8TgUPgl4qcxmQwdPKfAJwCI_AEn2T1tVHlwNB_3DoBSjKmB9Y17wSq-rECMnzThA5GFrpm0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Gestión de Datos y Estados ",
+   "descripcion": "Este módulo aborda cómo gestionar datos dentro de una aplicación SwiftUI, incluyendo la interacción con APIs, el manejo de estados complejos y el almacenamiento persistente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Data Binding y Estados Complejos",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "bOMmxQ_MKNjma663u08ggcg9D35zGnqDVu2fw21u1zqh9cEVCN54iuQHoqMjPD1VwJ7Gmps_CZ6KFbvDEBzK91x5aF-v_hOispyGKdtHVFOZZQz73bgCeJ5HUrysYvNaok8wSFrpoeI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Conexión con APIs y Networking",
+     "duracion": "0001-01-01T00:15:42Z",
+     "token": "wvnp-epprgwvx554RZ6kceuV_CGr1Y5OsRPzEdrGv6wB_HheOK2WAlrPcnh2NkqikUsSHJ-5Z_ihySlBsf7rMc_CtoX1nCQI0Usy37yNpVYLAu65_6sIUalszYgEWt3c4C05MSrqRSw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Core Data con SwiftUI",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "-deme3F5cu6kPh-WwPIMNUVbsHBKzzjkqNH3rdzoFnd6rGPu0sjesnm1aH75wBgFEMUZzb0FefTlUMUL1DMBDwTTKlg5EPGI0KTXwIRz92QC-Q_DjSk1D-vlTXd2LluRfMip-Vw1OWk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Almacenamiento Local y Persistencia",
+     "duracion": "0001-01-01T00:12:05Z",
+     "token": "TPVXSqEEUorlCRQV8ADV3M__g9wJUJ1FvVYBkeuvAPN68hrPXoJiyRt_eFyMeSPXp3uXdVqNh_f_ViJrhKXC_U87kKxasTBspOZALoo7ub09o8RottDxp_I2qR-Q2t-TxgO48-l0rIk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Manejo de Estados Asíncronos",
+     "duracion": "0001-01-01T00:11:24Z",
+     "token": "1AKY9ugHvNLe_Qz_-hLyVPoYj06hKHEUtWZDJKAms-olUy0Zbylc204OW0UvOQ-mMtjqpYCncm4VDKZxiaJTB8XvvcuBofloEbbIf2n4SDtSAlrzzvcVIIp2b55UMd_pYVX8KH4f3UE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:15Z",
+     "token": "ODt-JoO7eLqytlFeReWkyWmVsHHfym2j_3LjWiUQibvjg_KPBXQpg4nkhQGWaSc2BhyMVYp_d1jyzlqb6VabI6JkpHILuqAsxIJB5iuWW-3qt7TCS_-_K95VcvUfVc1JvjCvhbPbIic",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integración y Extensiones ",
+   "descripcion": "En este módulo, los estudiantes aprenderán a integrar SwiftUI con otras tecnologías de Apple y a extender la funcionalidad de sus aplicaciones mediante el uso de componentes avanzados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Integración con UIKit",
+     "duracion": "0001-01-01T00:12:32Z",
+     "token": "H9m3PYEvko1QXEtLQcuUIByRcRJiTXYtYcjDxupYZel3g4l09-xhDpPNc-cwQ3L7FdqRxhmIC99OY9KBUcVSI2OiCx50I_MmfG4kVm16eLv_6_hjw9R2w3vHUTlgE0mfnZgX4Mep-L0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Uso de MapKit en SwiftUI",
+     "duracion": "0001-01-01T00:18:08Z",
+     "token": "pJpCMYbbg-pUiBwtrSqMNTk0w8LRLdFR60uedO5i8lJotSh8vkFhY9BcBE4GDLSBdcuW2mgMh92SqaJIR3fqWeBhqNyieR-WTPpDNTBOreR3X4IdjAKHHzfCihOEt9zttP8jsiFvFtc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Widgets con SwiftUI",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "OWz7HK1p5CJ1muiK8pNlc5jb8TYTH2r-K_BHkSm_ad7VS48Lr6uFs8AUZFLTMdMcMIYDqHpdJ_GfRqOhHuLDwxDaGB2IdcXP4qdXTetmnwNtpSHxk0DxLHBItC1GcItzaTqAOeRVWpc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Extensiones de Aplicaciones en iOS",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "C6qhxG3z1MlHOwFCTF1uC_oGH7DJssRu2ByRUf02vvRuhZEUVDzdyk5ojzsXGBrmEfUhnFgz3HqBKltJQBMEV7Ai8HnVsHFuNu3tvtOnv6K6KdEZwGASefOa5Xn1-z6rOQai62-9tgc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Interacción con ARKit y SwiftUI",
+     "duracion": "0001-01-01T00:03:24Z",
+     "token": "Culk2cYU2Ig4oycO-0DJgtHMmQ0k6GmEqLj_zup9D0Uh9u-XLmLMy923CfyudeqlRRNH3y0ngI4sagE-kyI4Y-14x0Zw5fFMA7PSSD3CnplK5Tgu54e45PFObSb1KPZSGEj6p6AvEAs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "BBIuhpSvE6lP3ktqt_KRgV8hUKvnMnJeReVSUfk6_KUpCGGBOMCHGmLi_13h4vLZGXFtUb1sq1zhP0MQy8ISX3DfnuRzEcnFKUv8e6W_XtMoH1prfCQYFIo3FzW2cOBSPos1M7lsSQg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Optimización y Mejores Prácticas ",
+   "descripcion": "El último módulo se centra en la optimización de las aplicaciones SwiftUI, las mejores prácticas de desarrollo, y cómo preparar una aplicación para su lanzamiento en la App Store.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Optimización de Rendimiento",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "yHujCwAQsCOxLwbIzOkOIvXJn7YTXMlqoYl83-8pscfOSOVCjRY7M1d2XOLR48mxmakOitGpz5LSOtfhZtuxN5duxovm1arIu0UZKYhvvb0IZnNbzv6rFXy83UlKnEzHSjKeObJgQPY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Accesibilidad en SwiftUI",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "ImtFbkVTZZxbYMV4t5stu3saD_SW_ZqMSx7kJ5_S_CCMOwyR0g0V6di1YXunzYk-nDHKQVfjvUuI44F5RSJuP8h_tCUXaxbi1bt6HuxAN8pWI1WCQ8RN_4yK4HfevYFUF1GI0k3eKvY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Seguridad y Privacidad",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "iT5YPjfWT_5GpBeLIZlrMUnE27vPQ7m97l2r56_5l71VUxO4ULX0aVMkfxha6W82icCe5rOYNak3HWtAxETvAFcP5RyaUS1DhXe5GYEmNHTEEeg_DhrXuDeaDT2rFLxkgsTqQghvltE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Testing y Debugging en SwiftUI",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "LRv3GxC_VpIq58K-G_5RI-eKaLZUxoS0xCCTv7P2VHXvu3KQD0nfApgjriS51_1WjGgx25ddmdQcDjaZNWNZVYePxK8OrHjaQGBWYHWxX3EpNyT5S1yR3CvCZGNYxpGW2q1K_W7y8B0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Preparación y Publicación en la App Store",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "jzlhwv1LEQXJPpN1nHeULws8gS8FICaAZrpN7JNocfp6UsXmh10847YoYsn_t7kEshCdaSoJMdgzbCQ7IJrojAIoJ1pSOyqbIwINHJ0CjuqSbaSINxOlaGcCsdPjN0iWEfGdcKVm4CI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "narluF-sMgaFFotBjV_tbGClQ5SMuzsUuFqWIZp266Wmj3FoTS1kn-xz_smr9Sn_PFYnarFhgncGgwSiCxvysjl_S9OGeWT0PnN2E80VGW3TVeF_6NJR6p64IagU0OuxNxODOnRavMQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-10-02T20:05:43.064921Z"
+}

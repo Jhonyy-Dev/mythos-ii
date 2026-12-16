@@ -1,0 +1,427 @@
+{
+ "slug": "c-plus-plus",
+ "nombre": "C++ desde cero",
+ "id": 5947,
+ "imagen": "c498682a-3622-4f5e-80bc-2cc299a47f89.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de C++",
+   "descripcion": "En este módulo, aprenderemos los fundamentos básicos de un programa en C++. Aquí aprenderemos cómo se estructura un código fuente en este lenguaje de programación, el léxico, la sintaxis, el proceso de compilación, los tipos de datos básicos y sus operaciones asociadas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida ",
+     "duracion": "0001-01-01T00:02:34Z",
+     "token": "DjXlOHOrCok15nDC2YFwKEuYZnxQzg5NcPckb0RNIfugcEquI8zH8Yu9nQFSfPkQD4BBumRRr2DFdOt8qj_i2x2mMy3KDb_5H1ijZHnTWBfRtJedZK0TtvjNA_v-soZtIaElHfeUIuvUodA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación y configuración en Windows",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "JRXwU-Fa1RMaaLlJ7t1pr4GfVmmnSsFa59tDbHM7t-0pfO2TPLL0v7OXnjqQT1FbYRQdVwXKEwCTtQ4gWmQLYZbEwE8LUoPMXkZ4ThZVmgDIWyR5BUZCO5kNtT9sXkl37qfpCsFewTDVyXU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación y configuración en GNU/Linux Ubuntu",
+     "duracion": "0001-01-01T00:03:40Z",
+     "token": "tAiyTnvI8RgUZ8RcNAjzTiR6eXzEy_gJk2SL8jhT47DkQEH9hB398_hc-AnxXyduWAxjNwTz0PIa6S1l-c5nQEIVU5GZDUWGOk-sPcsKmLet1jLoox-owmvWDf6umSk6HX21cv4qdeWYp_E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Escribiendo el primer programa en C++",
+     "duracion": "0001-01-01T00:11:55Z",
+     "token": "pU06zrozG2REXGCvBwoMgLwA_tsIlIxjo6Rj-vFFrZbCQJHXBCTApsjBaZA_WtI5atnz6nBCm2rQ52EpzJHjw3jfGUJ9Ee2UByMOC4V9KoqeQaTu3v9MyU3lbE5A6EPGB75HrW42rcSnlZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Conociendo los tipos de datos básicos",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "P7pvSTDllwUFMFPhiJrgaVWATGNI9G2z7lQkE_B_y5hxZw8Sdonjqi8kW3FFN7JalKsOOf-JTc1k9L_thNFgN5neJ1ExyVBMRCDWrhXvXPlMYYmu2zAA0GfTExA0PvCMzN9EIHwUXn-7t0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Declarando Variables",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "vWImPDy5FJ-XkCBE50wUhz0SKEVoNfCr9LsZLonDJ9v4dY1jif_YKPYKKWr-DZLTMixG4FtYK0YQWuUrqt9vFPCHpuNTw_kL5FnsDBlxAyZZ3ushbulBu3sC4iz2_-QUOj3vaAksx9CIS7Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Convirtiendo e infiriendo tipos de datos",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "aLH1H2gQpHfcAvzK8GvDp6PE3wSkoDi3Y7N70GzZHxVfx3Z6yQkQzyZ--Jqx_F9UG5AhqP02DDcRwLkP-szY8UALl9TyfKIKB5xP-uEn9Qzn09gZ_G7oY90OMpm1Y0865Ju85rtl3WB2RlI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "-UYqbfixO7n5XZdC5AyAzsYC2fWinFFT7wlqlr5f6-f6IYP1_Tf-nZ7PZwVvZTlamJzu2cxDqrPLD9R8vo-pm7UlaLagEHeyTjkM9icpJkx_yrEJHDh1KNHxTYomfbR1XqRpDutXTofZkwk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Estructuras de decisión",
+   "descripcion": "En este módulo veremos cómo controlar el flujo del programa creando bloques de código que se ejecutan dada alguna condición.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Bloques de código y ámbito",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "8-jKuJxOGY7RCITMrc9PFN1yyhnW3GCUGh0Fw3IzjWPLKaBCxKR_B2fNmd8x5q62y2CAhPk4DRsK5lEFMMV9ch-cH7S7uPXLeRAMdEqnSfhPq7OEeaMSsHPs0V1ZA4cdqI_RLG3q3eh4Ju4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Condicionales simples",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "V6WOntMf2Q_CNW16D4e8MlfKt7ndvpF-Igjj9djLmPPeLNvgDVOSqGveCxZ5Jehatx1hgHMKFKn5SfXRZkpMHePltcDUijsRrv9rMcxmhifKyWpHUH-ToVj-mFTewEdUdFFlu-cSwTfXbWQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Condicionales Compuestos",
+     "duracion": "0001-01-01T00:03:31Z",
+     "token": "z24HstLHmrDsZ-oXAeRQ8ydBoBCvhxaq_LgW9_lRZ--5sEvFq4N247QhXwc0-LEJB_ERQr93OcTZfksB5wye2mVNTVx1eI2psYbzgv0w4L-Jx0bL6-1Lrd8r4XZEypMBLM-mCDlJ-Dwq5ns",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Condicionales Anidados",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "OgqhZb0swa4x8jmgKDSm_uNbSQ8yvLgKJ7DQw54rRvehfdX1dgA7awVKir2GkVPDQDzHCZGq7lk_Qv62UpNoBXGgfjHKVLeT568_M9iOg91quXs_bgZN2bmlqv0eosxJoW_6T6ikslJNF7M",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - La sentencia switch",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "qHtU8xx7pYtKrVgRXIDCGXGQV84ppDbYlN_QwWDNjDVycISfpatCA-zt05J0rhsGrLjg5_qbDNkDFpS5NRd_yQATd_i7lb3TdE3A5wKCAIzk1WkNQPUB1Vy9lmcweZL3wLnefp1-FoZZIUg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Hagamos un juego de adivinar un código secreto",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "Pn4Xjtm3IPGA6Wr7AMzxeZqoYvTrHWxGAgVGGKTh-Q5iDy2X7p3ZhzWzzI09Hn_eHTrzwAoRNEyj2qQJpUctGxghl5OT0xJj7IbH3lDtBu2KFNshwOhDK_IQIG9uMZDnCR5SdcfJDDifJAs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "D_cmE3jc2VJAzhzLN5VnIB_tLE3xVfXtsA2Wpmd-8mt0VAUHeQpkDHLGyA53gQ91-k-WyGxfZkF2tFVmuhCKMZVityP5utLTp15ncvUnrzPsLMXFsn6NVe9dfAF8eERb6qc3PYcsLeroMrI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Estructuras de repetición",
+   "descripcion": "En este módulo veremos cómo controlar el flujo del programa creando bloques de código que se repiten dada alguna condición.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Repetición condicional con la sentencia while",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "R-0_XuPLpnPpd3HuB3eb2ZvM2k7FdS1JUFbmrqDTjw7Q2Q-5HVFAasAci9DvkszIy2u8IsLGc0wIa6O3xGU9XaluWKys8u3rPXc9SLKdm8Y4HRdaIRQ21AuDCmNbGyJzbKsbfwdZw7nvvt0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Repetición condicional con la sentencia do…while",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "5gdxtMGIute_wjtXwMZoGH5NlqtC-zAVmNHdS_MUuLf6nVXzxDwhMzQc5Bqe7M-_IAKYRGJ0mfGQmLFZq5jS_hOWPxfa59fuBDT5ZCSHGgOTQp5MP4H5rfXDVH3FBWSLACqfAK9MUf1qYPE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Repetición indizada con la sentencia for",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "mMGbtUZwT-wtaeTxmomehXpMuiJq1Fr70xZlGSEqCEtINn1izciW6Uj98dbc0b8TOLOPKMbkeg2KJH8v4gA6x5ENo0Gy8cFTVkBrXSansyZ_W87qGq_ac4kvazaBIfERwzNTL1HsMnchFLo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Repeticiones anidadas",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "ubeHL8tNlz5ExnHN4cNksFA25nRpb5CxrwE1Sjd3xCUGOAwUmuZ8DRCrwZu6FM5hJf2BbyFlPsp3QzVmZMhPeX_grPMjymqPzbCCDl8A4jIRfDa1Zuw9Z90TXn4dHLMPl8HU1ae_K48Oj80",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Mejoremos nuestro juego de adivinar el código secreto",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "EyvrF1ZD5XOurhweO5qU_YlfZ2FN8_BZ8HF-a03k4augPhh7JUyvD6yI-iYn8zV_MjELK0MiFhBixMvqXlWTBcxMO0fTRjPgLN4XPx1OQUVwdesbBSn3Hk6IZRFLXaMQkOlxefTzP-34ZvI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "wKkKTR2sfEdzc8S3Np_PegloeW9in-rlc4P1Oz_duX1UPw6vxMuTl6dMtzcM1fVr6Qv09V1j6FZzHImX1QNOw_Aa5wENnV_sUA1rdgjMBmnf3VmTGkPj7tXL7l6prm7BXrgvaWp4joh7BSI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Procedimientos, funciones  y espacios de nombres",
+   "descripcion": "En este módulo aprenderemos a crear código reutilizable y agruparlo por módulos para una mejor experiencia a la hora de programar. Además, aprenderemos cómo crear nuestras propias bibliotecas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creando y usando procedimientos y funciones",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "VCR-dAXheXctZtZUGk3Jesi0NqvLpuBQqzGx0BX_grphoodmaw6mTnXhdO16r16QU8glqkOpmmtpr0UnpLFMXwTQkurrL4SRRWeiM8aUgtJwORYzYriGr2dztDwWiTw0iU-1VbU0IfXxWqM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Parámetros por copia y parámetros por referencia",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "2bmh0Azn6bGVHYLrnhfRrMWyzZVfcAH0eNNwP3CqaWUJyHDd5ZTrQUm9P7QYPZf_voAuP2NNivQR3A2hIFOkkLe4mqB7nnHF3LoGJG7Td1rtH1eHoPr2uAWZ9nYF5drB4ELSyIJfGYG1dGE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creando funciones anónimas",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "oLQnAbgfe4Jqu_8nexsc0hGROhAunCUq_gLsagIE2Bxx4qo1CSGXWBWp-znFJ-9gP6iY5t-_sBIM-p9hhkVrALsrvlLk5807b7Fj0G2SJrPV8eZRMyyiQoWb7arbDPTFw-uhpZUt6XD2-_U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Agrupando funciones en espacios de nombres",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "ELjuYv4GcCeX57_3id8tAisVbRbxwS5eg4iqQEDfeYYDgDFifeZtOSpPVL3aoKIP4DO6GcAG4O0YNPr-YW68cQQRZgmNAGp0Urbw6W3Pd8DMXpamYmchjcWsZy1pWnJVHaN0JEI7ZklQVS0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Anidando espacios de nombres",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "ixY02l5rA_60lFlOIsl04WGXXYUd7jtPeDgLOIZpByWYEDbiZH1A7WhlGpaf9ywtYdSUU4UoIOgvTLYC93eaY9yXdzjRiaKRyu02GxFieJhH_wBeJH7sIlXzr-7k_z4_WdCfHQ1vyoexOdo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Creando nuestra primera biblioteca",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "3grPW0QRYT_ulsysmsQQZaCO2E5eYkyHY5wX0Qdfw9xYJp1R0KASByKNLkow7W6tUe7TBGboeIJnq2-3i7tgah_aPOMAgZLqDP7H4ZJ3fTl4IMkysXT1_sR_iPpQJUFL9M5p7-dkO0U0iCY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "iR14mGdE3fTnKpOljDnI0iqhhmSIEtVUh_OBpEzEnuH9HIpYqHrsXgK6jwpG5IvY7qonEHOhFqSF7O7qsjhoQlWyaLvZ3I9y7OhhwroxRL_iCVjWBGZeEkEszHxpZgqy1ul5BKpeQCmK3tg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Tipos de datos definidos por el desarrollador",
+   "descripcion": "Hasta el momento, solo hemos trabajado con los tipos básicos que nos provee C++.  En este módulo veremos nuestros propios tipos de datos adaptados a nuestras necesidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Apuntadores",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "jadpqmW1fgTr7bS11LIWtbnowm2Zprfz_NtcbJfke3RqtOQKxu_gLug5saxqMlY0wBDk9DRfnRgRcSy74qXrUUahcZL8UDhhInVHQ1iIKoIhUhaw-e6XiLIeLAFGSmg7O3EA_HVHn08weQM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Memoria Dinámica",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "ffZKhUCbkCC7ZPU8OIdkA0l6Gsgw05OMMTVrCFJMcr4at4J6xBHG39FlZfoXq2GsVQlj_SVcsQn9lh5ah0Uc7x51G15EBcfzJB0AWIf3iTDE7j4GItB5cxzebqbDYayKII_e7cxMlnZvV1g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando tipos de datos enumerados",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "YKNnmCvPRf0-5sfB_lGDs290kWuSuruXklBmKSHoup_-tsrWYQoHPOPTRFgpRID3vTsTu8nOHgsyBgviIkMYWvhzOvprPp3elConiOlXlznB8KUcE4Oa79cwAQRSv9s_StgRDTulaGx7c50",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Definiendo tipos de datos “uno de” usando union",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "vsbvYmcUQLw1MXnfwt7gD3t1uy77u4jcUlIXLils1fQq0YGbghbiiDMIe4NKCicJ_xb1zvUteulOQBALqtGxColg-9qSIgyToCeQYehTAIApDvZlGMSaLv1Kq9czRmlP3-hMZQl_kccNtBA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Creando tipos de datos “todos de” usando Registros",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "FuUkzbZ7BLinBSyJFxR4SE9MRIw1e9WXcZyqbsUqjbPW-BybBC7ciymcqt_v_pQgM0fJ5ADkuXwEaVlOn6rSVQbBYxCqmv7uaGgZBqstM3ih3k9GZDQL5Lvl-lC4FpE_RVXZqGdF6Lt3TMk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Alias de tipos",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "Ofc7w6uwwL9MZd7KzaYz8ee60pG9qLXsVfOv5BMZmz5Ky9DVH-_erl4uS1IvgihJwCrNd786OTt6y5iDAxyJlqkTwJyr7pmVL6SRaXAgBQ6fzCkJquvqp0ogmnWLLRn5zXwGy5XVAN4hk0k",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "Dr6q-fk5QYNqSlYsEoNYkftS9EjR8tGL38Cg7GayBE-cS6ScEZycClhLhC7UFmfhrwwILL78viKJbN6JEdK9qkMtIvezglO_Tsg4KevNjE-k7FhbguSt53gtAYMbn5xB3cpnKW1ilihzPPw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Clases, métodos y herencia",
+   "descripcion": "En el módulo anterior, vimos que uno de los tipos de datos que se pueden crear, son las clases. En este módulo entraremos en los detalles de este tipo de abstracción para sacarle el mayor provecho posible.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Clases",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "D4e7v2JRNj4Rv9fpkRAYat5ZBtQixQKwLJCFCKrWrf13xDoSgDmDB1MPKX60SHCtg5KNrxEvVM5QDzOBSPtDr3R_jRB6ubZ1xZFSWponSMhdjMOor5WFyVYJK0fqMD4dc1bv123E9WypcQE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Atributos",
+     "duracion": "0001-01-01T00:07:56Z",
+     "token": "XcfUAiwMnD3gqsLovRpibxAqRNrhet0CWLZysCIEv2TgnYZsCwrijnN5w4aYJc6eadCLA3B8NXIc8Y4yBNCBZpAyC7hZbsUWrqSlDzXG7ctSuVU1d85XmhhCpb5ngqAkben4EnBD1FnXiB8",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Métodos",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "iezi1RLZvrMuE3PtC-OASbDJs4NtraKvz4K2PdUV7EO5edHTb4xcGwLakzmVrh0-iKWV1qe7LXbhtZ-a0lj2AQL--QUrLQrLnR2u-E8WrVoMclF1HTL8N5-ePObj1kwZAH4xCpGxVMmyXH4",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Constructores (Parte 1)",
+     "duracion": "0001-01-01T00:13:07Z",
+     "token": "aRo6h3mnzKD6C6_01cwD4NgGoHPbIW5tymLaESKuUnqLT-pODsoT9sPaGndA_9CKcRHAjWY-xshUFBLFHSFJZWqQmfhIO_1j_sMCY1CZfmqb4oEvPGeeQcO8bXEC_FxnbJC-QopCA2SZAUg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Constructores (Parte 2)",
+     "duracion": "0001-01-01T00:02:48Z",
+     "token": "cWKDvpJMIKd5tTpU6uKfGk2cyr32kqC_MliQMUh_IoNZJWAyzcodekkrlNa2_0ZfwEkc0B6HwUWh0MvirCYjg5OE_JY32rV0ug6DDImZVeCqkuvT9_BtruK-YOpBEZaxfCxZnZH2h5x67b8",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Herencia",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "jGNE17y1A7EWGNiTtzA2ZQSr9YM3sUscPgty3CiWvH5MlrBThur21nz8VirmN6fTcLlBdyEdsuHJa1jB3DB1MoB4ZkuLLOzRqefYJDt65pWyf6HKK3kBzAs6veMbeEbHN6kAldw4eQMp2_U",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Clases abstractas",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "aMkB8ABkgMaAvRabuvfPUMsOgZQi1Tinlg-wZiThv9ksh2xlx1TBgx5YYTUZJnjhEjSWK3QR_znlNF0Q8m7V2NUXhP-ppqpaXQxY5TDhfAf9OeHc2X2gks5q06ZwBBS9Jchd2DJs7VY-3DY",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - Sobrecarga de operadores",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "S83VdnEh2P5uEIsTgduFBxfoxhaS6GsnZJjAma_TFg7Jfh7vP5y2Rr2iSlKQxPxjXZZB2GjbuT0Q0x4PqgZd8k7Kg_I-xieB4RQ_R2HhR06WDwXNp4NfJUkzOZkWPjGeY9kcCdicyM3v3tI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.9 - Compilar proyectos con Makefile ",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "5XhUlMBiPZxcW3ANfCdlTgj7Hf_MfRN3KEUVAUFFlYE5hu2DL5FetRiJbwX-fkRLYO9hEr6xPkYtkfW8TxQq5QiUn96755MfGsSaHyl4PI-EjSfYjpZay3SonMgmL6jFHdwjku9bfQlYFYM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "vaN64QxpEw6-iShGZ3y9zKYO-35bzahLKyigUNGacA4HplJDiWUEei_fo8UXEJZGF7DappyJdPbOrWct4uhbvO0l3IDW2JoRFpcr5yOKLg94qfcUgOSAvjWWpQfiloX2GbXe6yTaycZEKgM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Tipos de datos avanzados en C++",
+   "descripcion": "En este módulo, estudiaremos la biblioteca de plantillas estándar de C++, un elemento muy importante para resolver problemas en este lenguaje de programación. Tanto para manejar colecciones de datos y ejecutar algoritmos que resuelvan nuestros problemas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Plantillas en C++",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "H8-3y06ySdCXTXbqoc1WnA2cCctB_HZ1-SfwJ2GV01QY9CDUhD_JW2k18dfdQX1cXvBQIn7HlfN0syaQNWeh1BwjY3dEWQOsL2ZmI-JYispnys6jB1hvYbJ7wdcEO_83IefWfLr3CoftZSE",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Usando secuencias: Arreglos y Vectores",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "M02EIJXNHGjfOXqPIzQ5z6zit3DW-f_dQIIQ0ceNmvDeElyEOpm6VrDEsenkI16gcT_SuN_aXQIZ5WbkgQCt2PIXid_0lx66e0iIBBEGiIumlN9T7tmAOK0d51b5TvpX--TbVHFvfnIIrSU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Usando Pilas y Colas",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "HMxAW1GL9zVYjgFsZeMsDYtFHfcdxosQXGbzL8MprCO1clG7P1L3GPh24UQCYn9FxSPfsVWYUtIz39Z69fZNwwqVtg6UWOXIYuPawO2o8TwxwYk5TCNWT8CZMP7L-BiXA3MsnNLwNp-JbFw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Gestionando colecciones de datos en conjuntos y mapas (Parte 1)",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "3H1CziQzitjv8TpPayK3d9ZWMQdOHW3lG1Z8xqw47IYhrMpnpHSY4qvh6v235m_Y61v0iYLqgwGiLgQtDugC5SinM1-ijC14PLEwnmyIo9rGY-u2VX1QW_U7AqvgPWaH_xPGguRPxByOZzU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Gestionando colecciones de datos en conjuntos y mapas (Parte 2)",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "rwmts8VkxgRAowxKLZd-t1tt2TdWcjEg4rJyG6RWR15NMuoMJADYtB5HEOLUOUdIxpEj4smSIMoJRNn1ex3hk1JKuJNQVYddVhRaJVvfpHweG-Hu42gFdp0zo-jnMkh9niDYPfgcN-4-RZ8",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Usando algoritmos de la STL",
+     "duracion": "0001-01-01T00:12:09Z",
+     "token": "_R8R0W5D3n43tUIwiAyA83WbT-jGHFc3fsIYxW3zowHmaVSk8nqMUA_yH5mSRwJYObhVXasGmWm5Rzy3QbgcI3WIQt8ERa5Ca9DdznqQ2543Qh8h-lWpTej207e8dwuWzMbwgyG-GzJ-5w8",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:15Z",
+     "token": "uMM76ORnMunCHiPq4gU3E7o9u1YjT1Cu170_BdVbaYg-4dCFED15wmWRr8EP8j2KlKvpKfWhcJig3WSBSvO8xhKsxi6WtInoWq-kkxN83g2i3_jl373SH0nRgoTFqR9ffhUQSAcKMOo0OVo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Proyecto: El primer videojuego",
+   "descripcion": "En este módulo, pondremos en práctica todo lo aprendido para programar un videojuego.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Introducción del juego Pong y preparación de la biblioteca Allegro 5",
+     "duracion": "0001-01-01T00:12:09Z",
+     "token": "QWhthagsMMstadOdOmMwEz1LLem3RKedx9o-zQTLOPndYmiL7ImBINHDxsycfEvwtYFf2PgN_dr3C9BpGZnCZWuPm5ITr09y54qIg7f2SE6GyK2Lxxb0RNIJ2uGvwTY6UedelN_FpBKpPao",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Mostremos nuestra primera ventana",
+     "duracion": "0001-01-01T00:11:03Z",
+     "token": "0CsQ1hZqMIjISreMCHkT-7j_B526hX_-zzbeaBqgX-yIPqW8I6lWPHX4Q9wBRYnUCk5ZS1jx2VdyCS7S-bRGC5UMHjIIY7fHyUjvXgxb9RVvpnd1qY0dhSWBwVuV3L8brkxzX8pU9_gz20E",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Creemos nuestras paletas",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "h9Wgr7xpodGH6-BQ_FPhgk5Oycx4RNMLXYDmPI8JVXbiAukU0bMmf6absUe82UD8OQvSCKc0ftMZHW4IdjnLf_psW2HXnUtZXZ-dUs6z1zfooE0YkQpHn-Qa4sZdrpC6z7DKUZiIoa9phl0",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Creemos nuestra pelota",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "ja7MRlC9TiN9rmA1U0MLM4VX6qE-wEeoMiSaJdSF7TJtI35lRvpIwYTuq5xehWAXA03cs1nthlMHw__q_XyRCflBETOn78p1kynll1ZBKEb2P_X3ZzS6p3v-mhNDjHHBLOEsbHvmA0ekW_o",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Estados del juego",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "X6Ozf1uHnuzb6gziRdzNiCG3PqY1HIKO4HeSlBXTNO4LSzDZfRMDfwiz1EoaoPG1tZqP2vkB4W4RV6ia7eTE22ULBsGo1vDxWyO1gRIGMaUBYQVfFl4fGKrzvFQXsABKDpOCCzbu7qCtHp0",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Finalizando nuestro juego",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "d9lE42pXTeDrBtAGCGRe4TzoCgDlh37umkNZ0BfCJ3R7-4xa6Lw9G2X76OwUCd0_QXDP932sN9CtumFWDvcba_3HsDHrDK_H-4wagBkLMK6j5lusySx_yWXf5whYh-5alpD1v1W4D_VEmTY",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:44Z",
+     "token": "qX2IrTftj8AafW5ayONzRPsl3BxWTwLoqgHnqfHn0xzKhkDmPa2wCY6Mt9SRLprYVQ9Kfdl0xQQTrQe2PWmx74DKXM5g-A9KbGT55hBeFrWIGqJowfjjydC8X5TaYawYakjNU7TH0dB1bEo",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-04-02T18:32:09.234149Z"
+}

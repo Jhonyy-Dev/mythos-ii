@@ -1,0 +1,325 @@
+{
+ "slug": "raspberry",
+ "nombre": "Raspberry Pi desde cero",
+ "id": 568,
+ "imagen": "d9b4688a-4959-4b57-af76-836504a94ba8.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Raspberry Pi",
+   "descripcion": "En este módulo se dará un introducción a lo que es Raspberry Pi, descripción completa del hardware y características de las placas electrónicas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso Raspberry Pi desde cero",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "IaAfWMftDKg9fZkK8ySpbmmMZT3b00QoZw9e7SwCDodq5b1lvsfaTvLxHipwUXaJzLyj2bImM7zKRiFOjyQAVt2fNKuIJqA1FRVngY2sWGA5Rgo0Xv85C-vFmWKuHZDunsFhGFF-JNH4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué es Raspberry Pi?",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "-Y3hDM59KN94Y9jYb_7Xy6nQtzHwvDzX_FceyjJXfrWfDEVmB6wkgMxPot9nz9enT2bWmfZxztJKCqkxqEqwq1m3zxwIh5jSmq_iyaQ-vSRuNgiHqzlO5-T-aP_10ENyeUmNsGTs_1IB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué puedo hacer con un Raspberry Pi?",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "66qybZ4ZLqyCr4oc3o4O4ftlEy6j5fYJSDByFD5HRN9xeRT0FxF7KNElHRfSrKwTbknvcaaxHFNBaWzoSC5CI6jMlTBdLMjwoDfEofbH8tpeyt2ucNjuiLjGI0dRHq-iUrgoHhgzsHTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Diferencia entre las placas Raspberry Pi",
+     "duracion": "0001-01-01T00:14:33Z",
+     "token": "0w3nvrwLJq586sdP2hpfnSQ8YAMHO1bhuVyshxtCr_YlgDTyaqX0Y9x1sKRfpmRUIHrZQ8GwjPdWtqJIvow4danaC9g_QRpEp629h2L7KbvE7H5_31Wsriftij2UHziHkrErhb1A5zp3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Descripción del hardware ",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "ZcrqlQwjzRCLp5pRw00uROr8FRvjMoR9PTtvYF4W49t2sS43shOeDDAblYoy_islBo3hEIHkJye7xZ9WxdGpxBmRjR7H6B-y9Op2EiudxfwQsmvElv6JeTCHCeOP2B7rzOsDUBJda527",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Setup del Raspberry Pi",
+   "descripcion": "En este módulo aprenderás a realizar el setup completo del Raspberry Pi, hardware y software para iniciar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Periféricos necesarios para el setup del hardware",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "2dkk7DM4yJlQ3r_EKl3vps3djZy7f73BsEYGRIGKB25ovmnsBrgT4kisSvjLXmXYQBRL1B-xSbzy_h0pNvxaZEy0zFhBgztcPK7tKrTXT_Urwgp-ZNKeb4t1nw5slbttH0jLuhw9ErQc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Instalación del sistema operativo Raspbian",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "c0ZG_H7CGQTz-gt0u7iQGOEofRkW3NweCeCKne-Vgl8wUuTGFyMhleRaxm4bJIUaAiZrr1regkNjGCW1x7m2Def6fLjDad-0zXtZ8pNuDRJwWaJOFenmMch-g10wxuvjkIfqEr-1GDUG",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ¿Cómo acceder al Raspberry Pi de forma remota?",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "sInRiZWuYbfTd-eGUzmgrs1UwpewomxSPTJJqJMd2iL2A7n5mN2-myFAEXMV88Hw5sGCUAtAlenEp6H4UQyVHoY1_8Ddd4zb8e_GIK6lViEQA36n_yOYMiWc_Bk0Eb3hU8Y9eXoX2Vs1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Configuración inicial SSH y VNC",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "_D5e67bZsf79tpfsRnibeWRSGWwNH76DUjmyIoaJMiXplin82zkH--uSXIeaMuzdQtxbnnInJKeH2UKx_LGnxXsHg-QqdD_6fnFAdr087O9JVlNoIXJFkpZxpyxruDbNC90d5GRrWzs3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Conexión SSH con Raspberry Pi (Win-Mac-Linux)",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "PF3ZpJe8yFCRD9OuzA8iiC0Ezgtclfn4owYIH_DSatd3OJzZnjq8WQ3OSH_imZk97lHZcAm7hrDBMCVPdxwMgXvSG6QBeArqE7OFuTwaElUSvNctIq8TrBfz5VLLbcww8HWzphNzhD10",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Comandos básicos de consola en Linux",
+     "duracion": "0001-01-01T00:26:19Z",
+     "token": "05kB-VHuajL2XTltxDtLKXtqd4b-KWakDXpeG-HCvf2NZW8C-LpOnK8oWBCpujx1BaViNRgdPtrRTRp2friHjRnDO317-Zmd68EUiuJ6qJZrJO9ai8DkuZrVIWDe9GXTOKBvkWV0xazu",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Conexión VNC con Raspberry Pi",
+     "duracion": "0001-01-01T00:13:43Z",
+     "token": "ff6KNfDg_RDkFP6TXIPXRU1m9wDfWvQnHuEoouj4XI590RmzAybZ9X7w0DTA1MwmG_2gDNLkie2Ndfvchyz7Jl45NnenHDifj9LYJDrYlr4XJKXM_APKSnhjmD5omwtLi_enhQ77BWJu",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Compartiendo Archivos con Raspberry Pi",
+   "descripcion": "En este módulo aprenderás a realizar el setup del Raspberry Pi para compartir archivos localmente con sistemas Windows-Linux-Mac.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Cómo compartir archivos en una red local",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "8At0gwz2xhupZdybKWDUYn7ZqIIr9UFwe4g1ziTybaChKXIHTKSQM_8BJttN8ecSHvmC55-12cNpPfrcK-zu7J8X6VVX9f5aHzCuazsIlVcRG60phlilmCAD_wiJI-KfNRtulwdaht7t",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Restricciones y permisos de archivos en Linux",
+     "duracion": "0001-01-01T00:19:24Z",
+     "token": "nPyj6H4KzsrrC_lmeKzsvtn8lP91bMw-1Rvkm7dMlgrvrvG5EsMkSF2xv8--pxh0Hpz_vwkz5oCJGwUaLyZqdT7XR3hJQgCjWIltUim2WwZ5QN13tEc8yKq6sVWlvTiDYY94lmvgd-Ry",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Instalación y configuración del Servidor Samba",
+     "duracion": "0001-01-01T00:21:28Z",
+     "token": "VKy7vubkwptYoryzMQtKY4SfY-QQ-gY0eV8SzxKhK6q12cTxVqhB6d8NLJNNxV7wjZt-d-jbDulWwGrBOjTOcKwzMDX8D_1r34A5foly4QWQfSDzCV3jU6UiPSBHj2La91eIU2D0wVIX",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Cómo programar Raspberry Pi con Python",
+   "descripcion": "En este módulo darás los primeros pasos para programar la Raspberry Pi con el lenguaje de programación Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1- IDEs que puedes usar con Raspberry Pi",
+     "duracion": "0001-01-01T00:19:59Z",
+     "token": "ZkM2YeKKDdMrA60UVuF43JFZ1SKf0jtEQ3IiTBpUKT8zYc9fhGSv_3ulZHYVcVCAjqDZz8pILdOz4o5moqkTJVcwoqgK82tVkuUIBrOZoujLyR8cXdLBuKotdCQwWJAlAtKnj0fRsWIJ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Librería GPIOZero (parte 1)",
+     "duracion": "0001-01-01T00:17:05Z",
+     "token": "kAPUHavaegSGH9O0SqrD0hID4Dt7LthQuLfL8CcS8ZjS5oCtpNT7-0nCkaeqCWkA73LQtko9mD9Z5-Uo60RdHmlAmZ5iYPL71VqD864So7SsuPOK78MzssfYYHtdAwdQ6MMIPPWluMlo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Librería GPIOZero (parte 2)",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "YglUinrf5QcU-j-apfrxhAvoNzlJiKo68xAGxsamTosv8JbqwQ6IAD5Ki-8pbLbe_sqSeaPiiPEh6Ba4FYn9W2wKryL7ptK2sHGjNRJxELin3_RqkM3SWu9ThYob898ky7NfGbsMc8m7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Instalación Librería GPIOZero",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "EF4bc2L_kgM3zh54aQ_VdXS4fjpU59kuv_v3kfEC4JYewTxzXc_cwSmCTIJNPeIdBZsmQ17ITTKnVmAuY1XUNxMwKpRA11Z83wfMgiOvBWHXUVu4Q5Cw_71iRDPTfP-GUrMIJx2POsY-",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - GPIO remoto y variables de entorno",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "AkVk6gmu7xH4ahveKGyh8J7SnCHVOmdzGz4mEmNNn-jUZNEPgZ4kzQGJ4eUwM-sYJ3R57gNzU74RYjwbJ1ETqc4lACE_l1TMS-VEgTXAC4oUgPe7T1nuZ6yi6Ma49V7Y_gcxQRelsGs-",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Como habilitar PIGPIOD en RaspberryPi",
+     "duracion": "0001-01-01T00:03:47Z",
+     "token": "1GyccWFa5Ga5uS-A6j18J-dYk3w-Y244UwMPraoq-qCvOqEBi5JqNkDpKAFsyBSCQrjSPGXt9Y7Y3C9XsJ_g4hgwkNH4Ylvr2uWB3nKsHfD79NKMI0EJ5kA7FZH13n9-mkwIPiLge98V",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Entradas y Salidas Digitales",
+   "descripcion": "En este módulo aprenderás a manejar las entradas y salidas digitales de la Raspberry Pi.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Controlando salidas digitales",
+     "duracion": "0001-01-01T00:23:16Z",
+     "token": "K6OCq_OQTcXg_EQuTwk9CVyVZnJ3JBcxwYjrnzPEu1EEqB4EROm2PvbEY8kc558L7PVJrhoMykiK6anEg0BrPTzzZaWzbq2JbJxzWrsBp4FhzqSCoyNqsBKhHEZYNqNjbP_45VWJ6Z3U",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Leyendo entradas digitales",
+     "duracion": "0001-01-01T00:12:28Z",
+     "token": "pzEl-fsUniUMLtLV4vOA7R8-J7txuAFsPR34VG4JA1hApRrEfCYcSnXwhvD980xc2RlEUKtaLnUgGRv9ZWLWIcWnQIDSSaEqnijYWX7fqf7_7SiJgLT_hNIvq3tCMtPagO-6wrQpyh5p",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Pull-Up, Pull-Down y tiempo de rebote",
+     "duracion": "0001-01-01T00:20:46Z",
+     "token": "_oY1dRkszpcBcAFr5ch02j1wWzbW_yc2EcW65rZJInW64EQ1Rsv-LnGs4OOKoXHRA-RRIFpZit8PrxWHLIi8aQpOKUg8OFlXcxwZBtAaXF291sPzSZQc9cIfafTuWNBaKjOT9G3-ahlp",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Hold Time en pulsadores",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "XrwiFupO1DvXl5m9zD2FZXFtFdKlf-IYMH4-H-LkMNn_rqPjeuQw_LjQBOCL1wLmwA2GyakbkDVnlfSXbA3Kfz3JJ2EzYgsyOgJFnl3EUkutADBoU62JRjY64aeKzJqJ2xgpNxL1dpsw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Reto de programación 1 - Juego tiempo de reacción",
+     "duracion": "0001-01-01T00:03:32Z",
+     "token": "_C7fmriGQXZ9oZuEx3g-1Sjf6j_JbzScnM-rwSDgec5CHP5w7W_9MbRAr7lYW5bTRMP9KNfFKWwdVuTryklqayCnseqBZVCejW4S_OA6CwmWpwiTm2fBejlMxEDau0JKshsuRCwpKY0m",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Raspberry Pi con Sensores",
+   "descripcion": "En este módulo aprenderás a usar sensores con la Raspberry Pi.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Fundamentos Sensor de Luz",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "kNbjZdpnIfemMFpSOnaDQBb4u1rAY9Q4Vf-yqAsx1s_mHQsA_1Ne0S-cHQMvJPoL0NKY-e2xweHhiS6maVrktsTBSI3hdgHjM7j5bSzWNO9CLaxuLAA3vld_VwCGqVogb9ja6zFjJ36S",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Raspberry Pi con Sensor de Luz",
+     "duracion": "0001-01-01T00:14:18Z",
+     "token": "uwmewKRFP0I2MPvXrXHAPns2PTzX7jzyHROpmACsmK7yla96frBCy4lUyQlwDWCheakU5FMMMP9xNWh4lihq7LXG09TPcVKCWqIDadNPimy7BdUebwGnrZv_dWRtS3kwu-Nx88AO6xRm",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Fundamentos Sensor Ultrasónico HC-SR04",
+     "duracion": "0001-01-01T00:13:02Z",
+     "token": "usAfLIv2ezkisGzyfMws-KgF-wyK7ZBD-JChE5Fr0JdJXAabV5iV-71mSuLfXr4FxXLiSblxDe-A2AuIymnxfMYVBPJ-zp9Fcj7OTTOUcXQLYSIutzTL8XpdI2JOzajaQUoYVXhV38Z-",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Raspberry Pi con Sensor Ultrasónico HC-SR04",
+     "duracion": "0001-01-01T00:14:28Z",
+     "token": "RF6WgMDWgHwgj9fmomWzqb5-3SqKcQuBliEQdxSgaK95kI-VDfVENpb4fd0oL0a55OYNlI4tlw7BAj6J8O2U0Tv7dlqN6-9p46YuAnVahamG1p6jasfL64Qvr23nMYEBplhR3xgWMHAQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Reto de Programación 2 - Indicador de Distancia con Leds",
+     "duracion": "0001-01-01T00:01:56Z",
+     "token": "mw2f-3j6fUTWjGgchUUMbJ8EErZts9fNqKi826B_KMlmBzxF1hAp2eM4wYREnu93Ng0Mdc0mDBX_43-FYhZP64C4Jy-y70mK3KREWDaNreGwFEk5vnPdyykIXt5u58iSfuO5lvodd7oo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Raspberry Pi y Motores",
+   "descripcion": "En este módulo conocerás los principios de funcionamiento de los motores DC y Servomotores, y los controlaremos usando nuestra Raspberry Pi.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Fundamentos de los motores DC",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "cnACgGO-uvI8XX_IZnof6xT2ctRxylb64v9D3ImV1O-bHktFOVFl99oFGWXGMOIy3cUYcAmEeNFe5l--HbSW-1NMxwp712vesKPzsZ2vDE6bjGUO7wf6qh9P1ZXSg7Mve1rkbDFiKMHG",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Control de giro de un motor DC",
+     "duracion": "0001-01-01T00:23:55Z",
+     "token": "_mKUOmUgFjPVO6dw8XkKu28rw9lpK1Wxx_KfH2c-2XRquPwaqiKxChrvCVDc44Yr-Cve6emlwfCG15WjC04WrNWmbgeGxUZVYEAP5F2Nu1HAEvlj25SaqTAenVyp1zXnSinIHj3z-W0w",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Control de motores DC con Raspberry Pi",
+     "duracion": "0001-01-01T00:14:28Z",
+     "token": "mqCnPmJvA_9nyfZyw_kn_mwL-ibkaHB-NcmS5_csg-IUMx26Su-xmw9wxOzs_KixfCY-2g2HZJmub0u0Tz7y8bSdMhSy7TY2ACK_5qBIQTrlJoMWIX1_L79baH78_4do69CEHfD_ia5I",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Fundamentos de Servomotores",
+     "duracion": "0001-01-01T00:13:23Z",
+     "token": "PrSTd4n2J2PHIewpNA1nSUqsWpPpxLMBEK-SsckFBQoMFVrRqvYFmp2zNsD426qMVztpyxv2NXiEc62WleErOZqoWATTcPCKp2JDarzs7AM47cQl1XzNvoF35VJk3tOHYLfh2GRIvRdc",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Control de Servomotores con Raspberry Pi",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "n51N5voEdH1CxLzVoP3-YuFIMhvB-LYYxnKmX-Docms5XKhIfNKUlDZ0pzVG8sOUiVCSFd0esK3ifqw5-RWQLdLWcC4y-y_xmgUv10l5BNKXhalCgcxj7sYHDkh_nmnSceYAkPuqT2zw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Controlando Raspberry Pi desde Internet",
+   "descripcion": "En este módulo realizaremos el setup de la Raspberry Pi para poder ejecutar scripts de Python desde internet, daremos los primeros pasos con sistemas IOT.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - ¿Qué es IOT? y ¿qué tecnologías existen?",
+     "duracion": "0001-01-01T00:17:39Z",
+     "token": "C2wXom0Dw4vM4sRwXiFtYqdeu1UUUHQhKOSLa8PedHdBIFujPv_xQ2EiUs8UbSG2aGVOkbxxqB-K4RnS3Maqtpu-YQoW3t0q-BkvyWvDGPv51M7irSICaG9uPuauuaTwtRf4DpjlX348",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Cómo configurar servidor IOT",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "uhAAIkpCB9f8yu8ks11kORphEFBgniwy9Pxt4BQyJFP2lqMa7sJrUbtioyJZ-G45dg1-MupVye23mcYrmK1B6INGwvI8BmHfGVG7thUWMUVxsUMVUHblAO9crMWpLe3UazUyixYjMXB7",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Enviando datos desde la RaspberryPi a la nube",
+     "duracion": "0001-01-01T00:15:12Z",
+     "token": "FIa5TKtLD9uSbT8-C5KBFxapII2X2lWHCCR9tCkdjfnw46socdaSx2Cj6E6_RrCTcXFMVzXOTtHaFx2F1CgKq-P23JTjHwEgzuz-OocFeCOfOHSXijoYTqzN5aU9TGWCaSF33t2KHHMR",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Acceso remoto de los pines GPIO de la Raspberry Pi",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "PYvmWKBejuyikviiSXV2uwaLu-3i81JLgKGSctf1oZBt3f-meB1kjilLwN5_BuEgQ45t2oDUM2IdFkcRxxzYXBKLZcnHIk3LO2qniNmVicMxht7TiG_YCkhYuG_EltOHy8ttlkS84tI3",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Proyecto final",
+     "duracion": "0001-01-01T00:01:47Z",
+     "token": "-6LZRoJq4bcdkKqnjCd6wckpCKWiGSq7tKJ7M6FEgzlrn9yYd63LCMPHUKJ0mpwkpnTiES5Aubp6xO55b2Er9l948u7W3N2q-SZutiqc6uiGnHMULyxq38eHI3MSRAsBJ4r_yGEFApcr",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Despedida - Fin del curso",
+     "duracion": "0001-01-01T00:00:55Z",
+     "token": "ewgDBUGIVEdfI1xxkSKqjsLIB68yvtIq-21BdhKc1S9m5Ny4W2aFzwfaLpBnVzkrFIU76SG4rClCOx8dUimvjf-HX0X7KepvIKpS7P7ypU9CB_IezFr97biIjFBwlXLs-j1tQ6s6FzHH",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-03-15T12:26:30.876931Z"
+}

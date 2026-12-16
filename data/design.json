@@ -1,0 +1,185 @@
+{
+ "slug": "design",
+ "nombre": "Fundamentos del diseño",
+ "id": 64,
+ "imagen": "242a3c4d-0182-4164-afc2-4649ce119c5b.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Introducción al diseño",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al diseño",
+     "duracion": "0001-01-01T00:02:36Z",
+     "token": "eeMCo-YFrQmBhlpsTQVMgitYPslDREfrPx2nUlgjoCNH9-0FAXArSZXZGru1SwYLPM3hVihHQd_dp5EoETUsR0xbF0NzkVkaHUsiP8YNi2bN4ijrRGIMIkVzoU100DcHoijv9BQl",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Aspectos del diseño",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "E2WSFIJPrczi47WtUC_z4L5GCuHQf3jT7P59CeRLjFf4ccwgutff08MDyoVkD2Q5Ku2LV0nE4lJfXevWOcxBDFxJKgKW4YOoC4TNtyRiovXn5fVZBUj_C-_o4l_NtQRAbjNMAjV0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Ruta visual",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "rP3w2gqwbPFSTDZiIsrLW_Y5K3QdXbVzWkxYzNTx-473yhgBwCWbB0_BkVokU1beCRKTtXFE9tzBoI4wvkak_I8UCZHiSHTbtOjJZUm7pjJuLQnh3mOXUIXsbHgQoM5gB6N6sXFW",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Practica ruta visual",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "sWy0PloTe7mhSt0OPDIv19ZRMfCA-hrVmZXIG6PgjRlRO0rBmXPhkA5WlkEjSDHXVqs3Npn8TnZObPPhjD8qpZG41S16Cvb5GyQyJYnFxfJKjNRmlgieLHC_FxdOt1CuGFbVM7ES",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Primeros pasos en el diseño",
+     "duracion": "0001-01-01T00:11:25Z",
+     "token": "wf0wKhvGt9aeHqGgupLCJuQuwJ3eDWSL2-ylZGLfszWhHXWqLRTzfbMdEVJUNg27LDsHdZMFyDpMhhfh4f_Hp4ab6gG-R7GUVZ1sB8j5gcQOAC4PtntPwg7p95ZJD9mCyAYUiK4S",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Color",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción al color",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "VOUzUhKMaH4bFOoxT4lbKhPkJBq2w48s_70tVx_yceBJfl-TgYmj42pZgNjw63tKyL2fdWfKNjOIlYrJovKNBqJ9ypGteRh0lr_pmIUrQQ5XebNJctWFEkhJtmZ7VNth1sCQnptm",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Psicología del color",
+     "duracion": "0001-01-01T00:17:07Z",
+     "token": "EAMzD-cCrmU9QEfkweYDctQX15b5KVrGw3HC7FiJ6wGRIgI77iIHrqYY_OV3yX_icLhjD5wA1tbV6GtokefuQtBSr388-pD5ROpHQ-LwuGTFtM2Gp2PgZ39fBK0DTxkzEINAKJO3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Canales de color",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "IJKpclG7ehIhKZMktNtbLqZFygkqX0FLzWPwNycdLacfrXBo4VOPBKHJOOfz9PvcopAerpAZ6EQgZiAa8WV-CEkKYWPhCs-LZOE4z3zdvRKz8IDaMEmiBFHYKG-4O0fLX5wmZ-k1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Adobe color",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "NcB2s2VGoLOH4rfr8NBm6TwVDJcbxXH2m8tCosAkaG9NqPiPiNsAel82MOCYEcZq8298Bi_9zy9e5FDSt9GtDAKW-WRjWvbw1h1kJfTohxhcJ7q2t4ojO0D0yAKhQXfdPrnkb_KJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Adobe color II",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "eBBvagNnS_D1fepJoCMNXEEu4ParT01pbmO0zse8ohgbnFknRSQoK250G3aGHHCWoQ0SD4tO45zE5ZPsaqyWLamLbDF4YPU99gRvwWDct-mbyiedEFieBTsztzoMkudO50hiYCJO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Tipografia",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "3.1 - Tipografía y fuentes",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "ocfG-fHh-14DjsMOHXsg29FzehhrITRPJZAE6QngHIyw72WpGYLlVpj2NhJ3Rhjdv7TebPbMB5Hb72b-A_B6Qhbz_6bKUXL4Bq4ODTeYuScgDRbifTpwVaKwCXz02PD0KIU49cE6",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Familia de fuentes",
+     "duracion": "0001-01-01T00:04:23Z",
+     "token": "N8jkdE2TcWLw_MMDAme0VzSHQxaTirz5h9qeXn5FuiI5d49oatU8QcN7mVn7WfkZCucq75UZostaCuaTYPnn0jxiq22Q9L5SURCnqMv9MnUBmkfi7WOnritBBM3LU61-nRhGW-R7",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Parámetros tipográficos",
+     "duracion": "0001-01-01T00:13:02Z",
+     "token": "xDRDWI_Ck05T6TnBu4Nch5D-7CENhyMpKu-GFK2wZaORwehIPgJmxZf7J-h_ha1Yj15hmeuxqg0pUb6Y-VyPgIgee6FVVbUjIPA4aI_BdOvlNAKElv7isA1jI0cY5KChRRH9UYvd",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4- Aroma tipográfico",
+     "duracion": "0001-01-01T00:15:15Z",
+     "token": "q2BdKBcKh7xBFJNnDO6NRWX-g2C6-0MOXcOxOqUakwjzDb9f6s0CvZcPKA2i8GbBaYpjksm6kmXKVZZqwqCTTxEcjB_CWliSW7F5LKkeNGAxZHQwd5rL9ym3gEMU24a-60M5JYb-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Lettering y caligrafía",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "7g9BIKuFr7Dlb-3rUdDcebApSi0NqvkzOIaqeb7fk7HQLwYRNAFfi-3i-eMaGMlc7e6udu7AsRs8qmz813i3h8HsNvX5xsix-CI8FSV7p9gtPTZcj12l1V6QKz27kv1hFegZOUmd",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Plataformas de fuentes tipográficas",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "f_7p_KrZsCqBZAl3nk1Da2hR9K_u_i_Z9s-R0G3oEAUVlJ_nEDSO2ZZgtmKgTBmx0TblbSus2aw3E1OxDPS3oPDVQ82q0kMvkbNA4IG2REnGG2PfsAYZ1YgVtrjsYxqx4ydFBk9R",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Diseño de marca",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - Brief",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "SMCLif-A46Jk2r1SOnm9lslnQ6unw-uPJ6jvVguGhjRuXAf2njtQk5MUNJ2baUNZWhi88U2WKEV52j8iWMFjGWAvBuZKxMG8E91cdaV8qjgzChwNWu1Mz5V7Yja0WnvrnrzS7Qv5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Objetivo de la marca",
+     "duracion": "0001-01-01T00:02:22Z",
+     "token": "pbIxCQlO7OhR1HXIUf9fMuMqvxjp_xeF4jCbBqDSqHrNqPLDLexlsYcng86weptDVPwdA3tN3rBNlmKhrjhcgink8IlU40lymAJwyPbZjqrc0HwpyI0RtZFgg79Xb6ql80NmNFhk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Funcionalidad del logo",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "nImckswXqF_eCLxTW5j_qFmKuqKZWpIswYEJGUGbz328JEenqYGtnWfqinTZf5-LUvK4L2KHratsp0jAlE34VvDVaUPexFW3KEZFeVcjL5HKnAVPjH3rvPJruWGbQhIT7W13MZr4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Tecnicismos",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "mctGEpWv7NzvFlNHh_mVtMTbWFUBHnx-sSxqQO1qJispzl2HbHSncX-UtQKk3wp-SPa1DAFGHy4Exi1EuObe_mLlvhmdW0RDt4KeN_1JyVY4jwwRv04_YWcDC_TQeRak9Ms5PPhy",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Cuidados y recomedaciones al diseñar logos",
+     "duracion": "0001-01-01T00:08:12Z",
+     "token": "ESEgovDYN25NnnbszT5IQ6fGuvy6AXXQOGCBfpLLX1WBdUIvkSga_IMPcepk4JjTswze3GUVuGD5whwqvXv6NF2o0yxJyfic5th1aT9m7nGjyGipJ6uSE4nTUqzFipgM6m98TNJy",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Cuidados y recomendaciones al diseñar logos II",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "pZ1EMw0dYeahhdhLALpEByn6Br6GY3k5KWO_hr0R1M5hoiOXZWEhD_zdOkyigJSxSxGAG-1f7HRjhnFwZQf_Hf2ktuFNA1ueJIMMPoAanwaKnopiZGrJS5dDoWZCXwcdghXewokA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Cuidados y recomedaciones al diseñar logos III",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "uhgzf-_8dOs-J5QX1HvS874m7A2B09eiX56s91WcPBJl4LVeF9WxId9_QQZF11WeVHzUqFbednZho0bNypAjZntzcbDFushBAB6XUjMBaV2_xbSlFF7h_Akl6e7RgtYzy-qv4Vgj",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Proceso creativo",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "3TnUET7IJsMRw4-JmCtw_96WZpHT93W3Qym4Vjv3g4_pIs8lfPldGJL_Iw6ryEvsAIXnhiMJQKZzmI2qxgIt_6AtkHXSfyguxHUQPgOMYdgt1MH-C8DZbTyYfwx5kwN9bulKUniI",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-06-20T15:34:47.762862Z"
+}

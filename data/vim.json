@@ -1,0 +1,41 @@
+{
+ "slug": "vim",
+ "nombre": "VIM desde cero (Gratis)",
+ "id": 539,
+ "imagen": "30d6040d-2d14-4e0c-84c3-5ec22c31117d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Aprende a editar archivos usando VIM",
+   "descripcion": "En este módulo aprenderás a usar los comandos básicos de VIM para editar tus archivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Instalación, Modos de VIM y primeros pasos",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "idNRtNfb2wk060s9L-tIiRx7pnvgK-XPieyNitNin_fVjxothIn1nN-39ed3hACErXEMjtCzsvXiE_iSxuq_ymAonwP5LzQ4D7O4mP3lq4RmSkf1YPAbqtBOaRAXAI3DzKgo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Navegación en el archivo",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "c4LSzYTf4yVjY3AhQMrOVWOdVwj1Tqt6Ft7xyea1EqH7cnw6E_oqe_YNtVuVnY7j1-acNF_T4CrdVCxAOjO0A2kfyMZ_XT6CYwoZ99pD1YBqzV_ow6uZ0kuVZbMB56H69LXW",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Editar archivos",
+     "duracion": "0001-01-01T00:14:39Z",
+     "token": "pkiOD3YxOjpPib4eEz4E72IeoUii2qyxfuYnp_0JAAzu8ITly8XBIr2yScffcR4BDUfLhSm2t3CrckE2tXBDviysgIZ9dHdpXVKlUR8AShjE39A6uQb0JJ_muNx7CZN2kkCO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Buscar y reemplazar",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "p2jok_AN2Mnz351o1grzU-aGkWGluI9OeENp1zzQD2-wx0GvyrMIcJKoniszjp9t2UP1Uaic-9nFOAOENo_k-uBWde44jhKWLCQMZs2e3i0cSY5vT26NHP_IxDBkC801WWCB",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-01-18T12:59:56.05104Z"
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "api-rest",
+ "nombre": "Introducción a API REST (Gratis)",
+ "id": 382,
+ "imagen": "bcdbc60b-33bf-419d-9a13-8611b21df19e.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a las API Rest",
+   "descripcion": "Aprenderás los conceptos esenciales de las API Rest",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:00:43Z",
+     "token": "u4hzDuxRPOeSxkpT8hkKv7Xpdq5XGY11Zw3S5LeGGgJfeSrcOWqcJNt8ptKvoH2-8sXgrNAZjGQYWt2kZ0Q9GuLFObpRp7F6GJczit-DITNOmV45jr9DVmPFcPJ2AwHU_CUw_lcUCbs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Definición de API",
+     "duracion": "0001-01-01T00:03:14Z",
+     "token": "imD7259rPJfELBAyD4uRDBFaARdUkbpMq7B8cBkTWoogn8pV-wfpzNKkpAXkU7FiOclZD39adWp0jjwTeoWBsbd0N90Jvh7MZ8M_DpRbt1EUfN1LNw2UI-tVp4FquPu9bNpaC_vx0i8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Protocolo HTTP",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "2hPkoS2MGLtZJubPaaga6HEP_KbjfEXHD87ZZt1p-Nhi4Ohychf8SzndmeE2Jp5Zw02AP2go_38LmCe17CIQyhNU_Md_6SEZzs0OPqkcdxHOf9dqSCGnG0k71EJQJ0bgPu8ZMn359uw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Métodos/Verbos HTTP",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "iSakQdUMz2BqCmv4QcxvsS547uK_etVHstA2W4kpoVax2iGf00A6v_CrrZqY46IlXDcvdUcY31FORMUnRNzSen2oj48W21-C3XGjtaiIq3n78Csa6xgPknIdVlv5T2HmZAIwtYZUPc4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Códigos de respuesta HTTP",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "I1Bsp8ibDmDCyPuDKqoiEV4y9_7frE_uJnDgVlqhTcLTJIzMJcTEFQ1mmeMGSK_FQYb2uWeyBTV3isAdjarGxIetWyXCoTCK9FyW8SfFV8lq_iM2qSZqKZZey92DY6C9VRr-vrb3RC8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - REST y sus propiedades",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "whF9uGn-hx6O9ew7N-3zWAtjsQJ39faNArj-450ZPrdW44GagFcTAf_jb3dgiH5SEIHM2ZlUmoo5IF8t9NkLxB9ssUgYe105G10-GXGFwc5rf27MV00wa16uK45gV8m3BDnwSkepWOs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Qué es URI y URL",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "DVKf8Sa0oxoP7GPVdj3Ma45YKBNmew9WJyLgLSPxTJ0W5vTShfmsyh7mk8vtM7FD_z2FKuAaIbqtQ-pLrll-cN2Eksu3p9annA3H9l_aEUC7hG2GkAs2qJWaLXRNWJZ2J3WnwIoFZyg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Content Types",
+     "duracion": "0001-01-01T00:03:17Z",
+     "token": "xL3VkBdoHxrKaSvxL7hQRIMst8lHFoFEIXo5zNrxpN5uPAKxGAjT2fkxDDg7mzioJGnoFrqcGFoIEOZSHhaHuBuQQYQY38S23KrhUFdX4t_FtS6JIFok8QwPE7GXOMw1K4AblahYyOY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9  - Cookies y Tokens",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "f4e4YIPbaZEJ97H2LLLFMJOPK9Yyn9H0dkWKlQuUKMRYL6JgskA2PMwX6kwIBFSfg88v8xhfQ2E08Go48Ot6kV9-0gO88gplJjLz2hJK2nemtySY5UXiq7hslTxWfXt4AwDRIWs4OZ0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10  - Idempotencia",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "JJoJWfB99j32DG_6FprgRFbOcVxzH49sMVMJNXEs6qyhTSSqI0FIKDKphPbwH7l92nya8PBFDDv8F0hl42zIdpsTyHqoWM9Z6pUFguRxdTUU0FS5N0XJIULM079SxMAxoBSFyPX3zzw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11  - Hateoas",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "ni54YeusVqu8B7CCE9IevxC42tI3Cd6f21p5Zdl8qWeFLE0zLfud2E2PRAUU4hJqN1ahYCQ6Uka6BZNYXEpB07qm821TokLh2defnOzXQqK5DhFT4vZmfWqiCfjzd5FFWroDMUZkVhc",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-08-27T08:45:11.754576Z"
+}

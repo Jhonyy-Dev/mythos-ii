@@ -1,0 +1,229 @@
+{
+ "slug": "remoto",
+ "nombre": "Trabajo remoto (teletrabajo)",
+ "id": 234,
+ "imagen": "17d9f0e8-d8b7-43df-9ac5-e3590d5d4326.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Los principios del trabajo remoto",
+   "descripcion": "¿Qué es el trabajo remoto y por qué no es una moda?",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "Nzw0DY6IM8XHFi-mcuQKyDbeEFMqP62l-mbhs5HO97rxPz5pNqIEE8RTeq9snHfWaswBk20r7xq5VyVJXdZCnSMz2MOdq59fD_c6e65Ce6Rst3Cv3FdkcuFPJ7TFbDVkmDnwoyis",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Trabajo remoto vs presencial  ",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "fnSsZetPfzUSiuMEAShgEyDr4Gu3dSJwHxwNAS5A3JiVSDOVpw1RryPiHMd2ZmwVqGUdJ7TaDISbGp2RpI5VVNEV5YY7Hac0Xu8w4sU0VvWnCzdFj29VY7gjqkw-nPaUQt3-5bK3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Liderazgo",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "UgRtGf_xQjid-UR8XdZPXesMSL5YfSqD4ZtVEpct3NsSOC67fodqFAwFpFR2jcYoBmtod3Gr-NL1KK5GttE1xXI9U_nXgSNS50enGUcW4sbJiS5V766VQ9bgW2TsZfuKlU8BIHC7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Cultura ",
+     "duracion": "0001-01-01T00:18:15Z",
+     "token": "BkC9yFiGLcZN6z9fosj-oojsOAfwK11N4zJOWRPiYLDGQLg3j6ib-I9Oy_Xbk99Sk5SBQQr89zyNDIUBAQHYRC1kchxq75OgEvXWpv_3RMeRFkK7U2zEzm4V2GYqwbPXADjMHFss",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Comunicación ",
+     "duracion": "0001-01-01T00:13:15Z",
+     "token": "E2GDZmj7BEwKxdJRZkFxL8e0OH7qoUF_WMXU9pNxUjmmi7xDty1M-dZ55im7_WkmHaCprJd5bEV2Gu0YKpMCHi3jP3_bqGN1DHtBcQW9WpUuu9FpHDNnSAVBi9VCQglQEKjKjzdk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Trabajo vs resultados ",
+     "duracion": "0001-01-01T00:17:39Z",
+     "token": "idxiO564itxXDPadlAibxTXpEjYxaPrqfjvJ0DpduJ-C5hAd-GVK1TDF7zhBU5-rNmAyw0PmzfKz3xUTZAKEKJQsZ0mELCiQ-YcRGTfyHP6Fxb8EFi1NsjEWr490R6xEKIxJN-VD",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Las herramientas",
+   "descripcion": "Gracias a la tecnología, este es el mejor momento en la historia para ser remoto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Herramientas de comunicación ",
+     "duracion": "0001-01-01T00:14:28Z",
+     "token": "px8RUSdLhX6DLnIPUzurQPJIpB-u_fZSNWPkXa7aaSzCx_qBImgQoHz1jHGxLbtfRVBfiCuAYmATo1_VcmBRxX-1gEldEeBLkdGKlhRwq2h6XGUuyZklE44MRGAhN8XmnX0aNkeX",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Gestión de la información ",
+     "duracion": "0001-01-01T00:14:12Z",
+     "token": "QYSXuTZXJvwTtwnJIUL31KEWpF4BBHNBauG_MJSKgERziDdCoz7BTvT1E1oLh-lnD6XQyKa7Yi9sWwxaH3Yh0ixoYDCvFwjh875n4inBs1tPaqgFBxxB-6jH4OAqXXvI1PKVaAjU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Gestión de tareas ",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "lvRMnDw0DDInmuAstiEnJ34aur5fDxz9o6GgMrIA6w3MnNJJ_tbJPPXZq4-ATYVGY_2Ieh1FDkxNoQg2Q_y225ZESR1u0JHU_QoYvBdjrOcIWMdKbM48Jf_qLgYAus6JBQbt3JEM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Trabajo colaborativo ",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "2ipolWJp9O6jTaRtWUD-N7_Bomn99dAMBVHitXsKpWOG3otWm32uESVmkfCcTHV__VSoU2_brAqWUzuTJtKSUC2BlFptc5ovXaokuh6wOpnPhOt12IYgLG496kXk26waqmRLBe9H",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Atención al cliente ",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "e_Zip-4kMUkCNUWSRoWoZMMt4M2e5rf_LWizlqXo1r-3SDfI1d383bMu87BTP3ZCHgO3eB50lKd1rEEaInf94_sSyJcSspDsNQRh3g0zrtEistxbo-WuYeK1eDpOadqb1oDAbFrB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Herramientas Comerciales ",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "s_EX7HhFVj9uTOFgn0enAaXkFfieWDKOkId7p4W7Jo778uYMQFKIFq4au7C7PxmBaPCeSrC31pH10unjS3i5ePgY_oT04b4bjwBnTrXKcqVVriF3ZpaVz-wgQd-G3DeeAixXS6f3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Automatización e integración ",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "bfgsu6eBy3zBn6IszpSjdQtQxRLizTw1ZQbTJ9q2DQR-ZeoUJPr3X53WEkptF4iOCyrTgjYQrfU9YC0g_xhKCH18tSWNCV0pB8ps76V3zwuy8YXDDYRF-wNy0wW_EuVfrdHOTv3h",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Nuestro stack de herramientas ",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "NvYd5lRzMl7Y2cDzoc2b7y_2-uqQQgCeYi6d36piNcIU4JaXUPQX_zqTbXhLPQ0W4F6_RVfqepzpQRBTFJJOdpNZjtKCx0Gc_jt2a0xSMrv4oQxiyJqqvfmK0_1R-h0UV_dFeQ5k",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "La gestión",
+   "descripcion": "¿Como dirigir una empresa desde tu casa?",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Cómo dirigir a distancia? ",
+     "duracion": "0001-01-01T00:23:57Z",
+     "token": "ZFpsEcw_aQJCJt1x8scTB3hskcdnNP_LwynX468YDjRK5zpQFveTk2Hqcnh_MfNGM3AJb_1Y1MM5ysdv3ensugXY8Fx2QTOk8OZOivQ8IDQOmHMX9n3coi6TwUsxKxd876h9JPiI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Horarios  ",
+     "duracion": "0001-01-01T00:13:41Z",
+     "token": "6naruH_4WP__JRpmpJaSvD2nIgLZHNUEAJ4ZzN3wiRlhw3Z0pGWROCEgvjjmHgvjNXipOmLhu9GK5tsHAbF0yOn4QX5lV3RU8qN8Erkuxy_DzZEve_QCq8NzEfZIUBMdhkacue5f",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Contratación ",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "94JGq5Eiy6B1EqAHdGMa7PyJSljHa2-jQ2nSzOy5kMu7Fq5aF-A-bNwGQZlCpwsjIUQz7YokGCaVGlCy_kRgKYT-XbhScM9ZfWgA0ZZ1RNvhbvsoIab3N2rreJmkhm4UAV3xhT8x",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Reglamento y políticas internas",
+     "duracion": "0001-01-01T00:16:41Z",
+     "token": "DrOF5PsBSktKByQYrQEwWzJFQEVB2j21kNDcYh6B_3JajU_rEkQGoGvQYm5zDtlGMQX97dVSiCT5vRt1Y_GIbXkupMKHhu__1aaS97yN4qRszPnvjG66fTUt1Ffcr-EoXJTEfue2",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Rendimiento de los equipos",
+   "descripcion": "¿Cómo medir e incentivar el rendimiento de equipos distribuidos alrededor del mundo?",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Tareas y objetivos ",
+     "duracion": "0001-01-01T00:19:14Z",
+     "token": "NiWaLP37mEzwCaG1MzG9MHc3V5FWxdTFnjWwbQSNblu_q0jcxY6V2AjX76r4cAfBOczoGpaVZLg6NwWZXegS_vkuynLtHj-bh_nP2ZM6Wh6kGWP_wVJ8_dCFgjnjXIW8zxV4xC9v",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Comunicación entre equipos ",
+     "duracion": "0001-01-01T00:14:46Z",
+     "token": "PJRXCy1l5vk04MUN6lwpG850NeCadJJl-jxSMYkC_ywTggfliz7CLKU9tuwERxzJUpZsRiVeJ2SIskv_5G94s273hn5oWoZSRdpRMbVxKYS1Es221qV3Lm0fIONjlOlPLRZ7Y0pf",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Reuniones",
+     "duracion": "0001-01-01T00:13:56Z",
+     "token": "ZwvndR25e8z59o7HjABeD8_b1VWCXfDTXJq3aEFR_YOmAyeqExNw-DvggeZKbcar8FJ2DffKxWkqnMUauQTCuc_rs5RLvtr-TstqNjU0Hn_eM27R6K6dNGbKsHmFX1WxOLSyZLwX",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Acompañamiento vs Supervisión ",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "m1eM0Hm0XUe7Npt235Xu9uHMAqxcgQMmR0gF7d2ejc8YMMirzmBY3gyicVz0bnNhFF194qLQe2Jud3web0GCF6H_iiduO7EYZ3lWUsLhkV3H4RYqjphV0T8Ictko-hC55fNpHXJc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Trabajo síncrono vs asíncrono ",
+     "duracion": "0001-01-01T00:20:01Z",
+     "token": "A7zhMS4895B-Qo472ZJWh6s0G3_ZsyTse_BFSyHYSvZDyS77fKbyNFaJWRBXX7g-X5uypbMcve2SyyiIGGv7AxnBZSFu0Z02hTffiipWs5P0SMx_1pBcseGWrG_7cymCy_b-DZPZ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Luchar contra la burocracia ",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "9-T6z_i-bqVhgCUPLJ83hpoGYw28pOQMcBoJofHRcDjuxMFjkA3SMARGqQvW_m7VkqdixPsAJRU0Sm4ODuQMTpHE2q9U_7CBh3VMvejV0ACcvvs24rFnHU5kr19N6iRva3sUUdfT",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Cómo ser un trabajador remoto",
+   "descripcion": "¿Cómo trabajar desde cualquier lugar del mundo sin sacrificar tu vida personal?",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Equilibrar vida y trabajo ",
+     "duracion": "0001-01-01T00:17:26Z",
+     "token": "cv132CyCODEDPLlUlojFq7_T_RbvF8y9_XHspKI5IThHJfcFtKo56WgL2QvcvYLI4FmwsUKxbsGcOVniVhlLXhAOL5Eqiz-seV4rkrL-jwvGyVQg_xqsuf_bLM92oaJYE-cBccOR",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Organizar el tiempo",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "HnHR3QD6y8BAkyApBGLGHuw2Bok8CWO9s0mxLorK6ItK5wxKeid8OES2IFa0NQeusgITQwr6Cs5RJQ0sTLa4FK1cO1S52a9MccDIkhqelw_AbWoquArD1JPkawWLhdIBe2UimJ2k",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Crear hábitos",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "CnNAAhsfCGPbHZu6F6zCG7puacsHIVa_M30cGhlT12nMvUD70THSdVZSw2KwwTnULHz7iySrn4HO_WJIC2i0thqjk0s0a7dmw2VCrjOLCff0P8EhVDSYL4VoZT1zjrkl9gr906Hr",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Espacio de trabajo ",
+     "duracion": "0001-01-01T00:13:42Z",
+     "token": "xObCC2l5GvnaGF6V83e2mJ6lPRTZKNSbUyj0X7WOoxJJfV_LxgVqwHleT-RHbRNY26X-O9gSCRFf9tRoB02SASgf00WoYYaGf2PifsL7s48KWUQ2h_khai1UeBM95kKPgmk0GLe1",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Conseguir trabajo remoto ",
+     "duracion": "0001-01-01T00:14:35Z",
+     "token": "3kGTyZcOa8uHAwAegvqu0nvZR3ktaE9QeQz7kt32WEviUl510M2fVjrDhtUiNPxFJ2AqQZ-i2qpDH7s8HmO-nW9USj0TBcwDNyCfU5Rxz5GqEnLnB1QyENX_HjMGLBUef4PRNWmn",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Despedida del curso",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "aJyVvH6R15nN4IKZmCmU7sDcbIaIFo2Sjvl3VLbNyTFZWFG70wZ5K23IbgRjwizuZ6ap4KYUUwtGNZNshRy2wuFrMlKmj1i3gKkMpREW_MqFE7PhYvBbh_wVWsfBQwg79O9E83_3",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-03-20T16:28:38.754358Z"
+}

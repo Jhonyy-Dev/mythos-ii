@@ -1,0 +1,161 @@
+{
+ "slug": "video",
+ "nombre": "Crea tu primer video para internet",
+ "id": 193,
+ "imagen": "24b5cb21-7319-4fe1-a0de-e9e7887d415c.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Storyboarding y creación de footage",
+   "descripcion": "Storyboarding y creación de footage.",
+   "semana": 0,
+   "temas": [
+    {
+     "titulo": "1.1 - Estructurando ideas iniciales",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "6bDelaXN8awaG2O-DY6xhzQxnmFsZbrTxPUQncpQ1dAuDMdPq9EIboEt64An0Y2SKv426VJl3wDW_LYx2PCmwHEhqfMvGLtxZ5AJj2YTL_5Zdj4MdegbBtAEDRgdZbbpgYNiAms",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Cómo construir el nombre de la marca",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "0MWwZKXM0f-1YOhABloZnQz4ivjo3Rn6nIp2hANkgfHh71bD8wc5A3km8qnmV3fUYzqwe5HG8yjEdbPGmgSXbs8htIgyyWye1QLpAhPUNORivYIXGyF9tUt5cwgyzT2Uh6yTLOY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creando el logo",
+     "duracion": "0001-01-01T00:14:03Z",
+     "token": "nqP-zNp2fbUAaaETguGXM5zlP_jCuJJlnnrew5iQtBHXBRezvr7YHj5YDAxgJhUVt6_k2DMHST3XrRA-CXdP-CAjbQPZ-epqIXbX31tH2_w3THtha9GGiGtD5uYHbqUSl62Ij6A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Implementando nuestro logo",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "IrNh-Eo1Buyp_SjRtqUwBohHrOz-BVPr7a82AVmfuqCg1rdvmerkAQHm2sysz_wS5WK0AWjhU7Ze0SCHyE3Wp5JWUuvPnSlpAxh8a-0EyPoqY4R-z7bfa85GVs9nvOLXCK2PRIY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Animaciones en After Effects",
+   "descripcion": "Animaciones en After Effects.",
+   "semana": 0,
+   "temas": [
+    {
+     "titulo": "2.1 - Exportando e importando el logo",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "vJfkBG8h4acyKHnOeVPKZnlS_8TzlewJVTzERl3K-l3kigBhOUhTi5qdpV4MSKETeKndkJTeNu04aIAvuNwyj2YkFy2vfataZ7xtXZ9dzOEHL7F6U6cLpZNug6EPjerPHTsJbt0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ajustar las piezas y animarlas",
+     "duracion": "0001-01-01T00:14:42Z",
+     "token": "TuVuO2vTovt28vFb9_-zThfQvTHpi3Ws2aKNnzNNlkXgSxOttEVy-cE3yNGiri_Snpb3_-BO99nmTj58bS8Lju795aQ3RMGZqco5HMOGpIUQXXK2TtC74f1pqiRS9JlGNENAAOI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Animación de posición",
+     "duracion": "0001-01-01T00:14:47Z",
+     "token": "6xcyj9eEhPgcjuhgJUbTO_1hiQadXHfQcjiV7QJMxW4t7x79dNzyRfUswR_RWxFXQdJ8eiYdf_rEq_XlE82uR-ZDWAbHrpkS8mOzH4Dr9CQeAHhY0glit-yFTZRWMoztUiRUtHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Ajustando sonido a la composición",
+     "duracion": "0001-01-01T00:14:06Z",
+     "token": "9IPjlNNtR08nRGxClvuzUxEc47Z6GOLNFuoAIc-c5xbSym5v_MdraHmYtrTfqBAgUY39rNS6Tu2dGqCDqegEduKL1f1iTfEGqfIjLX3vnugMAmV-QzVFJtdC8dEaep_UxUBgeZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Animando el texto",
+     "duracion": "0001-01-01T00:02:47Z",
+     "token": "dsAVffoGInq0KA8yI8Y3_H0-NRbwdP7LYfQ8rsaCw6AYLkE63dOJ94RnM92b-Z3ktp8lkZcvukStGmIL39NNjVSCjnP799hk75FX-lTmdcSkemxM-wFiGReMWcfMPj6JXHbiRIM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Precomponer y exportar",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "XqLRX7ilg7a1u6OBTjdgRNV4WXsKxZqwnWWTSYQqPKWbO7r2TFEf3jJEqkQxOl2SIn-VMrpf4ccmcWwlOK8TUkDOhlv7olJ3x7Rrs1-pNTVwvKOyx3CQO6s8N0Zz2eWC5J5B9iI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Armado en Adobe Premiere",
+   "descripcion": "Armado en Adobe Premiere.",
+   "semana": 0,
+   "temas": [
+    {
+     "titulo": "3.1 - Resolución y tamaño de videos",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "JcR40SD5SPCmC8h1I3nbv4EhtMMpkRLkoYWVtwc8V_WnVczL6UqtTtAnurvWjLrud3iPFDANRgtGF7ol0hRyGEbHZJSbEU2eNChQhtRPFelwZidy3fVqvA0CZS7L5od6uFDv65E",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo estructurar ideas para contenido de videos",
+     "duracion": "0001-01-01T00:13:48Z",
+     "token": "7m_tHHQOk6qBu42_I5V1L2Ckt9hdNUoFDTTJw_Xn0MYH7ie3FG0K28BZDuKQL7Nv9E8BUhJ3ETCeJJe-f9Tru4PB367Er8fhz9p0i7Ah7isyKpaP9Tout1SKOS6A8LN55JEsZMg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ajustar los recursos de imagen y sonido",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "tV3itQSvMehGey3CA1hIdoha1gO5rBK1uO8iS1WoCi2lC56WSr5hzM7dNbTeL-23LGsyVVD1QU80eR4_HZAevCMJ7B9FoV5nSnxYCPzTmdnqZvLbwrFCZTKN9PiTjS0Pf2xA3dI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Importar los recursos y ajustar composiciones en After Effects",
+     "duracion": "0001-01-01T00:14:36Z",
+     "token": "f56ezgrwACBi-yIh8C-EPRdsFzEvwKcKVPh5CDHu1jDBTA3BuPlC1RE2sldidd9V4buRBag7xx0Wto5BX1Lf1kblVW11Juk9BwfNs88HblBks0Jut2OSpgW9zbzfvw9UUT1NJeI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Ajustando y animando el mensaje",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "Z8JK-qSR324fPLXLUw7zBFe5_kDKh8u7n_8dn-LzXmlB7BJvoceLlFcsoqdo9prGtlRN7zg2qMqbn3j0If29qRq3anOZ-dJlwIUogVh9cLBMMg6MbR218e97-gnKbSR4XDHkwxM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Exportación",
+   "descripcion": "Exportación.",
+   "semana": 0,
+   "temas": [
+    {
+     "titulo": "4.1 - Preparar las composiciones de After Effects",
+     "duracion": "0001-01-01T00:15:03Z",
+     "token": "kaewqXiQ5GclN5241-KfZ-2dTqbxP-JWzvM96D6QijupBGeu8ogZGe-zk-FZgS61GkiJ4WT2G3llOZJ4AaLzaEzuZZHoftbWbgTamKi0jp6gk_u62H2YMO8NF3Xu6aFgWtCvooU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Crear las pistas de audio en Audition",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "4ZP1qXxoBIACHGkpk7xVP_iBqHi7aYbZM3ZFDVxvUcFMMn2WnqUjkXAMfV66KVe09KP8L1M--LSht0kwIJPhxbDKq3nR-SZGmhQIg4PVMXS_xAtxTpukNPPfQIyvwHEXX_ASSUM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Editar los elementos en Premiere - Parte 1",
+     "duracion": "0001-01-01T00:13:16Z",
+     "token": "-W4xlk6IoGE9ERTV5fUzm6f-3d6cj72v8vYoIvMsgVDak85n3SEcx9zB8OkVGImNGWztXTkoBC9kNkKa3hA-RZMNQ31iOKiCuNvvvcPXPc4PviLs1ahqh6HzDNP3dYMm9qofkt4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Editar los elementos en Premiere - Parte 2",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "8hoM8nJ8R_eVlhiuXp1qbwbQQcIC1ALYIXYSdGAbfHwTLLbOljABKZjztHulZmx1A48nIZRjB-uiKdhQI7nPGylD_dDUaLsIqWA4gWb6SORWfbE7-a9w7pFKLMetDhhj8setIPU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Exportar el proyecto para redes sociales",
+     "duracion": "0001-01-01T00:14:53Z",
+     "token": "CCK00jhgP06PayHiBAIaCvt9DNaURs7IR53QLnWqCrABRijOdcY_TecTCJVqsf1uk7mRz2_pz1o-bQOTIQADUMuI6TtH96rgEVdApde4o-k0fHcQUe2hzTuQiIBQi1epQRsIAIk",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2019-07-15T14:09:01.494285Z"
+}

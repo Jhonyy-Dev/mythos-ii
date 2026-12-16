@@ -1,0 +1,277 @@
+{
+ "slug": "ia",
+ "nombre": "Inteligencia Artificial para todos (2026)",
+ "id": 9314,
+ "imagen": "4e37d843-e906-4694-89a5-7c310d965740.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la IA generativa ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y objetivos del curso",
+     "duracion": "0001-01-01T00:02:22Z",
+     "token": "4nqD96Rs7acJhp1m3I91vuPv4wmBia6D0FQeJVJo7ZFm7llvutY3LOZD9z0gSXfsl-q5usWtNaQ5Sf4fsDL9fJzG3q3vtuKOf-Z-gp9DjRZdTTP2Le6bUeoniqIIpKpfDXe9",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Cómo se trabaja con IA en 2026?",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "2oanJZvd_pBsAipHv6DUKehye57dgSIX3PiBvOGRo7GwkLhx08_QrX7DLMMF6MYtnR0DyKZSCYYWZJdSctNdfF1iF5Ly8bq4foAEtlrswCff9hrkICZkvKTPpZWShoXRQnyz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es la IA y cómo usarla?",
+     "duracion": "0001-01-01T00:03:39Z",
+     "token": "zkrn-7n-WFFF0sKU7QwYBLX-v_PNbmMG2xCXppXys_ot9bHqykdQzriDrCUbYADyXnvLEcjpzImd5V90rbNpNchNyhkRugK9ld39vcwkZxGBk000Gsx4z69KM4BEO2Pjmx-O",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Niveles de la Inteligencia Artificial",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "KxPa9gCtLIINbccOzdI4eUiFPm3Bma4CHCd18p4HUzb0yTe03rpB6djrde2ldEZ-gmfcP6tVOD_IKyyRvbMulv88SdaZ8TtvPap7LGGZ27SxChNwZMvLpDMVePSH69Tq7Pz2",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Chatbots: ChatGPT, Gemini, Copilot y Claude",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "Mh0XnEyqYc9vsbYKlED6R5HDK4LAw9vBfGln_6Mm0U1wn8tH3bRxMobfnavA7YGJmtkRFLFV8vBRbamJr7pN1jiuveFU3giNnH1CH-J9Ka09MxlnLugoj6NKTrn5ET8yBhAH",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - ¿Qué pueden hacer los Chatbots?",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "Iy_JodO5aRluQuHMlPW3lOrYsyZ6vUlSU0sxXL9s3SeCmmGM1WoiLxDnt_9F8N7eJDlEokTMdglwWv1JiHtTAMVU7iL4Xyfo1bO1tZtnfyOy2_reSer7KVQEuJQx82Zy1pOo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - El Loop de la IA y el Workslop",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "xbzi3rIIGBRepiyTseUo1IIfUfSmrskjLZTnCGjoLFsFH2xMAexjy3vMGrU1b1NhBDdgtOnrWpQ1LLKrMQfrx_P5O5Zl5PG64R_ut2p4-c83rw85Mb2Q4fyxl9K5G_qhDJwf",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Los 4 pasos para usar la IA como un pro",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "Xc_gftf8ecakBIw6YbpL-QRT87lW3V5gFW6OGd0_G41Cvlx0Ooh6OkFZSf4ESPKL7bS4Uo_YGEkN8V5ZwJu7Pn_TLIolMEfZTqj9kcEdWZ4b-MAlExicHELJ9_EQpH95qzNj",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - AI First",
+     "duracion": "0001-01-01T00:01:35Z",
+     "token": "qbDJzLFY1mqtepl_DQSwtFRmTsAmkmjhka6Xga3l1egUx_o0pYb6XV9LoskDv20ENe0WWsjOWLE7NLRB59bT_JUhbMD-Y2hbKq7_0Ovu7JlQvoC4YH-wEkSNQRehyEKFOGfr",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Prompt engineering",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es el Prompt Engineering?",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "SKps3mXhCBEcDlBlbdHYBNeJQ7lEe1tG0iD7M_3o8jkv4rbIORey87dZHFXk4ADYZLHpNcJrlm45j_797HFrxIeiauqZ05qW30CnQX3V4V1LULy7G4byBdSqrx0y9QndNBco",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Técnicas de comunicación efectiva",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "zGnbiS2h_4VpeW7qcsn_Jdx6NmTUz7R2ggdXqywyxICAThuChPS8KyV1wmd6BiU6Lpbbc-WnDHtXob4SeESArFZNXXRp-oj6M278xKzw99AqFqAqnC2G4yV-_M2o43rjF8Je",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Estructura maestra de un prompt",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "5jHBKNA5w8tfFh00p-kGLbIW4w4Q5HjnW3rohjGKlvlEr2asjowHlUTPpN9FMaRHSgHwjsuQFZ8lDkquqccY5MP66Kr-3tOsIyFPJxbSFpNIXpHoBOnss5ZdPA8tgIN542Yw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Sesiones de exploración con la IA",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "gGHCL7EQdeIFqHVocAGTMNUrVHVJEvhgMyK99FxDpSGn-18DjJUtJdhka8_b-_WEXyLyuF2m35kwI5lrQGAMYCIjsHlWHJjZSIe42PdMntQHnEVIUk1j-xFCftgpz64Z1WY-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - La pieza maestra del prompting: El contexto",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "azPbyY-FoCq6Khkt7-AHoEb14T42FoHpIMbrhqn_kIXWxetRxu1XU0VP3Ln6u-r9lYu0gM9_fIHNXBQyvyMmf879WA45Up7OC3R7GZav-EebwKIrhqzUKEwb12gDJ6ffGeHG",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Tipos de formatos para un buen prompt",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "EbomNhVe9yslZMFVSOUvN0TrEJ6_Mm0wGnDsEQMDVKL8wtcov3R1M2I3JRezNQWOlTeTpq_sYBIes_dOMsBGjgSUZfAqgQcZxM4M7ialYEZgIY4RDltPaDGiBEl-KoUtoall",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Estructura avanzada de un prompt",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "u2UG4uJzrdzIhEHSfAnmiUn1MIHlnB3y-DheYci3mOIWNlkQbfl99lRH09-2XiUkizjevh7ED6nM355hr_ubDKZ5hprTv-1UIfCxVTD8Wdc2plX4wnvTP-dHdD6YnH-gdhYV",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": " IA para el trabajo",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Las capas de la Inteligencia Artificial",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "AS0bD7JzRxVsV6UTGLpZgFZ02SjZy5nQds0opHB-_UA7GdanFXrEBAjrEFXZPDmGW23jCDIljtQVB-cv-GZF1h6-rV8aZfWwjHK6kMCGX0cTLH7Y_Z_MgveBQdquCoUZYb29",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Chatbots con IA: ChatGPT",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "p5ZrE1YUrzMPpyTFvj1tRbr3VzBm9U1VT6HDeM65aIq6aQPCvycplGHw0hF9QPzAHBEXmCOX0G8jIK78Ur1pFYYfoCQL5hkpFONlczY_GuB9L-2jnqFaOLieSImq3zrUe-zr",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Chatbots con IA: Gemini",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "4hkoWqsxll5PL7AovnynfG7fSCpUdLVl_qVeA79LU-BjA7PFfnT6IQIr0ekc6fu8Dko1gHkJGD9imMI87MvDD6-G_RR3k7wBnOHTmMIGKSD3shHYrsvc5xGkkEzLmQ9WDZW8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Chatbots con IA: Copilot",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "jV0cQZsUQIaLOSxjMwsOzTTbgFrj6P19bKreyx2VhKYx07zEo9Nl0G71mXMnVtBSoyUFRDru5LI2mfCtwrbD3U2uQBp_HVOVk_auUWTZ5zNmTWAn3RN3t-U_tErXiILg-Y1C",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Chatbots con IA: Perplexity",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "cjx98-55MlnM9v35Xrip6ezuB8O8YbNZDR214O33kW3taSfE6g_5L44KRZflUndIcMQbMPSb2L4NulydExcZCMUyp3c9bAlhcRPXpEaInl27okyfZmnbHo5H-kOVXLKg1y7S",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Chatbots con IA: NotebookLM",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "ldgFK5moWxtgpGkZVW5CbLkduZvYzyG14satHluuy64Pc6NUA3tBHq8tivCk6AxumdF9MWT_aCVNJsntiHjS-aXl-T6Ju1tTNo-Fof6Y_eTj1v8s5Q0pkFS6zWr8XJdYTYNJ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Navegadores Web con IA ",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "JQ4bg8EkYeAfKNwqk9njKeHELbGWqgMD1mj8uXc3kfvqaO2Jek6VkXpqSx13N7D4PZNnekCB5wk29-NluYU9tsj49djwZR9iTl7H1qc2jZs9LJAObvgByiKIQKNnoN_3WvIF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creación de imágenes, videos y música con IA ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 -  Riesgos de la creación de imágenes y video con IA",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "Oou9b5rGnAkU1alJlOgxK80x2ul2PSqBZk3-mLVtdBezYY3RGnf14Jbl3WGYPBkxNEid34ZT3aLLq4RxHRy0H-3YPWVe6SVnpdUII8TbbtVQ1P8DP7icNlPxS1Oz-ZTBxOog",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2  - Criterios para generar imágenes con IA",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "IM0daQukIY9TJ69PT0O6IGOh84tOm1TmdB6olv5pEKJqKy1x4e7j8793EuUkkqQtIu1gAcEK7um7Hcg5I5vrJwU5vfgn9Zmp7uqXmLV-0wYOjLrkeR2QVXlfl8HZkeLdyf9L",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Primera generación de imágenes",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "bs-JW1bESzUK8uno569OkmMbsQqV6cZRyiqK_FU0-IMRdeEOQmOqUNf1vbI2N-UEk69YAd7eZjtmy9DhIDRQp5HxggbBrdDyNzMzpGmRrGRVb8miHFA1UtEKHsFm6-TFTzEy",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Modelos de generación de imagen",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "xNV_F5JxGHs_gymVjrQYU-cIOr4Iw3hCiavGSTV2g7thg0kUevp723CSN7FvnrjRuK8k-vKkJmjmGMUq1BEJnqkxfEDRNYTloXMuU0QrdCZ-ttej5TdLqinLUZ8dtzPlKTF0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Edición de imágenes con IA",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "sOQ89CKNcjUJXuG-qCFnYRe3rJTytFG6al3hmFnKyNvD3tvW75Kt4hCVPr0HQKQ4wOINa1jIm6ZXNyWO90mBxW2SvoRxZlgk_Zv3WEatDp0lbkNAa51P4TaytCbDuQmfv0Ec",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Creación de videos con IA",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "4ijVz21jPyr9-Wy3tZEHE3vV4EpHZyA_2CSCmAGKKhXUu-nMgc0cF1jRooEc7pw-2rYGleJEAxcQgrnPnxGRdIADVNCjE4s3ZSptHjayrhbdCIDbEaJEp4jUdze6XiaJMTGK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Generación de voces con ElevenLabs",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "6NpfjoSvzt3-gLNVWu7bXV3kZMmsqtk6tzDxREH5TlGouH9aUyvxrNbfsy9FqnzMQ_tSEbncqgqgGuP-mPDFYjy3WJZbkUeGGMcJvZC6Aj3J5GPaAwEJF1tWxwnPtTQpSs3h",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Generación de música con Suno",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "v3kYetM58eULCbY-93j42ScPrj0olYFO-ohfD3w_OPp9Dixn37pyttzMUrNdy91EGlmqFjUHAjVyJH8tqYI4YPXwfn3neITbwZ6J3MK6S1tbduv6eI9FDhJETHBWqUmmQdYv",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Programación con IA para no programadores ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5-1 - Crea landing pages sin ser programador con las diferentes IA's ",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "ck38sgDUfulPKfbNLiuYEW-A4zNxndOtT6kKNY3gbhLPUVodb6qgVyPGDHRcV2s-_zsm8YNY96nzV1cTJFRCerJH3U-szcoPyk2hW5oV5A-EOtSXvkjCzYl8OjWJFikbFzsm",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 -  Inteligencia artificial aplicada al desarrollo web",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "n5iYLqDsiFqypAQwWROWKYHmJh3RaqKTSIslgiUtUpDO3U670unIeZBMlmdaa9BWxRYq-MKn5lU2hsCVlHaGCOA-xUiyWQibUAZxIZeNPAm-cssowvl0C3lc-qa8HRIzRIgb",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 -  Plataformas para no programadores",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "zjIG_-cMKPPBZxy7N6CS7CwAB1R9xqGt_lKc5NK_ZnluJ_PlNOaejyCGK3kL5T8O2Oakt6_0LeemJyGYTUR-vz_cCscVSiGlbYjLksNKNhbs5bnMXGG4I2YhbInYtN33js8-",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Crea tu primera aplicación web con IA",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "kPQXhWRAYmFOQH1Dr1CEOjKPCIGFD1pAkHsJQBvsvoEDcb9c1xNUzggQY_MXNsKodYxKF-CNT6_CUDq05eeKAVo4pDoUFG0aY-aDcfrkzIGVPQ1LuBe8LMGt_DrDIG6k5jcY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Probando nuestra primera aplicación web con IA",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "RIKgRJ-lvboP9rURt3eDJtOeLFN5si9eL1miGGxF1Ph-C0nIJ-iXUXeHEuNajGCUcoZqmdTNZ4vSdbnwfXYIpy26RxIkHpuOXBm9NIma7bNdyQ16NDytczbKkrc5W-tDgQ4t",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Haciendo presentaciones con IA ",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "f4a6mBQwTUBR1eQYnBNI1OVJ0O8yyyqyDvbfXO9gEDC8VMLL3C8lOsUeBFVnIayvGdpfqGoRDRa8lbJSmSHp2UgRPAirvkkb-U-sQDUcAJyjo8RoxWDRqme4uKgoeAl4oT9-",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Programar con IA: productividad vs comprensión",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "KA3Ef9HZDmHaWNi-LP9eJY0gad0Am_VWBGH9SK4G40JdBbr9jFVsjbPUjnU7auNCIXmC9zmZ1dfMpzhlGmwjqVLg8NhnoWSyZDMTl83JqVrFrPhuWG6evfCmqUgNsBDQpaeE",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-01-19T12:50:06.035411Z"
+}

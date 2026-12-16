@@ -1,0 +1,363 @@
+{
+ "slug": "mysql",
+ "nombre": "MySQL",
+ "id": 236,
+ "imagen": "3aa59acc-3472-4875-b9c6-216825be755b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Primer contacto con MySQL",
+   "descripcion": "primer contacto mysql.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación",
+     "duracion": "0001-01-01T00:00:56Z",
+     "token": "gsULTH5FphSGfgLlpLfAVmkuDSfG021wP6j41LSqwS2offHZpwrIcst3tM5ntVnQefTJaiYqPTUlOXbkuVv1j1tywIx7tEHei5eFEbmDsYYujsBZH0tzqPjr6kPKsTw2k4ftlZU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Temas que se verán en el curso",
+     "duracion": "0001-01-01T00:00:33Z",
+     "token": "j-DDKklHlU4ICWDS7QZFbqR1b9QpcBDI45kyaSelDV7aMEsgQbCyz4UWqPsR5Nvc8nKgP-Y-F9sjJ16TfQdkYSKXs6JCKzjP1nGHstj7AjUsjudBaL_q8ht6MI4GAAV6XIz6RsI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Qué es MySQL y para qué sirve",
+     "duracion": "0001-01-01T00:04:53Z",
+     "token": "DreEoOtNzITLkRBTWIT9-xHTV_94ruCuzyeRVrIfM7j-_Yhb8KgMrGrNOP2vksCXK16pW5Ldsa_Lp1aHQw9iBj7GF1qhQhJgS_zpz6WbSmLqNTOBd0oZfWF5mVFmnDPly1Mn2Zw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación de MySQL",
+     "duracion": "0001-01-01T00:03:13Z",
+     "token": "JzLXaDfegNb_Zqy_3UiJiS4fPQqubZr5H5dHUYulLaDEIFNWNAVNOyFSsx6J2hlEZiog_wES-XKiUDcFFPr-bDIALC-cX6TuJcrRYi6wVbBgj9o-5mtpZUjNn-k4aGDa3ZcAwdg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Iniciar y detener el servidor",
+     "duracion": "0001-01-01T00:00:56Z",
+     "token": "SRvPjLnBE0G-VqUj0Q13kO3rcNvMjMCx6_fUPIL-CbQGSLsmh-Tmdlf1BcuBhPsoVvckmF7BtBVre8Quk7eXRpkO2r4lYbD8c789OrYV6mMbb-cB5qohxwSNA9wAmf6mNmRnU9o",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Conexión a través de la línea de comando",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "FutDzncPOt0--uVfmy20hJtg6cq7IkAxfeGZ_1uLR0cEIT52w9YiRDqJgnYxvRB1fU8uv8b_cBrMNO-HdyzXLGiYuvKSuYBRnz4WiRKqMyAS0SYSBLZDp2o_K8hzC4ExNP5-JlM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Configuración básica de MySQL",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "3fA8EyOp4QkLzaOZhFB51M9cW9z4DO4Pn3pJtY6t_6omVAGcybYLu8yq-OI2mjLnTwr8q3duXdx9vHm-B-kEvvz4D803EN5tEKs_xLAc61O-Wyk4u0BuR5VedOobowNUlqaUpGk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Documentación MySQL",
+     "duracion": "0001-01-01T00:01:54Z",
+     "token": "4k1gnX5j8miCPetAvIcY62gcsevP-JvXvuR-cw54aYw0HL-vF-LvLz8Y6mmvUBh_-8Ez7vGrNDu9VOtrZu-jJLs2SuEqEZ0HttGALQ9vYsF6bwR5_vmRDGudvuhgJIBHn6uus-A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creando tu primer base de datos MySQL",
+   "descripcion": "Creación db.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de una base de datos",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "YRm2PXwD1exx3IcNM8-a4u1N7PaatFEUwJMZgXk9GSlRmQL5AWpXnOU_IvwyPVoK9Dykc_83oZ8gHdiFxbKJebdarsgvPc3e3JU2R47AqWmi-37kAMQ4tj-87rRO8_3KkYxhBSc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación de tablas ",
+     "duracion": "0001-01-01T00:03:38Z",
+     "token": "zeZXc89ChMf8IopQwV9bxTWws3tlx6TyY8b8hBm1z8iAIqHSSjM3fpDFyYhOSAg1-fIjoWsv5qUzyh5k1f4ZH2yam_nYS7-Oe8_fVsFk6t1Bu9u08fmGA59DeIdeH8M_v6iU1i4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Motores de almacenamiento ",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "1P0wq99N5EeJEpGC4tADny_pBLIPRWNaAIHsRkQOmi50QHIi06-516-ZEHKBIZ-XSIVeDI3sB2DlMpRGLFje6k8yaXWA0g0KZ248IGTkM7BswyxqTts4H-GOoNHuboPUr226JD4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Alter table, Drop table",
+     "duracion": "0001-01-01T00:00:39Z",
+     "token": "J9_4F7bijLSDUut9ecMEQ7tAewLlVNgmwkw1h8wlj3FomBH7M2mfzktCJeQvaV_qN_rCTp7SraSySRUSeL5WsUBB05y88tc-Bu-PTRKznTuPwaome_X0YgjHl8RP49manFWojmU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Tipos de datos",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "gExYirhlq-ZfU5vYnT9M5qiI6zxOSlsbjx7UcEQx1vmFTOw_pD8QUKNWcXDz7Mprfw7TEOe0Y58emkKvh_1ONWLTjC3A7BSqBk3LaL5KDxthc-InfAnQtFuOW97BZR1qYkqYBo8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Como eliminar una base de datos",
+     "duracion": "0001-01-01T00:00:56Z",
+     "token": "xq1o0wrxBhI3qD9DEO888ayEloHBN3slPzTrutNQney79OufrZeETH2rMiG4uOT0AHw_3XB-_CVFOz8Z9fqvBnA1E94wA-NaPhEvx9DhhK0CJZpJCLch86k1wJA-M2pyiTexa6A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Creando usuarios y asignando permisos en MySQL",
+   "descripcion": "Crear usuarios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Administración de usuario",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "Ofg7mwyPw4NggDe4piM6KRLK2gjQEIX9wdLjP6Lbh6Qdi58CR_x62KjAFq_MCsGeGQaTFJUfaKGYUNdBh7i8T6zhVaspOXHa4fkG-VfcqfoY7I1VA_h-eTlyvf28HMrIor9xLsI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Privilegios de usuario ",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "8PQ2D_2j7T_ejcb3wPfPHE0CxmWEwlVopAoP0Ao5wZ514_ujstavyYW2ZTiwnhZFx_iCmnzb037h-h9z7pkJ6DMML7uQ0tG-FZWzd23I1fcGTm0SNOz8Y6ko7R9bkpGuU39S8nY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ejecución de comando a través del cliente",
+     "duracion": "0001-01-01T00:01:34Z",
+     "token": "G8MjOVf6VONuGu1Jd9h6RuhP0sA0XKGVphggfe5zt3n5Pt6-7_dcGAU8gl5qbT28O20Hfywzki6llvsm_4NWlc9H5nzM8NibEmhj8VFf7KCmSFUXlovp-VXMYVUihRLjlwynfxo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Importación de una base de datos",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "l1KSxs5RN_pjPnPcjS_moc3kuXcTLd6VsbPbIpzuST2UxtK3hFcOZ6nXpKBNyN6IoR9bIvrDoU6ksmQy8U63-gRZZPeQ5NFNaR-SzZqalMDE4ljSd4dYO1L37BCApvQyeOve-as",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Manipulando datos con MySQL ",
+   "descripcion": "Manipulando db.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Insert",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "m0OfMHehkWKKoJK9n1FtDoKUR44VXgp7Jd9ahAJbEJXlZL0gjGg8-5y2ojUaJ8Ili4-BepSthN-bvEuBiW_lzcywEx80QzI9osLujX1GOGIlWLfL4luYa4MMDw53qboefSmmV6E",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Update y Delete",
+     "duracion": "0001-01-01T00:02:44Z",
+     "token": "50tXIdfECTtxwh0TSvN1jKsgIgaj7nF98ywyWXsnSsNoLfRrPkyopAaP35lj2WMPRHpo1OuAy7Z-IxduM1ua0MTNI1S67spJRrJUqevWuE0qZ2cMFEmwNTP0gAJApeo1-kGgGOE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Select",
+     "duracion": "0001-01-01T00:01:19Z",
+     "token": "NxchYY1Z0HfpgXhBXZhBXWxBq9uXUZTtWXZMpQ7ynJiWrjYo2n8_Z73sKzcnB7XwNahGxjlGcg2BVpl0ZI3ySF0VWKtQMyOYq7qfV1-ne80wfWpMLzKDuTRKEE8QZXnglklWAMM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Replace",
+     "duracion": "0001-01-01T00:02:08Z",
+     "token": "lZ1afei_AlSyeY0vc72fyoJ6PddQttYgZ_SWHziod7pnxRaA22HWvqJ0oL-4TrNIIq5Yw0jdLiVuL1klKQrghE5bSpmeLTPzTLIRghfQXe6F4fGVBXfitmxuiBX0MfVnlcEFkZM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Claves foráneas ",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "D5SZPrAntUCPcsrMpXzEa8GOB9hfWOf4WjNdQ-SOYCGwKjV4Fs-QCrPPkEk0QmK6jqYftoo13L8Yj0WC2u2vSJeLy_qUj3Te6dvgDF6o8Q5TamVOawvXUiaWT9H6W7jr2MNPs9A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Operaciones propias",
+     "duracion": "0001-01-01T00:02:32Z",
+     "token": "uilQQMYco67uyFMtBOlFaIR8f8TTzNpFBNSQ5wtRrLlgzZkeafsITkc-YCz-MfaRFB0dc1Q2iTbF9duYl91JSHb-PY3uAT-ZdwX5qVs2Zc5rD5Al3st-JdVbiKeH5IqIMPmzZBI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Select into outfile",
+     "duracion": "0001-01-01T00:01:20Z",
+     "token": "ndVzHcwDkAFRUpCpw7cupQxqaf1Ei1MQbQaAPw0bShL_e04FPTEmIDALAbGjMyDDVaI0FiEP3rDOROZDgusrAdKKWJx6awwIG1gkgdGJV0LMRXD5aWQDccpcuWCjmITX9JzGz0M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Código en la DB: Procedimientos almacenados",
+   "descripcion": "procedimientos en db.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Qué son Procedimientos almacenados ",
+     "duracion": "0001-01-01T00:01:33Z",
+     "token": "3GXOQ2LJI9vxle-FdwRFtNH30_YMmFPQT07C5cmEddNixUti7OCjx8le94INTXwMAvxCA_8fDnT324NCpmoXJwTHpr-ACANm3W_AhOWsOBv6JZ2aQ0N4hlSHGfvjxvy6LIu4F_o",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Ventajas y desventajas",
+     "duracion": "0001-01-01T00:03:04Z",
+     "token": "DNDUMiVqyccd5FUmfRH1UfZQp7ihxCLfxBx-OboxGsn0pEHn2oWjzwj-eq-bMqkv-aRMplXgZpW4Vdiuq-GzpKNwLEsiJhj8CLJmlYr50-s0GbS71wEfBI2oGyFxJsdL9DYE-4Y",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creación de un procedimientos almacenado ",
+     "duracion": "0001-01-01T00:01:52Z",
+     "token": "gTKBXzOTgbqd9afnnbizDsot4TU2LhpJmVY5nXgWCYYbCgBOWcQf8lPO_PMRAcGbHLomCkFm3cqUuG1X4Rm2SsBjJs-yLr5EJePCcetUEY0gFZ-mVJM9DajEoqmYZ1mCBeh17mA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Ejecución ",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "CV6NTI2Wlwf4EQqynV9z8nHCrJdczt8NSlfyBcvicq4MJU3ETXsBf6seW5oSE7CtoZrVJOnb_9KKa1S4ClXZDXZR0amhpmkxaT254Co-ktm70fPb84WpoTLnysw7MGYKekDg_wU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Cursores ",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "4zMVcXNAf_1zOHLb9pU0l0LOUTtIqc0AgCNkRPxJkE8280_N3Hzx_YjMH2U9xbuXxIGrSMkRU8UkFiGE2xQxQ7hDN883FVF55XZ7VX7aig4FOgI5XrosIUT5juZsUlknsOLuON0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Permisos",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "08w15bLVY1ylDXdKZzBmkKezPbROo6iSQo5kinwiIu38Sji4j8ScS-Gd2sAhSQVjEjkCWpMVTsLaeGOYpq_ZYEb-bLRzAFgXM1XjudWWXsyFLDhFdfTbrGHjWvltAzHGJwQ1Ndc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Código en la DB: Funciones ",
+   "descripcion": "Funciones en db.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Qué son las funciones",
+     "duracion": "0001-01-01T00:02:07Z",
+     "token": "0orv5lMcwKNBGO35t214HBhu5eEku_MIbRCXPyjap_6-CapI-Ci-y49hDFQy3tVRGEF5hrgF8ACTjs4976UboT4y2YX82Ecq4maLqebBFiFRENj1k3S2SNmD3lPYyqsVVrHbSOk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Cómo se crean funciones",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "jMRcFRSQipQGQKu1dhwL63a0BJGWbAAMxA632VNxq8BCB_t9KIzv3oa4nzJFr3OcvDpsxD41HW146qBMIZmPZHOIg6lTjPXcynBd9GaNydgPV3lH5E5lFpSdAv0llcEuhKkPqpI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Cómo se ejecutan funciones",
+     "duracion": "0001-01-01T00:01:44Z",
+     "token": "hvgyhdjWyJ4-QtITQ5xp6BKOqN5D5xfqBmfEZMvzAuBO_b_p5w0TPbJDXDGmrhk4znfHVjxzs-8JuxqeZPOZGv8ZAdlSzDXMGSr2ueaIAcNjlkZvx33PR_XLg7w1_qmkOIb6BeU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Cuándo usar Funciones",
+     "duracion": "0001-01-01T00:01:14Z",
+     "token": "PfWj0aLwTXElq3CdeEMkDmB03NChL0Dtgo9FG_I6sOyYrgKLwJwhv0bASasiJtcl5T0T5v5_EFIA-6Md6GvsUx58pORsEUFXwRBnuTgyMRjVdjmVH72nbQaly7hXqiaxzWnZkPw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Triggers",
+   "descripcion": "Relacionar eventos con tablas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Qué son los Tiggers",
+     "duracion": "0001-01-01T00:00:53Z",
+     "token": "9Vba7UFMUSiAPkln3wQgOQCuedIROJgIKJpjVByOQcF4I8h-YzFeNgVnRKYY5J4byYNJCEuGQohSkPg3cl5XuPGx0sfkgIfG15mlIAwWV47yaOInhkMMhL-triYNoHAyxzw2x4A",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Cómo crear triggers",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "4kD_siWmxB1qbTFyzlUq265myHO6T4jmcvCN1ECCJ1jItYGSfWW6YxOY_ltfrKlga-1_lkRQUExr0nL00wXR1RLqzW3FWXr1VyHvcTv0cBlnA-Xw9tBaKLHTFFRo442og3ETVeQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Para que se usan los triggers",
+     "duracion": "0001-01-01T00:01:50Z",
+     "token": "VcAy4pIw1Fm29dOFLa-D9EQaBVxYoMHgxJojPawn-QOGLlFD7j18xuOVFews5bpWS6hXgKqHKhTBVUiAkBuy6dIbAhZswyQyc1rHBNRY3PxDGFPRvPBNDJ2uA01QH6xQwCeNWaU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Herramientas Utiles",
+   "descripcion": "Herramientas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - MySqlDump",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "Pi_O60Uke9nKUMxZxh8KQWW6Hl_sFuL16DwLZ-4kUeFGgkyzYh5BM2wflBEhbhuDfF1Nh_HBEGlYdzxB6x0vucDsUbR2dZcxin4joQRmW647JAIWQq1o9gaIzHKlcMeeFHvEmOA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - MySqlWorkbench",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "-SoLQ3CWp_G9jDDw2kCC_ImGMXgWze1C1jJZQezzp3T_CYeWlb2ba_Ug1t6xzXtnLSWudLjnj3FDnO_ud1Sa_Upz8snoifOTlLBqUc3OOOYXAu4msyAsdRT81T6FLh7sHW8GDKw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - PhpMyAdmin",
+     "duracion": "0001-01-01T00:03:02Z",
+     "token": "g8HGZSYHs8LYd4Ebxb-1m2BV3s4XADbRcjICMri5DKeNU9Pzn9WxeTa_g5aHT_QYA3C8ZO-bHyzLOsRsfUZNyaJrhnf8I-VVyseIYdshfay1fmEM_2gV-l17w27k7v81PgATyxA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 90,
+   "titulo": "Estudio de caso real",
+   "descripcion": "Casos reales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "9.1 - Descripción del caso",
+     "duracion": "0001-01-01T00:00:57Z",
+     "token": "gZ8ZGMc0Ro7HGL426C2zkdxmVQw5rtkWnQL2JXHob9fFBlZsjHVDwhK9vpa_4Qry1s2i1g7YYQ6YAPP8Hxae2Tym-45ScY6blIMIHWPZJN9RYPZefI7R_OUFbJG9NhRueUNLxFM",
+     "vivo": true
+    },
+    {
+     "titulo": "9.2 - Explicación del SQL",
+     "duracion": "0001-01-01T00:13:43Z",
+     "token": "9rXIKuZFVweaxPlfVYxB4t9LlriNqkfEhiOL2OT3GeeLE6aC5teqC8Kq87hJEAO1eFbJntU40SfMG7V_hIEUOUc4L4gBuvsuFmGByQnDZW0I0aGyyaAdmRTSN9_Jqs0mSxi14kI",
+     "vivo": true
+    },
+    {
+     "titulo": "9.3 - Ejecución de algunas consultas. (Parte 1)",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "4XRcvuKeFkWZxAcCiZqqqG4wbMHfsPMjR4OC0nhDBtRFp_e7acJSFcT111xH4v7GOOleUdJsm_WRN9QTZvYM1IXpE5PFTeqtUll87qpvgdEFIiWKTZY1ArbcpZT_vZoGTUG8ttY",
+     "vivo": true
+    },
+    {
+     "titulo": "9.4 - Ejecución de algunas consultas. (Parte 2) ",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "Ip3YkynggRiR-7mjiPtK9fo_oERQJtYfN4js9qDFTuoF0Ugd0nATHL22zmumvGsLXw2MNi_SHzRui4d5wl7ca1WLTw9tRtOKxcVL5AtLZJNyPbnnGgWDNQshPUoRIHC6Hcw9CLk",
+     "vivo": true
+    },
+    {
+     "titulo": "9.5 - Las visitas",
+     "duracion": "0001-01-01T00:01:51Z",
+     "token": "Fv9SgX7fSjiIhqE_vtQE-WRnIlBttZZt1qmRrplw128EVi5Z2JbaDQrKBxtozqRI7hZe2OxzT_6lXBXy9bwlR6aVshajIFQQThllZi1WFY0AZOblcykoFbPypYKJZmYj_OTB4OA",
+     "vivo": true
+    },
+    {
+     "titulo": "9.6 - Despedida del curso",
+     "duracion": "0001-01-01T00:00:15Z",
+     "token": "JQ_cjTEIYOVXhNq8yIVJt640D5XhjpZ9TqyTwQklIteHrQhZ40EQXrkSt0FrseU9ArzBzQi-qOcRTEkOcdeu_rD96BdHqZ2autx7eQks0Pb7rrbdJN1L2cu6eiIrPBuZOqLi5Mk",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-04-20T12:25:56.301566Z"
+}

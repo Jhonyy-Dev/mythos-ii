@@ -1,0 +1,223 @@
+{
+ "slug": "pytorch",
+ "nombre": "Redes Neuronales con PyTorch ",
+ "id": 6805,
+ "imagen": "49bcb25e-14aa-479d-a261-1114dfbecfbb.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al curso ",
+   "descripcion": "Este módulo presenta los fundamentos del curso de Redes Neuronales con PyTorch, incluyendo una visión general de los frameworks clave para deep learning. Se introducirá el uso de Numpy y Pandas en Colab, y se describirán los proyectos a desarrollar durante el curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "xeuPLE7KDWGv7TPMg_DDgZe0YEgJgmSDWf8gc4yCXLsSHYpuf1TThQ9CUmb4g7_bBJmvXtDbPIYQbwoHymX4soZjcqW3bie0Vw7XQXMUZl4cTQGapiHlT65Gxr3o3YegBMnUB8QTy2s",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Frameworks y Librerías para Redes Neuronales",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "vNKy8Sn0tQ1RlSMaQNNZiYhwxAcFLAYTQBVmEZwJoPLinS-HdJWzEYCR5dpfvkSxi3y_vB2bkW6lW4DEgT_9oErdPSPVdqT2nookif3WHyAAU8iVM6tKXodJZqAUEQpGhBoWqRehqnY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Visión General de Proyectos de Redes Neuronales",
+     "duracion": "0001-01-01T00:01:41Z",
+     "token": "S_Nt08nVwlPOYZ4q9jNIDvq2WPaa5fzRq6olrLDxz_GmIUGYtYLNFWLYbE7qriLYQCQPYSbH5rvhdE66H8W6MGlQ7eZLvfqwb_LtBQOpGQ5TfB_GadXCm9rT0HfOyCdXTOsUyBiqWe4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conceptos  de Numpy",
+     "duracion": "0001-01-01T00:22:32Z",
+     "token": "J41ZNYER9oQDx75EIyxprLAJZcFVttBhHjlbBgbmU-_SwcGo9ZhBJ3gUOyIpYOe23DlwdMhQL7mYnxfaASFhFmJF6rtgfSbWuokctt1ShLhTrXkv9cFJCgBHj0aKAK1TBngfYmkqZMs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Introducción a Pandas para Manipulación de Datos",
+     "duracion": "0001-01-01T00:12:33Z",
+     "token": "YzL6XAT3nPPWIXnt1xyBEBDOcdGWLu2II8F8ES44z4NOz_lC9p4YGWxJ4tlx1ixAvYFo_7PNDTdzFsiA5qmZ6xV3BXjh1VCqd1CT9wlKv9oJmqYXIVC1iEVUyXvPGyD8OQZmz3MvVJU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "og6t6yB7hXGjLs3VJswWxiriauHaP_cBL9yaafnYH-70PJ4mWFQGY1u4MynnHdw7SvzwfaI-TAEhltnzZx_c6Au1OcDMQugdHmLCZgTdpTjzyTUB6iIwgKeNgW4GLj25E7rteWOFm2c",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos básicos de Redes neuronales  ",
+   "descripcion": "Este módulo explora los conceptos básicos de las redes neuronales, cubriendo los paradigmas de aprendizaje, modelos de regresión, el descenso del gradiente y la prevención de problemas como overfitting y underfitting.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Paradigmas de Aprendizaje",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "vtzwjcfnHXIEB-0tOEgYacgG1GwPJRXzeF3RurHLRAhGjTrkre1zNYHKXNPE9KLyPyXquqG68qedQJI__Pot2pFm8CN_sWy4p6x3_5ydy7Q42D1g0sQo72o4Qb41xXifcuFNw5wcfns",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Modelos y Regresiones",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "yC9IL57XD7D04da7IJhcPDWX_pScYWQyCEeZcR_7wHQaqoLAYt0YnH0N_ONzVuKww5EOkoDwSWKp84XWKnMhB9RVuxuIj56eYwcsgRs2wCc2DQNzdzRU-fTxxt4023bgubXpltAL2KU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Redes neuronales",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "KGfgjZAdpKUsDV0HGd1apt_IiParb8kxHk_Rcz8Pziy3DjAclSM7QPwSokO7gYBC4L4w_lsBhvy-MZcXtzKWmEfFIxc7JDtvDh9xRbMOxBAeTMkS5RtkT6kQKmWPlFn_GOmv89cEZZU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Descenso del gradiente",
+     "duracion": "0001-01-01T00:15:29Z",
+     "token": "XO2KPXDcg4z5znOSrtcfctQ_HwyENzFh18KxBPeQlp7s2dT3NuXyC9AdHZB8_l5JgBFllEKR8Bmi2hxKvHc6IRo4s_Au0tWAHxLYxKDtcEmSAbAHQB71KoOp7-HHz3sLUcSYiWtaD8A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - overfitting y underfitting",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "R9XWD42abTqQa3RXb0rvnHqzvMYDRGaCOk0WMc5TrCKDw7VQftMSpmbEMaEZ6tMODur2Q1FWCoimb-Gd4Vv00IdpekFtHyIHXFmQ4gkV_wJvwiMCxkuEIK4CKUbdPZ6nnXQauM5cucM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "LqQu8q34pFRyzLOpH-yIyGbgSA79B5D9-CbXqPq24DmIYr-MqxZff1m6FiIlgyKjDIXHOpnWeeW8R-PZiyNXe95yy1CAYiQ6n6ScG54o-gxxToCzDtRagepUycg9-qZnPeL04t2KLvY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Redes Neuronales Multicapa con PyTorch ",
+   "descripcion": "Este módulo aborda el uso práctico de tensores en PyTorch para crear y entrenar redes neuronales en Colab. Se desarrollará un proyecto de predicción de precios de casas con el conjunto de datos de Boston Housing, integrando los conceptos aprendidos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Uso de Tensores (Colab)",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "ibyXY1yLumDXRiRTLFg2C3DgCmkRIhMhaDbHG-awA0XvuXKE6MnxgMyulnGy5n1VFxyJD8x5v73uEoKHOZThd5VFcUOq6fCgg99ZNHwEP3la8G06H1kIcD8PhWqCfGh-X7nodydF7Gk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Redes Neuronales Básicas con PyTorch (Colab)",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "EG1wAJuvieDAAXcNM8Vo8Ik9ObikAYdFcySJk4PK_7GBaxQRTXyPUOsInhQolvCp9M-VxxKXLjQKtiNff9THL0LSAVFVSW3iBCvo0TkfC7qmf0wXYAbHZV90r-8wNPo2E-ILdM1Fl6o",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Redes Multicapa en PyTorch (Colab)",
+     "duracion": "0001-01-01T00:16:55Z",
+     "token": "eVip0d1CUmajYzaTGBnziMlpAiRszQkW1cvyQ_tO44tMvCeuZQGxT6PXzARlygW8MQUPUDVvaVPVeFQttt30KkjnRlwi0cATYCvn2As5aKZYT_Y7FTQQ-cQy2T6zd8WVfhpvALw-ihs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Proyecto: Creación de Redes Neuronales para Boston Housing (Colab)",
+     "duracion": "0001-01-01T00:16:59Z",
+     "token": "WG9oSr8PcCM9stDcJFGAHLN2eOzC3PBed4m_wz3-bJYDJCUeyDOn9H20Ha9-NebK0ukpBRye2eWMpoeubyPU4ftJqjQxEgU2ynhR8nzzLqHgAkPisec3ueemmJVhKp5ePuUlu3WFulU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:14Z",
+     "token": "EIky32PtMPU5LDGMDeqEl2h2LHUo-BAS94rUmbAhGLNBklzOz3ItEqulC9AdDQtxKNRfJ6HyjZZXbmMyS2ATC3QV5xAxgLMMCog6TZbxxtGd6E7qbL3NDgnAtzItLKoreK1zDaBj2AY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Redes Neuronales Convolucionales con PyTorch  ",
+   "descripcion": "Este módulo cubre la teoría de las redes neuronales convolucionales (CNNs) y su implementación en PyTorch con Colab. Se desarrollará un proyecto de clasificación de dígitos escritos a mano usando el dataset MNIST.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Arquitectura de CNNs",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "LstbFUyB2If49znfjl-gtj-sDgnJX3Efc3MjEeBKwqKG44TZfxtj3DXN7UfXm34f7HxDr8_AXWpjRvg5xnLTD18Uwp3yQfbX6IxXh2RB1I4heFM2nvaQLjDB2mrTIjoflF6ckU1CC80",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Operaciones básicas de CNNs en PyTorch (Colab)",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "tkNCvoMUHEer_fneB18mvKv8WuBi81vbvWVXZomNDnGnlzrv-er7rUCZ-71YMEOgwmhthpqsKvga8R0rJfTATVQyhbsDt4v96n4m_L5aQ7xg3sJwQHreHJWGKRl0TB2RVIdLIE2ZJ8I",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Operaciones  avanzadas CNNs en PyTorch (Colab)",
+     "duracion": "0001-01-01T00:03:12Z",
+     "token": "JiH61Cxwx3S7_2giQrjsFDsiRQ98nW0SF3gLiKFFQIsNPBgw1mpP-ZU2UwcjanCURw-sUviC4G6m7h2PdvR3vQpWsp0BRn6Uj0v6WsZPLizdWnjvY1rY2vAajVij3jsWlkOFd9Fp-_o",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Proyecto: Preparación y definición de la CNN (Colab)",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "IqMYvl7BA8UxmVjypfAIsg21Z49mBZpM-I5ZpzYQ0cuKr0tSQ4B0ZGRNmhK7VkbpAOsUOBs8eC1qRo7uMRutYLkOrxhCboRgJ4sMlcVVHcodArRI4Geb5hYr4T6imCDCIOnMPWDeuq0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Proyecto: Entrenamiento y evaluación de la CNN (Colab)",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "lfWpvIuM9lIc3qLeHB5KgJXtRJRH9eMY6A7ZdeHXR8TMkYtkaItoAwVRtM5IXf0M--eDqPist-2gS9lz5jD7sipFhjWURab0jFvXI9c_t9-TC3v6kc-8NUBYfSF3PfKyCTvtso6tZuM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "9Pm1t-IvfD-IHculs5IIFRhbR_Gm-aLvUEBVQLQAQ5IsNXgDFSN13S7ogdsTS529lJy_aT_qSa7_wnJLMvoxiISCVCimD_fdk3CCjei4YDBLlSGASnZrIzp8M-qAYZezuAqqrRxU-GI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Redes Neuronales Recurrentes con PyTorch ",
+   "descripcion": "Este módulo cubre la teoría de redes neuronales recurrentes (RNN) y LSTM, su implementación en PyTorch con Colab, y un proyecto de generación de texto al estilo de William Shakespeare.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a las Redes Neuronales Recurrentes",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "NRlqFC2_6lwsb7ir9B9xrQxT_lQnCmyyZf2wdIkd8hZ86YO-XnYLXjU-8Lz97qOo7_-Yezn3iahTqx-Y8vBfp6ajRSoCcmwhk41HCXmvL4eOQvyM2xVYMTd0T4xP3qV929xwZ3CjB3E",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Implementación Básica de RNNs en PyTorch (Colab) ",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "ICpzAuPBqv5qjgu1BYG5fDFTSMpqnQRS8nFroanIExBmoUs-dZ5D_4_pMkO7VLMiwZo-jw3wU6UqW-BdHf2znlWZxPtMV-ZmRoSMAW4NjEjb0nh4YdOFXx1PxAVw8N5IXRy8-b99e_c",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - RNNs Avanzado en PyTorch (Colab) ",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "oUDkhMHw5mfbbDgeedqrMEuGNe1cExChrRzaaps61X3kQM2g6ji-zlHettgYatjv7G5qXtPc9jnKxomg1_NgUIlhYlYbg0m0dVAQbCF5NZGhbZxGRvwAxXimM1wqBNB_QMytUUotcuU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Proyecto: Preparación de Datos y RNN (Colab) ",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "vR0lAWPcSGcKbRDTqYiFCBpLC_eDLk206b8CiFdwAHgnvEgA91OEZG0sjy_GRJxP5ZQqIlyv3L-L_Es-KVrO8gH5lM6DUc-QlIsaAGJO7ZGRLwTk3iNT3YbijVKPa6Wvhl1KTUpROfM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Proyecto: Entrenamiento y evaluación de RNN (Colab)",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "6r_v9TuHf72wnOiO4g7NUGT6pOR9PzjF-9yhr4cWl01gUGK-quV1ulokQ0rvRE6y-RmBoD1wW3keis5V5mCg31zeeXeq2o5AQhUBwUgGXFWGxLCsE6yRsMl-Mk4CUB5FcwBzZ2QL_CQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:44Z",
+     "token": "5W8tHVA_ywksg2d3ejFSAwp8OC2RKPah-AhEcU_vSCv0xXkFBVsmdlFfkjvCZFEaE64b0_FPwoBHNhF62Hij2OdwzY7lJqQvxQg2FW15UR770DkK0X2DOYa5HVbyd0g60HHOIc1QOw0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-09-16T18:33:48.702231Z"
+}

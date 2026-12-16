@@ -1,0 +1,145 @@
+{
+ "slug": "finanzas",
+ "nombre": "Finanzas para emprendedores",
+ "id": 733,
+ "imagen": "546af931-9fb8-4eb5-bada-51714e34438c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Importancia de las Finanzas",
+   "descripcion": "Desarrollar los términos y conceptos relacionados a las finanzas empresariales y ver su aporte en la gestión empresarial.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Conceptos Básicos",
+     "duracion": "0001-01-01T00:11:25Z",
+     "token": "m9rItoXeIkcEIIcNhTUxgL1r3eCqI8CGn24pdHzlpoEwwrPW9m_T9Da0aYZcpRwg_56H2zW6QVTvV4op0MRos8R3kXsfM2rI70Ycs0CPL_9BQa2jrD40uzUhQeNxK267vuFSl1WrDA4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Tipos de Finanzas",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "_Kw-KsAHIrdmVR0MdWjWGNf8HKhDAOBFCZCyj-gvNz2keWICzw85jWCKxuj_Uqdq_cthvu6bCHcD6bIBp-gk_KikUICUoWtIXk5Jha1lOJ5LCuIfxqS0uOT6wvKFNNavH2LqT_E79e4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Las Necesidades de Información y los sistemas contables",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "rY04UJwPnLsIPo43dUbt3cdzdJijVoYvHCzG4Pskhbc56LZxoRP9Y5O0__rPTixDwAsLFpqly__-_OhU6N-w439AC13L4kh153Yn5nfFpibuNnZhI6yUkHE2ImJSBA6tdyEhFeE4uVY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Estados Financieros",
+   "descripcion": "Explicar la finalidad de los estados financieros.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 -Conceptos Básicos",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "Jmm0ASNkPMLeAmldZdcczRxPhhixmiN54POIUtthLrn9Be2USdgBmvYtzku9adKYl5Zt6DhQRRh6McZNJ7yCP_Kf04vYDFjDVqSO6A0e04q2lIVGeByCOcDHidoxJPXspt4Pf4z-zw0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Elementos de los Estados Financieros",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "QSsi1AUYr-Gpip6cyIiusdI0TTV4edAicTvhSnU_kFqqOB7o4GHCIQN4lmZBAY0-ylh-yM-yooODCs0JvlvgOjDVd3Pmwp8MBtp488n0cgoct_PFytpM-tz7Qtrl_kVT49DzpYIJ16M",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Principales Estados Financieros",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "3hE9GuXiGVDkuOjKaDh2_WjQShrLSbbjoCECq7ojX5Picy3Aae8Ri4iwbPTm94lLXdT31zrxwNP38HX1y_NpolO12wkry-swvvpUazwKV9OMmFuwbP8sSWIDnVHSTfepFXDlbirtJq4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Análisis de los Estados Financieros",
+   "descripcion": "Conocer las principales metodologías e indicadores que nos permitirán interpretar y sacar conclusiones de los Estados Financieros.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Análisis Horizontal",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "oF2UQVkSGfIxzg-NeTnb_f8Tl2Y_Dr0H7UqZFji97nTRbkLilSx-j2dWRKG0ui9inSOIY7GhqQsCzky2mlf2en-g2-TBwb2ztiB8ItdkNOa4B1e7KGMaQlFEQRGmPiWyblZ_Aa3eTOE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Análisis Vertical",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "7lGkeTkd79mi12yjtwKV0DPeEErqz7oPaaPt4SL7PbQ-QxuIdOOFi_TxYONjBzu2UrIQclQGYegVnDH8AkhLlz7-v3HDSqVGmg0Q86RvEPbDdBGGDjlPtz2AO05rb9GKU7CvARPqGKc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ratios Financieros",
+     "duracion": "0001-01-01T00:16:54Z",
+     "token": "XeaCtGR4CeJvdDKvr0zvG4Us0FTgMe9_pTKaal2iCBPIUrXaFjFUyQCV7yZS10eoVHIkHq6JT6okGeKmzgPinpF0bZT88hI13Uo-EKEbCQYpcjSH2CRQumOL-vdOrGMMJl8zF81vs6M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Flujo de Caja",
+   "descripcion": "Conocer como se elabora un flujo de caja a fin de monitorear las entradas y salidas de efectivo del negocio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Definición e importancia del Flujo de Caja",
+     "duracion": "0001-01-01T00:15:19Z",
+     "token": "vy1KWcrDgkySK10URq-9O2FUY4UVR8dUZmpsDI7irlvFEgorURSMYexA7d3DT6AlP0loHtyAPix8gGW5Z-n8L14stZJw3nI8GgcqIh3JwVFHi0De266Zzy1pOop-47DtH6Pw8G0ndJI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación y Proyección del Flujo de Caja (Parte 1)",
+     "duracion": "0001-01-01T00:13:46Z",
+     "token": "zGdTZzOD754uvFNSfvFdSP8sn9-dDgBirs3X9Sndt5uC7MPO6fkSpi4ALtn5wlq2KrZ9iS_3rXCwggrrizCU1ePF7fFLPPbqeW3ClCLRfOMuQM5Woo8XjL_s0PzEaJvv_yexniaucq0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creación y Proyección del Flujo de Caja (Parte 2)",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "bZhuO_hFAflrNgOBOGQV3CLLAdN_DCjrDPfptpQBS6sF9l10hPBASIoP2-8ef7NPy0iV3x72VkZiQ5QzUbQ0BP_6sINEZYaaaD49uyAO_j6poKHu05W1v7fHyZepb-6kfCNy8l6pnM8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - El papel del Flujo de Caja en la tesorería de una empresa",
+     "duracion": "0001-01-01T00:12:07Z",
+     "token": "1HXNqLSw4VJtFdCL6vRWbhjXUVAveWybPsryq4ahbBfLSExSQLCiILxAPsX_-D04WmpYaCAjpiR-XnEX7aiKPLnYpeXn1Sb81Io68iv7W-qHnHoH3tuAQjX9xZoj1qwGSWeL8Z2-hn4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Dirección Financiera",
+   "descripcion": "Conocer las mejores decisiones al momento de tomar decisiones financieras relacionadas a la continuidad del negocio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Rol del Director Financiero",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "y80RjD8gMv38lcc74p4mUSooagkVKIb2j9RdYancFCS1NQQk_hMPMMORmAOL5tiNRAzft7QvaF_9ehtxXuhvf6hJuaVYq8-9Epr2gDd7jhEeI7yGr8JZIqAyJAe8644rBJEmk29E-QU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Gerenciando Financieramente",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "rlSupzerx_U0zSze3RXhRHk50rI20TEREKJBKLHY465_wTFLvb17xAc6YUQVhMCvlw10w0CNMxeqQbVnVnzUsPouuVgamPHoxC1MFO3RDngRJ8ePB8cfGMUrK3Bi79fCIHmRupf2bbU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Generando mayor rentabilidad",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "GvH_reC7C53ZjyLbEpJtBqdfzsu_K5cNaXfQ1NIGQ2aWR9eF5mhR2BbQJp2z_ZjLViN4X22rzmjDNhYMymqkxN9ysR934eXZrvGHBXmxkR5CSHIfDoJryPN6xBtNlpPARwncWQWEwqM",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-04-19T11:42:20.142053Z"
+}

@@ -1,0 +1,205 @@
+{
+ "slug": "predictiva",
+ "nombre": "Técnicas predictivas para análisis de datos",
+ "id": 3208,
+ "imagen": "2e77899c-a8cd-4954-8950-23404648fc2c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la analítica predictiva",
+   "descripcion": "En este módulo aprenderás qué tipos de analítica existen y haré énfasis en los conceptos de la analítica descriptiva. También presentaré la herramienta Google Colab para aprender a aplicar estas técnicas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué aprenderás en este curso?",
+     "duracion": "0001-01-01T00:02:03Z",
+     "token": "amzHVk-00SykouOq8m8WJ2lMwNNiHuX-He0GLBxggmjQzXPADoEObgyao0O_hFy17SqyaX6TI5SNIhgXtibqPFj4od4c-ezW6RfXlzyV1ZNGJhKZHjsNFfv946q-Mtb_y1ZZkSQtXwqbzQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Ciclo de desarrollo de una solución analítica",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "c60fR9YmUwjXQVyQj9Awo1GnE1ee5HoWpPL1c9HzpFKSrDaRNqJvPK-fadR_uLSz52Dq3uYZL3vMVzI2TDgWBpbpxbqFpCsa648ddFk21AB5SYk2DGpe_4yXaBibhLkyB5KJ3jRyCjhSzg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Tipos de aprendizaje y técnicas",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "kuEvh46vo63dHJndI5F2i8WS9ISIEtsfICAfkKWcizDkaU9RB6OZbzOYnCYaYz34oGY6QbDMh9b-osC99U2wwHFDMZ3PWiGY7X0XJ5WTtwAOFoQMbXsGC3vWDF24tt8xQmZbUodLKZ2oPA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conceptos generales sobre predicción",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "Zgm9RNb_K6ZbzHKrTF5au2JY8V7VEgeTgXPczv6-cU5dmdikW5ZzaV5O7MAk6Q7LyOMt7Mx6DNMlnilZGK0wT82Pi0KkXSfl0Oi4buWB5WC1C7ez44MkfxN4MROYCrMv0e_G1b5PkFo76w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Herramienta Google Colab y Python para realizar análisis de datos",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "zvMNVcrpsgm-JhnDqMWZ__QV7SXCynAg80pH6wn0dkfc9oTZZaj8XRkP7nnOrT8QRjELnbsxn0Xwg3OYxlk-orWQxkDgd8iMoCvWAglpw7RWGP2GVAlc69GoNmjnEHg6JQPc9osDjk3vJA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Técnicas de Regresión",
+   "descripcion": "En este módulo explicaré la teoría acerca de los diferentes modelos de regresión que existen y profundizaremos en los más utilizados, al final lo veremos en la práctica con Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Modelos de Regresión",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "01ES8R5rsuVNnZJFy0foxEQlb3q_6vd6VtG7twBYzSKK2U8UsxcgnXcLLWctV9ggqhg9zkSDsXYRdkHIpFRvxPGud_g4H5dTsN0jey4ZF95z_n0oUtu2OjfvN2JXIqCeG4vKxpde_Bsufw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Regresión lineal simple",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "Siu8C8fVquG9MkHfos0qteqKGycKL-9-eMmqFmEk9j0_EDNjvj2vo65yCl47osLc5YYluad0-7lU69pTBW1DgflbMMlgoREeNqTdpGbQou0y6rkaYkhpFVTFNrJo6KExOgYPLKTytr26Ag",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Estimando parámetros",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "MkC6IhY3iJ5X5RLZKlk46kZYn5CzjvgLeZLR8a43JJujmk4s_KqHHW4JMEGKmUh_c4QKlR7hFDJ-wU6_vHYUd5UZvYcfnq3EfBg8WP0qu1nkZv6N2rKMxdEAR-E9bjj0XHg4X7--J90X2w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Evaluación de los modelos de regresión",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "GnseURpPuS8wwTBl-qyuzGmQeaT8Ic3MtO9K6zBmxfeku6JiwEwhgAN5ZzvMvJWiQKNZme6XtCNFdQJqDZxcmB1qQBACYg2i9cKMY1yDNl3IhACY_h4iVaNOhA51PhNbWKWYqlcOw8XqJw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Regresión lineal múltiple",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "0tBtLqaW2mbFBkaW8diE5YUrC1forxbTTQV_8Sqfrq8fMpDTC-bcwyKKN0ZC9JTs6bZJESdKaGItxLjqjilsD-WEe9ThjjHfQTidZ8BM5huKJbzSphX1R0vBsZFBVPcsrLfuwICxjUeoVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Práctica con Python: Regresión Lineal Simple",
+     "duracion": "0001-01-01T00:16:02Z",
+     "token": "VOCuL8oiTL65kEphznao8h4WcGWsP9EyxB5HzsjBu3T1mI0qT45j5lCRV4OFZ0VrMik3njkpjGPRebC3uW-ax6SuRjlRTqpiW1li78Gva0Xe8Spdu9jNhD3ym_l0UQ_QDVQMj7FqUrczJA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Práctica con Python: Regresión Lineal Múltiple",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "gbuxoJlUiNRDLkWGKkJd3nl4xMvA-4n3Vyw-SOVJnlzi_rxcouNiXi5bp8y_d8eAfoxUc6RRtf7QxFIxrOOe5WItdOjHiwYWL38TdtwZaVBnBoXvbhsDSM42UNgTZo2Tlum6dS3q1aTBxQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Técnica de Árboles de decisión",
+   "descripcion": "En este módulo una nueva técnica muy utilizada para realizar análisis predictivo que son los árboles de decisión y también verás cómo aplicarla utilizando el lenguaje python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Generalidades sobre Clasificación",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "w8doZSx3B5MT9gTgG5ODXDapnU08t49ZswEo-iZhmqI5y39s4sjcHxRodj26e3nqWz37bBwfFv1d961Lf0pliVvCd7EQphziLieNDZecXmeHXlWqrWP5Yx4_A8ztmW8AabfNIRv0qZvZHg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Qué son los árboles de decisión?",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "vWLG8x7_H78dNfp1r89ZWbWBXit3b2cG60-zydBD2F96K9jeWkMJCr8Z7pppEq32ewp3C2yVRyVR_-qthcJ8Bxe4woqHw5g9-IqH_ZpaKEFLNiRKwjiA46s4INH4sv3SyNbdzjyz61pv4A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Cómo construir un árbol de decisión?",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "evV5s4CjnHGOdoARb5XwpzsXu_8aQt0yUNcH8L_qSNl110br4weFPHVyPS7z1IaEyWpUDzlNDT3cRWQbzzc0w9LkA_g-8mdKfTm4rCp29KXFbnNFfvPphpH3bW0EO7CzmV0hrSADMMFGbA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Evaluando los árboles de decisión",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "JS8oYgBvP0XrtvHFkeDcF9y7gkG2gZXkbJbJ6fl1QnopVrrJeQpAkdFOLGtwUhzmS3MQ7ZbPY1MlCnyPUuksig8Fqe-GYUZ6CWlEcZ8iRkuapfzw5_9zhJ_S6orwMPoLmhWs9pZXdp7LgA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Práctica con Python: Usando un árbol decisión",
+     "duracion": "0001-01-01T00:20:22Z",
+     "token": "x0CPTHLKEa1K-9qheSW85tii3OyoKqqH-bQzoDKkk0QEnci92EoOcewbB9JRDZXVmF8sxynYCWo8aZFX77u5rKADXqGLMWsa1AeiOHs6tUsGOEJTAxxrc5Ad4Rv6tDJW3c1BZnZUPF53rw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Técnica de Vecinos más cercanos (KNN)",
+   "descripcion": "En este módulo aprenderás  la última técnica que veremos en este curso y es la llamada clasificación por k vecinos más cercanos, también podrás ver cómo se aplica en lenguaje python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Generalidades sobre KNN",
+     "duracion": "0001-01-01T00:03:42Z",
+     "token": "W5g3AzYVi99pqeXIrF6Ca8rM8Mwjcyo91AhqMDoOMN8RabG0_-ATLAhcpjldZjRtEug6w5JG77NUWhIsAtBy4TLgsM51yS9HPqLRA0k7PL33qEzbS_VOZ5gYmHlTS1oTzFDzgtKB1O_fNw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Cómo funciona KNN?",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "iqbTvLb4uub2J5LTUQQHL9s8vjnLIeZosPPqHXFloHAclrSgO2AuFIZy8COlheQfWt5-jOtr-1rNp89LfN4mxGx1qndeecn8yfspFRMTEUe1ZgPm_6ssvZs0JepCBzt8g0UmdfqJi0dJiw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Algoritmo KNN",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "_fo6492hOpYLLk7HdBIk9-5nERh-8Zwak39P6IgsjHP7OEW0GnZTp0GvzbnXCtqLWvkpQbLcgDoBfzNFdmwYEDY_hMXtdrYZyro2oHc4OxsktF9fK6lQdKNHsVlmGhecyLY3ySimHXtIpQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Práctica con Python: Usando KNN",
+     "duracion": "0001-01-01T00:20:55Z",
+     "token": "2P3dz0py1Fiww_Z2G1INyDyr3fb2TRTahtmJjXmxH8Oo6_xn4cMRvL9TNnfIQDjJTKxSrfaEwdeQeHksd00tLjZKaxVbktzmQE9SVI2wjQKTkorAb5Shsu7S1ou3uhvys9Qb8RQtxL2N4A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Métodos de ensamble",
+   "descripcion": "En este módulo aprenderemos cómo uniendo varios modelos débiles podemos obtener un modelo más fuerte. También veremos algunas recomendaciones finales para las técnicas predictivas y métodos de validación. Finalmente haremos un ejercicio con Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Generalidades sobre Métodos de ensamble",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "4a12fRn8GlgdfTTEGeDH4-jSp8TAAmqoFQl1yfNyOaVUTzoCD2R1F9hGuTgEpD8zVzCZA0Qf61AlM2n26JAm2iutYZMGEpCI52sPyDajuSxwpKqIb06Rw8SSrx8Vw-PX1NiBB3I8NRgeLg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Baggin y Boosting",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "vhh_kGmnXDxnUeQEkZNZEoGU0210tjM9ZUYRiNFIwSK544RsaL5ABw2hgY_nNKd5yPg6C9b1TEa3ytQkgz82WZlz2Dg6Sv6yVUdcsHr9QDXtffn0449gM8MAesIZpCKBRr8sNE4EwsjBaw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Random Forest",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "kxU7ZPTu1DpuFjGrLIEGsI5ktGS5zqXeDYbveLPpguDSF7n5VYMXoN4O0BG5XBCtMFFnB__PlIiPnign15vot121O0shsaM3LxLSl7M3vA2MJCDx4MZjtkVSEMYjhgNVSQILHFfXDc9-Bw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Consideraciones para proyectos de analítica",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "dn0UGlt8SmSOny7GSDAJKFcKx4acZStIxbYeUiVjA6ZvO0hpcxFIVIJV4LgOsvSC9-dem-y9lN0uU6z10ejS_c3pr_iqfR4gZiGZvBEp-tKHGU470NzXhdWvy5194Sai17-DH2cNfzm2lw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Práctica con Python: Aplicando Métodos de ensamble",
+     "duracion": "0001-01-01T00:24:01Z",
+     "token": "0er6QNpZ60_aIeJego5LxCQtIEFfZC1rkF9eEB47Geb6yv57yFts6JXJ5mQAgsMYVlq_qK5iXJw97aXvVHKeExAQT_9L4qrHhAS0ZcuroDZTYuGLxk52B58-uF80oimMVr89RD7huTHC1w",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-07-19T12:48:21.638538Z"
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "tecnologia-computadoras",
+ "nombre": "¿Cómo funciona la tecnología? 1. Computadoras y Smartphones (Gratis)",
+ "id": 1855,
+ "imagen": "90220572-022a-4dcf-b664-555782c845ab.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué son las computadoras?",
+   "descripcion": "Aprenderás qué son las computadoras, cómo se crearon y por qué antes pesaban toneladas y ahora caben en la palma de tu mano.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "ZCkfQbR4JrhONkf_HUmWtWgaNVkfPI1xfNNe3mrguONyUPMmF2TlnrqU9WGWoGen3rmxj6oqTlwY0W8n0EAKdfbYnAWESzx0DaVf4hUGUYCnZ4OOXWZUX0GCoC7TeJ3ykO5mfVXk5T6M7b9p6bmHjXApsM8N-ds",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Por qué entender la tecnología?",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "A28OmoTP8w4v8F-2jZEBzXd8E0ePhZw5rElRcaz40IqNV5W7623Avf74sX6reRNBA1kmAbMTbKFxP1xyLhkVppD0z5WRR5yrLO2HtAPAupszF549T9WkBbeAn1k46wIjGYSBUaYFq081JW3jLmuALT1H5GPByO4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es la tecnología?",
+     "duracion": "0001-01-01T00:06:36Z",
+     "token": "28NiUDFeXwH13V7Mr7cruks3SH7NU81NUJxtUqmcbD3wz3CtqJuAIW25q9c5i0yyFcL3M5Be7aLoSxZDCsFD_95X6UOqREaujqFH8A5v1TMZnerjBwpQE_ETH4EhEf1rasEZL2pVlrwpP8EvNdSgivoq9kSJLcM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Las computadoras",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "ZvPMas4Z6tcHDV_hicnIYKaBBrZHL7eOAWr014jX_wrG9pAqrtnIPeNaX01XR5kP-uPTIucYEGJD3TT9pZa6-W-yHKmbkEk3O-mR6Am3BVftJId0A7KvU6PV334rFKK6cDk_JJKVZ-37IigBdGbaCVeBQ43cQwc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - De los relés y tubos de vacío al microprocesador",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "3xFEPct8M1EKlNsdGYUx0TbBfVyJHe4cGGQm3mDaQ0obH6wp5PqM-9d2h8J5aXX62RACQqPfouJ4XG4Sc09hPoVIdT7Amu6MIEbfSUOqzI7V8jL9yuf6AiPI14LbuRfAVC9gJ1PfQjxDxhjR0fbJE9JiKFAKXUg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - La computadora personal",
+     "duracion": "0001-01-01T00:15:10Z",
+     "token": "ILjViJcPX7JgGCFmDe13V5fmxjqsZ7wOytW0-Bi-3Ub_pkIX5N8fKuD-LBFtwlwq4cdusoDyk0250WrYcgkOlC285B448rpTmJBDF4t_cmz0qlKtICu-mBZkomRzZBl_mMsdjk5NjVXV65cvW4FC0rqIfYaywdo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Hardware y software  ",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "-d8_g4LwYnBetY3eW9sweFmbKbLOVwPFY9Xt7Ttw8BRI8v2w6inafaOUJ_JETzOXUMWKRqxOWzfkbr-poOFoxdLbrg9tfJ4uHe2dW4f3yC1ipxKSQ39zpgne7EayGMthfXVGtQA2zk_W2aSHRXTgAw57-Taljio",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Sistemas operativos y aplicaciones",
+     "duracion": "0001-01-01T00:06:27Z",
+     "token": "eBAr7G0Md5PQOymjUWAzn9C2YDQ-BDVojAkirJ8KvUKaXgT2W3j1F1ykvK-FbsVlrZSHtXHRuL6Qu6mTWL_IZTg12W7RPpTLISwR6v_Mu5IskJAWuhmI9fHSyVVDBaRA5YeuASvjlBzbtv3RetRohnCXFbAZHtE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Componentes de una computadora",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "wv0bWNCTJ22-qYvpSAj0wHfmUd2VgagxWpt0EjgmhKQ6x5utPHiS5Teq4ec8uGGwIS8CTSIT4pFMjUKgRNgkIP246FpARgZfZVLgQsJmiQZNwKPXXcednO-WeI8LByttBgXmWwfZv6RpK0Qb0SKTh1_aJhUjTtg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Los puertos",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "uznIBdKz3ANKbYoEz3kD86kmKouV-v9eETqsRTwJoPUNZ3ByfzMJnJj4nPSfekp4rOyBdLPe4kOmypzGOrvH2YzvLDFmQftNQaCl0zOqmWrH5Ix0nOgC42ba2F_EdQ53OI2dg72ICKT4XZq6R-eAIWctpW9DNMk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Los diferentes tipos de computadoras",
+   "descripcion": "Aprenderás que existen más tipos de computadoras de las que te imaginas, como el mundo ha cambiado gracias a ellas y lo que nos espera en el futuro.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Los sistemas embebidos",
+     "duracion": "0001-01-01T00:02:03Z",
+     "token": "89jlTpgNhDviaHl3mlNpA6iXbwHQf5dqraLNNRq7N3Ll6jBnPjOVxSFWivHVWUtA1_UAryFNAIff_t04ItM635ddkCvJmpW7fIfAPeJRGWIi4UXDYafIwc6OR2cIkhSmEXIBq_6b9GN5NlP3_zucKt1gJf-tiCg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Arduino y Raspberry Pi",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "SP01Z6nmNfP2yvRSQjWL7kcCtAYOi1bgiEdF5DQtQAg9IVcULKy5khl5DzKKEVtZS7kW2_NmzxRUiLlZqcni4-MzFe2B5Lf6B83-LqLfd7kJKgVVPMU8Fr7DYEg6wu8pwRUpdHJVhlkyl_R7mv08H2QCWIFbPIo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Internet de las cosas",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "P0-EF1FL67O39wO3cV9UPJEuE3rRHVg0-xOTrQxisUtF7ofQ_3O1EIB3m5VpKH6lrT7ruWWelUkG3k0CPbK-Oydtq3SJ8Z9NIrT9wETIb2pqP_w4SETV7L3xuJWUzSmVjiNqXy7dymghpugvTeKS4lTu4Bu9kFA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Los smartphones",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "UGPJoa3ps5cXRkwm3QHEPoWRQ72ioqv3vvj970imuW1Ft-N5vNZuvsmcy1kSa3UBZs4XeF3PuqQEoRZhNqLp-mGnCM9ZgV3Gq310ZcjejxPcg1jksiOyxdByBKdDoAl6GHYhxwnDofnAHv_lOKFd-9PpKJcYMxk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Las Supercomputadoras",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "jaPH2orGqTTLdWmMAXVVvSYlIqSLqGUDmKotk-wqpkIuocLz1ZMnNLJnoEBgQISY4y9yvEhuKVu3UyFZeVDyTS9k_ZJSmtIPdLqbaqw-MMIHBpyLLK2w-5JjUWplsUjZjuqj8HDmD2l0tepvv-HMBP1XyFNIO5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - La computación cuántica",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "emKLJBC5F11G8HDnQioiTvJT4MqFnp2b43s814LVqNqa004vVHpsQC04U2Mc6_-EDKiwTZJlyVV-rOQ2kUV17TpY7njgUJ67qaQP4ui2J3zWgxMkyfVb3e2hM83Foq5vAHRx1ANqhADhG0UKpSzprQl_DaWWOuU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - El futuro de la computación",
+     "duracion": "0001-01-01T00:03:58Z",
+     "token": "SEwE4gcvW2AsTigh9cKo0Iwa7L4BRLytO4zXalkO37K4KerdNlZ4RxV59QAuAPbOWNwrCsi2jRYn9Fv_pre2tW6JIIhuTwDpG0Eba3I2r-bUN6khTHM2MEvDeWvn8D7LA1ECmGKdbZKynDQ_9DBu4Yrrz2ipXkc",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-09-30T20:21:53.171466Z"
+}

@@ -1,0 +1,167 @@
+{
+ "slug": "iam",
+ "nombre": "Roles y permisos en AWS con IAM y Organizations",
+ "id": 505,
+ "imagen": "15438488-81ad-4ae5-9568-e7b84e6e9951.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos básicos",
+   "descripcion": " Aprenderás o reforzaras conceptos básicos esenciales que serán de utilidad a lo largo de este y los siguientes cursos de AWS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "c_X4Y5B61CroKZr8b1RgUCBC5q0s98trQmmO9ChADncGFvGy-Vy1O7h_H1BIJsccAuIaLberqCr0kU8LRSbrT9_F6VkyYxXxu9OWvtq3nu3b-p_YoLAxTPcJPyUAWktJzznX",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a YAML",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "k4FZ_zlLH6w84lBDkA60EuReSqwRZ9rdJPDCmV4D8DfLZ9_dk7jmPTPL9b-gqbTbc0xCfBTV2X_U3qnKzOiAL9vZvrRQ7VL2LUXpRCFsdpnfgNVXo9vNXo8xMZb8jbCFHfAe",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a JSON",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "5nZW8MzdCgJ4uZe5essPEjTOIuzSYpdpNdXZ3nH8izERkFeDIIj3CdMFsalje92LEUNr4JZrV3nFZnllnxK3b5Ea41SKMpv_76pUFVjoroi2U6qpM5E6VHXGpWjnnHJcr3oz",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "AWS IAM",
+   "descripcion": " Profundizaremos sobre los conceptos de este servicio que serán la base para una correcta gestión de accesos en la arquitectura de un desarrollador.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué son las Identity Policies?",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "FkZ9k4aMg2Wy8-zMpb3_Rpg4DV16jwCq3Kx2frN-Kts3ObYH1H72dc_RCkDkoq0Ma7unbhtMgnAYkuNQ4liTgUmmnlvTqaA7AaYDTojViloh7ToDasZqJgGz-Qv6fYdFk9Bu",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Qué son las ARNs?",
+     "duracion": "0001-01-01T00:01:45Z",
+     "token": "r1VixmqQuYhiJvZpeqlsynnqK_v1hT8XTYeYAQWEv433a-vxYw2q2NBcTbKsC6M8YKmyQtn0Kia5IAPPPB8Xdj5cSMqVOtZc1c-FG7fG5DLO0ToUWstHYJATD5GYkRVKcDNW",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Delegando permisos IAM",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "IIa2c87cgTwMMx02UHL3UBjSB89Orm5uIVt4RVg4YcVjKYN7UXpBuiEL68Wtc1lPIEO9rODH6_2zVYcJAPRmzZ8LDYFuKWoV3h2rRr6Ce0zBYBryCj_2_IqD5dHdw8YKm_vz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué son los IAM Roles?",
+     "duracion": "0001-01-01T00:03:24Z",
+     "token": "icJTcVFnY8deIP2Ac8D8ucbz-g_QiuchMQ-7RoksqzqmD7dIC6ah92GB_Lk1UTX3d2W9NVTczIqfd-CBZ3DL_E67Gc013bNXlglIPg9K7MrKiGudB8EqcnMy3tKUdIqd8czq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - IAM Roles: Casos de uso (Parte 1)",
+     "duracion": "0001-01-01T00:17:18Z",
+     "token": "DGg_FCRxQM9QxSZ9Hmfx5Zxu6d451JDyd8nkV9x3HDNBxCXNzJknC2LKJyNz9iEJOsvM9Oo-t4teCmVT_-wEtCOw5g0M80ul7uNXec5NzSUTJf7FKJuQw0hZSctQVVLs5jIX",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - IAM Roles: Casos de uso (Parte 2)",
+     "duracion": "0001-01-01T00:20:16Z",
+     "token": "SH8pJBmNTRjwWQJK0MhJu9NVSfui0w5w2FGN8Y0O_n0k_suFfRmdKmbes6R4swLIjFtm-sQCvZKjlUlcChutBIdaomdU2FLDNgiBmQL1gE7XSQ2W-KIIXyGvoyHguyUbJQiu",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - IAM Roles: Casos de uso (Parte 3)",
+     "duracion": "0001-01-01T00:16:24Z",
+     "token": "UgkSMs3olF8_C5zIOoTpmIpIw5UJToy8uG68HwyYQ9GP2Ic4FzT1yzO6ADBKyic_xXoOssyBGizuB2bx23_LB1HcVKXJJhep3uiRK8Dxw2j6hi_C3BoDok9abfsucK0hAP0l",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "AWS Organizations",
+   "descripcion": "Casi todas las empresas usan este servicio para modelar su gobierno cloud, por lo que es vital que conozcas su funcionamiento e implementación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es AWS Organizations?",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "w1Se4bn2Yo0B3z-nQOgC3ECITlrR7cxx_qe4fsglDUiwGpPmfF81OtT4B0oui9Q4E9xN7afZlt-NtvlR3-TDe0SCjY1xFwHrySDWz6TQ-TEaofQ-L9nS5_lGcsonWpG8zFH8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Implementando AWS Organizations",
+     "duracion": "0001-01-01T00:21:23Z",
+     "token": "CNvUOk2pkQe89f911RCgMc5lta9ZkphctwEjqGFFaz8DDkroQYaJG8HsLUsnd7lMbuUkkDhpSgmY7QYXRNmqwOWPT9gjrP1gtMQfyaPV1TbRGxJ359srLjpMZHeSIsXVn7j3",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Qué son las SCP?",
+     "duracion": "0001-01-01T00:03:03Z",
+     "token": "2efIlZWd7C3Vf8zu1bo16wj_aN7VWMozrui_PhEc95zKpkfo1fbdMc0bhmkk3-wCxncD-l-z_SxMXsM_jLUk_81kdZz2b7E-n75UCN9H_L40abqzxk6BIWUOK7l6xcT9PK1A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Configura Role Switch account",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "ZDrffkoH1dBwht3FlXe5j7SPCLP4T78gr7nzBynSSReNSjmN4CUy5_X9Vu_C0HnERvB8Y23rxXPRifd2WY0QbaT26zAqSYaEnaXfdYDo8HAIkyZqk5N2Bo-PmCbkPADPcL5y",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Usando las SCP",
+     "duracion": "0001-01-01T00:20:32Z",
+     "token": "OuioM1b036Cu73P0RQD_KbDmxvlrPwWbqQcp7uvCAk-Au2gT0xnw1_U_zu9-WRHqBzD7LiKcL6a9u-nvbfvwpsbewT1WQdMHg7Uo3_43ihVYWJff8NFiG8-YcxziKTmIsJ_w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Cloudtrail",
+   "descripcion": "Desde la perspectiva de un desarrollador, es muy necesario conocer y dominar el uso de este servicio para auditar las llamadas entre las APIs de los servicios de AWS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es Cloudtrail?",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "GIfEYamigBLoIpgntliTu20lBAM3hH6zr8b6DBXnC-I5cwTOJmeqO5q-X_R1AZARy5AwSOdbu3vRB409dkWLErOgTGpWrT0MUAF_JiFFtNnEP0dV2pOOKazhKH6IUCXKwkFg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué es Cloudwatch logs?",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "LtNLd541CbdHrXMN3Ds6R8G2z7ULCzW-uj1N_jovunccCbTccl_GlNC-mD6SCQQgf7Sui-92-sJBkHYhl7LdZciWps3LAz2DSzj7GmgcAXRQgcKlWWAxbprtHjlZ-Lqz1rS1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Implementando Cloudtrail desde tu Organization (Parte 1)",
+     "duracion": "0001-01-01T00:23:39Z",
+     "token": "GDnyKT10e7NNQ2d9GD5vjzZ0qtW6gL4zUU8Wg2Wt8tm78NU0assOg5GvlM7fRsypGSD4JW8hF7CNjxaJDzPElR2n2IOQSymI8lCooPnJ_hKbOodKY0YZ5JbVTV9zfscdXs9g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -  Implementando Cloudtrail desde tu Organization (Parte 2)",
+     "duracion": "0001-01-01T00:22:26Z",
+     "token": "br-UDgsLxxLFoM0bbzquQjAQzmQ3xSmAqmtOVCZWvUJEosTbtif9Hi7CLJnK19r1JdjrIHZys8GhztgNo52S0NQwGaNf9WBSjyiQEa0wEOCqQyFTH4hNEHsfLpZQwDWlHjTs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 -  Implementando Cloudtrail desde tu Organization (Parte 3)",
+     "duracion": "0001-01-01T00:15:04Z",
+     "token": "U0L3lRja5N7G2lhQPXgMydMHD6apfpMSqWwcQOZ1VK00MPEq2piRFQB-5N1UX3z4KBGqMLGwf213iaSJrNvYOfg7XJKTXMj3K1uDNhIq05ZDMHIrcheMOLaRyDwXJi_fMATx",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Conclusiones y despedida",
+     "duracion": "0001-01-01T00:01:05Z",
+     "token": "pixN_qkmQpo3qU0UMFrlCTfcqYs52RnSD9MvIBMdV_uS2nftlGaCDD0tIZpHRWeGk1nTNA6GvZak4-X6DNUSZaZzlgZSDoQTB383VykH0VFHG6tBbmTgC7hLQCR9EXeQBY9m",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-01-05T10:25:28.69549Z"
+}

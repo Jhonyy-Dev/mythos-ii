@@ -1,0 +1,147 @@
+{
+ "slug": "ci-cd",
+ "nombre": "CI/CD con Gitlab",
+ "id": 392,
+ "imagen": "455a57bb-543a-4736-8354-771a536d4ce8.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al CI/CD",
+   "descripcion": "Introducción sobre el CI/CD, conceptos, planificación, herramientas, ventajas y principios para poder lograr una integración con proyectos de software.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:03:44Z",
+     "token": "ozU-2XEsySE0MBOhkTzFw3ziZ8rkxj0Y7VVQncdI9m_Jn2f0bU45wbVxt7D0G4D2WPeoxxIcA3yDzWHWewSt0QIRX9nTd-RoK2E30yTGLDz6KO95biVBf-cZIFZcMAVqwkpfDqc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Por qué automatizar mis aplicaciones?",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "2DX6PAYzHxUY7eABMAu7dV9RjRov99PZHF80KhXYhSBOzkTZ8-6epJOMckODe7oamA_J2CGGlUOIEk_C6CPeTo_2LLDxTldF6vXrIUr98W4Xfs8CQf9HCwcs2Uru_4BkD7Yy9-s",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conceptos y herramientas para el CI/CD",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "PTPJ7xhucz9O9hI0Q0OfRsdwNH-l_3gEeeH-Zx0jR0SVqq1K8Cwz2SbxWhHaxBUXl80rAKBPx2GIJKSwBDtdXXX5fNm1rYU92zziaSYW_eJtaxOmg98oroxS6MGy2_cjF2AgO2U",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - La planificación: Organización y configuración",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "SMP-bX8TPFpBs-Qqu0jMt4n70XSDXLh9LuG97NJuIFRM9lfZk_TymitdnCrJslr1PvlJDJAr5kAK0SSFsbAn7qH6GsYqU4Ar8BKLkBGN8IChIAlMctXgbNzIJ6TQdBED99r9uCE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - La importancia del control de versiones",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "-dXR7ocSr0qVRELn0pcOKgVGQjZ6gynLtXBM7dacF3HzJJIse1uhOG1HVqSA-Wfq4m4A6j9X96EagDJyjTHNKDIqW3fwXCkWPmhVxq4NH_6zCQmOXEkWpoWu3ZcEyNCHVajdSeU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Pruebas de software e Infraestructura",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "hJNhX_sMXVcuKGFvlaNXVSEXU1aqjZ1WRJtlpTvuAF0LudyvpRY0FlhMIE7iyutDzPS6_ec7K94lkNw0DRJohEc3voiYfz6wIuKkt95iGrO7Mz_BzV1mzJNT0mCnvT46R2Foaro",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Integración Continua (CI)",
+   "descripcion": "La integración continua es la práctica de fusionar todo el código que producen los desarrolladores. La fusión suele tener lugar varias veces al día en un repositorio compartido.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Integración Continua: El primer paso a la automatización",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "gdmPJjYHMi6_9YKk74z06gFrtc5Sdw_bEseCqyiT4ZrxOhsnpmj3rbb-nl1OioWx0ZuUuJKwtQRShnWPUBAx0JXs3YWmLQuYUprFIIkrdYxr2s5MwJL_PtLmSXExe5muQenqNWE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Construcción de flujos de trabajo",
+     "duracion": "0001-01-01T00:17:17Z",
+     "token": "nMI1bcg8uY6azEOCkVpiM05i6GquDk3cMpBxW0AiWPktn7wthN2YCAQVp0dEdPPUh7ymtJYsd521kZRzuj5MN4GrvkUDyl22fH_7W5FujE0-tY4jqSonMDoR2guZj9wSIo0qCvc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Pipelines y Jobs",
+     "duracion": "0001-01-01T00:18:26Z",
+     "token": "vE3qEy2UyxehSPrwU1GHtucmLxXBDkLVbRBXVaboKjVoWG_W-U6lO2rP8PJvRh5Vu-pjMpHXT9tZZjNgdJcbp_B2nu_LhzE2KauEhxl0sq24F9pOJZBYn_ig5F5kUbYKoM_BghM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Artefactos",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "sa01m187WeOsj_xjBya2zhue--QBO4qKeGbyn1MG5CZ7ecZtFpJgl_KYeEMk0EvJDSyqQWObVwCJahKsoa1D-F4RcuCvpDm45eLtXQyiiFigrwV8SpH45t27MCOZ8hthkn7mHFQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Variables de entorno",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "I7rviy9_9liVlNrOL_FJY1mFLMeL8KDWCoRXpe1LqGXq_RSYMUTqaXEGBbz1N3W1Y7JcQoQ29eD1FRqA3-q8Ph8no8USdt3x8wC5w7A-0wwA6waUCvLSNsSA4s94c4o7oInygG4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Entrega Continua y Despliegue Continuo (CD)",
+   "descripcion": "La entrega continua agrega que el software se puede lanzar a producción en cualquier momento, a menudo mediante cambios automáticos en un sistema de preparación. La despliegue continuo va más allá e impulsa los cambios a la producción de forma automática.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Empezando a lanzar a producción",
+     "duracion": "0001-01-01T00:03:39Z",
+     "token": "6KIZ32GP_IFTqb0j2BxR9-_kXatQHtnihasp__Jd74Px7od2eTgn1MNUBxqF1Fe7ZjxdzLB-oLvQDS_21j0c4Ji6h9n-Qt2kgYN1mDpjLffdJCvMqS7IzICkJOjPPRwrnbkqkX4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuración del servidor. (Parte 1)",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "Byp6C_P_kdFKa_LI4NO4ThjnDCWvZbykxlFrSkA6zbNL0jEoYK43JmtLjfLGI7ztaF94q6KfYoWjpu4rSzAD3TUb7ZW9HrtDOifXnLcFgrPJ9y6WKtk3LXBuPW9ldikbJoy_evw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Configuración del servidor. (Parte 2) ",
+     "duracion": "0001-01-01T00:21:10Z",
+     "token": "Ap6_D8RUTrZJy--l5UIHKfBj1SSDOs0S3ihSOZLrdDXO17ez-BQAwZxcbk3bhJRH2bo2eFjxAK5HRD_63fQJEqTPiCny41VudXfDLzsD6vAHUVny5q-cgtJpDWuHowLOrdEFI9s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Servicios de aplicaciones",
+     "duracion": "0001-01-01T00:17:01Z",
+     "token": "8RKYB28jzfjXC0mVzju_CFd2l-45-GN43SrhqQZ9MhZXejv5gn2sD4cmg_EADUz2WjPWW6J3-kOp_rf1RvN8BvFh87oqTUmY-seHM-B7qeP4NjDMfAgzE3hxVv0nJDoUmU3xYto",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 -  Seguridad ",
+     "duracion": "0001-01-01T00:06:13Z",
+     "token": "Y9PkqSEACT9iH_Z5fPnx2tPaPR89IxEanBDnYvketvbMOTWzxPJMjnI08zephgybl--Po2OF_e2KvhSuxy8yqS7MoKYJy73TYjviQRF6fhZI6trVNUbJc-cmZEgM05tMiXoJ6yM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ambientes para el despliegue ",
+     "duracion": "0001-01-01T00:22:58Z",
+     "token": "W1GFKlfYkNjesaYZ8qMdzvR8-RBw0xrHZLCtJWyPbJ7I0eS_GVu5wnWTj7MEsJlf9ghXcni_nYOhOu0aQjAlUJj-icYbAt2CaxHUDN-8wolRxtLTCTmNhEFR01DmlZDHWbG8aRw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Herramientas para automatización  ",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "V_UpFq4LhESkmHBiHOUJGO2urXQGaX80oNQZZ5S-PwnphWs3eaQCgxxtk-a-qBZ4kA6Gj3QiM3CK26yt8Q8WhbNbqd7nuWYmDZ_jDHubEd4rLzSw4kF1wPnaAu5w3nxj9MiBPP8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Conclusiones y despedida",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "GR61CYAU3APSk3u43H4e2X3yLqGCUA-ajlLE4PPHy76Vmofh_oaAGnMv2QJ2ToFH1A2ZNVxmBcp6pVqZVpC-HpIlE01XsgHJCPzJ3J3E-EwFefgS0H4iTZXEdN2RCzF34CE_7As",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-10-07T10:19:08.445948Z"
+}

@@ -1,0 +1,297 @@
+{
+ "slug": "nest",
+ "nombre": "Nest.js desde cero (2024)",
+ "id": 6574,
+ "imagen": "32517612-e615-4d3c-88a7-feafa53f08c8.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Nest",
+   "descripcion": "En este módulo conoceremos para empezar qué es nestjs, como funcionan los módulos y los controladores, además describiremos que proyecto haremos en este curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -   Bienvenida e introducción",
+     "duracion": "0001-01-01T00:13:03Z",
+     "token": "X4xA_mcr73r9el0pz1Hws_ei6soHWfsrtqm-HWvmLTjacbuYrjLkH_iyti-CB8GddcP8b6s4YsatyyX-nfku8PiqDxQ-zy0H01Q6MwmaQy4m9m7m79GkKEecMHLzM1_IFJGwDg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalando herramientas y creando el proyecto base inicial",
+     "duracion": "0001-01-01T00:14:45Z",
+     "token": "u61_SXHGYCxulYhcXx7EedJI7OfldeALuNUuo79QNsa6hxJjVSdE-z83AkVoGxh-llFj-24y8BblsubxvvyAabm1rcYta8W-rjXQ-FhB5kKRUFIIwbwzZFaNHTBbtvBZ0pNuRg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creación y gestión de los módulos",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "YSEl0GYbO3fxqTNuNJJcpdEDqAp_KkpqXfBqZGLOCcr0zABBG-Ro5gRdyE3i7RRyr8dTOd67SznPncf2-3oDZ1PL0TZfNLYIUHtVW8QFs9qiBDpzfhfZiH9FHbQ89h5adHB1Xg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación y gestión de los controladores",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "56Vp0SR68SA3daTXYop4Mh5baKvEbT4YPLHTUSALx6nrr2GeAlgsJo29BpMdX0-3COOUeux08Rwy6vd3dxVWO4ZwnYWxXUdqXHS9pLoI6BaN4KizatpRIxYj61ITwBJ0r0N35Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "TwfwceAMhnOlr9gQls6unkG-906FJAxpCX2tUPJUImWSIoXmZcH6jlk5Y1tkcCCDWmEHAcg7FSu4-M3aDmxlyNMoStMf7tA80DFukP0YYcrzmZLIOMWNmT8-7XYsKREjIIYfkg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Implementando CRUD",
+   "descripcion": "En este módulo terminaremos de implementar los verbos HTTP mas populares, además que agregaremos ciertas características que nos ofrece nest como ser pipes, filters, etc.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación y gestión de servicios",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "xYKehkg0M4Hu0CCq36pD5xkywe3PXydtfA1ohqeLUDVq2Dcx8YIweYu7Hrd7L1vxzul6hZ1qRBH2xLNJzw66bkm4Wm4cTdfsLmURY_81HJIqlhjboCr3n8B7CbNODBS22ZcYxtg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Obteniendo información por un identificador",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "Q_oQzNXiRxXtle_LAAcPE8UPDSlTwz1O1WrI9RkG5wKABipbkTwaMmbKkfAbSzWm-V2ObAWzWGrwrGWAYv__F8CNp93ai4ozQm6eKN3TmRl12X4i9pHR7d2oYGw3iyKjI1iHAKs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Agregando validaciones (PIPES)",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "fIR5kV1w-I1Jqmt-g189B0n_ilx5xHzIW1b4yGke9B-_KV-G4y4pMFd26Bgjb5vHO9PINRNL1aSdsEUYXsASFwKyW9RUExBD3x-VEhXORgUbwFM9KarChvAOkezkm5bx1gwnApo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Agregando validaciones (Exceptions Filters)",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "V2lve4bBfY6zcza5vYh0qxKuRN1nspABf649zkk8n4CdZL1O9Z7eR0ju8-TJ-mWhAz2FkGIZqTZ41W5WAVxScW6snKEKIPNHKl6w65I-9BSmzCFrkvlMVji8K8WLD8CDC7aMp8A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Verbo POST",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "8hdY0oTAxBY-knd6Nkbr-gdtfJMI-s9SdqZ0l7Q6uQjwYcl_kZHDaG5vvhCtOQ21rC7QbkSjm4ngutgNAFPkui-h5TBrR58C1TbM6t8mMUvY-mGgoHXJUL1Fwk7EfK4eJ_oTXT0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Verbo DELETE",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "BetWPzDaU3b-aA3TJpjoK4FX5z40JfEqyGC1qFhbg1lwHI5F6cMCnrIJ_ujtYXdXqDDLzIKD1cphxwjTv9aBNRdNGm1h24JxZt7DCd9HLvOOLMyF8F-ks6yw-Zs1KsV9LMAbI2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Verbo PATCH",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "N3Ty8KLoORujwRPw306-ogYkaEVQgqAbYThiXAkTUXrvWGgyFxNJsjduWoih25UhcuBWdIkQzNzG2XZTJB74VayfGF3IfhjNALQVcic4BTJczg6n-Buxb64PzGosiKrwzdJE-LY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Bonus Identificadores",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "Dgo9pL33d85RzrdsXzCkiZDr3m3rzlIuK0qfpJzPpKiWNvBVNWZ0cdOeZZBSc5JRFbyt5kFyIVNBOBaXjwEINwX8oGG1fFvnzcoI4854uDUnxDPzSotbWJy7NVOyOn3uiLSNxHM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:10Z",
+     "token": "6DZgvA234ADJ0d-mxRDG-di-qtAxH1ftlrlWWFENfQX82cqMlhoVpfXagFP4b_R05tV8qcZwSg9GFd-4E4thbn00u1EAtOZuVe2UBR8luMHFI_t-oxTOQe94he5Cl2QTxr0ro7w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Bases de datos (Relaciones y No relacionales)",
+   "descripcion": "En este módulo describiremos, explicaremos e implementaremos bases de datos relacionales y no relacionales en nuestra aplicación, empezando desde el diseño de nuestras entidades hasta verlo funcional con código.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - DTO’s",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "yJZAx69wu48SIbE1JvXUiBgXL59_P-swpO6Ntz58gC2KqKh3ZVPIT4LJa5784uNrGOrW11l8mGG0QMzKgeTBc666MG0OXQ-r393TTXKb_0IAHQSXXSrgfArw6kUxFqJ3FdcV_OA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Conociendo a ORM y a TYPEORM",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "ulCFieMTZ9sot3eC4inh5Y844-JzddH0h8C5JX-6e87lynQ6GbGhQyevl_tg9_jKHVUivKi9bzFaDPB-b11F5QTUo_EiZLr5cZxwSc3fCFulK5GHWkLeEBcWmybSwHYFCGB6KLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Empezando con postgres",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "rBVMHHu8aCN0E6s-HHwgi0hDXMFURlF6jxGX65tyj5nkfQxxLJtGSw6_NE0HsC4O9DSlbUby5oYNc8ehSpKxjtrq1QLgkUe-mSNfd5iRnfjWXBh5lJ0_V5qfzpRt0Z2aVTx-ntU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Agregando entidades",
+     "duracion": "0001-01-01T00:14:49Z",
+     "token": "43GNeBYyvAzzv1ZOfZaUl1aq4_oO32kz_vsitFMu25Tx--QyQ6wNKNdvazfX25TU-ZefQCzS6Hu2cIxu3N8Tsa1jUS2XBgfIuYJBob8OTejf2b6L3yYrEkAHmJv-iyBxeo1C6H4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Implementando relaciones 1 - 1 (Parte 1)",
+     "duracion": "0001-01-01T00:16:34Z",
+     "token": "ur7Q3t44Z2s7uZRhHrUn8w-SR722T-3cGo0_AjfpjRirN3KGk-OSOYvvg0-QN3X4Vm8GZzFXds0BhSzENSa8Ro4Iphr0xGqlleklbTvktr0RfB4Z2F88l8NWbMp3SBHKJzLaJh4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Implementando relaciones 1 - 1 (Parte 2)",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "Af6dWM_TY6beL9lfw3j8Q2KAyVrNl3erOc1eNKuW7PiUT-8u7z1-aaA2cPjrrN0gtODzGCrTtOlntZbwLRi-bT_U5Rc4qlMHP3fioQjTRiTgf1SOt9ytriL2gBnRraPm0G0mkOU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Implementando relaciones 1 - muchos y muchos - muchos",
+     "duracion": "0001-01-01T00:15:15Z",
+     "token": "e8kWikOSgHEOasJBDD6xlFwGj7sFpKoYeziSg_x6WySZBGobGbtXuDe7W_H8WAQRD9745HlKT8ZCiS9BkqlRxkoeGWOqUHfyNWXSBytY8iSDOeHkTGtRfxXFp4ENe2DN9IOdTE4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Mongo",
+     "duracion": "0001-01-01T00:17:55Z",
+     "token": "P_Sd7nSNkdjX0mMD6YxymnaiuQj06hGDzjlGLtb6QxU9MrUNR5owIuAeVg2xTvPysrIppIhfEvg1LeAcOY9fylXcjOPdTN_Ciy-TX9p_kJVX4o4onzB5h28D0WhxXuYZAHBixIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Implementando mongo",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "W8JAr0n0IckMHSP2JBH95D25oOG6Hq7s4hxzTV8ZHRUd8HIm9SJ_oiJriqVbhX-A4pzpq6HuqQFF3v94nS5ghVRVxIffTQFSeNDnC7u2H9od_DD9BQqChy_oDhmjz-GL7hbZnY4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:06Z",
+     "token": "4lu9P4x7b5ceYtocW9oeed_WA4-y6LRictRD55kEhX85JAPkEKHnvcb6dZ2ZOitlQkOb7pC_THQbP3u16yOd7cTOS-buM5R8fVI3lTWocYqCIxBuIx03W0D70SZUTYPV0gpJGs4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Autenticación y Autorización",
+   "descripcion": "En esta sección veremos lo que toda aplicación necesita que son la forma de ingresar a un sistema (Lo que comúnmente llamamos LOGIN) pero esto es gracias a la autenticación y a la autorización.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Autenticación ",
+     "duracion": "0001-01-01T00:21:50Z",
+     "token": "XVEDHGs7St7UXh1MP-ZrwWBi67r1rAemgG1_x93K40Dm84OLin-Uy3-5ZNooct8gAAD7zEe6I7BaFMqdr7g2KX1EqLB4iY5fQVNEZgGsUJNQSK_VZC4vcVD5QWUrj1wD-86VMVo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Conociendo tokens JWT",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "KlME2kHeugCS-KorvYAEF-Zc0EW52ke481g8LB9VAhBj4NgWhYf0XApTcGQGbKWKeiTSO6psYLI8SNp-75OD7MS_63OQDVaD1NbAgxt0ttQeR7eBc71Xl6MD0fcZwxqVZ67cP80",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Implementando en nuestro proyecto",
+     "duracion": "0001-01-01T00:15:52Z",
+     "token": "TFLnrDAcyGcgIjRVfj7Qab5PfgqGFoRu8AK3Xk1nNrmwLael_uQy1cSeK46KJp9xqsve5ElpMOtAJlPYp5QgMTrEytY5GMiKQ6aSQVhXDuPCnQr04KcxEk2xs1nXjC2__MrWIok",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Autorización",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "k2BoD_hNdPc07L85XacKu__AGgcdrMFJM7cu7IvZ9PXeh8QyUAS0BvNhH4__MBGBPDiya0JmizPIvJCcDlqKkb6UgijaRL1dDM4DYfvdmAavDu8DtDCxiOPtRLXxUmI6QuWHZSc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "QGyBpsGJCwf4JP9YRxiKSa7tLfqiTLcDuaWUqGxIb9Nas7K9d3kTADaMdpyGzXqM4Ombyir-ghZ2b-h7gP5ONgDfV1GEWBQGpnxhoKLYfHo1xCr_WJLPv0sFYpKo5KZ-76fxNAo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Websockets",
+   "descripcion": "En esta sección daremos a conocer algo que muchos sistemas manejan que son los websockets, túneles de información que en algunas ocasiones nos ayudan a que nuestra aplicación sea eficiente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Websockets y Gateways",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "FGRxdNsQqAVnPu2heRMhh74VLtejbQOvH9XQBATliXhu8Xn80fIL3YtZe2cNy5hM40bYExKTetY2TBcNrw_wUQIc2ypqY8WPRyqP1h_UekIpaQ4EwFIKNqnOXFHk8RGQfEFK86o",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Desarrollo y configuración del cliente",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "sd2WWxJi1YCnx_3dj76QCsMYX5EgPF3V2lZQGOA0DiGbtMaPJj4DwEVnDDjHEuZ52TJiEtnUPuQ-tiAZeY6_q22RF_DHg88AHT9RaN6ZnmN_17n-LHvdEkp07mqU1RBoyF1oi3s",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Desarrollo y configuración del servidor (Parte 1)",
+     "duracion": "0001-01-01T00:21:47Z",
+     "token": "CIomGYfvT1_SN4NjejzSWTP42WcWGmbWbWAWpdWc2EHp7JVpsAmC29zbxhmjvYvqcnHuXsME-30Q4nrb0B61bV7rP4sokSHtQfwsTRwWzOD6dTqX35pQNoVn9R1GFST7T4-IuQ4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Desarrollo y configuración del servidor (Parte 2)",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "lxFUEXUkQDSmUU2CSy-KQklsfZeuXfW3KRG8ZZRUh2kPK8mU6SJ-XgSxNZTHFSaSYPixKLMh9NJ3u5mHJijVEgRSeXNskd0FBN3-a7eww_uo1xtQk00o5w4oQS1ZpOcrbnsEKIc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Verificando aplicación",
+     "duracion": "0001-01-01T00:03:34Z",
+     "token": "BDOe7zfxQBm5O9xN3Aa6gHXJSNETvypCEs8YbiaM3E6qSJsIZW0HxjNW3jdcyPcstcjdBfePzsKymVQ3pOZZ9W7eorB3kFzoBvG48_pSd3na5EEi4wYs7uI4fJm0DON7XYYTUjg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "_uScvKzKw1uMdPVBa2d4DBE5DswNsVzSVvIhHF0e1ZRgGmeZJLbBqBmxHpWjxt69GyuesoLHuAM0YWMeSUuMfdDcEqzxW2mPxlW3kSgeHf2IrPSf9PKmcz1-vT6fc8_Ee2TrMtY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Deploy y despedida",
+   "descripcion": "En nuestro último módulo empezaremos a deployar localmente, y a la nube usando servicios de terceros.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Implementación y verificación de despliegue local",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "fA-D-osA_jejpOL7msZlGnT8pteELe99if2LLiZUh-8JFriM95zUhMH6lr8LHjW4iAAr9BEZHjo15Unlz4zdhJECq39bO9YBhB7XvptrLblgvwjUh3AL7o4rdY6S-iXEzkO8Njw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Implementación y verificación de despliegue público (Parte 1)",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "lSW7egAJZgNipG0c2uQuR9RiQAEJzO3HoIDLdY6fwqcJdFTBGyKkbwNW7brj2JmGTGK4qRezwV7PLzKxgiZREmnV2CcjwL2MSHGW57uqkUCtvh02TKNgdI0t6mue_78GkIGrzF0",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Implementación y verificación de despliegue público (Parte 2)",
+     "duracion": "0001-01-01T00:16:15Z",
+     "token": "d6HsptPd_i2pl9AbML5TcaEIXOwCuky43H3fYhQ_-mpNTsi1I2QE5gTqO0evLvhgYCTOUmucEbiYML0jtOfGPWQnQxeiP1PuQK2ty89D_qKjFi7bGq70GuJljYaACS1zFTxk6rM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Tecnologías que podemos usar con nestjs",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "lsvGZYMrrUtbS2pwi3JQjPYmUUXxS1TzXnQ6zNdAErvwYcF_sSCmjH0gvf7DDbV4tB1r0ipl0T4-MWSgsv_-vkUiYZM6C4W_L7Et3Sl-hKYk3ls2qFvU5h30up0ze7QoqWJoPD8",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "PgGW7iohg1fCjiFlEWrh-Cp8o0sAO5OTBxvzZHXGBhaevHV72SQ0o5VYSDsM9oymAMeGli2Qtic_CU5stNUPD742VbkM8DYCqCc5wp0pSzqwvSyrW10YeKmWTMm4qCYvEYGU0Fo",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-08-07T18:58:55.556886Z"
+}

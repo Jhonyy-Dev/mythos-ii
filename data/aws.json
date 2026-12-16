@@ -1,0 +1,273 @@
+{
+ "slug": "aws",
+ "nombre": "Fundamentos de AWS 2023 ",
+ "id": 4241,
+ "imagen": "28a9af3c-ebc6-4672-9c06-94efaacf3c49.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos Cloud y de AWS ",
+   "descripcion": "Aprende sobre qué es Cloud Computing, y que nos ofrece AWS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Cloud Computing: definición y tipos",
+     "duracion": "0001-01-01T00:17:16Z",
+     "token": "X6u1ny6L7mYDBLoLNUnZXMrhSvCuLZBrJUNsE4rKKkzjD1XnRg32u5xstLN-OYsmLsI5F22lafEgbMZiINHz0f2iFm9c7vhClhR_eZHTyp8EB-ar5ENZb1eoibCeqpE7uC9v",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Local zones, regiones y puntos de presencia parte-1",
+     "duracion": "0001-01-01T00:19:15Z",
+     "token": "AFsLvKcAbFs_pSKMMJOBDVL0MgICpHBYLbLbrNk3viT-Uwx6XLuazsUKeE-WO37RPpKv6tiIQL9i-GN0VNahQIAWy9cxsZfYi_CQbPFhcBjP2Tn75JURwDZ4A9NSMGJDxa-t",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Local zones, regiones y puntos de presencia parte-2",
+     "duracion": "0001-01-01T00:14:41Z",
+     "token": "XOCh5fw6n_gS1-0sarQPlWHYiItn-S_UwDyJLExllKuqV_Z-UG-rtaB2eRdHKpmJnR-UHT95oGziXgtocGQnxB7iIGE-pbmo8T6P-3b8aVC9YfMg02HZEwErPtTuYEXuzpD2",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ruta de certificación en AWS",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "1ssGCtSV_UJdVzTQjXVJ79OgRZT-37iptzC00Tj6xFCu147Pha93GaNKlcC5frMcffF5nlOsagj31Jo6Tk5kqttpNmc_Vuhc53-qAK9XM57jNnsLO_QVl97zHqUxHtBdx7K7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Implementación híbrida",
+     "duracion": "0001-01-01T00:11:34Z",
+     "token": "JBHWIQRja2Bz2miK8KQqn7IBEWyNLCse_SW5dTO793rD6cydmw4XBe4bSkmLTKKPpsSEWh2e720PFEOZbfD7d4beFuEnyiY6bDRSnqBDELnvKURNprxTsSNO8557uEhNNG4z",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Guía para el AWS Cloud Practitioner",
+     "duracion": "0001-01-01T00:16:24Z",
+     "token": "dA6Kudewo0zq7Iz9VzJp0R3ihy7uS8pVd2C7Waze2pru6JBZ8aHqatwcekY5GyJqozRhoLyth8aAAgaWt4CPw3C7mWikCxq_LT92n-JLldQK-xeOuiR4P650CjzA9i4pnEAD",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Almacenamiento, CDN y DNS ",
+   "descripcion": "Descubre cuáles son los servicios de almacenamiento esenciales en AWS y cómo se integran a otros servicios.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - S3 y como alojar un sitio web",
+     "duracion": "0001-01-01T00:22:54Z",
+     "token": "m5eYdZd35sCTyq1UZsdKoBDh5V9dYV59HCYWSy-HTcbccwW8KbreyT5Ho92puih_Fkro-v0-1cndi_DH2HTLKi93eAWei4CyTD-ZSGF54V0gSf97VzbCa9nRxwdymu4E3vam",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Clases de almacenamiento en S3",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "ujwA2eo6suPUZnbONn_KmL2YjB2m7B7n38UwlzA5f4B7ldKBTweXHKseUYVTsiZdFXWcZqZjHY7SAszzqGsglyjuPHCPDAL0eqW_t2aAx0TzpUnInmLtwVUREgXxlTyYHHHR",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Distribuye tu contenido globalmente con Amazon Cloudfront",
+     "duracion": "0001-01-01T00:21:31Z",
+     "token": "Dtp0VUBGJOqNnovlxm4EszEFw6jLzSuxvDePGavf0tBd_jykUdM6rvm4nd_mUstNPv1e8hjz3KCe_wb2zV-dME962QY3SOvbLDQjo3iS1hVjs7bNMET6BI-0m8A94GdkAjL0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Como usar R53: Publico y Privado",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "j_CtlNRi9YE0jS1CbviSGtll0IOD5B2zRJE3Z88Ge-RFuCDidCAjAZSUOjsSu2ug8AuXiRNUsGe9oFwFL154O_Rb5jrvotBF4wFJ-tPgtyWICwlxy0mcAWRlt6cWuWQKKJtd",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Políticas de enrutamiento DNS con R53",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "ghluOCRR4q3sRZjrA6imTWUHw3jF5H9R2BrV6-Z_JxFVk61Z-SPjmsw1nGcWi-OePQmgOe6xxW-IQaI3Oa533QfduLWLn-v_UchCJ9czpbu60U2ck7wL621T1Eyf-YFbE_fJ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Redes y Cómputo",
+   "descripcion": "Conoce los servicios de red base para cualquier arquitectura AWS.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación de una VPC",
+     "duracion": "0001-01-01T00:16:42Z",
+     "token": "pzxucLMcI_shtb9QDqUbX5yO5I_ciGaY5JitkSPi67IfBXuxZnf5P0D_xeCWmfNZ6nDji0GuB43pdKhWlxnfl2ZUC_oxpWDJjaBnoA5j_Lr94EApeIYd0oyFVpYrgBsIn-_f",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de una instancia publica y privada",
+     "duracion": "0001-01-01T00:14:02Z",
+     "token": "mpv1gZSJzuSD8Ln1CrMCOfT72-a_pJbzvtJPQK-R34cHyHB0t8fM-IzhcbZ_qDk03rR0LwPur0gMN2f3LfZ7M9j8MT8ITbAzf_wdMvp4HymQ1DGjulM-5uYG6jcre5-6_hme",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Autoescalamiento horizontal",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "8faNETMAtjVWBKsnryf8T0umXSb2QvpmzIXoCexvtJa9LXwraAkngDJeH-nXD-lAus4OXEBaWL3kiVnJIO2MS89BqXaIH3yt9ej7Xms1OA357SOtwy7VW5OftO0R1QUah4MI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 Uso de ELB para la alta disponibilidad",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "jHnpOAa9Pj5YHLdUruX1VWJWN0WFn8x2DQzBcyrFq8MqJXZzOdHd5NcLL9KTNTAmwHR--qnxYq95AHC_JjMRbixegzBhaEvA1qI8CmHhFFanzKQ3w_wW_rZ551Focr-kUcEc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Seguridad y Cumplimiento ",
+   "descripcion": "Es importantísimo saber qué servicios de AWS nos ayudan a proteger nuestros recursos, y también a pensar como un Arquitecto Cloud de AWS.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Detección de amenazas con Amazon GuardDuty. Parte 1",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "Q0NRQvr-I9xdFXg_IOdSNvE4MFHVz6Hf2jODORi22vML4XBlq_Qa0wZ2duLucVj-bFTwu3FtgVwjqqp4KmFa6v4xOyPIp_O-TGqJkEBBzeWOpIUHRq96naA6mXzVO-zgYAMy",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Detección de amenazas con Amazon GuardDuty. Parte 2",
+     "duracion": "0001-01-01T00:04:31Z",
+     "token": "OXywDeM1g46yzDR2dQfwZDnetKGlXN3qb5dQP0FdGq7AkRZBXfPc8wgHTuVLkIyef_J8aPxbShUCvodg_S51_nnTg63DjetdJ-eW9Dqr_4rjB_r1MMpsA-EWRoJjbvkek4yQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Detecta y protege datos sensibles con Amazon Macie. Parte 1",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "KXzkuvGdIWaO0Msk1aVXIWzd6NUUqCNaJtNm0xrhQnu7FFFbpbwacGP7Fkfy6gVCWT82iFjzWDgrF6ORK8kEYHCHrBYhqTK2osjREDSb551HdpoNTk5bSF8rd3urGId5pf25",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4- Detecta y protege datos sensibles con Amazon Macie. Parte 2",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "mr5ncVNSpEON8nDFn2oF5MKPDO101uckq0hHzIBJ9aW3L4iYogNt-8ETlP_LYVVqrt_uxEKnMLs709n80N5A1scaxdZUYLnGsIegBP3KFz8hAp1RCw5Qq-i399HQrmM-RNrp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Investiga las vulnerabilidades de tus instancias con Amazon Inspector",
+     "duracion": "0001-01-01T00:03:46Z",
+     "token": "zs0J14Qag5ML5CUEMdERsEYZGtIpyq_Tar8xHvUhocPm4XfBtM2RglyLbM7L2XtKcU5LhciHOGdcdqnaKmX8BLMEXYt_tq1BcUX1O-bFLGW9yag_VDusaESLAIav8MSQPr0w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Centraliza hallaszgos de seguridad y postura de cumplimiento con Security Hub. Parte 1",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "UpEGhtcSznhwT5xmTSeGcklIdnLm_nje-X8V5shVwuLfnKwsIVIgpt_JrLat5xlUCZWnV-P0YbHCtfXQSBph-oIsNox9FEuLsmC8Dp5b--YGywOLZPni90yMHc8vA35vB0Sr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Centraliza hallaszgos de seguridad y postura de cumplimiento con Security Hub. Parte 2",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "qMErbmLkbfmjGMva4fnp3CHGgRo5R79JSCgrkavtntNj4upHd8iPN2bcfqLbCITCFhaApROAXSwaPfJPiir2FOJ4Z5Lu0NT00CJ3h97sZ5_nUqawqG1FZbTqNcXVUTiSDllC",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Uso de Certificate Manager (ACM) para el cifrado de datos en transito ",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "b-K54Ffetg4fzV3EI5syGrNOdnR1JHCxca53BIzp5Eif6P62soL-Ka4cTWy-Vtbjax-EcQxtfwvS_dkTHSXmk5MFa2MzQGOZKdy769w9ucyoFNDd_LeGUCJvzXnrH9Ovth_e",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - ¿Qué es KMS? ",
+     "duracion": "0001-01-01T00:17:17Z",
+     "token": "YEW5Z_k5hT6H84F4Ro48GsUZFtaqhlaNVV_6jayxttJmwQ_yfFf2wVwM-WlFMggf727di8WMwC_Wdoa4j2mwvz3p39zN06_TY6FmVa0nFNzuxKxjUldjsR1yKfdXqChN4309",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Bases de Datos y Serverless ",
+   "descripcion": "Aprende cómo usar el servicio de bases de datos relacionales en AWS.",
+   "semana": 6,
+   "temas": [
+    {
+     "titulo": "6.1 - Creación de una BD SQL con RDS parte 1",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "bIrExwXxaATRXz3YPUOT8zVvYp90V8z9tQd5U68SmRC9pJT1jWge7n6xe7lwn9Xix1Zdj052t5pPcrpXwzVudEz9qEL3YPul-lnCkiYH4pHisZDBmu6XrW7cVKDxYde-7Ed_",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Creación de una BD SQL con RDS parte 2",
+     "duracion": "0001-01-01T00:11:24Z",
+     "token": "bBI8FMRHyDWvN3xYA-6rVjYOb2nByZVrB9Th_rRV7-UtKUHtMIl1Qj8yjCI92LqbOZL1XtlSc7TOT7oW6jh4ikX-drEElzhLT7sZQEnpBGAzgE5RbIEx1Kb1YNoX1oKWJiWj",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Creación de una BD NoSQL con DynamoDB",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "r0sxFFUWNDnsJWaK9LYnSxnp0qu88Vf_NopsJ0bLWGqcnC-I0V3aiZz3eVxtQRnqrkvlYquyo1m65O5cT17ZPgwdBMTh8042BTSCstVzHqlqzt2bB0sB8-2dBR-1_hDACQRJ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - ¿Qué son las máquinas de estado?",
+     "duracion": "0001-01-01T00:12:33Z",
+     "token": "h7ItM_aMNnAiojDojktapM7njO9ymPFfyBevRHC44iJBGqYcHr0D2gJtBjyilWWCs7JhmhtZ95TB4qjfFDwuoNdmpnmpZrQyqQK80VYpsK6hWi03yXjrUCwsMnA9NEDV4Afc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Observabilidad y Monitoreo",
+   "descripcion": "Aprende cómo auditar la actividad de tu cuenta, monitorear el rendimiento de tus ambientes y medir el cumplimiento de tus recursos.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - Uso de Amazon Cloudtrail para auditoria Parte 1",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "ktOL5Rs3-YQrETBkuBWMyS0OjBvPlG3UNRTEfQAhzg07cts4fllGlmTWPr5YrfVZ-ySXmM5QoOKTqdIHWl1PURUNENiuijwI8LHvmoECYJlQozLM6xFHFbEdG13X82JRy6Zf",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Uso de Amazon Cloudtrail para auditoria Parte 2",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "coorl3dNuJWB8eUbP76_IDKK_d_as0QRv6UXeGAYIQdwqbs_lZBertTmAF4L32D6dzkB9mjJm4JlTETdcOqGDQYrMBQFPaSD5Y1mfaK-RkWHuK2oezBvWj3CPTiTEjEHWl3M",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Uso de AWS Config para monitoreo y actividad de la cuenta Parte 1",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "AYgLOQfBAyBs8FriUcEBwjLyVq_UlRofoRhIb9GG7vFhHZ-VocsMeLLKyJXB2vlE6YKiyIMJ7yD-58rqR9Pl19S-wORgfkDRq4UxuWcqQuE698s7-hioYy4JpZEY45ESyrdL",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Uso de AWS Config para monitoreo y actividad de la cuenta parte 2",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "OoHOLjk82HCgn75F7ihGcg_0nZH0OxgzXPLU5kHhcnUbhl7NgKSWlxkfNiinnEKM-hvYVfAvP8lnF5U3wlhrD8wje2ZCjFQMjDSNYrJpMZ_0xqltb6JCXzfGPE35YLaeDOTm",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Uso de Amazon Cloudwatch Dashboards",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "3Q8FGW5CI5kuRfBGcC9s3mwfraJeyotnMVso5e7PMTdnqdFaMgsc22Xdlh1Pubd-TFqi1n41SQTXo-v_bKD-ShiXDAp6W6azokp3IO-1-iLtu1VcMob35A7xfuLq0-Z_FMex",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Uso de Amazon Cloudwatch Events Rules",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "QEMFIELUHiatwooNwTCfd7G7_z8tJ2Yx8cCSDWdjXEGTEZad-Kg3F-Ll_nYjbzUn_VvdT8Ko8EizUhWDqyY54oQKPzMXgeW0PaDrci4KGCpO5aXugquXlnNLnA4ngEIqJOUz",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Uso de Cloudwatch Logs",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "Xm_eQeI8DAvvI3BQipJ2ZSiNpyxE5w0EUtKqUQURf7AgJH_VWxcbeZkk7pjlPZoUwYrJ2UlatOpkVpeKEKHJ4X39E3uIQp_6GOyg0BomRkuj05TGACdyjBVciymE92trmJrZ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Uso de Cloudwatch Insigths",
+     "duracion": "0001-01-01T00:16:04Z",
+     "token": "M6D8L3R1XLNQZyFSbg6o01w3SUmmIpKEWtH_ufIckMtMjgfa3Dg8ZX73J9mf00SyEcY5kPAMUXf3dU2T8r07E3BCLk2oXPnelXG8gi3h9Z8CqCGWFV5dvG2nZY5Ob35Qh7rE",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-03-28T13:50:48.737972Z"
+}

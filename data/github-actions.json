@@ -1,0 +1,195 @@
+{
+ "slug": "github-actions",
+ "nombre": "CI/CD con IA y GitHub Actions",
+ "id": 8752,
+ "imagen": "3d92edff-6077-4cd6-86c2-62c186e0c334.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción ",
+   "descripcion": "En este módulo se dará una introducción a GitHub Actions y cuáles son sus componentes principales; también aprenderás a crear tu primer workflow.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:01:25Z",
+     "token": "Ei54QwR1Vxr41pQ07b9dR9qOtjjKsxEbCY8EMaypKIXQraM3HxGOR18SxAaFtF9JK5Kf5f6NPbyuY4fJyNqrwZ1avMhaqmy-3RpFEi2E_o0BTqyvoApVrNlCMGHbRDPq6v1WYqQvGV4vwf-8MTXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Descubriendo GitHub Actions y sus componentes pricipales",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "qqD8-hN_S0U174V7ceVTyjJVIyxS_KXQ5IjTjOk8yNj-1PDGnHuOuLIcPSOpyxwp-KUBMXAP1ZE9nIe3E4VtLRWwHQ1EgO2UqJDpd6sPe0Vp862XyeFC0xY6oKiMvObOrkeemTx_Src9Uc9N9UJC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creación de primer workflow",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "7jgGPFxY9tkq8Ut8fvC7hfGkv44D72wlea2oExQ-Cmk6t65tSjgATW9q43a5Dnk9t_Xbhmv9thsR-YOLMZ3-Vpyuku1kalM1-OzSJaJDigcD_iQw59RT_W8dFC8Zd_qjlOGW0OAanzMKQOerXcLC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Generar un workflow usando IA (Github Copilot)",
+     "duracion": "0001-01-01T00:03:19Z",
+     "token": "h7d9iip2uHop6PoCNqBakLkQ8F3TCA_FcatLV-eq0rngiWdAYGPDAYkULisj34cYbSAPpHfzJBJ-RjmSz6LakF4b_l7x0U1EWuUBH69vvZgsqpzQHeBNjYNwPcceNq8VPrhFDk0QvhvL2MybEw7t",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejecución manual de workflow",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "HJv6d_i2GNOH_p6joey9hmieFF4Zlh2Xwbz2f5sy8YGAePOttkMa5Dyputl_NlT6FxncLtMD5BA5BcFcaDY9O-w6crEIVfa0cfuBbygwm_WFN3EWKyH1dDCUXwrv-biNjedFE5I4y0G5aQlzUtBm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Configuración y uso de Runners",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "bjcdafyoPL0UOSYOYy99MXZ2psnJZ7aQWMI5cHP46Ax3E0d3l85whRjGIaPONPLUxe-SLP1BRh7YrstOR0ILGQUt2KKXSArtj-ekHLUYqtXGynFgmcgylY9EX7wFcLW7onwwYFHktl4hJyeTiM07",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Creación de plantillas de workflows con IA (Github Copilot)",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "zrR4VhboKlb_XiZ1-QpKS72R2FiWHSm9JdI4XRZNy4h0UYT29EjWzFukdztxqAc7eKMnTPqgKEdWlMBVyJn8X2kMePdaIPRhJIcxvwbO5h3TKmvTp1FcA28fuDwp7Kaf8ljeUHB1k6OlAOT3tfBF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:50Z",
+     "token": "4T0A_5xqqy7jLOktKiVzM2b-zDTB0EFKj8xA3xA9fvKdI7m9bAReaq7rbpZzFjohdXp8wxW13MKQa4782ybze1YBy59mGpoGnCEL4l1taS0dn2-7f_Tx4eahhSFB_m8RcMtZk9cjeLhU6T-i-ipa",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Eventos ",
+   "descripcion": "En este módulo veremos los diferentes tipos de eventos que podemos usar en Github Actions.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Eventos comunes en GitHub Actions",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "02j6KqyGDX2kGwUGFkVV2ryqCCig5KZd-q75CeISYo5wwbLg7jDuP61v50BMDVArVTTud8RvzXGNvCEJbMTA4ovimYitJTlz49tZz4QZrLJG4i7CbGaOGEeOHGcY7oZZ5fw430Y1-t-U8G4rdGU5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Push y Pull request",
+     "duracion": "0001-01-01T00:05:27Z",
+     "token": "8e6XnwfI-OEPycc4M2wEtA_OkjabWAbCvfXKZL7W-L7bIH_Xp-NFJvzvAoyKwoNKoIKmh3q8F-e8foiJ56AECDuBoYZXQoeCionvqVR1aBhhWtTSQ7-kYmqPupTjUfqLoSMiTnAiV0Tvy3Frzivx",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ejecuciones programadas",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "03gRSTTFujaqwuJseWPlXDHqssLNRQwAAxn7Nt3iY_Ome43iiE6rFZbXL7f7LlfbcqczvRDUY1naKJdvJIasIhscPm5ShqSOg3aY2U35M4F6YUeSSj-5kKibsdJd8ELYKNrH2bKxZGaNuVGfRPDk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Filtrado con Ramas",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "8C8t4p6u3DNWT2BWzvjeE3B02-oawQRY1s-Fx5yosXjMOuQPbcChH35SHJZ5ubKB9IZKAnwOKd3ROiucGu8ER2ZaWIBNXQho-negny9XN_VvOrvTxyuUdGCUnNBPSihsKDYRrv3JtnFrTjwwf4O-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Configuración de múltiples eventos en un workflow",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "4SXq8fceXQb86_Oqu43nQXSIPgLQNWRh4yO6Fp0e5hnHSGZ-EG9eF4bIxg0HkLeAjjciUUJfkprzpmK8zNOZM6iRqdG23V-nJrGXr_cO5PPr6bKr2BwgyEuLqNfGNdfsadGxbwi82D5BHbM7CpEg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Uso de Copilot para sugerir eventos y configuraciones óptimas",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "cqswKnly-eG4PnUo7HkCOaPEr883F5hsz8KtYBkr0F59CdTQvgfYVbbEGdWGPPQWh-z_NqNxa3oFRsyxVY260UIby7aJo1RFJlnnfD9nAKS3BVbHzh770nHoNztVZKJYxMfjOGwN6_FZqt7TsdaV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Otros tipos de eventos",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "SjN_g3fByKIMkxFQIGOLA5nDGldPcS4gCR1LR-i2c4U2hWA71axeD-rQAAOwb0Znk0yx9CM3kehLISTeDXw0h-sT99hf7Z_hy5CVAXtXEA3pHIB7akAc2Ue5HxAKNKPqsz-Or9WZJRuymTzwjGBJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "okLfneQm1EjqsZsnV595yfM3vfix6MFwWjNVD0OQpNkcaV8KWFQP4kQl8f2eTsBxvZitHFYeSSQffTudT69oh0VcgWYkzSv7zZqbjVwZ2ZI5ieX2ECaJnygbQnrCdHoxsKW_mdyhXhSN1Quicajn",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Ejecución de Scripts y Actions ",
+   "descripcion": "Aprenderemos a ejecutar scripts y a utilizar los actions existentes, también veremos cómo crear variables de entorno y acceder a información del contexto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Ejecución de scripts",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "de-LIUN1yvWzhUMmC1myR3k5pAUdB8C1puCX8-fOQmYMLgC3wW_t9UPWvyqsgwH8sEbXh_ClkyzZresVKFQHt11z8q3t71VbrQ4ljJVci_uPBuBsROUQJDlhkPqwva2CsFBk5NRDRrd5ObicSuhl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Pasar información entre steps en workflows",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "ejLRPd5v0CBTpu_svn2eady7P0-XSIGTHQUcysRxpqgmn3RmpEaKc2_e3MBB7IwP3BNZoeUGwWuRG2rSVuoV2uI6QKbsTV77WNZn3MiAnFQxMTMpr47V2c6fIfw2vYlbOByz1VjrqXfEX3pzXBna",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ejecución de actions",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "hbMMNktUwK50Jkr7K41vQ91JZYDYzx755TO7_3KHmZy-CSj9QK5Izxnz58OLa-eqMep4PqmIEXz6M8v2fpgCRmWlE-XUQjHdkIF-POSbM12m8PluQLM8koS1z8w4aYJiqkmTSuAZdO818wFOPng1",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de Actions locales/personalizadas",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "SIdNst4tr0UCKQN6jKXQBIOqherR-0zLn_y6vwCAvvCb6u078xze4ZJqXm9sfDPtuPfWyKSX3zJ1rUJd2s0lINvbsRgzDFmzEQI2Z60v8jbew0WZWmhfX2HK6jpFVWgkv0iyKWZoC4AGODzi_fnK",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de variables de entorno",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "jz7KQYCnWEynn8rAaIoR8XKQ1C0VcaI1GprxVPS1A-PqQ97wDkhkkhz5fFvmyKYGXcfFNz6NKh45h7rtKobWgezQqqGHa9ySWrm83Uv9vFs_7jIHvfLQYj31z4a-sNhBINjYpEMzwbkdLwiiygtP",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Variables de entorno por defecto",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "zlNTrkhtwXDqsc2fTDLglzGtIc0LFhqWM8vt1NXJ1NstA57pCtVgnLIGq1b5C3MUcLjaMvw7cm_j7US64HZYpBkxtVuWWUF-HM99twgCx-sLUQ2JvrBNqyNmpYDybgcATBX1iceh-ana4GI6Kp0s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Context",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "1vPqj3sb87UQorUpoe1vwPDRDjdDhkAufJtGcL-oSf7aRloKNJ2G98KO7FFwLoL7BbD6BNdWYdvXQXt1MPl_91h_pXL2FwyvMnx0roqpW73IHDgMQsbfGq0ETZPMrdY1nQAb9ttT3SWOD1qBhM4r",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Secrets",
+     "duracion": "0001-01-01T00:03:04Z",
+     "token": "vkv7blyONXonCh_0veznvOSDtSYaEVClTLvaIbEP02TV7KH8XyCMNm28cqIVakCtIQFHMJHTDF5mr8-p6oIDbtQ3qtzBtKDwfxK3hxFWZkMlIz1HH8MAOKjEsKrEegRf2KqlF6IVk8h8AvdTQTRS",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Revision de Pull Requests con Action “AI Code Reviewer”",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "Fu8JQab85zp509lnjhAZLirgFe4YYdc-IbyL-31sxHyhhWYFyhYnMRIHYQ_3JwyXe0mc7PnAIV2n0Ip2hSLS4RpizI4cb3xMaVH7TFvuqF0jENiHX7QdZqWHmKN8ctgxXCU5zDze_cGl0BG95AI8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Finalizacion del curso",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "Ieo4RXeiND7p0qOffHMZl4u-dWy4bLhcwkwRSNsoHTcE3MdTiQq2ZGLY284ZP50jI6Ym40Zuzmpa8cpzLCH-StSiQWoi_PAB_Ayi1ZELCO10wphAZZxtu_6noY7_rXpwvjORWXvpK_JfHpr_hVfh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:04Z",
+     "token": "Nok891DtWhimU9fJN-cjoQteykHfeitzYWlSsvje2T8nIIue_imscDGIgvXEdyCA99nRG4tjvm298yQXEPwVihZ0_zufCiu9YXQKpRYL_SDunxVwLhzdJs1k_zbhh5TW2iXrbemSl7l4C5eeuPyT",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-08-20T12:17:32.258965Z"
+}

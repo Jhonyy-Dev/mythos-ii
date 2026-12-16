@@ -1,0 +1,305 @@
+{
+ "slug": "apis-spring-angular",
+ "nombre": "Desarrolla un sistema de reservas con Spring Boot y Angular",
+ "id": 6640,
+ "imagen": "77f0da3b-ece5-4bff-ad67-500ad15f3584.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Presentación Requisitos Funcionales, Arquitectura del API Reservas  ",
+   "descripcion": "En este módulo se explicarán a los estudiantes los requisitos funcionales y la arquitectura del proyecto de reserva de restaurantes. Además, se presentará el software que deben instalar en su entorno de trabajo para el desarrollo del proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "4S65eiX7cNvFkuACvXJLFLCa0KlcXGnbZc00HjhxY2uniMlMUajSrv9QzNLHNl1s86Q5c94mcfNy4D6YYVLTvL62v01qrtmaOe6eGleJCsXWIrFBWof1WnM7ejUhmUSOU5YoyRt7U9DOJkpbjkEW3utQrG0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Requisitos Funcionales del Proyecto",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "xEjzBT0sV0GEpwkSs45Aglxr8bVyk-1PRrUOyxdmAhVE3ge0IDwEiVo8Kg38_vu9G4AF0l0IvGlas5ndR6O6CGgdRIvsRpiESiYb_4eBOXK6rgjD-Zj4St-MNM5-KDPokCdp99mcwCMG2-EOkWnG2hmnWdE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Arquitectura del Proyecto API Reserva ",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "lMrOSSq_yg7-c3gVvG8iM1XAc6cMLqyPLLBoSbEeFcUZY2nEsUSmuCCwVr3ATVn5zT-8QEGjpWYzQlA9FFrbWrCV8w938zMrwiI8-H1Esc2ULQLFmmUaSTmHn9VPPrr2jdQ-8SmH_ZJl5neLrSqmvroacMA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Configuración de dependencias del proyecto Spring",
+     "duracion": "0001-01-01T00:15:49Z",
+     "token": "AjGOrD858S26Ps3dAbJbeKBaf2mmrUF3DrhhPnlPLN2zblE6X1OXAWUX8zRehSAI2tZ_5pRIIjTTGCqTQOSVUdyCKPCwMveioZWFeKOFLcSrGRAl5LOlJpE__msdJMs4VWTPywKJVXxJs_FuLolNtnx3mTc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "H5b6mQEpHF7jEKZXlfykzjup9HGsk5cvohxG6b-99IsDGB4LqwAjYmapmIFuWr4bfdcL24Py0VQ2wGzSf9Idail2-GLb3TYoLkR9ReSjN_ajYpZorNX45hEx2PeGzwacPqlJsSzjyzTy25NpvhXmvcXSveA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Implementación del Catalogo de restaurantes de API Reservas ",
+   "descripcion": "En este módulo se explicará a los estudiantes el proceso de implementación de las funcionalidades del catálogo de restaurantes utilizando Spring Boot y Spring Data JPA para nuestra API de reservas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Implementación de capa domain, dto y mapper",
+     "duracion": "0001-01-01T00:17:12Z",
+     "token": "oy2xebuYoPOGs6gtgupGmoJ0XJILK0Wco1saQHe162XGYPRiB7J3i_mTLcW2rgheGOdHx1QrCpGwBsnh9VjWuyM1IbvK3_o1AUaRR9H2jkbYxjG6Spo2Q81x9uSzcOMKTqGPZizgdbfohQQu7-zoauTYNi4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Implementación de  capa repository y manejo de excepciones",
+     "duracion": "0001-01-01T00:15:58Z",
+     "token": "T8FW2ex1HxWB4CISzvAA6oQ-gpA4YIw_xIvPZ5n3A4bzrpCKkBDroYhq1wXQwIl00uC68WvEc9R4kPPj4SUfMQWL5lXJOChW5ZrmaFckCzVI5PRCl83RHJLfyTihlSkd6rQAMZ0eltvXeslZH463MbE5V4w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Implementación de capa service y controller",
+     "duracion": "0001-01-01T00:19:07Z",
+     "token": "cU_NdWqyOw12EeeCS8D-mBMx0cpurRlGdBjpQ0dkEd_1_5FwkE6N8A6tvkroONS4dBUd9NaxkhxljTGA8q-xwCOt5lPMJ2LqUXaQnsx1fQRTFeSsFV-DxtmCrJhtMQ2chVaU8YzvVLJGsjIOl2EYQwa3qNg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Prueba de funcionamiento en Postman",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "5SINYH_sRitYdnnNCz_NjCaERBKICTccTpMBpYFfsWWUlLnfgisaQLd6sTlzIZMfQ99_J3YRHtlvnjT_1lUYaNbdVPNvn0BoIkGveX5AH9cGBOi2uRxyzqWJUMsLPIMAsQYHTZ6iywBMirJK6SPZc3FQBlM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "IzrfuzgT8Ua4RHhw0UWgglcXOZ7p9y4tQ3JRQDGv-MAYtXjNPmmpZ7TKfZ5-VpWOw1IB0EhE9vg392BsijDuKJkPQY0ypxVmXb6bPfU2zSrgZQjuA5ODG0kVJDWIY9fAQ1NvPkg4M_dUQhAGNxvGMzwjCnM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Autentificación & Autorización, Reservaciones y Documentación API  Reservas con Swagger ",
+   "descripcion": "En este módulo se explicará a los estudiantes el proceso de implementación de la autenticación y autorización utilizando Spring Security y JSON Web Token. También se abordarán el registro y listado de reservas utilizando Spring Boot y Spring Data, así como la documentación de nuestra API de reservas con Swagger.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Autentificación y Autorización  con Spring Security & JWT  ",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "erk-H8AKg-mkzHLApbaVrVdlnuD3XygtV6UrqKCuyJpxqTgNuYZSFzh0pORPabqzh7BI3f7oY-Guc48274Ik6RywTgOGEBtAeyxAQOk6EjTOhXvzDrQc_8_MsE9CgwUEiADSx_KLkqa0khJkohwhSlN3FxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 -Implementación de inicio de sesión",
+     "duracion": "0001-01-01T00:20:35Z",
+     "token": "Gu87UiCbg---6mYStusdjRf9CZg3ZmTJhpBlPYB0JlnvZA_5Md4S7njEiejpKgXeVwoArkKwoxwO1rd-cH8HyHNmrYRE2k0ehGSIH9ePLsJWxnJ_2DlbvRpKJbz9DBbzM4DqUZ-cUeul1RTRDYl1BWFSjLI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Implementación  de generación de token y configuración de autorización",
+     "duracion": "0001-01-01T00:16:26Z",
+     "token": "s1m7LyjnyWogd6trJUUt6CJXsknSSbb1eG9khv_MgFIPZ2R_n-n8PoZZ-UCtz4kDOFvx1ZSLOJ2egQmN3Y_7RJqaDNWJqYopFDpYRMVpwKm00eCLJEf0gHefpXWV68oSsjTl0Z7RlyiQf1_zS4_T7AiITNY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Registro y Listado de reservas (Parte I)",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "PU8rwsNG7tSF6tOxJFOj-rLNR8t7Go8uKTT3Mw6jx2eTDTURsLAY4zW_RNFhmD_mo11ord4qwIJsKvQyUK2KEONua1or9IZnxdZtzjjS7htW5eO6nX2BlB7gMmNPqfJenvN6PySHgZXqb0EFml1knAk3Diw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Registro y Listado de reservas (Parte II)",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "qV2sr0oubadeMBYIkZW1oN0ftGrBFY1wRt1f-sD9oHVzlZPSQXYPnAztHSOFgu0FZiKm3dr86yCDmiJ6yAJD_83P1fJQ83wf9QgHmEh-bUBdRKDMwk63o--Kg_qlilLbYw3-_hjEmGi7zw4x8cYom4KsOCo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Registro y Listado de reservas (Parte III)",
+     "duracion": "0001-01-01T00:17:20Z",
+     "token": "b9LqXprQoGRRv7khIHPorGp2DVCfDjBs2S21m69TXt_MpmrzoQ8GH7-s-sDrlX22WSPeyX1VG4e_PyocblrfNBqYLia9G1sQdQQlta9ps1ui8MBe71o8m7uSMYitK5EDzhpMC8853dgLXnTafJFjgAAWlGQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Documentación con API con Swagger (Parte I)",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "1qgTWi5jju7QGw_AXMbGeJ0Q40AscPjXYOtFmZWU7Zh09wI8IklH3_r3zpQujrFfqFLoqpnx_KNPsdeZbLkopGESIAW2o1BCuDBFq82ewFJ1_94tpGSFT71vlUH3RrXfpxDIPcxdKmELaoKfE5Q4E1j5b2g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Documentación con API con Swagger (Parte II)",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "0PRINwNq-dDxmrBUlBNU_sGmvlwyLJwX_GueAtfH-6BaofYOn7p5K9oVhNymmxdYQfyvpyXnnbylpQhfyNMHyq-5lEykrZBxo79LKslA8zN3U8LcnEXsw0iJSh_CvOIm484sUbKyzxC_SQ6i_6E1lS-fayY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:08Z",
+     "token": "MuVMRGo9Blw8VzZSjM8pOSghhyfYEYwo3JzFj61jQX-cNYXIgfwwzw5L41NbWAhTyYvcNyYALtk20ZxruvX5Duux12reTucVNLtjmIr-TfI_EQzSgRUAHyNV1HfzsASHfBKn30LCzLYcSyJ90lBhh7O6F00",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integración de Pasarela de Pago PayPal y Despliegue de API Reservas ",
+   "descripcion": "En este módulo se explicará a los estudiantes el proceso de integración de la pasarela de pagos PayPal con la API de reservas. Además, se abordará el despliegue de nuestra API de reservas en Render Cloud.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a la API de PayPal",
+     "duracion": "0001-01-01T00:11:51Z",
+     "token": "_SerXlbXEy2QJiNKQMN89R9rK-Nlu2kmg3GsRGlrsdOj_v7jUpCuGaDCY9StOuK5lhwUhOBwNAZa6t3DO-mUjIVveImeC78nd6bB0ZSRT1ubOE8LTJA44Re0AhLAqcYnDnRQxPlDzPn_rp4HnLzVYKLh4e0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Explicación de la integración de API PayPal con API Reservation (Parte I)",
+     "duracion": "0001-01-01T00:13:43Z",
+     "token": "VlDNGEYnEUugUV_gx77m-ViyKnqyTM-zANphgyyuoNj87ZNIpCR_AvRVNk1JDUg5kjd_75KSxGyVtYl-B30m-65eGkgyqokoAEYW0W2OSSBult9pekoXJLzsaVWob7SZh3JUjZaP4TLjSMC1qxv6rpDiLjw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Explicación de la integración de API PayPal con API Reservation (Parte II)",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "P5ZBaky9lbWS2DA4LpUqDNPvhMxI_a5WUshVm39bLdl1k-NvQcQ_Btclh1lAD-6ejanKBW6EFnF_W9WaC5a9CLwR5nQRQpvD_UpkxD5x_e-Wy4Bc-XHoNgebsNKwwFEwJQpTvIdssdeJSZyd4ipPthSG8AM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Explicación de la integración de API PayPal con API Reservation (Parte III)\t",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "kFHcBoL2h-0qeoxvEbqGzrN0ZbrjbwirokefY856X_bBR4bcuYFqXeOxbKj02a7-cgfyLCEOYCWiX_sx5VQdtuGVdjwI2vY3PJFYHIQ0Uk5IAo67SMAeofyFcPlcSS_2IJfNSYn0CE7NFvZ20pqEXV0mv7k",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Habilitar CORS y Despliegue de la API en Render (Parte I)",
+     "duracion": "0001-01-01T00:05:42Z",
+     "token": "i3Uio2Lezj04yxiwLHYfrM-MpkGNATM3NLhp4JXSuEABHXb3J_vmVfqJoDqOnktg-vZdRNLtYKY1UVJbgmLNuCmiJCYm-lUWDQuqBPa9DY9s8IRJfj_FJoWh9YRYZ2Gs3ZECjj4_pWSJGISJvfQEWkDKjs8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Habilitar CORS y Despliegue de la API en Render (Parte II)",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "1va1aWC2MoS2V5piav-IJ4wCARoEIa_fc0DxvaN6BSTyJ8Wrxdtosf_SQhMYdQ1uJbTTmqbChGDIJ_atKdatnctyk5wTrxCl3O4gMRMpgfrzzsx5QyScD8hOEM6QJda8PrjCe-hN_1Wf1PP5zfonBJExXTM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Habilitar CORS y Despliegue de la API en Render (Parte III)",
+     "duracion": "0001-01-01T00:17:53Z",
+     "token": "TLJCgJTkmXg1mSM4g93aP1hYDBJH3BvAuwwAp3sREo4x0lpma5GacMBzEtJ0KeaCwDZCxTppVL1U53qFjA4kTZr41y1vkXTptjYt_vrKNdjbL53cmxh8REGiLt7Rr4tPmesaBTvpzxWd2NxHIh5BhfODRZ4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "79cKhNHZPrhVM7cZo75oGqyiZxW7sLX7MXknkeyxcP_Xm4PnZ-80rEtBoFpdpPczl7pyiyIkj8dWlF0vckRMoMfA4i0BxybE1023iEJbHnj_4WFUOHrqXmvlGObxqmtEFVrTb6l3gAPcEYm0aRETLuBQKeE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Implementación de Inicio de sesión y registro de usuario en Aplicación Reserva ",
+   "descripcion": "En este módulo se enseñará a los estudiantes cómo implementar el inicio de sesión y el registro de usuarios en nuestra aplicación de reservas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Explicación de estructura del Proyecto (Parte I)",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "l_I3O7HUSHG2wVuhKVJgqCsrA_XjoVC-ZAwUEGWK3XAtmNOixrvO0Yyg8rZk0OeGELyHgmsWsDEdvz4gmGMEGl3nQ_ZQIPNaPMvFFhVNX_0-uPxqClTeuOUG1YtxzzHZKjSwk9bpB6tbD5lZn5PGJlqVaV4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Explicación de estructura del Proyecto (Parte II)",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "LGLxr9SwyHoSZe3JoQN1AYZKYfezmStkuPZG-zqNhP4ITgI_5fDjyAKb8n6AUiWYhYX0SFbE7gTyZgtYkI8CtQG56Ci9L_QSv613CTIX4Qpw0zlrOEjo6kmB714_-BIGXe2PLG_-YPnzaHa_XfvHebL6WhI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Implementación inicio de sesión ",
+     "duracion": "0001-01-01T00:17:27Z",
+     "token": "MgEdtK1qxNWDwaWKbcbi9WFY9H_UrcOEd-2o2RafBXFWO3alOZbpBSkIUHYrz4SvDg1CtPaOuNWTCyj4H1tIRw-yIkckPx9GwrIAUvQZz6N7pL8WxwsZZm3VnS27A_eIue1zxHRFDwD_SJfE3JT0aIilcOw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Implementación registro de usuario",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "4HpoQOWwk_N-cQb8_BGglyTTDEQAAa2pN8MT34YK1BFwxJxLB70MfqPmntVtRXB-CeVdEqnZmeIwOcy6_8-qz17a5E5kCuTHEPnPfm4qULdol1QOHjt--mNfkKrRvcWLBHxerMDnhEhwXhtAohyF9sHCjKk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "2HiWurnHE9y3nWdyHUR5XUL0eszmgilUPUy_W7KlhlBlmCmjXPf4jO4FNONCZvL66JzX9DpnsaFSnxoEg1WeOR3KxaElinB12Hs8lbQbgmtrPJXMAt0AwInU5KcOv5cTerw9u6XZEB75fUmBoBIHIJOg_AU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Implementación de Catalogo de Restaurantes y Registro de reserva en Aplicación Reserva ",
+   "descripcion": "En este módulo se explicará a los estudiantes el proceso de implementación del catálogo de restaurantes y el registro de reservas en nuestra aplicación  de reservas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Implementación de Catalogo de Restaurante",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "_xJl7mKQiul2PZmCegJ7vsTe31ZgL4uaXVOvEvjwTAsNxplK3__euJiNKSBQwyyPBem1UJiPqyaiVEqQRyFI4VLa1aoy7ySByYC_Rr_IQSZdsceiI3jM9cBZGV3CWXfJG60rP5WXF8p9m-jQZ-ccbt5o2dQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Implementación de Registro de reserva",
+     "duracion": "0001-01-01T00:17:01Z",
+     "token": "S5vAMSpQQ3lM3VGK6OVcTilg7vtixsCN53BospZlrIxN-dEmROZepRXCGWUUf2R6Ei80ifGh1cp-NEAgNrDj49oQC7hgzA6VELRNgxPOIQSdUX-lgicgAjyezZWa0q0e9i_rvAIYKnt3NmwAw2FrEtuebE0",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Implementación de Listado de reserva",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "2vu1tNYffnIk1-kcb38_lzDI_Wat7oGkAFFR0tht1PWlRSct6ejTnNm3OOdSov7VSOigtAlQbbPOc9of_xXVdklezHX-QeZviS6DmBkcIo81ebiBQ5iFhwO1jMBlQWl-XwbRAcVucz6ycr1e_CsupKPiQiE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "U3x6FHcYYQZFXHP8sxWkJ0fBzVRojIpAJjfwu8aq6GpPhEcHRlhX9Tp6GGqCPAAL4l1m5wjya4YcZ1WtnGSFe17gJ0WJVRO99bYUB4bv2wW8udtdtY_Nvn4CVzqy2JZQVQJFHoKcanzNn34dELqVWounbGU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Implementación de Pago de Reserva y Despliegue de Aplicación Reserva ",
+   "descripcion": "En este módulo se explicará a los estudiantes el proceso de pago de reservas y el despliegue de nuestra aplicación de reservas en Netlify Cloud.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Implementación de Pago Reserva",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "k_L3z6BnzXr0QSJIsFazsRRuczwbUs0qU6QGllJoFGkAEf9ecNXniqeBJqeaj-p2WKccp6rB3VCKOehFF8d-YC4lJMdrViOGtKeRQ_hsiMuT87iMqxpO5P4F5Rrfa7tqTG4xyVUKyKTue-HU9sDogq7hzYs",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Despliegue de la Aplicación Web en Netlify",
+     "duracion": "0001-01-01T00:16:11Z",
+     "token": "BzUHV6LNuVkHV_zGV4b9NikOEPnsew47ttNdauRTmCbG2Y0uaII9OmcBzvYVsvcQFMlEHqLcjxacyIzJx6q38OxdyVpMyRw4KCCA51fcGIbG7NzvnciMU8mX-dcSvOiQqFIKFHY-BWbUWfQtBsq8Dm9anvc",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Recomendaciones y despedida",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": "tubOmeIea5Fe1duntp-UcF96tgVkxszJZGioU8Je795ekG5YiDTMTPpssQi0IkvwWnU48OA9V3MxJQnsI-GIDufRavF2dKAHg5t6Ezvj-iQ1Sw0YkRqzxDNwpt0VZuZYX8Cvb1oa7pMLhwzisZQKps4iP3I",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "HdtD1JgI8h5NQ12QIsxO3JyEaDKV3yAPbFnVJ7j2_6H1XUzQyXivfqPN5fYlnArrLzs_pxeDwmH556nyuZXi08844z3BblRHay_9tM73lcRSmu4xAiRBZrp-WuYXVBmSnzIu7-TN_hfJsouHbNLeLgsDiRA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-08-20T18:02:31.107916Z"
+}

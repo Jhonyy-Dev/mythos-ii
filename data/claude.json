@@ -1,0 +1,203 @@
+{
+ "slug": "claude",
+ "nombre": "Claude para todos (De cero a experto)",
+ "id": 10105,
+ "imagen": "c2cd1949-2537-4970-a64c-5319e4017750.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "¿Qué es Claude y cómo usarlo?",
+   "descripcion": "Aprenderás qué diferencia a Claude de otras IA, cuándo usar cada modelo y cómo configurar sus modos y apps para escribir, investigar y resolver tareas sin depender de prueba y error.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Claude y qué hace diferente a Claude de otras IA?",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "4v8kh6z3IK6Bveo5Gq5m7u48RcNVEyH5ZiP2P4Md311v_-Chh9YStt5ih_9OImFv_Tj6g7w5lerd3WoYxQc1lTzbZ1yABjllQFvYqta4CRAPM-KdQIxyNevalUZ3ru9pte2uYDgyww",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Interfaz de Claude y las funciones básicas",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "dNuU0etgWKpLlRioCwL_kcdjDylOM7HTGM0VMwPJ39QID9TV0QF2CmFP3OmMQ59UnS9zGOiundJCHmQa8rmei0BnmwZHRe4WGpJ_cMg2LBNfqNkAWmMIuhSfTyyidlZ_cZQ7t8QYrg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Modelos de Claude (Haiku, Sonnet, Opus) y los límites de uso",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "TWrtzU_mIELjHurKN2w6B1pvXs4yCpAmRJxfueIwSOHmsPv5EgEr9tpTynShz9BnEYe6zxKKTV7CIoDx0PNRAV9uH7QP1zC6LkTd0mxMOfk9IbA-o8R6n7h15tXTAUiy7KCbOrprfA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Apps de Claude: web, escritorio, móvil",
+     "duracion": "0001-01-01T00:03:26Z",
+     "token": "fkiM4URxZf0xVM-1LnLafKsijwD6zyojceK7OgprN3UVHcAymwBxpVq-u-_XP9a7rPe2BI115cZYLwu9FvUXw4K1mAx7-1W8G2bbhqTk_j_jDg1JitcfjkGj7ifcv3VDN9mEfogRNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configuración de Claude",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "qRiPWwg6GQbb030xW2xdKBC-3RgI_CREczvBt9BXyIzilpbol_En6ArqtZq8P2IZijjV8IAojO-4MNJBIAJQwtE-vwCxD9NcFCL4teP_9BCxRZ-pxYkteMp7f4RMuJvvtSwt3-uDpA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Herramientas especializadas de Claude",
+   "descripcion": "Aprenderás a organizar trabajo en proyectos, crear artefactos reutilizables y usar Claude en Chrome y Office para buscar información, redactar documentos, resumir contenido y producir entregables dentro de las herramientas que ya usas.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Cómo organizar el trabajo en proyectos?",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "SthuecJGw0-3yRUI4jnpHa5pwUEI_77sV9DKkJaVI8NDOOslWD7_FDm6RGgOd0yyd2uS6VDDAwgqk-cVEBPqR5Jf94T-TIXtDEqCEYqmyAP3JwKzWbSb_cFZsPvx__zOKOg4irQRCg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 -  Artefactos de Claude: ¿Qué son y cómo se crean?",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "aadLmCOc9tGEVjmGt9ybylhyFy6pt6VuedvCb0Hr7NUb2o-Bs2teCiPbHFkIUGxMrHvi1DCcR938cFzL_A6NfYEwyYFwhKCzrwLpYPmswJcj_4ipJw0oaNu9EbTVmHAHCm2VZiZGIw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Artefactos de Claude: Excel y visualizaciones",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "kK6i9WrdBs3hTUs7i39V9Wfr_BbOiThyleF96uBLvKV1mGHYvHeNIxWuRqW8vz-3gErOeR_DWwzGvp61gotuftsZ0ODTs2piWDxlsehzJn54EgfFQmEttM1jTKc6Q8ED_vj4hYyt7w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Claude para Google Chrome",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "kFG44lEbEEkoaw5UTDhOQGcqcRow7n8o7AgPN-B5CjmI23npPPT4ouJWg7JbJ_ikgRtENl8P2ANKULZZMnn-n6biPMdf1IMIIe4AvIsOP1aY6AQ3GK5PmEyRa9FHWP3PouzhPO-x4A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Claude para MS Office: Instalación",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "HAa3-MUz_NLyPMnOFW3LpxhRKgb5tRaqe5X4BbiH6TS_TwtIWS2Z8UxkKhQ989j3N5yzvJX0MJg3wsu67n5hwbrq9-QbAgrFnh5hR6IDV-1sdVb_B-ja-yVgpLZd6DEgbY1kf7NGPA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Claude para MS Office: Casos de uso",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "ORneKdSXeIOFpvuoYXp8S2lN_bjkx9VkRpDC7XM5Shio0CZdZH2r4B7cL5yx5xPZl1x-TomZ-uORzjB_ok6Dl_2vMblZPPwf-DMUSBxn1K7rq3LRrMmhMxaWQe28tzh8EXb6PRHwEA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Skills y conectores",
+   "descripcion": "Aprenderás a instalar, usar y escribir skills, y a conectar Claude con herramientas externas para darle instrucciones reutilizables, acceso a datos y acciones concretas que luego usarás en Claude Cowork.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué son las skills?",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "UrdiSa6mU9c-AGBzolFjl5GKk51db-3GJlrBLAMfvQQK0egKMf61Q5gFUwnHMmU1DsDmyoKKFXyXZgBLqZwh9QyKM3VskY55OxHPZxs0ZIWcLfJEjlyH4Yuoc_UAzGlr9baWv5294Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Como instalar y usar skills?",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "p_KY1rwte84xP0yYnEYXSkc3WrDOYOMgDCgDvdTVwcxtAg2XTfXtMlehaqRVIwfEa_DPkouHR1Q9FPFnKt9-9md-0qH_vYrp5H8qh4psNNWp6sG1jJCrnWc0JuY8jn1_C39XMq91jA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Cómo funcionan tus skill?",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "STncPag8EIWM1zieffrEDXennLX4PZ3kEXi2MBPCWsJqiM9TG6aqQQmM8bgpmGDuOz_rgMhzFbH940_dVG6J43c8czmN2iX3yoNrQG3P_yOnD16ZNiwObhykcU_jt-ihdUXOvDSdLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ¿Cómo crear tu propia skill?",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "Buw-0whJ-FU0w6ZruwiHgcErnNgiJUBjOQGFL_0mvuuQIxrfBT6DTSz_oxMTRPCAV37AkzZmT5JoBPM-zjAeIQ23mulm4A8TXidclN3vyEN1GMLZXxebc81DeK_VcGzNP1GT_Q4M0w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - ¿Cómo editar skills?",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "vNGFUedmOH0OeJ252N8muG0P9WBHhaSNJwxieSc9u-UgxGPWwy5PMKMbPjFfMsUz3thbE7uic4oJTFl-f0tbGlniBrDTIZkO_obLcsPo2eM5wDUYmeyMzt7ABz45pYwJeRqt36YXYA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Personalizando las skills",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "bj24-rtltQukG6rTq4sOYa3MvSft8G4uvadBU8_a5X85mone8H7sfFIuLx6Bpl3gruGCQzEUFTsY9Y1vpnTwDV_OaLAMPVw9ai4HeGbIZM0nT2qkmFpcCHX9sg2ejS9rBVWLJjSKTg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - ¿Qué son los conectores?",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "KgUAmdq0UJ7o1JzmEd94j1IpnP35FC_T73oKm9F9BL9gZitrAcoIo8T8phszH50VSHUupaz5bvqcZLtrar4xNvdSiPqGjZPY13vdJdw3R9W5X16CVkYEsmIUpV7T6VrZ5THKmB0_dA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Plugins personales",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "GFYZwd8zi4HCHjFhV9_NfzzY_TCgp0taJgdlSw__gj09QiqxhdwBtlQh31RSHtxeD0wyWmthwDTzCCJIkrrpWUfGAwc5Z2kQLUjb9fFgAXrcb8YE-4kukvnqhAahoiN50ubXemnpcg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Funciones avanzadas y agentes con Claude",
+   "descripcion": "Aprenderás a usar Claude Code, plugins y tareas programadas, y entenderás cómo se construyen agentes que consultan herramientas y ejecutan tareas de varios pasos con menos intervención manual.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Qué son los agentes de IA",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "Xn1v14xT-gmkA_CPoyAuPYEutxYOyE_EmeHamfhlk--gcTLc4q-JiUfA5pvSucqdGOO79shZlxR_ZnNaXcdB3s_2WFS4S9sz0PJ6sUa06zXuTBE9HEf9Uk4oFaOi2zBZhd9_bexMoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Cómo funcionan los agentes de Claude",
+     "duracion": "0001-01-01T00:05:02Z",
+     "token": "muV_nO1WI2I55HiiSwrbIACT0r_A-kviqkXpe8FLz8IDlTr6VnLbQPLMpxgARVIErsReUU90i9DJA-jBRPyN5wezDeugj7kE_gPqCJQXP09GlHTKjsho8uAKa_Wn5XShz8qDzcpS9w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Claude Cowork",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "4Acfie-cbi6n0SOcjiDUPdknbtTmjZ8hdA6PuEIfDoKap36pcK25VAJwA4rbjt-MjjWxw1GfVkYpipZZ5IYo4090mNG9ZI7pIKoMchV6dWAuqsLBBxIoDOv2AvsSex2DzDQULySaLg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Claude Code: crea tu primera app",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "zrTXa3HVZvgetIC-6FTZEOiKyQUKOY_OO-cI9tqfTHMOqLehI-Bbte4jASjmbQ6n2CWVcul01-biBZ8G26224I5m3cNWMgdS1bLzWODAmYlH5KkJipxoXLXl5oj56BnP9pAnWtSA8A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Claude Code: corrige y mejora tu app",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "gt6tXKWbkzLNGoWZulaou0fF3zFUTDtOi4_qE_3GNTsm4u1PK_HlQCTq58cqWpjdDlAdZKX6xMxnE1rsLwYAOJl9_RuSO1c8bbzqQX4xKfk0H65sRUahbZZ-DJhrRvFx45bNIvwP3A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Claude Design: fundamentos",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "54gYYNkczMfr_HvO3JX2ncsgFNhDcBPy_piHYVrYA6GOODw-PKtPjmZSsGH4O8-T_wrf9ZhSU--It-kRffgWNbNe1DlZVcYJGehVEr2UR_v7Nk-6mZPujqksmv9yXdHg5ujjgYxVNA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Claude Design: proyectos",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "198PdrCDkjbD4-h5Dj46CSXBPDfVThgmvmAjusHN3poG1j_KiFFY-L-4NIjqnEBlq5eNxbtocBgXKTPNGAIhJda4iJROU-sRpev7uWwthJJY3cuwuXklWy8IJVo0dE-P53DN94k6ug",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Tareas programadas y rutinas",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "XUDPuytmlUqojon1IUes_q6JcpKHFNKg7V6tzHfSzLDC2ep1neMU64HO1nOSMdo6ggEdyS9lKqB61pDBuk1ZlfsgG1C-TeWpzOaqgZetKe4Aa1FhZ0OlGD55ZzA_rMQhgwGKcVQurA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-06-08T15:52:51.714839Z"
+}

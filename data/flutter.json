@@ -1,0 +1,323 @@
+{
+ "slug": "flutter",
+ "nombre": "Flutter desde cero ",
+ "id": 3704,
+ "imagen": "3d535c9e-e812-4f6a-afc2-be7107c992b9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Flutter  ",
+   "descripcion": "En este módulo aprenderemos sobre que es Flutter, qué características de desarrollo tiene y si ya escuchaste sobre flutter aprenderás sobre las características principales de Flutter 3.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Flutter?",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "ptH9UgsEDCT503gTjHJIVlWwJkT4GNidW8DR5iWmV792H2GuLGWFfAlieVutC8ajkjP0lYuueMkWq0zw8vBSx-PtCwTI8AXssVAsmyI9UjPODAS1ki1FpHZ7l9Ztl7Kz455gB2qmGw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Flutter 3 y Dart ",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "bB59IEqUIu5hxshXLirDlVO3N1bWpQ5vB-0e-8mveHBqf3EEziko4_vsb07h1DSUTXq7Yhkbyy29dIzrU4bUOxukyjfrwcUrx1jUN6mf-HezlcztlMXZPKwZZ83FdEBOAgnV4bE6nQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Herramientas a utilizar",
+     "duracion": "0001-01-01T00:15:44Z",
+     "token": "vq-d4XWQ-7oj4S0mZcZB_5eRWECcwdCmfceZ0WbkNz-FEhUHhSi77-KdvVAKFdJfnRQd0awWRgW3F3YcvLL4YtWt4j3GKKGhBVH9-UR_yT9pJYUQRITlTYTeQzTlYMJ0q3n5WjgODw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Mi primera interfaz con Flutter",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "AyuPiJvi5L3M7v5QJElPHwwGCHRs5yAFkNI9A0aCLE-y2vzbXmaPotyAhzXLevLyNOXgvnWXaz9SJw726ihrkcMnN5BVChhhUSGyrNXJzNftnufmgAUKd3BsSL5j_OaE-GUKBrL-Dw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué es un widget?",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "oYFGlGYu1ZaBJGyXawHMRF6jeqv5VC8DBVBfFB9dBwtywUo6P2h_sLF3535BXKZKcARh4ZKqWHef1cTMuPazd1tj16z4R--XU4N8ufg5Xk-Pr1iQc8iIe8IQLcYyr54iBLlTydGxpQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 Instalando Flutter en windows (Parte 1)",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "H7LWvWGjqG-yTNM7jADf-LsS2vUPPdpUUD1U773m5SnaKglLqYROOhv0i5MC94taRozeToEAn-ElOOYOrWGI_uZF8WBmqmvk4j8BryCGj6peSSRBsV5O_sfsF7i5fvJqfUnvRoA4aA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 Instalando Flutter en windows (Parte 2)",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "9r43P9NgthcBWzM03RSJcVUDeSgvr0BEXBIMSuYfaBhI2Y7HMhkuIX7Hk6ldVR1Kg67Sds6GMWtXg_hdMSUCbiX6VwPwAr6G1OmN9iPdv_DxMeiLIIf2rWaBa_imsFafbsrBUyWl-g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Proyecto Final",
+     "duracion": "0001-01-01T00:03:48Z",
+     "token": "tIgmEzU9nXbBXVCRM1vedJK1vUVP-jezaSd8jcMgAMfXDUnI0LJbCITcbTyKVP0rDTQF7dgCyuVsJOh22ovqedEqF4xG-OKn72lo-jxMoI7sFuLfvFdQVLxpZ6nNRZvIzXDrA3eaLA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Desarrollo de Interfaces ",
+   "descripcion": "En este módulo aprenderás a implementar y desarrollar interfaces de usuario utilizando los widgets esenciales de Flutter.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estados y Stateless Widget",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "9dl7Z9M8g6QiYQqMBDI4oVn6m8dtwOaoWjvKfO0Msm4drnM7MA19WvEQNHfdQ3Svlmw03bSDfIgVSyKGhK3aax7WjWGa2_HH3Y2bDv-0DSYW_T9v7-EyNyl6RwGNZM65RWJH0Gg8_w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Stateful Widget",
+     "duracion": "0001-01-01T00:16:48Z",
+     "token": "o_KUAFUDexZCrDTCK_H8GAmGHwtK9k8JfNehUVLm1GOv5U0F-mR6pF3w1YktXCXZn-UJ-5KLgPP9dfuAxltZkgcs3Fiy-28cjNkbZYx4z98G7EKB0_0279K8scgko8JOlWfCXsY4Ng",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Material y Cupertino",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "ZceHnikwXy0RpC4Cl4xwtWvObTVbtfi6ckcq8Be41RGse1xhOt8yyFjyNhJ19bwD0YXy0oRI3mfIudp6sq2xT0YzqPxqUlKNQJX5H53hhx1FDpyyiGWNGVQ6EVCoJjn_fNKJ8RAoAg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Scaffold",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "I8hFiEbQzRmVFbdok7U-7gOvxmhLQelgQByEq482bm4JHvZMdMQSWZ45goIBCGsQS4xc06eyzkRMmJHCxXYaVq3H7lPcO09PbdYuwkG2QFiLmlaW2qLae-QVeydLl1CVKdAy7ntRuQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Widgets Básicos",
+     "duracion": "0001-01-01T00:16:46Z",
+     "token": "NikTlwDTfoEHUkQlmkpChndXfwMyOTYnhg8bFhizVPNnLcEf8FWirL0EdT_JI8W7ytCM4XD-9fmZ-xaHlU8hkY8N7fkcfLDxhI6uS0o-yQN4Gc0B8PHxj9-CjKGp7x3yOt2hXse2lw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Widgets de organización",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "BIYCxM7CMm-wSYnonHJ-tgzZeo_gPnTgtIqJyVhjjvqiOeNWXQc35_Of9s4PRIiayANy9UCS8wRke3Pqnw7v1UmCBOzj8DqhdE2EE_b1ZpVl23trKtjA46vAj225VMIP-EZdN-Eo9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Widgets de información",
+     "duracion": "0001-01-01T00:12:04Z",
+     "token": "A0TF1kpt1Nzu-o_fDkvFIkN9-Q94kUHsif-R6ORD9ez-xTxPMhmZiEcQYu_JwZQ23b87jBhIY8J1i07VMt5d96DJtxOMmtRRQiKacdhnooranHF8LeCxsb0x6TNXEoMY7hR3ssJpzA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": " Formularios ",
+   "descripcion": "Desarrollaremos un formulario en nuestra aplicación donde aprenderás como aplicar eventos y validaciones a entradas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Formulario",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "7D2y_oUTh5QdFnLbbDohfEFQeHJ5o_SLf2PjMzJZvLK8zvYWCDc94LTHNkwv3t68JsbxE4-xclDmVvZmjRRLDTDF_q4kwbU3q88b8AallHQEROGWe4D9V2hRyE3_eW6GccmV46D4dg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Entradas de texto",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "0dEmsBl9zwLVXTP_mx6My80_wiBj0ukiL3AN_q0M0bfP_yRchfYxZQyU3P3JK-0PW1uh3KDScRn1T-MbBBuzyM7dYmNuzngLqca6afpYABY_KXW9Wc3px0idVI6d1b5rJByk70ThjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Checkbox y Radio",
+     "duracion": "0001-01-01T00:14:40Z",
+     "token": "AYD0GBnvclbXquWVP0-8YUupOvX1AxrkAYb3AfqpEKJAlyKRnM-Y7VTdw_o-aP3amn-za-zxNh5ELvQqZ85UfDOpKXO2OEOZElsHpWz7V4uULFKLR2e4TauZ74bojYcGzknSm5jGdg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Selectores",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "zOrC24epiHYLdP43kNIkwdFwltDXKEvO0MGlUVG-5iI8tRc3BmrTX8B_-eeKzsP3-fUlBrjiMew_6noy9aItUCKUqFvir8GAZ556a3bqwNZk4-GGGFKYRUz_ZrjAVMJr-H-NWvrPgQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Botones y gestos de usuario",
+     "duracion": "0001-01-01T00:12:33Z",
+     "token": "7ZwK8G0BS0qpTUJAp07-34JkG3ngnOe4KOOX1YSM1mbz-UM1jz40TdLDjY8yAWmvgnkDCwKMY7GV_aQkQ2lmgmoVZkSUs6YqAbDTKXeyv-6My5GlCEwU9qP74JyfajHtN-MUJHJ_kA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Validaciones",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "ky8eOntgZ1oA5tfQGk1zUNE15QFAt2XrHoghZyBgJa5qaX9SZznRVkwh9c1gQ1PLP6tnXBIO7_JP6_NUlMXRfOMIG_gi11_AwJmUiCjo2hRvbNta6sUBFPqRLDuOPrPLN8bC15aDog",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": " Eventos y lógica en la aplicación ",
+   "descripcion": "En esta sección implementaremos lógica a nuestra aplicación, como también aprenderás a organizar de mejor forma tu proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Configuración",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "34UKdZkNhp8d7Cd0-6LGQWnc_BjloJtZPqO-Tk3LnOKsWe3BeqMvnYV-zN-0dt3Asgh53BX-IbeWl72rhLjWI2JVKsL_faoR_-0utfdDgHyR7LVXvl6pdjEdL-iyi0UtSry4qpdl0A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Navegación",
+     "duracion": "0001-01-01T00:22:09Z",
+     "token": "OGh8SdzPWh0v4wCogyZq-6dsVhWwHBKjj6bZktEMdSC747R16RHbcaHuc7M3n1E-8QQ_HHJFts_2eM18edmT8eGlYK6azcDGeRqbGYWQzzZ7QrzVN4MmMnejS4GbaC8c4cM16cI2Rw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Flujo de información",
+     "duracion": "0001-01-01T00:19:26Z",
+     "token": "ZRCmvajzO7COql_OJe5FT_fesUfK5zROsuFDEcnKbFje3rPCvQfZTWq_fbYxb9GNReVvt4E4bZuIzJeDCMZUfZSzZP9ndOUrfC_Oje5pSfBG_rnnEWVtRRX8ALmn9R99t6YoO56fsg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Lógica de negocio",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "YwgmAsY0WKcypXm2VWW1ANz56qrwhGov2NL2yOz3-_9cn08AkW1ahp3r_9P3NMorqLOwqWNKWSDVNoBcTc3kIzFo5rR9FaZzVN5YsiSYRK_gslYena3jqUgbIRYX9gYaXE_Mg_NpsQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - ¿Cómo estructurar tu aplicación?",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "GoR9yqRzmkSRrASMgUmAynjBFk1AOI8jqpXo9_Cyb2kAhJ0iFJu-fboNVv0z0idu876lqEqtx0mHO-ng07p2Vu1fvvEwyM0hLLOnMd3lCughWcnFb2j67suJ_sumktjPqpIfOcJK_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Administración de estado y arquitectura",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "wYVe8iu3x5zWWFvYHe9F8nxLkmDah4OLw2XKTaExzMbY-9HWmdMGYdk9bineJWakrj8u5HMTL-FhaGdpSvGmYhaYWRsTXcrSYIKtq4m05wbjDZQCVvB4zCSgrFi_vfH1He1YTDEgkA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Pub y manejo de dependencias ",
+   "descripcion": "En esta sección aprenderás a administrar librerías y/o dependencias mediante el gestor de librerías en Dart: Pub.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Pub",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "pYTVCtT-L49b8SExAAAafGFuisGnOWoMqDt440-j6cXIpCJTApvX38Tz8n3-VUZFfJAIl1P91B8h8ek-1JR9sQZNgN6XEgxSGUjfo3lyicSA4lBINf_Hi3m-qeYEayOpLtvuGgjyFw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Imágenes y recursos internos",
+     "duracion": "0001-01-01T00:14:24Z",
+     "token": "o6ADqCQAbazojtAYV2cFTzCWk2hBw7f84XfBeChwKIFP7RRwYOa2Rr18C_neOfIwBY3HRLaCFsMDgk31L5X11S5Ur3XM7lksnx2_OBvN9XSVye3RHaICVJH5i-1ThmFblGbJpmpD2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Recursos externos",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "e1Tqj0E8FgnRysm_zE8qRc-HBvPnNh_GKHPwwXFgegWg-klqi1K2dAv-kXxy1Y6r9qMorKl4mk4FKK-m6nDBiOG5j3EfVF8s-Nny8d1QgwV-0UexdnUVvUcFzb8ZVjEbLO3ZV5rkjA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Gradle y Cocoapods",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "PEuz-aQnbGotz3x29-p0wW2wN-p-7gKPoMUf3jO7mIwmHNmlI3BIflN4LzKSS6ooLb1gJEvTgSiFFhumzoOygQz-haJEffkGjS_HcznY7EmwuuBbxbSEIAC85lskdDO0FwO4lN4mhg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Persistencia de datos con hive y shared preferences",
+     "duracion": "0001-01-01T00:20:24Z",
+     "token": "9i4DMWT8XE_yj2v74G2aGxhIrRY4m-JgIkTFfXsFirdbvjuH3kk5rnvYUfbQ-pCI4Sf7lGtkq7BD9yrw_wcPLc5GBxtB6UiNo3f59D6CmS3K-XIpGIJAZKA-eKIKxavjHzD2rCdh_A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Http y consumo de APIs",
+     "duracion": "0001-01-01T00:12:28Z",
+     "token": "y2VSda_2Vo3mRJ2LSNngUejDBB1zP-HMimE1mSCXJz0eA5B2ARIDGS6kivpmYn_O57wKYIwZy7dBmcEm9NnTKN6_LK2btra_tZpSZoAInaJnFHyLAgD86s-0fyFsWDqIO7bZcmTkMg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Proyecto final ",
+   "descripcion": "En esta sección daremos uso a nuestros conocimientos adquiridos utilizándolos en el proceso de inicio de sesión y registro dentro de una aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Pantalla de inicio de sesión",
+     "duracion": "0001-01-01T00:27:04Z",
+     "token": "qKeYjTmkfdiTg29qKKLcpiq3CsY5392YZO1Qz3W4aGyrI0QhNZKhtO9gnnes5IVWJIfoW0SVWYNaKJNBbCAYV66rvbivVz5x_PvvHqHDgmQpGdS7VBu-0DEef3CcoGtIBDt66V4foQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Formulario de registro",
+     "duracion": "0001-01-01T00:18:20Z",
+     "token": "R_eyaXmCbUb-NQUIknWbNQnj6a04gYLtl5z9C9xlLpIQcNYjEaPpOqqknaVPsuq0YbbkN6OZP7IusScZc9iTYoch_fEQs5sMXTbzwWPTwyr7E8O0RTxl0TvvC1uu3tH_6VuZ22DbCA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 -  Pantalla de recuperación de contraseña",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "x4ClciPZOYZ3Ui6HF-JRl3DI3kYybG4CcrINVvG0hYwnx8qsTza8Wf5PixQqLIo1Gjnm1DVqNIrJ33L_Eo7339uW79vlVgXj6Owrr0rLCYmNq6N36-v-LTN26FUsFznMqmxrD5qtIg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Conexión a servicio web",
+     "duracion": "0001-01-01T00:17:52Z",
+     "token": "z1qpLbQiQ3g1t79H6W4DxFgo3G1OVsfoJH9gKcaEOKCyzgZPNB-jWQMdUTQYuEN-ipQh12YskuIXDJnGkR09NihpGx6AwcgT0J_FokIqI5WbQsxzjA9wHZpsyCTHiE3NCzL8GlcDww",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Despliegue en Android y Despedida",
+     "duracion": "0001-01-01T00:14:08Z",
+     "token": "2R8ZYVT2hlcNQ0HxmY4goeRJ_C85x-pZZhLztzunSyUksEtukYacf1u2IPs_hZR_pJOlsqbFvo7M8IJm2m6d_zjDa_M5mGlo-7xg0khaFUY_Ziw_RcawS-_l9XO4-5ZCFV2KCPt2PA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Navegación ",
+   "descripcion": "En este módulo nos actualizaremos acerca de la navegación 2.0 en Flutter utilizando GoRouter.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Navegación 2.0",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "kI-hcp0PMv07c1zwSBZw-vCKr6879hisdv-G9HAancKY_MXpFRYQBLMacOVu2sHYwJRKi7UkGUGmS6jNezJTx4j2ITw7zPZe1h3o-cJUQw2jtsGbdhC_KfKBwIVKDp71RL5VvosED6I",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Configuración de rutas",
+     "duracion": "0001-01-01T00:19:17Z",
+     "token": "Z_6UmXoXdmvgEN1YwtzXbd79UJa-OuotegK-7k9rxYWieZMXlVvMQ_UOB3xaZ2DSOcST9DoPVmq31J_pBbpkMDrUPjfdKcCifbGhr21tenNVg2K2AUAGsZQxcxFi51yNARTkLs8xmqY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Observadores y redirecciones",
+     "duracion": "0001-01-01T00:21:49Z",
+     "token": "aZEurz6r6SrHH5doR3rWQJABzozE3XVbo_1CfWAgJd9SPxXsm6ggLahH9WE2q1acONftEaWIl9pHdVTtfuopYGV23BA8uNh19xRlvx4bw3CLX53I7Y5qrxykIpST3Id7EnvDKQrGOAA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Deep linking",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "FayRXkbld9NmmmM0BLGGZlp93wcSizfSCAL46mHPiPq1W-b8O6ovPGuPZp4CHmoSOa3WmuTIR4h4hZXPxg_dvYJ98LCMwvUO17ApkytoJ3HJKNJQOVTEpna2iO1O4D2wqnJUFEjbaKQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Transiciones",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "kCAWxY9QhmG6w68fqtbavJ9YtlikIO9me4fQc6h3Y4DqKCUSvMp4BkbzupBjibk4ZUX6pDgHfaGCHiCAKY9xvdoockdgEVtL1XZxuUzElSl6DT-8R8NrWvHfq2POn0iBJLyc3b4nBlA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-03-19T13:17:52.984468Z"
+}

@@ -1,0 +1,113 @@
+{
+ "slug": "claude-empresa",
+ "nombre": "Productividad en la empresa con Claude",
+ "id": null,
+ "imagen": "859041d9-a88e-4bf8-9c27-3a7653907e76.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Deja de hacerlo a mano: resuelve tus tareas de oficina con Claude",
+   "descripcion": "En las empresas se pierden horas cada semana validando datos, limpiando hojas de cálculo, pasando información entre formatos y armando documentos copiando y pegando. En este módulo aprenderás a resolver esas tareas con Claude Desktop, trabajando sobre tus propios archivos, y lo harás con método: planificar antes de ejecutar, en lugar de ir a prueba y error. Verás los dos modos de trabajo, por conectores y por carpeta local, y harás los ejercicios con Cowork sobre una carpeta local.",
+   "semana": 1,
+   "slug": "01",
+   "temas": [
+    {
+     "titulo": "1.1 - El problema de las empresas y cómo resolverlo con método",
+     "slug": "01",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "demo:claude-empresa"
+    },
+    {
+     "titulo": "1.2 - Modos de trabajo en Claude Desktop: por conectores y por carpeta local",
+     "slug": "02",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": null
+    },
+    {
+     "titulo": "1.3 - Excel: valida, limpia y actualiza datos entre archivos",
+     "slug": "03",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": null
+    },
+    {
+     "titulo": "1.4 - Convierte entre formatos: de Excel a PowerPoint",
+     "slug": "04",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": null
+    },
+    {
+     "titulo": "1.5 - Crea un reporte ejecutivo a partir de Excel o Word",
+     "slug": "05",
+     "duracion": "0001-01-01T00:02:46Z",
+     "token": null
+    },
+    {
+     "titulo": "1.6 - Deja el copia y pega: genera documentos desde tu plantilla",
+     "slug": "06",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": null
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "slug": "07",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": null
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Deja de repetir: crea tus Skills y deja que trabajen solas",
+   "descripcion": "Iterar cada vez que necesitas la misma tarea te hace perder el tiempo que querías ahorrar. En este módulo convertirás un flujo que ya funciona en una Skill: la crearás a partir de tu propia conversación, la pondrás a prueba, la afinarás hasta dejarla lista, y finalmente la programarás para que trabaje sola.",
+   "semana": 2,
+   "slug": "02",
+   "temas": [
+    {
+     "titulo": "2.1 - De la prueba y error a la Skill: por qué iterar cada vez te cuesta horas",
+     "slug": "01",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": null
+    },
+    {
+     "titulo": "2.2 - Planifica y construye: un dashboard en Excel a partir de datos crudos",
+     "slug": "02",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": null
+    },
+    {
+     "titulo": "2.3 - Crea tu Skill a partir de la conversación",
+     "slug": "03",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": null
+    },
+    {
+     "titulo": "2.4 - Pon tu Skill a prueba: valida, corrige y afínala hasta que quede lista",
+     "slug": "04",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": null
+    },
+    {
+     "titulo": "2.5 - Skill avanzada: conecta Gmail y analiza tus correos",
+     "slug": "05",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": null
+    },
+    {
+     "titulo": "2.6 - Skill avanzada: resumen de los viernes, con el correo listo para enviar",
+     "slug": "06",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": null
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "slug": "07",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": null
+    }
+   ]
+  }
+ ],
+ "pendiente": false,
+ "fuente": "ed.team",
+ "creado": "2026-12-16T12:00:00Z"
+}

@@ -1,0 +1,253 @@
+{
+ "slug": "nuxt",
+ "nombre": "Nuxt desde cero",
+ "id": 6145,
+ "imagen": "d2891f36-8bfe-4e8f-aaa6-ada802b312ea.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Se explica que es Nuxt, para que sirve y como instalarlo",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:17Z",
+     "token": "ag09OGR_m3OJITiydh1A3XLzksHY11otGd0xSrOJ6zK2ipbqASsHEe7rgXcqf791W7s3pwW2tjd6z7MEh46W3sdIfEuAeIdMYI5d5cYhMpiZ4nPcFHX4TpotA8fx4LjQ9RQZcg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Nuxt?",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "oXhcyMiViee3wHNMVXK68zysWCZgHAWoImIlt4kE2RMnW_FxZ9KSqxa61M2brBdw8NZobiD5AqPr8luuGK1MSLWtA4FttHj9iiH_haypCl-5Y6-oB2XGVzZ-wjqJVVebgPpRJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Diferencia entre SSR y SSG",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "rULftQFgO0Kkfn-0zouO5KMsWRHmNWA3lXC27z4JMBdyNCr0_yA2k0axM--cl3OdvbssU5_6l4kDE5qMhddLzWbxzqe-gl83nPkEJQwzjyhGxhhuFKT8vowOJlpfXgdLjogh_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación de Nuxt",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "fy8k83Xdsr-pidJXd9aV20y96_5ToYu7uuMA4P2tcv1sLA0AhB4K6KFyY47PjEPB9b33OXLRevAlb44_o3d-tRDfq2Ad8QiJgfG1b6CRnrXjW7NPfAbFH42Pevr1T48lrAsxng",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura de carpetas",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "L99nwvr7I1Z6UIoOPjSBQvFIo9MhRJQV2MIIs0reI230D9ZvFjt-f9Zt3TJ60-tkEaiDVqjvL6ZCWbNYqcUjp5WMNK6apgg8pPb20Yb6xrkPBbXbdWwUuJWQXFJrl0BuzkbfEg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:15Z",
+     "token": "yA5FCbyNDz35R9VJrQWwYp_mR20Hm7Fwtxeg4OREsfp9yu2tUAycg8dliDBPEbjnQs2A3K0AGEN9C1SwqUNyXLezlYNgssCKsxdxY-htgY1CxdvxzLWjbWS8Clr0nhERTezIhQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos Principales",
+   "descripcion": "Se revisará las configuraciones principales de Nuxt, así como los conceptos necesarios para crear una aplicación con Nuxt.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Archivo de configuración ",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "Mez05eNDr683iBICc6BxCR209od42uMD84eFtcGyJsJuICXjfz6W5rW9trs-FI-QX3a9AGFRnyruyRTKU1yAhytzOPf9KXNgLn-iM6MWfx_cYpDJiqFkcTzJcEbhjPfUWIJ-EQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Rutas y navegación",
+     "duracion": "0001-01-01T00:13:21Z",
+     "token": "MfNWzZPsQlhL8JfhZGVw0vzTug1puHDq2AFbQJloH7uKvblcnDVqCKe4pJQ0qWoIcuG24gk5pec5xV6PunjjO46qHyDnr_eCGwJY34FpdXzJ88dLisb4-fWxuYGA6hkZSbPvDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Componentes ",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "QHoOncjoJ8VzX1squFumQMHLs87ky9QthiuhVcPwTkASN7e0VjaUHLAg19yZEe5SJK3k2Aq4qp_uDaToIdKJS_0l4cJcL6SfOJ96oi_YL4iSsgqQBSxADEkXqIeIHG0IrsC2BQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Layouts",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "yB2OjgV8PjfGriSDAm2dNirCRrRmbxMmWM_npZejVrdBBx0S8YsaiNvK8rlEil55KCmyq7MvfSOaU6v-u3V-6ynD9970HjMaDGnfpKAjo_pZZ3xbaBU80IQInqdQd0iyeHpqYQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Manejo de Peticiones HTTP",
+     "duracion": "0001-01-01T00:13:41Z",
+     "token": "KRyjHfY7VpjCNsgMRVbXcSiGtYYSDLVP3FIO6mknfavR3YiPHYJMZVVeAQm-ylKW2g0pIImGDPuEATFn7-n9ybrtPHYc2wjNEp4RrM3AXryQQo5D7rithlXNmiR5TSgagK2DdA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:40Z",
+     "token": "u8lsuO6Eg8n2n2ysm5IWTzKM-uI0CVG4F-K5Ph3I-4W2jaoLZazDPc3Now8SeQQA_EsbffTyDiBdDduMoFErmZaDQOZM0mo3d7VZq-5RNc0OgxCCSqWJavO_goz4to3TwI9hZQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Assets y Estilos",
+   "descripcion": "Se revisaran conceptos adicionales de Nuxt como los Assets y módulos, que pueden ser agregados al proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Assets",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "-yxE-aN3VQuSYDE1ufAcHnl_MH---1jnudcjBkNJaGnw92zniecqkDDlSLT1bREz5feYZY_GQDaxs1ExmqZ75mLH1vrjQ3kH_BD_W2Nq561NyjZU_iUGMq891rpF-tAdh0WP3g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - SEO y Metadata (Parte 1)",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "UL_ewvfbfnnGlt-3hdwXT0RaXQgMq-k-sDyNwo63YJF-4FoafD8Wd_CEg7fvcYhshM7dB1AaxaT56Bds4e6gG6N0q5b8YSlHiTEXjdLVcYsbSwKG_g91K_hQ7sfUmQYZQI-APA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - SEO y Metadata (Parte 2)",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "0FbhIeJcr8yoW4evKxJBlasIDRR45onqH0DTQR60JDs8qrlHpSMPbF7lc2oDKb0g6jtIQdVY0-ZiWfWzP1Do9En0vMkjGfModsE-9_GaYH1jETRP4Gh3KWlT_o1jcAc1CYyFsA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Estilos",
+     "duracion": "0001-01-01T00:13:23Z",
+     "token": "8DsHHPrpMHzeCMI34JXFsfPXCQ_nmrs-fwSAvzam0dKMi6izoP0xLF-SAJGhwiHfOUB-1xvj8kO2dRpsiRV6QAeCO-5b2ritRHfO1DNItAhJ1MvmdgObWgg2FXDX7IvUcWb8Dg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Módulos de Nuxt (Parte 1)",
+     "duracion": "0001-01-01T00:04:31Z",
+     "token": "laPproN4t2MEXkmPBNbf9ODNmTr7mnBX_0lCy3f3JYqSujIFZVGPgirbClfOMMDz_5cWYdFpf3MdCc1AffT3QJY9XQVkDFlfa5WcNFmt8xaItj8SBnosuUuf9qGJ839VdrXq5g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Módulos de Nuxt (Parte 2)",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "3Ev-77wzclweVPE_38FUKGd9zi6Dh7Q1AELkxKZTlrA54ToFlyWbtjAtt60BIrHNtdPHB6QQroGeZ2rtksOUmVH2gGe-N3W7RVLcCzDgtyE2DENFqYy90J7OdhOPHmkMR1o4Xw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - NuxtContent",
+     "duracion": "0001-01-01T00:13:04Z",
+     "token": "A89hkzmd0T2AsS-GOty7jMw5uZqmNs62qK0AZGUY-8O2eo4X53lO7qkcnp65O8Ba71hZ9T-8XSo887HwXs0qisKNVnaho_c5qdnO27gAdkOLtKrRBpgCP1hbiXnQ5rR8U5j7VA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - NuxtUI",
+     "duracion": "0001-01-01T00:12:05Z",
+     "token": "PAvL0TJQJ_iTSXLHbAtWQdxVWJ6bqtg25x05LLo_DTYA1ouXDlf6f9xEthEnuflCbMgmOf_5lNyTHZczPSDF9LaTGon7bxXoorS3vbiussrey3rF4M81I1REoUTyH1kUFpUWNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:24Z",
+     "token": "RBRfIlQy7SO3zBQkP4_TI0MqW1D_qXq4j5UdhF2k1KT45IvuTMzaQL2IMU78q78ZJR5ESJMWPJ2H2Wg5UhBjlioPtAEkUmNyMDm_ZSOuMDJ6--Oe-UpltLA3d8nBrNU1oMGMVA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Proyecto: Blog con Nuxt",
+   "descripcion": "Crearemos un Blog usando Notion como CMS para integrarlo con Nuxt.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Crear notion database",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "wrXyvrMlwnjCtiCi69mdc2u5tDsBF558pMGbcckWx74r4XSlsrbuaX3SN38gXq_1670EKLrOhIxdT5egkLmT_G_GfQe167uw3EPVPM11IQ8imVz3CcgkLKAcEviLaMqO16l-zw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Configurar notion integration",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "zWGSv8SwhLfYexgJ_78rOHCuQdSPoWQf6pbIuqXhbYB5cosz3sI0hB8SZV6cOfn0SsDTkvwIlnvkaE7yTgtycbct-ZxUukTpCnEM9UOp2v_wsvCgX5rwQEbeZTH8Z59wEJgIrQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Integrar el notion API Client en Nuxt",
+     "duracion": "0001-01-01T00:13:01Z",
+     "token": "VxsCP0IaUqjlG5Zb1fudV1NxU29KOE4qQMU1EXqDADLLmeHzemrsoCfhPbkcNLst3vKL5zpM1cISvCzbgEaA0_ldD-InBqChjCGFzntgXIolkfzyeFtc_YkuR9rd6IqEKQ6YQg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Api del contenido en Nuxt",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "e9NVpygpecSH-QUga0JsAV9CxP1YFPhLTzMHQ3dXOiSrh9iBnDqUFWtwPeXv1kBt5sBVOql1Y7WeI1V0DhT8bfTiCraA7kNfQ_AOG-pJhh4p-GwHrxHDhi_Zk8DMAifs-6LFnA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Renderizado del contenido en Nuxt",
+     "duracion": "0001-01-01T00:12:27Z",
+     "token": "gsUbpks-NdWUvUfYnpo3hLHXeaMeXuIBKVTKpr4Lodor4nhox4Ul-V7m_hp-_3dLFlL6MZDCzeZLdJO4Mg3v2yHsS38DbKJzpLyb2b0WweiGV-SZR15k-iDAT9H3RlsUHvWsFg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "UtAlVY0dVvcUcsjsn4S8swaBz3-Yn2sdo0aAk8E_1XHrBsj3qMMb1vzUR1xCP3JdrBCRzdAc1H4OYXFHTtDP8n5Vhmf8zrSN7pq7uXI0h61o-O1Fv0r5NsNrHjpKd3TVDS4z2w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Despliegue",
+   "descripcion": "Se explica los diferentes tipos de renderizado que ofrece Nuxt, y cómo realizar el despliegue.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Universal Rendering",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "6tF4JftBZopalKtYJLBtNHbLj3ABiwDsp9bwT9u0gbjJT5VzfUpihbVVc_Pk0nC0PHFAWgFBXUqXYrLS_meltU1eASTGGec7NB3q2I846m8RIXAfud6J7_Gk899otKKvT9dOZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Client Side Rendering",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "GEyMGv3ZdMASVKZTyaRTNpcI9TJ7lwz6KMr8iZB9cNHx7mzVI4JaXGMrtzgv5Fix-tUfMSYw3KAJcjk3aoPoIRbc0b5iQcWWYHM6EEKsXED3BJwVyRqfKJ1szU4XHkQfd_PlkA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Hybrid Rendering",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "0k2zJRGLI922vHPEbpDKpF2szo_nXHOBKiBg_jKS-ksz-9IfAux1iKE9AUyG8rBo2KUuwRpIRcPexhHxuvN-R4FkkD8NJgzLtksa1h6u17SsvvtEKcoiVmnL4MdBMXidshJEeQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Edge-Side Rendering",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "d8R81eMY1FGJuPjtHKyOJ_xnoSSkBUD-eA-tudtnk4odVQWb8U64BT16qqbYhtkslAVh2f8YAyoMyIvIcHa2l_BjSaFKZh66xIgSbcF85XALrLs2ukEBkMVcfv8fzKL5f_tiDg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Configuraciones Finales",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "aJ5z_eNEzTxopMt1ltADTutMmkyVK-_cgFuTJ7M2KPkF0NKOmCRI8BexLf7XGlyVrVPWVtxSzjKjnmuldKYSgXsNv9Zinqp1NaCBV5zJRdmn-Klumnp1Gu0nGVhbW8KY6bgN4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Despliegue",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "Hk7O7uKLnAOBS3guQNhhWVX2R-RcHn9bDlvHJjDTk6ZQEhni0UaKSH8ETiu4P8vUdnelniy_ts5atdggA5bKO_89ffU_2EVjHAJ16pOqou1oG6srs3SoQFvcV6axmZl4FoqhbA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:48Z",
+     "token": "oHgs-rXCj0DrGODSfKVbrb6QjyWkCdVjbT4S7ljBeUj-Hmp2dmgPgCyCDa-bxlPqz4d1FMwDAnzSHrOnwBdq5tXgFTrzO-VVVGBzHWNNfozilI_BqgMA9AbgxTrx21A0jyF95Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-05-20T17:40:26.117519Z"
+}

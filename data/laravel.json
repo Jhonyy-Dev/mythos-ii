@@ -1,0 +1,313 @@
+{
+ "slug": "laravel",
+ "nombre": "Laravel desde cero",
+ "id": 2746,
+ "imagen": "5379038f-72ff-42a8-8ce7-e4ca0e47a04b.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Ruteo y vistas",
+   "descripcion": "Primeros pasos. Instalación de Laravel, entornos de desarrollo, rutas, vistas, controladores.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Laravel? Opciones para entornos de desarrollo",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "2_n7pMBcGm5CQIjtFSc6ROxhzNs_tSFfEtcDLWOkfUr8gknoR0Rd0PC7GQzSSqBeFeHvEgX4pT6DMJamp3lXRm32ddhAMNC4QK7NqPwxJ9weckL_ncjvA_TU77M0xj6pBu239yPX6Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Novedades de Laravel 9",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "8fvM4zIKk2bCGV-xPzN9kj5zHxHpwf3VQDqzNRa11k-3Xz76EDQxRWx_Lg-YsD1dnOj54IN4i2tXxA4gPvqCdAhMEJjFDPHfQyoCkSmPHSOk4qv4GEVbhIkym-XmQ1-o9Ptr_HmH7Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creación del proyecto",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "tIkzgErJqZhqe8W2UFwEtrKFvY9badV9kQQ5xA5ZApNyivxUnYSPtTqHofEAEaEfKomsaQhUPN2oeZoWIQO6QIkh8GPVyUxoka0y8n7lWW4uOHMTjXjyA0R3WgXZ9Nud8MaiaCS8ow",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Manejo de rutas",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "Q6POyB7tQXfe0kFqjJ4GXzJIHX9rR80M7OtQWZ7yP0sRCvMQt-IXODt9nc96gexL4dSbj922IQU5IkKt7KrPg2X9MG6KK0JWZG5JZD5QH-QhRP5yFnO43omqknvV9ZYOxOyvb1S3_A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Introducción a vistas: el motor de plantillas Blade",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "D5pYQ2uQAd2O_mFe3LNsVPu4GKYmHnTbnXUpIeNgxufIy5zjXXiY3GYU9mEcMCYxJMqE1RA3Ck5KagSG0NoOwd5O2MSSNA1LnJ6pIO0SGCrLZqnU2Dkoix_uEBvU_vaDP-NQNsFPbg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Incluir Javascript y CSS en las vistas de Blade",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "dwpqwFZVdOS_H73bxHraMEO_q8AG8PISHp7ldnyxA-7SjGD5qE27rEhXR-ssAdYWhWsLIay5qckuZZv6_76aatx0Ur0erVIayNqDCTuM2VDb-49-yTuAv_kB6eiUqv3zpwuOGNv_Xw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Pasar datos a las vistas de Blade",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "D93QEgHA4zvykIRkMIsoHMwwd0hsyvf3HoIFowHD0PWuv82niyT078CRbYPb2WYWzP_qhug6BdynyxP3Og1m_CzfcB4s3HKKpYEcnxegI_sZ3Pl0-k1GCOz3UVdX0GRN8SAcqH8XHw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Manejo Artisan: el CLI de Laravel",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "BCmfWwVSmA5vYlzJLRhTvQcvA4OXvf1fGr-97CFSp5ENCzR5Uq0k6ywdzvTsGGVYYLQOHXk89CT_rbyc93DtTkp9NOOsCDXUDVZykPH2vhpgq-igy-hn7UDa-LdB9C0OyiFnd38kKg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Controladores",
+     "duracion": "0001-01-01T00:19:26Z",
+     "token": "8DLchABVh6DxNy_8NVpNVyr4bV22hafe5zJdEX22pBmTfIs6kVgZYVPF1QTwnG7wygPuWVcfkbVYZv-B3PTe68NtGwM97DQwIJzDvAfKlYIQVAIqt0E5xdXhjHb275Z0tJSz3QSYUg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Consola de lenguaje Tinker",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "3EHEw7LuctdeI2V5KQRWUSzbr8w10NLp_dy7rBwUY98u7jfjXjnR45VwFuBtCJz835NjPgEa04tQcc7iMa72OnA_RJy1JeBq6_M-O_6kndz5zOBqWrudM13-BwK7r7MVwAbSPDUIRg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Trabajo con bases de datos ",
+   "descripcion": "En este módulo iniciaremos el trabajo con bases de datos. Laravel ofrece las herramientas necesarias para que el trabajo con bases de datos sea muy sencillo e intuitivo. Por ejemplo, incluye un poderoso constructor de consultas y un ORM llamado Eloquent que facilita enormemente el trabajo con tablas y registros.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Variables de entorno y conexiones  a base de datos",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "Xz9GbwKIj3ikUbYOJjrIbekD8OwiIlr7nePLUGq3SurrAEqbPhS__56rchAE-sbiprDiVLRnKdrBFWJ9PMiylE1ZWxzGyJNUQWkBs6J11Zcu9VkyQBb1HC3wZAU_wC9C7ovBnKjUfw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Migraciones",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "5WQGin4g1mLFkD9-tIz5B4_7cjyxz1LVXHjc_0wJAGIIZL1o4XeMLf7zaoXG50zI-Ej1kObMZ92M8ZnGvpgJ8FW-c0hbMmj1s3lWwaEizM7ZvdK_WMKlMBfm2Ri_TPZfvqqO_c3CeQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Recuperar información desde la base de datos",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "M-M7xVFEj-IJ1zT4zFydONJQy2481lNXYJw3N9v-kOXh9giHPwHP43DOVGiPSgEDgo3j00ItfWabsi84qCXhuz48aMaWSvH59VycVoTcvwiQ1DMXbfl0NrWxz1QE5eXKLYetXR7Qmw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Introducción a Modelos de Eloquent",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "ftKRjscSkg-EJhywau4MpSiUnGrRWv0iTMtLcKVPuiHJV0Qj1uUhTRvCQ_pcBtUOi68lYF3k8PiVxK2GP_GB7Cp6A6bIXJvsiKqMIOtaFK4IoJpIHPGT-_4b6NcWX5sR16VB-5XX7A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Factories",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "X9luJUCik7uvgThDCCJfHnlX_TUi5_foZdi5GGrkl_rc8oLCP5AdwpWzOos3HzBArASpCnUxLJV4nfFuIFZkKParJSRsqqqw7EbOk9GsrocjLv-QYUEB43ONQSJsPsW1CtIPzwh0pw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Seeders",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "nZ0IBAu3jGYlUtTtfCNeGBJSBtBZ969m-yjl6CsqLoe9iG8ImFKyENv-WK-kt3HlTGq6N01VAnJpm9Tpulg92qlCujr14iXkrPQfxxRs6cSaw3qoYcGdgIHtOyqDcwa046GgyYrhUg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Creación de registros en base de datos",
+     "duracion": "0001-01-01T00:16:49Z",
+     "token": "rKAgO6I8Vau2C6VPhm0NYhqXN8IxZzuZNKpOwcCWiTM0dAAaZ_SajmYNxQ8cOqmcZuek6p4Li87kl2LIjTVZt0dUWo41jZduqgfaz2G-khxQ4UKIVwbCHQDMO6e9-tZvsoC2_AQXcA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Route Model Binding",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "D2vUSMuSZ_kdx2ZVVbSkKm3XX6iwhWabizWJa-AbrNqgcUYQT5nrEEEsz4YdWDbqKZf_Xc95TgRMB7Y_wK5tBMSVxYxQV0pFFug31wSUdewa-AGjVn2kzEAmP_sWt3iu1lgbaZDTaw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Actualización de registros en base de datos",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "oCRqTwTQFQi_BDmahKWgNCevwqQnX2bMziEpjcvEXKdASLU3gFGJym_4itlUoqdI_4qh3p66_6Kq6lN0yvvdReHboj2EgGL0vuytcSJDFkNAHeGL79dEBdTaQ_aJD1QhftfIUd3Mhw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Eliminación de registros",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "1OXzdxRRsnwaakNzs5UWsMoHX76PaGkWod3Ha_xPwColw4AbWm7-HsFC6oHA1InqVZ9bpPs86DkFrtTvKOaZz2wSLfpl7wB3eMZn9QqZ__RRBdiW7ktVHtFzo-4B2YVGs1QzDX-N4g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.11 - Manejo de relaciones entre tablas con Eloquent",
+     "duracion": "0001-01-01T00:14:07Z",
+     "token": "DP246WCKzoUajuBwgI4ToH0e6O_ukDkCIis_YnY59ITVaRSY0TH7OFSOygPs2y36ScE46Z1Q-byRXAqmIkOE6o3lUU3iFCY58ld-dHEmm8CvFZp4QCPBeyGiJZbXG20BaNjdTJLftA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Trabajando el frontend de la aplicación ",
+   "descripcion": "Ahora aprenderemos a usar Laravel Mix para compilar archivos CSS, Javascript, SASS, LESS, etc. e incluirlos en el proyecto. Además aprenderemos un poco más sobre Blade, específicamente como manejar layouts maestros para usarlos en todas las páginas del sitio web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Compilación de JS y CSS",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "Roi626G5jjEzoOTjFTiFL1s_Vetj7CvXnjVjvzWWzmHOH3PDMTq-G4dDmVBFIVfbngpj2lCPWe9RfcSOqmD1u_i1r-ozjXA889VEtns0B1vln02F2fYdnlK5l6CDfqQ6sPy0g0WdvA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Instalación de frameworks CSS en el proyecto",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "siVbuBS2JIALt1pqmSboUWnh-NlKBLKuj9ylCcRKJIBKOFWf-M3JVRihYJgyGzHLKwtzJXttNsZ4_Qvnx9qvuHs7031pOfburXOoNLcbalfTyPufAMhfu3-e-GXDxf20PJIBJTjltw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Layouts con herencia de templates",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "eXoBMvN2aYf30cDLqrCNNsqTWizI1QwZHfMNkVCNpDRR9WyBlVAZlLyLzjBI9BfHTgPYGTg8zs24557NJFBJrMn6O2wwm8duczpTjo7zMLExP5CGLfdqdCld5Aq5sT_JYcTr1fX0cg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Layouts con componentes",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "ViP2RZSJQPqTk6FRHLPuK3o1o72b1LEBABaGO4l7EH_-AHNFof_OhdYDAN36xhAjuguT_6HXHnZBOzS_MRjQi0e4yM_owerteGDV3Neaw5GzqYnfsW4FGL1PdQy-3Fa4HsDwaZKmkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Renderizado condicional en el componente de navegación",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "_mXeAoRTn1I9onagOrDG3-ttqL42pRLq5Fm2_9TlUF6DHzC7mX2teKcNUAvdBksQ1YSMxQtokkV-EbF7P8qn49nBXBD-rK0TEbQOULF61pGudgsQZzMVFs96Am47C2_tpaVbyVIBtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Componentes reutilizables",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "5UELHfL96P9Tz187NqmFNv57V8Qi8_m0c0GDIho0761tfXFanEY6YuJgtmJ-4JlLh2BCoifyrLLL6VNTaV3sLRrxfb5qscyH1gggrtRnMFkNQlT5-V7PSIJXBXm7y3CJr_SkaIdDoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Hot Module Reloading",
+     "duracion": "0001-01-01T00:13:01Z",
+     "token": "iTW-gFXJiwmJwOSrzXZnkInldOGUnrlf4ADGng3Gkxze9Im1o29eevg8XG-ABZI184H8unRrV6zXgEpQe9pmGf7r0KSOqGrz4DFpYtJZ0Gx3Mbugphx125sENVXFm2RjksyfzpKVmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Directivas de Blade",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "vECSZ30bFJEdLmi6e28eB1ac8Amqo7NBN3_kR-col_Dny_dCkX15jYcRsHRSOJo4C9N6gpgoXyh68B5n1nxDyj1kIDDUdp7_5H7Qb4D600U0OdJV6pNAZrgjy9KiBZe8I82XjD-f6Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Autenticación y autorización",
+   "descripcion": "Laravel Breeze es un paquete oficial de Laravel que añade al proyecto características comunes de autenticación. Por ejemplo añade los componentes necesarios para manejar registro de usuarios, login, verificación de email y reseteo de contraseñas. Además cubriremos como realizar validación de formularios y manejar permisos de usuario usando Gates y Policies.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Instalación de Laravel Breeze",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "Og4lsDdevolIxho5MlV8_5bLEIVkTw_se8ZrwfKiDJf5SiqDrCxDAsRw7HEjdMnxmT11ypWXJLJw4uVBPyXC0YTuXEaet29FbmabN8O1pS_9Gxg87mevjWy6CJ6GlEmAZkXFy7IK1A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Ajustando Laravel Breeze al proyecto",
+     "duracion": "0001-01-01T00:19:16Z",
+     "token": "FC_C3E7_Ggh3__b0JQa-ees6FE1-SAy84b53jxh2aIuak_ueJ7GCqSBYOq-KiOs9Tc01kaTdGmVm6ZnB6gyEG6_Sa6orryr637oml9HVRkjLGGSIeW6MDpHUb-yJRJDqbuQiRRs8VQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Layouts dinámicos",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "d0nptAa6TKFB3NlDfPfPRbfK_s8KSOC9FnT9RVehE_8uB3_6DOc2qHEQ0grsbssdUibTIHRHsVbh_vUmzuYD5mH7ZLdhi5tIN6wFlVenVcbHGKrLn9vMSn5i9iosIkI3rTjOBzA6TA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Validación de formularios",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "_y_acwriBeq6b3h8A9mEBYys6fwoLDhTQ-Esft9OC8Iu60xi4xRvbKVJKgiR9xSLG7FhTuFvj6bmtnGGGP9f5QzcCSLi7zraxa9wqifN2EvCqTkKYkQ-3YnVBq8t5VKzc4sWUSlanw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Form requests ",
+     "duracion": "0001-01-01T00:04:32Z",
+     "token": "bWqUgYNIdLaFBWUaU6hP-YkwwZTDa8OveyO7f0Fxlnx9yzGwuhQ38piQkQJjLUZY-BQUAf9xYgJGN18VNtIen3l1bCKu0TFyFIDGb9tRuFKF3SKSXd_81EckQh7zQXXFmb5nFHlN3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Bloqueo de acciones no autorizadas usando Policies",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "uX0h9Rr3QYCSAqOt3rMtR5FraQ20qXH2POqxECyrxIDptuSfgZCUCvI0X6QzSZQgY9F6IQnTt-_-uwZUtfBzkOXMpgIrFLNVXmpqmP1jdk3luvxN4GKgW0Mlj5NMOSI74aArCs7l6Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Uso de Middlewares ",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "RUSAhjZJIFyzqf72kgaMORGT8Kaxiu4ROkKOifiT4NAq-irJwGZfLmDA2_HDEDoAyIbK5uUs2NW4P5Hq8oACE2c00vSRh1ubwVOFCfF4DaWUHOA8KTvzjYgpUq4g1sZEfIeYC1KtCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Consideraciones finales para puesta en producción",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "SvWgauP_LeRDItbndhrtNnQtR3WZ7aaNfrvGXYlMBZhAGzHzyhmNaAHpOp3hvsYkqsClz6CHKfCq6q-18nfZOCCm6gffpeO5U1om8PaUjkbNUUz62PMysK47u5voFuog2H18AdlmcQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Novedades en Laravel 11 ",
+   "descripcion": "En este módulo se presenta las novedades que trae la versión 11 del Framework.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Manejo del front-end con Vite",
+     "duracion": "0001-01-01T00:15:46Z",
+     "token": "Lya9cKT_s24qzunvD4m-VelmeRG59IFIGv3i4cRPcEvgWk1uW4z5CISPX8m01-rbLWKwKNedzz6nmQ-jDxcFRmYwWQZ-g0PHxHFjXV_AoWYR-1He1f-nChdpa3pG90POMmrkyd1e1A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Menos archivos de configuración ",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "s9i6a9O4G0PU2Vfk_I0awjYHQsMAqFZ4YkeZdOXGWWm_UXRyaK0kFjBbm11w5B6RS8kPMYfuVOOgdK5SolMKDyXPHeNlT9D0cfPV6GYnKnHRtYlynsEDyEizITzJFN2fO1oSxjcSqg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Cambios en los archivos de Middleware ",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "qLE-0-zu1PU-xw4ivmJNq1HtZj4zkRIMv-V0jiB_C8GK88F_tJttO-YZw-xyp5JgJ99r9vLulGZyUCzIKDJNxIB0emxe21U9cRnwTyPqZ3nHR25TLTA469UH5Ff7--s6Y4tQd6j-EA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Cambios en el sistema de Programación de tareas",
+     "duracion": "0001-01-01T00:03:25Z",
+     "token": "onOYk-6-ktWd6r-NE_p9ZGI1rcaw5NnFB5UgwLRytUXKKjsu_OugUidxF_llr_ZajBMod3BJ8ZC8ldk-WjQUVMVvxjU_2UgGjcRg20VdMhFtbWDdAnwpqcun6ceiTl1zFH9XA8n-wQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - La creación de APIs",
+     "duracion": "0001-01-01T00:02:44Z",
+     "token": "aAwIdxYNZnxu-U3e6BPP_YgAZMGu7IH6nRvdeRcX3H-Gwq8-bAV1-N7IR107xbrIlmoDWfux45Qohs4wdrRgiraEkcJZ2EsM-z90C1QsWt1Dx-T8X6VT5-lxda5kGNMy43O1AwQitg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Establecer límites en Eager Loading",
+     "duracion": "0001-01-01T00:10:13Z",
+     "token": "f8cNChPyK682Gk5urQPEMKGoM061obANhoh1G5DOPJazfw6pr9h5zUCco62dMlF6t735i9H8HHC5tGybXIR4x0PNjkWw1HSVua-fvpCB0tHLRftPJcRcSgvqymLyEpTYK3ceglZvqA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Memorización fácil ",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "dJU9fmgTN-nt8L337k-vlqlk3NIG0WpeCosH3Z7tYllPBChd3agoy8Xrw1v8gcxkeyEMty4cuZR0S0pub643vz6RfyqDyrkhA7GsTcuVqIJ08gQAllWFMGR7TzSczyT-ca5whx-bsQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-07-24T18:31:33.678133Z"
+}

@@ -1,0 +1,255 @@
+{
+ "slug": "dart",
+ "nombre": "Dart desde cero 2023",
+ "id": 4891,
+ "imagen": "c67d116f-4327-4872-ac11-53bffa0b410a.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al lenguaje de Programación ",
+   "descripcion": "En este módulo daremos una introducción al lenguaje de programación Dart, además de sus principales características.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:01:55Z",
+     "token": "oRTjxZu7RoEmKCeKxoUSyipm0C9meH-oamp6MD4SD6gtWehzsuV7NgbtNuS-t0_SsRi8x2rDvFJh1wzdDCqStNAblLvUyrjwvqJUB7GBFwXSv1gDwmrFmBY-affSgqRKwu8tPg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Características",
+     "duracion": "0001-01-01T00:14:57Z",
+     "token": "IHK0LpAvy-QgoOsMbTLHfghVqq2TELiLxqHZHbP5sUQRlWjy-SybUyiMA7M3bnYNgrXb03kRGyi6qoYg5yhxhtyRD9i3SomfFMNORYAcdCjVX7lCYpiSplg1IGTMuHqJ8agFlA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "p39OgvejClf9e1O4SGnOSdo2amevBIjelUL8q_14AFxWMqHDcQLFmyTC-BpKkJXQrX8n1V8VlziqcSScOktJW3GtEO0zERDrV9i6Ft1uOw-GA3xtySPEcjpFZ-4Vw0svW4UsAQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Hola mundo",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "kbXCTaYUDWLfT4ycEt9QW7HOazo517nNthjMGN6sZ_IsI8PSMnp1fyIZ04qBb5j8v4gc_Mt_qmCtbV8aYJQiBmH8UTIqDfHcAlOlihqxGpJt_PJtjUyVFmoxXYOA4Ku2iXCfzw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Tipos de datos",
+     "duracion": "0001-01-01T00:17:17Z",
+     "token": "hf7Bhcz41vibBomes962IV0uRUNbsAM9NBXDukOnmFVW0x2velZTkfBWMzSssHTktGBSxx2bae-xVwLv_V0ybqE1p_brDWvEEQNudgUovG5J0ccCYiWAnaAsLue1PBCsD44fsg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Control de flujo y Seguridad Nula",
+   "descripcion": "En este módulo aprenderemos acerca de las sentencias de control de flujo de la información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Condicionales",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "fTHAqNT2eNmi5B0tTXlqTUkkFILTLFd0rkTyTX92hqJohwbYhbOITZO8mKH8awInwVqNOAPn6f8O8WwZjIbDyxLiIYW2KW1bGV-qLlQNvwpN17EflhErKYkw2Dd0HmOkLQyBPw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Bucles condicionales",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "02Ju0A4U7nPSsaoupwG9lnOofpQk7baSbMb_mk-NlAjsZQpK9W74ewoOaldIKwVzi-ciAV248KjTlPhHp8BW2kdoFykejNJnAuWji2348DKkknLZc8n3VkuHLTF0rbDkbzQHkw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Iteradores",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "s8aW9VmyyHHkbeEYnYzWXJ_X3wmcSUJNj8r9Ti30pEa_UI4qCD7Ek44Um_tyNx8IDhcsLKNlLCTAQ_wWrAR4JsQKYJLapWlCSb_6_U7CVpz7xxEEea3HwxPevr2h5BdckhzyVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Sentencias de pausa y finalización",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "FR2ghblSlin6-TiRF7w5GN0RIgLjDY7TwiRp26MTXc-SY7HeALYC8yVIpVOjPoNUFCkXdckCdeioa00KNFZ2YfWWFKzglDN0su-xs-tv_UIM0w68nH4t-sN_z7961Mi33RcN1w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Seguridad nula",
+     "duracion": "0001-01-01T00:14:41Z",
+     "token": "INXNFcTMcnqXoAbaextbtsFwEdCzU8YOAp18MqkKvwPNBCHc4cMNBTSVMzv5satf3pUfLBM35_T-aZo4KakQ_2T2AJ_ibfa3Kk8uDouUORM-SYMqio9xIx09tj9SlLMvi64BcA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Estructuras de datos",
+   "descripcion": "Aprenderás acerca de las estructuras de datos utilizadas en dart, como también, operados de asignación/control dentro de listas y las conversiones que puedes realizar entre estas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Listas",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "YELk9PKz5pWYwMdzQd0w3IJ1TIXd0US0Vmoj9WYkQpAgY2Lf97QdLtqxGq75hvx4NHsie01eUizgrvFpP6KDNw7P_vUUEGaFLGXOQKSdC5GCrYbjjKZxKrG9WE2QnqOi7p014w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Mapas",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "VGlQbWoU-1whRY1xtc_vGPzMTG6dDVmb3mUQYFzariwspS1eA2CmOA48uiSX9sE1tf_5ebrWzZy6-HT7KhxkvNL_SkFJFaS1Zmr6zlSQ91hHruZrMfP0Q1GEADM74MNrU7ERbw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Set",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "jstMiu82rJKdk1G20L9GunFxPyiSBeeV9_aRX4f1dxgNFC-mb6T5SRzINoYxLDcLGXk1ivN7kJOEGaqB4Z5VTwRD69sJZVHmJt_txMv-hy-Ae_NJr1zOmPPBpHQUCvlsMEYhNw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Operadores",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "MY1M_xV33XQhV3oZlDN8SW6BM4PN-c9pn95y_w1BPRvFhinMpWS71dDTDl8Ojiiq-DLLqGububLkhTrG8H8qJ8y_u3TgxqVnbtHbY8DzDnw2MkzV2DuxcfXuTGSdSC4pWSID2w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Conversiones",
+     "duracion": "0001-01-01T00:07:56Z",
+     "token": "YKFkCvWf9zr6uQvnwN8TFaDSft9bH1lyHtxtkhh4WCq5qcX_1-gA-JUXOhmjFbcoASw8BaG3HqKSE-qbQmkc3FRqBF0VMBMSEVgfJfmpm6xcTozdaye9VuLjo6EjnI6rSqHA8A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Funciones ",
+   "descripcion": "Aprenderás acerca de las funciones y como modularizar tu lógica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Funciones y registros",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "0Ivt1IN3N1HRk_DrjAg4xuDKh8U4a1gfrS78R6IFEfFpGYY-a239XV9zFN1xvt0yzntLzVX3VvLSEyOqdR6aM0v6gkT9TNepPtSCzvYSInpc34DmOlWBsDJ0oPu_iLUe_BS3Lw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Funciones anónimas",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "7lJdmmEwMf_U-jehKFi9621hSVjXgIqLfwG4UISZyvROksZV4HN2oYQZmXgUzRLUwX_OSZtSQ60MsT00yHnz4zabGvAoq7013I0Cgnj5dNMnhLpHSaz5RF4_4P65sokFFcKlbw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Typedef y funciones flecha",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "OJ8eeO_7JstBlYUdu1s9RS9KAVICDq0svyYW8bnlM-P6TVBtNJ7uFHd6DuLq1_26IgeIe0Y58AoniNSec0w4xxZeQr1QRDRePfX2qwoOS3yOYPdaLnreQEwuEIOK-8o1sBFNvA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Arrays o listas",
+     "duracion": "0001-01-01T00:09:47Z",
+     "token": "C9jQWcXMaEBo0htbjOoNRxiLWPW9Wnvu-nAeFAMl9a-Iiwsy4Vp_T-Qjxmj--7Rfo2A2nz7ymuJBPv3f6DdzozF5Ff4pmhw4R0lMQHICwl3RpiF1_2vhIgVFq-DmgglBQ0lL4g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Manejo de excepciones",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "i4SsxQeKms3QNck5pkUGc45uxwPtpS3sKmPkgXFmoyPFn5n5t70j3Vx-kCDJ_MwPlZRZKu90h9cIQASz51WYV2kegwXR1cDZfOAtP5Tu4IUO9CSeVY2SyeTs8c6n3iyv6Pfomw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Programación Orientada a Objetos",
+   "descripcion": "Implementarás el paradigma de programación orientada a objetos en Dart.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Clases y Constructores",
+     "duracion": "0001-01-01T00:11:37Z",
+     "token": "kLdZXamoxrmtti1WU8xFCpV6pMzUooc5ANTkdMACaweYP8Q5DXkEx6WzTMQzf1IGl5siuhKGnITg1yh65c-h1I94UYT3Xc0LbyK7O0tF8vDTcKKuk8SvaazA0lebA5bQ01pe9A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Notación en cascada",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "eUvY6xMngni-wExVf_vHESX-5p1ASL1n3XwEd3p6tvI1vkwnF1k7NlEdfhRw8Da4xv4J_pr09o50EIzbnt9WSfQf2LYIFzYv_hCfJsPamDufn9lfB21q2985k-BXjwq6zw7ptg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Herencia",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "4cCQLkwbhLtCmVl4irZJpLX5rwkG90BENYPgUzeC1RY8hQ-OXzbZHANr3ghw6Z7-E0d8drWvEcjuk3kY_Gawbt33alLl7KMIQCSARU1ErwOhyUMApC7G2GjLKwYRIUF77oWXUg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4- Interfaces y Mixins",
+     "duracion": "0001-01-01T00:13:53Z",
+     "token": "LJ_gcJanvwk0BdodPUoVzby0Km18rsXUcSnNMn-wCr1byHe5SdEc8Spv_-y3tEVz8T_OPpOLqaFLALVnXtcX2NZx0z3copkS7KVVt3-56uiOmrG-sQ_K0HPun4xBlEQF9qGryg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5- Agregando librerias externas",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "4thcAsVPwR5l3AMq4olgmfteq_iQ_JGAKrw7pPCaUZlHnktAYAOIMUVF6ZVNIkyXAMAqe1pcNtYkyydh44Le5mDmegFwdcN4Oo5eG9JZd9I74NqtQlyJ6UxZaD5sfDZMjwl1dw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6-  Elementos Genéricos en POO",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": "a_ZAHOzKzBlBZYkNVwcztGHUpN2leqZicAwJYYe4Ah_ThhzajIS7ElhAelmpCkUxKFttsFA5X_CSdXfycBGv2l2Hn0QguEtwha3Y1d8Te7lwBYXwktDuxVqPsUYSPwr0auReIw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Proyecto Final",
+   "descripcion": "Bienvenido al proyecto final, desarrollaremos un Sistema de registro de tareas diario en tu ordenador utilizando Dart en consola.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Estructura de proyecto",
+     "duracion": "0001-01-01T00:02:07Z",
+     "token": "pRxU-_6KutC6AJhaAd4RfQMTB3WZw_iQHVp0yjT4TzxrVrDNRauEK_UmTjl0MInzm2yq6SbU9kOmeiSBpTDbUwiM2AGLjSu-xfU1JVKMQUGal-rq8SyVWvcWR2RAmVU-VjGZbg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Modelado de objetos",
+     "duracion": "0001-01-01T00:11:18Z",
+     "token": "Iq6WBtytI0G3VMacpew7vgeKhFu2Tf7f1q3zwDVTPyHpyn-lbVqCXdrLeuWngybyvpmoqBxJVZGlKXR56dV558fZycL3rd-6nt5SpZqd4X99R45nABtpnONmng2gNzK4ULvcNg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Leer y escribir archivo",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "LUs3RVuX4S0XJWqQ75rmsc3W9x2jdepDv2i4ESYGcaoilQqEQR05fAbUap6zHs6sEyi1gynym1VP6NraBhIpodG_7-mx00daDaOGOI5N6U9-qLR3OYkk2Dd_5737HIYb0f76AQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Menús y lógica de negocio parte 1",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "BNGVR171R55gYNW7S1zCodVvGhMRm9LQKE12p8crQCRN8YTEHdaOh6GP3ZkAZ7qEdLZ4janVfzi26a-AayHKh1l51rQL5f8pVXHW_Gf25y5f9nN7wa-aHFNDZM0uw7Be8VWONw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Menús y lógica de negocio parte 2",
+     "duracion": "0001-01-01T00:13:24Z",
+     "token": "obeHTUk2Hs_Pag479UCQfeNuEy_RLMg8qalICRvqavsfgfjyWvmUXS5nr4ZngR32MqEauRba700rYt2tB-uSiL2vhXRu4eAqz7r_0C3_-2YZaWHsA324cjUHQ5lm6A51vNIHKA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Menús y lógica de negocio parte 3",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "0DtoAZi1Y60EAnnROmAjwNq2bfYNZ3XF-_HlPIoNgBnggn2LuSa8U8pWUIGWfnGGZW0P3cIMMRHCzIZzpVA4e2AJuQ_p_wNeYW1DSu3ddD2IGRCYfvpJLlpsJ_c3TljxFGZNvA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 -Compilación de proyecto",
+     "duracion": "0001-01-01T00:04:12Z",
+     "token": "W-3JjOPybOEtQtmi73oyuNkEX1W56wFpBkxuKO7QXTWdf3X_QCiH2liBGczU-6pJ7iF3041QFss9DCDBa0SxEizHU3H4Usn2LcckGW9WrBiA0yXfC11sufr80GjWjLnHVacjJw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-09-12T13:03:35.178113Z"
+}

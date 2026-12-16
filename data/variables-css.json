@@ -1,0 +1,71 @@
+{
+ "slug": "variables-css",
+ "nombre": "Variables CSS",
+ "id": 46,
+ "imagen": "5692921c-f5f1-419e-bd29-11e61bcafdf5.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Variables CSS",
+   "descripcion": " ",
+   "semana": 0,
+   "temas": [
+    {
+     "titulo": "¿Qué son las variables CSS?",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "dEEKlb3uG7JgWp6b2kkDm2YxB-D516kffczdNfGwo310rEZkrcaCR6crWP01ihWe3yBsaYXsfhPyy9OL7zPum3-HLr2wfEYoBS8cDqX8tDCQdMJsP4wkJ-KWv0sHTvgbADBIsBdDtYkU4dOVMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "Scope",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "tJaZnSZ6i3Yr9tIVXhmCIEU56TkDmpmbDEMbjnryErdOa43vrIJgy029OVzywwwnhhg0R9sgXUL98_YE3F3hVuLDfv2dNInxGhG09Ip8J_Yzmzln74LLdONlmP7HGUzS7_bm577NSmeH_YENjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "Variables CSS vs variables Sass",
+     "duracion": "0001-01-01T00:17:35Z",
+     "token": "PtQeLKGCbjNsQts9xsD8l3Hr7JoececREUfJLKbgtKgdwiojI7u4z8TlJhHihMoajBjixEPalTUn0rYxN-CndDXngV7j4IAHyDikdaIifu8qColxih_G6WILuov5Nnp4sNa-WUuivc2RHc4WWg",
+     "vivo": true
+    },
+    {
+     "titulo": "Variables CSS en Responsive Web Design",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "vXN5QgxMvWAopkNWPXtPXfYZQq5ez1eCdoq4gZ1dsoQ3_YQEK8yK5cX6Hb5Q_siXArFvkb9_vPAMwSq1_06iHErWpz6njVisTHDYh3myPxKQoxKAXh2lSi1it-qqbs8UQE2upFruln-_Kv5vnw",
+     "vivo": true
+    },
+    {
+     "titulo": "Obtener y manipular variables CSS con JavaScript",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "HsPv_P0hMELbti7G96x7JvB5c11TaBzk1g_4D40iXGBh_U1f2fH_bLAmKGiJ5PDqOkDiQfSqIwU2FjEfMivjTMmk9F1oVXDhgGR73802SZQja_rppMhwOgIwwvcuxgPrv1S8pacUvTjrllVgNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "Ejercicio: Indicador de scroll",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "AFvrSjkAay70ON8x-fWxOmVxlfbtkHw8E_JyVXRh4s5MM7Lb2F_LsFO7xGWljTj_K7mMWj4v8CZZZR4Qrrb1OHdtB_6LqujhrFGa-0n2WAmiEXDntgLh38wodSCPQLhuba49XT9VKIdQunkMFQ",
+     "vivo": true
+    },
+    {
+     "titulo": "Ejercicio: selector de color RGB",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "en7HIPpY1TnZ0KvxM8fTDmFumu52uzKyz0vQbYlvPfID3s5xdjZjQ3NvMT_QOu9LhBKwVrHDvn_BuYVlMj5RCdjDzHso5lUipI0MgQmkL3O7U8EFdGVixvBzF2-0UQv0DVZI-8HAjGEOafB7Vg",
+     "vivo": true
+    },
+    {
+     "titulo": "Variables CSS en variaciones de componentes",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "_fKh69kGY0D7xKk9u7jDmvrnA_t3TkGSoqjvhpzV5eBBfEuGL5iMtdaUWtY9cZrEgmk9q5Bu7aNpTc4j_MRm6KepxNqFF03AXKIuTbnFpWH1sbeI2lYbGlelLY0YU8Zo8x834SY7zcl_dvjdTg",
+     "vivo": true
+    },
+    {
+     "titulo": "Crear temas con variables CSS",
+     "duracion": "0001-01-01T00:12:32Z",
+     "token": "RXCj7vmKzzHE7Ff1dDru_18YdvaFjX1lDfVBXU3mhFsO3r6edu4cIOVt5WctByqAmHDcxlM4CMJFpqOtO-ES-JtKKfLQRG03JY7u9q-t1ylzBpQR-4q6JrbRO4JmQ1gPx7B5RMWNEu16qPHGcg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-04-02T19:22:01.000041Z"
+}

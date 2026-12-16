@@ -1,0 +1,241 @@
+{
+ "slug": "git",
+ "nombre": "Git desde cero (2023)",
+ "id": 4792,
+ "imagen": "1b0ca9a1-6c36-4d2f-906d-b632ac9d7ea2.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a GIT ",
+   "descripcion": " .",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida del curso",
+     "duracion": "0001-01-01T00:02:16Z",
+     "token": "EblgEHz_o0TfySps9Uod3blzG_yrNPh9mczC35AURAr_HSVm8lNeT9qxr1CbomRjltliVnfjtn4Gf0O-zAqOuyFswKHfFoM7lmYViXMyX-j8KVd6q4yxBlXJEDyM-tppZVvo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Bitacora del capitan",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "MgoOr2bVHRL7v-HjX9Dd-B22hL-V_pImUP4fUEcFSMc7NOX9ZURfva7fjnXYihHamCEeA2BqRt3okr_zOoJ--qLx_GDFxnaW0umo6ei3xw0-1Ngn8zIi34K5a_bNVmAAHzt4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Qué es Git",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "MFGfoiump3ssas1hdzCofQRsIlf0t28xTGQjrk-N7_FjieBAFB0MsVruFinN3uz3dWYtmtiELnJw0JzDzxlSe8ImAeJ25Wn2gsXDzukB-JoqtkcZXjSHd3p879CMIF4ImPAW",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación de Git",
+     "duracion": "0001-01-01T00:14:28Z",
+     "token": "18cjK0NimXLGv5sn9tMCYDOfUOdx0y59ISWh3GITUyYXGoLm1IgQO_WBnn9bmEjXodySoBeq1J6ig4OBUld2mdvkaYMRCkg-JYvJPxTC6Tb9V7o3jOth-biNddZ-Yg3-7wnB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configuración inicial de Git",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "nARD1pXOlKNelHNWdhz0ZptKNj2FEyj2i2IFWjR0h8j1EqAXSQwF1xF9HgaCAJVbLE_iL-RrZoFW4111zBuqEe3V4q4J7t0K6W_j0yITJVNYSz52g1Knd2D_2ThoEcB_bQU1",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Mi primer repositorio",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "1ZzGqg8-dJ9D-4HfQl_bbUJx_UifzKHW1lM4Ih0WJ3sg2xE2gq4l6QvZP4VTU4nApI872Skp8vWoqE7VvzoQTMngqYGktwivgIpp3ueaKjeJH6pR9RzdO5RgUCXDzVSkcDul",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Mi primer commit",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "a-jJFWH8VmNVCWNuJYlzVoGVzmv5LwaZ87dfNlc7SWuhgM9lAirLa4o5vWK6qIkiega5BuRGQkt6Yjc8CAP_Z_myfE8IP3MrrQISObfeVy36RZzkEJorFnxmF7KwZakca9MW",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Primeros pasos y comandos básicos ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Conceptos importantes y las 3 áreas de Git",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "ea9HszETIPYgzNRgKrStYKfFWufN0Mja8LQlXohHPbefcLS1msEPdNf1R8WvQIDGfFwofl72Bp_21zTApuJqz25OP4qOsK84h-iOl9cXh9CfKH2CP9AjAgozMUWptunXZwZy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Usando las areas de Git",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "LdHzMIIS_e5uNeGvkJkT519kKVSj24k4PweQdas761MPypIgE50SOTvJrhibV0IFNBxKb5Qh6UsonWt1cQZi0cfR-QLoc0jEigwBAo6pA6kkxc6r0HBCGJnOoHsIyC03ODzp",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Stage y Comit",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "aYRVqY_7RnKuEABzyUy6XBFGFBUtNd9uO6kztpRxShmJQ2m6rrDJ8cIZZRiZBHTnSzHAKc2Gq2S3OLYp4QMq00HOXmERsdqbIg6u_DXKc1nmX_5wpUn_nXQ78sqHc_w2yZS0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Revirtiendo cambios",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "_iVTCMD1Es9Z62FcHegKCrUbfGx-E5saf-mbtFKV50WGmP10YIQ6yPRguxI-r-z2hnwZq7psbJ-pEvAkB4yMfMb88STc3o-LYRlgTjW_XfJOaCAVQre2VZDT81YU4Rm0QQ_3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Entendiendo los Commits y el Log",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "x_KhtJUP4ox4yLMWi6Pml17lR4atiN8b0PAhPKMYyJZgVNK1p7Ly8QcvCddGELWsjUGyyZjnoLnydBnHfrIjdOcQ3s3T3wjEL2XEXYo8IZK9ztNoSC6q9XlXeaZAdCJW_jcr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Viajando en el tiempo con Git",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "yL6yKo07Y_ZRKRg4feOs9t9Dh9Tw9IOR-Ofb9pOBtEWZyyJRTyptHuq4tsyBJdHyBPQWVO5Ymn9pXyZgg9JRGNl8mhUwszPfIbJOUBgBVahtR3WZr-s6icJ-u6WtS8CiA3W0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Uso de ramas ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Qué son las ramas",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "VAs6G2PHkZKTlUniWTqQ8wPeKzMvwmB_ZJ_D6ZSsWLQUhqlBeTL_PNEFeT53FuPfHh3yy7d2of3kpVGHzdtDngE4JHGLVvnA7fgcKIbeDosSWJOA6DBuJXfVaKTa13tzGoNL",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creando y usando ramas",
+     "duracion": "0001-01-01T00:17:11Z",
+     "token": "DwLa9DeqXpeamXqr1TG5KGlY_iRUjqFvMcs8R-zPmjyOpl4jB8Y-AhmEPUMHq31ZUd6BMhmwFlvIB9-ZSnxgBzF49v67otVWFjUcJmvl7l3vA7TlVm7Nj6v9niAcKsjbC9qK",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Fusionando ramas",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "Jq7IopOo42Gitf_3L7OrW1NE2vDpQA6Rh-H41Ip6pjOcOEMp2Ey0EpCibNbR6WEPIpF0oj5b9GOdhuxDNY9hRV2OehFKNYBEs7nZJz6_3NWDipuQz_SwJx8mbBAG0_5uvgn2",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Ejercicio completo con ramas parte 1",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "-hs7xllIkXsbCVNIIv1MMXPjqeAroz2OpJf2cdUSgpShO5lCzuOwjbVtrXucFJ478zyLEvQRT4TFHjjLpCkrPF2_uxmFA_8P0i0JzI0QjZTpV72059mJpN3sQBdJlTUQy6BE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Ejercicio completo con ramas parte 2",
+     "duracion": "0001-01-01T00:12:32Z",
+     "token": "vld16PMDeSox2ao-7-ei2fkPzJ64ri3FfezIYrORG1HHezE6_XrWb54S-yOrPr6ekwAweTefWQxmYs8UlSBB8OyVm9fA8ZeXRtQxRaB73Dlp5tKzX3m93ifh5I4cYhbJsMrH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ejercicio completo con ramas parte 3",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "tgeqkVIj5B3jXfz24j4TudrZ87ll0sRWj8L-WXzJyk639T8bs0pknXTEN_ASzc7vPhug-YIa-xQVqZnEle6izgvFfFxu2Y-AJ5fzTmXSS6dmNefi1tL9RECt7PQgFYU5kK9l",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "GitHub y GitLab ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Si hay ramas locales: ¿Hay ramas remotas?",
+     "duracion": "0001-01-01T00:14:15Z",
+     "token": "AYnfpFMpU_fJFNUbTtvmm8nMt_4X77ZMzQ7DiqszKqcaqGpOYJM2KVedM_66g_Ese3N9aoEI_QJ4o5T8kKe_yjcanKFWbZEDYuPD7uDQkQBBnejbVRWajBbT546DbquLbWX3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Git en la nube: GitHub y GitLab",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "JvifipejdQXxS0CZASrWCURJYvffmLRxCldPGDtlwgth0jtDa3rtkyHRwRzuRFQSkCKPISp44crfC2OvMzpMiU7wrSlQ4M2jd2JtZCmqyRw1sRW_BRpdfsOgEabo48TmMipl",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creando nuestro primer proyecto en Github",
+     "duracion": "0001-01-01T00:15:36Z",
+     "token": "EjyzhtaMO7dgamPCHulq_MB8lXIhyPlM7ZRb-ddQl4mY5aknAlWfvSgSSO_5VHfU9v___M09yQLpXEu-qbOPTqjfC-G77VZsCI7xX8EioQQ_nVLg5C-c3HqAxGxCkqt0atyY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Dashboard de proyecto en Github",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "JrPvbE_IonoKceuVeReg2xXAuUaZf2t_k6KXsi50ebdLaOHbLKFW9e7ilxRsjGfyri1UJD_RK1BijWdc5mC77EUACuUGuUHskq1aQ0vmyRSBAftMtko-brNBJmF2Iwkmzrnb",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Sincronizando y mezclando ramas",
+     "duracion": "0001-01-01T00:15:43Z",
+     "token": "tZMOjWCOR_90BI9456Ojb2kkpeLbvtBGMgj7P6vb8cLiBbe95YC6s_fH1LkoJffHhSqoyD81tx0Msgac6oSl465SZQoDJTUBafg1f2UdXc_CIYsgv9PkOtel7enT_aV2-tzM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ignorando archivos y clonando repositorios",
+     "duracion": "0001-01-01T00:17:09Z",
+     "token": "Tqa5IG92ZK7u6OfASam6THSIUKhBlWxFW1VvElGyMSmAr9dR4VPgt0nwLJMyHGA9I5KaS5w7BXLBrxDdXAKHCg0lVLydaiIuotRcCl3SoNJl6p1HPqSrm3zQxDBSZONNaWS0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Gitlab lo mismo pero diferente",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "gBvOK-8tuIP3jp1gXLxeeKPyUJFaY8PvuL6rOqoaEjltm22YPeOsXk88--qeSmwt7SpT0hKACDXY8z6WJjt24XP8Tk0bVXBVnNOlcKj9gWSg4AyjLupL_omihXhKu19zIdXf",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Herramientas gráficas ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - GitHub Desktop",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "jHM3uBi4C9JPVJgG3Lor99g2lp-1t0Gs1aom-8o2kzSXHOF222RiqqlfL0zhrb3I4nTCcGFeC9UhU8vl-w5h4YVLIZO0RYRohOdGfUKaUOWOl5ypyCP-ZxMCEc2E1uft0dtJ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Manejando repositorios con GitHub Desktop parte 1",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "h2lBC-psGPk60xNdpgPl5mWkMuJphouhNnXjUs64rndXuATUG1bJTa1FIqDV7XhawTdH4jUSaOE2bPcPHPrG7xE5IlBQ4zGoIc3JGRDgnvnVtXykHuy9r9LtsCRouzWxitDP",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Manejando repositorios con GitHub Desktop parte 2",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "LbCdYMOVS5fyNsuqsPzMwEFRWrVeIrkYRQfXrcpuLx3lHHLWPmLLzrTWaWhiwt2__0deajGDqReYiJUjt7tcKMOsNz6CgYS8grdSOgp3qYAWVwbukGkyyhdf1veXicqpeHne",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Manejando-repositorios con GitKraken",
+     "duracion": "0001-01-01T00:16:26Z",
+     "token": "01WxL3o1km5OVTvfPDbdkDE6WCW26dmzA_34Nd8ME9H2KR3HjNCMDCd0mTc-c6LzrkKns2CyyFqmE2kOIKNGm5ozINz5UYJEODVFI9dyHcByrYpGoJZUppdv7AYD52QK73e_",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Visual studio code y Git",
+     "duracion": "0001-01-01T00:11:36Z",
+     "token": "AUJLAzS7Dt6S8Wd8UYcl-A9PB1em3eC_mrUOqEL8hZ6yGG_bPSdI4727NNnqbCn53XCXeY91QusMZvRlCRuJid53zdGhyD8MGeH34mou62y8M5V6M-yojh4W4e3bQPNVLQU-",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Tips adicionales de git y Github",
+     "duracion": "0001-01-01T00:21:30Z",
+     "token": "QYZ5U756O4gNoj4aAt7lbJhG90yrdabbeu0XckQ8bbevItabgpZlXvMmIkJvEaVYa0Plk9knHyVih-rAU-JIe3zv215PG36D0ElV9WkeSnOJdUeYEhwLB6vppvW6RYpxZbhB",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-07-13T18:43:47.997645Z"
+}

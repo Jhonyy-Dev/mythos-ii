@@ -1,0 +1,153 @@
+{
+ "slug": "webscraping-python-node",
+ "nombre": "Extracción de Datos con Web Scraping en Python y Node.JS",
+ "id": 5683,
+ "imagen": "3f70f84d-3839-4236-b364-b7e90b338906.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción y extracción de productos de Amazon",
+   "descripcion": "En este módulo, comenzaremos explorando el Web Scraping y los proyectos que llevaremos a cabo en el curso. Utilizaremos Python para desarrollar nuestra aplicación, empleando el Web Scraping para extraer tanto el HTML como la información de productos de las páginas de Amazon y Mercado Libre.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción a ¿Qué es el Web Scraping?",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "nv3K9qpYu5MBNn4sR2da6Jcyq8n4Ss-pMwmRuKgrl3iRr9PbGl4GLo2NVwhNs6bCdNp9BGTqLJBwfkP9zGG7gg28N3FCkZy2MJodY9s8P-ujiL2b111V_2QwEYrKCm-qQxnmaguiHf8IPHHAysYeViqXXUGwx1M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Proyectos a realizar e Instalación de herramientas de trabajo",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "oRUoSI948Sd2IW1iwN9DT1VSXCZV0574g8cLDenwUzYN5tVkt3qsIl7SUo2zpNR14grTbrR1xeyTiXoKXSetgX30_FGp9Zy4eTubI9pDhlzvHFkIpvLZMS-Ae8TcC_05VuV6hdHHzjqBStzjMFNi28S8n-spSz4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creación de proyecto con Python",
+     "duracion": "0001-01-01T00:03:56Z",
+     "token": "WgDF-HwX1w78wjBbbVQZzdzcx_lRmuztyxUNCznVOrJU5PCbLQh7mOJi0EwWOX07Jg7o4r2FU0yBYcgFXCroI7Hh5BbAQo5FLzvQEaE3dtXXYKz0Y_7XIK6R5-OF_0FjQgYYFGxUNFMU_f3vQC8bM_1OHwjv3xY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de estructura de aplicación",
+     "duracion": "0001-01-01T00:03:23Z",
+     "token": "QJ6ye4AN9GiS6nkwBfqen_oIaTeFMJtmF2osSwH6WwusSGZwk4Cr0aw1rhnYuTjKYq2ZBeI2cs482upulfVanFIxoXZlfKRvmu-Jstu7mtNH-nZfglKdb6Jg7j_8_BZ2QqQ3d_LZslCLp0BlDmIZAQ7068NZDGg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Búsqueda de contenido HTML",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "PHgiz6mNMMWNZS54KBeaCO52NTLcBBAtiE6-mgWO-V8Um0FvfcXGe7nXLQhBJH_bIpxMLLcQVnsIGtvv0hhLv8TJ0LCdlu2BvulvyoN35xnebCzVjY8bImzs8mka6T6VDliMFutUS_0emBA3HZHkOuNqcWTB1hU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Creación de clases y modelo de producto",
+     "duracion": "0001-01-01T00:02:44Z",
+     "token": "KHTzr5ShoZDLUkaqDc_W5_iHUpVx8ysg39NaMLnUeZnA9FNZIUhUv7k08LcPtGK9wVDhtlameuF8SZ_Tmxp1bYgJcXT_WRbNFuEcZZ3UzjfzHMl0Gc4Ohry15Tkg2XH1h3RM2KrnnR09v3FGIeu6u0UzT6YGlfE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Extracción de HTML de página de Amazon",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "kMi1kIYEL2Vf8Hv2uVdV0a_N79_xMmb9sDTlwopCB56NxbL4pQ30PpsH1uHYWYa1-Xbb0hmqIVng8XyQ0TQoI_Qn8RA11hkPnm-pX6N8Uai-2KeEzLusVqkob6U_wxsN5k5aDVE3mKfL0XrYEI0zmDhhHndp15A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Extracción de productos",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "T9OGDCJHLd9e0l6qlbgxgf7zChkNMylOt510qrp5rsvUmDZRfehVGVSEtEa8rxpas1NnskX8UHsJvzvjTaCAIGKLoSMtW8mMqeSG7DMOBgw-WjOaPO5selqVS0UufGFLVzYQr3uE2Q5Zg9P25WgakJVEwLZoelM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Almacenamiento de información de  productos y notificaciones de cambios de precios",
+   "descripcion": "En este módulo, los usuarios pueden elegir los productos para almacenar en la base de datos y compararlos con Amazon y Mercado Libre en busca de actualizaciones de precios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Extracción de productos de página de Mercado Libre",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "yNgaeevmFSGXdcc5_IUVkEAXBsuipVH2jNrBVb9k-a0xnXUu431luajNYC5drQyBN9gYjVyfeIlo1VsAD5Z1Vwg5ib8-nilCKQ_STq1WrACeb3_GjOAAG0VuFSRQDUubRjUrNksdXw_dJr6upr7EJai5FiTgdJ4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Selección de productos a almacenar",
+     "duracion": "0001-01-01T00:03:06Z",
+     "token": "EVDt8Sn4AyQa28gut28FYd1iBLX8nzYjEN9qddl9mlbdkfj3wKBDwtHRfIFvcXRqDkq9iGrCvN9mrz7ugb8xdoboDktCY6LRnOHibnGaX6C7JbzIJNYBAP4yVzmRLgJFJrSTWcR6VfNxlE8Q6W28q9psoR6-7oQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conexión con base de datos",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "G5TIFWttBuFmLoS7VqobIQaHFQhLh_RQM-zsgoAwWDpE716cn1rplBhEsfiytrv-UonRmdOInbGGq9duDfoogsFxWCcSlfAtN7vR8i5gFl5ZSWvkslrAr-_--01irCay0lUdWHaKnxdCct7UpmphFK0lueKRygE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Almacenamiento de información de productos en base de datos",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "LU8kGuMSbDddNZs1ysA3rDUhXEUXBPGAGcPoFaauPT6PTG1_iLL0RTOHrI22Umd29cGf6KcMN-91sW7Ipg3tDzs3mLnBJ_f5sPzXZytD297OVOM9I9HvCUQBKHgS9iA0J5XrGm_pvZtZz3Z5KL9cc6a_YIjus5I",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Consulta de información de productos",
+     "duracion": "0001-01-01T00:03:42Z",
+     "token": "m0ptOi4n0Y0-xE2aoJLzIBwFeJTaKHGdf_1cYtD8PA-Ohp_qtefm2JWacbyQsbhMF3PzvkqkZ9trKfyhF2TWBE1j3dm0UoBlxF7TPam56pkXdV5XhG5mbtpbiSmeFpxeQ0KVUstLXRcRltUmAKITJsHKINFvBDg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Extracción de información actualizada de precios",
+     "duracion": "0001-01-01T00:02:07Z",
+     "token": "8oh17VhKdbaRAGJgb-AXupDg5FfSfVEa8RnaTQvAsF74SypA7veLFyGINBTma9qK3nYpTdSKZALADOSLxbMUhXaPMPr38JjxavQP1cq4DFTdyo6hfYpUbC2Fit4H-BVRcuTc_S0MwGJclfkzVURAzgSA5Gifv3c",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Comparación de precios de productos",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "zhyXK1BrQN6WzXUIjmvTS0FtCwvLJOZaBXz0qLergTXTGQ6eZZ_IlEXjOL4jcuRuc75hkJbPYzP2kYICxkfF-qaSK197gAoXzctFZgPoj5MlVcd3vpb14voSH8JVQAdEDk0W1_myge8SFs1_aLWO87VAomBO83g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Actualización de precios y notificación de cambios",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "GLAYPUAQe01QjcALYZ9h_pxKvsQ9f39xdZm0qy-le6koHtUm4spm_lFQHjdNwOSuBUtlmNQ4CblgpM3TaU8mt2Ct1IaIoLXsVq7gNO8uZ7vEfqJX6LTX0hwaAGGxXIgmvtKM8BtTg773AzHF8eZCojdLqKJVhuc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Webscraping con Node.js",
+   "descripcion": "En este módulo realizaremos la misma comparación de actualización de precios de productos pero utilizando Node.js.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación de proyecto con Node.js",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "5m7i-8bZcpcAoQE3Waio0zDawIP4XYIDhaBRbGIhfrnxreOLtX6wPT1fxw2d5uHOAV7XImrgsKotcZC9S2aQ1OxpGxLgKhv1VbZ33XqI3kVRgmWC0aK9EvEHeb1HQLb-MTVb8xJ7C_ExoXi6u83r-w3olPYnDZs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Conexión con base de datos",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "xipIZSoFt4tzQtCp_dD3WAN3pO29C2KKAkz5UlHTtfwiEBN5c89sElw4msjS7i6rYQJNRkQpA_cC1Hn54UYPQ2-e6lQUp4q3K2rGTNUvx3Pb9jWs4_Q-yWGUiPYcZ4CCBGAGu8KidS9DgcFfTdOFjiuCudb4ixc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Extracción de precios con Web Scraping",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "ms2ZFdjPXDVMypYs6Y03X8ll0Q4fe2X9v_1QbGSe6iTB8zRP448-gZl0CArqw6UtKAaOxJGS3gk8IrxD8ODiAkrfpPDU_7IqBTiJwnZQX3OwrYQZbVFWvNyRnbbnJqBfeFJzny_R3A6dOeFfJtP3cAKoSoPxMn0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Envío de notificaciones y actualización de producto",
+     "duracion": "0001-01-01T00:06:27Z",
+     "token": "9KV6HHvkFWvIqhameTkDsAXW-thPiEOlbTWypZbZT7h-2KtFlrClpWoFgwOMheLC4Mx-Gfoh_QCcL3xoSX5VqOT9KP4A7r3B3SHd4ICMj00MDcvG0b-GD8Tox6wlGNfWzh623427yo41bwDlUodXpD6SsJpzpBU",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-02-19T19:38:21.199934Z"
+}

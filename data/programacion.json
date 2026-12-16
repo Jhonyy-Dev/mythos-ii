@@ -1,0 +1,321 @@
+{
+ "slug": "programacion",
+ "nombre": "Programación desde cero con Inteligencia Artificial",
+ "id": 7894,
+ "imagen": "8a182918-ab98-43ac-8882-07b273922985.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Programación y Desarrollo de software ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "5AAlS315K8wMISmebOwWEoCvDNvvCc-fGEsd-Q9ENIQFREw5WuTaA7xHh3N3CTo714dHCw4TW3Kj5z6R1Snh5utByLnRe8TZMDA8SnNjrtMUDjxPHl8zrEXAXuqNq1II9fRPPSw2tQMj4KCWyA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es la programación?",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "oXI4qaH6gd3LELV982lMXsj-UHOttU2mpXVK7BSOFBjItiaZNAfL9GO5J2Cd9BOSL_iN3DFdxU1I5H92_9HaXRMRj-NOKAEtggMN7xa2kb41_tAD8YS2aHHxlztfcRFqd1gh1wOfxN5k6KdogA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es el desarrollo de software?",
+     "duracion": "0001-01-01T00:05:51Z",
+     "token": "WDAnS5yf8BIvD7ur9xhtI3ds9WIjOTmXwYXJFUasCbeBywP1EGl1tqdNuIH2HnE023UhkjqM7DR9-ZPr5Xh-4zqoZHwSYOgkLZk6OkPOL2MXz5fZUp_GBRinbOIOOkOfvuwG9XLscf6mI-fFvg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Uso de la IA en la programación",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "jAXPQJaVxVELxawS4tFpsvkLNlbdOSYld2btd7mHojfjjBl5ROGV3dN0NVU46kQsrfPlP9-Zhuj-B8UEd_64eG3qIesMjEkrlcA-QP4iHFfE1JwCQFdlliauh_TVIVkU9oLeihGJkn60psgW_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ciclo de vida de un proyecto de software",
+     "duracion": "0001-01-01T00:02:36Z",
+     "token": "2wdEAsIZSKbaS5CdSkrcPLijOvaKmF3XxleREIdpoUPQJMAVD4CvJZckP3U2pe3CmOHhEuNHousxwywYIUWNUO3JVCNelr6rPPwA2f-XLgr2IZNzhf9r_wc-8UGIx8EkvaJ7T86Dpjx1h46LcQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Herramientas para construir software",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "3nb1yBtI2XDrS8OaTlQdEOwGMYgVFg0lYAHb-s1cRJRWvv_Kxagd4EQLlHTAc8kRuGvszuQl0icTz-2W0x0Tb8lF-UxXytOOBdOCnzTjbXZnayruTRWW902JTh-yRfpDbNd3mRBuCbYANIw--A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Taller: ¿Cómo planificar un proyecto de software con Inteligencia Artificial?",
+     "duracion": "0001-01-01T00:07:54Z",
+     "token": "qnvKVe-LmTUHyyF_I7nhd4VLEtpBg1IjfAKHWbyrsIL4SlYLEzm90CpGpITUPnzEC5Yb9oFl4HSvd5DpDzKk5NS3d6K1nLLbIJhGPpsuvO85oh3ydoAx9ZMQ689IwqH70k_Q7ZRbEdoYVrN6ag",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Fundamentos de la programación ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Sintaxis",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "Jm-gM4ARErSYzS9ybzHxdnTwJg7h_JOzdYGc1J598Pl8qrFyn5B_LWshISV4rpHOG8iQY4V0tZdJ-4NFN56I5LTu809uOhiFCohMKbKWG7-SZJvLpDy3EYYGUDpPYkWZmtyabmb0PAkaKyNw1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Variables y constantes ",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "OPap09ILMj2wHw5UnMn_PhNuw5fR3LGQo8E5pHpFQoBnH3Oxqfm-LYB8j2PXthnr9hSutFNrA7Rqpo5-A86p7BktVRzHv1Ul_es-t8B6SHSQXPw3Scf84A3t_j8vwv2oBp0SE9ZC3wX8NTq2ng",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ¿Qué son los tipos de datos?",
+     "duracion": "0001-01-01T00:02:32Z",
+     "token": "g4UXWDPk2VeJjKWf3guBUc8CG-euPDCj8CyLgxPERdWm0Y7wCBEJxdG_xiFC95UdpdqVrTIHyNtlt5CIAHcxxoeqnX5beD7l728zPjfwy37ST-RjB8Gt5WmtABNNG6KLIzCKbCVJChUjiZB1JA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Cuáles son los tipos de datos?",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "8h9OZ--OA0pANOR12gmxRO1-zFbzAOL_5gBb7p7A5pVtmQdD09Zrs5-HOkLZXVrXIyPlXsA3Q2H5fmNmHKCg0kPTWInfyN_JOdSM5nYOgzEsNVytv1eEe97c108NQi0mw_EMMzc1lubgJKXqig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Operadores",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "NbztpXwZPIMdJr6owt14G9ZmMlEPQQx648eZKCpisEXIYd56GsN3AV0ZVsBaTzuDwjLW1RO6oiVmW21Os-uy2QTYDXus--2qFJePxTUOr_Jj2YVvU0EarEm_xFtF0CZyeyit9adbX6M0Z_nbYw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - ¿Cómo crear buenos prompts?",
+     "duracion": "0001-01-01T00:08:15Z",
+     "token": "Y3QlTCRtDy8CKU0VwoxnOSEpVYWEGWfmffd8lHCqQGJp-rjrO9hHNBfiITAJlcWBEG9tUL9dY9wlD_HYaC0u3ILPVh6T7my5cTJbe_GwXTSLqLeEWuahCkcbtMsfZiNTue8XyxsDkggz-3uwWA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Taller: Crea una calculadora",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "xYE40NwrBocietn5DEBG1loXUf91wo_hMzl1MP1gb-7L99-X8OtNogX6dHPQw2CMWvl61K_up42ZIiOmk0yEcjqCZgDN5xrcxQYNl8boFz2f8J55sGVDDDFtKrz5qBrDr_O_ZsYJj6tRbZ40sA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Condicionales",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Cómo convertir código de un lenguaje a otro?",
+     "duracion": "0001-01-01T00:03:39Z",
+     "token": "dVzze1evlcd9Ks5iqOjknKKmTdlr5cASMOSQozdL7MZbdKo-vRysmvA-Wktd6hkxSCvfULBKDnHCU_zymUySUsR4rUWyt6_3PA87R-VQu3RZzSbAMWyJJdbVowvTy1_Amj3Cek8tuicuQsGN5g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Condicionales",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "MoWEVSvaClcVppnYHKQaFHAfaJ68tXESm7s2O7tfiEL2G-MxWhwut07wwyT3oU5kDttFnhOlpNsAdhG1HnhA96tzTP7VPlMqIMTDWzR2KVNb_Wz4GGntp3rcasCc-HJX9D73yakhsRMLCRYZ4w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Condicional simple",
+     "duracion": "0001-01-01T00:04:32Z",
+     "token": "oTBswnKFq3zsR4WO4gLXLx1oGQCRstuC4V9zax3210IiFK9bMz3mHPRy00JIxi4y-mtsqrk7nvtwzi8hs38EQsgBX1g5a_xJqn30rtwQ1bSjauov6Gji11gcuJ_ttOgQOBD-oXjgDsepaKWzHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Condicional doble",
+     "duracion": "0001-01-01T00:02:36Z",
+     "token": "X4CgPk9R7_Dh1ltnJKeUeap9NwtSELaXW9Bn_miJADn5z6_xKQA_tA74xEOmWVM966ID2b_45HJtTDJfYHul1XS877VqilEtfVZ4GRUIpshfwopsK99gma3_RLdrHAkQm9MBxVtFZYhpgFZDKQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Condicional anidada",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "jLqu1bcMWSrBb8RvQhBelWA-N2Gdo8Wanvtj2geltMfToUDUAYHW8R5d7BWxijmNIdhSQJ2XKNTcNqIQpqGcUATLAs_z88t2UcCgquwgkq9xSCHx5naMDygNvsxflPY0jrv8VBD77F1J3v8GjA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Validar enteros y tipos de datos",
+     "duracion": "0001-01-01T00:03:14Z",
+     "token": "HMJMuQYALNjRQHqTPqbsrwpOTULwMZviRSp6HSfsAJUU4747ccFjG0OsDRDTLP5nmlQfwva1xukn442NtqVFjTHuvOjLdMIioy_t6exvU4LpQa6tMvCw-WQ2sSN6ubuvke-8IF4PC0xeafbwEw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Convertir el código a C# y a pseudocódigo",
+     "duracion": "0001-01-01T00:03:49Z",
+     "token": "nb0WoHMlzlbNFES4YyN4jYj0P9HFCay8Hm_Ks6pk_EuXEfb_Pt2gC-ofPxirddjDKwgp8GwzLfmLbG4EPbSiEOSyKad14XrCb4vOZSB8M2DeMUubpgsAE8PANT5mCpYiIk13NKzERxgb__04cQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Condicional switch",
+     "duracion": "0001-01-01T00:06:36Z",
+     "token": "sW6Fw8Gml6U6YsIbY2CLYh00PTq7nKddAQ5lYRlwWp7rBnzUbsA0UwJFqzB9OR4re33L68Hv44lUmzclPGtC3ZGWPFnBVEf1PvETHZxNAhmh_13Q5VpOdIZ4PXQG9TJAVIJ9UgOYnUNuaRQcMw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Ciclos",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué son los Ciclos?",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "cbguEu1mb1LIgkHmcukiy4y1-GeBRvs53T81aF-GFBljml16IGA95Gl9YXzUfdlTPVrKfQdI_Esj4rgRVzqqiTE22fJHQgzwzQ0DSXb0814YVTmKk8jSBxPGEBhpjMILewd2gyGUtzoHTQcbWA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Ciclo For",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "eQyLqrPBbAvIzYwS8EY8FgsYwiwHTc6fR7qsNlaLB9qmGP3cbD9U3XsbzprSHtJgNlmOO6D_g14suwDQo0jhQHs7Y2I5MIV8JSFcrJCp0tP06X5jZ26V4buDfQZGZzezI-TWCtEpRYJZsjixqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ciclos While ",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "4brVcYiU8lcWcSrB22_vn6nSozchDtTHQ6BvvFNwUhvjjPS1wx33JmLYRYPE6ggwb3rD0dyoKcfq3WrOQpFliIwm4BFu4l-aiIguKaNdoDuumWYi90z4lC-mMHQLg897iQTzg9PV23uOSKWOjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Ciclos Infinitos",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "yiJXann4c_T4VZ7Y9dd-bgxsUqljX2S8pTmX9woUsHTySOkpVFQ2kVNpndQXU4v_bcRfweqObK3NMa2WxzrRPKlsjMY86-khkD-D-fA2Qnmvd5Z8v4g8sZ8KkgGdFR79lvseh8-tYreV1LcFrA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Taller 1: Tablero de Ajedrez",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "prHijjN38uN0iePt1eF1xUdYJHbhXoAyWZPLi2MTNaoj6rn6EElED2mbUb3SPQH3_UU7zltOPCjWmUCcuQs6bW74_WVrM68g3klqETjQ8GL5ARDnxJB0idwLgnLm_qdrxGVIAfQ10k0OsgYrPA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Taller 2: Crea un Juego (Lógica y desarrollo)",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "ZC60Qh90i5kSiXXtmq5mO3C4aSDJv35U0wwTDyVnQySpFBme9n9w-D_22akFJbh1y7D4dFbRdmUjJ83o9eOFE14JnYUqjLfTQPRTy5zz5c8QjIQRRjjEivCaiYlCjV4gDWkFWXCcfj-ZAidWWg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Taller 2: Crea un Juego (Pruebas y ajustes finales)",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "s3PMXoabNNSGUlV6fdV9zAHvplkOi0ZQ0ksvtaL35S1DOwjH9ysOL4he_o0w9U7r3S0ymd14iAseD70qtcJHoz20QIFmqBmNmd9s_epic5joDxhuFfmPavVyqY2iL9uhIUhY9ND4dyEt_0Zx2g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Funciones",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué son las funciones?",
+     "duracion": "0001-01-01T00:01:24Z",
+     "token": "mKZPgspVV51xWkCVZF-ST4CEkjznEqJTxwwka3luWM9IV6yhsr0yQ_QfI8ryLJ4_dc4vZBHro-V4p1h9MI7sPBy1eNdNF1H44iiWyPkp6pubVYTItkDulSwhZbvv87gJO496QH-BwM0nq26NaQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Funciones con y sin parámetros",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "SiQ-JnuXVj5X6rIuauT2hFNxRZarN1OGCSRa9nImWowpd22BWIpmOQDCSobmII-WaARbuZvcYZTJ_r-EPM-EpfLmiA3E2zuWoIrEa-ULPHQph9l4tVRB5Fndy0IXzDRX6ztCr3v7pp2dfrU9Fw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Funciones con y sin retorno",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "LE-o3s3fae_Gyi9Zz3V0jSu2ezp_a5p25eJ9ByrUWfU5Ctx8bzqdNnNBBnwcuF8AIq3PExOAzkciy8p4jyHy2eHPciPj8GqqCXpY_aw8onLRSl9dohuyztUIrSS-5-sOCHNr_EYyOcWXfMZlPw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Taller: Crea tu propio ChatGPT (Configuración)",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "eDhpn4o2FX8IBBgccPwzlpYYv1aZUqMQPsULsLczh2X-3nEDKYIzgK6g9J69dTARC8wfHDhC7MM9eyWhx-6EJhNX5Kir14b7XURVY3a8KrO7iFiqyj4OHn3hAUV4FeWolmHH8rAulfJkoKkC6A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Taller: Crea tu propio ChatGPT (Integración)",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "BKD_OKIYBaVcA_-zhBosHPIi_1SiJD5WvQ5JrcCvtPZMK6qULy_nrr5bXAHInVAykdLDW95NbXWPWdpM-WVuMCwvA0f2ZOND2C_kydQnHj1AwkDtSQlSd5zoWncT047qJ1g2vJKxXGdpYDuesw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Taller: Crea tu propio ChatGPT (Pruebas)",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "fgS073-9RwtD1wy3LrRj7yPJkYAfLcJ05xo5agxHjCLLCE3Gt_0MGG7vE64sdpvudJoQOO9qYAIv3Zx7Mhd0OlycxV7nxfLqeuORCzhFrsysWtG5T8TXDy7EHcAJaQL1UKgTnAoBkWK1G21hmA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Proyecto final: Aplicación de tareas",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Planificación: Fundamentos y objetivos SMART",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "9l6ttbEaUjl8s7zOFncxJRoZ4GmP2-D0dw8whkqd04Ypabm1FEboxw5edyKskDC2U712a_ae2yUPNJtlNPwVh57eSltMZtDHFwrnyfhVe6Y19YtcB7m6pCOeT9SfjXeBJ3si19TkKV8MIUaB5w",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Planificación: Pasos y herramientas",
+     "duracion": "0001-01-01T00:05:02Z",
+     "token": "JyXWbwGlxLeUItQpiv1DmU0Vy76UbBAwrg5hStKwwH_bGwi55Ru_AHgT4HlPIwlY0SL3wP7-rmLgqUejiiAs4aVFyCGwuXckSAZ-PXtxqjjlSn3RAJs4MaiKVd9i4foZ77-JEy7fO5wBowqU-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Desarrollo del Proyecto con IA: Microservicio inteligente",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "ICVF4U0M0vhkkMzakoIb8bG6F3V3SKRdYNFro7JyE3b3TuVxuif1MJMDaR_Y5nV6UjeTDbo3bfQuKpF6vVQ2jxGgzom_0TLi2qahYwa7upvxIRE2d1SvFwc30K1i9Gw_REtrTEOv5Hdq3g8vtg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Desarrollo del Proyecto con IA: Lógica y automatización",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "0aX6-8RmAEJAnauqkv366QVb_OZur3cNriVhMqS_MLMRBBhz1le0NnlTBTos30RmnK5CN9R_5EYFaheADLoZ2wpfsBUMnMxyrvYX_E41Vqw15uB3RbN8WA0q1jwOxutliI6lpi2f7gufnbmM8A",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Desarrollo del Proyecto con IA: Interfaz y conexión con API",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "B7XqCqad-8EXd3JFO2c3Dlb3gulD2ZgJw6ld1QxACo6KADB-axUWvKv1uhlWpDjCMOet5fIWKxp1WIAN2pm5SbAcv5YqvT6JB9GpCRgyi5-8xIy2RrFUfBAuk5Dg3tx0wpRGSFWviLTQifRT7A",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - ¿Cómo documentar el proyecto usando IA?",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "uPAC8W6as2rNZ0p4Klbqqh1ioNTUYidkNmvFCLAX0HVj7iqZQMZsHdAmfRoimZKLty5yR8HbIFpv2JxpXWnMYEC8xxUlEHjjIw5TM4kfOCdsGE3rtnIxI7CEqva61CdDYes55SGhjD_FPS99Pg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Publicar el proyecto en Internet",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "FX91flT9ue3FfBGrCxbFu_v6U7Z3oNGdbuMExxnKo8jYWkK1wfd_X7xq8dtBirdF-lgzFXjiQyH6RCMskBqvV0brB-ddj0JhLQZlu8JjNybG1KZBUJGjxA31kgmYNKH8D0EWUyhLj6NI3d9q_g",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - ¿Cómo darle mantenimiento?: Revisión y mejora del sistema",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "fJLqtmXxTR_43FDV9d7sD4fSOtOPdkgBcZl6n5Z7ln0LPbH6VaOb4Ks_-dv3_GS5i-hvYxRIwP0U14ciQQXc63w1LD4fMvAbwNh-zqP6SHezHtRBEIRq74RrDMfyE-LHQBV0-_VW4Ct2c0Kdww",
+     "vivo": true
+    },
+    {
+     "titulo": "6.9 - ¿Cómo agregar nuevas funciones?: Validaciones y mejoras con IA",
+     "duracion": "0001-01-01T00:05:51Z",
+     "token": "ro11s62A38X255VhHqqkgV5JSyIFtbm4Ocu0SRn6SURO_exttvWNj6Ze6irsG8uiQPvwkxFVOWnBqoWt7QkzQS5Vo1_mgi35VwgfyQpRsBJXgojwYHZuhYFsyilTGLGjA-wmZZP5kfHsCqp11A",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-04-03T18:10:39.246898Z"
+}

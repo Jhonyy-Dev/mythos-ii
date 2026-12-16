@@ -1,0 +1,185 @@
+{
+ "slug": "huggingface",
+ "nombre": "Domina Hugging face desde cero",
+ "id": 9049,
+ "imagen": "398f3a3b-4426-4515-ad8c-2edfa3cae3a8.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de Hugging Face ",
+   "descripcion": "En este módulo aprenderás los fundamentos de Hugging Face, desde la creación de una cuenta hasta el uso de un modelo para crear un chatbot sencillo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "WYb19D8nbSWv4iXMdN6EP8LV_TjVIZbXybnGiIiTGeuLMOK8djWsSpIoehkzEhhTLAF2Ghqd6dUl620alurU9Yi8v97iVBLrV3SX394Jr1lPjK-xH4dzevNQID5bVUxHuToxAgqAakco6f05",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Conociendo Hugging Face",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "PYoQCtcQ6hye5_AC9irjToJUs6u4ZeJecxXhQfEOeT8qplvkKxPZZNHc-XmiKzPgdhJCrfKnESuGkvzLwrqfwgLYXOkwsEGChbOEvpjIRcJtuguB_LlAFeGEsrdD2EJ2gTxHDNDkxVZGV50y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Configuración de tu cuenta y generación de token de acceso en Hugging Face",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "ptDZ5P0tFjeUJ--1g8K110p0VJyyWQST7brdlQLxdmGPTCsLNppLNkELzR2E0zJzVNXmJNbMR6A3_EC88ifInd_bXoSKjMvtiS3QQvR3PrM9vSd3t8V2mSh-ihl98UDAnXlmpTr7U51jctij",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conectando un Notebook a Hugging Face",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "GmuJAnUO2dUVo6JmMzQLFWvXW2rSULpg9yp644bKfT6DGNwOa8QZB3VO5AefYwREFwQ7Gy_GwWvMePGf8Ak34hZYZsdz-tLLVqwmJ3e5v9KPtrFzk8lxN8CVX7Vv5rXUKE13egnRKhWQPbme",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando un tu propio chatbot con un modelo LLM de Hugging Face",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "HBfSrmCW4d62iJX7-GQuIduZLFVuDkr8i2whsTbpJLjv07nqum8WYRnknAE3uTnWtpjgi62SCzAz_VHo651hp84iL-HMxGL3HkRl4V8WXmamCjhr1UQLNSXCaIr7MywawupWVtgKPKiHxkVZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "esbLr6elux8h2maXrCeyF2LVa-0fZw_6RUJEL09PI4NW3228eKsuwx7gfEjuXbepXR9eAQKzIRynyOxA-S7HfL5AVlIu2RB2a0DX4XT27W4Jjy0_WFj24YXdntfGH_P0BJCFPSta4ZESuNmn",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Herramientas Principales de Hugging Face ",
+   "descripcion": "En este módulo aprenderás las principales herramientas que ofrece Hugging Face, desde los datasets y modelos, hasta los Spaces, así como la ejecución de pipelines de modelos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Usando grandes cantidades de Datos en Hugging Face (Datasets)",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "hqpb53toujlRF-63RhtW-bv4i3zBAHW6edKOoal3yPPSQVNC-ukm50bFAoi4V_-gtTf7QBJG9a_UJHOyyFEZmUW1SbCB_676BhywiUOwksB2niFvKBUN8GqOLr7oKLZef8f0E2QBxyUdG67V",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Explorando Proyectos creados por la comunidad de Hugging Face (Models)",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "Elc5Cui2T1Hv91FYhwFZ2L6ttNJ9oigPTvHnDeyPfHbmglciludw8ApeBDZQ17I9y5cxCABQlX-bfTwIDX-kD2f6KAxn8UDy2G7HEh5aluPQ1y-7RWEK_6puS5fJW0OdgIAxt9yiGYoOGoes",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Mostrando tus Proyectos y los de la comunidad en Hugging Face (Spaces)",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "pS_lwKHz7LNCHMqbJDZ8OLNgOcG9AAr8qyOmM4sRzHIh1mCWXEKgKJQnBzB7dQPQ6SLKrHd4qFBbQtcJ7eEx9nImqFmNPYrGHxKcMcfZwwwc-M7jo6mp0BNvy2QYbclbhOHhrIMXjhONzc1i",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Ejecutando Proyectos de la comunidad de Hugging Face en tu propio entorno local (Pipelines)",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "E_NTSCNjVeW9JNlDvYOFv4-mSIXX-KBNhDEIkMJrb-Rg7JvsaF-q-BTXGV00enE-3GGXSq0ddVFOpetUQj2lpIK2LVl3Ad4CzSCRAvRL83nkJqK7zk7DfcgJXhlhd6jHBrQ7Fab800a2oW1K",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Cómo guardar y subir tu propio proyecto al HUB de Hugging Face",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "ohOmct33Du7dHarK4P1SN6nRkrL9-8mR2ESEkYS7azYdeiCGA31UZpcYPO4dZwPdjLhbeio2oyONbyfKOEAsOhEErOIEzxHvi3bwkuAf76wfufgWzilbKhZxYarPqudrgJ8nCAUrWRp-4vFr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "5EsKXRFqt4xwsPUdMzierL21SEjGuVWJIk0Bx32SauyKr96Sl-z0n8Gw7EOgUKcE8vm9JQQnwSUXHeoV3IjljGYH4m-ESmw-Tet_78fAf8KERWiVET5x1fOgnVhM8PW67UapPuQHvSguaIis",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Explorando Modelos de Hugging Face  ",
+   "descripcion": "En este módulo profundizaremos más en los distintos modelos que existen para la generación de imágenes, video y audio. También aprenderemos cómo hacer fine-tuning a un modelo ya entrenado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Modelos para generación de Imágenes",
+     "duracion": "0001-01-01T00:10:03Z",
+     "token": "wyOhKgLrSnSnG9IUxJ7marBBNR20VsaBwFtAWFllKf1XK1pTrs5XfTbhV460AfikteUvHLaK6QUySU0L0hcZaPYXr8f2GuJORiUYkikLgbP2vLpAkHdKuFt8-oDHXWCvqFtX_oeE4QwOZ6g-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Modelos para generación de  Video",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "ksnmsyQdBq3SvU8dKyQC3oFM4zgufvrv6-Vs0b9p_KcQAyrPl9GS4kf16XvYt_cIB0gip9jzvfeChzR6Il-qLOf3OWZfZZl5yh0It45Eh4CAP0EZmAnMLArmp09eEzYE3cR3ujhjA8E43sSk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Modelos para generación de Audio",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "NmIMJQvkZwFpmnt_t0-St9EzUicPjtbXmLNtFTWrInlV7yGR24Q6bN1KLrVcyL1tAfBj5NCyThNTdfH8yAvk1PbdTzIweJO42dR1110Rt9pF2SVYoc9AGOIjqw1zwO2TnC1uT0amhFQhMWCT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Modelos para procesamiento de texto (NLP)",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "1IaoKBprx6CEwh_azjO3T5ZsSDetxPSUrUDEw3vRGYaImWENyQjh5udUSqZVOJjDBtRWMdI3qF-TBHcK29HO6ov-8pMWeI-FYzZP6dzO6wnZ-xvv6opyjEW0xYrML2fuTBy-KuyoQQyEn1Y4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Uso de LLM con Fine Tuning en Hugging Face",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "J8UeoHcSF_pcm8fwQ3qYIA_aZuMrS8gidEX5CYmyKwTbW9v6-kZ1yo9OPWABB5_AzaIS0K-_ZUjaTgL4SArCSSYu2kvsKhTxz0fvcZ3WMpyrDyOX1TPo5WMl-BWV8lFNomIaiDsAJQH9bzVv",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "uYunD_9U9Km8g7uymLeZViFAoosxTXpmlNWNXXKY8lTXEOrWc7q320EkrViEteuklm4gtUzIqHmvWvYibmjBQix1YKuxwE6NvxzZ0E-BdIvpmIOF8HXOTRtLuY9OOlAKjWzNabwuyqRwUqi0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Proyecto Final: Fine Tuning para clasificación de Comentarios de YouTube  ",
+   "descripcion": "En este módulo desarrollaremos un proyecto final para crear un modelo de clasificación de comentarios en YouTube. Pasaremos desde la definición del problema hasta la publicación del modelo en los Spaces de Hugging Face.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Definición del Problema y Preparación del Dataset",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "etneuF92SYxjrzYf-VFzeLubNbVWyOrX52zWI6xtXsuemwobpjGq0LTcGXpbmKvQxGDU3LXn5Knn1pYPT0lgS58_cvX0qDjWcBq2Z7AWkig520El5juQEhqHaRKVs0ylvNpLXZCl9pylPWfH",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Configuración y Entrenamiento del Modelo BERT",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "srSWp-4lkkDVKtDN1LQVUPdVwIslulNthFcKedDJj5JDfGj9omrbGCmWGgFeR6_XYB2TMHVmbvms1pdZ4vbXXnBatU-mpghNwjm661fbkq-ogkEJboj6svIFqKImcNus5saRBGtrBO6hwSoI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Evaluación y Optimización del Modelo",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "N7vX2yjkrrqfE7J_E5DWNqnw83uS0lJI6tSJq2Ux-4n8Xxv_K3AtCI1eYsV3E6VtMMWwvxVcRV1xPjuG1CKmKGz6TqvnhYLVbmFrpkz-mw23txDvW03VaXxq4NYBqKLfkWbOHxYD5x1G4kTw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Publicación del Modelo en Hugging Face Hub",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "HxTLbxAowVnIe2J5GHCsmjFLgRqNPpudVQykvf7GbeHJ_rm5pvZbD41KoVBqmW7tzPkR2yJ7FDsoc4rX3w83NcRj_jsdE0BEgHdd21InCdqKxkR_3H_1aQ3UZtlDWJPT462KXw2TT9UhtKTn",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Creando una App con Streamlit en Hugging Face Spaces",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "KGbryG3FF2NvRbM6ZawAhNo6gp904vilsbet98bV3bZPtMxUiXsElEebnPp2QGD5llirOqeuT4aQKXkV3XlVT-9K-4oXgVAYFIpMPl_eGAz37XtcZfxaf59so0XWv41PiuwK_xk0_YHPath5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "2nihxQWOOBleoIzdcAbh44UOQmkWXlGFW9gb_iFB_kfCgTdYLJorV9JWv4wVGqDjEiU0kAKg-Gsvi2JRyuvXdF775UNNV388DWWHF3HM7ZH0VHLX_5a1HrAdZzsVb95qPrU4RuIfJ0Bu2X3g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-10-08T10:15:07.550717Z"
+}

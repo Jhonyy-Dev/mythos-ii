@@ -1,0 +1,373 @@
+{
+ "slug": "servidores",
+ "nombre": "Administración de servidores Linux",
+ "id": 32,
+ "imagen": "81dee8dc-1dbf-4bbc-b415-70f43d102bc1.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Introducción",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Que es linux y sus distribuciones",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "eIVxOcjxDbSHmOss_YxuVst7df4V1CMfRyZKd3J-co4wz1c6lpV2j650AV_QgXkc6R8G0qlQcHojWPmmiEIg_VkFRd5qUxJRcTRu01UU_eQ-SsnEJjXxyg3MkBg1OLJE15Q8VecgqJeMPA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Crear una cuenta gratuita en AWS",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "RiXDt4ufmZm1BDu9BkajRgaAaEZWNs0-M7qhwIg-Q8UvTsE9-vD9_qpHtB0_KvMytWeCkmUqSLSI1qM05Z8k2pKhdbKaYKGx51XWTA9MxKpFYzNSxIelxu267X8KeoSD9EX3DQmEdOT8JA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Crear servidor virtual",
+     "duracion": "0001-01-01T00:18:00Z",
+     "token": "6FmcVDa0mxfDmbls4GLKQMu6CtPj__la3r-TE8QBtSP4iDoMp5-GxUOdaKSe00B0BxLZvsrdiOUW1GuREV9mWxqUqhvRHS6ny4MPekYpdq0y79RmPmGIeWf4JjPauMHNalheMp6VSN-OLA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conectarse a un servidor desde Mac o Linux",
+     "duracion": "0001-01-01T00:17:52Z",
+     "token": "H7aMWKLLIz1jjwAdwnXrg6P8D7-T8cSLi7PkVCSo0m1vhTnw-gbBmy50r4SuKZusa7W1VVQCim7oG1ZxZjguNjUzjf4Tf3SdjEu9ybD1fB-bMXe4r_JiQiS8zt1nC2dugAI8YdiQ7eTmOw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Comandos esenciales de Linux",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "qG32D37oXnorsOtZ-qeN97Yb7jR59Ajr55LOxw86fUwFKTFsv3X3RjKOssbDlqko8nhdvslwWpgj9dpwwR3T9TmvR4VAalXafQAojY5oPb3fzyaV7HivbLz-h0vtJ7X3TJl9KAjA7eLNNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Comandos esenciales II y utilidades",
+     "duracion": "0001-01-01T00:09:00Z",
+     "token": "2FsLd93WJZmaP9Jvq7vClsdMwgs8jkqcIYlJfy1KocAsg8h0zru2gjlsDSuUp_82nVBwkxX5Kc6hGefU9Zu7kzjSuaZGk2gkEbeTfxlxSbjeduDlwZerDMJ0OZ4bVmOaeXbBVtL12WSTQQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Estructura de carpetas en Linux",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Directorio raiz y bin",
+     "duracion": "0001-01-01T00:15:55Z",
+     "token": "6nE8NZEHDvSGHRhHAASOhmfEKXjjLQnudREQHGTr8sgle7VK7sg4pgAGs5qJZAsKlKPIfJcho2W61uBiwccqoIPptiLMXGjtmROWaJCDKhU0WZAwd6XZ3T4545juBYrEcovw7rYwdxHJ8A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Directorio boot y dev",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "3wV1i8JAbOnmc0R5TYQjU6FnkgY0VyVNViuVdq8XrrI68O5SOIMc7fPBNu_oa5fDyOAjGkuh6cnJZ7t_hoBH4G7ipga6prXxydseb38y7CGUmEahHJrRoSiEH8g_2Wze1erOK4S_GN7WJg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Directorio etc y home",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "XeCgqw93pM_FKiKE8JMQypz3RguxF6ITb-j56GxI88QLJ3hEnOttOWXPHJUU6LDDlFTwvchutV-liG_nwj4e_BlJ80JXsjFo4bBfwUd1xJ2O-vWJ6Q3OGjy7Uz_-Wp6JLRO9eUfcE0Y9Vg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Directorios libbm, mnt y media",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "_bZ9-_cAVtPzmutooSBR78Dl_h0Hd_9uK97xp8T0lUzlJcUs1iNkFVMu2VrDhS4dXIu7pRLvzGgPEkbJvbk1PIiwG63m4UBgwNTzTeEethU-Cyr_dfvsKxYTQEUP-g31UfZBxiIL9Gd6AQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Directorios opt, proc, root y sbin",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "zqJyCHnxlmUvgZQLKibYsYUSFxZBNO-LAJlt0Jb9IUBiaa5CxC514B_39jfrTXCLNOrua8211uER7fk37PW-iOoeyMtZCjDQE2sby83NBr9xqH_TL19JidLVZ2fdOXCGXKbimGk7g2tJig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Directorios srv, temp, usr y var",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "0H3nd3xuhGTnvdigZc4G9YrproLzyLCk9FVcwaiU1Z3IMb_FZFjHSAVbNGMCYiSezQUJg8eMxHQLXwLhBJgm75ij6GBD0Zz-dt3sjjPPhXssozUZc-jdAMGRUFVgb1f1JBxthakmk4ABGA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Comandos y permisos de Linux",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "3.1 - Actualizaciones",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "lK2duvjPZx8Zz4gw-bjuXbyjQw9fyDWA3OuenAiBkpTP4yXdjo6oPnCqa-u-y_M4KfrWN-2j7AfCnv4qtHOEhWFSMnjN4onVJ3pGRYDNDT7ZkD9IbTKE9tRS81HUeu0p-zBKV0Rv19qsrw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Instalar y remover paquetes",
+     "duracion": "0001-01-01T00:14:52Z",
+     "token": "OaNR48X1Tki5r7IKlNdwWW0gWJxflzmfmJoO0PcIAKMw0SUzN3EDC_OhDzktFwlv-g-iwra1eGg6Em5U1dOzlzsaTiDoFWs6PLwG6VALZ7FxvBK_bYIBZpNvA4gAZrrlpF4iLRtjFS9t9g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Crear alias",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "Q7e95h-vzAy2fF7Jst8tX4li26d_HbNPdrqEQDvCmr6lBLFf1jmk-E7ctg7MGZHF2Ou0eyGIwNHR0_3yEGZAO7WtcGE2Vx-XxRDh_RL6CkUzDIs3CbnDq6PgPnNenLfJmDoIwgXkHlWyIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Variables de entorno",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "kZkKZzrVSPpe41bf31xcbZUpjvw_z74o-LvqFkIxAAl3AZ5Lbe8gMc9wGTozWcRc1amR-xJyOalCyoRo1fet7IjTHstBmqqxgRFkc6hnGiwGTLF_kvZGwyT7YVGlXmz_tiRaioCsmM26pQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Administracion de usuarios y grupos",
+     "duracion": "0001-01-01T00:19:06Z",
+     "token": "WuxFMYCyoyFsadMX_X7Mfvkfq8EMbpyEApv9dgDxYR9Vfa7EPmmD1H1h91XEk0YyOlZOaxbwGc0L9gAGGmRM0KDL7-hwAvwXWmJ3rQTSjlbCd3b2MyNZPeL2-D-Nz6k89X9HxrojFkRf1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Sudo y permisos",
+     "duracion": "0001-01-01T00:14:15Z",
+     "token": "Yq3hE0m-11R8rXY9oUyDRYnrKa7i7a9eB3r6qzD5bC1j-_RxY6-7mI2OqTJXKB6ED4y4WGqcnHyLB-ulg-uqXT8k-4edIiCGQMWdADZ93y-KcaY9IZajXfPHz3gAXpK06hOoPQVemiaJ3Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Servidor web",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - Enlaces fisicos y simbolicos",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "DS4ZHVRIHWqTreBqtIMr5TDCElmonYHDshi5pTY0QES0ixCtfmSIL38WY21ITlizpfXHkIXZyIaq_i0ypg2ktyuqqA_nX5v3YvjN1LPKp0DK9ClH_7bPViNGLReEadobPqBoejka1FRKRQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Que es Apache",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "NqDETPm6Gvgp1GOEae3szL9v1T5329oZ4Y8CtevTtsAFlVDEHC4zS231efMNVMOPZLpPDSfTHA21URFp0oqHjoN_etIQX5M3Cz-KZHK11d1rRWCHG0RTFtJQCI0Zvu5WvhCPKt0lkAWbzw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Instalación de Apache",
+     "duracion": "0001-01-01T00:15:20Z",
+     "token": "itvnij70v6Z8z7vWpQBLwRBEZEHFrZR6Xhauur5gd-I89m3CiTMDk6ViR4wwfJxitwpx4gNPaZ-vFn_QC0RmAOWHdJe-Ui4SioSTT6MRPxCSTvb6-uM2dnoF1wR4fpLRy3yov5w5K40Jkw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Modulos multiprocesamiento en Apache",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "5OTBLR_GWIjZOc4TPXhVQUKdJV4oq0fpUqxnGXB8KYOJpEnXbJsHo0INhUaxNFqu-yQT4I0CO7EQicGCatFAnAi666GQCBq-DIHT6eOeTvkCMwlEkoERzh6ATvmFqKK6xeHduCEsq7dsOw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Configuracion de Apache",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "BLxjFO5DelMjqhkMWvgF_ypNGYPvVNYI8KasQUGgSq_zNxBKYgfvU6y8ZJYciQOMA67_dcIZ-j3Fl44Q1MXyua3dMKJVyJv7tLbZx2iyTrxc1M6idCANPawJvc-CBNKYnfDJ4AQgqJJXMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Virtualhosts en Apache",
+     "duracion": "0001-01-01T00:17:33Z",
+     "token": "EMoAUgM5yK0BnKh1tW_mnX8PLadM_HvMA7rvfG7jD3AM0M4CTPlJz23YVDC-aBiNOzDqMCiHhPFqqbiICoHaMcS48clcisvA9ctg5W9WJ8v660OEYmmShwRDmhEBIDwd2e6MkXOlriyAew",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Que es NGINX e Instalacion",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "J9OhQ0m6A5Mb-HNjVgGXsbAfxJW4JOTcitLbegrBPXPezM0vjfGRQy8Aw2S32zixT4wj7zO5MSymCJ7eUsBx0gYzHuO3NpEZ_ct6Hh8Ux8wOAALeK14gWA3-EVycHMGBW4k4c1wM-PdEgg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Configuración de NGINX",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "SuE9On17Hm7BYP606rOzXsy3aC5gYAFR72qulIo67G4Zv1j7-Lx23OEUscgk9PM6bqGH1KP-S4KsD2Ifuk04d-dlu9TjB7WushH188EV6aqcO9xdHm0lwphgARXHUXt4v9I-nqXvKf6eXg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Virtualhosts en NGINX",
+     "duracion": "0001-01-01T00:23:11Z",
+     "token": "Cwa1i_UIrCWKY9PDgnlRAohsIDKVg7SzBYDNfP7hkg5swzJ9a7AuMAwV0txHZJVr3QnS73mnnssd8hp49fd2dUAEITTFAKEppq_WpnP_2KCSp_uge0CxHXmOzkmj-8eU_cPrkqJVqpmk8w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.10 - Instalar LAMP",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "bfWYsOoL7fXrdmWZFitF1pPHf3rZkK-AMk0VVgQ3KvI4p5jqMEou1Ocvh53EVW_xur1n64pbou1Cotp9byuVKbs0HRW6PF3osBhgoG7GDKZEj0HyOlW8dAtEXAD3VkjfWwzXeQed9OSOuQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.11 - Aplicación que usa el stack LAMP",
+     "duracion": "0001-01-01T00:15:02Z",
+     "token": "Ga6S_f27ENUEN9wdgq3SbrttEX_iUxRYQShCr0WlkWTbiXPPHz39FnjTABM3LyiBV4cLUm7yTzBu23gBB4Mv_tnWF0zbqJDdJsMKet0XO-5txmXcCLLROS7kqV9dj_02AwVAv9QzFyGDvg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Git",
+   "descripcion": "",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "5.1 - Qué que es Git",
+     "duracion": "0001-01-01T00:06:13Z",
+     "token": "lxLBtDNQaEk_4nfl8UImTkP7abh0r31z0IPMawA9iu6QMpAAHactRGsLZxlOBVcVYytoP6zZROMdamJOdgIfuk5yOSDjbEtICQEMJ5J1l5j3iH6iucTq1W2zAey8Rdm5q7FvD_mBDZnuaw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - La terminal ZSH",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "AOTypp5dqqRDJBbrXp9dnyWZ9_J7HbwF6HUYYpSKbRnKRBTLDXvOYNdJw-1ntLYG2ah4uA_dbvbW2lPmjNXzSArBWtOhPoreHjb1zZwXvdpxqncnXtYfi0VGiC1idu6kbf7ufxSDm2Of6A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Configurar e inicializar Git",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "pnxpAI0LsCW9dH0onK9nVwKSpM9moWaNRwfaQ-mkMQkvweA4-1I3ULmyK1J5zIyaHOX4TV6RjDhRwKjsbogoyzE3Q04CxsSnYViF41fuRjASg0TneyWcIggYf9Mxy6RzLodyT_S_C8kMPA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Trabajar con Git",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "--zs6nGaUb3v4MXuM2cRAPepig7S1f_Z3SmRCg4n0l4LTBKK_lDU21wBVX9AMkJoogSSaUr3PHSfvCqIl8gZ9btefW2-Zi0JSNmySVmIIDrdbDam2KR1CZKEWeX5uFyrkQw3fuEh-qpYxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Trabajar con Github",
+     "duracion": "0001-01-01T00:17:45Z",
+     "token": "RdtaPIuWkMNvAMl6NXzCt3RZfeyqr6BBvgLNALkNz-t5Aim_OY2D2qSpIVSI-xOLYPG1s20WiJ5JU2DVmcOZq-Ak3PjiYU461It9_DzUlmQG3yKYe8fbqSfscGJLutdhYvgEt7sPpmMoeQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Servicios",
+   "descripcion": "",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "6.1 - Servicios y gestores de servicios",
+     "duracion": "0001-01-01T00:14:26Z",
+     "token": "8RWKvGTuh7Dqkbx2H23gz4ffSjSPIVfwFsrxpGXD_6b5S9r-5cflAfTTv7xuEkh6UEjsDvmODkDMQOzTH9TrNNfjPCpziNm83tyLS0_k-fbcFQA2GxR6nElJEftQ69k55w3pc-BB6tmFSw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 -  Systemd, niveles de ejecución y unidades de servicio",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "c6bAwz-iazIO-ddI-y4gOBlxc9Rv440bl1aRBCzdD7r82porzq9mPcwthUMxM7Ad_K-gmv8Afk1rtEIXIZQ1ymgb-p184tne957WBGS1__3YNah8YSzzw-vxgJ1qgb4kO6AP6SVbtwFRew",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Systemctl e interactuar con Systemd",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "BTpyzckpMThHqZYcLfjqBMxriVI-616qsZaxKM3jObml-0Sh0ds2r9_aJP1U3cXEYM07hZFho_cIZwkziP842oDwy_1P4zk43PFJpbuZo9ofSAg_ls1sZ5BVhPknTKy1IbIM_VKLVdtC-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Operaciones con servicios",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "Z5S4wZZ9id-sTcqBHBoNaEcvE_e5tOleuNb7f6HoLEY5PHSOfrnmxfnJrmph7uU55Nhxyc20TYpk8DCbVlit5NmKnqQgFHwl57lWfaqB0rJvLuK4OQYUYXpqJNiJsKVuS-CLzMAPe46wlw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Configurar nuestro propio servicio",
+     "duracion": "0001-01-01T00:15:29Z",
+     "token": "bviceQVskbwrwQnb4iCeOxxY-pQAgPgphPymyHg85caJOEV8IfRVZ3gaseJM2jkvDfvTNpLlbpIJkhZX8uLdOddohbrBRvymWPu9AcoGqxx6UmPf-X9Nc7sEZ_dvSQcnJpZ7e5caO_7htA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 7,
+   "titulo": "Certificados SSL",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "7.1 - Certificados y tipos de encriptación",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "_DmJwzy3svKNbAgvCWgtzxzxfX2iD3X8G9taJ9CE5lMztwrU7y1q0L12EleY5KCUAgVJ8CUFCjJ6_Gys0s2lJAqiXTMO7OmlV9aELpwZuM2uJpn-L-yl73CrxlTdXERyHhukOorPSj-CiA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Arquitectura de HTTPS y SSL vs TLS",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "4WyhRiNwSqN2RU9_3pyDFDCWvFYLPkgXM9SarL4jzXrpgfoWyYN3UXqxZGw8arQx0LIgeTqGhC0G8si7f0_NSpPmwwpfvSDqkNV0TwvNCA2Vq3leAtSA6UEwjkL11HbUYdf-nxCQzwVuQA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Tipos de certificados y Let's Encrypt",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "CsSeqf-HgPBfo0RuZI8loB7Zgt2sGAJOT5DUuxfJsMIwY7csHgM85JMU6EZ1CP0zprrTgu0mNqdiU71-9xMQv-ftPK5IL-0uUS5xMtWWRIAo7QPiAGAcvjKB1c9ljb8UJYXqwePCwC8lgA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Instalar un certificado en mi servidor",
+     "duracion": "0001-01-01T00:16:19Z",
+     "token": "YtNTAoCG9iY9yuWzcLYa-n_iuWwaJO0C2PGpzSOR8SyfhTRNTc31qYFFrin3wTA5t8crTMtZcT16AOtb8NPXBSCK9liDl6Ge3Jo-8QqxtSY11Wjg-fEC5yMAflIt2NGvYPwPTcp7kE_6Sw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 8,
+   "titulo": "Proyecto final: deployment de un proyecto",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "8.1 - Instalación de LAMP directa",
+     "duracion": "0001-01-01T00:05:30Z",
+     "token": "FPMT2bhJXZK3iK5bw2I3aN0yWQRrksdUQscyfaEl3GMfrY2xj20m_IRwdMO5OLmFFl3O9dW6e57lg1KDbm03b5w_U8gXV88WCEehl9hITsv-YV9prwLMWLSuxVABfVneqrU2HbBdh6NYAg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Configuración inicial de un servidor",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "yyxTEoqepVA-WcSBdUzlqERPu3YB0Q4Fm22qxPK2pgiymgDPcY7wLmlp_CBIaAs45BGXfTeXbFtzk6j1Qp9pHUxjg5M5AQNCLCDgwFy28fxbZ_uGFUKZG50NLC_FWXP8Z5ObKp6O4vzjuA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Configuración de un apache",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "NfCQbII4dWhJ3tda8kVoFtsOxavjNWigLHwWzeqHuteh6XgZx1xcrNnJ08HvtALCn0gmVnwxZ3k-d_dNdB-A8UIqF-G0pywuTjzZqImTG7rVVXU57Wfbq8EL6KtRRrt3AZbBQK-ARU-pMw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Configuración de MySQL y PHP",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "CAaFqbs6pfd6mQSnEyLXC7Uat_rvMlglqfibY_X7YilGdBPSOuTeOT7DErUIiri4l7a5VcM-yHSUn-EpPjIpWFx5pM7vOMJNUt1LywIcZF13P1siQBHYQhiFrgJgXy8__jJI6CSKMzMoDA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Configuración del servidor antes de instalar WordPress",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "QiVGMJenXeyeeMIwGl-e6HgUv8AZKU_W9d8_hwqpCU4w7oW-YrG9rj7sEG2VSrRNBOZXSfDpvWUf2YpsDPnzCz99iroRk99AITK9OvI3B3BvOmbkBWERnyrhmLAnrZ-E6MYh9pJOMAvPvg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Configuración de permisos en WordPress",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "flB6hzCVDS9O9AKHsic7JsHPF_Ja156vAxNo3iamqKSp3PKIJK5reZvo2T6ErwYYkDR7t3_tsYhbXvvzkwASGtuE6Cp2qdefXjohkkuzxj0s61cee93Ocllk_UWH5ewqLyOG8Sq-8QCujw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Instalacion de WordPress",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "VyN8cIM194vFX3e3t8CiiMsFgO7uFkU0HSihpgG43lcME6XgJLBnFqa6bhcmuRSI6I9OdCn7grQNZPohHcFq0uXeFZCyLv9oIkC1IFkSCBukQDFYQUPlwmrVjlJi63lGjHCZNAi2pqAcsA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-02-01T03:07:45.156659Z"
+}

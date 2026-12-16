@@ -1,0 +1,235 @@
+{
+ "slug": "azure-solutions",
+ "nombre": "Almacenamiento, seguridad, monitoreo y optimización con Microsoft Azure",
+ "id": 1162,
+ "imagen": "d05768f9-9950-4562-a8e1-d1f9a09d453c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Azure Cosmos DB",
+   "descripcion": "En este módulo conoceremos una importante opción de almacenamiento en Azure, como lo es Azure Cosmos DB, una base de datos multi modelo y globalmente distribuida que nos permite almacenar información en diferentes formatos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "CUYwXEUCDgwwkLgwPSdxgiRX22kzph8kBd7h_-eFH-LGfz66Z21AN7sROZdnZf44qYYjj3yKwQRoKucKIDd5CZIBIp5EO8_a3U97AznBqAwZSIUHDhAT8-YZiYOihdDlIQwRSkzwJOZXdTBdtw5E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a Cosmos DB",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "EqwHlQegZC5sFvvEXjldT0KXhsN2qT46vfCzheyIG4dXF2cV661EEb7ipEQrZRukPjZIz-rvB5ytWxFDjHwq6idNvfFHyODrrIblDl4W89aTSnuNaiUFVg3UrhC0wvoNsCw9iuA42MMclvbD3t_q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creando nuestra primera base de datos usando SQL API",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "F00wyFSEEYY0Ytw8Ka7Qy4aqIrFbfPhtuOVN8gQnf-BF7I5LLwznzydGjSvR2hOLm7VVy3vvHzlZraKzes1iNfelnH1e51fQ4jAtHhITP5GJN8KhnurJX0oC8OV8pJzgiK6v14hMbLzy_ZssRuoe",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Costo y particionamiento horizontal",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "9MuB2zPtJil_UxHuAPeje0fK9-h6bvTrrgrZyAmkb2wCsZZvaHHzVP7yrOz3biLHwxEcifz6S0_M8nuG2a5NlmM_uKINlRLmY-ZFL6du7SgZvXOTXqL44bInFfAE9-d5HUIw-vR2C0JpI7I2y_hx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Distribución global y niveles de consistencia",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "Cs_IWCXZ7-8I8x1KgSxGt0yy-s0lsG9qV7ItrmY_oTZ9AEdw91xQvGlX9kWktFGsbbHb-Tgoim8kmPH2hNl80u6z6_Gp00epUaD0ZDWbiYY--nqDEnf510Ys_M1nhBXNYnFVpFqvVrIAP-Dnb2FK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Cosmos DB SDKs",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "bYsFxjSV1D7BZr0MWMXleeEp2BDR0l8L3i944VqQgm1fhx_jV7AS4MYaWZdJirEAlLF_SVmOJDrFf2fYpSkcJHV1pzPOZoByhhINmDGC84qp5deowVYFofT25uyq809jQ8_ESNfrF1v82Gk6zRbG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Modelando bases de datos NoSql",
+     "duracion": "0001-01-01T00:11:52Z",
+     "token": "xu-mDdujS5OiDDsWs4oYGPMvW-Y_zZWXf2pyGpMmz97byKsJiXC4iwyBaLmmMIAO8MBbd3cdvVY0to6rHUBvYcaZC5laVOpZ1-pJfvegSDaRBiprLpplp24ZevSUrG-2F2S-fUHsKpAeHHzhbFhO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Realizando consultas a nuestra base de datos",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "MeTCZ9Oru7fSslvgXVylLnReI1N3s7zympuUhrJgPyetiurc31BM9lBRQy424qGLkgoyamVElXa8wfJvdMCZVz19UxlSp5LcIixEcref-K9Skyjswm60xVO7CllMKQIlNcUCyjOT0eNV_wJj3MTV",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Procedimientos almacenados, triggers y change feed notifications",
+     "duracion": "0001-01-01T00:13:33Z",
+     "token": "dqHfkRYa2QhMCVWCQkRuB6eIjMeGLdsS7ju-I_UZxOH-j4X7RwwCCp_9KLKx7y0bdyRGFyc9mh7ywao9PQTNinutMqJcoBTZcWK-EXEWOjDetoZrU1kDfasRiG_6-LTJduDhv8TQIAUxynW4fP6P",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Azure Blob Storage",
+   "descripcion": "En este módulo conoceremos otra importante opción de almacenamiento en Azure, como lo es Azure blob Storage, que nos permite almacenar grandes cantidades de información no estructurada.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción a Azure Blob Storage",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "IJ8Htb5lHX2fHuvxoRes0a7Ra4Dwr_pK6XvZd1WMmO5T-gvvIIJzNeCzhz678FcGqh-eiAGoT8kIvQyXnT7P7n21EFmPWvpwAr3IzRcntr-mdSWjgRbt-p3ieTzctDU591-WM3HWVBrH6hwN8-G3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creando nuestro primer recurso de blob storage",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "-g5CRWCxQCNyMH5lS8SpnLrIiIoKoIwQw68zI6oP7rQm6my4GNfI0nwJfvpUsDyc-QXHildnYj5a1XXqAZyhVp0YmSN5YRD7CeDPV-UV7xji6EWfuceI0z_SI182oN8S5rma8Ra3TYB9Ve3dUOB6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Block blobs, Append blobs y Page blobs",
+     "duracion": "0001-01-01T00:03:37Z",
+     "token": "Dtf3y0_pMW9wDlcxFDHP7qmQqroAxnhSpD12Sa4D29VqcpnSITNj_LAkaxQ0Nc4-ICxXlQYEQ6SXXkpALx4lQik3glPxqHxcjQmwtt_kX-m8oKQXxclhKB9H0QKozhmMvKciP_Hy6tteK2xEh0YD",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Almacenando información en el blob storage (storage explorer, az copy)",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "EA9ARM1WM-sRgGISuoRrTE5vq7c-pkatgW7OxcPTCEeFvxHhS2TP4RrpWC7NJ889MzaCLq1GYCCjX9npMPNpf82yDdlRe8ZwOWYbjXYKJHTwdcRTVlmaCza98nzoAD4PW9L7R69vGJ9HxT4xKNv7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Comunicando nuestra aplicación con el blob storage usando un SDK + Emulador",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "Le18Khjj6Rvt15e8EOql9S2TNTLL4IE5RdX-tgffB_FJ55OHZNS-vrLKegbfK6SzJfKNqkVttlHvxDgTHn60j1O4WqXUioj4YoKEdvXzBT411gzuukXqBT2h7jqigkzIBF6V9yWBgGHooXKjGTON",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Blob storage access tiers (Hot, Cool, Archive)",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "VEP1IK0IRh-DCxlGtDNrJWJNe2ZXYQbgsM9j5X1YlJ-yr2Fx1kP4W--N7drWZytjXJnqDG7imdH0w8bssenicgbw_A3gzEFJLCpUOvfgpeQY4M1ZkKmma8PA6oMK6dSOBMZYglST30n77v8TZ91U",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Autenticación y Autorización en Microsoft Azure",
+   "descripcion": "En este módulo aprenderás como implementar autenticación y autorización en Microsoft Azure, además del uso de Shared Access Signatures (SAS) y Role based Access Controls (RBAC).",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a Microsoft Identity Platform",
+     "duracion": "0001-01-01T00:18:44Z",
+     "token": "18xoWILBiMIxz5T94-Vo8vyewDBRQgonc6jhYjvCX8U1SHWRdGxFYK_2LolHKKdT8BjpQXKmzvG3ZD9k7w4cfeMfX--A5fNmS19Ar7njk7AL48g4VnzkuSg4F38OkWameK67RqJgi0Ao4JNoFRiU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Introducción a Azure Active Directory",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "hcYKca-4uJbJL1TsPJYdH3Ump6Y7wKObCPIZN5y4K44iLUI8sI_PjNr2M-YkY4snsFaVlogF9j15DVXhNDVDhiCEkSPeKnzID58Uzc_funyRpHM29pKSSiEs7Bh8ySmCcoAHiSlG4K3G6ZvPz4FR",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Autenticando una aplicación usando el AAD",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "6zMx-PoDpNPJozNRnlbN16hM-GoeY6kcEuzMlngIxjR6TlS_HZulLJeQJG3KkzIUwV7yJpObpxnyTeBJuvtJWEtv6OZjLAPRrQzL4AIP7djJB0rR1_KL3r6l90kEyqXTDmdGS-illfSj-Dvw7bK5",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Explorando los Shared Access Signatures (SAS)",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "mzkKTrPjBn4QflCWdRsD3TQVdYzjGXOX4y2r2A_sv5I1_LA4OaMnnxTcFqftxl024w2qy6OwUOfJeChy6LNucoXJaxPzZbXixcG8maI4tND22xFu7LxTOFW3ni0QQND-bg5bQHB_Yta0nzZnnCQ9",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Explorando Role based Access Controls (RBAC)",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "bqlmDl6X5_p8cFwFZn5wGX3AdyOvqJenWDtEvKWLei47aZEUqmLfHEPeyz1gtOyxHrwYUWz0F_gvz5xNtQKgE3L41rwecssvycR1AOZT5Dv8ZzxRw0-aWhXCrfAo-Q_X1pABG9ajzZwk3bfwDuQh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Explorando Managed Identities en Azure",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "CUv1BkNCmZfM1KqZPMHBawqPGWOrgyKy8YxPPZ5dYrDyu5fpPccHW57ioyB-cXzzk27vdKDfMS6AF6LOaKqP6GzSNHZucbrqAXuNDHrx6W--c2P6FZ3jxZr2pzcJExVbwZ2xUjzCfA6hYXu3GPMC",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Azure Key Vault",
+   "descripcion": "En este módulo vamos a aprender como almacenar los secretos de nuestras aplicaciones de forma segura usando Azure Key Vault.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a Azure Key Vault",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "aYMWa4gIGdN12B_kiUcGdZIcNIO2-7u3olvq_0OulRJvw3jt3r5jyUDxObCu85Iuuv8oQWyzdjli6sVCKvNBaNQv5WDVGEp7JP6oBhf0L4cez9r8Q6r63kGIPKsA2hGfdEfgm8gT16RnSn-iSu1l",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creando mi primer recurso de Azure Key Vault",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "17_g4TSx-1HLolst2jYP82FJGB-Ir8KQmkpImz-Ugz0LHDU8kUASeXySY8yci3c8gXvVnGOdc-YchYjT_nf_2SQT_1Jxeu_BgRfPStrjAz6Vy2boOzOrqMeQqHGJyUml-rzJK0TOOGEt6y3cSGBs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Configurando mi aplicación para usar Azure Key Vault",
+     "duracion": "0001-01-01T00:21:57Z",
+     "token": "YUrr-Ps9qaqlN2zJV7ot_8s53Yzxjt-b-LRByXFA1JoQcOsygdSUSnHC0CliVWnQUhhPv8KmTlKc6ofJSQ_t_NQffsZbg_KgdIjGjy16Fhd5l6IjIJjQTzgUZRewYW7MMDa3gjB2k79MdkZ_MIWW",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Monitoreo y optimización en Microsoft Azure",
+   "descripcion": "En este módulo aprenderás como monitorear tus aplicaciones alojadas en Azure a través de Azure monitor y Application Insights, adicionalmente veremos como optimizar nuestras aplicaciones usando Azure CDN y Azure Redis Cache.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a Azure monitor y Application Insights",
+     "duracion": "0001-01-01T00:14:22Z",
+     "token": "SEsha5qW-ZKZWjZOaTig-SjZmdNQuK1Ef7X53TA4pqMuhtKTwAUFcmlrXv68cFbMCVR2GNrlylB5v3W5bz6sW2B1Jm1O1qde7lxWuI1qkFO-xzIkpWv5U7wxYSRZyA2sQZBRH1_JNuGeNFyF-s55",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Agregando telemetría a nuestra aplicación con Application Insights",
+     "duracion": "0001-01-01T00:13:34Z",
+     "token": "rFaa7Zropzmms7F5D4eSQIbqlP-9luy1j041eHionJvUblMtjXUpl_16yV1iA9Wj0PvPuPDP0N8gD0zV6CNDKxD5zm2dXOdJZlAAcDWPlLnozbvWUb5zByZFjf7S99YHDUTIVvhUqJvq_Fwr7_dD",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Introducción a Azure CDN\t",
+     "duracion": "0001-01-01T00:11:10Z",
+     "token": "P8TtGc0rksv8khR8NyWbwOUfHlcqtNB_jtoG0LgKutRWq91RRui4N52KMpC9IySK6iUC3l4FHb8cY5byUU_l1B6hyPk0d14Em1eZP1469_L2nJNvhTpTVmyNwR0Yyl1UJ32tSBHkfhgDqhLyk_2l",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Azure CDN demo",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "IucPRryzl9RW1gcnfPtrflZTjoz1n_q9kuWnPX1ljEQDonbcCUK-Ot0YV-V0DWrHBUWkKAwu87JkaHtjda1s9lG2pdh5bdSI14UWvDFaet1QTlmDCiZHq6862ycNUpzo7_N__1HY8tjfmhrOEfEF",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Introducción a Azure Redis Cache",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "rSW1JOh-lKWkvAij5c2EqCP73CsF6HNInE2WtXwKYYAjF6B2a6isbGjGKCqaYfd6SxQTDTKmrWqqGwObBb1ZtlzoT02PfcScOlBTJWi25Hem_eIHug08loFnxTOYC368KJQLseCZLmCX3v8g5ogL",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Azure Redis Cache demo",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "y98tYy6fEfAJNx_vs5mj_Fo94LnjpK1AmvsOqW8d9VW1KJkOhkv9e4u6MmXI8JV0z89JnMX8yCw2VXbmhduMMoCQ8O0sIPGLP_4M3pTSAuFUh0LzhHytiFVWPT3htfX5IfWt3SX5JuUOtwhrnRCd",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Cierre del curso",
+     "duracion": "0001-01-01T00:01:23Z",
+     "token": "_QNaNSUhF2nvWKqgfRkr2PCQipJSqYLiNeKZzXW4xaliheU88cogoruvUzOHcUJMYw7EZtDKKe6gZylBm_FnNxOtTdpkJvEFhk9UBWIQ-icQrH2ThwZbfcqxWQMwy6BS7HRU85XN8TlNM_DSaJva",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-06-03T17:16:42.436333Z"
+}

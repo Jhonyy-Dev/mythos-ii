@@ -1,0 +1,221 @@
+{
+ "slug": "databricks",
+ "nombre": "Ingeniería y análisis de datos con Databricks e IA",
+ "id": 9280,
+ "imagen": "4351b7cd-49ca-4966-a8b9-959d8c3293c9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conociendo Databricks ",
+   "descripcion": "En este módulo conoceremos Databricks y veremos con un ejemplo la potencia de la plataforma para soportar el análisis de datos, la ingeniería de datos o el desarrollo de proyectos de ML e IA. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y presentación del profesor",
+     "duracion": "0001-01-01T00:02:51Z",
+     "token": "eF6kOtPrHm876ZTV2fFQx8PsrZ8pJKwcUG7q9KSf9WJ-qyuAWEe6Q1SjLpa8s5GPDbE4NL6j1elTIAir0p3ao-8gTs3PquUtXY_IaVgpoEdpsFXCeWbuNtwm0wJ_Bv3JU8AwKkDdINCxwZk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué aprenderás?",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "Fd3eDr-Humer4-7iW3PwWE5Ah9UKdRt2s4pweLCPZ5wMAm-lej825eN5njUx7UnpVPM6HrDbfeY6_5ACdf4eA7JCwX5n3aUtC5ZSkO23jb2qaQ5SgW0BMu-GT7PyTtYUwxwdkcEYquI8m58",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conociendo Databricks",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "I6cBv0Y2SCCf1sLMDd6aDBeyhGIEwYnDwKsL22MTUC3py85zgNF9FDPV6OkH4uo-s7LN5dBlXumqBRre5pZjAblkINtKIusQI6bKDU-SDbcg5oIQPsS3dhwJmBhWX_CHPuXJZU8pzVbSnR8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Mi primer notebook en Databricks : Carga y Exploración de Datos",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "4UlaGA1dXrkzq31fpriscsrNPW2is18wc1mXNTOSAh8-qKDmOlbZTVMUKfqIPpVIhjtd8ESddm-Hs08UWc2BjTQ6rxXQYRGWkXPFE56FHR7ks8PMjvabIsifzde6l5aswE5_PN7wkjXS_iA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Mi primer notebook en Databricks: Manipulación y Visualización de Datos",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "xKkk29wnXgvMyE6JrBft3vusP29P3iWTPhH3sCplOcFJBddZlvtntv5L2W25OYGU6c3Zerc7a_j3JLJB-dm0hTyeplaBxFOeabsPt5bbxSASXatDSwe--0Dh1Jj2P7R0ot6XX8gxIiB1oIk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:10:13Z",
+     "token": "F8j9_XX4BOWChdLfhgNYw6C6wyP2kn-ohPbF2iY8iipNRuobmXUzlxQ8XvVPoxlAYjvdrvjftOUe934pzCFu46oMYjL4wDMYVrZ0CeNurXm4ECYfH-ROZCgbg7mTpehobYdaUjbTmAAb4To",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Usando Databricks para almacenar datos (Data Warehousing) ",
+   "descripcion": "En este módulo se trabaja la arquitectura Delta Lake para el almacenamiento de datos en bodegasde datos SQL.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Sistema de archivos en Databricks",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "3eAkr7-hLgR6s9n6q8dlKqE3JZheZqFiuVSD7YMmh9LtIYuODJDEk68vCQWugvFymU1lsq6yKsVJAWUeTETMxBmheiceAEBCFRhxGAcjKNt6DAKinZE8rOTFHvUB9v0ToCKuvHJeFzOO3WU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Cómo funciona el almacenamiento en Databricks? ",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "lNAOe_fbiMv6MzOSPuamOrnSkdM_KFQlaqAELOX5mP-d8f8tvr2RN2GEJ0FXJNijMqLdgVVgzoAhBKtIGXIaEpZf5A1qkzpQF0wmhcl7aCzPchJ40Ker82HAdCqUsdZqjeP62OfZkoFUksw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Bodegas de datos SQL",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "oSsZR1VkejS0Dl5Wad41UKbgjRqdODJA_jnA03c16R1b2aqBefR_AYTe4bxSAUIgJD6YGviooL05Q7dbMqFo0Sfr_2Yk5tTJ9CztFsZCs5Nk5RLmBNoSPhR109fqwg0IhEzgIJy5YYiKKhw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Cómo trabajar Delta Lakes con SQL?",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "KAvHVQXO2z49hPGnBiM9ta88YGNSg9seTNrpgtST1rVBUeyFnxdneWivuX3QweVGJ2_g9hRrFXzjtDbxJdO8EhN-pkhkFE6NYbJNekEfhlnGBLAV_X8Kr-14H1nAeghCytAYnnOQg29h8h0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Versiones e historial en Delta Lake",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "17HHYyj5mLzkdFCPbdasxk3dFaEPuEZ-h55rTrhkzwBKtBbneyk3GeDmRf7vKKp0yhJHY9gQWiz3iw0iNlCEiRgTr3TKsg3Af6cnBiaVf0Zl7TgImRssSDhqjspjbLFCvLoQiS6Zs2wkdVM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - ¿Cómo usar un Delta Lake con Databricks?",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "d36-QMcpMnOzPrvpo64Iz-epV04sKy-jBkscmbzZmZKcYUCKThTW_kYRAsONC0N64vCBYDaxXlVNhLPTJ57Xr7CQ5UAHCxhFPLvI597W243jlRb63OQeE2vPmc96OrXWKfC4bp00c-6xMHw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "3esZuRGsOhsbLtsEY4XvMHILLq3hoQ16k06TA110FJGcKfyRRgUUBamKlBy49GA-Y_Eo6CnUztMkwjfy9NT6iEsztQgFmT4NfJ9rSv-OB_Z-AE_V6OzdHWeFAwuH8daLEq-4Grq6J3ZhVgc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Ingesta y transformación de datos en Databricks ",
+   "descripcion": "Este módulo resuelve la pregunta de ¿Cómo apoya Databricks la ingesta y transformación de datos para su posterior análisis? ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Técnicas de ingesta de datos: carga de archivos",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "gH3YDI2zS--tNz5hOymUOK0zsm7kyN8QZWV57i_KAHTow1h0sFWxyBaBLUH5s5QyQtuaqkQOD_GgQ5ojXAi7ux0woohoyQsEDy7hLaTE9JvlbnnkyVG9FXtdLJJOvPSGaoXukgQ3BVwKvps",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Técnicas de ingesta de datos: visión general",
+     "duracion": "0001-01-01T00:09:43Z",
+     "token": "VXzKwM0SAMjxyZlYn7AmgUtEvQrCB739HlUfyx41JTVz_VeH-sjMg0nIbC975dS_71l9twRj6grBtrS_4Qtlx80gmZlrWmYzssV5ZOAgP0L5m42h7hpQiRrxX_F9ldmr_Jymkp_eN7RahAk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Arquitectura Medallion: conceptos y capas",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "JXKU6_jv0MtzOSLyCner5uvsGjdiegOUhJaltLvWeWinOHRcdsldKsxe1t3cndvgiIdHHIT1pbJ5VvQ2t5E73Bd4daR-x5f38ivrm1AvLAmAPM2Cd1y7f-L9BC7YUsgJsaRStYIOqw3ijcc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Arquitectura Medallion: implementación práctica",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "DpJ4tfT1y4UcxlIZ8YsFfQNIF49VEhivFR1BGmzxKfbbyL5D3I6SusfWUrNG4pvvlEuV5uhwMv1lkmDNV_AFGVuJjVy4Y2JHCMdDQwxE69Vxt3jtPMcBCPvIIHbZGhA20joUPivS2zlRXxs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 -  Transformación de datos con pipelines",
+     "duracion": "0001-01-01T00:03:17Z",
+     "token": "W2nFJ_t12V7HkaqTsrddIy3Bja9fGP_2Hl27o9Ah6QsClPEUBqMXXgxlPRN60um10zwj0cuPAa4N64SpeMYKVAJhstg_1WjiT8DJrfHjH5RI6ZQyuEExd8MDMmKXFhNwunjZVVf3-VDAXzE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ingesta automática de datos con Jobs: ejecución y monitoreo",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "xAT8PDkYacUP61TI2Ux74wXXNczWT9ZnyO5TXNdXeysq7DYMHzA8M1FbSEgvJ2MhxqhJVfiut4MsYRHo0l_NIiV9srbJhdhnoTnNdoSARDD-swNfiZNZIjssiZxX9YTr0fSnhqlZLXR8vqA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Ingesta automática de datos con Jobs: configuración",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "EDHmJhLr-khxFlzRFAzc7CKh986jqbk_wZfwAi-1zbyRDsHNysd2Fqn7XXdV8iVtULbvsO2EJYhjvNVvsEW0mo_GQTUVtu-LvB31yEBquDsRKh6HBHWt2vQv0HYbAR73ikHmCwA7QhSBptA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8- EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "vod9ZgYpbY2ry5jdBDntaJXA2x_rHDvdfJp1vkm6VwKGBOfhrrJdoAt8dO-hmtybOf_UqrwaGymTSLH865Ud6RtduK3k5Do6UQ8ryqsS7I0RGH3ke0aEjnbZZr-8thh5gCO2M8sc7yZOTtg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "AI y BI en Databricks ",
+   "descripcion": "Veremos en este módulo las características de Inteligencia de Negocios (BI) e Inteligencia Artificial (AI) que Databricks implementa para el desarrollo de Dashboards y la integración de IA generativa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Dashboards en Databricks",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "pdzneyjGDx_9k4NFxjFP4Zwczz79MZfn7NXgrO6Wv81UtLrZshGnVcx4T75ut_ATdbHyyUjeTg1rXM0fLArZUkd3tqYYhIKM0ZrMAVho4bBZ3eUuM4IxqrJfs7J4Pguqs6TlEBqsHn2jCpA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creemos un Dashboard: visualizaciones conectadas",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "XAirG4_AlbGCp44nA-w6I7mxbVwAh59s2ybgG75NT8dLibml2KeJILL6CUN-SBKBzpp7h7cseH6_yMFPZNrzkyEebTO7fgjCtAtaqkw7Qg9bWbjF9KWJbrhNoUJJNKl9o8zu3j9x_BxeiTA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creemos un dashboard: satisfacción por segmento",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "C9gIMCVTHBV2IZ7Tcy7uiz2SsPrKfB1N4NHJhtXnrf2AmMPq9HpgmQ-J31P6cNbv_fglXC6mS6Y47R0sQVxX5GLvUd7aVXaM9_zfSBf6OoF85q7HQOnFEQOFd0x0XOtWyqQIkWuLMEyFOLM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creemos un dashboard: apoyo rápido",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "vXsD5w_NBnlSfpor4C_O1qK-Kmrb91m983F5LUXeAXICP4rG8i_pZY-oqMHQJazw1E55Y92iUwhSAcEsSg_qodDcgVCfK6GwyspO8UJix6no7GeNRnYi2eWQG5nEVoVrSsuMOgI299geSYw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Creemos un dashboard: referencia breve",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "yjz4dz6ZAcVJPPBx2JCGLamhsyPusqLphtNsuTk9ne8VA6WiXfGgXL9unSUfcNOggM7Ad2Np58-TWL_Ch1lkev-3Gxq1ndfrw80IuIZ7ehUXPUrVr48-d2QHJKWqx0opIK8yv5Lc5VUnFqY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Genie Spaces y su uso en Databricks",
+     "duracion": "0001-01-01T00:02:17Z",
+     "token": "IKPzsOf6P5kxSegeTqGYWlvGOihTlt348R9EKbcTL5QFHQzmLRS5odseGbeSyQKbKXKGOzYHTqYqdKGs9VxQOcPCMkI68HgsKXuGzidOTwrrn54kD3a5usqse3ZUyY8mbxQNA3ageSN4iwc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Activemos un espacio de Genie ",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "qm8A9V6Lxipz1eUlQHn0I-AXdO2RIccFvHlFgewZ8I0uPTTuBwh7fAhl9WJqoR24lExjkHPdN2Hd7AZWVgCyow_hF9R-S7L5f5cj08VWG2Tbr4LEG6xWPMptMaIZcvg5vCz0Gfd64SD-tIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Aspectos clave de Genie",
+     "duracion": "0001-01-01T00:02:08Z",
+     "token": "ZCBMA2oi-aqZoXea_lmzRIaxECfgMzPCs7HrKAGmJDeVw4xItTkmdV4jkePpBZr9J-tzGyRIy4wFC8sjtUuOFv9D93XYZkFXF-JPwQCrDBwXqSiA7_X3rJtUeQ1c7WaUqGHLvuZFbv2ap-4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - EDquiz: Repaso del módulo ",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "ihfktFq2pgwvdtR3Qn_DmTxRaulTfNHZagJXOrVrAcBlQSagJkpwY7Jzawt0hTlHjEMyAB2ENaVykcXMLEDwhOiz6HWuhsB4QJtZPzD9luFj7Ct_YOCiLvrnsZNKeirwgy5jngPmv-oeKGs",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-12-11T16:37:24.224873Z"
+}

@@ -1,0 +1,147 @@
+{
+ "slug": "java-streams-lambdas",
+ "nombre": "Procesamiento de datos en Java con Streams y Lambdas",
+ "id": 7531,
+ "imagen": "77d55f84-a996-4941-a67c-3c62c0b269be.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introduccion ",
+   "descripcion": "En este módulo se introducirá el curso, los temas a tratar y las tecnologías utilizadas, explicando su elección. También se presentará el proyecto y cómo los conocimientos adquiridos ayudarán a reducir el código necesario para una tarea.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "ytYEBJp0ARmFwlur2qkJIyWbRkQGACDLWvKcRFclEQXw20Di0lCwgM-elv4aaTEyNvrmF4h3JK7D7BvFXyKbdOBPoIWCcecULf2lD488jiSUS-IaPuv_0QR5ijxXnJGXESNgS_XTEteL_txfROsquGV3ecMZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Iterando y optimizando datos de las reservas de una compañia aerea",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "xoEuGbFxv4B_bdinFmqg8luCZjsSGRKPAFMLIULwsSKp8OXW1SWaQJPrXCA6MSayVchbCZfosLVcithkrjatA6JU9uM_0U0ACZm_NnJ5gANk67exkZ14isd5Pu0wMtEQJXe7j99aFzIkMmH2HlGTf4ci4RGh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es una Lambda?",
+     "duracion": "0001-01-01T00:27:09Z",
+     "token": "8JsEjLa214-iRrac_DoeirX9P0FLBd5-G_-j3uJgAjcJzpXpQucDsxhmTDF4JmimhMOftEcAINXmBAQ_AQhQwZ-ViFzWDxBctBJ7xiFYxSBkXo8r-nNtvZwH4FehPSDfaG9hoODhccrF12gGN0_KFGKczSlj",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es una collection? ¿Cómo iterarla?",
+     "duracion": "0001-01-01T00:19:49Z",
+     "token": "fSneO8WNft90Qh4z5QwQ4bfUe-FhGtgtC0P7qQHaRAAHyOV5D7kJh1iEv80FQ1M7Ia6df8ze7GkMhAFhnTbDkG7HddHLNvM92cm96Jx61zKkWHdFD04KgBPfdFiCx9aT18Jx8Xqpap5dRQpjHVqZAIpcf_F-",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué tipo de operadores existen?",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "gI7X28Inhg2CJG6yO19IoxN84xMWhT814uPZpCn_KcKA3lNScXv4Vhf8Dnwve0Yd2Xsw7HtWe4R2HZDoI9WuUru4g35kwmUjCV1OBTT3jGl9sbKB7axDrw5sIU5kU7tLhV8JOePBQOzpjsnYeVXrXx3fu7lG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "aOU-Vu3Vk2L5clpZ1zIsQpEMXp__MOhmkg4nUHKp6oS8ii1P757BTj70Ckgcp30WRYW3Z7ZDCBMLkG1RNxY8JiX8cht-J1OqGZcPA2lR_LgpufVfANxV7lrAhk_aOnaWqKIIna8EkCKKPizWM6orImSJlhSC",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Uso de los operadores intermedios ",
+   "descripcion": "En este módulo se presentaran los operadores intermedios que permiten iterar los streams realizando una serie de operaciones como el filtrado, ordenamiento y reconversion en otros objetos antes de retornar el resultado en algun formato en particular.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Usando los operadores de filtrado",
+     "duracion": "0001-01-01T00:24:50Z",
+     "token": "IUMQki0UM6DjTeoQXCb_63X4_hwd-20UXNDFrniE7FyItKlL9FrXRW3zS-vA65LFmEvZG2Stj6ZkcWl6qzpgKNJDaiJCdhcxBI9srW8wdtdUIiJRIGPbMlLzwyOV8u6Fpx-omxF47yhJCTCzMkeeCAqNiCDO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Usando los operadores de mapeo",
+     "duracion": "0001-01-01T00:24:56Z",
+     "token": "-eqNgT55r7QoPJsmj0vGptsQawERiD-fACPz8-MJ5Ci-cwIr7I0WsmEvxkYQUMBy3L-rOIcCXmmf4Y2I1y5tbPbSrMl3RA1FVpVJ52A7P2dLlM72yFz9e9_nl98PJIjVQsIWM267PlOZxhrA9tKhDv7sLRsr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Usando los operadores de orden",
+     "duracion": "0001-01-01T00:17:06Z",
+     "token": "YnbBp3k8j0PPHnApibhfBVu_l2VIgTOPzEJqzu9Yvkjc2eTNiUDjF-8yVlUz_5v9xH-N3QU2LMY-7J9M_o3zvd_Fxrheq3Px2V-yxjwAi-cvTEH4tkpB3Ox1iZOSUAi0YV5PVXOaLDChklvBzZwvVVaR8Fv_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Usando los operadores de paginado",
+     "duracion": "0001-01-01T00:15:52Z",
+     "token": "kfJgYEzG6H9zkpsdcpX8allPtN5P60tmBcETiPayPO6plRYF1LTshRS2nSAgcCZCE43R-Zp3qwhH76mk1a6G_9zoOjnYsm-ggqZYk-FuhxzvLQ4H1DcBbUbJy-Jx_0vseTmyq0grvP3mBA17uQ9ll_FE05Z1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Usando los operadores para evitar duplicados",
+     "duracion": "0001-01-01T00:14:10Z",
+     "token": "L6CbTgPTNj9wPD2DQqVhF8fn8q8W-HY4aAymUg1xUZrPNRe22ddF2jUIayCJqjFtC7JWHFN6dCWcroEjCj9pFZqiVSbZvgwGqzmEV9vlvf-L9dNxhlv78ecAsvwf26cIiYrwK0JHURa050TDMtz8uu5cbJsj",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "7q5FftkDn_CHOUijxC9Yev7x4EL09Z8VHywvj4t4INq8kl_If8pER38C6zusW5yq7iFvafNQjx2MyVJ0bO1yaHyNJuQKF6rIf6iRonWLFZniEXa8laxAZVwuFjcWaI2LU5kM5UMhpTH32RgzerlFM3cX1LRN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Uso de los operadores terminales ",
+   "descripcion": "En este módulo se presentarán los operadores terminales que permiten obtener, en algún formato, el resultado de la ejecución de los operadores intermedios, así como también ejecutar ciertas operaciones para validar aspectos de ese resultado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Recolectado los resultados",
+     "duracion": "0001-01-01T00:23:43Z",
+     "token": "vNeLSZ4MDaesKsJ84yW5PvKv1z34Y4zItCFLLvFXzV5TszVfOF9R3ntqNcQFpjo7mozM4kO_z_Rxu6rCjIkwx52_m3zrfmHJ0Pim3TbtatWdpnLKACFH6UtGXmNhyCfBcet8yaW7k0yjwo9bITqJgRCsEqIh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Reduciendo los resultados",
+     "duracion": "0001-01-01T00:17:39Z",
+     "token": "K2A7cLs9wHLI4SXzRARe-NhNbSQYuhNXKjrCldpZYp-EW35QumRjQZ_V8KrfKk6AnRdV0N7gU1eaU-nKQMoh0irlE1dCUMXfKLAwJDBWaRItBkfxAn2Tl3po1L2MoV6WVjIkGqgZECt2PTEhopNrE0FqLq0G",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Iterando los resultados",
+     "duracion": "0001-01-01T00:13:30Z",
+     "token": "OuPUKxyLHvf_lTfQ38pdSxnHYYcqZM13c6qFKf0-8CvW8rlVd5q1EPBhOiMajFItsK-SH_MyMsRN9_DFYDkFWUDqoyZdScBY_Kso31bGG3UtKnHctSBCpgQB17EEa9bLZbyb2p_v21VqrDmWL2XOpy7it_jg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Buscando en los resultados",
+     "duracion": "0001-01-01T00:16:09Z",
+     "token": "6n0xBhXUPkkpjeST9LOBCQfzTpVw2W1bPuuf6ifD90_SMX_vArK9f-_4piersGoJSkDrFHZWFyVdjb0Wfpta8Ujbg6d8Eh05umokoZC-I0OH9R5q-9ym0R9fOXNlI_xmpUoSm46p-VfPZiZ0woEtaFwS0V7T",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Agrupando los resultados",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "nkzZ3UI8R0AY8N2jwJMfkCsCIhOjcEcDoTnHiBPy0pyoIfRYznK3b1kxvVn6px5YraQ59DOMeVcvCMXufZmyyyX8DFR34IaAiR-wiQZiJtU0kx499KbnqfQ4RzDdtQV6LK3vUceNr13-A9s6tJTbVwScudqM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "zOT_W340bRXXBMKSDKN2YlCyWEs5l4A8km5MG4TCY9b3nRKDOsMJywKylJJB0e95vt-pN3o1LBTuzLuYGAT_pUrcvKj8-SEx0Vi32EAQvBk1rbuZ5wf8oT8HneH9kLBBE-4wUtBJfB8iZq5KJW9qUnWo1pby",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7- Ejemplo practico con ayuda de IA",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "1SpWyHNZZ3xnHECyhcxX52YyHQ53fhCXftoNYqZg0owI8JdnxS6NkS96zcB-1CIl9QnzH1MRnzwrX1GByVwhWMDdiWI5Xs9dDOw2NGfISoKJqQU6eEVkPFCJUnQ5KIvee2ldsh46xgftXVayA6UWFXkaD5CW",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-02-04T13:28:50.195607Z"
+}

@@ -1,0 +1,217 @@
+{
+ "slug": "scrum-jira",
+ "nombre": "Gestión de proyectos Scrum con Jira ",
+ "id": 3736,
+ "imagen": "899f0208-2f12-40cb-8ea4-87a18a05a9c2.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Gestión de Proyectos",
+   "descripcion": "En este módulo introduciremos al estudiante al mundo de la gestión de proyectos específicamente de desarrollo de software, se aprenderá conceptos básicos para entender los modelos de gestión existentes, cuando escoger cada uno y para qué sirven, con la finalidad de dar a entender que no todos los proyectos son iguales, finalmente se dará a entender porque Scrum es uno de los más usados que mejor se ajusta para el desarrollo de software y cómo podemos usar Jira para llevarlo a la práctica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción ",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "uXhH0qxag9ZbDdtEAD1sB1D2_9bRePkNoy_5c5ao-0_AEV2aF2UeqPBEDFR6dizQUdOdy_bRctchK4jb5gM_KIDMudC2TEq0O0ADSrj-jStWgyHeT8ct7rsnUoZeaVrYMu96NWBq6OGdQQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Modelos Gestión de Proyectos",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "kGwmQuyWJYveJF1yeIwOdhv0FCnT8lDvBZrmdzV4aA2G5sX6VypzsB89KQGQocu3vbSuRwu40xmXgXnQzqI7mUTYwsZVf3E5f4qlzUjLhyLItogxgz1iIS5s1vNI-RVuPoZTJEyK4cA3Iw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a Scrum con Jira",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "xXmmWLQ72l2ontuRx2kjfK3s3nxFk7ivwOh-PYcoZyWkPHajUL4vu2D_tF5viglES6pOr-FPYSaoPFdumDnlYdpOGe9IjeEZa_NXnyRW_Gmz2PKKmT3Q28EO2nfMvcxlVa9FqZ33xwRVvg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Proyecto Scrum con Jira",
+     "duracion": "0001-01-01T00:03:23Z",
+     "token": "iLDYQK-qdkX3rox6UtnYWvL0oq5jF8W7nN8QUXsyT9e3K19Lhu8wsOUK-Nin3iYcOZhaq-21_t4xl-rCR-Q6MOpdsUcFI8U43C2hCGI0uzdsT5IjxEkOXoRQ-Z9cpy8dSNtdowuvV6DQzg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Setup Inicial de Jira",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "pAIMJ9f5rjYKh_Yit4Z4iczpTc1rh_Oodzv8mITThG20ss6vUHmaCAlHLnqUAJPhYbJ5AYFydRTNfahZYW5LyB3ulOqDPk6McHs3YfIyiWjgcQeopY3MJh68Hg5WiRSxYpGcYrOavVejdQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Fase Inicio con Jira ",
+   "descripcion": "En este módulo usaremos los productos de Jira Software y Confluence, para documentar y dar inicio a la primera fase dentro de un proyecto modelo que se usará para todo el curso en cada una de sus etapas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Visión del proyecto ",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "K7__bb5qNnXbfnQ75w03u1jwptV46RCIlDRMyiLqoblvXsVXywsu5pE4PMpM8NjaQsDdLpugsNLXqrXtsb4UR87kKdFGS9rQYe03uuXkZHZFJgto6lVzyH0CByePxz2RF090-lD6eLzA_A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Identificar al Scrum Master y formar el equipo",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "JtsD1eGcHRB-R-27gFwI_O4DYzRPLpCqIFN1JGToqF8MpgJ4OHmGWO4jPAWFIC_5zvDEKG9zh4slaHtKLSFDF0o9V68SXwq56jZWiJNspc9FqwFBdWxNjkkOi-6ijBlvn80tVgBQ_f2d4g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Desarrollar Epicas",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "5kcN_EYO2D9CqULisTRNLbc_9gzQr12ftQigTKWXBNuaBM1yYDbxIgiGPmsT6R9kSYY3Wo6nYrziUwQMiDikRgwB-qhw_9ZOxkkCXFYy14_YH662Aoyquneyo-65DvCoOKwX8VHZ3hhxig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Crear Backlog priorizado",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "LPMT9rsfygHN_8HGikkpT5_7hARNsapD9kqTw5MDCkSRq8-ihaAVaCl6wX9JytDKfAH4TXAA0hbHSTu9EWt-IkhIYfjI8iwX14oXToxU0iyUpWTerRYeYEk_CGf_6wLAsBSzLRRSR_H1dQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Planificación del lanzamiento",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "gmoMO4hA1V9evoyXV2bEiQZEyKczXLbXKHX75F68T3pzfolCTgGd0t8-QoJEQaMZR8_QhlF6nG6oenReTm7yUxd7W35hbz6MUKVw2REPRJ9rosERYw-SEa4J1gVKXX-8vgYHGZbhwqmwOA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Fase Planificación y estimación ",
+   "descripcion": "Para este módulo pasaremos usando siempre los productos de Jira a las siguiente fase de marco de trabajo de scrum, que es la fase de planificación y estimación, cada una de las etapas se realizará usando a Jira como herramienta base.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Historias de usuario",
+     "duracion": "0001-01-01T00:11:41Z",
+     "token": "_1RZDd_CJ_YXcKbS0run3T6zx3H439_d75RQ00uDR1E8ECw0Vs8Hj_sDfqbiQfUc3PPI-UgbOgRe1EgPdjSOvazVkgYTCmpxS7OMrZWH3FA-L16z70SVwlDjpDoBzGRi0m1VVAw26056cQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Estimar Historias de usuario",
+     "duracion": "0001-01-01T00:07:49Z",
+     "token": "iUbuT0wojdEKiM_n2Z4jQ2pFa1xn1r5EYlwxiYCT6Uvdbsw4mQzAc12cskOwOArurWYTX9xexUgbv6Fcu0ze0jdwRXxAvCn-JbfK74LjC6xVgpqK2dbcFPxwCMIXr8q9zNC0-EGIfobVmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Comprometer Historias de usuario",
+     "duracion": "0001-01-01T00:04:38Z",
+     "token": "qa73ZUM5NbEWiD3K68sdhWaV43UNrQg9mc0Em9Ds3THOPft2AAlcbCQTSpCSZFvRyfK7bmQDsHL6fa9hO8o02UwO2cgvvnGHtbIvzV6zCvql88NcHpqMtyxnNlVpHX4DKWP3IICC7i3bug",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Identificar tareas",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "sfXadN4Aarzg7MuDZfSVvoiwChpvXAW1NZI4CF7jaueF8EE1J3TBaob7p7a5owpkRejAR4GMuErPIJiOkNdwQw60BC5viHUsGomUuzLOQVl3PRAZ2XUoI7JWfErmbFYFo0dhOJXAS3IEzA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Estimar tareas",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "UsSIBIjJZEIVprGNT5NjHVbRvrYjm3E0rNV-_eUGcPxTvGUBYJnlG7dKsGqftNaAZpNDse4pw8lIIB3oldo2L-eZklWiIiMwnmpwiva9Zr1yraPbLx_HJ_5YVkXqH5XynaZk1Ru6kbc2aA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Crear sprint backlog",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "ZQg8MM5mXZJ1sz8HkMLpWs4NiuOe57_25aI59bhbIE8GqxfH7K06m8fZml5raw5TENHo2F-YrcLoYtkkmBSD_-zAWyI58vb3APySdBlZUN8uiGFAz_MQuF8fNUTiQ143Ym0hL4jbzO7tiA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Fase Implementación / Revisión y retrospectiva ",
+   "descripcion": "En este módulo veremos las dos fases de implementación, revisión y retrospectiva, haciendo siempre uso en cada etapa de la herramienta de Jira Software y Confluence.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creación Entregables",
+     "duracion": "0001-01-01T00:22:33Z",
+     "token": "9ZsIATH6EGrJrLFeWOJuday8iwmk_CHGNMG3aln_Cm0zEKWkzBv5oZELcO_6LnquRFBVDqAILr0iipZI2prb62Bn7qyvQxrDHfCB8MyfrwkZTsvEHZtfPh6QbGBDUnYri9HGiuLIKGSqeg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Daily Standup",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "HregWjUhsIZJ3KTpyRSL0M522Dmo4h7Ht4t2MQAz8Oe58roT3-KI8vjxT2X_NXOej55g2HXdPWOxeXJgW-DxPqQhRQgkF86XcXsDDQCTa4rSZ1RDY3-t0sNlHAmGHGDm0GPunxljDseS3A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  Refinar el backlog priorizado del producto",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "16Yw_4E8X6F5gVVCAI6xOJbtPihvpeDe4QjfnkR4OFq5nG3cW_6SgW7EQPpL1-dgE3eRmwZumZxndosSi4J-kyeo_bQW-GbXxo6ybu2Gtty2VxeXqE6FdxWlJHglgHfcKSb16S1C18656A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Demostrar y validar el sprint",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "06J3lxAjBy3z4X_tnesNEiJsE7ma527LNwf7bww9edCJ1Izv27mpJxk4eVMngzm3JmABMGm9YOMMmw6ABf9qGWVlRymCqSxPWfa6l8QDeWpw72J6vhDhlaRXqOYsqtTy630318BmxpLoEA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Retrospectiva del sprint",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": "hhA7MdeeA7qfS-mtpYaN0m-shuX7ZK_bYeVBLzFuIzuuHxFXfYxt9hy09Soav2LwDZbSQYDTYGDh_7aQpqAz46CVAc50Z1Ya8sCNkAXvLo_chNgCfFUwwkskuTufotZCj7j96YIhoG7W6g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Fase Lanzamiento y Gestión Jira ",
+   "descripcion": "En este módulo final revisaremos la última fase de Scrum, la de lanzamiento, donde veremos las entregas de productos, así mismo como parte final veremos cómo usar y configurar las opciones más avanzadas de Jira para poder gestionar nuestro proyecto de manera eficiente con Jira, y cómo podemos usar Jira Service Management para dar soporte y mantenimiento a nuestra aplicación obteniendo información del usuario para programar las mejoras y cambios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Enviar entregables y Retrospectiva del Proyecto",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "YheYsPuGPb11J8A6mHbfNmByT_I98lPA22rN002-yLGb3FrBuSJGQh22n-O9c_0xgSufRz9uDCXhtZqBpL41U9LBTQ_U0MF1MNd5DQLv2oFocyju2t839kWsG8yQxVjr7rYkkbLMH7MNBA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 -  Integraciones",
+     "duracion": "0001-01-01T00:20:51Z",
+     "token": "hkKacxagfjZGchYz--RrHnUuEbKPqcjvd9HjZRDYt5uI8l7LvCNPye8j2zRijkfcS3sbilvtEUHcGSnlKbsdKtz8AX8_vsAFtl4rlXOBf8WCCs_yxGfRDmmBOBeeSsx3LjRExCmWjiLeMA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Informes",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "mF5WRfiEd7kmQ1bJIb5iWhQieLpAY1BBzqtMzabeCcLKaWCDJueu1CldFAevoTN_qJ8kyhXPqIhYSqMOaA_Sm3CjXe90KUWjJCKJVaAKZbw1bj2Hc3crBbvdAxOEfpbeLFPUdn_aqcTg_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Flujos, Automatizaciones y reglas avanzadas",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "nB1NlPgFkjHKqM_qLcCj9gcIFum8QRBei7blNryPjZCM6ok39CTO2Gigvlj-XG29qwqeGzf0ofijWFAh_ej9K-Y0SAcOcIepy-BDcSY7vGSIeorsF8XJPw2PAnwLtQ_sSJ2H9fhfDifWfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Incidencias Parte 1",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "kY127qB5buv0EQZ3_EKKVyg6Lpv8WsH-gdLpcEeGv6zobnkhfHZ2QORxf1Qy2sKJaMr7a39uDvNvo5eHervERaT588FGj7A12yJ1PE6U2xLNn1v5leldJyl7fQMp99cRkETKZvB73AY60A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Incidencias Parte 2",
+     "duracion": "0001-01-01T00:04:44Z",
+     "token": "EIVBQ-7yN1aV4V7rjfLzmXQrFo5YP5utJTnb3AGQXQ8Q6q0DKuRflAhx1rDlgVJ8a33zlf3G4UgGolQB8elCFSuAsIPc5qh-ETwjWDo6wG4LlHyI4kjUftMGCZ-IwvqbWPBU2M_U8NwqKw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Operación y Mantenimiento",
+     "duracion": "0001-01-01T00:11:09Z",
+     "token": "isvOcNPQZLTDI_qdUFaruO4urtFc_XoNCgdsiZnr1jr2XBwYIKPRiwIt3SiOzOR1yz2OhYMtXTEvKoHawZoztcjUmAgO-5G8Im0RLgtU2WSMWFsCLf3KIK5gmaPuQTehEDPiTLpSNgJIgA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-11-15T22:16:47.720021Z"
+}

@@ -1,0 +1,195 @@
+{
+ "slug": "web",
+ "nombre": "La ruta del desarrollador web (Gratis)",
+ "id": 405,
+ "imagen": "9a955bab-6581-4204-8803-f30699d0850b.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es la web?",
+   "descripcion": "Aprende qué es la web, por qué es la verdadera multiplataforma y por qué tiene tanto mercado laboral.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:02:56Z",
+     "token": "hESOAfTDtp9zyjIg9x1a2nnJU3ZB2B6yWYK8OT9QRP6oEEVRePdIFwwr0DgT8AWSumDOoQjKeU4mQe4-6T4RIZWG33bwNiJ9HuOx73s7xzarDie437l8w_Fb-XtkCPyNKHWj",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es la Web?",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "d6Pm7IVy8YCqYq6I8_yaAQ9c89Ou1kEji94NfYnbxfmCp3BB7hArN5Zz4xvhQgZWhrrEnIB2s7h0kpQpbb2j7n9RCS4dkwaIFpWtjYNeJiZw5Yk8pucR1rMt-gSVdSGvSg7q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Cómo funciona la web?",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "kokjMfbX-IqP-Hvbp-ov1pTIEqJcaHj5zLCafpR3lW9uGuc-q5p9MN5bUuIvWBySJr_NKW_kOacMUV_vLExlfHNhAr2D-Cnw7lE51pOpO0mYvhvISEwFUaJ38KAmdjYDVSCs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Tecnologías web: HTML, CSS, JavaScript",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "ivdSpHRfF90XHfcpicj1CkM7Mk90gT4KMPyMt01ZmxjGQX3M7ynzpLX2mB3pILFLBmJ1au3mOzgb75HAO9RnpUulKZVMsgzprWy5FxmF3PTjy90Kq74D-W-gccClD2gIvAMZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5. Editores e IDEs",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "NqObcSXt2WRIqhV6CNFtAAPgsDILuXoZOtfLvcmbG06pyPrFnyZ_fJzigQ1Dq-yUdjfwK1kiKkoK1NzZSX1jfssjfa58m7OaTe79jN-aQ7BoECdjKd_8WiJHtCM1mmGpNgdA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - El navegador",
+     "duracion": "0001-01-01T00:04:39Z",
+     "token": "wOF38aRkpbRFYO17eY6p0mzYdi4yJJKzERkIyeOvigdY_wwIeKPkA_aMhXImeFGFg-pHIGcJpp1QClJ6TTMf39D3b-NPMawhfZfASswc4aq9mO3W9du2Rhdx8Op_2nDVyQOY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Git",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "QTIsrxuKkORWPcATJ0Hzgr_X4eFXno5KzHGPq4SRBykHdqQSagCTxWgI0YtPpmfcU_5_ABC7-r3GmKKjRGHiNXWW10bQkNZxDaef0NHw6JAmXc8rKLPPU_zdKpGvmsFC1Fht",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Bases de datos",
+     "duracion": "0001-01-01T00:09:47Z",
+     "token": "gSBurw9FtEqmQHiXbHuIerL0EdyRwSW2clH4Xkw18lFvRbVougd03tVkUSir9nsG9Q2I0qxQQDRKVZukLKr9ibEDD0lx-1L3rsGSRsSbAPHIsfEuY8_X38Jk8fWLv35-WIpN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Single Page Application (SPA)",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "cy0XA06XDGgHwhzp5HGQEhSLE1vr6FBDn_VFvdSfafZeMRRZFIF5fyLObqlR9Kc17w8Cul2pvsXai8-BUXZ7P1gaG17NqoHXW3JdGmZiMg6zivPQkCkZ0_tdOaY56XWXSe50",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Server side rendering y Client Side Rendering",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "b7ZB_hUl1oIT4HastUhgSzGDpLLoZZJ3xQciaZy_4R_C6w8v3orQBaJoqWaHIeLOK3HasYBX5yoFWe3_nXBj5N02i8xeUBFKKZr4k1rJDfhzVKXUgziVSBJlFytc669lZpJA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11 - Deploy",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "DXs8P2vAeomwRD4ZSQer_l_Z24yAr9SBfJHevdHFKPI9B6aWmsydEGt2fS3Z_7ecjPGpLmSNzEIBv1VU2wnicmub9P2W4V0CMxnfNV-L31o8R9uNIR-w7j63f9Fr1TTFHOhm",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Frontend y backend",
+   "descripcion": "Aprende a distinguir los roles en backend y frontend y las tecnologías que domina cada uno.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Roles en backend y frontend",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "mHhUu8jfT9g4mZ4uocx0KWgNwqDqjaYxHbtAERBIQKz-R5j6RDbc43t4oSLLesyN_lD-aI2lFJF_oz6PumV92zjy53BRYMo_kY9IxDsfM81r3BFK2EZ_eBB9t0vcLtU_vpaI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - API",
+     "duracion": "0001-01-01T00:07:53Z",
+     "token": "LoMadUWXqvW9gO9O0P_T7_mQMZQiN7VQthuHF_IRwnzrVKrW-j2AKy4mYj4IqJdpe8n9JwvDOVblp5eXUFZ3o_QBbFcQYsif2IV3oAUN-H_TZO-pObW9X632t05apEM2K2Fg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ajax y Websockets",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "LkBSmgLwxDjAece1iyUC9CHMzZvV4GsJYgfitIqacLzMP-NoUt0HKGtBlwQ4_US0YsSu9cF2HGN1zTshVu3sT5KfV4_IyNPRlIjfnrcxopt3Wxd7T0Aytv3F1z_hwVL3qi61",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Estado de la aplicación",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "YZOOmTnU2i4Xfg-J7XRsJsqS0-BwHoBbHIBLQ5jToRN4qnkzSiyLpNrX-m48BZxCxTMX-D8PpVN1RgYM0BiwtQD0RoI7NsJ9uikHJXlF9_4JADPN1c5wBcvLQyVYO_8J5mx7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Componentes",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "sufqMMB7HgtFXxUycIq74uvehZJMoqYHRrwdUum18sSRzjNZxPpbI1fUBtpJ8LOR1TRkti3zIpg1c4nKOXY27UfX9Gvsc0fNmVo8oCHkkQz3hewVlXOuz2wkMDlKGDx5SqI3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Frameworks y librerías ",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "P9X1O3xbHvJihS9dlGvLYYtXu1GLero9ZpFNHI6INq4JCMF10bXXhQ5XsiwjlRNt12BqQ2nyFuhyjT-ZZuM9KkxCiXaACzAYsF2p76dlu9GocA6sPwWAIQ7V99majqz-WzjB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Angular, React, Vue, Svelte",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "UKAbpGjrjNOVpQgUvM_xItFRZUuK6vk0Tieal6rfiCNzqr6AOxSJ5PuAHwgRflRmNuR1djEWAApR_QiAnnovLOdfsC0kXFNydKX4xgQFJ9ii1vnJN43QUo16MfuGxXrsVGb7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Web Assembly",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "UV5XdnykqI4hMyeWPvxlTBR7NGXbGpMnEu_Gr2EQAuOoQQJnORlycn019wx_0xETzucH9YTWppJHGmo40IyUHqM1myGV7wCCYoDcToxtTMXw8OHvJ8HUVEk5mJxuQDSmER51",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Lenguajes en el backend",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "m7oVIHHJXug5D3RAox66KhB4_3Bx7gE7rWnyVlyNXWGRbYrZQVZTLbsmkrL0vafGj2Y3K3CfD0oAhl7sqmvVM_Bh-M_SqOsVTNm6BhyM5ERnPMocVHcLBOGuSRxCXBLf_0Ak",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Backend como servicio",
+     "duracion": "0001-01-01T00:04:22Z",
+     "token": "kJESlAhIegChB1zDz7XTyTNyZ4xR_ahQg4IL20-NU5JbW5eP2J0mbWMRq6jWAvqi0GAGNpMXAn9QBzobPPoueYy-Xp8FXYRBWVNeW4i4r2ntRkm8tK_UwtvHexvg1TwocqQR",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Otras áreas",
+   "descripcion": "El desarrollo web es tan grande que existen otras áreas involucradas en las que te puedes especializar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Página web, sitio web, app web",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "LXUqTV1LORdVaFW20SZm1BhtUT4KlvSWEyr5j2nkUE9FrEt5eDlnzKnGfgHJzqyn_WO8Nwc89udAAO_i66tMdl2VSGl-Al5KOae5mkmnxytk4WdgXOwEVPiLF4xMXUN_vcXC",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - UX/UI",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "QAJuqBf3TYgmv_9lVjvO_maa4x7gkUyfL2piSZdwAMb-gVgMEaUDz3k3befiqN1wnZCpWnXACnXL6D7RDLzch4DaAeOs1sm-WbQe6eDKBDlk0y-OzPqlBoWmvicf9sRMcGNe",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Devops",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "bNcXFdVdVdGaDOyJgSoWog5YpZW9_L9MMN7XxaTAj35CLqqcVJzJNpQ6BveB5zdKKfIs1CgxdJbIRtHFOJYKeeXr_ZEpKlnLLBpEviN4eZe09FwYJRv6ICR4FfkLV6olsXUl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Cloud computing",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": "ScobZn0C9h0mTw-V4WMDE-FBHbN078xPhtXowEvgShehfBZCRW64Hh6reNyVHPwriThgibhaXkrRJtPaOCBnAbmZ9YH56uYsyGC4ukzQQQe29MOIM8PR8ijegCarOLr0RTG8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Site builder",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "H791MOqfuDtCevvQ-IyVdYaKRNUCBy7UHpoySzTz23nLSbf5bbb4cJZXkQ9s_NabF9HWIXtFih9Ts1I4bFL-tpQ0wgIIWA2kCqYnd4ELB-UcyFVsT03DWuzGbtj84ly6DNgR",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Marketing digital",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "UdutTRsM3IdmVa-JD-f-XkKq0F-1GX7ASRqNYEgODXKUeURymQOTwjP3FFIZzGIhjFEe9Atex4KvdTeSHg9CO2_YJF_toBALgmy1YEevi4zHirlK9nqmYm7a0GkXIcc-g3lM",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-11-05T17:16:31.339235Z"
+}

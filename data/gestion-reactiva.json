@@ -1,0 +1,271 @@
+{
+ "slug": "gestion-reactiva",
+ "nombre": "Gestión reactiva en Angular con RxJS",
+ "id": 7102,
+ "imagen": "bba18082-d847-4022-a873-6eda59047d22.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al Estilo Reactivo ",
+   "descripcion": "En este módulo aprenderás las limitaciones del estilo imperativo y cómo el patrón Stateless Observable, junto con el uso de Async Pipe y el operador ShareReplay, mejora la reactividad. También diferenciarás entre componentes presentacionales e inteligentes para optimizar tus aplicaciones. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción al curso",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "2FvgWov1aPAb_ynNo7hEQ_71AiohPjIZyezS13mBWkbtiyzDQh-oS74TYowIRfwUtDnDzyZ9yVd1OI3MIxkZfDqF4B0THkLCp2OWxCMmcGawKjwymO13K4G927I1CZxtz8AHNkscpWdEWChEFPvCZkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Limitaciones del estilo imperativo",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "XedDu4PVyWnNhzAFwsQGpxnw2L-BQE4s8CIwbPfo4AAMaoZKbnrRrGDABBPVNcv2dL4-ARZ4pSmSiZ0C0oOjQa3sgg0HA7qbzhhqVlem9vBDeBxYG4Ck_iaLwjdRiWH0W6ilRR7PRSon8YBtZss37h8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El patrón Stateless Observable",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "TDfPHqHBASOo-ibGKIpK0ajV3xEtJ9TwMxjSyPvEFbR-rQyyD7WomUA-vdcAmNwjjfKL5lcNyhdvo40a2SOQlBnIHcx6g0mr381MJgstelKC4Lv6GHLLb5Dqwuz1FSJGy_FxxN7F-BmI1u7t0PpN1iA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Patrón Stateless Observable + Async pipe",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "HnyRW4nXqNgSRHrtbGTqqhZZXOjgtIrMD4FoDvrU3hAyUGmaTQ3lR8Xc9N4Wlc8ces7iZJ8lZp-sCRYtDCipLLfQTfHeSsDZLAkZ7T1aCIZQNoBukhhGJTSbjpWgLNM2Od7ue0ep4hAxizRTbiWGszY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - El operador ShareReplay",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "tbG4ZGGSOZMbdRObALHPZsUBYP9xXa-NxxlLjV4ueGl5tRaC1YjIs-0tUCJU1fGjyjurhEIMFth1apnPw8C-ENziPWZuc990hvRSW7pb427NkpCHTCeMTWp4sdCIXPbFpgHkSVkUWGBYcy4hcex0gyg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Componentes Presentacionales vs Inteligentes",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "uT3pPP8kDs43k1RCg14pFwIyUnj3jcwP1lPUihzs2OL01L8V6l1idB-e5dkgPvmSVm_pHL9UB2-aPtgnjYuVjG8XVxIEPwtExiN5h54XWOX8lX5p700mD9L9o17wOdmK_nrtO0rxNY3iSq6df5tlygo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Demo: Una vista del proyecto final",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "zvHXBvyfgAWIl1mvLNV-Fo84hzFc_QbRCO6tfm8a_F0lVIs-4h43_MxOxN9RxoyFbGp3j-inIcrfz9N_7_RIe_jfyv7TiDyEvYFfVjWx9BwapqHRc_Kfwk8zSTEHQ7Kb35UhT0LSPHoG5T-NHW89hFs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "03vRY5B0dxSLdqey8xMRZtIXlA1SP3QzQiGifWM5_oBIY2pm6CMonaJzuzmrhg2cToChzMWoSlUW6Qq4Yr_S6WmjzSnCmd1rzyItqBVQt5_-79PmMni5uGZG0ppFGmjaAPIbXFd459fqVXfi9aSgqr0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Gestión Reactiva ",
+   "descripcion": "En este módulo aprenderás a gestionar la comunicación entre componentes utilizando el patrón Observer y EventEmitter. Además, exploraremos operadores reactivos como Subject o BehaviorSubject, y su uso en patrones de comunicación eficiente entre componentes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comunicación entre componentes",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "xm6L_TsriQrO4gYNkFuJqq3CRUD43BRCICcoPJ0ir6cWnK_Gups53a9FGtxbszzA0Xiw2lr6elcp5RDNiFwagD09UZzOJ4r7P73OWaonYVSWXVueu7IhcntWYINaejiqzh1qmE9Tg2uUYP6N4dKu3-w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Comunicación reactiva usando EventEmitter",
+     "duracion": "0001-01-01T00:12:51Z",
+     "token": "mj_mhM437lMONvdxJHeSUm8prRHGpvfFw7a_44C01SfB-r_gHyaEYVFWluy3I8_csVyOdzEHaCKfWMuAUVEAAvRNLLdBBLQ2qVQRRWug77geotAp_8V6SC3E0EPHPK7XHFHZeBIpL7-kUAjvI0HBFic",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Subject y BehaviorSubject",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "sKGY7KMROHYV78C0_lZzn33LpkFosMQIMYGHOkjYXi5GKGK155-tC7YB7aWXacN3RNhpMFOxyGtWEPRv4qFpzdDMO68U8-RUx3Kph7v1A0CbISe8WWJIRbtXboP9xlOSHehHg_ywn3CulW2mfDFUxMY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - El patrón Subject",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "tVM5HQdukCizSJ3vKIz4aUcnvPLHXAp8ft870Bxg5RZ9bDxMi-zDZ4lzzTu_GIlCLvMQkdQQzzQ5519aamMSJk8M_IO8jYJ1fHm-mKOcsrnVYSsuZPjYR8JQfDh1zFwPcLZc6x4z0Sut_hTUihvbxG0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Patrón Subject en un loader",
+     "duracion": "0001-01-01T00:15:57Z",
+     "token": "oRGebwfMc7D_Gz47EBl7AeJexELLHK6eNGbvgtJIFeMjMC9X6pOE48bT792C2WxryVZ8GiEVGyHAY9iX9Yxd02v_qxCcCDTs1JXjbX3haWFBkO-v_dV_PwW2gU_DhlX19dnKYG6ARQVFzu6tAl8Cr2k",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Inyección de servicios en Providers del componente",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "JnbEtRe5kOh92szPeRqIrQqnFSsolcw1Yf6SomxKfPyzxUOfn5qnx0i--E42GSl-88PsIp-mPDgPyQczktIfmhUpoFYwk24uiEWfDbn__GwkkBF3xoejw-0lTnONaUF5S4ZDYSVtkFTHeaJCoPZQJac",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "MM8rCQti9cieyAnp2kAny-MILgWzz_u7JHo-N8k_781T1wJRx1TMSYBqRM65l0qAQ6y2FvO7Q7UYVP7uW89DF-pRnsPUZCjsktTiH2-zV8MqJx8kLLwng6RCekkR5vcbffSvnaoxa9lZ_wG6pZzZXpE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Gestión de Estado Personalizado ",
+   "descripcion": "En este módulo aprenderás la importancia de un gestor de estados, cómo crear un Store Service y cómo implementar la actualización optimista de la UI. Además, exploraremos una técnica de persistencia en caché para mejorar el rendimiento de la aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Importancia de un gestor de estados",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "-Ta7a4_BIHmeSdQldLzL7TRgCUtY0HJZajv_i-WC7Umb7V67Fn6RFAs84DQV7UPWPa2WGTIAm-7A6Xua2u0IsQtbJcpUTo8eKbQvtBKAEp6iY4HDBu2g6nj_xiFDFc5AXT6155BbhCro-L9CfLDjc9g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de un Store Service",
+     "duracion": "0001-01-01T00:12:55Z",
+     "token": "4t81w49wJJZ5BwXFF1smmJ3wxAMQbJbBW0TQIwNj_DKju2zig24ItopxhdY_lpzm1ktsJ1nxv8LMQcY3733XjroFL_ISDcF6mCIQ3VtYwZaQcSJD6r93l9ajf4mDe8LR6to9E-ssdv3YBwYRoMk-6Sg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - El patrón Optimistic UI",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "Zes_I9s09HjIZSPigdibcKMfMyFcthdVqH-g-JE_mXRYr7sSxrDSLyJTN9LfcReokz1TP_oyMa-w6d9CCmjrgmN2lXzEPQ2lEFI5Va-AuF44nI94z5yGgtvXPD6BTFyu_nBt6Nlj_Wc20Hpgy4YHW2U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Implementación práctica del patrón Optimistic UI",
+     "duracion": "0001-01-01T00:12:27Z",
+     "token": "1KQK8WBhYAoxXy0SITxSkMIP5BKOl8jMC3vomir6Iqv7BFBkBKlaCoUrH2wJ4d0GaHQVWCvsEVsLQId09116if_FlUT0kYkgLUm2y9Z1e1gbrC5q_rSbx1LLRGQrV-MnU7MYTQUgp95ra5kSk9eJ_Oo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Persistencia en caché",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "IhTDwW_sAoGNASTULX41QkDPjL51nOOFKX8dCX7WH_M_doHyGAJO7ICrWTiZsiFq9u5UMOGISK17dDqsyj01JvuX04Q_lmopD1O_wDWJ0NDxv3EJ-CkFpj2WAQfvczcQX7Fam3x5oqUF9ja5FXyhiIs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "C0xeENJS6eRYu7T_k4GovmFBpoS4Uor3WhxfYOiDvCCN4f8Gy5RSM-7U5Uw5Py2OtDLIJTuOMG_4QfRTWSKKITxvfodeWYLfSVMIW5JjTg_RYl4gvYktlkMwxFGN8A7-QqmjziJO5-bHFp7cggSGPcE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Composición Reactiva",
+   "descripcion": "En este módulo aprenderás a implementar el patrón Master-Detail y el patrón Reactive Composition utilizando el operador combineLatest. También optimizaremos la reactividad de la UI mediante la estrategia de cambio OnPush.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - El patrón Master - Detail",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "5omVE-tA4gpo0i4k7RB-48qVwVbYbqcFGZpT_bTBLqISWJw8V1C0dSX-sk5fhq3YsQZ4OIsjQPiEWOV5r_gQHC7uxichCCCh77NYN9bMpGfwrNJ7hx7ZtrEIwv4GB_lXs6e4IPgBcSXqgwFLRffL-Qg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Implementando el componente Maestro",
+     "duracion": "0001-01-01T00:18:25Z",
+     "token": "k2wlar998D9582y8is5nz8-j0x7l6IiR7Sm3ZUPOs5pnYi23FHbOetlxxtjyADpPtlE0a3jUGu8xmq4OnYx0eQ2cr4bp6nrPhoFb7GykJy2W8-yoen1Df6sD954KCiBEF0tIoQAP75ACa7vTFkBtyTI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Implementando el componente Detalle",
+     "duracion": "0001-01-01T00:17:20Z",
+     "token": "NenjlFLIPAwb8O6BvQVa98cpbumjDj64gSLlGjdJ2h3-JFeAXfVt_KOS11fObFXh2Yyho96oRrsVFpUfiOtwpRmZWZL82HwvDl481CQHxEiweG32Q5oy0CeEcAKaeTVDC-CYq9E628kbbkg1ESLuR3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - El antipatrón Nested Observables",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "QOp3M6xlTKgachdqA9j6--iSeXvmeottnobpbr8DhLABEEhqnMO1qLb-qmTPkraf3aXWck3eEIgFLLIvhUGzkTViYAJOzqkREHZvfA34dWvFjOVkJUQ1mjRRVDM3far2q-odYT4R5l4P7AGrsSzUyBw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - El patrón Reactive Composition",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "ptSabGa4PRuG4dJS6GsZw9XDktrK8cg3QcJerv9lVUaPi7dJ8blCuhHAS9QBP587NyLcNZDJo5d0Ug6H32CrXPy0Iryd67TpM27GTTVTUWr1GMqReG9dw2U6etFJ9zqLm2im-O7xY7YT5oM9cJfcakw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Manejo de valores por default",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "t7WUiJf6kT6LdPAbWhhk-CYOKYSR-hg3IeGBOBSVBIJvCkfA932nRM-X6veCCrPYhavdwwuuqWVydskbtIhSOCFtQm_Vd-3wXuHUob5yLnWICL_2i6kGJ6SPo0iXsZgzc9C22Ie5qU45QFWoyUvVx-c",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Optimizando con la D.C OnPush",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "2qJrFLt1EXK2tq_rWp38leS2pJ5TEXDbeaBz3yK-exdT7SSONT05PPPv6khAAW6VjYQm1VE7FCkOT2pi8xC6IVG9LNiQCCrt5IiJcrZfdz4Q7So3jZBZ7ZdFxOkj9bvo5hBVIJhzb3DfvqlKUPE5V_0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "wCfsIYVXZD9NaWxeZhXHkaquIuvLQGyFjZ20dW_xGc60j9E6p7F9bv5CStNXrcJjWOrf2HQ3JfOd3vD36yddIP_6a4D_60VAzO2iKvo5QYKhR5GJPe5sWPU9Pj97clqWz0LUR6AAeM5Ug4kqr-Cmuno",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Proyecto: Autenticación Reactiva + Perfil Dinámico",
+   "descripcion": "En este módulo, construiremos un proyecto con autenticación reactiva, gestionando JWT y errores. También crearemos un perfil dinámico aplicando los patrones reactivos aprendidos. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción al proyecto final",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "1gLLFK7vG4upWaAhJSCgQQd6Xb5xOTKn-UumSzrr9RSrgvS50bfDifXusrr9fn9pNJclLMKIlTlltTUeVI2ZqQ0fuSlLeTGlgV1j9J0DyGOlZ3f5FdwvUVZ78jVwV47BO2dR7kBEk4673Rrv4CC_of4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Revisando el proceso de autenticación",
+     "duracion": "0001-01-01T00:13:23Z",
+     "token": "D-PtgeEQOGNaXYhtgY_ULkNrMrRuhbB5H3TNrV5D3ZZVltXuTZ9uZoViQri6bRwbFv4dZtzpUM02Iu9a7hUOgjweM96aI5bibaECpH4xUTTYZ8aYsYSQxia6nkOhV7THKDQrdeGmmVd6rdsxqesa1hI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando y usando un Authentication Store",
+     "duracion": "0001-01-01T00:15:34Z",
+     "token": "wqC_oKDQseLw_erq06yy7SlMutcvSkx-ukH7qIxnEzEiTlYfpGn3q50WS8SV3lxXNJWH46ynQkGCDC-bIjdTpSIqyc48F57oF4u_QpDjFw8aC9hV_ES-tg5whMm-6WrxcyrO5y30OxaMymhaKWmg5kc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Manejo de errores con un Info Error",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "dd6OERcOv9eR_enQyuAp6E_PxfJyfxg43fVahFsWutOcZ4rgEYB7v_t08ZAgABiX9xchah36GQqdHoOMvjpT1XDLke43eXWP0EPTS6cncOb3_KSQGJmQqBXNIK9uvkozkccYZh2_fbdgrQDjtsTGL8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Optimización del componente Loader",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "Wube0PvQprrS_BUDKeIKnKaMTFlBhVdrSC3GpJqdzS7S54VY4djTqx8b-pcj_-gXAQORpDgCYEDvEw9RoknnkrIzjXLeqnzl8bctqLX4wCJOrNmIrAFrOh57oqlppAvcvBISz2ZD9tM9G6TIV3q_HYg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Revisando el proceso del perfil",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "pFuIYuRghsg4BnZAKUQJ5zyDOBPqRHKNQEPTaniyrHCy5KvHPQMMIzWFoIQ5uSb1ZEtHzkN2zOwoCOHpyhLNr6kVjRYctsyA_Oo8dQqWNnhxjuc8suvVFebOMgY-D2jDPGBImOsu3WeEeIe2fsYiUL0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Consumiendo los datos para el perfil",
+     "duracion": "0001-01-01T00:16:07Z",
+     "token": "ocmu4bddtyxVWjiMMicJR7D_J6dtq6YbXqiJa6vvoeH0C7H5srMZ2qlHuJ5vYvp9URpoQiYsel48G7higaf0w96eepsYvYAPtwu3tfrEZdtd1xs4R_u0_f6p3ZHP-cOqAHyjLhPFa4UxE72K73RlRDY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "aCfZua9ZkkzszKvfVRwCkXE4CO5vgy-KWKphFHC0IsmXsN6AkLg_Tax0AF-qf629r0UgNyanj1BVh-2VtK1L6_g8AnXxGs17XGKKM8CkdEAIBB3KJIqCvrYgxIafUJ0gPWGyDQkD2uahydxKXEumynw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-11-12T11:53:33.867808Z"
+}

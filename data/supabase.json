@@ -1,0 +1,257 @@
+{
+ "slug": "supabase",
+ "nombre": "Supabase, Backend as a Service",
+ "id": 8224,
+ "imagen": "b323f870-5797-4e85-8945-ec5d202d20fe.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Supabase Cloud vs Supabase CLI ",
+   "descripcion": "Aprende a diferenciar Supabase Cloud y Supabase CLI, usando el entorno local para desarrollo ágil y llevando tu app a producción solo cuando esté lista. Aplica estos conceptos en nuestro proyecto DevLinks, un proyecto con Next.js y Supabase, desde la configuración hasta el despliegue y puesta en produccion totalmente gratis.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "9GQIYD9NvXY20dY-nxO2VoQ_HcfSMCpP-Tp7SLYU9SWop9gXP19TpCiYEO5_OeHtenTJQ61ltbUHhpBgbZdszyMAJJbmmrJGJ5zXwYcvTux3VFmYftWFC_L2bdf-ii5so3JCar7Bo1Gl",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a Supabase Cloud y Supabase CLI (BaaS)",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "8lK1tU-X6qs9mVNBogDua292ICVo11u17eWarHF3qXAwOZVUNc2WzEDrh0qGIXS2plKl9YwqW4lWR80iS7m_dvUgsm8dOLmHMrPG7s2sHqHMdAbtJbfqpQzRYMrD8brsDbkd50JH0kdh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación y configuración con Supabase CLI",
+     "duracion": "0001-01-01T00:09:17Z",
+     "token": "Udot4M6-YArsOHZhecJAK53eB0oDJ19CUBvg55h-h7mlnJ63sjHJqtTGA8SpyAblqwDo0rM-4hBogtTeynetzjIp-XGbjleHjnnaYvd-SDJXpY4L62BHgNi4OiVi2Pc75JoDIK25X-j_",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Aplicacion practica de IA y comandos en el entorno de desarrollo",
+     "duracion": "0001-01-01T00:07:28Z",
+     "token": "_4yDDFbf6V2vZIfi2fa8xt96JPrwSwBYj12tIdST3UbN7MbLmZi0hKVTqQ7cLrdxvSd25BSa18PyUFU8CKuJzsY40oMVsaikJfiZ3xneZ0C-P833YxqlAXMlW7vTcYelaVpz8cc-2h00",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Aplicación practica: Manejo de comandos",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "r8ugM5HZFXu_PncvrZMwq1baSuH81ei14PE68QVxzzgxKcGDpQYswPsDE_gE-SEoUsQS3jZkzVEUIhKEA2Ah-8K4cDaP-LO7qYhn2o-8M6katoGtTD6qNxZ_xPB86cEJRzNMfitVpeQp",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Creacion de un proyecto Supabase",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "QqfbaQZnQb2orjfonWnmy921eEj7HWKBK2qSWQSCs5YgRe4sGwahP9mP5uYK93yYHCYsznUQ-Zd9-OYhWouvTjkoyoAgk88NQXwb4r9cpx70QUYoHlL1F_ZzRTZyexemW5xyFmW3_A0o",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Proyecto: DevLinks",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "QcuT085_bFz-h8GCQ6WOODPcrtefb3FhOLNvK3eNsrt_mbvqh4KST8gmra3wlIySteaFqZ6EhbxlrGE50pVmMx4m-7IMc0PgLaptBocaRO-1T-0g1SJJJksgnbq9gcnFZuCpj0T6K-GF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "wYr9IC-FcVUvzQxz1GPhCcQQUn-oBaz8o7zo_RY7-n2buPHGlUiTeNKc6JJGapl55GNbEjd9YgCc8GEYU2b7UWjZzbbH2SLGGG7Z3J9LPe6xZql2YyWftrTeF0tTZUhp6Q2kvou3Bl_d",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Autenticación y políticas en Supabase ",
+   "descripcion": "Domina la autenticación y autorización en Supabase sin escribir código backend. Aprende a configurar Auth Providers (Email, Google, GitHub), implementa Row Level Security (RLS) para control de acceso y gestiona sesiones con JWTs. Todo aplicado en nuestro proyecto DevLinks.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Tipos de autenticación en Supabase (Auth Providers)",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "HS7IQ1AZpt2psDY7N2uYHjAJHh0p2jlgse2jUYQ1_NDLG6BOFlBTowgFRxfBMwfi047W7ACAM5wxAUum9WV-jn7MAbI6PDahV53KjORFlyoxg5y7mV6qwXOajWUiJz5l5oa8968Rwo0B",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Configuración de Auth Providers en Supabase",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "6btwZJOHC0iA1_xC4wtwOXE8yNUcARqcOQJZ5qczRF0TYxbelACbGB2BtSd0VWnmynZgjx8RV8sBddbCosKsj6My8frgtnQGaayRBARhJBFDD49CnIRWlAC7jo82sqs7sqindOMsAh_P",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - OAuth en entorno local (Google/GitHub)",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "yiH-qFrPx-NuSVDGbAZhMNFiCfnOW0Qt1bhWITvshu4RfORaX0zjjwbWsb01dSN5oe_DqrI85dYBmCmZw86oTkVr1wNkC-j2qpwnocNpyw6Oko-34V1taoSiIah_-rg60G24XmAZFSw0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Autenticación básica con Email y Password",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "1IsTRNa2g6QaBOCWuvZQn88VYSbkJlFELm_GGs8TtNkyOy4tTYwtuHEba4d_UkOUHrCPy7i07MnfT-Wjl3SK9M-rKUZ3EoQd1EJs9YUTageDUU4VK6kD22_m7xT7w4NzVvGkRU-lAYF2",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Row Level Security (RLS)",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "WZpmxvaTYeXfLaRRvcau5lldO35LDK_v0oiiOp5RrOcMdRVDY3oakx1SXkstUlUb6fc73egDaMp7LT3ULhs-WHJLWIkIOjfi0T56FAfnUfHEzB56c_gbucJHvyhtbw0POp_mKBA_aXjZ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Configuración de autenticación en Supabase",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "ynjJ7eSB-u3hDgmMZn7IMGwKHSDFrB6yO2RypSU1__eVKuTX2hLf06yIiGHWDu1WWhQujKvMdOk4EgnSrFRQEJ68cy2SLLfCXr301EKaa-VcHmMiCZspZE5owyd-43gbuS0A6JWcgYQC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Introducción a JSON Web Tokens (JWT)",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "AkvzZ-GM29-EuH2RCHCmwaG7TK6i88XEGGJbnrSWUmPIqIuayXaYYa_eeRmrgZZGBgE8_DgwToktSvB_DsgarcfpKVQy5JByeYvu9X-zAlWGOX149NgTvtRUWd9bPK6LjVNI66HFpuIn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 -  JWTs y manejo de sesiones",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "Wz6Lp_uc5g6V9Xm14OVnGqyk67bGSdic6fi0gTfGITbOZ4TlrSVXqGQyDbWx6cdvYweF7c1abGE45NQh9i-Uycw4SqjX4__fpi3BLe8cVMPuLmtae3BgEtts3gjGXhza9qeH0LDY3cmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Validacion y testing de Auth",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "T8VO9qLCMGhS4vGuNuPzIfAm8JsVFEg5GaZUgxYnluYeWR43SewT3cQM5Ry4oypm0XxivTAeZdkOoc2gFes3sN1RJP2qfQ4BEoxVci7U1gIEiNDXUnfRPk1gpCJruPcOCcR_CkLbWLOA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "7O0FPFSU_O8Yu7I0yil73J7KLUQcAnlWPDMhljImIB0fRk8Z744Y9_8VNpjbKbKmGOKu_DrVsaRZSdS4pjPDsfNB85mZeHsBIwbgW5FrKX_sV8DLbcwLYiG_kxBt0pMsiTbB8ULhrcL7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "PostgreSQL en Supabase: modelado y consultas",
+   "descripcion": "Domina PostgreSQL en Supabase aplicándolo al proyecto DevLinks, desde el diseño de bases de datos y relaciones hasta funciones avanzadas con PL/pgSQL. Aprende migraciones, seeding de datos y optimización de consultas antes del deploy a produccion.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Bases de datos relacionales en Supabase",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "nbrBD6_Vi9DWuq4q3r-xnPhxHNyuC6Njc_kFKUI_2GywwCy03j1QrJQa4lmm3Si8QK63Ch8Wp3wrYZDv4auCxafab2dXlC6lB3LhyzF1uL2kLbv2dYmhQLdONXBNCUZB85SHgdwRkUYh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuración de esquemas en Supabase",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "52GWvqRHFrparaih3rYT7fk09d-Ku334m2UfhuI37BTi6CFZF5K_sHJRU0-JKzne40NUINRyrQahh5MZNkrH8NJCll0rBMYl1bbbo6I8wUTP5Vm_NrTndCrSp2cjACWy8b5X47unq1tH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Funciones y triggers en PostgreSQL y PL/pgSQL",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "PTkdFsjNfsfkeUqoxQMy5cs7dH_BMuCrWRedzkFouoqDZ0nx_LOrAdaSI7G4AxZHx_-UfcR6weWhWBfA_52jlKF07VAKby2RPrnmjOt04W4YKM9ipyxEsqY5b6BgfB8H81mW3udIxLdy",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Funciones y logica avanzada en PosgreSQL y PL/pgSQL",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "qYiFWmaDAqrG-KzliTrW_Z9egLGtyVfX6aw7k4gNVKmAXNsuBVgTdFBJzBDSqDWRoZHiTB7ArFrB6qngCBGIdwlfwtdTMQJZ4jP9ak8yerE3IfRZEN--V6K6hVNMiYC2dyI0jXCtujPu",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Migraciones y versionado",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "RWczqd1Ed3tuvj6sB4jxXKEXyRIFEFCmuppwaI0hzaRgsmq7vZ_CXIlRAOTTmfLLrah7qbsWNb15avetXEuUpoA95ivpCSAg-II233wnmMGop7BUD98z78tOeBf8mymGum2dytYR7eDu",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ejecución de migraciones en PostgreSQL",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "inGsan_Zp8aROvpImTMS_nIdJJW4179-HMGlrDd05y6bT6SDikl6Wg7Ati9tBX6hrqz9cNewZA8LHYd39zs-sApEjSt8XuKtyLgNg8ZABYlejG_WfSnr_P6iTaAD_VkyfWh9aeJ1L_78",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Seed de datos iniciales",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "AQKIbDOOVsza02E65jUCUu_5bcmJIOf_TF5uDIUXT4sc1IjjhUCPSh-OgaTUgiaYw3AtbSDiMJecRIp2Kt9MB15zYvxM3ivYnlU84nKj6ODmbDi-fZ47izuPBWx-rNmQcrleGH4nHHRc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Manejo de consultas SQL en Supabase",
+     "duracion": "0001-01-01T00:04:37Z",
+     "token": "IdroAWKN9zHvbc5IdIiHzI7rN3KfIrs-Fi56FC754s1mziL2v91Qj0RDSVlRhhWb9qdQjE0H1JG5FJbR5EZpZazWk77S1nKHBCK6SE1zXUvbd9dYgkIYJ3jBHGmn_xaegKoRMdYYCKqW",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "7-4WQgeEekdpcgu7TYIe3h7C0_NhS3HT8bmtQPdfOadEytAz_iN4vI_DxoNU0jTrYF34C2OrBjyC_PEaNmNg7NvuxAVXrcXQmVx7X6_Sx_dojgTdiROGSvO40bkv-IH2-7KAooDkHWRS",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Edge Functions & Serverless  con Supabase ",
+   "descripcion": "Construye APIs potentes con Edge Functions y Serveless de Supabase usando Deno. Aprende desde desarrollo local hasta su despliegue a produccion, integrando autenticación, base de datos, etc y todo esto aplicado a nuestro proyecto DevLinks.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a Edge Functions: que son y para que sirven?",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "cb7CZoEXt51IKjRE4YHU08vad_QoxfrJIj1z6CgLmfJp5QTZM6Gbza0yE7ed486vavcaA8wReWh9cwuJUYLJpa3GS2q6b5fAiuXnTCXX2l1rqo7rZ5F7igJ4PdmrCaiT3FIVI-pzxJn1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Pruebas y validación de Edge Functions",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "odz3id9PXrWg6tqqzA-OXscc9WeAlt1GHe6tzHPWiPAyUY-7r4JqvRSPzabe95nl20sdUreHnREkUSLLaKazsLI_CPJkVT7erxUZpfVoMQJVqXLv6h2E4huwihDRICwTT8zXdNect8r-",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Manejo de Deno: imports, permisos y fetch",
+     "duracion": "0001-01-01T00:06:13Z",
+     "token": "uc5kPW6H8Mtwm75jqWokLX6GCrgjInvHlICW-0bWngnR4-Y9D4iRpAIdFJzSrx9wR4ngPsiUC-I78Z2s-mtRHLczCKOlNepNBwjzV7supCQ2NzyP-wFVIgxYKH1aYiUveUTB5npumR2m",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Gestión de permisos en Deno",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "oav9ptd0xDjZFpeiDNhkqHfK8YtTSCpTwaQ1KWTRmLeJ0IVILT96_TfB0amvSvfR8FoixDYHzIxBFE7isW1Qj0dBapcIFEFWAPIy_4W74ESP3eFAsWoADFrOI-bilnkqSTrnq19Wbch1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Desarrollo local con Deno",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "i4rqsDDO7u2El6qEeM2FMUbOLEs5W82er6XYDCtJBZFiYbUUHAGCtcjA0vPmuEssfyZYSHCOOEArY3FbN6ADFceWuvbQGUUnRue_KFrTNYXWNp0kgD0lhgSNL_Oe7xjWjCBGXZ27lSb4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Integración de Edge Functions con Supabase: DB, Auth y Headers",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "ctBCUoygf0-mct-K00xp4fd-tk-JdbvvCPHfdgWMH8jDKznBs6wdGGbmC_FENtrW7Shki1RhiQfHJPjJoBR2DxryRK_lNDM2qQOlgFK22cjN5g16i0CRIrFKDuapCPnWjFB4bax4CiUq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Storage en Supabase",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "mPUOqV5c3_YVbW_vMPf3mVMPU9Y32ME_riXm3O8YdjwJO4uADmImDt4Vp-ZTEjXz7WR1ospQbNJfoDw0XZCOjPzyoXlVK9eWCZKBQ_ukjXZ1eCS80umRekaoZXyqEQGjSs8mCBg1R9rY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Deploy, monitoreo y puesta en producción",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "kIfheH0SJCfgzd9cDIjtvrDxsKnSIoEqCu39r_uvtXW5V2dgkl6Q8fIId4Wsqlf4VFbfBEYnMgkXQMncxP-xujUUFoZdyDXDznQDIRj8J7lvEnq0daeTTVqavBbrREN2iPOYW-F8L2JN",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "zAUc0ubxNFqYvBlHp5slwMLzqWgfNjopWze_WiKWh2WHRRnKv1t3_LcK4eJskIlMS_dbTvzC6kHpOZUOrU_QX0_yNn-ejoyxe5Gvmw9ESmr2_jDRMViu50lUItO71P4LeezlppKLnB5O",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-06-05T17:59:54.778587Z"
+}

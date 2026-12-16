@@ -1,0 +1,261 @@
+{
+ "slug": "auditoria-android",
+ "nombre": "Auditoría en seguridad para aplicaciones Android",
+ "id": 964,
+ "imagen": "0a3b0e18-6059-4f74-b2b3-7f88ea3fcadb.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Aprenderemos sobre la seguridad   y los componentes que maneja android para las aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "v8zhvzMOTgpTnnp3H7dYK33Cu8Pte_YSJbUH47C06nDOmG7swAYga05Ju_2EV_2gzd_ka4ESee03g0hNDv1I7-XHU04CVXxBMeQtwukvtSc2nwSHZ3KYjrktcBzk1n6KiEg9PZRvd0w5DHOL-UiMTvU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Arquitectura de Android 1",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "sU_FIdxswHM1KEJS6dSZnOOa4yPKyU5jKvedcB5UJaKx8v7OwRl2ktTPNu9bGKBjzS92PUWO8ptUgeSXliiXU_z9rPpDW0hAT8pDGfQPvhMeVlAmwqWOP75qPmc3q7_lGubwJYboC5sPBrlodCadjzo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Arquitectura de Android 2",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "74AJg9Ek-wMLVVqH37elYO0ffKXcS3WVRYO1Khv4yWjp3tsstoeU0Kr_NPtq4LfboRQWrkevHLwirgJgJquMRAnFLFtjl6_h0coIbC_9aqwz7xb1WuYbIw_8aRrJdzjDfKpt5ERg_bYbhA43h0hwa7M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Android Manifest",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "OpUu1ma5a7T8QfdPJ1J7zMQHwWcEwJTA2WlXWP4UjrJ7gLvUK5A_lddRVEzLn6_LXd3Tw5BZ40QMvXTSiGgh9ikjvTBy80Silj0IWfTcJ8EiiiJGzsWjdJ7VVRWi7HaYddLqmutAElcbkkeCSg3PCqs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Componentes de una aplicación",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "BKFYoPxvXDF80_OavkDangcoZXE4uFmOjrbIBJcwkaRZZ8AZ2oMDL8VW8ETmHmdYahdYGrVDWVTdoX__hog7_IqM7feokoYtrM92LkGz8sIN4FhY0SHt83LtH-coECdtiYf2ZKn-2KVTcPu5u4wBQVA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Firma de una aplicación",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "Ri9bkf-ikSKLTedNXMXgHR1kDcjhD-zqXi8JtY5LIMUuqi4FDezPcXqA1i9WuBQftEG6X1v2_0F0ie0UFlYsWNDEo7vorHtXkbs_cs72rEoWx--y5KonXKgh9mLmyeeQdwt1s8K3QW13-yworkcV_SA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - OWASP Mobile Top 10",
+     "duracion": "0001-01-01T00:02:40Z",
+     "token": "mZALn18GPZDM1WveXEpA8m4RQPSsNSFyR0ZlUAqtpix-kGA4NeNFLAMyPfLOZqdpYLx6GSAZwQpUexdsHszVWOq3gZfWslLarIEdK8VVNQ75j9Ac2UURAF7O81c6OxGN-C48iQDOmp52vzEJeYq6XpY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Ambiente de Trabajo",
+   "descripcion": "Aprenderemos a instalar y diferenciar un ambiente de trabajo para el análisis de aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Dispositivo físico y virtual",
+     "duracion": "0001-01-01T00:04:25Z",
+     "token": "-1BEcBWPW8zT1G6z4--O1cFmo3dDtv9AKTpy7992lj28wuaB-s_oFNvk2z345v7NLZUC6PRZyT-2R4idrzxO-ebFlIJ6pQazjU2lcjKMENR6CklvpEBNQgQSrTCmFhY31g1WufLUNBwYktkcPnszgro",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Android en vmware",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "BdnP-mEGqYT1yyEA9HGCBqprVJRAThIgltA78ks81ZLdKYruvKRHNdtaLt9mofMQ0uztBCC1AlIjXP6Jk4-2GNdGvMm1aN39N8GFrxFDPJrrI72O63tnDdgYDQlkH9Xg5_5HxJBoCsZVu3SnVPcIVrM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Android en virtualbox",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "9FD-6E3v3Q8F-SNN_YOsiRxtmloIRcXFtH3-jBRQkHySSoYRBo6FdBqgGcIMaXLi3DAlP9syUFvIwKZTJuXY-PPEv6vc6mCaUJsrcdkxMclHI5AbnnLqxNAik1IYemAFOpUUc_9hyT684gZQhHsBzAc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Gennymotion",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "90KBrcCU4mjicOh5zO3Qz1XlrxXTiHAVHszIqgvhPOuk6CZhe9swbPGLATCSZe7QzFYnDl6brObzDVwGUrpGiigBbzQjIZfniRSRfqQOkCde8WjULYshy5WQrCVohvO5YdjhFdJn3Bi0P8lhFxArmao",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Comandos útiles ADB",
+     "duracion": "0001-01-01T00:14:29Z",
+     "token": "N1-rr_hHdqMszjr_HoDiy1LWpmLJkARfoIG7HPQAx0h7iRat8PNCWkEXCkoUrILaCssGA98qEzxbahcuoAhhUPrcRL8-T2jIC4ol26UVGRuVZAhxEe6EuTon5i_PbQA6BGbFCiaWf3gwKZiaku4BtOg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Desempaquetando una aplicación",
+   "descripcion": "Veremos diferentes herramientas que nos ayudara el des-empaquetado de las aplicaciones para luego realizar un análisis.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Métodos para obtener una aplicación",
+     "duracion": "0001-01-01T00:14:31Z",
+     "token": "UzXAhie3WkjgoNOe_MTF68ugYnDsQbdFAjU76ewnqXGx6IfatPf-Frip2N8uyy0EN0slYCrZrCnOM3gFap6uJINXV81Q0Zw6SJh8fSjzL_yTx_L6N5v6iml1V_OR97mjP3HlYlgZpko3IazqUdnLDc4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Desempaquetar de manera manual",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "aF-_xMHBefN5YdekNK6O66c8DpFV56McqshkxG17SpB_OhIQ4RFOKUNKcdqmeXGp428F3E6Lo60e4SfbUreg6pTe1MmJGOpxgn0SblEweyKlZyhTRVI3sMts0mvxlKyR7gdSfaFj_F5jyLWN1inCi-0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Herramienta apktool",
+     "duracion": "0001-01-01T00:13:20Z",
+     "token": "oJ4BZHKbEBL0bpYzI-I-qrlHzbsrHxerz6EKCZQ_zgilqNT3msuRtHv8Thrb2pHLHOrmR2i22xmfjDbaBeRCgPGYaP1fYUajyahAj8toRZvuDbDi_eZyKPYbJ9qxedUGdtVygR9_MHOauwQUKtMpGbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Herramienta BytecodeViewer",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "184aH1rrwYucUoTsLIQy96zTNDnhfhG5UamfyuR1DwosJRNn324b0XqzIXhrBgTdWvfKoWGeLKTb7S1_RLbZf0uitYrJdL1C62F4ZExHogF_KxsCeRsA5t6pWzxSaKpLzP2JoQ-zb9X6QVgn9-93Q0s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Herramienta jadx-gui",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "j2LiNyHyUPsNbWmcNW7HPFTzu8T30vFuV7hM2WulnrwkSwbo7YnkqlRWDi5-KhEOBMOF3b0NS6kiDX0eBFwS0uwxvFbiMM8SbfPVptbod5hBY5_ulgR4WAeMnpvbJWAhG4aMFcZPv02EDUOCQ8ltibI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Interceptar Trafico de un Dispositivo ",
+   "descripcion": "Las aplicaciones tienen diferentes funcionalidades y una es realizar conexiones con servicios externos, revisaremos herramientas que nos ayudara a ver estas conexiones realizadas por las aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - App Packet Capture ",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "_gUozR1u4mxnKHy9QVMj30HzFACHBpIoO2Cbu4BQDVvpD_NXHzyBJRdnVPpbzCsz-eQpnA5n2r_wfxLCBoFu7x3Eln0TPqkHY0Q7YSBy21gZAknolRGWk0ukTrvOR8zrPdZD3ASXkQ3An5keAdpHsqo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Configurar e Interceptar trafico HTTP de android con Owasp ZAP",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "AO1qvoHIhoUwfjC2ZRtCA_qynAM0XwSZX35FDGmbhHoGtYSvUrfR1VRT3mfjv-Ez9Tdt8svyjL59vQRd58s76HHiANr1WebCArU6anUqAJay8qCEQjfyNVM1Iisdr4UZ53G7Pr8S70M9551k9g93kR8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Configurar e Interceptar trafico HTTP de android con Burpsuite ",
+     "duracion": "0001-01-01T00:20:21Z",
+     "token": "YOn1oMNNgKB_hMby7075KNoKD--ccktoN9d3buItL9kMmoAb1pb7qb_S1pAsBSAN8uGZa4MAAaN5yHMmPhfaP4kWq9DJdUfbImwALv8fKjYP-L83uCGo6NeMnl6HveEUvArlS3fsXHQgNmQScNZ_6rY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - BurpSuite 101  ",
+     "duracion": "0001-01-01T00:20:05Z",
+     "token": "E41q3u2U-KTP2cQL3ijdAmn6mWvest7D9zCyHLmm-6acx_yVYWzADykD8YNBwV2vqstJVqMJDXbEsVMwgqoI-eMrbJiuSt4yHaUGadsI0XgtSVIHcVpIJl984iUpOdXQ_4KFrjoc_kH_Dr3L56lvnWc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Análisis Estático ",
+   "descripcion": "Aprenderemos a realizar análisis de código estático para determinar si existe una falla de seguridad sin la necesidad de ejecutar una aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Búsqueda de cadenas de texto",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "Xf3TfPTk9SY4HHT3k6376oc1tdyx3AuY1jgflmSpTN3UjM-R3eSCqM8wlhU0J8riQ2oc34TvbP--74jKLqxI7ib6PnwUU-hztSyJA8hMfYI9XYXMB7ADmFuB10FESmzsWsd6vnKTSVxjmHk5-PFBPWo",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Análisis estático 101",
+     "duracion": "0001-01-01T00:21:32Z",
+     "token": "ibsUuUcbMOgHnEPRmFMsBlROVSoIx00yegMemMMlobSnSQBjR0EbOx_6MAL-LjWFgzhie_IPsqlcZndibK0avQ9DfG65jwW7lOKa4dfLp42h-e7RVurpOlUjI8X54mtG-pSVPagsqrCwwk83zejn3mY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Análisis estático de binarios",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "SrS0nMZhJ8CK9TsTmSbJhKhsgbJfV3qu6XtuxeeI6XbhgXyZ-LCX2EEfkiipPcThvd8cEOctibb4dFqPLFCnUvRLkQKH-UlHCQ74mUQU2MWKry2y26Uyz_lopvlM4anTPCf2Frp7f4rR2oZs0T3AHAM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Mobile Security Framework (Parte 1)",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "c3f2AH7WhXbBxLCkjuCynVSqegfhVKl49uI5roEKWeAzRMtY2MJdVVHIOEPHyFY4mBkHp8F5VIc-XftiNc4OPZ7JnS38g5SRSlTG5zZ-mx82R26BuWosgoRpOA6QCAvpBdvOs-VjMdigx3oUDH3GErk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Mobile Security Framework (Parte 2)",
+     "duracion": "0001-01-01T00:14:03Z",
+     "token": "sYdGoB0p98V6a0sBvw8_XtWEEY0v030uH7f8-7HQ-rWdWCdeWCGzK1NdPz-FIVMQE0CE__8otFanoan0g4_MqxXO_r3NQqXxJN5riUeEYED2tKDQL1U_DwDE8rgbSZfcMC2HiunDZZBwmOH2tW6tj9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Mobile Security Framework (Parte 3)",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "Dy2mQ9r58mLbpuUGHxKPaBDlQR-RNwcDFvw1ksnAs5UFiNVKN2wooqmQg0mZP-cMNTa6EIhMacSWic-wWWTLEyTaUk3Z61pb5KGFd9S6U9f5L5Iw_Fk7sZsLfuSGqcph6Q8A-2XRt0l0IwqJZa9PTHA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Análisis Dinámico",
+   "descripcion": "Instalaremos y ejecutaremos una aplicación para encontrar y/o saltarnos fallos de seguridad a través de otras herramientas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Drozer",
+     "duracion": "0001-01-01T00:09:17Z",
+     "token": "4J9xCBu4nkiti5unOy0GW5iUKyWvwOfxQfSr_35NrlK3AEaFKvXoAOfV2lKllaveYkVjZqri0E3dE9G1uKgQIdg9KsivX1V_MzN0_K7hgcsbqmxfisuBITazFq_9aaXAd7cUJo6wFgxC69X6Cx2wguA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Análisis dinámico con Drozer 01",
+     "duracion": "0001-01-01T00:24:34Z",
+     "token": "tO8eqVgfCgzCg2HSjrCWm52IRix13U1PKYOPFleI_kfz7ZjHS7Lu-CIGCkbd3TGQ6zLHQX3yQzPaNr4bwaT7iVEUo3n0-R61K_CTdG5tzx7ZkYHxti2r4dkZ96tKk7uV9FAJmqFNFkhxSk5L8q1r3aA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Análisis Dinámico con Drozer 02",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "4kslHkTTtz3CJvXgz7ji5z-sRVSllLdaj2jAMzxHo0RpSSAjQtB0JP0DuPaLhjAXP8NN8OpCAzXr4U2ppezEWdAZlaoO0L_T12nf0vhDWsejUl152tEb2i02ExxeANKsrqoR8rRGAWUZ_vBz1i9_cH4",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Frida RE ",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "hzROn8WNPo4c6iG_vrrcjMj1IlHjC048-f249lYkc9ewr2FSCAFVGjq0E1tXwUrIjWH2PZoxspGIhEyFXTOYt0Ktr_pbdXtnp8N-W5McdTFf_anIxOyK0-Y1tiZrk98WxxsT1g8HGSExR75iP7CoHzY",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Frida 101",
+     "duracion": "0001-01-01T00:25:02Z",
+     "token": "uBBFZk8BKCf0FjnTt6doWVL-33dt1QQR2TIG43TiJ00N9NiFYSGWWM3Lt1ScLX-4dyYSo6dLoJaaruGJ1wR2WKMHrOE_v8Xcm_9TPO_ii-c7Pf0f-j-8nAemPCeNJerhA3wnTPW0vicjNL0mGM_8_vw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Frida - Objection, RMS",
+     "duracion": "0001-01-01T00:14:12Z",
+     "token": "4z7MnpOy0uzGFuAUObGcYh3D8xkBYq8TvwY9ql4imLUpLZII7EkfyLl_VsOumPk4JS6CcQLLwY2JDzg9axZUqiDy4UtIR2MjOQEOOY_Dw6Cuv8NfMi0vByoSVFXFlJSV5FyOeDoRogoyLKi_X_MkAAc",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Generar informes de seguridad",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "i5GGrpCr6ToYQ4_tI7Y2ux08zSoJe3CRJmH1_dwUUJKS7nvJo_BdZ1U6FhUg6PMBLz6cz8EzVmAkQJgEK6PnpbDVkcPPX1CU508HgbMztSfr9XHxDeFlaxU6xzEf5ADl83mot0HGVfYZhZghcHJJ1iE",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-05-13T15:40:20.04383Z"
+}

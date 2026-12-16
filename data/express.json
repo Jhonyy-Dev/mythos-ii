@@ -1,0 +1,281 @@
+{
+ "slug": "express",
+ "nombre": "Express desde cero",
+ "id": 613,
+ "imagen": "ef0d92b3-74d6-4bec-bc4f-baa18dcf558e.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Express",
+   "descripcion": "En este módulo empezaremos conociendo el módulo Express.js, luego veremos cómo instalarlo y configurarlo en nuestro servidor Node.js.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Express?",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "vX9uL1MdS7LEFvtjs1F5GxLikHKvIMnHdWjyArzH6ToqFCUdPAkSZwT1DgX2z6HTlL1X-uiVI_RSbHhLtctD2AmtQu2VHN59HGJ200X87AkP3nAgWNnUgjYfgGLsnGoB-ptAr_V6_w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación de herramientas a utilizar",
+     "duracion": "0001-01-01T00:03:47Z",
+     "token": "Y13qJUO-pg_yP81fUIYpschpscEFCR4FREqcUv8Rr8Ulv1vZ2KeUwhis6yzdAyUEJEyS8z3ptPHAml7eSDGV6HMW1eXLCo6DwOZnUVKCNpdDkWnRSnCYcgvKtJSA4E4pmdX0AKfang",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Express Generator",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "lyzmX4BjICcMJNIaxMdqToxOAaLhBXNKRh2e6UDBXeZRW_Bhz-3w1jsITjvFw1TyZf_kgaFu5BIVCKckS9vYJHYS5YL1AJK2Sihhx0TD6WTAYXbWvIPH3oy41oK8yCaEGqsbj1IB2w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Primera aplicación con Express",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "3AW6csyoPVn-SUKU3DTW_ubXbAnK9rOZL4srxTIUi2jHXp0Xcehgc742wGJjv9-kP05yvulpOy9Y3L4xJMXR-F7kAxNE6M3cuDh6Jv8OSq-JSuuw1a1id5-ydVNuZu8lp_Yj3HqK2w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configuración de aplicación",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "nZoFuPA4UfzqL9P14VWuxIknfebsBhCdOFyOmJJp7vy_QbpVic-DCEox2KK6wsP87wOVg--zA0qn4SSaNTLlvoitE1PCCI6S_NQH79hQbvkryEAJ6f2Z5m1npk_1Vj_QVa7B57Xc5A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Direccionamiento básico",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "8NVDuSK_KkZrjL3LFR027hTZGOMlBbLxIvO5f0QY4xZTIw0Q4b0_O4SGUnxrm51JkCrctO2UzFAXCIHFshlL97elRnA1cGoF5-aP7QRdaT9NOzN3XPAYbuQeB8XZk7YUWujCwH88Yw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Direccionamiento",
+   "descripcion": "Aprenderemos a trabajar con rutas usando Express.js y también a utilizar los métodos y manejadores de rutas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Métodos",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "LXeaJECRrHfPJsyFI8oFEu8VGmrfM7ZbvxnXTYswxRorYzfwIzSzr4nwUKs_43yssqWVplucFXN-OgbSfY_aryg4zlKYTD0agelsWcBcWnLpwH-eKkVMUaAJyow9RlNi0hABN58wRA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Vías de acceso de rutas",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "O8APoDpIHDc5aWvjNK54Y3jNc6thc-0lTOtZYrAUL6X804rNd89PjiU8hmWXkEb8knfMz2P1mQPYSGYNcEnz3i762yKdQ6gpjs4gL7gFSTU8c22BLLSI9ww5gpDdIoCJRveGlJKZFg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Manejadores de rutas",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "Y6WwolNGaV1ehrj3PRBx5tg2n9FNcL3m17TFgHBdK5Qc9ENhEp706yuD2PmtJBf_aJo8VMoFLh-kpVuX8TKHOXvGcHE2W0q9WW09rvSbjmcWHEocgzscHlJs8GyMYysdUXJW6YF8LQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Métodos de respuesta",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "SQoqrRWxfA5gUvBcIxAMgjK3CRPtOE2SeQxDOoTFmew7LZ9ei8vxV0H7EZ7J0NHdzfUnZR7I0Blucw5YrdbBQi6Wh0RSsC86427IvgguX65t2rM-GlgndxT4T_fe7E8peIPDDJHp1A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Router",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "lHK1lw3UVgYkO75PdEZjKC5bNybWWEWkzVEq7HuY2CFNP1NIqKDG524lZPe0JKUF9otWANZs8EnHsyFcW2dEWm4O520Vj_MRwgC-nPILQSNxsR1Re6H42GmFGpFzVO1VbIDwvxfwRg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Middlewares",
+   "descripcion": "En este módulo conoceremos los distintos tipos de middlewares que podemos utilizar en nuestra aplicaciones con Express.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Funcionamiento de los middlewares",
+     "duracion": "0001-01-01T00:01:59Z",
+     "token": "4r_yoa19naLh67KPb87cQ5YVfxS-9QziSDSNhZ0iT_M0p9kzzpPMBJbhjiZXR7B6qAktdI5Efg8auolH6xzQG2omKnChIMA3C7xqnTq6NcMV4NXTTR9wb69w8_JqW21vJNvVDt3WNg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de middleware básico",
+     "duracion": "0001-01-01T00:03:31Z",
+     "token": "aqYRYwM_iGJ_E2WPxQx0k40ZD8HMcC8z8J3EYf1_hKN9CHao6f3lL3V1oj-c_yqZ_n1WlJaKu3vpmDOmR3acJvUcz7oc4NRiCjduv5jX9flVo3h3cfxqH2k18L_vfsOSVS6-VFGd1A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Middlewares de nivel de aplicación",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "KdLDwqNi_u7M2awPB-jqrVIzcHna138IOJm9RX9ofpd0RDWMEinlHV8RyDN4ePBWwx5gVTFkwX9sPanFiKW70W-AmYLXdoEZBGbqpYvARaQxTsZ24Nm15NNF0JXGkIypKyXJ1ZgALA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Middleware de nivel de direccionador",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "DVI12uPESQNAoWG6P_x0HoME10G8DjMqXe9kRoiMbb5YMUZbMOBOWE1The-Z--4VLE2cjjRrGRLtnmdGizYQWu16KeJtiWfQTIEh4I9bOuVP3NYhU8MN_FI39KUhDiCjAYpfdyp8HA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Middlewares de manejos de errores",
+     "duracion": "0001-01-01T00:04:03Z",
+     "token": "2DMnt-e0t398KFQv52yhWMSvow19UHf7RsshTa6h_eOI7TsZPUOW_80ZE-hZOrQ7717U13JuS83u1MwWFcVg-cIkYvdY_RHqNqwYKtWugWsdfMDe74BKGi4VcdDTme-bzj-s-g8xrw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Middlewares de terceros",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "UqPgJ0kuGebuBS6_jkrMZE8IFOJlE4N7WBA6LCBYGO-DAMVlKe1raLKB4pUzgdE5Yz6fW34ETGI8KlFfZEekubfXvdOCQDtMUBf63zidmxh1X_n7X1R8bmD3AxAageldu4HtkyGdUw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Motores de plantillas",
+   "descripcion": "Aprenderemos a configurar distintos tipos de motores de plantillas en nuestra aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Archivos estáticos",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "ciEArzEgIokfWIHTwKDgzc1VE6urF7Kzq6HNo9_L84NLhYLMY8i0nbc0-rN6iKUL5djELAFCD5sYWLihDbskt9c1k-LTUtWCZZ3jfsBs8CJf_vDaLyWiREx6CshsFlk3ZAdD3zY22w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Instalación y configuración de motores de plantillas",
+     "duracion": "0001-01-01T00:04:44Z",
+     "token": "qQ6YE9v-78szii9PrfZSfxPMfA8gM4GmUbziMAhba__O_7LNeeMywmEeyH16wzztC0gQVHDpHbnxHJ_qN0fJ4RoobmacTbW5p9VGAFDZC4_tBm_DY0fGDlu8ov_HZ1jsJ0WWLYFRjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Uso de ejs ",
+     "duracion": "0001-01-01T00:07:28Z",
+     "token": "Fi93-_ZfQvXqBOM8Riz8_v5yif-GyLxSHtCssw_BPth5kh9EbvjNRSWZOsZflMMhaPs5x2Yn6yWXH4DSxTl6OzGF0y0u59WYsb1YLBhKcJpQxw-YyHTmzGpeUWkJruAOCfSSx-eDAw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Includes con ejs",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "drGdNIpmgqSrBWqkcvQcJ_n4kZv6cpWFPaYHrczMCXQn2_6EJ8fQzSESye0uSYnJAxY4nZljPDJUxXBBvCJZ2g_mX4qz4ZPCGE0MfYowa-dM_2NGXNamAoIM2l_TEiMWXFOlKvXLog",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Uso de handlebars",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "8omSOVMn9pCXnvKRuVo7dKiYleILJeNCdAgy5xxCiXeTEsDvE8Qu-2w0maBiFjqIuTfpY-XlbXCy6j4PFtdVAwqvT6jLctHpgzsowqsbGH8L6pSfwU3VnlWRlVjd5GmVEBxQeXH2qw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Cookies y Sesiones",
+   "descripcion": "Aprenderemos a usar cookies y sesiones para conservar información tanto en el cliente como en el servidor.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Instalación de módulos",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "2RyeTncompzp4Y1lUHknPsNfBAQKTxQYSC4OCUqbA2wNntJTFj_zJOR_KSC6LOaaFHjUP7xEbb--_uZKtxllOZWT0cijBMnvsZ_cWJhfjsd_3NJ7Dz2xHv_dU1M8JWR9hzbUFUZ8BA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Creación de cookies",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "4ne0r0ghp9u6qcfcG_ToSrh4cnihYEDewY4c89IwEWjWHHWYy20cibIfmSTOjzBDpgCVAgFq8ca7XCQs4DGxMmUjg1s7cTnbENlhk-QKIcJZRJ_I7Lzw_kS7Z4EVl2tFlxrscRVjMg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creación de sesiones",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "KpYXzUye_RbfKyQ0u1pIGh7YGQqn8cDS9kgbWn5hoLWcCDglVx0xGgYs51UkD6XDBa-884jmp4u__nNfPTeUu_yLfiUb3CGIo9tObKKT7QOws21h_KAqI_Brd9QLLxOihXMTK3aCwg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Uso de connect flash",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "BREqjTVXglneioLGftVdig3bP5El0SGPQ037nR5u53insgv7Gm6j4S-zJIAnu9cbajwKQGN_dxCf_9vkryoBYF3UD25UgfuwLICOW5sNHPhodB8axBxBoPSQ5g-NSA_WM6wUI2fDww",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Testing con Express",
+   "descripcion": "Aprenderemos a crear e implementar tests para probar el funcionamiento de partes específicas de nuestra aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Instalación de módulos para test",
+     "duracion": "0001-01-01T00:04:31Z",
+     "token": "1VoT5HCuxjp196dvC9lppcKHLibNdF1Y0hJkia91LLkqRe7rSuhaQumVaeB480CbwJM7ARui76W-dZdq4pIRm-PaIwwIntRnJHobt9S9V2lCLdgazzRh7hNA5rbbk9Q6i-lhorH74g",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Configuración de servidor",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "kVHqmKGeFqXdFVLjIuQ3sIaPbtF1YjUQXdZGTw89LLHWkFDetQcw4AsQPKaP1b3BDdCDbE42YEkCXfS9nIZkiuLrCemWwm6cZYYSWF2ue3apLzVsWTVABTVEkmno48lXyiC_F86H7Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Creación y ejecución de test",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "MUPJ1UAVZLvTr0C3n6NZdqD7fVR1zm_FXBUUImKosD0dpH3KScV0QKgehMGXSRKvWrpGICf1mkHSfHIcPbqc3D_-yqMaMzXJBW5WwfP1n-y_VQOK1Ie32v-2Bf_UNuEoXItfoVgbjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Test para rutas con parámetros",
+     "duracion": "0001-01-01T00:07:42Z",
+     "token": "mguO6Tdk_UyT46gQSr1oyvtIda1U8zcVReeYcUGxx2OkXTY67TN8dV4YL-dvBsf_bAiE6Bx08KS5JwC_zEjx7_q1L6c2u3knFIyfVADOWBzKot8JVpu5fh7gNHBoi1fW-5EzJncRuQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Test para rutas con método POST",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "KeTQHcR6R821cAkR-Wp9KcPTZneYutslvo7eEuxINegwTsJDBvgDQV6SK8Ewuinhx0UMxR088WQQxwqO6Ci2LgJRGbMao3hGoCKYGtwGibdLlT5mhgnXLMJRq6uZtlI3H_3jXgMQVQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Variables de entorno",
+   "descripcion": " Aprenderemos a utilizar variables de entorno, cómo generarlas al ejecutar una aplicación Node.js y cómo acceder a ellas desde un archivo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Instalación de dotenv",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "7vg_waDDREbr03nF4AGJTyMRt_Tx9L21_TuWai75l6ixXMP0Hof5CtxKbNLZ4WE9LJZdlNZydP5IOmDKzot6-ShvG6ikAx_CA7jppw-5mbRHclR6sHJuQTy2yAk_hdNi6zUVE1LGXw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Datos de conexión a una base de datos",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "G0fkew3VZzZYkBBBamgZkI8jdLVpHMSXJFWDn9iMsLrBN4XFHvqYo1urWxisw2yVn4FtmF8_NIKKgujkamB4tn5XqKNc15FybpdLdsjCHNmqQzJU1IVR8cj7EYE4Q8dzRZxvStjFBA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Creación de variable de entorno de forma local",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "jH_YAXoYpaZbz8EAM3CfBWmCSKt8My35NVHCzU2EFvm3W4-v1AoSWnCHd_yf8LicSU4BlJFwJVjyIE5FFt_XPUriIa1cFaTnSSga-z0Qy8_cs4ZLRzTZhYr_myuqJ0aVXOQHY9gI4w",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Creación de variable de entorno en Heroku",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "O5-ysJfKsqFtS7agpuwwAdQbmQ_xf7C5e8Np89yT7pdkmfqWYCdPUQRa7rGD6zh1YLYJrGI6zSLEPmioC4z46XQHJR7TmXJQp5s0EEjDr6bosdMb7a80FcOMyfzxy85eycUZlsKdhQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Creación de variables de entorno en Netlify",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "hwf0tsXLyqe4BaVvL77p5TMOEa_CvoBogGnuY6AJKShQrPQJrqBysTMutjxkBGTrvMCQkSAOvlVw_lBJPJLWIN2ko8-qRzSh4tOwVWurnleaTShMDfVWNGkbirqcXuQy7jCROBcPRA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-02-25T11:46:54.056667Z"
+}

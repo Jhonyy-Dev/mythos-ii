@@ -1,0 +1,177 @@
+{
+ "slug": "power-automate",
+ "nombre": "Power Automate con IA y Copilot",
+ "id": 10501,
+ "imagen": "007be322-d364-4faf-8d89-5f64a27465ae.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Recepción inteligente de solicitudes con Power Automate y Copilot",
+   "descripcion": "En este módulo los participantes conocerán el proceso completo de automatización y construirán el primer flujo de la Mesa de Ayuda Inteligente. A partir de una solicitud registrada en Power Apps, crearán automatizaciones que registran información, notifican usuarios y utilizan Copilot para acelerar la creación de flujos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:04Z",
+     "token": "XrxVHGcT66CDd9SqnWaQjKsSzdDe64NNj8Uqe57tjKdplFO8cHnlzBjXphfnuvouXUZs9f-Ftj9QH-MHkBObD6PCj1bhVSDIFyVu0Vkktf1LIG117cibx8sRo3QWtZRaP0rfYEy9LNwGqsQvxZkZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué aprenderás? Power Automate y flujos en la nube",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "whKjw9R31s1JvwTTO3nmFVbTvgHFxmWJKSojZkmjIw5tXXXvVNzj0gcQ8TGJxU1XGrjxcma3hnmq2AzhEzN4kcGMqggW1PU5hYYd1xKPdvmx9hPZhxnnKxKaklmJCiUMVMPDKmrMxGGSOdRXCcN3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué aprenderás? Interfaz e importación de soluciones",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "vMSl1xqZWLYbG9Pe6wYmnVqJCjuetiIX1BsjsWLa7OtlpwFr-12J5vjfa0MOrCb-t-5Qa8l-tvUTSr3X3zlFKXK32H26XzTxpTupdRQcrjshDXdc9DKTIxY7maJFGabvMfJI6WJWfvVClPDEnjT8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creando el primer flujo automatizado: configuración",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "t1DxtK0mOauE4VXrBMWrazkfsmG39WelKXndy24TiuXvYejTKdKtC9YEx6poVu2Kmfyu61ExWegyNJ_EhR4tIZ6Mabq7p-7g7mXBIrpIy1AALTRV80mX6akfozPuxINBMD2b4kzu8bkAc6aKP7gl",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando el primer flujo automatizado: conexión",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "bktAfv0FyFphpWznxGJUNtURTdtiVJTGmrW5pFHcun6HN32TlLDVm0pck3MVQWD-A5JrdlkJMlks5tTp1G6gQWqW4tl9VJvkWuYAEMyxoO9_PKHOamYoh5g0PG_qpnO2dWFpWmOsltYJsy-cY2kw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Construyendo automatizaciones con IA",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "93JmmJv8wrbOZFgL6xnr3GNMzcwz7-7knI_gQTRb5j4IDLAv7Jk8FBtQr7lIHhE68b3w6_KLdqDTRpltoo9mcfq8QePVYdX2S1fMkYnOZASWpl6GVbVKfeENTE7P_6aPEGljrvIcZVqcMHKrUlXx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Notificaciones automáticas para usuarios",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "CxgK-2x35o7xzhs7eYHOGHj795WPczg1O3mKEXBiPNLekdqwRz-ZeJ_0WE-3tQHQqCewGs61JhzQuHaMQ8q9E-d02NlGayL981G9qPc-GKVpmLAGdZcrEUe0iglmb3zKdjCTnadOim-yzoti9JUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "Mu2YJdCvjxP6B561uxayNYgb1FleJ0veBzDngusldPiDjkTbsv8-QD3VMRU1wXCeRO5lvgRvmdHlQChIeFB3jtwpULdHQW9nu6KZHOAWPYbnrlmtLcxrstKcvybB2uEzwRwppXH4_yHStExckCOF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Automatización de decisiones con condiciones, aprobaciones y Copilot",
+   "descripcion": "En este módulo se incorporará inteligencia de negocio a los flujos mediante clasificación automática, reglas, condiciones y aprobaciones. Al finalizar el módulo la Mesa de Ayuda será capaz de enrutar solicitudes según su naturaleza y gestionar procesos de decisión automáticos.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Clasificación inteligente de solicitudes",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "K5jNysSc-LpjFg8f4ktJdeHHIXdhBk2BxBzJB_puRl_vaOYJUYEIR0HG6pFZjHwEYmIFBE0udrrfveukznXBBkGIn8iG-0GJahDOcjjoxPtAxPZtRxEb1sNibqRTY_BL8avI9zfAbK2E9llFCXY_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Condiciones, expresiones y rutas: reglas de asignación",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "ZDu5-VvqqKsfP5Ehr_XQ2QZu9uds6yPooi-eUCFVy632vTSKhODzowILNu6Up_2iq8JkaLQATVPq3OgygUkZWMmX-wjeXGAQ3fNV28t4cRl7Vz5QfPDuneKCl1Oo_8kpzjCzIsy8Zf5CzJ7w1kq-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Condiciones, expresiones y rutas: historial del ticket",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "YltU1FlGrQzI44pIGyEWSbfw795q4xCiLmvx-OTV2BrhlPgQMtyY75L2IrDtoVtuRb14XlUt1z-FWj53t49PyoxxjWyRjLHzgStANtaJmLE-Ic5tfrsGArOKQ_Amkeb3YDwqUz15rXqOqza56vqR",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Copilot para crear y optimizar flujos en Power Automate",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "ew0uQj3559pV4Af_xSTGmom58vlJ8xGeLj7NKPRHnMVZaKCbkEL7lNN8eYoPIjgO_ZBIyNQn5QN4pPvV1-d6pmRq-nzvsOw5VTIQ1P-fhb9MxWBEg8TgzbwdkJPfU_PJNhDBUhXNqB0JJHhzhHWy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Aprobaciones automatizadas: solicitud",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "acBhc2kj7fzrkKKgvmk5Y8oMagxwrwmrdYtZGVB6zSFjv7doltg17RrLKCXmYYWPJaHqfU5nERrtkCUoFX1VLIic7VpK_T1-BNGWh0GGkmOMzZX7ydG7cY84Kt56NDcq5t4-Xz-ZIjqBOvtlQzhL",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Aprobaciones automatizadas: respuesta y notificación",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": "asuUrE1vvLierLSWnK2kwLtuJ4qYW3yokcDIlY-DXEm3iyNq7WC7l2uvEoFu_dbZiq1KWuQ2QFBKx0C6U_JyeJKD2M7YbXOEupcYjl9wp-kmoFsYpLUhCijwGaK9vKngpnj9mw16LBbAgqMXXfA0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Atención automatizada de solicitudes",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "8ZnlN5fjorHG26Oz6IYdJLC1yS8ElV8xOQLoxoi89pF_HCIv4kx2YVQqzT9Rg0F3MdDJAG3Qe-RJKS4rcEGNy_YiwmwJ7jOZhi02eo56-SAK3-XLtyA9fr9hCILk9CMJnYwAk6HugHqF1-OfrtLY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "jysF-sMShYoa9gnn9k0GPaGCyERIrqkXQOX3w1Vzg3ywGrRhdY8ukKSUPQvNebn03GLPbSXNOB4FRNwwmpk0wNTqDQ-_mGjmrYRKHJO8jpSWAHuQdHnBp1_AZ3kHMFWA3PtegpbvVDpZ4EckJKsb",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Optimización, monitoreo e IA en Power Automate",
+   "descripcion": "En este módulo los participantes ampliarán la solución incorporando capacidades avanzadas de seguimiento, escalamiento y asistencia mediante IA. También aprenderán cómo utilizar Copilot para acelerar el diseño de nuevas automatizaciones y mejorar flujos existentes.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Variables y configuración avanzada de la asignación de casos",
+     "duracion": "0001-01-01T00:03:35Z",
+     "token": "YhH-aj1deGVo3hSiHCxa_qIpYbhf0TpwDmMwp4A7KM2r76v3gV_VRcilmN8W0Wy_R1pG6vtlrQr1Ig-n7qxRNtyGIWoSKOg2lS06h4S5q1uKMQIfFyFKYV5ZSEGz0EJpyZ6yXLcbge66xQLjHxIC",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Seguimiento automático",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "-0EKZGLsKjpywGq9X8GquC0744geOR6Ypg_eiT_zrPHRYn7mXb3GXRxwPecioYqykLKTHHtPXssvZAaAhp8EnusKXmQLjRe4hwjjl4Mhx_fnHnR9N-e6582cZ64lOxn7XPpFxYj9wyaF0urYSRwh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Escalamiento automático",
+     "duracion": "0001-01-01T00:06:55Z",
+     "token": "1_IxJZIQ_8sBC8RZRar-rcVQZFxIK8Skx3Kj-1LC8kPauVxd8dFqds7dqPJ_Fne17YpooZZWXXlo0HA_3UJ2oWYlRSnD8ZBzJy0Uv0w_j-Dyik6_Kyk3rgS7gLVLjlF0Zbd4xn-dAD_7RpBsaKFX",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - IA en Power Automate: Copilot y AI Builder",
+     "duracion": "0001-01-01T00:08:54Z",
+     "token": "c60OPTlM4nzHwHecU2B_Bc1LsVGtqC9-tLKKiB0LdHG85ezAiViC0cdBTa-O9vo4yK-oqiOZxMtBbF5VJAIu-DR0fnVkkQiRhyhoivNRoHGMVOTlB5L3Qo-unlHE5prfGUNUoZeJpwPDPzyFQmhN",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Resolver conflictos entre flujos automáticos",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "RnmhOadXGgwLc38pLXMmp-IAlnZu_WeW05vlWjHYXWWg2FdIWw60ycTkzjZg47ElCEpl1uB37IoObSYpDHXTuQGLU4LpKz7yKHXAKuhWVE34pnI2SQRBRo0wqcvLTAuoBqrrexRLuKAecgyXw2gK",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Resúmenes y comunicaciones generadas con IA",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "ueDTVx6L3z7w9OCPk9E-4bvUPP8e-x0V94-FDx9NvAAbGWkgnO53U0KbV8RAtF7bLcrJPHgrZNRVo9N1IY_gYtoky0j-uHXlyMLnpVGAYQmE9RVfHcXKUWZD-1L2qF7FsZTcVcafoN5PfkuTGu6e",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Enviar resúmenes de cierre con IA",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "5AmpfECIQs4b0Upc0dk1-cfNuCxY21PYA7W3EtYQmPr4HNjJpYk3VwGKYp9AHvelX9KQEKuRyYH7h1uaD_U5Pn15VD5os8q2tMDwDDsfG5mb1oskVtY_8-mrmv-rikd8qMTmT0j32L07rkaeFU1H",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "ivlr2JBZ8oV8Acz7EWQIvmpWXRw8eL-aJQvlt0uc3oeit8zHjHosI_Rk3Kt30bDBRI4Y4OKAYSBpjSoPNxTswcsRGreOjjOicl4niROLJbUQSX3KLY2sonT8U37exYqm01mOczSJ30prs0F_9q9g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-07-31T11:38:42.234376Z"
+}

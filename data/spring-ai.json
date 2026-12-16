@@ -1,0 +1,177 @@
+{
+ "slug": "spring-ai",
+ "nombre": "Agentes de IA con Spring AI",
+ "id": 10534,
+ "imagen": "339dc63e-9a84-4bef-aee3-efaefe6cf434.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Construyendo la base del agente con Spring AI",
+   "descripcion": "En este módulo partirás de una aplicación base desarrollada con Spring Boot para integrar Spring AI y construir la primera versión del agente. Aprenderás a configurar la conexión con OpenAI, personalizar el modelo, mantener el contexto de la conversación y generar respuestas estructuradas. Además, veremos cómo Claude apoya el desarrollo generando código, resolviendo dudas y sugiriendo mejoras.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenido al curso",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "Efr63E65xFSX7dD5-cxRUkXQP6N9qfCM2NuVAF0Q3Pi3_HZs7oibrHjlFnDMlcHe-GBeAbBtUvFhaE901UB2JueJV8KhUoW64rQaASufZBjvGAkIMcaDHbpdmupeh2bQN69LtfXJQ141zw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Integrando Spring AI: Configuración inicial",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "-ptC9wgoHx1VVV8gsxn285VDO21PFyENIQM53RNcWyXAxJxAXCC5EsrbC2rs_Wk3NpwkX80iIKIBETi0rEEulHAVfG1_7FU88W2EMRomSyyPDVZPI289pZi54sX7hsj-NFybrnX7NP154Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -  Integrando Spring AI: Endpoint del agente",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "MeujFJU148JJLS3J_Q4RLQbine6wKMQlUTOCrjURKvMmNNGw8xawMu4x3QVJjHF2_xgtRZxvH3WmxQDF_PrLzCbJnfnLuAqx9A0MO6gmVY3d81GmotS3N6SOJih4amjx_ZBtMVKKk0KRzw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Configurando prompts con Spring AI",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "7qFz_T1lr2m08NsTjvSFeXnDS6_0BZv-x3AZctiUalSxWeGAbJM5hq5dl3o-4NkGs-2F7MyAgkv8fEEgY9kiIfJXqvff1dzRd13eO891E_sqzItlf0zzd4Dml7IPL6WsbDHYiJdUHpjuAQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Agregando memoria: Historial con JDBC",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "H2iuemkq1NWMjrN1bWLupupEKrtF_46JcHAEdXIBr4nTCrC-t-1VJ0-_4tOzoE1KBpHCXiBw_LF7nQz421MLLe6KDVJZIW2uJDfO9VEnEslgiHzw0b13yRRo0ULPMPGH3tyICSsw7cWFyw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Agregando memoria: Contexto por usuario",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "n3-hMlc2YjvtDJigJ_S9PNWMvWA107BjZaKCWXLTfJH-wzE-_UiyM4I-CPnRBawVowaMm1U29TLbkfI2aSBp5YjJP_i9GKnurfPG9e7zm3hgM7Mc-aXdtgKwz1N0qUvrwgpiYAFqOpJCGA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Generando respuestas estructuradas",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "D-sLSQlsOMQgqnZ4Z_O-CCh95hFVGOE3GF0Nkn1l_f4kRocwJgawSS67hl3LBI2VkbkKcmg_3moBJwarUIXTIc82rDUHaxk-MY5C4hODdpDlzI613Fm8i8Lzb9VW3xA4xFZWkVVLn15gEg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "y8Hfz6C52vOVjP5zZS_ale2egJOpU9FKk07up-C2YSnefMOQulEICY8uE-I_fe1fB5IAQZuqmnwrHJsAx-GEtV7qUo2Dl5FJlWJ0k0HxhOEO3NUnzwxcwtqz5N955cNMdDmNTQYPQ3CXkQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Convirtiendo la base en un agente con Tool Calling y MCP",
+   "descripcion": "En este módulo transformaremos la base construida en el módulo anterior en un agente capaz de ejecutar acciones mediante Tool Calling y Model Context Protocol (MCP). Aprenderemos a integrar herramientas locales y remotas para interactuar con servicios externos y resolver solicitudes de forma autónoma. Además, veremos cómo Claude apoya el desarrollo generando código, resolviendo dudas y sugiriendo mejoras.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Introduccion a Tool Calling",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "5vUqLFjL8ECb628YNYyV6gdlW_zjD8dtdFAE0B1hfVzhlROvCJrv57AJIS7U6-0C66JN59rt12yla5UcnlTnRlm3Rdek5I5h3xlK6-ZROknxHNH2WC4xBMm0KICf_3QIfF2cdiUu9r_FEA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creando herramientas de consulta",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "CCM65Li7I5CcV1aiDVSlQcDsk7UhOCtsOv9Fye-cezbFidblJ-_WUUsZnh7KJ2rl7VR1N7E7rhpmmmuTCXt_M2J86SkpmPliXtHk8qF61h2uQDA-HMvv_Av_o-5EKv2cS0zSAfDd40Jiaw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando herramientas de acción",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "IWm464fXxr6qT7-JnJv2YqCHxL6RUuKLMSmI_EGiTIO68hYPEtP4o7t5xFOvGflmyKPlroTGYo4Mnhk57VpEwARVaMb7I92n9o3KTZHDptHucKgK8fIXRtOL0Z5PpnJoZO6ni-XKs9_zIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Integrando Tool Calling",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "3Hhv-HcE7iV4gQZzdIL4LVmzXhZdIpznX7il1k5FLkTvR3mATnp_VFwodGGjc-8nOFSsIbzIDhZMZBBrmb-2yjYQo4iiaQqxcEIZpOI84dTzbEhJ8FUzE20E5J1I_S3L_X6NyYBAUVz-wg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Integrando MCP",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "KGrinlTzht5_qYNHWceb_rKxk6Wk8KYgmr6zLQRXs7yQijseC9iGw4DCI-5IsYge3gZQoU4AHGK2srmHwZfRwdiXTWqmYo2_SJ_eLohEHNMM2GsgAw4Ue64qq6EcqwrM335kOfKVmT5CRA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Utilizando herramientas MCP",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "yZUxt3HF46jtXyZ9hwYbtyfmyO-aro_G1n_2lgvSY9l3fMXlLUysg8jJ0jCbvEiga7F0WVArOyuc7IPTJ129d_Q-8bvFe9OyQcaCnnt4av-DdQuTMK0fbcWIZC2POf1HECT_MoWVbkRUNA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "LOFleDVix-EuXpHPvN4sNhS9iBFvFAoEhsDeJv7wK9MekLGr3_yORqLWNNgq8EhOATdYe-R9k6M1iBJzG1pZSELeZNnsVbADdO3R0hhXOv6KlZ3zknGjZjD9fC7pb9N3g6PMb8KbHdGftg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Agregando base de conocimiento con RAG",
+   "descripcion": "En este módulo completaremos el agente incorporando una base de conocimiento con Retrieval-Augmented Generation (RAG). Aprenderemos a procesar documentos, generar embeddings y recuperar información relevante para enriquecer sus respuestas. Además, veremos cómo Claude apoya el desarrollo generando código, resolviendo dudas y sugiriendo mejoras.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a RAG",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "TzwC6qIwwSFIdNz3jyN1m2A4SntQxPRI-0cNg-5y2bAizYAV1g-f64TkGGK9E1LsjZb59C0jXUDkLGdJVHaF4B-Qqx60MHe2fjQ4VDX55ybXCMcHHFbzNHLdNwdj2uArnV6xkRQwx-od9g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Procesando documentos",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "CMBv6ukNuHFAujfCluyejvqMk479NeuWnr7nsrQ5wYA7WFzv0rjecklfQeLK3XVjAu2VQLA4cYiRmdgvcJ2VWQFkSuFEXTKy-Ju_S9w9fQG0aDNEpjLSM68YYjh0txrZVtVaaeiPQMcG6A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Generando Embeddings con Spring AI y base vectorial",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "7IU4FE2k-HXgihXNTJoQ70TL61qFyTopIs4BDSV_ZYwQDw1pHrHAE_6QtqdYp_sQ721OmWapAvQy2aOk3ig9jfmEzGwACP78BMGApx6gJQyrZhAh0DBay9_vdAe39R-Y5fetRf97KtixSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Generando Embeddings con ingesta de documentos",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "HzdM7dQVCIEw5RmHR_1pB-eRcLr1ahxPXIF1SRqrBOCbdNXpR7DH3gDcHUMWVTNuu5nzYui-zwp8424xhG1N1SQQ0novxxt5ULpgW04q-qrbJ5CWDrwiN9IoqECmK2wzuUPFZBbJoYGWkw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Integrando RAG",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "GvecCjFyNvrGgJxiBhNEfTAVVFWTQFQQFcCUpqTCD5vEMcpqj7dl2alNcZI7AAQu8dEObICiVoqHS6acXdvKm7Y2ICWvsuKxX1ehyn4xcp-FOdtk-j1Hm1DGeSaST8sztrSTtZ3kEnz0kg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Incorporando Skills en agentes con Spring AI",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "TEkdiF45BeRtfLUcFVAG8DBb2seXuygzjSzLFJiSEAbvKZxvN5Naei8jzZMDkJ6f8Eol5kzo8zUdff58KtfNpzxQll2LtAeBVDw_IoHyU-TD4XSpWjRbj8kCWW8BytfCyYEryfo2JWre4A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Incorporando Skills con pruebas de Postman",
+     "duracion": "0001-01-01T00:04:31Z",
+     "token": "WsUH-5uR1BoUkKJ8wHHA4nWL146USve6XCFVupY7s5EVl1bEYbQV4deDGBaWq_P9pNlNaZW-lXV8KzYtD76FT-I39xeUkgVE-zKe6fBXTueuG04nBKclNR3Y9wFSfUc7xxnFbhUsWCRtww",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Poniendo a prueba el agente",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "jxRIQULpXYfPqe5Wxq9XUx3QaMOw1eTef9D9hoDThARo0ofZ9ChpIstdERa1v1_nhvYndF4SfLalZ-IT5zMb0GxQMfamF8-LuBEJyd1aI--tAMsvRyeYNuv_FU_K-zoJLG5XJEPeGEZGNg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "pFzzby2p9ROv0y5SWABjbGAm6qZT0uN91mtAbx-JJ8JgP2kp4eJzTsxoQ1Yzb7FT1niWgIrz_5dmthXC50E2HnO8XL0UxWe3Vu9Th2pzwX6O9rLNIE-sMgWcONZSC8gLvIZjxf1OOts8iQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-08-06T13:06:53.817412Z"
+}

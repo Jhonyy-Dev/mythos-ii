@@ -1,0 +1,147 @@
+{
+ "slug": "spring-boot",
+ "nombre": "Programación reactiva con Spring Boot",
+ "id": 6937,
+ "imagen": "72cd181c-c5e2-4016-97e6-af0e28f9a263.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introduccion ",
+   "descripcion": "En este modulo se presentara una introducción acerca del curso, de que temas van a ser cubiertos en el mismo como así también una breve explicación acerca de las tecnologías que van a estar siendo utilizadas durante el curso y el motivo de las mismas. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Introducción al curso",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "BMUdO0k4plWtNot23B51qClDpEvuQ5Q2jAilGJaWbEZrmQA_b74qcIu8zG9fDGpgB7f4AClDwRlIR0WJ8iWMcyOkWuiGtpiygmQd6ffRr5bBQXP7bYCjuFEqQ0JOHPzita6S-DtvBJx4N5T0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es programación reactiva?",
+     "duracion": "0001-01-01T00:21:57Z",
+     "token": "BvSPAUXLBofut1O2RTpC-25YDnJtbWim7wbX-RwjzQNYYcgHSoKwKM_mAhPZGBKEFahcHsP0yOReXM-9uEfYAMBCUC-a1wvZeY9rtFu7SF-XH5X4MgcyK3tNkix9a3fA-r4GawqbrikoPTo5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué opciones existen para implementarla?",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "qmpQS4Z7fTrLqdtasipDer-u13tJ-od5f6a0tEN7st2LGw4JyxpGsTNOixFrukwBQdgAlgr_WhYSHW2-Mnj4tnPjRN_JSmR4J623B1uD7mGTjxz0qGtGrPEu0Y-VRqBj6Vg88HvUTf1D9HcM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué tipos de datos reactivos existen y sus transformaciones?",
+     "duracion": "0001-01-01T00:18:01Z",
+     "token": "bI8ns81kclEhnva05kRSwsUjEWKNHaN0CJCEpb_97G-sYAaJHnZ7rD-ogTNP6-GDHK_ycoW-du1gd3C9tbpEEF0mF10GBo2TZ_13KZieF9PSwd7_UI-BOQzZuUGUpIZUazUX2f9gVIDSQEBm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Probando el manejo de reservas de una compañía aérea",
+     "duracion": "0001-01-01T00:11:05Z",
+     "token": "w6BVQcko8H7-hfvA_Oq1k8UrKnJWGsskFysYvvMe9y9xX31UDNzutV6_1WYG3DICP4WlDGrNmqvp32IZ-QoGFFeSY9Pwjgeh9gQ2uCWJY1FVtOynlJ78hrgvnQDGxtw7OReb8WWsJziSIC4c",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Exponiendo endpoints reactivos",
+     "duracion": "0001-01-01T00:19:06Z",
+     "token": "5kHwEsJQFZFQstA9nS5NRPm5FbHS-zC62M_zsnLlVChruMMKetW8frEhGLaul2WMh6U-N2OKAkw5z0d-9Ej77kPIGAO74yOMBGnDnytwP78XEjHKLAd55EXwTQ9QCAbXps8mW2JRh_7F4MzL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "wVRe9w8ye2wxlpqS45pPjxTqrNDUpT52pWuyK1pyu4TfJbWMVztuC89v6JRDzNHG9GxBSasPsDYkS7buBEoH8o-GXq2Asxvkm50bti-rE0xir6i-_PFB-F5g463kEqwoqHJz-ek0f28A-_ri",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos básicos ",
+   "descripcion": "En este módulo se presentará ciertos temas básicos del uso de la programación reactiva como la comunicación con otros elementos como base de datos, otros microservicios o consumir eventos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comunicación con otras aplicaciones ",
+     "duracion": "0001-01-01T00:19:25Z",
+     "token": "Z9C_8Vp42U8JRXQX2Lsw20CS2e5AXUvtcwocoRyXhTyjt1woY9wRZIoMquWkjc2kOEAvUCltE2wuDj_jAQ59QR_m27Lvq4-Ts4XBvT_zHjeyfAingkGhNVJpT0A0Rgc63z93tlFCe5IJLjN5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Accediendo a BBDD relacionales",
+     "duracion": "0001-01-01T00:22:02Z",
+     "token": "beb45UuWdTCW46ASuX-kOHsK0xMGXvPyyM1MHbzoNNC-RHJbxxTIE1UyqnD9_ma8A2NaoVXGSJ_Q2h6Q_jBklDYChKKqNLujVV7tUKN8EsjTx08J1Z8xKoG10FzNuKY7zA560-X6nyEVOC1F",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Accediendo a BBDD no relacionales",
+     "duracion": "0001-01-01T00:18:45Z",
+     "token": "qPS6efuXuPXl8HOuPoKP5-FCHft0OylV-AAZOOYWVVSf3yY9C7VBnh7GgYzNlgf8OxrXyKf5Ek0OuFZ4Ni7qwttgUQPu20mhZzQfS7XBhV50qPeuRGyhhmfAONGlKrYkWtQT-CGtLbsvrOMM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Procesando eventos",
+     "duracion": "0001-01-01T00:16:12Z",
+     "token": "vVTellV57xJJGlxf5npi76Ysg_jTGImCILGMCcubBDmZ6U9aocbtvoCBlXEfDjOWaX0unatrw-YSmtVc6R6584kN7Kbv3RA63-begHJA1zNI4gWXtSTLTACDmnJPsV2MY38PaQeRQO-wWR_B",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Manejo de la seguridad ",
+     "duracion": "0001-01-01T00:23:17Z",
+     "token": "j8IixzgJ3MhYlOBYPYQO-Tn7OO5CExRoHwqm0HF6E5aM7XxvoSSYFbwIM-7H-yHLvnt_ZfxZc2GY2gk3YGVa8zQ87zEn8YOmkxmgaNyklvoH4CvEH6RGlOi7jeG9aBD-4Z0CzRo_yDTW2gbo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "mlQdjIR0p1HHkaD8JQArBC0Jqx6V9UUZ7Rizr95kvh0pY-HoB2y6dPJKIX_MH-Ew4D5WWJp_eXsFxosMPDflt5F0Kx_kDJ1Dg19XGWfMBxWSLqg0TZp4TUz5hYpeaL9OP81Q462e5zKqtZZ8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Conceptos avanzados",
+   "descripcion": "En este módulo se presentará ciertos temas avanzados en el uso de la programación reactiva como el manejo de los errores, la combinación de funciones en el publisher y cómo poder realizar pruebas sobre todo esto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Manejo de excepciones",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "k1nUg0qwZzNghOmwejsGejPOcC5SCTcg1F7DJq8dVHRLqo9pogRJ5VmMgt0Liw81VVtRFK8_IDRlFJZWujyKUQJpg8sal4ddvraBsSKl3_Z6BC37wV40s25JXCS3Mygrk0R1oHjMefMBqkMc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Métodos del publisher o response (Flux/Mono)",
+     "duracion": "0001-01-01T00:16:36Z",
+     "token": "4ScGxyZ72LzL_0krW-YkfQKLCkBxscMJmtFy1Z2YFx6fn84cjJ25HvMbtU3hqf8utTap3ehOywmiTglWafeRFdOglwumZPflBgaqfybx7HBSImxg6p5oqzqCUsmGQHaKkgAS8smQBWMrI1Na",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Manejo de retry y repeats ",
+     "duracion": "0001-01-01T00:17:11Z",
+     "token": "2LH6bnhG-8CM0HeqkjnTa7grXAMop0lEIZu3Sf1NGdxZIFjIHl4NrU6S6qX3wDXLKucL7Lja1Xun3et93ZSqHIH3jJDSKUKP0uXlqeyAcEuQp6-bsnMd7VfFuTnNAqpnwPLGlenXZweb4SBE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Mejorando la performance ",
+     "duracion": "0001-01-01T00:16:36Z",
+     "token": "ex1GowsiCt-Rodfj-s0DkvTGwo94OJwryOMniew0HZvaTgMKXTxRprxP50KI4HJZmXuR04tLcN4fOKukQ5ZanaB5kTAQkUd-FDk_zq29bJnzzlGva_hTtGK6ZmK7WipjdpH0xMzvtaB4BvJL",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Probando de manera reactiva",
+     "duracion": "0001-01-01T00:25:30Z",
+     "token": "G2pQgYX0GDbHzO5Hp6rRch9_lUrFM9ZUjmtolvREAnp-Nu0vGn7Crfl4-em1n_I0D7NmwcMCFkciUk4RkFhH8bR6IwO5kq6bHGt-fXNwftljLo1cC1g52BaGFFhUkNC90fkwKmRayLnKpHqw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "qslUBNZ64wd0bLYr9wXQGo-2CEu26yE94wfKpGkSbK6o98BX_dbyMUB9pcD0V0TdY9ddUbieBgElv9wW6rWNdYT7hpTczKIOzcDHmQmq3lahNZHvBp_Lnf3feN4R1kTSkCpfqJXI-ThVqBZc",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-10-08T18:56:09.357383Z"
+}

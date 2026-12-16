@@ -1,0 +1,325 @@
+{
+ "slug": "marketing",
+ "nombre": "Marketing para emprendedores",
+ "id": 227,
+ "imagen": "d87ca85c-ebbb-4fd7-a2da-5b35a9bbc11d.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es el marketing?",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción ",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "mQk6tZAT3gpS2xIUmnQLopFJyi3d4bdr2KoeLtbZF-HlsHPcieIibvXljyCZMAlH0PDA7OntAqTC-TqA2Emgt6WDfwYPKclT4h7fHRdron2OYWQ6x9wEKbCBWsQnnP8zMP7KpKR_AqZy",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué es el marketing ",
+     "duracion": "0001-01-01T00:17:09Z",
+     "token": "lrr5UTP4HXd8EWoNgIbd-jJtNswqy0GoOicmO_p7DNGyuBy_sz_mpBS0xIJFjOInr5Z-MzEe5OQUz1v7EWF_05af_DLlEniBZm-lJXV2kiOHBiEjxi9od1BVNKiUeSjm8haxzZVKkLL6",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Buen marketing y mal marketing",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "zxB6YWhSgUWgXE91z1Olsi17pbh9-G44u0jvEdacn9SDMFQBm4iUaERbdPJ13-i0QKZ7iyhIqTraFuOSdCeq5Ye5ptZBtDLCxFHVTe9lnG2EnC_KZwMaQpQqamHDIYoceoOO89QisK38",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Elementos del marketing",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "iZ9_B4MIN55EMQkVhX1DYIZ8T5C8KVJHItqCrcMfHqzC9kvhTh-2IMxiP67F4d46sXdBwf2GwLR84TNHLtJOTvjSb-lfWAfN7QazELAa06qKD4PitKHi3g3aPUY-iq9iby_T2QCZAVCB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Tácticas y estrategias ",
+     "duracion": "0001-01-01T00:16:04Z",
+     "token": "bHKhaAwEBFRXTP41nZ2_2HtMtrLm_oMYxUHvLGHlgTp_HaVa0UmgyFu5SASAiPg6gsoihF01bfMYFShYFERqpFUz2Frx6Czfa7etzVP9CLUBpseKq73ADHVBs0rYAwu8BPgXY0dx_ntE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Clientes",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Product Market Fit",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "q_UGbLhCQ10woi4UDiB5Vvlo447AqAlKhC-NNoSFzsSA2OE9Wey8D9o0PYTgh9AXvoO2vUDsYvBzX2U0ubuxIqh_cNGFyUDol-St-p0YgoDR3CY1Zi9owPZos9zAcipxjFHn9DgnoMvE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Desarrollo de clientes",
+     "duracion": "0001-01-01T00:11:06Z",
+     "token": "coG6GMbaHjLOD4ZyasaQ3ULFrRnEcTH89MtERGd_6gfcj6pV6j4LadIMd8xJpgRrpZOvoIW1c6wu-e_8CS-O0Hnb7IqJlN4NS6vfhj55JUfnDQZvqXLL9RcfVqgYf_vczSWC4eD6cqLf",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Mercado minimo viable",
+     "duracion": "0001-01-01T00:12:23Z",
+     "token": "WQ7zR2LJ7VXER_Kbb70YiSxdl7-94vZQMej9-P7F5HVZvEgtAQbhZcMQi6mvNC9Rj4uoGqZ_X3a5K7Uhz3gyPiKdr-fzDLekWLIwLvkAao2hbGFf-MicInyIcnJu_lji3DpFFlzEWLT7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Cómo piensan los clientes?",
+     "duracion": "0001-01-01T00:15:07Z",
+     "token": "9rk4iruJNHnPodQcHnJSat0TL_Gf1wgO1qvbME1wLKXR7UMLnBryRJ2d75A89M5K2IsSILInFmsZ7S_sFbc4bXSao-S9lCQNDmFaaMZ8ixqiB0texfW6x0A7RmbA0N7f6K9CH5623ket",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Centrate en el cliente",
+     "duracion": "0001-01-01T00:15:03Z",
+     "token": "McmZrj_JqN7OXQzLaF2yIuc0hbfEwAIBNWGYz2izkorIiUKppH-La57D43MqyK_p51gU1mgKSyFIl3HgxEHxX_WPwjmpKtXzC4VlKZ3yDOO4O_278F6JakyCNZpUaPnlypzu9LKk7rV6",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Producto",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - El producto",
+     "duracion": "0001-01-01T00:15:31Z",
+     "token": "5HqghStZNkTKg2kdwepskdy-7DL7gakR4xdtGpQnYOayCmO1VbAfAXGqMt902tTuYJn336RaNlWz2ZOsZLpXfKf0RmsVc8UyY_W7nVe3BhOokEdTAjydaRJTtHfGE0R8ecX6xw2shLwS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - La vaca purpura",
+     "duracion": "0001-01-01T00:15:48Z",
+     "token": "6H7L_l4ly9VNY21Q_67hAxZTJ8NzEs-Nj9waHm220xtcrSxxU-QGTPYvnHrlXC2NrFvnoFmoruc3ZEhOdoz_IUx4QPGNPnlOA3LggyiPPLpol6YOpiqdjYMjCfdhPWmY2hfvh2QNccDf",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - El precio ",
+     "duracion": "0001-01-01T00:17:54Z",
+     "token": "pOkibIdtHgaf_XZWEPtLZ-kuWRo3eqm403MA8pkldOKCKG70oFOZeJvM-FVRrrI8gfpK4Q-0RSWpBH4JS4AQWtJgMQbkNHij_IJ3u3MVoK9ImX3__ch3K6qfJwhcR7wX_WLckL154-tI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Business model canvas",
+     "duracion": "0001-01-01T00:14:06Z",
+     "token": "wTG6Pz2Kyxo8J26pkAEw-jnUxgeu_6LNm06cK3mvSwVXFBjSz4N9XQH6xc6_Rau4uatCWvWxOAvJdAgWvzGwpbTxu-ntujjg7HAGoL-SF3zYW0HQOAIWIBbfb2MK3MXyBc6mzEU8X5ke",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Marca",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - La marca",
+     "duracion": "0001-01-01T00:18:25Z",
+     "token": "X8AqsOD7o92azYjGZJFJRyfpYWSzFdA7jONQ1XH5OVbfyAIR5s7viccwBuaJUPyXJRU-QjxdoNa-9RzcttynCNdcjeLD3CCUVyJzBoZ8kLUWZDEEDFxWaH-UCnkf4y3NmUKxMBlGVYfB",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Posicionamiento",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "q3G5Idj5JMowR4QSBPP1heT_7wXXU2hqyPv3jvGT1ToFfRXlxVe3Lgfxx9MEaLzKxNxt-a-IxhHL6xidp6JFMz3w9VfyzLU7nSPJqrQoznwfj5f1ZTOaZ4TXGyCOuJuf8jfBpby-eJz5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Construir una marca. (Parte 1)",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "ZvNNlMejaLK4lCcVb2Ki21P6i0Gafp3Zg07eZKM4pY32BBaO39mx4aEAxJsEN-LWzZsHxw5IYT9pCMlECN42zVxVhU5lRE23Q6CMd9rOgkMbSUaDTJ7BDCR1MAhwsZP0XzbzpRfRIW7y",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Construir marca. (Parte 2)",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "nyXfc_cv1lNKJIseVkJc-iXmNu-9tfO-DTZfzPFRolWghw-6vzCCRldf5869mfO7dU7HchxOmsDxGnioJWPO70OGQ6wx3bis1_7IPV_RkYoWQ-qka_UhVgZzKvEnwxclOYJl-Knkn9GU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Beneficios de la marca",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "FQCGLlhCxkix97-2uGvC8X4p8vXaBXiJClwoo7YCtNWOHf9djKb6Ro4QgUkLB0z0_ECQtSIG2BWnOcZ6C7BaO94UH7jVlEQdnDrZ247yVbD3JpeLJB4mdg_DbPNvIbK40ttgw-67IlD5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Comunicación",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es la comunicación? ",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "SzZdfnYtoT3B0xIQrbolkXeQ7csbhljpAe6n-MK6rUotOOq80MSheDRzr5czbDmm8nvEK2kcQItUg2hiLwvOvbGJ1MIer38Qivs_ahrkjyMQv1ac5vGnyGrNvt2ttQxGIvQa-nTlAagK",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - El puente entre producto y mercado  ",
+     "duracion": "0001-01-01T00:15:24Z",
+     "token": "nV_H-QlHkON1DlqzEJZG71E26wDGJv1yolxLJozcDqmzDy31pqsCehgk3tVkuOtQeOXVEFXnTJvLO8RQiwok3pa0jkG2jxyjNVdP_gLKK1rn4XoHLJM9LSVoya8hf-2AdhGtXDFim3qC",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Copywriting  ",
+     "duracion": "0001-01-01T00:21:05Z",
+     "token": "kt5FcRIAUkKjFfQTQ3m3PhjjbnnpA3jGNqL9KyjauoWtMAAy5wh7T2IigEMHlGFbQ9Ypwmr60jjkY2Yr5BcCE35vj2UhFY-VZGZPSDNAZ-X0m6JFDVUK9Le006FlX0I--EDFZBH4SLwJ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Inbound y Outbound  ",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "NbAfR1pzO3K6xVlfOAQz6_7zaBAweffcCdvVogmrlA6RInmekHEOboJj4FXNHulRNeWNqZ5y_68QEJsPifBxhh7Zh_Jl15rNDrgcw0lcwi46MtPE-Flv2__T-tZdXGch20pcACjDpMEw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Marketing de contenidos  ",
+     "duracion": "0001-01-01T00:13:18Z",
+     "token": "v-7dpMu8Ba2y_yUHkhgDPwHuAiQ3In60bjXgyWKg5hjEyf288q5PTzM0msFRoiE8wdVae1s3wOc4D02VySOKU-xghv6RKgwpMZXbFa9XvKcmLyjIxzCVbpO4bnT_vK0eKchbi3qxgNg7",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Comunicar para vender ",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "DcLCbtieGNPw0LPQ6KMdcZS6JR6-5y784OeRdhu2HBmpbJCBQFjdVkR-rKkvSJvXBTgXuNsKp97UEISr-wqNoAOSHXEN4Xo2CDvpiczKTPtSmH0co-w_eSE0vhNdZ_WO_5eWM0AShtDO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Flujo de adquisición",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Flujo de ventas ",
+     "duracion": "0001-01-01T00:24:55Z",
+     "token": "vaRKvPI7-nh6Is1iqWqOwkcpKuuN9_QzQ_JUuyDDZCH6UBJrqfxgp4z3sB8_YEF8kcrJVoBlma3ezxvUie_--a55oZyAQvqsDvPCZHYeF5eAGD7jrmGgaRvch5tJga9cpcwWPBh6ko0f",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Flujo de compra (customer journey)  ",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "YTSmmDWToBIqp6grb3Rkyk2QHF0yFr9nm3pFV-bl3BlKEU20ZA_ZzeZ1GzigMuqrNNIjod910chQKsQ-xikTAVb49gN0bxlAw9eAYQUcn7fv879FCua9jqBfTqAv4EG3gheOrWDwrcP6",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Flujo de adquisición  ",
+     "duracion": "0001-01-01T00:14:21Z",
+     "token": "IYynWoIM9dasz6bZGxwBSS8XqrD0QHeR8NmD2t6fUC5DOBqX0_TkxAhoHRPO5WhfEoFx0j_HEY84wgWfQv3sUgYAVMAqk0P2hRIEmgUdeySHyp73tnFaYDvApuJvNZXN8AhALpbWVdwM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Costo de adquisición",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "yAxR3a9fllV24cMelGj68JP3dwCDOXUpybSEhLYAY859n50HR4YcQm2HxNB25Cev00_K_G760I959GGegRrC1E8j23t-WP7pmeAt9WUGAFhwWtnnqq2gL6eFn0kya9ctApxidpfHUy8B",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Valor de tiempo de vida del cliente",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "P3aZ0lhPgASg2lcy8rHQpoZiWrfnO7GjqOgSqZCkK2bmAcjrTzZlFyJF1dh_6UnnULm54n9k8QrUrhDdUDQ6XfIZZ4dsKY-8rDS46cQXAkkgC9HojV7SC0h3Ve09_uvQv7cgdMJTmWCp",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Analítica",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - ¿Por qué medir?",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "ZYG-mFc_-dI9NXyGQFL6iYq4PHi4HEQZCROmTI31bpBYoJrwzs8wa8bh8_mhxVBl0takqS5xhvQ4_2TZujERT2SX6bsOINNbNJHfXzdgNh6PjMBQWqlHX_4OGJaV2cVJGT012jPmVZ9k",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - ¿Qué medir?",
+     "duracion": "0001-01-01T00:17:36Z",
+     "token": "PcMegYNsHoywAvD_ve4q5gRmtR0bJnRdobx1BtwUVoZGiM1T8E_K2RkfvoF4MdUszCaiYD0PXxYgvJhE_6Wcf02pyMA6QqTb5ttgYSnQ-n6B-hT6ALcUvNtT7nJ1ngJXOTSTuk1wYhOG",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - KPI",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "Lv-SB8TyI3QTiZOmjGku4-p28bDXaumCld2b-ZTYoGYCpxfFumDzKZXc95ng-iBgn7Us0XViqd0BO8LH99YR5iAwmKCcZ0KLHwvlH5il-Ajwx_oHKlqxWbYNHfSUxKcaX-Xkzx32ADo0",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Métricas básicas ",
+     "duracion": "0001-01-01T00:19:56Z",
+     "token": "jEkU6opDEAk6yoikdZalhyERtvgZLT_aXH954AIRCuLi65zfpfhK2mnqWWjBTZOqoYch_PtC3KfujkuFC_1ggRHdnhFnSq_VuuieV_AngGPARey8S__NniXjREjpCzsWLxeJ8sT5vGAu",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Otras métricas ",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "3LTzYwPh_bez_vd5QE7GCazxoQGYhBXpVxMkwe8DZmcWVpACqtrOkHe7DjDm7CMFlkTjmaKr1hpcqdSR7rZJ7nuPdEd9-IwU1ykeA40jupbqonydR0b0b0uyiAnYVYgwH7LeMxxB4gNA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Herramientas",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "fYJvTnyCZqccFc7kfAvD0S2hFzPtpPz9c1yrE85CKITumdcDdz7bf7fYmafAa3b7yDm2JgK_kyNvAmmMzcJ3A9mEIsWlr7KlOR-mZwmky3Funzctk5k_J2s9XJz1ZS0chuEMlC3J9MZZ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Estrategia",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - El proceso para hacer marketing ",
+     "duracion": "0001-01-01T00:17:25Z",
+     "token": "J4JWP19RGdIEUCsjxTdmfmcmCyKKWxkb-2BarZsEaQqVKCTGSxd_Uxlm15b74mOup-idqe-wiMyCVlpL8H0FCLq3alNn7x-OttR-AKZ1IGvMk5NRGioM_bz_jGqFZ4H2XfhTgRw7cIJT",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - La fase del antes ",
+     "duracion": "0001-01-01T00:14:40Z",
+     "token": "unBJkNqwz6yo_6K2bT30hDjiitQAvi5NxM1qDZo-o07SkSMywXhNnCw7KqEm-Yy6OW69MJi1ucRLaSjLLkpi1hBduOThwGOuhZpLquNgdjS7MYwv94nNuE_A7r-pxU2u1TDQXfwSXI4Z",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - La fase del durante ",
+     "duracion": "0001-01-01T00:21:07Z",
+     "token": "HfJMqjcyvIl2Pd0g2qD1adz9LRsYBWb0qOvCXmwK3qaqq4HNDkLJRlHnufxDURUVE0huG-fNuxRzcnW-L_gp_9vRJ_vFfEUao3SrMJHmvQ3OcQSVMnPpcWkljvOosBrEz0SZ5h_U_8EL",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - La fase del después ",
+     "duracion": "0001-01-01T00:23:55Z",
+     "token": "aJgsRdpE8LmVFwkTcmxQAjYJ-PREE6fcrctyiDSmZ1eaeVapdDSSCrIo86_mL46xCHRXkrMOsVrXQumvjpArshC9aC3TrOMX7L93ReeDnKnL91iq8m9xA4O8EukwpDX3C2MrxJhvImK8",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Los Lanzamientos en nuestra estrategia de marketing ",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "3LnMf6g0bLXxo4QTyPAQzJKkP56wkOyyP-Ue_nGaBXTRRcJM_lq9Fy2wp6LtnTrViSYXabVi5ZVMxVBuphUwXzbz9hL8CYCUtXwZfBMKH-uW7TGGqEYw7OkjatIvG3LMeJJAZQKkzjqw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Cómo hacer que tu negocio no pare de crecer ",
+     "duracion": "0001-01-01T00:19:43Z",
+     "token": "KxGz4D-YkprPY1ExA4mAMH3xFiDwPxYImplyGQ-4LzN8PcgOGqksQ5dNxjS3li_tBmdmdorJxQ_l3p8z4UhFNzDtlj4HwPb-jWPR7OfYv2lJQNrhSQoc_7_kpnkZoqtZjW7Uy6TmqyZ3",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-02-27T18:46:45.208204Z"
+}

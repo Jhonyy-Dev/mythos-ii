@@ -1,0 +1,179 @@
+{
+ "slug": "patrones-i",
+ "nombre": "Patrones de diseño - Creacionales",
+ "id": 61,
+ "imagen": "baae9bc0-92da-4646-8669-6ba3db00c116.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Singleton",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Definición de patron",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "ocmTMiY6SGnU0laPi58eHpSuyKnpUeMIaEZ4DOwC5o_-FcrRuc8mamb8W9gpbkqncAGYSNIdsv6g3peBXSREmdXlgzYEK3zvuIn9TXp8riTRJRro5ssyFdYbMBGzOrT8ZTwhZHRjufFxTA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Patrones en el software",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "067DtxUXroHeAeePgA7MdKcyOoRGIizsyDJhbSyjYyXVY_xIz7HP2WYEYj2n230hHQyRrhVBilj41U2HhTgpuUKqJfX7iIjie_9V9bSMgnMNrcnDLnNJ0tFNSB_0JFGmTUOurkVjWNWP9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Elementos de un patron",
+     "duracion": "0001-01-01T00:03:59Z",
+     "token": "xQjE5YyuUB4yqEQ5hsm-R_veV46KQonYG4AZhHiHC44_vDPLQ_nz6jXgpWt3JGFdEafc5uspy87PBFpZe9MNjQzDYr-prLedDguh2nO1j_zwzvsX__J3OI06lfp6q8b-XZ6UtwLHJfOppQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Patrones de software II",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "vQKs0MNIy-dojzMqRi4zdu-I1FOWs-wxN-pETdkP6f86vfdJjTLKwBMwrZ0KQoTX56IMBGFpKq4Z_1kdpFbDILdt9wLH9q5HSflSg9Zgfj3COjU7-2KCCclY123hH35adueWdv4v_aleZw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - División de los patrones de software",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "V3Gq5CvTYOtVUbMCLHZJcWpV3cyidoCHmLLtfF7nNqHZziRO3VgwUJ3FP_3GezzN3mwPsZLAgko5hFVTB5CbEwJvZqdyUQJn3FVO8h34f_SZ_Ihf7jrfNLUVaZK5joFmYyHq1zT5lboFhg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Antipatron",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "DlIQQZfWzYPIIEVIhJW1wa2RSqNeGxen2Hu6sEATcYKvkE35GaFOSru6vscWezZxQDHE1HKmuFKM3fgjYPI8cQkJQtxifdt2-d0WTB8OvFvZQmqkbj3UfPhwDYYVGbYOZIklwvYISE2tmg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Singleton en java",
+     "duracion": "0001-01-01T00:17:30Z",
+     "token": "axxSaF2K9RHyuZQQMy4R2ndiE1iaXPCwWsAink93bsl4ZNwE0TV34mgkyCj2nBTyMQfedbiikGLhujo_bX83pzSbvu1tsn5YqFXaAFqr363t6dn9Xbix3soyaZcr7jrj8FLma9l7nUtzcg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Singleton en go",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "UZBZqEXNjtA0FP8NZJAPh0Lj51V-6frwMCVNudCAjET51blkHBVbWJPbi2cduHVZ472FnseQObVuaJN6ngXCjFibiQ1TLa1odH4uqzTPaeicIDvrmSe72RA6so-G48ps5f2pOO4ZD7Mqrg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Factory y Abstract Factory",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción a factory",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "VfCNs23L5LdykySpFWVnHR0ncHEZGlr2xsYswlDMyI1nSYnJqoVpTvFbm-vljB3i6sUq13EvkQpq_IZ3GiQmfnGMPwK6MSAVJ-5Ekl1NI-Fztah4ye-OgMUBxZkTr-T705SCrA6WzdljxA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 -  Partes de factory",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "rQY88NWB-UTFnmfODdEY8PhJpJLm82DnAsXrPaGWwrCNgz_jCsCK3-3__tP9rU6MANZL7vekGIjTDZ0_9mtOJGi3syzzN9gFTs2N7c8YaFpfPg6jjoN1aiW1KDM1ouoPCMD-k8p3wnKaXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Utilizando factory",
+     "duracion": "0001-01-01T00:13:20Z",
+     "token": "OnKFO-hl7U18Q_OJTLto5UjKNAMxRqgx2U0ai2JcJADba8CmiUffQgfXF9hs-oyJC-uKYK_N-U9a1rYWM4_KAqin2gUXavvgTXpGQTsTI00mJVTaD1GCDanLzjrIZbwklYRB9lInIMlEfw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Utilizando factory II",
+     "duracion": "0001-01-01T00:11:06Z",
+     "token": "uAW-Z6q-SxBj8PxQ36cgXV8wmRSP9QFFqSJzh6TryGX6FljMYonUL3Nyte8l4rBn6o-FsLU1MWF0T4wtHzsYFCsJQThtGDRG1QNGUYQqa5JYz03QkXOOWW2lmTUIPQxTV8-55puYgr0oGA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Abstract factory",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "RzBsvhL9BFsijjthj55BsnSWnpD05z7-4VIp9BwxgJ2DGtPKe5LuF08sKcC7dJbAXFsMDupm9m1dbE9drGAxC8P7hJVwjf2TTfjchAX-VP-rG8pXDYW9RNGAHxHfZpN6q864HcM7628iyA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Abstract factory II",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "LolqRXdC-67jRLT3H5RLHvd-0XPChLxLyaXf1bWS-8K7fHdDe_q9ZNzO2GRBlVXrk0Ctnhu6y563fFygh5B_ogoeP4NldQVTfiXdJHfzuB0F3ebJrX7rtEHSHBVRPP_lu3m1Cpf4bKM3bA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Builder",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Proyecto sin modelo builder",
+     "duracion": "0001-01-01T00:09:00Z",
+     "token": "fAI3mVKto1JJuLZefaQxWq7NQjRelROrqHh1tWGaDl9oi3EFpGcsbeLIWRBwNlCytfqU4iWWFEjpPvo4JKl8gSDshpahf7LN8AuqRPNN2wUbGpOsBxucwsc_V1fo93BzpSgT7C6zWRAD4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Aplicación de builder en nuestro proyecto",
+     "duracion": "0001-01-01T00:12:49Z",
+     "token": "etAaSv9SuL8KuwhIb3TURZY3RpIvxUcADtPleNqxyFvG5OnbVWW7PQjSfEWEQaErKVnUxoXs175kG19FITAW1qdXz6ab8ZpBePr9k6UeLsmDWiPcyA_b3uHMMzd18uOuUyJWTZHm6XOMJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Aplicación de builder en nuestro proyecto II",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "IBkDE4cedH2aiEACxGgXrOQJiEADGlvGLRrzCev5mXI1deU0pja9dpw52Wol7MbzLCMHTxpJjlfXfFFkGF4bjZAMFiGD3fFF5u8i_cCm3oNRxpZKCPzNA21S6TJUecTThP25J93q49hwSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Aplicación de builder en nuestro proyecto iii",
+     "duracion": "0001-01-01T00:15:38Z",
+     "token": "C6tNtWMya3dRT4k-ToYNBkLMprE_Q73sABFSVksGtVojh6fn-mIlHNV6DsDmw51ATCQVgNb1WA1yXITZzY4RY9Dv8Ipg7uuHKcF_60h_zsujQbCw2O2wlAqdAd7gzk7sW_Q523COTIXr_A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Prototipo",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a prototype",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "5waie3IpWcjFIRdAhZ7jKALa7tH8LGIcTiFuzy06Keroc9W2GUdVuJ9eiAwkjOP8RMSU3qMRyHLlNPDFBnL4pm7WzvAXLEP7cGORHN2fBTsY5vxwB5RAK1vSB7wLoxlZEwW9Iw07g8jR2g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Ejemplo de prototype",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "6wIoRF6RO-Ajghd2j00arYd9yrswli8nRegFkFxG7Off1Vk2zGm76Dt83zV2RpIYi-jl8ZYWNLNbeH3Ca6f_rgEPs4_y-CMOIak5wOOwSu1NYO74RlpmcHJks3mUr-oz8ZRY-aRhJP4_3w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ejemplo de prototype II",
+     "duracion": "0001-01-01T00:09:43Z",
+     "token": "6Q56RmpuU7Hu0SHTdTjLAkGhhDm_BjjLiFTBhtCimQbfp17jM_ARMMBfzzAU5ybNqDVNn_1lYQN61MJKAqP7bIoaElMzKo41H8fnefWdmE7P0KagO_qQxKULQo5glkZCuDdvu6pFQafxkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Recomendaciones y preguntas",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "mCxT_GNyt9iCnmuLc8PRvgrD08DET2YF7eP25ZebnQEBZFCLzwmLi5UMWH9RYM3wxeoEFEvCqlXXuxFymJcGKbgQD17KqG-RPnQmWaymYQSwUFeC2GCGubp1hRmTzr25pdjFzaPthhiY4w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Recomendaciones y preguntas II",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "rsxKXHfgTCO9I8EwCBPInTQsfkaA7vh8lAIjR9vmWO_4-0AgIpX_HW_pTRwWvrSh_-P8MQxQiKK-cw-W8l86HYrdq8DMzku_2mftNBhkuy8ns600qhGqxwN7BXSev2_SJpmr3C4lC7GYXQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-08-02T23:47:09.005435Z"
+}

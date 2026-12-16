@@ -1,0 +1,229 @@
+{
+ "slug": "jira",
+ "nombre": "Gestión de trabajo en equipo con Jira",
+ "id": 3538,
+ "imagen": "3b96d130-ada0-4c9a-af68-2d5ce89830fb.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos Claves",
+   "descripcion": "Inicia con los conceptos claves como incidencias, proyectos, y tableros, encuentra la manera de navegar y administrar tu trabajo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "WbTMUl-Hyvxbwh6MvTxGAb9EmMkJYYW1zg1l2FpckKkjBNo5MycL_BwDbo-1Rkl4rMfIQ-gxbFT-ydFF-pM0z-BKjbz9uyc_trxrFn6v1GYgNVCDlY37u55swWGwUjtj8dQd2w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Productos de Atlassian",
+     "duracion": "0001-01-01T00:14:18Z",
+     "token": "r1NBfCMblB8F4QUkdAPB815s9vLAE8VJwRTMtrj0OvDdyt0ncPBU2GNSZZSldQE4ZbbWykYOPL8oxES12oR4k11CV0RcP2YrtdP3gRw9WKF5hbcP9Y8c9EeScgDBEwSWpS3ScA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es Jira?",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "k7i4lCrVIwnOvs2ro6kHECJWfGPkAbaqV2bbGVe277beEz8NBlQTCtrrkOENGZbHTBQz9rAdoLykk6SaYowj1PHPvswI8B5XYBA1HakFoZJs5EXJ-JmkE8l2cfxeUYpNsfzzLw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Quick Tour",
+     "duracion": "0001-01-01T00:12:50Z",
+     "token": "ZsMyPtrNBUip7I1B6tHBNEjjyeOdH14HisqEiDyqWEQOFhsZ5-2dGngzcvqk7lQqPFweedKInvdKM2Gqzh3R-XQEBmuFqoIY2vnnWcykSkYcV7fY5rsv_4IV4SrqTRbWdFep0A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Roles",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "UJAJqMPu0H5G7hib5KybODj1ece46DrR-EwZ-8M-H9Exo_BBkC7iNSs1RaohvMte2_0VOkm-X6KVsnGC32ZGADPyyTSH7rLtIlXeFs_f00mQCVCn8dpJclSTGsEDe4Orx0g75A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Incidencias",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "woi6BEx_V6dY6Ef_ac3AMyAqkfO8fJVftiqEbAqL_FelCgxuTh0jE2MgNlGbwWWqvvHYpe_zIeV_-1JOrZXC6V_h69Pg0FnEdn4gP2Y_V7e2hINiy1Hq3Oa6l9GmGgT0tBFgMg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Proyectos",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "BQSJScNjOH9KYA8dhukwrYpP7yHlSeQImkSp6agqxraz7PpD2FcorWzsbumJ-GNMQcuNpamYmxA5d41avP5jdhSa0zTTJmvfHeNRZtEGzAkfmG6VERq1mbA_M_wQ3_H_mxa1NA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Tableros",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "rDIhJkrrU-Wc84lq9rfIVgK7SUSZ8igIUHCqVH1oRnGjIzdgWT7m-I0DYgOcFk434GbRT6WpCiQrndTXpJ9ZSKx6rwEvwUcxs6TPDKqSk35YfTe6iMHH-gD5WZJq5iC-TQH-0w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Trabajando con Jira",
+   "descripcion": "Iniciando el trabajo con Jira, identificando las barras de navegación, los flujos, que tipos de incidencias predeterminadas existen, cómo hacer búsquedas. Cómo saber en que estoy trabajando actualmente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Tipos de Proyectos",
+     "duracion": "0001-01-01T00:23:03Z",
+     "token": "SVAaNZvXRm2eG-1q3JZ1NlRM204zL6F58wycPVwYJueyr_HV49huz5sdBKnZyLoIgAjqwEcCS-G33MZS0UvinoSCkpqkz9iOSz5qj3q8EMFc8_TCFq-xu20qcg3L9yfF8jMIkw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Cómo ver tu trabajo?",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "ioi3u3PdN-tcfI7E2eSvWxNz7g48QDLWKCRcBFBBTlKKxQjhymM2w3r4wdCIxGLfVMZ0Kx4AJUTpLsugn3sfsgaoypCP6dKrkZq0NoJQBMgZDUY0ZXrIEk9h0LyL_a7LyTcLqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Flujos de Trabajo",
+     "duracion": "0001-01-01T00:22:12Z",
+     "token": "N7RiSNh8qyA9u8O7ERiN9flY8GtH6F7GVYVSpjywSHOtCsgLjWz5BJry_tRf21J-F70ZwB-cu7nzx2OfsLvybierqeWJ3fENOSHFaKpdpdqcVrdioL_WR0eV-Wr3dLdfcenE1A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Navegando Jira",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "Nd1xKCEhgyBrMqechwl0ncSImuKBR7IhF34GQ28h5IHLP_8BymVz_QONYy-_wSUWWy-toR34h3iJfXuPzSOIPGvNzPVLnR4wUNNWia_ZUZ5kvbiE184aOcFjvubmDDH-LG26iw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Trabajando con Incidencias",
+     "duracion": "0001-01-01T00:13:37Z",
+     "token": "DVV8W9QKG36n_vSGTVkXeJUGLItdQ7RDdLxCoUSedRdnUi2ejMhi1t1-Fx0lHHqT1AgzkmmsxKIqMqQWhIyD84lf7DT75_h8umkpKhL5FdiAWs0tTyiXFp3ZnlxV_wfXYFwEZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Vistas y Búsquedas",
+     "duracion": "0001-01-01T00:13:17Z",
+     "token": "96rEAh_cmmJhbQWbf60TZkMO0TjehKLffe4sZDK7sWr8Lb9iqqQfSieM6zcUHbA3hNXns_xLdK3l9JuKsTWh0gr5VrvfTZaIYNUn5k6k1noGqaFPVftbH1C-uGKPCN-VWnLaFg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Planificando con Jira",
+   "descripcion": "Planificar el trabajo en equipo con Jira y Confluence.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Backlog",
+     "duracion": "0001-01-01T00:12:29Z",
+     "token": "P8tXQTEuLOUfOkCxLrgUNVZc-680LDymSbdAOB3KOP7TDR_yrkg0sMu_YULopz0gMZAQJTKTEtcIsp6ljDww9qMyy1pXnWmJf5_rptcwomKlLMC3MmLvJBmw4sG1vKEz2e-ZNw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tipos de Incidencias",
+     "duracion": "0001-01-01T00:13:31Z",
+     "token": "P8pCR1O6ugizyPPAtBQTQ4w5AILALVv4CUNCPBpbjhE9Le7LYA476C9eT_kbQ_bVQ-14nb04W90gO7HboVbR2xpkwxyQd-njQ-W_Ag4zF4ztTTD0FHk1gOg9PVxudL0tFE44lA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Campos Personalizados",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "hsZU2aFtDXxeZ0H3PkIlkBpwtHgrjZ_QHK_EAdlp8t0GVwHq7HH3xzL4QPqA572W6vjohHp9ZSxS-dMpz3lEHgVIxntQ_ftKbyYkMA_XmRKQuAMKWoedu1D19LpZDCL56W4YDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Uso de Templates",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "f7jCE8J8y1LticZYfkI5Z2UTCgruWZPIjlhF5sxC3DID1U_bF5VaIlfcl6LVKxL11zvzhjWLfC_BYgp_swmT-3rbGBoxq8__5qdq_lOyL5zxFoRJZoVIbxvbrdrLBKxPYsXQVA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Flujos Personalizados",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "uwtQmqJtf1xSdxddfcbrUNxV5PMhWDQ1_-pJqdcP0hWljYvjxFBGecfwiYON0AxLcea1EA3tqkfFwXNcZR1_tGrp-4kBqossUbuV4we1E6_9dpnHVCFGYiJMn_hf4znudPkNQg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Roadmaps",
+     "duracion": "0001-01-01T00:13:31Z",
+     "token": "BH6p38J4tdafWjdN2s7po59cthiaFFYD-hZztK04wd3xnBCDmi_rBq3US4N2R4FlM4JeMT6-6AZlpE5dHK3CQK348OPPNqI8GM0UYGUIQWYVC0rGVI58Nc7pUTOHT9n21VCteg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Gestión de Jira",
+   "descripcion": "Cómo gestionar Jira para tener la información del estado de la productividad de nuestros proyectos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Paneles",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "N6tkSTAmBqGGGvYUGD6XZqV3SCNjIG2Ba6VqbGQuYIfiO-cLLG-KEgsC47RTl3b8qySnkGXczd9kiY5IIuWNT2C1iXOwll8tbGcxPvMnFMgyi0aity5LEzjzkCjUhGBKuLqV6g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Formularios",
+     "duracion": "0001-01-01T00:06:19Z",
+     "token": "xMo5otOzxIbXO_ghr0LEEz70iUQmBgkzsfbaFtAailNfz860NgxZBv8UD3eqy4w92W-qNSY8xMQRQtL_zHLm65O29ophiu-FTNlStfeXignXZmS7yVAU8KF-oKihKOS4GHDpgg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Informes",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "4k3P0zAngOjNiOit1pWm58WZjMKOIhJEX-z9TtOYClsN7kkdKXU7GzUIMebUMjTi5sTPKAyYhcbDenb_2MKSKx27EkvAwNXz-WvvRxIWmosjvzptxcIAzzz8RGwiSSZa0B1n1g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Integraciones ",
+     "duracion": "0001-01-01T00:17:15Z",
+     "token": "Bm3bzuGU3AQs0gDy_ecKCt87-gIX7Jzr4qpX16IsiZiTBgK8qO_vMuX5BVXRNJcAk2bL_YkfGOqGxKCSi31vtNrZFwYSlNWBqBDJpWWmJFx1QkmbWMIN68RFyHySKD9bGH5eUg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Automatizaciones y Reglas",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "7BhrdsuSRXw2wYvS2EDTnO911N3aub14Tf4lKaTnwFmh_BfIKQd57tLnxHckudYU8ry_7BUnDxc4BDYxNXKRi5q_Wt6gZfTiHxkuiOMaDMUONPA-8Sj5WEOAVFGtHIR_4o3isg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Accesos",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "AdOgG5Eevsh2QPEdxMiCUZ3tYROhPtxtcf-KsX-VlsbjGbphSb4Oa_zmK4ZnNArV-I3eCmhkWv5umKYK-l0UrOhRwLVhb1wQMVDoocpJHJ_jPm7igUb0Nijkuis2EOzW3xpieg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Casos de Uso y Documentación ",
+   "descripcion": "Casos de uso mas comunes para gestionar en equipos con Jira y documentarlos en Confluence.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Caso 1: Proyecto Personal",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "Vl97Gv_sNQDa-TnUKjLvjmni8LwsNsFjoUaPLV_q4qvQJCjCSBdsGsy9vjZVaIWGODZN9vPOYcHENdR3aL73WEsY7NKPSiIpw9xwMRuW5VNttnVVAaWu4QpW0ntdxiovXQjV6Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Caso 2: Desarrollo Software",
+     "duracion": "0001-01-01T00:16:08Z",
+     "token": "Mx7l5LHOTwe1iNwVMfqtS4ozT65JC3gaW6oIW7V6nTXrnbqYv8KoVHjqFxrZreaf9vyAIZv8MwJNTRDFbJcjLWvOdEjZ1S9SXOkdZDYjZyYpJqAfezMbkKbf_bP0VDrMdrF2Ag",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Caso 3: Marketing Campañas",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "mV-O6WIaQMqcLnDvXd5H4q5aneEYTCWtowBu8Bu4MlTueslZJ_guZLLktYnuQczFD7a9ROUup2f2XIwytNgRHTlCd1-GmFmgp8nKqJKW3GKhAXVh1jhYgMCTV7CnEBIohE8LPA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Documentación con Confluence",
+     "duracion": "0001-01-01T00:14:35Z",
+     "token": "0ilLNgfPWT9SN1pdUT-Zy5yvNzgve62xV2NpQOnRr2cY06Y-Zwx7_ZvhSHiQT5bC59W_DCJQDFmh_VfE-iE0_tgpsizwLrqUbeejUtk0922cVcdivSnBxUwX5QUpG2vxfUo6SQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-09-20T10:41:53.377145Z"
+}

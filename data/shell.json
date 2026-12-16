@@ -1,0 +1,299 @@
+{
+ "slug": "shell",
+ "nombre": "Scripting - Bash / Shell",
+ "id": 445,
+ "imagen": "bdf0b692-eef2-411b-8502-56d1d93fa85d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción y bienvenida al curso",
+   "descripcion": "Introducir al estudiante en el mundo del bash-scripting.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción y bienvenida al curso",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "xtmEZK8jMkeY0O9Xo9W_Hi34z6wyn6KXBI3yCsP8SUwiZJqQ5KED5HxX0zbJ4Mz9mruR3tekhQa7bHEgAw8CorIKetkP61JQMx_x9vj8UfrNFuFzNRWjdgnWE-U5-D5trF9rTPo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es shell?",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "k7mpKabm0wY_gSs9Yh8VbqbrILUM--yoZxm2HGTj_2YgV6p7JlZxpO2NgM7gwZI9l2bMua_4wAgr4axpVcD4y8Eo3pk7He7A7wNPOtZgn3nkdGMS9UCebZqAE_GJE8WKVQm8lj8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Comandos vs bash shell",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "KaeZjKtnZTmGgH3US01p4XPp2OAcchTbb6B2WE3W_1dk32WAKupyST5VfwkFJVW7F4vGOan7N0uV_Ime-qDlaV3U4GPQig44uql8q3lJNfyDbO3ml9GT-GlaFOGk0Yn_jtKibSE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Aprendiendo a usar VIM",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "-fg94SWZumm_pNco8t8H_hP6617PbRjPfp6n_U-iKHU6RC-kQ32cBtQi53yOE9F0aS5eJCyKBlyU85vtzPm097nQz0C9IWoWngvhzhyY3hRM8uB1HRfB2gUDVDwdWQdN8_8QeTc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configurando el entorno de trabajo",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "mTGyNIXpGa8onThFVwoHleHMX-_LEnaPJ_QVfxqk7Xg7geGOHVxV5uqeg_FxThYcSCLuYlEmqXSyuCi7hHlstXahuvsOILKsC6sIJUBtobv1xp_eu9Roj-EsWYi58SU4lORsphI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Variables de entorno",
+   "descripcion": "En esta clase entenderás el concepto de variables de entorno, su importancia y uso en nuestro día a día. También darás tus primeros pasos en Bash Scripting, conocerás la sintaxis básica de un script y crearás tu primer Hola mundo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Concepto de variables de entorno",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "N4ktUosJ1LXYSP4fMh72obNq-NAH7EOxcvvQQcjBJLqy8P0tPUlPkhin75oI9pzC2Vhbon0jS8pzhXDSKyo6_viISJWrCwboE-xBcTfS-x3UetMTbHU7M7UiiHOpsNieGnZz038",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Entendiendo ENV y las variables globales",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "RNJrFwHm3t3tYcaBp1XcG3WQXtn5Y_bKPagHzecLok-7gOBQdc2bmAJvbc904IkrVGyPMkqiSQzs1SgBWluBovXjpiA39ZQEbFd1xQrhBxExXqsVZNaeEzzqneEKWbc2BcEfGnU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Entendiendo PATH",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "XddCsZQc4cpzuF7PtDFom9MwRd40F5ceeme9y2HNOFhrJfcIH2-2tAB6c2UHrjXmWWroNmfTZ2lAUczeTKd-V1Gtgg4QHBzLDJ1qbHKtnD1XIixe84pS2LLXfCO9WPzuMCKVX1c",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Mi primer hola mundo",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "yjON1iDzoxrf_4VPaaSCG3SPNn2ZIjC1MF_0WN3XyqzbyQ4Xa7GX_LIBfTZsa3MVcRatwaitS-LoR7t05UhHeg9UUF6ebH90ueOahkZX9qL9ivMVHP3sUmHdOuf4yOoX-6LVFyA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Exit",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "pGyxlpepJLXUXz_av2am3soKGdFWefsGLXb65-FSUf6mB9gGulu8flXfUkGmVoRMafqodCseI4PALvKsyXKzKr1RaXb9HjopGbjuwqmqBZ9-71STNaVckCvmeWaXksubnr9uLig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Comentarios y declarando variables",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "u1fk0m_j48-ffEPx4PNE6MVQF5nvcCgdpNb7q-dNJXPKo-3ThNCmcLXJUBzYy1W04RNGyqX8g2bcR_YatZ3YruOYihL3Bq6WwLnrV8cjf26JwUawTd8hXMA3AbqgsbhMbik3XSc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Operando y manipulando las variables",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "cbb-N1hAUjDVKxXO4hv5h-oCAgac1R8HazuOkr2_eVewkPP_kx9Rgrm85FfWzzu_eA4pKeKR7LdF2KM3M3ELD1NAhfAdIpiaIQCxc9yQIJWnCKeai4THi1nN4nR8WD4lgPeg5Xk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Concatenación",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "YYObjs2HuyKVsZ2BVjGnGM6Q2-tUMLoIUMvLUeFd2G0ZP3tecmo-MyJy3YmHHuDrT8zrx0JTX5TCnsTOVCc1gWWwh4mZpd3KUgj2y77_IDS2JiRfQ49lxgg0HwmIDiNySzLTng4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Definición e importancia de la programación interactiva",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "ms2BaBtCGKYm6bXb4nS4bpdXS5tPPuv2V4NcdfNhAb9CoOs5O4pmTxEcsxjxmfSL5X64v_7bidcytsrTA3FhWsWiLP0ZeN_uAwwTsIX9QgND6q5wjpisXlKl7z62ASa_cMQae2k",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Read y parámetros",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "iCsqKMj-y6C-bYUtUSTDOp7I2TE3abrUFilyA7S9KX7qKthroC9yiom9oKOXYa4MM6PIWSBKPBXhNCwZaAEkYBOh66ikQwp7xLumPu_kPhhO7cD7q3AltgEn3gWOoG5k970GSnk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Condicionales",
+   "descripcion": "¡Un paso a la vez! - Ahora aprenderás condicionales y su importancia en la toma de decisiones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Definición de condicionales",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "uZkBl4WuVfq7HW-N9TJci3aJ6I0asvxzPpSiSlpktlt46enuakb6-VkenZ2ZJdSVWWulvdgRHcD3xGUxX3XIOCWKrVy7PtiqZqixlvueToOlEYifHF1EA08-UZdrFWYROrUPb20",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Sentencia IF",
+     "duracion": "0001-01-01T00:15:15Z",
+     "token": "xs2E8KZWL97wstCz_bgAIfHKSV2Xpw-S2MxYRN1NOROWnIJvp6FoU1hAFBx-u0qhPaagpLOa5ugJq73Csiat_JKzk-FTN5lrGQjMLQ3RE5fLWqh9TTD0M3cKaA55XEOM2lgmeiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Sentencia Else",
+     "duracion": "0001-01-01T00:02:52Z",
+     "token": "jdMwk_gYmOgC39ruQsm5BLM9_QrcUt3OFIdHQHL21sS_lBq2h-rhNRkQNBnCfH5hmySFVkwvcte87SV-X3hqlz0mqsHgy4rXzv5N9jOKN_-VkenPo4prjXbys_b_pGEPiFsmBuo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Condicionales anidados",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "nYFGsI5W_pJFgQ8SVS_nWz9fCei84VhyeYiikftCZtXhScW3qWB0Yj-9rFkFDtdiD31wnvIpWVmFBo9m_ABCzTpvMG_iDRBi0lBWE0Rem5gFVcH4RLBI9O2sNhlz5HOQm1Vsmws",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Case",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "Edtz1J4Q0IBmHLtjoF6knIFrTd2GTnC0pANOeJigfgvQ-Tz0E2fz27uEajmpCDXk1oHYGBWbRQ9QBf9Hfd4ZlMaWBguROD6bxBrN017GA9mjJP8xB0N3xC17QgcJI7QbPa4BWWs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Resolviendo problemas condicionales\t",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "wHv21Oxqk1l6enI78aNGpIBTbcPIWL426kLln7Pb26dvGN2CP7IcsVrBs2kM1kG2tsRMaO8WcBRku4HPtxdrhmrn9N4_cgfjGpl_7D53CSdnPja3JiEABdFctZFw7afcUuDYG7M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Ciclos - iteración - Loop",
+   "descripcion": "Haz magia con los ciclos. Itera y opera las variables utilizando expresiones aritméticas y condicionales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Definición de ciclos, listas, arrays",
+     "duracion": "0001-01-01T00:07:38Z",
+     "token": "hcY6SDBR5HzkeVP-jwQuAx4tLvoEghz_ga9_eGMjGS1v75bv6HZij9I-tCbyFIsiw2maQ4zA22ZI8wYR3BuYtQLIBOd4U78z5dGUJjKNUDJ7oZ0h-2Py_WAekIN9tcjPoVwaeK8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Loop for",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "DI-U-1SCnA2Zj965i4pYrGgJxOAZVeyloe3eZ2hcOfihwrFwLFEvyueoutn1Tpkp0dGfPpYh3vqPonGoQ30-_vSZ89A-KOX-PurL8zBItv6LWIjDuYPz10lCBUAKpB0F2C6Y1N8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Loop while",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "Fdf9hPsW2vzUuhhNN8looEYhhaUwCgwVxvyH9Ri03Rvvmj1_V5D_Dpsw1ivm4bnEHJdYDXkksn-bTvG9km8bvickDJfrZJy72RoLqhJW4HDDttw-SCNar2Y7L35UY_Yo1PMbhno",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Loops anidados",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "bl-z_qeKdLc8H6R_Nwc-hBXAZOITsi5OQCuE52bbFUjCLE93he3ZysLsKVC9BcVCH8CBTZjvWH_nOlkU0LwrvnOm-sDQcIF9CUlqiOVPKthg8UkTwQbkd5Sh8abrsaskYLTbnsM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Ejercicios con loops",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "_ap5QWwE3A5CNQ7NenzJh6k4_Wi8SIAQ83TXvKtARsrUeBBi0nSIbFbN1rvee-XflgvVFXurCbOmihbceDLHQd1sRR5spNUw-hu7V3dOXOkaa1RVScvs6lJWewC9upGK8N9t-c0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Funciones",
+   "descripcion": "El código debe ser ordenado y legible. Las funciones nos ayudan a que esto sea posible. Modulariza tus scripts.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Definición e importancia de las funciones",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "_w0VAsIkOPvqxGsqmRtB2xfOdipQja2U3idTIIMRxvA_PUAhBPrhAVU3OsN5bA11dkmru1Q3SR6468EjA-ioMAdP5c76D61Rh3oMYOt_OPeUvJq9piXjpkzkXtWxpxSDG7jy2Hc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Creación de funciones",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "EZrOKrv31d9U-N75hsCtkC3mrcHYRX3J6T_01cWICn2p6KDyDwucHw7961qEqcv86EjNNbeZMRvEAMY9pAbSbRP7T7oaPt10fEUoZrxhaUyb68kOOthDNSyntYCFSLx3j5rGqi0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Funciones con parámetros",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "pddNszcY3QGRPgzzF6o0aelymhDhtRoYFvY9hhIuMOBdwvPoHYWZn245Rjzl53tahD83iYXb9caaJdxNKQnwVCI-3OZhmu7v7NJIBmgblkP-3W9jCnShLUdWvU7NWUvlzv-Ge54",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Resolviendo problemas con funciones",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "WUyWFF_NQrMjegsmnCXGd3XVawlPDH7dYYqCZH8OSz1DtToZfnAd9N27hvBjhFhs8czHqvVrRUikoU4oE9AuYuIEAixOYJpAaw-6Pc_m74v6NGB2dBEVL6oAfoBUuvjPyZ-0QB8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Archivos",
+   "descripcion": "En ocasiones necesitamos que los scripts escriban información en el disco duro. Más concretamente, necesitamos guardar el Standard Output en un archivo para manipularlo Aprende cómo, aquí.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Introducción a archivos ",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "hfSL81boFmEXHeDx1_IxLZh-xK0L2IL47gMst2iWAKxC7NzjfN2VPeLoIvnM-mDLoxTmNtsMzqL6OEjYJ6pwAadasuT_9Jvq1SxW4cB1dMQ9SgB9Z4G9AbMVWp0fxePvPs61eDk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Creando y escribiendo archivos\t",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "f0RTPwTn17YaHUxq3GzAMAyjcyoYu6C850QV-RKtoc7Nr-aie0N1wxnWnA6Bf7HkfnZixyw31mhR0YY7X7iQPRLp_wfW0Lnqnh0XsAwsbqbD_D_4i0T21JQsVwFz1hqIUzfSO9A",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Analizando el contenido de lo creado",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "JoolxRNv_A9SpgZTeeqSn-IT0id6ado3GGeSOFS9p73kn_NvHE5EkBALrE1-cHh55XWygtBvQ7u-4cn3ZSdbTxd_7h8vvmo-3KTqg9Gow53f3d42QJM9GotWStAtLH1_Pqzi-VM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Aplicando lo aprendido",
+   "descripcion": "Crea un Script personalizado y aplica todo lo aprendido durante el curso en esta clase.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Presentación del proyecto",
+     "duracion": "0001-01-01T00:02:12Z",
+     "token": "Da19ShF5sfgvKkPfFaM6jpolYN8peMvhLswgFAsYbWYGKNyJ-EPWo2UoBXxIG3j9644rIZjQGJgPs8SWOUUiDrBvtody3-6vMo0lv2iFmRoPxroyucrxlsi5tsP7P1DECR4S0VY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Creando un menú de opciones",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "j9KyVDKghsZ9pevNVl4yGifQmzupKhel9Z1MQHSPqRHOhqwCiC0CxMXyefq-xBqqDo8F5EQ1pmT6kfJuub82kRpPLg26HAGLx_vo7ig36xtJ8kBjJVzfdJmefVzmaCIhuVJUY00",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Opción 1 del menú: IMC",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "HfykyY2Hg1qxhGTcjM00rtBl_Cvs6cMLSKi2zX8O8GGKQ0p9ahSXnm-yFvGyE9-U7ngNfF9F433vAemF103e1XHa4I5_tu7I_YrnezMS1EDEYIh9byApVZgCYZqWziZPasVnoi0",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Opción 2 del menú: Calculando Áreas de figuras geométricas\t",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "GWJVfTxNBcPVheb1cY0H9bVe0v-jABBmJiucn5KStWbh3Gv9PzaZEx0zoq5lJ0cE0C9FKDg3VxV197QPOZt6d2jJ_qa0NmpmspfolYNPiqnYwGR8bqs1soQTdNUp2xZ7DlsRN4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Opción 3 del menú: Operaciones aritméticas\t",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "oyQbstaM8_wDZc7ALdcgSG2EWOv8y7p3yxE0B-pn5FQRkJI-wQYHFX_myenX_1pkZ-SzRd5Ll3oeUtjqprGprP1GWslHPn5C7MZCKtrpvnLYQU3HzqCWhO9p3vANVBP1-o_CqfY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Conclusiones y fin del curso",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "RHJWRbX5BrjD1TauOnrG_raC2BKfh6G-hAt006WDrh5wVIOueHJ6woHFZUJOS-WHiqVj-idOi0_Ys7w8SaAov8E5xCbQkXADAESZicvrG0HuUVMEwQjXUloZs5hi11lCC44yFqI",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-11-25T16:10:46.76506Z"
+}

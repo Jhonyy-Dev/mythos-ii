@@ -1,0 +1,101 @@
+{
+ "slug": "chatgpt-sites",
+ "nombre": "Desarrollo de web apps con ChatGPT Sites",
+ "id": null,
+ "imagen": "0a087a79-267f-4884-a7b6-df92cef787d9.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Crea tu primer sitio con ChatGPT Sites",
+   "descripcion": "En este módulo conocerás ChatGPT Sites y sus componentes principales para crear sitios web mediante instrucciones en lenguaje natural. Construirás un primer sitio, agregarás una base de datos y crearás skills para reutilizar criterios de diseño en páginas y componentes. Finalmente, aprenderás a publicar tu sitio, consultar sus analíticas y configurar un dominio personalizado.",
+   "semana": 1,
+   "slug": "01",
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y qué veremos en el curso",
+     "slug": "01",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "demo:chatgpt-sites"
+    },
+    {
+     "titulo": "1.2 - Qué es ChatGPT Sites",
+     "slug": "02",
+     "duracion": "0001-01-01T00:07:42Z",
+     "token": null
+    },
+    {
+     "titulo": "1.3 - Creación de primer ejemplo (sitio web básico)",
+     "slug": "03",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": null
+    },
+    {
+     "titulo": "1.4 - Creación de skills para diseño de páginas",
+     "slug": "04",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": null
+    },
+    {
+     "titulo": "1.5 - Publicacion de sitio web, dominios personalizado y analíticas",
+     "slug": "05",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": null
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "slug": "06",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": null
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Creación de aplicación de reserva de habitaciones",
+   "descripcion": "En este módulo desarrollarás una aplicación de reserva de habitaciones con ChatGPT Sites, desde la creación de interfaces hasta su publicación. Implementarás el registro e inicio de sesión de usuarios, la consulta de habitaciones disponibles y la solicitud de reservas. También construirás un panel de administración para aprobarlas y configurarás una tarea programada para enviar notificaciones. Finalizarás con pruebas del flujo completo y propuestas de mejora.",
+   "semana": 2,
+   "slug": "02",
+   "temas": [
+    {
+     "titulo": "2.1 - Crea las primeras interfaces de tu app usando skills",
+     "slug": "01",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": null
+    },
+    {
+     "titulo": "2.2 - Creación de usuarios (registro, login y reservas)",
+     "slug": "02",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": null
+    },
+    {
+     "titulo": "2.3 - Creación de panel de administración, lista de reservas y gestión de estados",
+     "slug": "03",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": null
+    },
+    {
+     "titulo": "2.4 - Envío de notificaciones de reservas",
+     "slug": "04",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": null
+    },
+    {
+     "titulo": "2.5 - Lanza tu app: publicación, pruebas y próximos pasos",
+     "slug": "05",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": null
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "slug": "06",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": null
+    }
+   ]
+  }
+ ],
+ "pendiente": false,
+ "fuente": "ed.team",
+ "creado": "2026-12-16T12:00:00Z"
+}

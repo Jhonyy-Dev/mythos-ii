@@ -1,0 +1,109 @@
+{
+ "slug": "chatgpt-empresa",
+ "nombre": "Productividad en la empresa con ChatGPT",
+ "id": 10567,
+ "imagen": "20d26abf-275c-4233-b841-2e6ca2a540ba.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Domina ChatGPT para tu trabajo diario",
+   "descripcion": "En este módulo conocerás las principales capacidades de ChatGPT y cómo utilizarlas para trabajar de manera más eficiente con información y documentos. Aprenderás conceptos fundamentales como la creacion de Proyectos, Tareas programadas, Skills y conexiones con dispositivos, además de conocer las diferencias con Codex.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "wC3AekpszvieNduxzncPE9y9hhKgvlo73cbM7PQtWwXdjqAWfiH_8NV6pWx2-8vPdt_S1ag_wmZjy8FQg1I8Xr4oaioQCMuWVodkUlUMAzDcFkqjzBz24g4RxHLVqucfQm9Gdh-ZLCSVLMrQC1JCgg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Estado actual de ChatGPT: qué cambió y qué puedes hacer ahora",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "TXAG_iD4fXcBA33TlsYamSN-qjMBoM7EqMlWoHbHUknfFRw_ZXZOI6bgJB9FCcaRD-wihg6uhBft465Yby_q3Rq01_O6Viq-59W_l90DAdB63fSzf-PctB9HDovY9R1T34JrvEGZgSbJX_eyhkpdCA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Componentes principales de ChatGPT Work",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "mJJFw34EmjmgIKM9-3JJowFjsS2Lod3TT4haJGZUEWg3R3pieo1wPaUBFLrasXYBSXMGKZsqPeQGF8FKH42SAz6JDPz0DTLQC_-8BF2PNK-XHYudxtS3nF5ck9XoFGlHh1yfG34j6xYU4wlLE9lQmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Componentes principales de Codex",
+     "duracion": "0001-01-01T00:04:31Z",
+     "token": "9QmOCE53Pfi639vsXVZ9_v-M33Zq_3JJxsBS2XaNPeyp1q_nXlWzw3j6KKU9_7Wcey_5JgOutk0cxfvKaNkzatKACpzaGZOn3hcK1J2oOdexEKHu75XDUrKGO-AYVgYUIAUMwFFAWAG2iHPqCNolTw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Convierte documentos en segundos: Word, Excel y PowerPoint con ChatGPT",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "YoPjC_qRF9p8ObUKGncInTXc13DtKuQUGMHnl7wGdS_rubenQA4ZCX5yGLSQ0prncxI4X4pXgZz_oJNkEIC3_BWjqrb39N4JdPNdBSjaDZsdMvVZAlJQNPP-BHkkpbizILTpbe1G0TcJuk6Q54AgiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Skills para resultados consistentes",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "PiflELq0w57RyTIxHx1_cPtdncc6nyuOKNFuzkS37JughqO-H3YfLN4Y_dqekf9B8LvRue3g06WUd7jKs_n4m8LuqANpY95QMvN_dhxyE2tJ_eucAYF_7PXqbG3n2MTx1o2nMNlC_A_2w80aD-xVhw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "WJkKeHT9BXreWNiHf0aV42-vtxqej4aanTi_CJqrF5LS6-FnR9NdvDY70fIE78sqFMqm5cKIMouqRhY8mYCV5J5LnKD1iUh0krjSArYlbrQx0E5chsu1CaN12iYTh0NyNWBHrXxx3Dkc0IKFJn-BLQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Automatiza tu flujo de trabajo con un proyecto real",
+   "descripcion": "En este módulo pondrás en práctica los conocimientos adquiridos mediante la construcción de un flujo automatizado para la gestión de candidatos. Aprenderás a conectar ChatGPT y Codex con herramientas como Excel, Gmail, Calendar y Slack para procesar información, organizar candidatos, trabajar con documentos y consultar informacion de archivos adjuntos en correos electronicos.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - El proyecto: Automatizar el proceso de selección de candidatos con IA",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "xwmfrGFQTIe1zlX2jJvURXyFn_876X61RR0Q5qHzIT6AerG_TCfnpxlb0y2dLTTEZXUJcXfCHzrUS1ebgeEdyR0u_XVsha4NlJrY4RziUIddryZ5nPSdw2myMlq7teOQ7bCZqPC4Gyy7HW-mkRBOqg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Conecta ChatGPT con Gmail, Excel, Calendar y Slack",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "J-hBoeC4ehCKLkPawh7iN7L4gzLijAAt_1vp4ihu_OnUXsGmVas9Ni55POrJZy-7LlAjT0HmyyAXD3RRI0_UtA0krjy3dXhi4ls94YqfLhkX8jlb58M55QFvo8WaJ5kqcXprMD-cKBMvbwFBjIERmg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Agente en acción: revisa correos y registra candidatos",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "BoaD-G1cyz8Nz_tn5Bhl34X3gYrU34rmpiK61gBLeCuVd1PVwFT_NHVIK9B3fbFY4vIrYIj9ckj650pO9jJCPrOToFct5CRrUGEOIt7vyTfcQIJrrYED39OfNYuI0mKfnIvRob_5rdfsbncFarC8BA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Agente en acción: completa CVs y agenda entrevistas",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "jbjFFWE14pHeVqIBuXJY3YUw62nJaKr-64PhgdUEBfX7Tv6Q1Swr8Jdi_pmFChWv07jE6ykZmEA3emHbv8Y0rebYhoMPQc-2rt2W0lbFmbNE15N_dnsonK0C0IxheJjp3Dh1Nht9_bLnly4ch8GSGw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Skill de evaluacion: Evalúa y clasifica candidatos con IA",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "JEP-mxMVmE2zpMHojSPFCxLDqmgPsK1vXcV2BXb0A7sYIZ7LXBcmlpN8KjwSyPVEfpYE_NxK6bIBLoMmSh5VPJR7R30W7M5gszz4_olrmHIB4m3Zzw0PeAQwfkAvD_OqAG_ShkYXUUXWNfTYjmdgVw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Cierre: ajusta el flujo a tu propio caso y llévalo a tu empresa",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "u7-9oQmmGIelGEyjqk7qEfQNBc3BgNOwkJqL9iSNqpB1pFMU52yU42Q0j8RGbJQ0NxMKXpNwncTutjUqIYiecjylVmCHgU7PX_ZbGwfsiCPI3jFF_RfoQ-bhgMRztgtebYoT_U523nCv2xIYPPQm5A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "-nkNTk3sSALRaT9jNfgZfdnXuzJY9UI25rX95a2xlqtQwM2i2jGE3vDsyfAxiTr3_G7fnnUjGTiV5FBdanwrJFNlraJbvPDhIZdioFC_PWr6JJGaSDm_dPw5E0R9cXBls0zc9BoWCyi7JkYPJGTsHg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-08-31T16:14:13.67604Z"
+}

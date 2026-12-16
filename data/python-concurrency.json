@@ -1,0 +1,147 @@
+{
+ "slug": "python-concurrency",
+ "nombre": "Concurrencia en Python",
+ "id": 5650,
+ "imagen": "b5e7fe62-69fc-40f3-88d6-5a8d93d70e1f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Concurrencia con Threads en Python",
+   "descripcion": "En este modulo aprenderemos como implementar concurrencia en python, utilizando threads. Veremos los problemas comunes y cómo resolverlos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a la concurrencia con python",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "zEMkIgDLmJYa1mLhDJCOeVHdIgNqRVpQ94tsEURwjzJqhwaNNb_nqjnsDM_BDUo-oKDDv01wLE8-rNV4YyezuTNWkLqRgzmms5IV44EozJqZ88OEXoYISmXq6MLkNJIkbhXqGXR-nHWBcuWV7RIRtRj7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creación de un thread en python",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "9_Qk5PNVpHVhJ9Z5e-b8nDM-hFf8m5b3W-J6uElAV68jNSOzcGMNqlMZsvyY7BDL74cgO5vrluduuN2hfaUIEVF2e0U9chOQJmP-pFBpFtDa3wzuXI25HiZHtwfYgTSZe0PgxGEQ8Px1GScDXRoeQC7I",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Problemas de concurrencia: race condition",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "bD5zU-jneoW8C3M3vfTbm2XOODLbB1DBwEE60DxaqaoJ19Z4Yvc86SIwfNMJh0YM2vNmB84eh_eFnQkCqGwpx-4Uw3DXWrdjktNt-8bQ2H6YKCh3D6P9mdKI-s4Oko8zUZD4QcF2NhzUM8ejHFMTFiWv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Problemas de concurrencia: deadlock ",
+     "duracion": "0001-01-01T00:06:04Z",
+     "token": "FjILEu9qYy5VPVfQ7r6VfhiVJCpI1eRN2EzpkStwkkMaebbn927w_iUWODm38aR6e-TUz5qOovkz3bTxCcMJUFfwMnz_26dkmHetekXGTEAr_w3L599_Z9BZssR4x3Cr9hKzDT9sG59iM8C-TEQvdtKg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Problemas de concurrencia: livelock",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "oBKjpWNv_vAJq1ctwVMTNJefO5uLneWPgVa4x_FeKkBxme6UmRsR-X2FdOU9rCmdr0AarRygMpXF-xya6ztnYwYz9DopDnJ-WmQT1vcoqhrWjJcw0jAc4ebvOunHoOilZC6mFog1qXMn_vu_-0FjepDb",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Qué es el GIL de python",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "yMGUbEpLS7fe81-VkB-U-4yjHN7iQw3FhrdJQnLJsPb8XLUwMi9HRbVHVrd6wFoSbUbPDCe0HN99FdHoRUelkB8kJ5yjBPOqXIEqASWw1cKYyoZoa2yWwgQCxSzrKNIQc2voR9tMlgY9zWuDjV5WpDeB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:40Z",
+     "token": "7GHxGFal_kNObZPIPbRe-svvLBiCh0BrXLu2fL3b3h5mo7ZF2c41EOt3sZxlEv4xQ44iPqNkMITKu4vUJZpaO0sGJBijP4PsFxNPHosy-2IjIF80i9jXrgokqYu-8pEentVh3yEo03bwXPG6ISyIMhgR",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Funciones Asincronas con python",
+   "descripcion": "En este modulo veremos como implementar callbacks, futuros y funciones asíncronas en python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Uso de callbacks en python",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "8fLxW4W1weK-0DJyGP2PihmXXN-KefCmAjzXAPvHZs-TVCoxbU3OTYrqBpjFmiP3nLJTFJdQ5O3sME9nwN0B-bvpEK2i4tZfd5Umanujrf2ptV8pSftjH9POSXpO5wBP10AALPvbyw73xH-2fdJry2e6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Uso de futuros",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "kGkkbeGeM37bTS7Uw1-UTwrQbssRYT2Rt1lPby4mPy8hNBSTkK8xFS0R89zvhoe5lao3vTBamIkPmehruPKGuOmtTzbSQeNR2yzYwYh9rP1ASEEjffoOjUw7Fz415nWz_CdbvEHMKzN6EB1BzmjMvvpj",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Uso de async en python",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "5QjxqLhB9LmE8mw9bZPaqXubeyoHgSJMkZl-LL4T-8utZMdlAnRGQKakekVXu0dIE0XWE3Fvls0XoIVMhvYSMw6DF009VlI8KJY74TuwPG81WAlvxdz4xhCMFodijSDSXce_vHx9Y4s5cgG1E6fgS8a2",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Uso  de queues y semaforos",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "rMQYLmf7JqHevNM9yW8yhcuwyZYSWaxShtWHGkQ4I9a38ABORCsG-CIeN-stJino2y5GpvsakBw8_OhCvUXjEA_LPOqcd-yIQ6dDNR7kz4p8iYH4IRQzGHA7g3di3uS801DdwphngH47_S9V5QIax_kO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Casos comunes",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "VLnoAGAIX-O9ou8CLSw71DZdStvPpcwSj-o2Q12MFJHjIUX0pHfoW9cC4m8s7_vZYtYO9DOdirMRqJ-fAWRyDxXZETfJA3f08uBq9PhAEdY5Y3eDD9SwdhyFryxx7NMEwlX6NLb6n8J6RQhmbjj8Aql7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:38Z",
+     "token": "Jkpz6CryobziGcI73rmMVJbj56a-wTdRX-LjFdtmH9zb5ePybxXgNGrBmf4sNMEegekjw_hDGfofTTDNPs8zBhMkk_zUddn0lEyOMnGswitIMUjMaK3BrpoyDeH7WHMh1e5cd3iKkEWH4v8mP1VO7E8u",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Proyecto Real - ETL para ofertas laborales",
+   "descripcion": "En este modulo implementaremos un proyecto real aplicando todo lo aprendido en el curso, para la creación de un ETL para poblar una base de datos de ofertas laborales que extraiga la información de varios portales y las inserte en una tabla especifica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Problemática a abordar en el poblado de datos de ofertas laborales",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "wfjr7gDMbjQeJCRNykjVj9oo-PqZb-sd77-7zmYRXCDalfW_IjAQBMK7HQWNDbJ6XFcCgQgRMkTyg93QanjPQUZCE9__dFnn5m1YEmRRr1oKQ-NmXTkl_-9cfLqdetXla_FO5o6NHm8KtY6P6oHMd-4M",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creando proyecto base",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "i1ZaJvCiuqT4TWUeGFCMqYNn2apP2K-ph5AfdKiKmBb42px0KQATdFACGswhbB2AGaDGpmewxjBtF8EtqcIkwJ_h7f110HjmmbeRLCyjIpbOkm12giTio73LHqxJ-Z2Y6KhyTXU8FP2IaWJjp8PVohjF",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - implementado tareas asíncronas",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "pab7mmGa8z--xSBomBkHGsosv8aCWMKTCW6EAxEJgLwcGUheTz6cN58TbWH2obahJ3xkicleJnwAneUHLIjJB7_aRdVB-bBsP5SAcDY0zgAwAkvddJL8xLPocAgVbqsQEMKyabcztFk85n-ssy6YtAJS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Probando nuestro proyecto",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "zz3Z9z0FK50X1n8CPpQRt1tVPpBup8fcohicAfHGq1iyU4eHVOEtFYsaLeRCWSumRTqt_VI4Gj3srkuc7rIbHgLRyDadSW97jrkZPA8XYLQts5venELVEIpEVNWjtHJ5Um8LO8quFShjJD5Mm9hKdYm_",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Conclusiones finales",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "5lfFrDClaIF6bdY8pNu6qKI3a3COyNCIERPZ4Ry2_4bKb7KkCDriz0ypurUKQwt41pIRgWZT0A4g79nUetAp82ZVfclqsEYtcs_2OikGBOCFdFFVrgsphmsqI8rSmoK6DGxj5MpuD0WvI4sKgLD8mFKP",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "Zvo81ye4XJTrPgvulPgUsi4zFi1N1-Kj1CIBGCE4MQmiE7LB8qhnUcw0faysY8u4bomT5ZHEytVl9L-f-W5rEK9YRSbTj3b-erBUa1HbKF1mT7IUaAam6Qe-jWEnLe1dsraflVWTiUe1_2SlAfoStaRb",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-02-13T19:52:59.689911Z"
+}

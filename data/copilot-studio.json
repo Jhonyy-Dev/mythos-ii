@@ -1,0 +1,177 @@
+{
+ "slug": "copilot-studio",
+ "nombre": "Creación de agentes con Copilot Studio",
+ "id": 9742,
+ "imagen": "eb569f9a-af39-4d6f-90ee-b3e27a90d236.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Copilot Studio y preparación del entorno",
+   "descripcion": "En este módulo aprenderás qué es Copilot Studio, qué problemas resuelve y cómo puede beneficiar a empresas y usuarios. Recordaremos la diferencia entre el Copilot de Microsoft 365 y los agentes personalizados de Copilot Studio. También configurarás tu entorno de trabajo gratuito para seguir las prácticas del curso, alrededor del escenario de trabajo que emplearemos a lo largo del curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:13Z",
+     "token": "5EvKkg7j3iYJ-337wG3AhfdQxAMMROZ2soC7-RJ6Ovh5PVInkMvO-ph7iRJn89ETS6zIkI1Ug8DeJork7Ggcbxuqx2_xMWv7Mz7u11fVdZYwQwgpg-pk0bZiYs--k3kxw1TYZ5_EFCkpp_4AsFff",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Microsoft Copilot vs Copilot Studio",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "vjeRIZlacMZCvCgssGeenrc8HlHp8Tpw6rPa0XV_S-3sGObZmzXFQUPy593U2Qp3lzl-KxD1KKpXLAc1OExqstf7eocEPa76Adso6tejbl4hr_u9vKIO1QtDg3XkifvR337LfWV8vr9wjWhx61kK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Planteamiento del caso de estudio",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "JquzHx4gFxp_hhIW-oCqmmztKGF3tpxyGOB-QVCe-kpK2sdwUIMwMAGlaQqIWHw35f0GdJ1WRMfZ0uhkPOiuqupDkhTTdyebbw6ISy_Fe2M51RdLeG3qAAD3e2H07BgzhDASB_mmMyc6yfK-s8JI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Preparación del entorno de trabajo",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "sXmfvlSr4ZI3W2xM0Od0SQqrb2UqT08rQwX_MxlRH76uywFEa_BAZkBadPH4nASs3zhqumuM7rq6qUBj1xG6n3Vgg6lDAk4D_0ADnZvrVkVixcboBXojFz_voiYbSMsZr01sPQn4CXqj6az3YzG8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación de un agente Copilot Studio",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "EVW47UfqOVbySZYpH6yIoVB3Lm6a987utwV6z-MkKCLrKr7WuEH7XHokQgHy0vaYq_R9AYgr_CeYh9E3DcO2Fe1iJ7T1eP-U8U3YQf9-nqDgMD2MxOzD_vFcwmvFrrX1p2KbwayMcUYUIM0UrcfR",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 -  Copilot Studio: diseño de temas con preguntas y mensajes",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "ViMrdit9jVf7Nq0hnhc4JJQab-2xWHRXIsGnC-aHfXdsZZexYIGvMAUMWbsb7qqehe4q8w2nrrGrujLjsiwIuDZuDgQvLllRrg6l9cpV2W_s6Zege1Zy6zPNVqsroV3QVqB0as6kra1Qzns7aNhG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "tNeUz4RMk5ryMoGuU8-TaO4UVybXNJnxXqqD9aUtzLxsweVJotB3PyVRLDhh7m6ug8rbtiprTulc7HBsmuQKYdgOhdELZpCFT4Y9cj5VS9zFMJ_FeQIA01prwcUnQdIDVEfGfQ6qizT7QNu-Z8Wc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creando el primer agente especializado",
+   "descripcion": "En este módulo se construye un agente Copilot completo desde cero, aplicando un caso de negocio sencillo de principio a fin. Aprenderemos a estructurar la conversación en temas (topics) y a utilizar frases desencadenantes para manejar las consultas de los usuarios. También incorporaremos fuentes de conocimiento y herramientas y comprobaremos cómo el agente utiliza la IA generativa para dar respuestas naturales basadas en ese contenido.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Importar una solución en Copilot Studio",
+     "duracion": "0001-01-01T00:06:13Z",
+     "token": "Xr5ZoFlQXcXuuVvePy98385E8I8ZDDB2yWj8XKoJqjfl9bWc0nVF3NJU-rTy2axQTX4xQRD6ERxMgGXaHPZ8YF7x6pUcfdIOudzFoBsOtFUlRZbI6pHB3PowJ_A5GP_--QnMhYyFmBW9Rdwdz_Kw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Prueba de uso del agente",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "H74hA1yQYc2LqMBeLBOSlGAqXZ7ToRzuLhkWrz60VEHQAC9_OaOuvud63adaGdDzGv3LTNBM96FgmgFGxd_mHDtm9VfpoZfGhBBB8Q4jbLzbb5HPTDUZb7mOLur4VpqU7GdBeiC6vIclRccdkMO_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Gestión de temas y flujo de conversación en el agente",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "GHAfNBNJwEPPifiNl364CrW2cCFLFY_SQKt1eUkU6oOJszQ5ltLBiRzg4wDVk3Sy9jiAz2htjw2fsYvEXDgqZv3kGPidfp11L_Jdcje-VlpeSTMwDANbuDivcI0l7442u2n_h4BC3dRnY2BwPz3l",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Incorporación de fuentes de conocimiento",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "KsDzErLMZSXR0jCJ75axPN2rxWT9Db-Rgy55mph6Y49Z0SoBa990cRsQJsn-aSr6RkKmJihRA4pw31Jt8UfoAqWPYlnEKoVXT1UJ1FIsQCJxcn49LijH2MDEYa6Vtzz8nfgmP3CVoMMD4AqqyzDU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Probando el conocimiento que incorporamos",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "EvpJ2DdzVaDy9iPLg_yIU4pGOtFfJTJF_DbpzpS5wPUlutLCE2JHvmhOmBXH15JuLznoUBmFbGTYgMTfphpCiFHqwna4IjKbNAtRxf2BFwfVgcPjOoL0aIiHnBATTzhiI9srBYX6xUcZzWzOtDPt",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Prueba y refinamiento del agente",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "sgrdxw2zzStZVj480qqrzS3r4ed5BvXj_srX32ueAqwZxhHxt2WcSFxfB-eB1Xbwq__fDRSkdBkgjEOv4s8vGCGN4GI3Sy4BHN4Xqdajp9jRFnFDBaa1n9YZNPCknNyZcHZej3hqtcpJMHh2y9Sq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Incorporando herramientas",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "NqrAsFbsF9nYI9WojagVc02VantR6qj5USXornrJWayafLwaUw3k_0P_X9V563Cf1wCNLKwJdDjcjzdYJDowKs1i4rAYFbxTdJ0IkXHCOZ8wTlZ1Dl6jDhrPn9q-wzXlVmOd8OwuV57_qzu63eN3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "1ExfcrkISErhA5CqfsWMUvVWkvY-eL19IHIYqq7HdKOrBGQVNGFNnx7Bc7AasUwpzPDTzXFYz0_Uvu1FDN8Qt9iwsDqrkVKLfq-vgrRWjzopKoCeLXWaTR9AM2bgLJ43unuRD-IOYdR6dApHFHzh",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Integraciones y funcionalidades avanzadas",
+   "descripcion": "En este módulo ampliaremos las capacidades del agente con integraciones, disparadores y funciones avanzadas de Copilot Studio. Le daremos autonomía para que no solo responda, sino que también ejecute tareas automáticamente, y lo desplegaremos para su uso en la organización.\nEl objetivo es que pase de ser un simple contestador de preguntas a un asistente proactivo orientado a procesos",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Herramienta flujo de agente",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "aFVC807W1PpZlTsESi2yqLuiygSx-khmuPWohq4dJtQzRAi7Oc02vHo_Nw_fq1sSkPGFsS_YYjGdK6vpHgg7hdX2ly6ZowcgeHXqu8COzqX3XZK5OcBy46zWLO8s6lkbo0lVw_AxXQAxa36Mrarh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cancelar órdenes con flujo de agente",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "lskYTl99VR3uwcUoQbfzFR8fmUZTVN_tamds_LXwYFBCrC_nlg5q-niukiVtAZN42tnPNOQn7UK8qdCQIs5c8aothRZQZr0J4rUxKxu0WaOoHMOC3Le4JXqPEaVvxWQDD5SjIQS30lZE1IyWnWc8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Dándole autonomía al agente",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "534zvHlWsKFxBI1zgHgXMjZgl-4VaK4rALy32LWc8dHh_bOqd06BwjNysuoRVHDBkwVoetyYakVWfi24suopTmWC3mZCOA0dtVMorywYE_tUQLOQYsX5rOb2QX1lHZ__-4f94PiSc6ZXCiKYHKIA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Depurar campo: estado de la orden",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "6S3Fpg1j5RsLLAhwHxdnv7gyawMM18QtGFiSnBDPM5S9HoG1WMRuauohOxhQ6cCJOWiZxf1B5Ats41HUIG33tLsnFP8WeaQg20W29kRxYDKm1hY5_EwsfwV-OGVYZBAzzJFoFu4CIqM-5jJc3Y9B",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Consejos para mejorar la experiencia de usuario",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "zVe38ub7b9AF0-9MqR7dQahIGQnFjh5AbaXXML27MdXZi6tpcaY0p-DefoMgMKlwxcoTijttzLYacHHYlHomtttTzu8ffCbQB0Bcp82hMXvGGyH81F_IxnSc8jWWmaigr0vlwwMXWxlAA1nXoVjM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Pruebas finales y preparación para publicación",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "e-aSEtuFTimpzsrQXY-1T7RuH1fcGeWDNzCZgkK20U3NQ9-rw0yJVQ_0W0lVDHA9gvOiT-F2V5ENEloC4qY3HWIUOHgD4727TbKiGR919z4XmUyjkcZuJXfHJoBv8YPNX1Cv2Oilb1QWrCboAuk1",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Desplegar el agente",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "CHnOciMK2AkgImWlVlitFmoF0LpqvxbYihFE7VlQffPdoBUYeAWfVTEzG0Mm-ZcIeLvf3hj2gf8i4DsRJMqzZVkYKXJbwu1T-vKOZaBI65yRPCNGqh0zEM5hExA-bgJeLmmG-vtWJ19IuwrN-x6S",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Publicar el agente en Teams y web",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "hOLQXGtDqaLSmDUsRlv2DAdJX1gposqD2Wpm0hGlTQW8rz-7XIquqrtuoXpbwkfAZvAs6LCotU5hlBpnm6YOtOJc5NoazMJGCxSkqQ2Ed6158_TkFxlesXDbcTyIOyJl7uaj6vDuF8LfxvmSY_su",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "SVeozO9YFp1OZkCmSEIdhkJCrGC5aMVzdt614bdKHzsoauuOrVIMT3WS2TNPcAZVaS07vRIjtmtfollt0dc0luXnuL9197g7CZpJ1QIRRAYef6cIPm34Q-oxnjt6yjvEpe53qt8xmp1JlXIOFdL6",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-04-20T16:13:47.973209Z"
+}

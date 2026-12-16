@@ -1,0 +1,277 @@
+{
+ "slug": "copilot-microsoft",
+ "nombre": "Copilot integrado en microsoft-365",
+ "id": 9610,
+ "imagen": "8d0feefb-8412-4f97-b96d-d74cae4a8b24.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Copilot y sus licencias",
+   "descripcion": "En este módulo el estudiante entenderá lo que es y no es Copilot, aprenderá a configurar un entorno de pruebas gratuito y verá como Copilot no solo es un chat, sino que, al entender el contexto de los documentos, se convierte en un asistente de trabajo.\n",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e Introducción a Copilot integrado-365",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "CfFy-ERcjynyTDijm91AhgO4_S7Ur8FZnWJ4MjcIQxcn5XLVcF5zKb4Zqn63c44P2JBkboTMzJQxTzIOkDSg4rGo6oFHID5rgqTBMYNI_eDaXAtWMT8_0hsUbKZuiV7GSCW7jEKo8EubNa69fIogpKIh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué aprenderás con el curso?",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "loSj05DacQ7aT0dZKieGsU5q13tDJQzsEflkmMn-CkPJ3XocXpP7raR-BkmTHQ6Faz_B61BWrNA9tWFCfW8kkXGHplPcfO2DrLV_qSAxlrieToHzkLRMx86rMkpmqOS42Ipn2UCBsJaN4D0guspuabjA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -  Preparando el entorno de trabajo",
+     "duracion": "0001-01-01T00:08:54Z",
+     "token": "rL8uMIsiGpftiZ9jGTbEXogwLVzaCr-mKEisHMCjtlX0zjs20bcTjMLfoP_i-6XPmOAG3F12polHoRWEEdRsIYjyXnnE0MWGgRQQ9KfDVYWDzB7_QNflLg81F2AcHRUI0zPLjOtMH3ZmddanAAxSE601",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Gestión de creación de licencias en Microsoft 365",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "RJm5d4Evjmj82ZSuBxxvrUA66IhsxX3AEk17gJdNEstJMi3dZWlu4igvGe5uCrEUvlDTGkiFxKYXNocdyXYIwVC5qMLbPa2gjXQkv23UbYXcJ-lJ65nrsjHPF6aKbleaVYo71A-yGUQnHMN-mBkm6Fq2",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Construyendo el contexto en sharepoint",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "HkTfu4AAVaAqxfm-iwxDpvcFSxmooaDMhrZYJMXPNBS-6YEFLd0L98bMRoBYo7ip1GSpWqxyL_-F_1GW0pyB6tOp8CINmXbNynVgUjtrpDnWjm1swIVgWwN12Q5hb_tUfiNadz89BaO46o6Wbed5tzAi",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Investigar y entender la empresa ",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "89Zh4TaLEz_nLyPDjYgJzDfvlZmY7SLLbMEcVk5nWMBzyI9GrC6kKJWrnkt6kJUCwjZYj4RHZAEKGag44N4ZW9trNK6CXGpBT8wodejktEK174uxb5sFROcCAQu4hbAENACmZeU9YQg4BRYkEgkcxSxw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "_BTY9yHZYhH0YUlAKjimivm9c4UkyNCsj6F0ddZky7g8EtTAKCCUPi0-LXSmWA4pLazrE87wUvdxHOc0VihTe-HsTS31ukDZb0Pu9oXA5Iaq2fg-p4G7QvivGHpWPGlmOByTL4b6b8xy3NauPHBz1vNY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Copilot 365 en Word - de información a documentos profesionales",
+   "descripcion": "En este módulo aprenderemos a usar Copilot dentro de Word, para transformar información dispersa en documentos reutilizables que puedan alimentar otras aplicaciones. Se aprenderá a iterar, refinar y adaptar textos con Copilot. Copilot ya no será solo un asistente sino se vuelve una herramienta de producción. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Cómo integramos Copilot con Word?",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "cTYou54XyaWxQOJx4eqqr8FEOCKh_-1aRYdz8pBYPZL0J_SCdi2wq6xAk8LRYuAmeg5B-T5qRS_DisKBDIymlWbKSoKqhnNleTKbCc_EjFcIGU-8utfydxHnRbbbS3OL1yq2MOsjHIWdYrV-H7BoSoEf",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Crear un informe ejecutivo desde cero",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "WKVSTl1qYzfDaEzRBBcgA9ItuLrUkjgplA6z98iPpPKI2C0YnnZPg-UH5qh5PJvhHqnODOHquh_NQJUo6sPmX7yUqujdxJ0NkJXp0DT_SCoIwnF7Oee4VEt8lAnCYKwGLZpbRhQuAUJSGAxPYzY5yv76",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Refinar, reescribir y adaptar con Copilot",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "MrDNSQgLeuJsOIZrkP1NmkNjQupU0n4SVaUei6wDNn2gc7-sNithgGxr276eHGFJ6S4A3n_DUO6sjmYO9cRZIZjJBeLFQ7fxUcYnyXS7biBbKKcrx32aL3NyaHwKQ4fh7qerJyGY05z-sflskJTb3M9B",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Preparar el documento para análisis y presentación",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "MWZV-H3jA3GlwJLkTpydYdJyowEBXENrBdqHDsR0J_xrReFbwuQ5DPsHCmTsLVkXaxQF5l1vqIUgI4NVuH7uN8vsZAIeZWNgt89xteEouXv7-cp6mTHf-CP4wG7f2mhj0Xf541wiuy7RENT8diwUELfV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Optimización de documentos y prompts con Copilot",
+     "duracion": "0001-01-01T00:03:11Z",
+     "token": "O2h0oA-7F5SlA_5aZgnjqO6Y9FMKe_mt2MRr2FIjjQatCJ_p3Xh19Q-p7rrTrBSHTWe04bboGl99vmsmQQr8S98ZwxbgsUai6fCBPMJTSr_tkkYzBL6W5Z3V4LDkrKoFBt8B5gQ7-bkKOQ3wUVs9Q_GB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "Avv5YB6CzlAzYkdTwZFafKwH5OYdlH7VFlqytyBkaicSWetWLrdrg5MTny4Lk9ZcxefdgrPXnDLo8gu8FzKySPNsk75bmwXkT3GUj5AF_XJCnZQL9YCFJZKlMdOqrF7L6uY1hVj1oBQq6Yxd3DZkGBCz",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Analizar y decidir con Copilot y Excel",
+   "descripcion": "En este módulo aprenderemos a usar Copilot dentro de Excel, para analizar datos reales. Además conectaremos la narrativa de Word con el análisis de Excel y generaremos insights, indicadores y escenarios. En este punto Copilot trabajará como un analista de negocio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Copilot en Excel: Analizando datos",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "NTVoCFoZ47NZ9uzGxL8p2cabmV2ySsmKvwcPsJ-4wks7nB2pFTQnOCBczuDuVd4uzirqEWPWMIFCPZFRaQgZKllnzL3aXqf_9ya8Auu68OHxAjHT1cvWAmF5zLwAKlpLSv6vIhkrhT-pA1Ao8Q127h8C",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Copilot en Excel: Preparando los datos",
+     "duracion": "0001-01-01T00:02:50Z",
+     "token": "0hBfPsTwC_MkqQ_OceML_6r8CC7t2IWkUDa7kyK_G_wjptSQfsdg1J-3LL8_sXTEpHBnij3zsrdbVKYln1n6bTbbjZ2JtPz7BbhZGTsrj6AdtnEcUMIMq-Fh2Yx0ZaZfA2kjQodJv5TskPT5PZF5txjI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Conociendo los datos: análisis financiero",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "K1Ik9dmqym0ns01DLLgwBx6CW7qkMWvAyi78jmfoPRzgoKLCsbE2vgOXcEvhZaGK9YIgz2VLTRf1obfRePCw_L1hJ44qoUdv_SsPnOVP5D8XZIx0W_fKGvK1op85VtMaN0pfiLg9yM6MFmI-pXYdPsCT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Conociendo los datos: análisis de proyectos y riesgos",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "lFkoJDJtmY97sog48sXNle7dRp9bCbTWqvCXjtHbgmHCcwyAcIMfd9okLdvYD22VMkDYDzVQ-gi1ckwiOTiI2CtDxTfDdnYLOV_HXdnlI0qd9UKtFlR1PkN_AndATrMMeN3yIMJ01Sm6XNlHGchPzCaS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5- Análisis guiado con Copilot",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "B5dsVy5iUC7Par3caizhqjAmecLX6gE3a_nYnwKpBSKef5hMJB9s8iNtLhd3TXRkiQ99NkPkiASO7QBeLMTmrF5G8HHB0x1HWFWKB5mlacwKDZ9EL45eJr_WR4yfk7qXK6mnZFpnNbtMR1AwP0xoAxDq",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 -  Escenarios y preparación para la toma de decisiones",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "eQISafiMssKbdF6dagOmJyNQmd0uSdUXqUfKfV0Yr5ObxQrSvN41MVLGwFGUZhZbct5DtzEfGyF_hI3Dkl7fv35hZJeN9_qJeqZVVfMXShm43I_6CzmqFarTzjo0GYL05KEEn1QtcQ15szgmyDxJiOiD",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:02Z",
+     "token": "TXPmiqZ-_wzSepDgHMsfIg0zNch53kB2ju1Csl-W_WwZFcgkh7RKYKofpHZgHmkkocYcSp3PUmuc2jdaMpyq1R4UA1SFOoypNLLSsnPanYB2ffNoH5hY0VIkXdGyEFf0LQWYk6f63rJ7teA2uhCFGqki",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Comunicar, coordinar y automatizar con Copilot ",
+   "descripcion": "En este módulo convertiremos el análisis previo en mensajes claros para la toma de decisiones. Crearemos presentaciones ejecutivas con Copilot en PowerPoint y utilizaremos Copilot en Outlook y Teams para comunicar resultados, coordinar acciones y hacer seguimiento.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Copilot en PowerPoint: Contar la historia ",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "EJqxYNt2oanDzl8SZ73x_gCJ0zSpzl_j0lssPdIWsU2ycS9rUwULWu5MzFR0T-pLGr86lKpk7tzUfPHxL9XixgMyQkzfErVeeb2l2mVps2O8Qmmtz9WwSbHtLQuyDM9qCjrWFiGePJ9bzTFVPT7fHSN1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Copilot en PowerPoint: Crear la presentación",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "z_WdqRHQ8eS0YrrFrLxjl9LDN3suM2V8rah31flEAtm1meEtP1kkfx2QXSJVO_LgIqiM1KmmKPhfFbHFPq8Xb8dlVLVJmNf0_koSCIouyZKsSrY6D1hRcSHWwuP6QJjSa2WsheOafAZS-AyUcsVhJFle",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Refinar y personalizar la presentación: estructura",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "SbP-SkdWJafXesxRxAyUlWOStcshrqrJLnTx-BzPkMAAUBzfMQ79HMbXMnqU9JPOdFiMcYNy8a6CKuHc6nG-evce0Xxh1YvqSad5bg1T5Ox5h_PlUD0xt7Sn7b7y1zQr4C4OvtDWvJ6jlkoS-E6YiBsm",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Refinar y personalizar la presentación: contenido",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "_EwsSpMs45Hcfxw3jCXx6aviMnQ-5Q-aZM51igXqbLySQLDZjWS3KEWfTl6r-vfODrK8ANtmfAEwoWhXHzvgnqxopG3V5NMaF9chO5Uu-J_FVPZCSg8T3lPzEiyzQqdgwYApNBYvyqAsDE18ijKrYwEy",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Copilot en Outlook: Redacción y respuesta de correos",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "92gR8OenfxpRHMvCR6hlJzv2fdwyB_m2ExaPalZuGGBaBDWTmluk_MoN77s8lGPkRWBZ0Oh_VHKQ_lhBk7V0IQ_AfK2e25CSeDFypjPs5Cs36Dr3oQgGvM0fbH9Tqn12CZpQ6n_q6Zg0gmFX12r2nVnc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Copilot en Outlook: Ajustar tono y generar versiones de correos",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "4qJB3tYQL7onHCufjIliXA3dv-LLLa3ydiHL07kvxOVT1oSYMplWmJAmqSLCUxkAsUHW8bQxz5TLI58KsMZ_PVRqmi4T46lRekk82hWoe4sZxdRt7lcCA51HJs9DT8A_Qn-Gp23chXxFMz_06dxYVCWw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Copilot en Teams",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "-c8GU0_V0b9F4UT0WRpxTf1UBSTDqZxoA9j3NL8rP66tQxkHKfUbGskDB49veOrXdpWcMHEGPndE_KdJRZ9M1slM9rHnImxxVneV4ub7yrH2APCJiAC5HmWNRV0rEeF1JnKdNzQHTb1qrFBmfrpCzdsq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "6HEoKUIIgjy4e_9azrnTokzxZq4GPkc34G-xwyYhLcS6Q72_pMeFywd2v_H1AugLxukV3bnWO325yY56NsWSOnlbS3vq7JeBDc4p0Li3uZlkXphmKKYpdlI3W_vk1rD5j6_grUSUbhiD8-pKPKqrpJ6m",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Creando agentes con Copilot Studio",
+   "descripcion": "En este módulo hablaremos de la diferencia entre un prompt y un sistema: especializaremos un Copilot, creando agentes con roles definidos, sin programar, respetando los principios de gobernanza de la organización",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Porqué especializar a M365 Copilot?",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "Scz8_ivGCh9OF5KTNjjpYdLLmitEVA4oqQV1IKF_4BAcZLCwhlDzTpfgQhZdBxDGMBsy7XDDJkAGncLXpgxetXZt6NeAAzZFrD4ROFeEUGl02Vf-O6yPqeiwv2bNqKv1oSLYpTGadHW1CGmQQ7Eb2jg2",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Crear agentes en Copilot Chat",
+     "duracion": "0001-01-01T00:09:43Z",
+     "token": "GhAbFuq8dG8CKsrcXMSlqDvoWB00z9AK_kEKoWcPttz14CVzejHUYLsbTGwsJU5-MnM9WDpdV1B7bKspa1uBIMUVRBCeeF30nSAzzqw_tLf_rBwKrYZZIGuB82OzjoR6t3GbnzdDh8AVU8Y2Sq6SuJRc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Refinar el agente de Copilot Chat: Asistente Ejecutivo",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "ifCnTRkfa3xRkGjnZTsCdjTq9PHV-cMOBWjeWCfO9jn9mkjAh0qCbXNdpF1zEPftsDPKcYVE_U0VcySRccRdiqL7hPhlpOePtlzzcyRxsKm19h9NJcRSOekGETSQobD4oJPdMpKD226COHpEI5ARKbyJ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Agentes basados en SharePoint",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "kF0QK1IDoeeXLg2uj1My1JLBv3Nc1BFieJhg9wd4DYQn-sV5isnmUt7s1HzMEk6xS7HH8IzlvLBbIO470C1k-PSvO6YRGAfSnfxeJpFFsIQjqlg_N1XpFAtMOGVk7b2i2uZIdaUVpxV7U9QJB1lTawkd",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Introducción a agentes en Copilot Studio",
+     "duracion": "0001-01-01T00:03:24Z",
+     "token": "ytof1cSpStTT78y5eTlEsWLtxLYcsl9nVKe6qRlKM2om7TLZ1ICdnkDp-DgPFHf0y50PKpc-xcVS0ROUqkICXzxOMAgiqTMfc7iqnneFBCBOQsv7bBflNodi66XsThIzSxGT_qDoihuGqE35Ggffiz5m",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Crear agentes en Copilot Studio: Agente Financiero",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "auhkqdFCaBHodwy3fAT1jkYKCvH6MOkGBq3YTav_xHRlMlIv3Qc_GN4-u4Enx--V8HJ4wP8yoB53EsgvaKb0KnIBh4HT4dZfl0YEp1-XJnsfQa0gr4pINKbapxYPAGMalLwmH2U4RuguaN7FA5h-F7pa",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Diseñando un Agente Estratégico",
+     "duracion": "0001-01-01T00:03:55Z",
+     "token": "2ns1V89XY589S6z_4igr6W6CL1DqWKhcnkC08ZONPrWv_4FRRzTcdCGWSa4sZ8zIhyVDcEU0F9rh6ce0V965NVRX7KkxDOcGg33o61WDOTZzCvqEcK6RVw90TPy92NmR52nzA3pOTQqhWiEzbOEosBwZ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Despliegue de agentes en Microsoft Copilot",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "RUdGOHHHIqbyxPwmMrx-4O8JRlJ19ymXC3D3dBFhVte_qnCjNef_ZmEYjcig2SpfLHremr8is7zCE_9kmzkaRl3VWBMfKTqeXF7260m5dVtThtbUvRA2wxQ3X4VGn8MCuBBgyPOGIm9Wb67T200DcUWU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Analizando el flujo completo",
+     "duracion": "0001-01-01T00:05:27Z",
+     "token": "YEp2kTxa3zwf9hUEEEB1CgIoqFl-_c2Sq9qaRcWAhI6J1aeNe1HeQdajGlVLcNRHcoW_Z9aPg1o2t5rlVH1O51WdAovL0kbCT8_8Za4OxnH3ngzANNWDtjhOOjlfZf0uH6Z7-Bk2OgSPBpHCt_XbBNXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.10 - EDquiz repaso del módulo",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "vl6uT5WrsN9WhICZj0F8gSWcv7FGzDqKHzBKkdsOv68PUAGc_11h3NzkgQOUdN6lWuEeOSo8yvx3-RA1WMPArapaxxtgWqI1cMrIdVp4V6a-Ktoa6LhRg8BqT7R2QzeEHaa1LXBmO1-a_ZguegAd0e70",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-03-10T18:15:05.362003Z"
+}

@@ -1,0 +1,191 @@
+{
+ "slug": "marketing-digital",
+ "nombre": "Marketing digital desde cero",
+ "id": 2482,
+ "imagen": "09d0d5f4-a01a-4a69-8960-94aea15e91f2.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al Marketing Digital",
+   "descripcion": "En este módulo aprenderás los conceptos primordiales para ingresar al mundo del marketing digital, y ya podrás aplicar el modelo AIDA + CE a tus estrategias.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Marketing Digital Vs. Marketing Tradicional",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "Qm8kkcS1ziLTPQIA8dxGjObAY4Z21XNnW8n6hXDqzyNC9U_hD53zotO6SAxnb0P-JpqaWl0D00mMNekSwu5D-OS08Ghy6FUdq3E28lioMpnFL-B6E1eHOMn3YR64ERpdOAZaa010-sLkWmneTTFBM9E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Los 8 pilares del Marketing Digital (Parte 1)",
+     "duracion": "0001-01-01T00:17:15Z",
+     "token": "q7RkfegvtN8hJyCT9OsoKBfRV4-xEIDafD_nvkew9_M2OQf_hiyHCzMeViXMHOJtJzlilCBEtC0g0RvbUy4lE90dKSJE6QCStEV4u0eNAX8ls8DbfxkTuqJNw1i7FxC8k_Evc5MF8dtT9X0DktQYboo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -  Los 8 pilares del Marketing Digital (Parte  2)",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "DpqXb3LOmk3e0M1h_OMlo1E2OgxFJFQUsA8fNgwHXmlyOWlCCauF8cTNXPaCZEX0sSoHYO4liH_uEYjgATCfN_ZTqZ57rLz5g37gxtWf6BTvBJI8ubNfQUqYMTT_Z_MprLAUFYXSxAy6GAB_qajS77k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Cómo elaborar un Plan de Marketing Digital",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "JQThVGNPEmCAtG1Pq4kLAkT2v928LcImmJhIT5OFMIqYPVkkbmg1dSJcYymgVjio1RP38v5zSur0wNyKwIFsOZiX3oX79WdayF9-lWTLLnNO6KhfTK9VoAr7rProaDwH247CWhpkijaVCm1p507XAbs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estrategias de marketing digital: Modelo AIDA + CE",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "rkZ1MWNds3kEX_cPy-kYL10R2bPaze7J28zYJZIKPSrXrB4f17AZAi8PIpOW0747lbtbrAtLI0dijlbY0N8zz9ZsRSWJJN4cSK5PyEJK_j9EcMC7-AFKJ8LHtZpLzDh6IpX-taMIGz4muSck1ehG4DM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Estrategias de marketing digital: Inbound Marketing y Soft Sell",
+     "duracion": "0001-01-01T00:03:35Z",
+     "token": "sEZOauPS6f3j-weCSmx8g7szS-MTQdDoc4Bn503D1o-QzGp9kIB2SfcRZx9CHohIym2WqQYQMBoIEjnV6N0JGH5OLjXWKG8ov-5tNd0ZM7SGBx8Mx-YhkQUiefBD8SsWt9-sRRXw83EXbKBX4VWz-OM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - ¿Qué es el Buyer Persona y el Buyer Journey?",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "UeYz_PDfFUr1jtnGVzSV27gbnTy1qGKM_ANJRrnV0dPqbVmq5ZUhh0-MJB97xXsfGOIMsX5u6ezb87ioKbyeb_PUR0iS8gXSL-KGDL-6Byyg-_xI_uCXI9xPz0tqR0x6BtWph7ESiJoIAv_buNJjF6g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - ¿Qué es la omnicanalidad y ubicuidad?",
+     "duracion": "0001-01-01T00:03:26Z",
+     "token": "sblhq9eaI8RigXEW2MsT6LcaPlm4l_x_maDCUGEnP7_dRBo1MLNEQBe87l0YnAZXkzwvyVDTNK50iR8wOe75-aFtDZHaPra_h6gi7sA4wB3UHe3ae_AyotCYkC26PAFYp8WONADxDZpG82bzapQ8xxQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Email Marketing",
+   "descripcion": "En este módulo comprenderás la importancia de una estrategia digital dentro del correo electrónico y cómo puedes automatizar los flujos de contenidos e interacción con el prospecto o con tus clientes. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Campañas por email marketing",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "PQav7TaFKvU0n4-03mCGzESsin6mFVOpqJi9iiwyRKoyCAWbYkzZEqHwUgHMLig-yrXrwhlgPctV6BxiOW8qWUp1HSVrBfMf-XEobvD72mSajGIcG3-9hm3WT2LeKea6y9AE3lIwsANzAXHDkDfgLYY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Prácticas recomendadas",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "8xOqT2tPLprl2IjtfMWQKis52Yoxvsjl5XaX3f6vO5qBtoT9nLFrE7teelQd5O3xuIMFL2JHsAlaGlAiO3WQLN2u-ZsmRo6X02lQzzAeOjFdA4AhdjvSpKYyTsvnJepQ5M6VAV3Fhk4EoA9ynlwJKnI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Herramientas para el email marketing",
+     "duracion": "0001-01-01T00:15:26Z",
+     "token": "6kdRDNgCSn1PdIJSfKtfz1DPGbyWBdFDJbfZ8ClejCImMIkxgVJ3bC009u48mvAfqkiayg5uud3iZT1H0GCW9urdme8pZ9leBfFsYu-O4TFwNqeIntFoQJs-oBaMidrbWWLdUZpASJPAAsEb9-1YjHs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Marketing Automation en email marketing",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "wVvGttsNDGwL8avQDAPcwY8KmMeGfsR_BOKvHl6SSg9pj2ablMIF3j07vuNLThJCo6gNQYEpFyG59CKNUx1EWBrphJLGQBWCgZrIvfS8sC6VZdJvNR6j6xok_NjbetJM4Cxi7ftcqkCW6tDWw7kc16s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Redes Sociales",
+   "descripcion": "Hoy en día, no es un misterio estar en alguna red social. En este espacio concretaremos la selección idónea de las redes sociales para llegar de forma efectiva a tu buyer persona, y mejores tu ROI.Veremos la gran diferencia entre un social media manager y un community manager, sus obligaciones y enfoques primordiales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Tipos de Redes Sociales",
+     "duracion": "0001-01-01T00:06:55Z",
+     "token": "7SEAdwf8ktnu2lDkiuDXMwMpMHcCbhGKPBLZt3Tk6gJwFhj8k82cfOvzo3qEGfakwpo-C_P-CqBwOGT1NxSVigVZqPj2JRESSOCQzh1iHSjbtS0iQ_8Z419OZvF8uP0tC7MM__h1nb3qbO2V5h7HitY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 -  ¿Qué es Social Media?",
+     "duracion": "0001-01-01T00:15:13Z",
+     "token": "MAGid0ultMSNCT1zNfyEo8ZQB2JDc1p7u_yHiJ0IWhp4WN9V2033zjIoWdRMsAllGNKeKXMN5wCB7hyhjZ-UJbAiyipooT_CK-_QYLSgrIaZ8Fvl7WEdgTGDDG3qDo793oa25nLsHqHkqmsjO89E1HQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 -  ¿Por qué es importante las métricas en cada red social?",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "Q61NJ6vpzdYRv_t8ObIbIprDkVLPSxMC7ouAH-KGfYcrfu53U4KRVf2EZhRW5O0Opx39iiR9U12d6wzr8m0PLskO08r4Fk41w7JKm4eEbu-s3SsB5CQGIe-ihIMZArV7k0SZA-9by_cB8W4nI1mXslA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Motores de búsqueda y SEO",
+   "descripcion": "El posicionamiento de tu marca digital, está superditada a los motores de búsqueda, aprenderás nuevas siglas en tu glosario del marketing digital que te ayudaran a escalar en los primeros lugares de Google. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué son los motores de búsqueda?",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "LFsgepBWqCXqse98vsdR-GgHUOJm_zno0SrZO8fl9jcLBu4TFsU3H-cVVJKTCcTQeq7swVe0Ve_s8HvbVezfhHNPo3s25jd5FM3WlNmvD_NQosLtgPIwxNlWF2HZrXChLqnEYRGpDUzK8tvZXQYCIKY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué es el SEO?",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "E29buAR0w8kCCW1_qG7CBNIjWbtgmazV8eRKowTs2FjjWqEFbFPj97B-IdybhpPYtB2xDPOENQK7IVkwKC562RF0mNvpCqAafA6kPVNGLL6pjUt06JMA6VA_H_31K8ID1JnZBIfUuZZ5e1rd7wN2GjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - ¿Qué es el SEM? ",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "RQoLNYLlaS3Cc7SXgm1aZX4lw_7AvEVWmXnPbVKjOHqNHN8Kli7vEq62JltStjBdj4J3wkGKmYCq4YwU4BcXMYRlyoxVb35GXs38UVz4JzzQmYFHCfWgU52pM5S9gRZuaj2UM8tT9nlAhlIuNJJinKs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -  ¿Qué es el UX vs UI? ",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "vbAA5fuKO4O0JkwZFFcQmn5m0IrS4w_IrZwMhQn7gcRCCkALmE55kWsxneynAtEFPCokrWSa07xJBNWn-bbPPnFCz7Zmp_ndSR6aTjC1Avmb7sj8wXCWJr54Y9XH-1idt3Eq7ZWIaxHMB6KfAN3OTI4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 -  Herramientas recomendadas para mejorar tu SEO",
+     "duracion": "0001-01-01T00:01:01Z",
+     "token": "mVY4h6srOfGfxarPAYVkUzR4AOV5VV_VEVBPOL7Oaw6iG3GNBuRzZC4V26mE65GSjjjP7eGHVGjAw7HO52mrl1DePSnM-PyO3U7MwpS8sz0nzopk5kBQv-4yYKplFM10I4HUxILw4eQZugdI1Zo57Fw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Herramientas para medir tu página web",
+     "duracion": "0001-01-01T00:02:03Z",
+     "token": "avSM1lpPCI5D2sF73aVh4VjeDL-3BztFIu-FB0R3aTUN0qi35qmYmxyezjQHKga7aLOInpWDyLtI8p4AwfPq0My4_QpRuiUv_adnkaqVzNDE-T9nBEP3-rsnxXnWX1pWTRq-_YSzwxAU5bSXViL3uG4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Modelo SOLOMO",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "0-K77usj6o44eaxEHglmenEIIbH4aq_K0xoD95ZWm68zadtAsr83k0e1ncCORiqMzII54VDTmVkY3R1D-xBrmEsPvfqpSB2YliazEIi2u93LMCS5YeGUbVJlCcOTriHbJz3XNtEHsUmRPA_qzYP91Ko",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - ¿Qué es Social proof?",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "Nh4rB7rygFU94-87X_EuHhEIk50el2vkcaBEmXh75o4CrHuWxQF9A4ZWFr5RGox02txOP49VoeEPUHaBrrOKr_Xws6jdh1ojIkOsmpOt0j1VCzTnMXM_wMy0-z0Ty1Ohh5TtrAH9bVg5vNTRgmEauVU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Página Web Vs. Landing Page",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "YOCggZXefp7lokfdIH8H1BPobA2wnwGc0yEPlzRWx8yNj1LWpYB9zCxD3dv683nPSmA4iNDfTqbbUOxzyw41gZPKgf6Ju6lm1D6usYPwWDPeUOG3Q-uIdjcmQTkfh-ykNlX6GxFAC11KZ62LAO7ESeU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.10 - ¿Qué es un CMS?",
+     "duracion": "0001-01-01T00:18:34Z",
+     "token": "OFBpbmpOYx8PTWrs-iGORb9u7p_3AEbv38abjH8Ae0e-1Un-Ik3qqp9Wu5Wifquru6UvgNz1EDXwNkCzuRPo99MCg5Fhu-0Djc3oyRaWMsZjf2De8jOWJksxrgx2v-zunijH-g9YQlY03FYk1baeRwY",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-02-15T12:24:58.897796Z"
+}

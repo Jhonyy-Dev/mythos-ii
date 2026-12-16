@@ -1,0 +1,109 @@
+{
+ "slug": "codex",
+ "nombre": "Codex: programación y automatización con IA",
+ "id": 10237,
+ "imagen": "4fdb3b8e-6623-41af-a3b7-7a0bd8ed2603.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Cómo programar con Codex",
+   "descripcion": "En este módulo aprenderás el uso de codex para distintas tareas de programación y cómo puede ayudar en tu trabajo diario.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Codex y cómo instalarlo?",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "G4URkNgmUKLwPRKCS6Ev2PsR-pJkrpmr158YVbhs2UyRTy1HOryGYT2a6pODXx3UajblrUA_qA7GbumKBcjMSLy3mrwRZlUat2kwZ3joc_Q__kaaJy1Oyt931odtayq6qwvLArM8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Uso de Codex en vs Code",
+     "duracion": "0001-01-01T00:05:54Z",
+     "token": "muvJz9ZXfr1S_q1gnDV_FBVmJpRlMBiaFq2UKxBCG5VX3L19nVWo6efv9uKgmKwYLY6p8hyLXZoPWvfWtTZAFzaoUQg0W4hG1PVm7Y0XJ1YoiihEBEOmzbROhyFpQMIDmOsDolCb",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Uso de codex CLI",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "wjetwHw-R6AHWTz0zTzSphyQFS2k9eqgHz1AK6ZAujy63zaBQ3-VzZ4oE396rj19aREiFyDLqVsJaydi0lOqKJbYY6DHNlKcYJWoY5XqdtuMs3FjcQ2IcJ_VfnoKu36Ent9WiqZP",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Uso de codex App",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "Qre1pJy1oOMgMAVwdhXSYKxfcgTc18xk7eB2zRPiW_J05C3QZ8laUgsXpWZooKQ_ESXYfpr4aHc3F04mTda7W0WWMXPHJyUmCTylTTYsMjrCJaGXGhMubmvfBlVXcQZX9vw5N4gV",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejemplo: planifica tu primera aplicación con Codex App",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "POr8NnTJrw2U-Bx823QvUVJLC3KOzarf1dxA1dSzNf54nKleyPTWrNPEsVlc5CJV3LrISgGt_M-Ql_3PIaDJNoUA761NBBD21N0ybPw18-_k0uspqCNdNPBArVbS63aAqYAegUJA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Ejemplo: construye tu primera aplicación con Codex App",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "oabow4MO6UT2AiTjRQrS75Qm8c19t1qEx8uUiNHLmSg7PX_252Z0zH5i3RUm-8foVdVoNg6pVEnOhYkpCIIShAyesA0jEcYa7Odaek6YG9unxK6JlGZgvs5Ag6XQWWnFwqjSWXjx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:06Z",
+     "token": "qYaRuGVj7Iqsn5lLG67HcaUuvDuFde5M_NSg2Mx74H-LVZCkwFuhsMrHE5gmGLgY6fExegSbb0zlb1MmfGQBC8cNaEXtVUZvlui05fPHzHmH3BNS8jVD9SC7I-aHdK9dbNtmccL_",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Flujos modernos de desarrollo con Codex App",
+   "descripcion": "En este módulo aprenderás las capacidades más avanzadas de Codex App para planificar, ejecutar y automatizar tareas utilizando agentes inteligentes. Descubrirás cómo trabajar con los modos Execution, Plan y Goal, interactuar con aplicaciones externas, utilizar Computer Use desde escritorio y móvil, y crear flujos automatizados mediante agentes autónomos y tareas programadas.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Modo Execution para desarrollo paso a paso",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "bYe5Xc-VilBfl52WqesPhGabMG5Uq3I43Kqkb4eYJj6o4HdUN7pPmUQ9WpI0QGPPoM_Z_kE9eQtd6zW-RxHM1OFtTAkpesR3wmTu38vH9KlAwTGdjzLo9-rcuD7UsNaHKVJn5txG",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Modo Plan para diseñar soluciones",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "0hTFAS5WrSjpLdzUA8IAgzEara3R25vspBItUVvHobp2M6fOs2AHB1R1R4YbedBQq1Xc1FLb7_YEk4WqGJJUoJvMhkwGmEsqR-U2mA2blMclzn4afuKSUCTUoF-pdmLNd_a-GAWk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Modo Goal para crear al arquitectura inicial",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "5D1nXyFljGYPXeaH8XbWkh1XLra37aRk22HQbjv0pIBDrSctq2sVogX5vpBBlFL9qvyiUBZr8lYb9-WvFZJUnjJaHlreIzuKtXx-ZKhTZD1kPPA8-anEZ60DiFdkyANT78T-6Na3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Integraciones y Apps",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "-8vTouKCJEYmRTE6ee_BLPo1gAZIqkLMREZoHoF3H88gtxoRPh_eBPiIMdl7eqyxTiwGd4E4C0o-AmhUynwU20Zajg73bP2531OFwsLcz635wxa5rabvbHhf0e2TTJnymRCp0GZL",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Computer Use en Desktop y Mobile",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "_lrkySyJsT-OOxmpXjmM8_-N1yo_Mqlf21zEhNcDvDxyHb8PrX6d1-dTJIXONpEwkrTnn9K7g3AwJLoXqSF1UqneKwAtvQJC6sY2MuSU5_CpLzIYgzaXy7ZUn5vwUyWiSApoRMvn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Cron Jobs y agentes autónomos",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "KzJo0IgJtLWHm0r56OM1lTQSl6ImGg1HZ2eZrTSr-fG_kmMGRtIpSUGkVtCicb3fuyiD27cpYSHLUtcfiPdoTwgS6ixmCa_GKOwGfGZ0feGrpt5pgkHNIm1qa_o1AgNtjP_ca9Hp",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:21Z",
+     "token": "hNA9wCdTw5wHnlavvg2DwNKo9-3D6EOOMH5BrgsJEfpf9HZHDxFZkdwzzo4A3_xY8uRCGGv6q1fN1h6WGKLnmPgkOAMtPu0UTRa9f5x24jnBF-bu1klcIQ_t6Z0oUvNDMq36aUkw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-06-17T12:17:27.940072Z"
+}

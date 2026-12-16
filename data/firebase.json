@@ -1,0 +1,395 @@
+{
+ "slug": "firebase",
+ "nombre": "Desarrollo de apps con Firebase",
+ "id": 5188,
+ "imagen": "d660fb87-83de-4890-ab7d-84ee9371ddd0.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Firebase",
+   "descripcion": "En este módulo aprenderás acerca de que es firebase, para que sirve, como es su funcionamiento y como integrarlo en un proyecto para móvil utilizando Flutter y otro web utilizando JavaScript",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:14Z",
+     "token": "zs7YMcS_70A6eMQLv3yb2qH7vIHrjseVVXoauEdLpx5q1sg59JPKBos4PidI11_H00IfFA_xCqB7LqiAofvPdWLAWDoKb9lSVx1TpQJxfV1nA3uaxqguqcP7-kI1I1NC84Jr4VDGNTA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Conceptos iniciales sobre Firebase: Qué es, cómo se utiliza, qué herramientas tiene",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "3Z9dRLzHnUNTS-4H7nV1-Jga_ABQj-Uz0tevAyXzBtyL5KLc87xZakdfK6lsif_iVQNz0btyIAkUsK6v3o1BxlbCYT71adQVCePLW7kA7_dbTmnKtehH833ob-7XhVfIPE059krteIg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Aplicaciones con servidor vs sin servidor: Cómo funciona y  en donde puedo utilizarla",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "BbRIRDdEHZIwygFKTfVL2uRa-W8PLmsm2pyZPF693YZzDVdme3hiPNZ9ATPR7B-lj4LqDTEju7MjLFqr67SLOVW2yLx4tclkJ4z9JZN3pq997tjANEquwcZHQRRlLFkzSs9PT-Hd0CA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de proyecto en Firebase",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "9cfbV1-sRzWxiYzxDMM4VTTzXtBc0BT4T9knfLQrmK6-Rtbbc3vqPklSoYHpa892kcvzKUTvqAEQUVxR11uO4N1cKs5T1Prx8BboWwgLDUvCfLoDX6mfW_1IDX2pom1VD-RwZD3QR7A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Instalación en móvil (Flutter) parte 1",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "MJjROPA9VU-YKtmtyHwbqGJgZs5Vzsd4NbmCzll3BWlnxYjOE7ukbZby0ygln68-1X8W5QBwlBm3V4RzHLrhX2WuypTiwunkJGAI2_kn5x9gZgKCwiRXgHrR_TS8N7Ev_W4mbQyI7xE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Instalación en móvil (Flutter) parte 2",
+     "duracion": "0001-01-01T00:09:00Z",
+     "token": "h-IzYo_tXjo1iO7Oab5TDDpqxsZ7d8AuzQlPoqs-L5l8sjhv-C-zwkvL7D7Gk6NzVt8ooKFWHB5Hm38rtlJwV4Yz8vKZDPqLNiPL8zMufkHLtgYuTMxKFzPMdUJUYJ9pQesHDL-EtvU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Instalación en web (JavaScript)",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "KnCAdK9MGEl2WASZ-H8YiFrkGMO70dOcV0Gd1lfI-q-uJWRJ-HF1aOc2jeDUtVrRdQZ5ZpsVMPtqyIi9AyixiuU1ynY6aHUvoCwcVCGB5-OKgx0RYm4PzfRoUFE4gTZg0muM5Qo2arY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Cloud Firestore ",
+   "descripcion": "Aprenderás a implementar y utilizar la base de datos no relacional Cloud Firestore, una base de datos en tiempo real sin servidor.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es Cloud Firestore?",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "6ODcmHn7kwdkRduRoGXdQQSOLkb9nVPa60M3_6IJNwaeI9dDra91NIPH0RxRDe1xnCEaGoxFYD65rcKHj8ugZJdWkEJ1qVkh9lZ1JYMmnlRosW2_beCCFHhnxUHb3qN2HOQBVvAvLtM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Terminal de cloud firestore",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "JEuGCw4QBX1H6R14cuF-moazCfo9HC5MNGnVoHjMBx8jV_9Rl7msTd88lCTrUF3jucMXyqKR1FnxrijYufCA4cnQCo4YBopRu2bwIwBVkF8B84fVAH2E0GXMsKlvfm1PXfhFYffMZuo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Inicialización en móvil y web (Parte 1)",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "HwTw-yIcDlzoSrvf9aCtK0UYPPfjNoeNOVUJzeIqxQW5yAZDrsalaClAYZnvcuJA9RSCEVNAsRigcgXce7wCjzeepwN7STqlFPUeSYV8ufja8F7GIhOrBFwYBfgutrsXgQCabwpf6pk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Inicialización en móvil y web (Parte 2)",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "eWwFBKi7qFTmFHnCKdhzzQ-Xlvc2eGO9aUoWoo_OX7G19A29n-zEiDai73SLS9hSsUlTtUdEQUq1bDwAHni-MhRzacniNMywHvqoyCNmZhTW2ui0PCwNrxHoJs4fW2UTGTZzlhZy3ls",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Create, Read (Parte 1)",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "iyzcdoLitrzdhvTUeMq-eWGXgVKkj_Y6GWLXOUYlE1Tp2gvuZi5kaZiiTHcwpUAzO-HPfX_Lb8f3CIPDZxk2W4TwPqpXCBsrsezMY56FYuF-fPuPVTga4NEb7rQZbCagyF_n0z2nzzA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Create, Read (Parte 2)",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "MlxqhjOMendG6xNEZMlHKiRhdk-oCnpkviyxkW3sgEVpJI89xtlr9XXsH1ktFVrowyEfHfol66wGaYOW43VSlU8L4HxBl8avfScZzz_UE4IxpLgHQuGRnPAMm9t6arpkAbqSoyfv3VU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Update, Delete (Parte 1)",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "CjcdBeKusYZFRR8wvV-lRpcoeKyEp37_uSVhBhVPvtfRUBC6BWDPEHW3qW2vgtu6-4bhHNyEpZTCHgqc5WrSvH0rgEDXF4ZVpmRin0QYDT7JY1mBA_7rGgeZHWjEhdqfc-NFErhAzeI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Update, Delete (Parte 2)",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "nz6Gcqdx_RSVmFo-OQllGNjanCYPldr2tFyWv1NQufd61ifaqbzy6RwIlXL1iKcdrv1sQlZpYFO0Yh3NZSP5niBCgN-6sc4TbV9AowP6RFaM4ZYlq26kKSV10P036MMEsAolLHTAuXE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Filtros de consulta",
+     "duracion": "0001-01-01T00:06:27Z",
+     "token": "aaiVVlkgWxVvTeuO-pWdlhwgaBPIoDtIjAQrnsAx_zPFF5m1Q5n4IgCkP33GBPUYaVEextz2yKmPltuey-Rv3YfioSQIo9ZX3xDOSr1tJgQnISWESJEFlfD0VkTNWDaN8HnYOax4U3g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Firebase Storage",
+   "descripcion": "Conoce Firebase Storage, el sistema de administración de archivos de Firebase, en la cual podrás almacenar toda clase de archivos y acceder a ellos fácilmente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es Firebase storage?",
+     "duracion": "0001-01-01T00:03:12Z",
+     "token": "cYx4JLz7rQEMSSSkrQ2glbCogHMdxlAWvpdX_YONCnEAYpoPA2qx0QigVl4Ftk2VdYpAllgkXhNMOQx9XetiYf3wg3CIiqJvnKAsEiBNpqvfP4LDlein_KdLOANF9MWBJW4XTMdyH7E",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Sistema de archivos de firebase",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "TQTQ4GwkCsc8tnln2EowZpP3jMAustL_5tYnKp61-wcar_VaADPZx4C0kwqMDEMPGCrQsT__LwswxPrRzHAr_Su7knw-EaPkfnr6C6sSc0i6o83LPopfg4zVHECoFeJ-YjIuH6WuNkg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Inicialización en móvil y web (Parte 1)",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "vVnzSRXdca0wQzsLUSn7E2Dt6vteQSXCk94UetvshXFsD-K5rlnZJepGokHlEJhGsSaCdD5ppbDZ36TqvhVKjz2XI8r3p8OzC8WMh7oFDLl-AI9mJJHY--tNCg7fO7nhCJHcfdhuwcA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Inicialización en móvil y web (Parte 2)",
+     "duracion": "0001-01-01T00:05:08Z",
+     "token": "m_952CBJ9ZcJzFM52dvIFlYndSrCFVx1lkJ2PoLGDciA91HvXLd0EcJvoNW2YmvwEpkgWPCWDBr_wEl7JmO8C8TKdfyhyHEp3llm0ezc9l_I4HawMwbh8hGt84NJ0n5lt6zUGEWuzWg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Almacenamiento de archivos (Parte 1)",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "OpuL1FzEWl1aViPw0cgetpJwGrupuAFWgLdqNfmuztWe9OawyyJ9A173_9_43qbLRpwEaxAKsYrzmY6m64MFewctxMSYwbQBamGUKkP_FtdchE4pv95xTfIaM9tMvPZADNhM5vKhWO8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Almacenamiento de archivos (Parte 2)",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "hROI3-KAHDWcsayeveI3f7VF75VfUud1YbisKCW5jz7eaO-wrVEjGOlo2JrojKobvPRE4LiutLMWgyni3K4_Y6ztJZVXttbvqD2iSclsRaOwvmveEQX4iMAAgjatvne9Y1qffFpSvK8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Almacenamiento de archivos (Parte 3)",
+     "duracion": "0001-01-01T00:11:18Z",
+     "token": "TPu6ocpQ-33KQo4bQaJGXZ9Wck00Lj3I2hS8xUbRzHZ9e2TRjg_sU2Gdm_qEERS-MmJMK8CYBrOgHqz9VwrbzORvVSA-_nIc5NLpLsddvIBQx6tQlSjAcvkCJb7kMeORoF-5CPY2WMU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Acerca de los permisos de firebase",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "tb9IrAAmSs7Av6rEVtTPVRfjb_G-SjEr8fuL2dETopM6V0gD9BzboDYyM_4HejIGiHaHOppKNaRxSHA_P1Xw_Fw8GzC-hZnfZndcz928bLL6Xn-fI928Fvf6v7ngUL3Qx4tHK8SFF0A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Firebase Analytics ",
+   "descripcion": "En este módulo aprenderás a utilizar e implementar Firebase Analytics, el primer paso para el análisis de comportamiento en tus aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es Firebase analytics?",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "275ZBeKNfY_l-N_8VD-UCA_arVX6sz6US14kV59-1QPt9Kw8oWFaW9-5HI9e9xYHpfxjS3qauHEwNeJQzmgee5DrsVEZ7dotl5kWLqTF3KDTcYZJaOoVf55CN2JWZIH73ocDF0nwNFg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Inicialización en móvil y web",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "uDFv2zHGny7qTGF2lXiNHk1QU_m73J_BWqZPnvNzQYd-iR-BsGkpKpdDGEdWJV5Og4KSE7GSrdGkYq1xb9LilU9PKGrS0C4orjRMODsWTtj6-NxGX93q5guTAOl-jaOrJtDi_lA53Ms",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Gestión de eventos - Flutter (Parte 1)",
+     "duracion": "0001-01-01T00:11:05Z",
+     "token": "9B-sjbVt3dCST529FfaMwS1XqzmIyld4RU4eSBOECq34GmedIvyk3TT21vZ4WTv8rGG9IFT3Hbtz7LeWpewSf7s-3s8ETdJBBSkeY0REeGIiSpJO_apMWJnn40EP9BsSBPBNlIg0JsM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -  Gestión de eventos - Flutter (Parte 2)",
+     "duracion": "0001-01-01T00:13:33Z",
+     "token": "IxVsnZ5b_J3ljy2VKirIdaCojyR9uHrtGksRFdjmSjib7rmc6BHvdC7172vdnfiRplXQZcXZiaMvv6CIHNkj7QuPCfAdNiiaumr-EzbzT64NZ1De4YxaYCnwdd0uG8VveatX5Y9rUDw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Gestión de Eventos (React)",
+     "duracion": "0001-01-01T00:11:24Z",
+     "token": "hsuAWqCsdwhZtfNd_ET_g7rkWow-GjiLSec1_nO0RlzhDuZcB4hPQq-En06FrNGe13mR5KDRjqRfwWP5QixPCPv543j42pc7YGsf2LlRcjnWE_EuPDDp_vvxYKVT9YOcbANWLUKT8oc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Acerca de google analytics",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "uqnvRaMhd2DNpUG12NNG7Bfk864SjfxWGgTQkVRTl_W_MaNNTDZ6RjHA5nT6iY7eaP4ahxGdyJ-EOzF68MJthJ7lSTZ0Jg7WoYATd1ugF8Pqpzd6-uVDDCPwL9uVwYKLwi6vrllITXU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Autenticación ",
+   "descripcion": "Aprenderás a utilizar la gestión de usuarios y el inicio de sesión mediante Firebase, utilizando sus herramientas de autenticación de usuarios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Inicialización en móvil y web",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "2uLbt8hiw2b_8fPFohiZCK8SAOsmP4bVimThaKXh3K6qq9X_icfcjov9R6E0X407wz6xAwzti-56t1vQ6NsElYvhHUwRqGfpP8RC-HUnYkWHCIgDhqond5drREIkCI8T6K9tDcC1sss",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Gestión de métodos de autenticación",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "fy71mV_uKeJcTriOT-JZu4F52BaL9pE-MgQUcW0qaEmw329Ro_cEeflC-hByARrPqkE9P1oJ2Yj2r-9gaZZtmWuzJ_pZKqraFvvVPefE2rbbnxBeEsR04MNopxyTeJ6Y_sdZx16132g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Inicio de sesión por usuario y contraseña (Parte 1)",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "fr9yXMuZPC53LV34COXhGeORFBBeRnFgkJWiGeS3moY5PzCbg3JjIsDU5YEOHOW0IujIrp3QTljDHNhpOCnhdQ2Mx34fpN2O9D-YNttP3Si7LgV1XQC2hO-m7qnTUWcxE9Yj2hwrgkA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 -  Inicio de sesión por usuario y contraseña (Parte 2)",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "D3musYuPsFFa1AEhfFx65RfH3zWltc9s_1Go7IYE69txYh471T_A_cUPuBW62jMR104904nrnKA-gQIVohPkQIJdDTSaZ4fG_VAsJbq2QbvKsb1PP-jwz_hUHfGPESIK-zxWKaF-ZxI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Gestión de usuarios (Parte 1)",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "pTdt_kgWpU7pcmWR13CoqnV-iYyFjPgNlEPgfIE4KOEp584g4O05MDn7v6iham8YGMR51l7tSz9OuSWyfzQiuzEN9kUayn_wKMTXFh5mTgpIL3O41PsV37DuwqbljuYroGxJZkBodjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Registro de usuarios (Parte 2)",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "y4GyIjJ7Z2FjP3Tp9jCgs3cce1-LrMi3bKNC21bLk0OIyl_XzjuoNud16svSMIyl_9kchwRs_KIDN8V14dhIEvIdnwLiu2gsaRSv9_b-Png-rdzx7x9KV9KxRqr6juN8jLFAmXgBT-E",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Registro de usuarios (Parte 3)",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "IKsmazAKSBm9AMeUugaFyQeuva5MzvW8wbnM6x5E2ZH_a7IsbA5_RgrNFi1-7ZPkN7xrq5DAxKKt3Su8E-gLsM7n2sLsQxIRVsM5ox8awmrOY2nYMfbglx2cQRxa6yzumIQ545wXIz8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Gestión de usuarios (Parte 1)",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "ZUJqAeVd7ioid_3j7hxglgkQD2hje78sw07S8vBp9eU79S9vyORdtbI8gk9krh7Qw3Nq4AIBqjQkohOKynnEFWkIbJwTtswTCrTXdbuA_86l9aFZFeMGUupb6b-J9c7l-W25TVapXFk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Gestión de usuarios (Parte 2)",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "NyUql0BA_gumMCz1EwfxLuBPlYC7wEBPbvxO-ABq7NtCweh-u6wjhRNqv0wjLh1jiqHMr8LKrvF4EfvN3NE8bucVL-kcksX-dh4hxBnCQmlIM3grmm13z6uu7f05OEUJBy89UbrzF1g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.10 - Gestión de usuarios (Parte 3)",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "YHUvH0vWhV7L-rjcaryYDUERb8YHChwN0l2CzoL9DqMqjvzpCZZjiuOJaFfbsmW3Eec2XA9MykbkLwdDAkWOie0OntoMZ_tDtK7FMNJxc7139L6KM1AzmFOJrUfaxvSPRl1Syj9qPQY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.11 - Acerca de la autenticación vía redes sociales",
+     "duracion": "0001-01-01T00:06:19Z",
+     "token": "cRLaNj29ivwlcknbrmnVEVXwSZ1pPm7io_muNRckg-gjAHcfaVJWTLPKu2YTunWVpJw_g5N6gPB3PlPehudbMzd2RL7GXcsYVBonDndnj3p1cQ1wJdb2Er0MJk0bAe3BkDCvPKXX-Po",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Proyecto Final - Mi Chat Personal (Parte 1)",
+   "descripcion": "En este módulo continuaremos el proyecto final, un pequeño chat personal en tiempo real, en el cual utilizaremos Cloud Firestore, Firebase Storage, Autenticación y Firebase Analytics como principales herramientas para envío de mensajes (texto, imágenes), manejo de inicio de sesión y obtención de eventos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Proyecto Base",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "xSbUjoCRwuadHUVvQiyVACoBUSySFO3OXGfuRx3A8pE6cofbEtaEPg9AjiG41dp_KwkQSNfNhE8Ck_B0WlNmCoVc8DVPh49ZzOGAWJl3eopASC3s0ZJ4zJvXc9Hfx_TSw9dECqk1TrQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Inicialización de proyecto y configuración de Cloud Firestore (Parte 1)",
+     "duracion": "0001-01-01T00:11:09Z",
+     "token": "QpJv4RmtXCHcoRDl_ualum8LcklVkWrco_LcmBBUxLbb1qQ-eQIp3XibqrZaw6_sgvoU6bVV8UBZ6gf7PWSo_KlIVLXG17K6bxjhdXbBXEl7jRajCNi3WRYO3Bjmn88h0hONCgh03dI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 -  Inicialización de proyecto y configuración de Cloud Firestore (Parte 2)",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "vvAgR3W5P5scrNm8MNGT6_1MRQAfL5FXN8IA8HsN_Zazkmgul8-Emq7xp_-pL3LpslhhDlXvu9DUlV_oP4Wn2DDok34TTmFaVDVGvsp-vJRpiMWpj8gtPyGlftJvxB01eHbomNQhpyo",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Autenticación de usuarios",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "aRHlCJS1qC_rWp8pL_8_BIdLN56_t7NeQOs3rfF8_R0xy_SH0rYbYpoz8AZ-fa8vUTggcSynqDmN8Pnre544MshSdTCdeitdykqIJzjwCiAeaMTA7kiPEc2uAal0L0Zh2gh3JfC9jas",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Configuración de Cloud Firestore (Parte 1)",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "Qsj8EpG0qBUFW1GoPNyeqDC96tploYgtJhgvwY0TkGGobE5M7YP6zZh3EMkY-MS6c1g8zmql2i9U7Y4dJxJL9oQ138fdlm4o49PTY-TrqqrVxe7AXdg73q3VDFFDjGvATIP5a6bNaIU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Configuración de Cloud Firestore (Parte 2)",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "_LtjyR2AUsVNtGFRmU94npCmnxqifhWNFePTI21kBfscK9A-sZlAjf5I1KcAhQh656k2auTeznVHcWbynSnSBSiRzbNWLWi0R5zq1IjmemXp7vGjCelEbD0thaiqly5Nm2AOYlqloCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Configuración de Cloud Firestore (Parte 3)\t",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "XV-fUm7OqH_nu32GMy8YQkheZC-1mWuhP0y60FbcoI9JJwrQicVuwsj7sWLiGmstrRV1ceVOMPuF6YmkybCBXPMXxW-J3lZ2G3DjQ63mybBI_asdSHq9fSFNEqFKFmancY1_8XTHoMU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Proyecto Final - Mi Chat Personal (Parte 2)",
+   "descripcion": " En este módulo continuaremos el proyecto final, Mi chat personal.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Envío y recepción de mensajes de texto (Parte 1)",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "0-QI-fxw-LIJAuN-axcOns6nKzCquKNVap5m-iwGyX1iuLmRgtMtdN6V6vu6x_p-iUxNAAvaAqfSyRTKweCF3OFTLX9-DN9slQHUF1ulDsAxaq23RPDb1L6CJ_CBtjS6omaK3wLASt8",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Envío y recepción de mensajes de texto (Parte 2)",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "EqKQNuOGj5XFsY9TaBKCgYnZcpF0r8Okdn5r1k3P0yM6H01-RB-xxCTmxTM06D66JC0bKE6ERPwnqmWk_NDOARvAH60sTETKisDBihLe21WCKXJZchJl7bqdcP8L-1-m4MnSz4uvP04",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Envío y recepción de mensajes de texto (Parte 3)",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "HbWP6-1QvnGRGG35c_M1RA4QyghxVVUM_19lOrMj0EYFY2Sv04eSLM_bjK1Ix9GpdK8XTmQSD8P17qqblreUVPgAXFAQX--1p2Q1kacs54EebekDHuMuZwdSDzSwGK6jfGXvGxNH35Y",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Envío y recepción de mensajes de texto (Parte 4)",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "yyNZL-DDEYTpa1OV8z1RnJa96O5hEjIGk4od5TzH68ouY_2ZukCxi_nnJa8WxfmBghwBuB4IJHW1dJB6PM1fwloaQC6ln-_SVBk0JV5TEv1QJGZQxQOzipG0qpTlpDqIQUx65jqdyMs",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Envío y recepción de mensajes de tipo imagen (Parte 1)",
+     "duracion": "0001-01-01T00:11:37Z",
+     "token": "vDzc7IaOD7q3PVmaetRjSuQfO44ofnv61tHoUhFN5gy8EcCDP6e6l2u0CuyQIEpqj9GITSg0pVpxUlD3YytcMIu9CdpvnKbBlDbPsN0Myn5_hUje0wyyYFQD4_BCppAaXX4DXcjhv1o",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 -  Envío y recepción de mensajes de tipo imagen (Parte 2)",
+     "duracion": "0001-01-01T00:12:13Z",
+     "token": "xu5XSTGGbVysQXJ2HwSjLs4l-59Ie-exCA-_2juBPdWjVnojLo7syGiiluCdymv-nimOsBbUmHa1QYudBezeE6Ui__OrlOxaRAnl6ZcRYlVWTGKc4Edf-41vjJJ321a26UyaOCTPnSI",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Despliegue y Consideraciones finales",
+     "duracion": "0001-01-01T00:03:13Z",
+     "token": "8Un_apdmWqu0REY0GlJGMERKV-DDkBCxfKdB77xgr3pthbCoe3qCCSNDepW7K6RqgnyQhe6uK1aLO1v7G5gFZrNHTfKJkHu0SHsHFXOHZwCm7nN-w85n9XC7oA190chhIw1_2JzWvU4",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-10-25T10:48:23.681124Z"
+}

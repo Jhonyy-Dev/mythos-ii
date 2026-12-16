@@ -1,0 +1,279 @@
+{
+ "slug": "db-aws",
+ "nombre": "Gestión de bases de datos con AWS: DynamoDB, RDS y Aurora",
+ "id": 5980,
+ "imagen": "c1b254c7-6c79-42f2-9e22-0c64707e5e06.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a DynamoDB",
+   "descripcion": "En este módulo aprenderás acerca de DynamoDB y sus principales funciones y capacidades. También conocerás como este servicio se integra con otros servicios de AWS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Introducción a bases de datos relaciones Vs. No relacionales en AWS",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "aUv8sKs82OLtrQ9-9wBzIN28mADxjhXB5rsKWpjcVUSg5ZA4bkcgS3206W5lK2AZ_h6SFpz_V_aO6tlo0sPTH2t-kqEE7MGV2S3kQknwThljzrhJ5ed4Qa7nMUpROQCfmRikU_ls",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Arquitectura en DynamoDB",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "iAnMzS0h_Wg0r2zu7NFTke4AnbpD7nW2PenQRJRGnPuwixdEI6qm0So-nT7QSERxKZKmZvCd8Tq8xy7RrTsuSDtsktf9gMuHrQdaibDKG53yZA3NtBAyn6D13ICj55GnNkToDryr",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Funciones en DynamoDB",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "bs0xZ9YcNzPpda5K2L9JPlOrJ5gi_xiY6ZiOS-0jYe4m7HQoOLe29c1uKgRt-jQP6VYG3cLeWMUEr810_36y5I1cp012AUal3duyxljSK-jx1udhV-UBO5gdXkmuqrJcBUVdfcL7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 -  Realiza un CRUD básico en una tabla de DynamoDB (Parte 1)",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "4VdxepXRQm8YQ2KCSrWoW_uHkTFv1NkZiwdb6dxK8Oi4JePqGxbbqsmcNdu7wHlXVMFKoZjep7kRTK7Kao2kQE6eSuoLsuLRh_3BhpeGBDB9NPIDxCYv4TGpMichTkNYWUWPDdGp",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Realiza un CRUD básico en una tabla de DynamoDB (Parte 2)",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "JCsHz2SZdtj3oJhH8iKPqFZEo_RX5iUX-rtA12bfGvEqJ9E_ii_rpACbz526psBvrMxW1nogK9C7R111PgKdwmwHAbiPY2nE8-VhghQFc27cRsZywHi7Z8hTlVw27K5SGELSDMn8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "DhNagupO6q5IfJbVCk3DVneeAoqyCPLn9o3VbqkJbIyLzuxBxsQHjOBOJn0epBmR7xnAl9hN-nR-kUp-tLq0uJzO5L6Ve_uNZCsFnOB8dIoCUZkb3BN2AhYzH1_4kxFbp5XTH1eU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Amazon DynamoDB para arquitecturas Serverless",
+   "descripcion": "En este módulo aprenderás como aprovechar las capacidades de DynamoDB para crear una arquitectura serverless.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Cómo configurar y acceder a Amazon DynamoDB (Parte 1)",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "WD_bAF6jnWi6DLXgWibpWqwWKKidwOwI3kNVL3bpoHfBEDQRw6c5ArB4tgg__xwQFlO7y-TgMcRXI6Hh6jjUB_0wSSwUwEw9XZiYzKG6QLwTLmcLqbrqye0HSxqPSWNLDiD9_REV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Cómo configurar y acceder a Amazon DynamoDB (Parte 2)",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "eHrcuJf6tJ5UPu1peZCRGIpBOB8J7PLDqq7ajuSX5yzkx1_7YS0fjHbhUsaMDhXg9ruzu0HCTYmRXnedQgHMDuZwYeKVSvd1pNOm1d0xDpPDkbIrnLZ3Sk8IJu92rBA9vjtxZ5bJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Cómo crear una arquitectura sin servidor",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "MBP9g4aZtUl-AVfZ_I62ur-h8c9ybB_2BVu2nBwbFXMPJzKsmk0fJ04gxGJDsS1tbrvP46rm3DIDBFglUin5Q5sEZtuoG0v47JirzEmuwXdGOyv_tSCjROFPVI--bEcQTu93T3Tz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Cómo monitorear el rendimiento de tus tablas de DynamoDB",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "xYAGrZrDBa4n3yh6QINBNbH6Vaj2BUai2h4ujp4MmQqtbwk6Nr5CDSHvBQDaUE1pdcnjHz7T0Bo0o0al9NjhCIuRonVfprM8RdLfN2OGwGsDOIhU_5-zJj_vLVxlsk8YWO0JMfU6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Migración a Amazon DynamoDB desde algún RDMS",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "sfX4zqQJtKX9hYXpIJpcWu7n_T7CegZfOGsK8bFUg0FRJSVuI4KvdlOieK89bt1Zs8POJ45vyjOTxXB8Ae9hNtXTIkRWS2EvF6h-ZDdj10DKt9pFv_Huv0U85nSIIJNmW9N7gnfv",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "Aq1xJLbUttlmNLrAaYf10IhP-PHt1Sn8PqX7VCkTVFDxovfHp3P6LHqsJ-L_gaECSG-EMysgPNLukd3MBVgqrD7OT3U2IcofD_80koedaGOyz-OCr_Fewn6OesBBhdmUvAMVjCkV",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Introducción a Amazon RDS",
+   "descripcion": "En este módulo aprenderás sobre Amazon RDS y sus principales funciones y capacidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a Amazon RDS",
+     "duracion": "0001-01-01T00:03:45Z",
+     "token": "Ui0lD24711IgsftBIXfErABMy1kN6XkUJpW9Tkub7iI5d1-IF7rtyDuofUudyWn2JrhgzBtFvp_aqn9oECcLpJgtyHVGTW-Dzv9f0RcZh2VsHhFZBicOVhvkqlv1tKHEa4BzXWO2",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Arquitectura de una base de datos RDS",
+     "duracion": "0001-01-01T00:13:42Z",
+     "token": "j-tQ-1AvjXDV8J6Dn-PEQFWomN1QhsD7c9vLzZUswXeK9RRqAd00lOhFYyyWUWid23N_YFut6-WFdg4cBExPXzMayU90N_Lrn62CJ16sdJQniV7ZdWEkzyBMiuFI5kRjH36I7R4t",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Funciones básicas en instancias RDS",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "IqDTzUohnZAeuHpAVS2KbaqC0UpPhUlJmuPf2xge0vwN76q__QfCzxPPZIFcGDIMG-q8VjhFZefQgF_AAhHLVR-A1gwYXjRqYaEZu6m1WYX_ibX8rjWJvCdAv3A-BIscbfZod8hw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de una instancia RDS y como conectarse (Parte 1)",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "jewnzS0TUO_JcNdlSUy9E8lJUJw5hRyNk_eb6LFhIDsCzBjCtSFFT449x7C2CL_KbqPVAGdyyGdH84w9wccrFdqqYbs5igI_h5wxWXctoru1mj5oiHghVvp-157EFKcM_NaaKC56",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de una instancia RDS y como conectarse (Parte 2)",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "B8XAzY-m-1iCzjF1U0qUIxOKgt_B6iIzYRwoJKGjNehFyxZwKz61lut7aTPxX6FoZOl6HAvM0avU6rO4jrMLlqniMXXN6dsjBmYdyxtzasjw0-cXjZkSnaxl1xHQ7Ah45DC8tLvJ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creación de una instancia RDS y como conectarse (Parte 3)",
+     "duracion": "0001-01-01T00:12:02Z",
+     "token": "hax4WX4Z6eeUxiBZfRtmPg4xBnzx_QA3NjaM2DwQXcELBg-BFRuxdqcKadANA5vFp09WU50YFWJkSCXABEo4dpN5EG_4u60aofv1fq5VaECv43DWaICTxsxGb59AeB_El8UOYCB9",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "NSJFx_Cv41-lzmokEaM-1WM7bHmW_fh0bNBLs-HIfxKERXKnf0D6-7RWcc0izpMmK4cNSt5YWleBpOzIjK1n-7HP0ayrVjaLScmfrexCqbgNcqPrrAM6cWPVK1Xaf_5SGKcWFj-u",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Aspectos básicos de una instancia RDS",
+   "descripcion": "En este módulo aprenderás otras opciones importantes en la configuración de una instancia RDS para acoplarla en tu caso de negocio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Otros tipos de autenticación en un RDS (Parte 1)",
+     "duracion": "0001-01-01T00:11:52Z",
+     "token": "tsIeWCSTqR9eaLj2vlzpD3A9BNrTd1FpmByCZacTEWB3HqDe_8VINAWEp3aomV1aoonW0gbU6NY73C8j_25SQ99aXKKytgF5rwlbhNLVqr2nM2qFBkurixoVriu_QfrGiBJ6gxtR",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Otros tipos de autenticación en un RDS (Parte 2)",
+     "duracion": "0001-01-01T00:12:50Z",
+     "token": "HtATQZ58SZxksEUn_nBhuxW3xGktbL5WbGAqK_H1fZULRWlL8TUtsELhYyy0fpaRM1YQa1IN4K38W1VkSzqR9L25_Dl943tzuqhjewHV6lIsIzbSt3ElqmRIpLwXqwuGXavjid_o",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Configuración de replicación de lectura en un RDS",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "c5V60PMPPBOox9RX8Q-m6pGgS2rOHUL-MO6SIGZbu3W2poF7OUC9S6seA_XeJ83bnPHWkkXUGbhTE30cmmq_CP81ts5mOX0r6D7qKTVoAGiTDTgeVXMWfU_GE0kvU8u386TdJxGo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Configuración de alta disponibilidad con multi-az en un RDS",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "FcG2lHEgbyh1jn_9Wn9zfgmXRifZQ9y9CoYSKDGh5G9KX3JLTfZ8jQHrTMKEbEak37NjyiGBUIVZYEKPuTeJnmBVV8QGALXYIu0Yvt3zCDXfBwGZ-k3ORJhhBX9j6TFYhmeGYvg2",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Monitorea tu RDS con Cloudwatch Insights (Parte 1)",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "tdJKU4nySCWzLeDWwcsyTSHbbk4ro__bPIqgK2pdqWxsodDxu0c_p6CYgWwwYwPg6tn4s-mvzqhpmvp6xak4nwqKRAieO92d5tHzE9xFoVhyHX9lOXJfygC8O6HPubgbor8VpLmv",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Monitorea tu RDS con Cloudwatch Insights (Parte 2)",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "OnObWXcRsW9PxuLuuF7QpmXHfDzd4GIKYU_W9erzUzW2P8GdZ0I8GFXq7De9TB-Kn_bJMe02PQDe73tzt5tY7oa7GUSD8e9mN4TdxZ0rzX_AMFAkZ30LKMtqWcjgAkXXV76PSFGh",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "MuOrzis96wki7FdOd5oHnHY04iAcDxEvqPZP6tPam1hTsm_a3kZL63A6pFT3TGG5oTTGfSr8fp2zUKTi9pGsRV710P8lh3damflEIAJMOATLdBvU_eKpEOrbTqH54oyXuJSjcMzy",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Introducción a Amazon Aurora",
+   "descripcion": "En este módulo aprenderás sobre Amazon Aurora y  sus principales funciones y capacidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a Amazon Aurora",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "r02GVDrggDyX1KNM3xMBoVMeinMGhNJgOfkG6PS_nyXzx3P_VWpnQLt6jWv8KfijBfpx7BPUDI_OD2IiAv0un7UPuIgTJwFWzHAX9198rEsREMTu8CzjI5NLzzyz_giFD357xJRK",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Arquitectura de un clúster de Amazon Aurora",
+     "duracion": "0001-01-01T00:02:26Z",
+     "token": "1ee4JX8MEnQ4sOMGgdQGihzD_C4giD7FyWhIDjhueZw64Zg9kcRH_xmFp_V0ITJVmNpbWO_ZIucQ4ejqI_xZT5gXwyE1nAg7PN6i8pSow7l1HngIgTpiG8z42Syf8TW2-HpDTB7Y",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Funciones básicas de un clúster de Amazon Aurora",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "iAklsfCDPEzz7YrJNzAxj3TunreluCA6hnkllhPh5v9l9Rc3Xvfh8a8J0RWaPtDiMN8Yd9Qe7_k-PvbFcrn_kz1WEvoPhX5yYMYRAAbZy5PSGfZzVFEqaSAPLOB1DPLPpYcunGRl",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creación de un Clúster de Amazon Aurora y como conectarse",
+     "duracion": "0001-01-01T00:11:20Z",
+     "token": "kwUdoG8Ctaz9ZX-LJWOI42NwyXreilRVlWaHItr_5ux6Afh8DEA_wkvJD8biBWX6Wuf8geWZc_CWNVFDnCZ_cd20WWE0dZxTq_h29fnw61G4s0bH0e8nJUL0opQvTCLhHwmTUFLS",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:54Z",
+     "token": "yeOJeiOYSPDWxVSofGkPExviHhkoQ5NjfcZIV671_gscjudR6zRYBwdTz2xOb3ISVR_ij1mTI2P8YZvHBOm6iBVsJd8lSIStdcUEbXSR7zm37zbiY-D-mq4iRecAgCEOmLk-gPI-",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Aspectos básicos de Amazon Aurora MySQL y PostgreSQL",
+   "descripcion": "En este módulo aprenderás mas acerca de las diferentes capacidades que tiene Amazon Aurora, compatible con los motores de bases de datos MySQL y PostgreSQL.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Arquitectura orientada a servicios vs arquitectura de alto nivel con Aurora",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "mVnpRkYOQbNGvXW0NG3ys1mZO8bW9MV4FMrK4VFpqThRdAXifCO2EnBfsdUj8iqK1Uw_Uhq-Si_sI7dQ3i8eTYU_nZyN2KUw1hgYZCObtylDAUD1aZucaS_Hzy7CrUeeCweG56ER",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Nivel de prioridad de lectura en Aurora",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "SbrdjsVP4Q05R1bcTkGLqH9UC8mLBY19rsK2ilL_mfO3TvEaB37fAiAlYjZBAs0oP3LLFLljzHsyzpcc__2el4BAECpZB8AEhxpD3Vp9qZIuJFtvVpqFtUNlkMBLIyymX93aevRa",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Replicación, alta disponibilidad y conmutación por error de Aurora",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "NqJdivXB-TueNUKf5suU2WE8V7-CmnUp1KKckZ0Shto5by1SzXXpnBcmJcjMTYVPfGri96EHZcrNYMeievN-uMambWz5P4xZoAy7NtoI2rIXZcLrQF7mHieq447f0e4JzBeKCJZb",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Almacenamiento e instancias compatibles en Aurora",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "MVZAIdPeG6lcwWP_8Eg5t_nxcmQAUZna2UrG8g_ThLsW52XafC3NkBOll1R-IBc39Cx7IrDKjUu5P_EKELboXDxugeYA901oPiiiW4hj2WktPZzHDM-2tphJSFd4v0YTjyz8k1ps",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Puntos de enlace de Aurora y grupos de parámetros",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "NCsojVUgQFdRDCHR7f7f0qg6zu1txfA_8urt7IyaNLAwuV1a_FwarDcZZ_KFmYZgOPE0H4qgY_RH7HkXYS2F1EaPqQfkpZLE-UhkLr8-iORo7-e_74kJgUX2Ai_xY7poIEU0EcnD",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:14Z",
+     "token": "4fYWZ6-Po-3VUUre9rxUmwqpirLaxGJZbbQQe8HykfC3wrzMyO9Ke55-R-I_cEe0BwZpCdlSOCV6-5Ylj2gxdx_kfuA8E117BxrcElnT_SvPG_5ERowmHQ3D2zDj7syN_yqg975r",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-04-02T18:43:36.396215Z"
+}

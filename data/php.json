@@ -1,0 +1,387 @@
+{
+ "slug": "php",
+ "nombre": "PHP 8 desde cero ",
+ "id": 3571,
+ "imagen": "10caad5c-6b94-410c-921e-0f341d4e6115.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Primeros pasos con PHP ",
+   "descripcion": "Empezamos por lo más básico, instalar el lenguaje en el SO, aprender como definir y usar variables, arrays, funciones y algunos otros conceptos básicos. Además damos un primer vistazo al uso de PHP conjuntamente con HTML para construir páginas dinámicas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Instalación de PHP",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "nrLFMWdS08PCopD_jVgA49WwUSJKSCGA48xW40aAOVAk5wZg-X8zfXhzdJodmsrHQ5jS7ypaH1lEMZJc66M015T7reonmQtpR_fXDOamWd4KZUWB7tfeQYMW6TtrWTSTUgyN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación del editor de código",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "QviIwom8Vfc8ut0uyzYCsEI0am8wn-QIu-5SU2WzduWmsRSBPt2o8QX98IutvpHsRy_g7EAEgZtZ0n3wbqsGW6fFTWdqa5rc7clzci8F9mhrxGHrJA8momasGa1Gbu0reKXL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Arrancar un servidor web de desarrollo",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "11I6LxprvoDcqFFXuw9mv1_n-QgcDDvnJORyuzpe1Ffg0kGTbl0sO5j8H7Y-h20eVUw25AytuVjboZX82YSSoJxTIviegLSYk0KK0asD27AEPr7shed7ZbAE9NVGq5q5T26P",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Tipos de datos y variables",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "O3DCkmgj9rwe8OXqPzAxKcEcl0aNdk3niBdimWxXXgchTE2KguBdyfCflPfwBUNXFUw_JTBLOwKjNGerv447IYVD34rFsbij1BhKuTJ4E4Z-H6m4WW6YhLTtus5NQIlzl93y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructuras condicionales",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "cwNn-1f2UV39zBkgYrdwjSBl9Z-3AlSrVj8_iKWGhmPLnXUPP9cFmo92Y9bN9blmJepyFhk2kA8psHADsOF1JBAnvaGm3kmxIhkDO1lWePbTLUgwA5WALJ898uPYvKxuygcz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Arrays",
+     "duracion": "0001-01-01T00:12:55Z",
+     "token": "6vZUC7dUWjsljwXpJHVGquNMplkKlkahKW2qMNSoVjnOn7ZTDg6WJUqzBX5-nx2TvABeHsc-CRvZSa6aOyO5LMbRNpPsgtCj7laNeBaJvU-ZqvimN9k3c6z5tjnhTGdsdZHy",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Ciclos repetitivos",
+     "duracion": "0001-01-01T00:15:34Z",
+     "token": "R0behvt9H4tyZdUX9Bi7Q56IU-EtKtPgKh8ggJydicyw0gh474H4PMjWHRFsuJcG5zdE8Sd7WqLR4PRTbhV78Y3Q_WsnpRcXQCFVFdjR1RN_pLXM_0hApEzbLEqlwH15n625",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Funciones",
+     "duracion": "0001-01-01T00:03:51Z",
+     "token": "K5UT0S4xxzUD5oksA70lxx78Yf_vnWc57w-cTSr-0-zy5xHwAnDOV1uTlY-nlllsnNaexuyRIdTXqT7tyFvPJM89mSCdeuLTUODwtMyo6fLgtpCqYCreN7of1vQvUaZD20e8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Funciones para filtrar arrays",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "POItOH-6bJtsVSGILrxM9Ndgde9NNiEJfQ1M0nxSLEZTmzoeRsjMd6v1yq6uH05H0bwI-mPjEJblvv-RjqhczQ3jH1lbqo_ibyQ_KXuKfvnTQ0iNi5cmeP2-6OwN1CdfLVUk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - PHP y HTML juntos",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "nOIPxkOojg66rXLL-AZiKPrw39rE6VWljlAX_R3iTvj4Jr4FEji6ciMJJp2IhPqASox_rnHAtc9y8PGuarGMetb2sfY72SfS8bKK-NgtfwPQkLkzVEGvjzUtXHnnVNmMi5oV",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11 - Separación de responsabilidades",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "KTygWrOQwULtqE_uG67XkqvztqokHX2k9KruHG_LO8YIghbwWYmXCnhaAnd709V0lHiPFGKjSsAhfJe8lJw7VFU_Mg3VvBYh39TcwGaPFOKspPkniCidCfZyDrgxCYGfPUIf",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Introducción a Clases y Objetos ",
+   "descripcion": "Uno de los aspectos en los que PHP ha madurado mucho en los últimos años es su manejo de clases y objetos. De hecho la gran mayoría de software y frameworks modernos de PHP, utilizan la Programación Orientada a Objetos (POO) como paradigma. En este módulo cubriremos los fundamentos de la POO con PHP.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de clases e instanciación de objetos",
+     "duracion": "0001-01-01T00:15:43Z",
+     "token": "DI8omyRoqxbD7nCwpPCOUEwsvwSncQQTmLHWtUWYEDVp5YGpxLSs1UM0UqvOBHr7e5jcFi8ftGKu33AWY1UrYBEQQAg-SplrprL5oigOgzJG5QRYjQCrjam4yLPriSkW4qtK",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Named parameters y Constructor Property Promotion",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "iIhrMGJRy9VB0h7RGQYFyZVUP1r5iu4uE8YaeXJYaTKQyf-K8uBaA5F7WWanv0P1fF6BpCV3grpOVXGij85PEypkWhzgN1VO3St7CnQmcVldsGucGcKoRdMQMxqSkNChox4M",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Herencia",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "RwO8hfs-_kcx_XLBkUsW1mbXak4DhWGLQUAkpuOAfOfBuUEjmwU5rxrq4VgjgY87RjUYUYk199c2B7PgOfH0HrMdFkGJU9DCuMPb0f0PPU0KY0759oT-2sAw3H5r-VNlWAOO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Reflection API",
+     "duracion": "0001-01-01T00:17:37Z",
+     "token": "lSMPaqCIkVEDFAY5-tRmF1cQdZ8XE-Hs9p_wbaA7GB17gIj3O7q2oc7hoY90zSMb4Wti4IgXu5Wb3wQSIhwEbErgNOTNDzNu8XW3IqDRR7r3avqZAgcmwI1dWvhjSgZ2P6MC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Enums",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "ikZqe3dxKyaSGrs4-VHD9YDfQucarnPB5itCcjHpBzqbjyeP66ev4MKKp7UTXHQREFhSQnbCudYNdR5ALnCl-eK5VokSnnJeU1pGJ0xoFAWa8OasafWnt26Ke7dKLa6Co4qM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Introducción a manejo de Base de Datos ",
+   "descripcion": "Las aplicaciones web por lo general utilizan algún tipo de base de datos para almacenar su información. PHP incluye clases que permiten interactuar con bases de datos sin demasiadas complicaciones. En este módulo explicaremos como conectar con una Base de Datos e interactuar con ella.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Instalación de  MySql en Windows",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "ZtP5k5UnVTzUcNDzaQZRWtGVUVu7NMCLkSlFDu44WmKjXpheNi38lZbLmw83bQCWq9NRWYtZ-5ufPDvSxeuUawRp9Mnl26SXoldlYg0sklKM-WeO50l3xIPHo-jFn-7n4SDv",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Instalación de  MySql en Mac",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "0W-WYybrGi4LoElEg98sYh23q2_eBfSDszqdgF5v9reWNqCuaLtq-Iv4XYsVgLqXo2Lk_M7Z8weMxj0lRz96NM6VoVGBnLoVn1MLEfO8bL6L8Bt96fQ4CXvS-CBHaMnYLxeZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Instalación de  MySql en Linux (Ubuntu)",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "tVphuzWcGn_N7r3PqIpYyyGTnpSyc3xuVPzzu6zBpn9tkprjNsuBMBw7YthK8je-pzy9Kpt5QvoVEiv0Fy8zUgyGLp3vqM609QbPX-4C24l6-00m4utQOO2ZUhjpjVWPoCfi",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Conexión con BD usando PDO",
+     "duracion": "0001-01-01T00:15:35Z",
+     "token": "n-fpsdxpQ9yGL9OSKvOqgjQ3HnDQ3sTdfxjfRgj2FFTnSxDY1kGbfXr_0lL85CywQF8qjPIC08ma6yIz3wCQmQ2KsJDOZXam4arFMQVt_yJMxXsadqUz5O7R9jERl3LylqU8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de clases reutilizables para conectar con BD",
+     "duracion": "0001-01-01T00:16:21Z",
+     "token": "ZrmrKMDsHdCawS9Dh_4XZk8BvdmGGEVYmLB-veQ-jX0vQ5vbv_W5fwvpYXV-zUnCtcrxX_SDMuL0xv0lT5SSgtVYep68ccaka13gIlfI8NW448tWQ-LG4no4oNZu3-4bK1At",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Archivos dedicados para configuración",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "byo6mMXgbZ80H-4WUHIcS-fOvdpmzlsaVmULv7-rDAt9l4pnX4wqUhWfKyAbC1VIBMDLVnoHJy29GqFuQcdRs97AxDrDE8oLBDe9oH5FeRDZy8GlcvqJeT4TZl45IRTIliUI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Creación de registros",
+     "duracion": "0001-01-01T00:15:16Z",
+     "token": "rK6DQ9KFjIDovi_oOaY_csBmV8VzBL3sl0mJtAJhSz0EfCo6mitdJEtuJsxgGgE_PTMSc82hSOU5_n85KIqaIv401DiRXmV2-NZt_I1YZHmqtXVtn3Yl3F6uNv4uT97qmRae",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Actualización de registros",
+     "duracion": "0001-01-01T00:13:47Z",
+     "token": "jIjxB3o8CvJf7_FdEL9jBDcnIm9Wx_iCIw-hEWZOWsvGF-Mx2DS1UlaPjjoD1RRREt13ylaUuC2rmKabNbpWsOSomhnxg7F3KLuIFekNjEVZuIf7MYdIJvvODUJDQD_aT1Wk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Eliminación de registros",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "haj7as9xaeKXruVKM6weDxU0gFnvMuP9ZLc-7naw-WykevOxBo5_FMjCRT1j0K4MxCxxbB0JbENBNWBbu58cRjSp7E76w5cKpQ6VN6tFMn7wfw8hiuKK-9zICCw_ItlQL9M7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Aspectos básicos de una aplicación web ",
+   "descripcion": "En este punto es hora de empezar a “juntar las piezas del rompecabezas” para construir los bloques básicos de un aplicación web. Crearemos un sistema muy básico de rutas y controladores que brindará cierta flexibilidad a la hora de añadir nuevas secciones a una aplicación. Además le daremos atención a una de las características más usadas en las aplicaciones web para generar información, los formularios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Reestructuración del proyecto",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "F0hTCkmzbplpQ3-R2u_5hb9GwcYoxXA57DvKww0mk785NDfVRLdWDWaa4y0Scvsuebn-e3nDuH1B-Y8-wz44TNUz4Wxqr5e-KkEa4iaedhGshfdS6DK-j4U9opYJRQO9N9hD",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación de un ruteador básico: ruta - controlador",
+     "duracion": "0001-01-01T00:18:01Z",
+     "token": "PNxVU87SzShu1GCysZKoiLSrV1xV4NgbMB4vZ1O-NyZ3hXQmHY3qcN1GfcuNVj9GLuTuYuOltZ2Jx2UO0xSDQdIIvdH8wQJJ9WbNvztFvVlNOCQfBw_aWsMw0wUlLm6T4bmG",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Bloques reutilizables de HTML",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "RLAUoUJkPfLPD5Sj2MBXVKNPCCzWmDvXuce49fBjPWheJ0nZ5gh4EK4WLYp7pBTQKZjGho5retBxGbOQM5txYPWQgvCRTbleM8LNvPfsa0uaO5zxTx_Uhf-nGpJIG_d5usQj",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Inyección de dependencias",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "ciNg6VMLvmR4W9b4nTyE9n-LulbHiQQgBr24uLFAU5fC8Ne4E65WbiJd4lpQ8lqB4zdWy-KAtt8W21fU1dfLB5m1mA-XIz4XGE28viJOLE669Jqc_TKNL5Ygy6maMH9tcMYP",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Modelos I: Creación de registros",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "v5yENsRqhN5zpxG9-oDaFhLL6Rn_5Ul5CkmIzgi5Odf_20rgo_Gvafge_Knt1aJ8JwS6jftetpH_zLGpQpL7MEbdl6IWqzI95EDo6Va4n27TIhW-dlfsXW3hIw-LA432WwUb",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Modelos II: Actualización y eliminación",
+     "duracion": "0001-01-01T00:14:53Z",
+     "token": "5NycAtmRIsZWzLuPJgVBXK_9Nf_wwfgrKGqKhyX48B-O-8qOFAqVElgsZbMI8sNyELJHgB7QgUBKpPrb5ht3mSn22xvIQG5rQr-wvqKqbWgSoQWZ_dDaIfOVNUDZdLHTq0As",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Modelos III: Recuperación de registros",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "rtt1hp1rg4NljWP9imWHLR3Ys9ev6icXx25UYSYJSERhSICOHc8DpUH_MN7T8cj1nt9gENIjRmY5TQZhJURj6I5xqseuCHQ6cX8TGrIMBtjezcYGpwG0s2viEWkcN8DMtscH",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Métodos mágicos en PHP",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "oc_tXYNHtTKli7F0dxHLcNh_aFGXEP5BMq8LMxPBf3xSiUL_tmo8-VN8W0kb06XaRMJHU_OPD7Mr1GNmxl4tAs5xhUwATtpQwgzwfU-IGFWuczeUftah9dOYNKylEJB2n4yc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Manejo de sesiones y encriptación de contraseñas",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "ZX2IOfjJe9pCIm4CMKBsdc1nQNqkvbngw3TjNLazPLS2oR7ntLeaiIlfNFaeNNdB9oZQ88PxXj98K62pv5RLnyyGSV_jZRl7xRtBMdikwMggRrzlEhreJYYc42ROBj7Nj_8A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.10 - Modelo y tabla de usuarios",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "wBiZ6m82ZhIAe_U4kfMqcu5PZ8AbX61xEhDEhiVou8Sjd0MCM5taQwybuVS2vWsMNBh8uadQDIsNsSay1LbVN7ahWMX09CXd2vLlbbQrb34jJY3H720XAWe_RxCObuCZTuOH",
+     "vivo": true
+    },
+    {
+     "titulo": "4.11 - Sistema de inicio de sesión",
+     "duracion": "0001-01-01T00:18:55Z",
+     "token": "GsoZ_OROBIGbGprRPRZIIhZ45Fu9OCF88pm-QqR9KNLBnhwD5ZuTvDhi1X-GvgchCmmMZg8qCevBxrC7W6kw9iA8_GvndZtroWBe2mvAOxMc3hwBdwNHwWv2-ETurIxbBsz5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Técnicas y herramientas del PHP moderno",
+   "descripcion": "En este punto tenemos una buena comprensión sobre el funcionamiento de PHP y la forma básica de estructurar una aplicación web. Avancemos un paso más y mejoremos ciertas partes del código utilizando técnicas y estándares modernos y aceptados por la comunidad. Para finalizar el curso, veamos como ahorrar tiempo y esfuerzo utilizando soluciones ya creadas y probadas por la comunidad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Instalación de Composer",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "wmx07BASePq42k12Jsc3mMnfpzL2h8qYeQTX9KEVHFxKHSglaZqWQjIbukCspmgVui9LPLRUf_W_vNz2Rc6Jj1wdSE9Qe05ybztMqKlL4o1WhmIWojs43GHARbOrNFEMd0ZU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Autoloading con Composer",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "RpE8EO-Aj3hm5KQYOzzDC9dPk71fUjOJcIiFpf6YZcmoc346RfMDjJHoKsIPckqhhea-k7gKcCY6XRFLTOl1uBgsXnETIMqTrJs7uy1Zdtx2EeEFLX1EszUYMecJcY1rxXPt",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Refactorizando controladores a clases I",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "99nKVxYCfj0H8Y6eU2dSgYvJOX5zz92xngRaFHKzra1sPvJRper67_LAu7QjZHlwmZJX1ljU2pNNsmZvCRCJJUDyRop-bUZRVJhP6mx6yiWE2bhBFsOVp8oVrqCSrQJOScdc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Refactorizando controladores a clases II",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "EnySQFjFTOMyJMR65SCpfPjgZaTxgSeH8yGGQ3xp1gsl3FR0afGV5O3O-Qdwp1G76wJXOy2hGXNpCpzxyNBNpljyIYAELA7-Trh7hZ1jqiivYn2ZRroDOAZXaFaVV4tX-p6i",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Uso de Namespaces",
+     "duracion": "0001-01-01T00:17:47Z",
+     "token": "_PoTgkGp5dBsdyGFPSv1fSVdYWOWBY3GG5FLAPxCYyUl4slhapgXK5icXfu87WlfYKxAnhX2jLSbedT8WueJPbOmazlEfZNwYamwAgudSd7Me2sbKoTOUwT_Z_DkBbI9S3gQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Instalación de dependencias con Composer",
+     "duracion": "0001-01-01T00:12:05Z",
+     "token": "EB3fpp9slO9YMd3cJFZkP6QyjLjzW92rGisBaMeH-yRmgD2dTnK5zz33235TMpfFhC8eccEnGc9DYsfFsAEe3h_qQpejkQjUqmJqCxHFKCd7MLIVyjvY8nqtmXbuGZ3oO7DP",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - No “reinventes la rueda”, utiliza dependencias de terceros",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "Uea5WdxpXGDBBDXiGioY7u0jmuxoMxbRm8pmNmCAlM2GG7JRXKRnhTG8319OWN9_faM-RqGY7gv_zI4np4SJFBlKu5AStcXCaw7CvoVNAN2ISFLB7fgCaE13FLFOChKuyhsD",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Iluminate database",
+     "duracion": "0001-01-01T00:17:31Z",
+     "token": "mCcmukPmsekCeP-wlcBtktkAVRWp6MY4jWOEA9PwkTaRCI7xYtxqAPGNelaNS2HmefyhV7robU_ngHgcCDpKINr17WSG_LA7jjAOIPO04EKmrRZhGd5NQLTXmQMD7Gl8W1sI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Desarrollo de un Web Scraper para comparar precios ",
+   "descripcion": "Creación de un sencillo web scraper para comparar precios de productos en tiendas online como Ebay y Amazon.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Estructura inicial del proyecto",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "BkaMf7dSTsLM5boswZS9bVis5ioeWWIBuutpha-qwzLLXIilOEI0bb5U7_Qxc0ZDIlTKQ8O8QsDFPSFrS9LGiv5C7Gmqs6MMkKlReav5-q_Ju6OEygytPxnSIDgvsWecANG9",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Introducción al uso del SimpleHtmlDom",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "EsKd_qpSbaYQswOSWxkPw2mRu7Rm2WXT6Q1tmOCh9-bSWukp_xDqlJgkEWaEaf4iXDVwX3AJsjgukapTQHjDmsW6nMhV_Hmy9q8QesqiYZCrirLEhlQGssa0J9J2i-cv3RUH",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Extracción de información con SimpleHtmlDom",
+     "duracion": "0001-01-01T00:13:31Z",
+     "token": "38IQyK5c68pJYljRihwiknjgAEebZA8l4jbR58zYmT9vC8GEv007CxIUJDCurJdBIPVCsYhy4i8a8LOFpRESPZfJx2-KS-lTZYP0fKJTtyIK1MoMuXwA5ppfqIDC0IGNFPFE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Presentación de resultados",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "z0p36j2BLZAqCExixxw2BpxUp2kgCzBip5lZp_FJs-lrMGK9VPlU-T2iyh78SSjpF9ipwwyx_-nH839zolp8nL8PqHw_AaPNytK3cXRB-0L51jolnvHc53xxo9zHxUxeNORu",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Construcción de Amazon Scraper",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "vCedV1A85wWN-GJlcuQ4dN46_i2jRPpIDu4ZDz8qw_Ce2s72udgkK-jTYzuhm_Z3_URg3VqePq7140GtKv7k2AD7DizQQimNaYused5kcZqooxxq2v2F4FJRWq9xRlBz4Wbs",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Construcción de Ebay Scraper",
+     "duracion": "0001-01-01T00:14:58Z",
+     "token": "JbfW_HgPBwvRd2YZ46jtjO5bSh0fUK7u_WmE0T5e16NbaR8DsrLm9ZeV116y0Wgm10gQL3dQwXy_TZFpf8HhfqTMBf6QjKgSEf7eHcUszhY5mFFAvK3TipCJqnZHOnq2jvS9",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Formulario de búsqueda",
+     "duracion": "0001-01-01T00:16:27Z",
+     "token": "unBNFiTHbb8kvSYDlsgWV765nHWPtyUyZKuDMNNX3QLtYFLw-4FUYF_fsDXue3tqK4RVnNAfntLhRMqG3Xxt866UWP7dMamOlUogRlVYxM6dTOPicIOoUX_LTZ_IbIJGxQtV",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - Helper para obtener parámetros de requests",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "cfUZzOEW_F9jqnzyTwd5DDmHII7jm_j_xZWN6VefTBVsT04eySqSjuQFkikT60M2p6eHiZOxZ-Xg0_Wyx9HU0SWCO1ZfzkwfEGVDEGKdwdltMXzWI6Jdgyp7plhCfq1RAMjD",
+     "vivo": true
+    },
+    {
+     "titulo": "6.9 - Almacenamiento de búsquedas",
+     "duracion": "0001-01-01T00:14:55Z",
+     "token": "nhfvzDUZt2N90OilFqGIAd49zXsvut-sd-7cVeAK1Fzlq7Ld34v9wIcZ2JrSLvP5rDOKTHx2fe8WjZQ2cgsHbjjfvqT9h-k0DME5OZEisix6aMNBrZdyw75redvmLIhDxUTu",
+     "vivo": true
+    },
+    {
+     "titulo": "6.10 - Borrado de búsquedas",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "lvW6jMbyRbHxCTTaWGRnQiJr5Vc9cDoKmFaEAz7veoxrzxP9of7h5oE9Mpdtm_9Xy8rHITE_ZIUzUIJU3rl17TpQjJfckxWZodspkapYihK77kd3Q4A9OvTv5-sS_D5FML-P",
+     "vivo": true
+    },
+    {
+     "titulo": "6.11 - ¿Qué aprender después?",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "WCSju5rXthCg-Ze9q52r9jNdiCwMFmHZivDX75HzMlPRXV-cQxr1kUiZ4nh-QaEOaibuRhUE5A6chigcvllgmxeOU8IQAFKL2mW-twBPvz1CbeXY5q0h8W0_twQmuhdw1i0l",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-09-27T21:15:54.919196Z"
+}

@@ -1,0 +1,405 @@
+{
+ "slug": "algoritmos",
+ "nombre": "Algoritmos en la programación",
+ "id": 800,
+ "imagen": "65966ad6-7ba4-4362-8f33-53ca344e95ca.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a los algoritmos",
+   "descripcion": "En este módulo se hace la introducción a lo que es un algoritmo y el cálculo de su complejidad computacional.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "v7EvQsJXCyypf-hkuuQceo3zlXxuoEJ00rK_PLZiRE8WP3m1bw6zhniaLWRgZ86MHWsl0iKRMwXawIpdZvoTRhuFUt0PQ_m97L2sHNPrMKBjlwH9oP_WZZnjv45hPZE67wjdht4DED0zCw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es un algoritmo?",
+     "duracion": "0001-01-01T00:21:11Z",
+     "token": "vVGzEglNnRSbYAFF0QDjo8N0ZU3yUNctoQbUDK4b4hy5HReLy94HjGywRLXEQcAorEgLIG6odaanntY7OmMSOF56J4DtoSLFf19s2twhRUadcrdnM-fqIBF8XMirUkA5U_XOoQzYkqGGZw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Pensamiento algorítmico",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "wiXyMjkL81UiCKrv3SdP-NSDQbQ0rFsZszXPzwGiJU4g43y_8n9r7yN2xyvBpWjTQaEjcmnja5iqV-OdbMY4kfxXwbVmKoM-5D-V9vBgu5rMm-XFDQYzKWAmfmjdVNylvZqUKlavjQsJtA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es la complejidad computacional?",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "9yMvVpc3FhUS_O9MggF-5KMU8A71DNsMxqQRzi5CDQff0QNxBkErqIpjYp_gO55woADd1kfQR728hLqHfX6dNULaEMB8UuQEUszFZ_8VJ-ORTM6kDjRbUK7BeIfth71M-kpr_4yqv_YvPA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Importancia de la complejidad computacional de un algoritmo",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "TbvhEgdU1F_Wj_6HRTz7X8RrAp6GpD6zNFOA8wLXrEhDGfHMvo-oYPJxJv7Giti-D5BGajZlnTeH3URJ1fIQIqglPej7bXlu0vD9aRN0oFPN37L2gtnXqOrTrAZpig6Uu6SFus-mlmbCHg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Estimación de la complejidad de un algoritmo",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "gATj0RO8Kgsfk51wsfGEyv0nZ9pzZmr_nEAArM45srdExnYtaMPUs3E9YcVQUOWEhUMyFdyJhxfrbkuhKifEKHFmZ1XTQ84pvlxq33A9pWpLuf8blP-QSV27JirVV0Sgy-wKnMiVHGkV_Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Notación Asintótica",
+   "descripcion": "Se hace la introducción a la notación asintótica para la comprensión de la complejidad temporal de los algoritmos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es notación asintótica?",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "Au4xg3jOB4fHo8L4Xk3hwmaG9geGNAgsxX3Q-OMtKOnzEel7ADAf7RVT0uyWq5tDwGxmOez_lDt9w_yrmw_CuLGEWSB6n6YUtLzKr6P1FEVDpOEzDo90Dkv76aSRKJRt_WUSQhlUw0C8Xw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Notación O grande",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "6H9mYWbkXYuRzVQ3oy4Fo79Wg6k5YLoYRWEDvBPfU328wwYnfjjkR4Fem9eWspiN7Yb7tA-1_p0pu8_BYgc-735F3iQxmjEH4LGVLf6nXhSzYwHOZ9RDdvfG10_KHCxNJRt3exByALYefg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Notación Omega Ω",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "y5zTpeEv_v3nXcln2Of3lOTX313CNj7v2PAOtldCAmBm6Y3SS3iefJgsRwUyOrAsq1Hj_kh6ssaybmcNup7KfCYztCiB4EMDRiSIDKW3KpTiXd-1dqFa-_ijaF1MxWYPwUjikU49Wiii7g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Notación theta θ",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "bUK-uPuKY3YioaW1oO7FIM5wQXYilWy_uClxz0bUfIHCGORjQ3uk20BhjDjPCG6vnJvVagZznX5ektVWEIJOPJX_WNzSQVPLrGCm5It86R6EYcmu3GGay33ou-WmiMuBO1K2l-nRnFLuOg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Importancia de la notación asintótica en la complejidad de los algoritmos",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "oizvrXFsUYdA1HRtVLy9s2UXIAWkZthmJmCY9Ro-i3FA_hp5O-1CWpTTD0WWBoo9K3TH_BswQuc-bVezDr7h4963xKpDrlRxZrZDvgJV4qMKDx4ZmnAR2AOHWRnGf_P0a3bAZtVH3RMEvg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Comparación de rendimiento de algoritmos en notación asintótica",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "tut6tFb6FniIOaK3eci4zonBZz6OVZ6V4HFTpnmCXxyMrCQe86SOIM8Ei7JVSVLK4V2AlglO6NuQIn8oD7P7DAgKJbUt_O-cRPfARfiOZk5xoZDgpIWsfWgMYs4MObty5oAjOtxT1GowFA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Ordenamiento por comparación",
+   "descripcion": "Estos algoritmos realizan el proceso de ordenamiento mediante comparaciones de los datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - El problema de ordenamiento",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "EIAlp4-IxfU_46ZNWA6EH2UW2l5bOko32bIi_39aKKdIrOdxdiP67nM-eMzXFKHvj4b-dyF4Hrt2qEQoVCzSqvmzIKNm0HAWFzAKAkdqkAosEUwv9zNkNg-7TrxIBu39RXtSgYRatyU92w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Ordenamiento por comparación",
+     "duracion": "0001-01-01T00:02:10Z",
+     "token": "6APjeKI_4MplsscoTJ_2uDbP4W2aR-tIed05sVX5vppa_zBMhdp43-TpbY5WzCHwY0pPscIcXYUmPAf7CHWyC0e-SwlRq8p6olsMpiL96Xo_MNa3Zh2DxzShZSTw_Pggu_jyvWmEE5Egpw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Insertion sort",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "0FtXr2rs0XVLpBPWLLoGNplZQtKxTS2lV_0Xv_Y2czR9oI3tdFbycucIQQaUxQV1mxuyS7PkQP4fN3qwW9Qx0a7kTkeNA3qYR4XjTymkAsf1vn651uW2SQPPnzF8NtF-4ze6lC1_JOyzMg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Implementación de insertion sort",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "SrYQQi031S2jrm9Z3JpWUlCBwNhPeg3pEhuc7gSeqmX-4PNi2dKjSOlexOVqHigBAAY3KnYbeWG18W8qzubHw3sahkGVDEOyJbvFiwuDzRibkooWVG5A8u5u_xIkPFX6yf2PbpA9AIW3Hg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Estimación de la complejidad computacional del selection sort",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "v85hJ9C74G8fGJKmiJGVxOLDNwGj3GTAnIOckVw6DnIVtdOrOi1pJOFTC_GTeqAVbFstTyW9IRYNgOvGXnJwf0KbAQrM8HTs78ZjwZxVkGCKAxqDGwjcWvhgKiYjrtW_nA6s3hWl_AA90g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Selection sort",
+     "duracion": "0001-01-01T00:01:36Z",
+     "token": "T68Zg7lrfBe6h3ujgo1S2NCjWdUZxJqdvjWHEInIa2dMatRie60gLlpaR0vXEBoNLaCT5s2FBSfDPbX1VZ6lZEadTYbFp70wSSrOA6YYHNovw5yWagsCu0i5UVcCKMztjaAzuzHWVQxAVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Implementación de selection sort",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "bORNYDRLRR0WLz0PtbKp8aQ3kis7LNlj2KzZ2JTq6GxpTbplUaghRCX2Y904bo2tyJ116xxSgkwDCnrpVkS9yrd2KKoR6iCOh1LDgDpqysTlAIe8eB1nflYW4NqHCNYNM7F1TrtrLiG9xA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Estimación de la complejidad computacional de selection sort",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "GI6PnBxYRS5NODO3u5KNgZxGfkRELLn32qvexuQcCW7vlaVVWmoDb3LrIujVx9bWJlzH_V_3qA6hTjUPqcx9qcgcC-WBnH0PmrnTXAIg9tXxCJiPAgNbq9PoBMq7dPKHatEVWnD9Rl8aCw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Algoritmos de búsqueda",
+   "descripcion": "En este módulo se abordan los algoritmos relacionados con la búsqueda de información en arreglos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Búsqueda binaria",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "Qm6YhcL1zJSUXFIrOEDiKcn0hZdKl4psCnEEXyjk9RYC0mh8OqnYlpVMdDp4GHQiGZkV_tDtfpM8fJFtluVHq60T53g3pTjwONStDdm-atMRjkHcR-sNLqHSR3WL_UBCafxGnhpdX85OWg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 -Implementando búsqueda binaria",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "B1fK46kuvbo_mOUkobLDkkawgqSWqHvnA-Toba23tOjk-NKNcRIRk5SF0AgjIq93ocfJNlqzVJYxoqi_eGCqsRg_F9jb8uMpchfjRUbhX5WryMtqD9T96wDc0p022FEdTBREIXFxB2ytdQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -Estimación de complejidad computacional de la búsqueda binaria",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "WepmsmPyJCVjMXxPjcINRB_BJOEWZbiRy6hliUpiKOhBVVTStbL9Wcqy5bN9KIjY-Bw4pVh-7DXA-2ucqsgUOsZ4kh25SMh67C5ZANR0IYRr3Fc0YcLJXwLsValxhbyLx0d6aZ2FSqEE_g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Buscar el máximo o mínimo en un arreglo",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "ThyXMxeonISm-7rsSeR55HQl7PA3Y8paC9iS134GuSCgE7FRPDhR34DClPoBBxYRJTwlf9ypXRtYm4C3rnEORqhtzzH-bF2Y50jf-1_hGxvP4ttPBejk259KbA0zrEg-yr4wTgOKewXcgA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Implementando la búsqueda",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "aKaqlA9_i5U_6E1rde9TG-eXmwRtf_VqTbLF1h6ikIdrtygzZRBxcXp7G3AfVOLYk9oOsywvnNEjfeirFhfp6GrS8L76zfMhAOc5Jmmm4aepuPCwsxqeE8t3Z55g9LkjmK6orjGOQz9y3g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Complejidad computacional de la búsqueda de máximo o mínimo",
+     "duracion": "0001-01-01T00:02:23Z",
+     "token": "XRpl1kFqFwEszi57W1WZW3kiUznK4dsXvOEPNEy1PH5A10te-xHowAP3fkdIQM2JaomVICTBvDniM_llxvVCeD37cutQ0PxUtuGm2sRlAzaj_msEJ5COosPi1WUs0pgCHyKtmX-YKYDnTg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Recursión parte 1",
+   "descripcion": "En este módulo se introduce al estudiante a los conceptos básicos de recursión.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Recursión",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "pLNiUOZggQA1oFg6-jaVnO9V7tc_0n13mKwrDlZx4MuiFQS5ioMwwOUg973VLma-vwnZvVDbwMmj-0v6PAtz_VKs0uv5IBMEk5sAoMBX5_k72-qbFd3eGPFesG6yysimhZlsbAJ7soRVEQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Recursión numérica: Multiplicación y potencia",
+     "duracion": "0001-01-01T00:08:20Z",
+     "token": "T2lD0fT_fhAE7fBo83hkF_u631AG1XcwUqb6Z0LOiFR4Kwj09_2nzzSnwQ8fu-DiPZ2_6QSmwEfsP_NYwLaBQK4xr4DJfJ6TStBDz5vgsC-O7Ul4cRayz-05SW-_0zSpHchZ60R4CIXzOg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Principios de algoritmos recursivos",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "1IyhoUKvYExGi769rH24u6-K2DFLnKm0VSxi3Qa3AZvIiec-VtyeDb3_ZeoF_nCXVNqhv2qbQqNqIAy7oA9Ejd286Bi6_kQcfhRl8iapG3WGdoEpwW9jd7sAyOBA5V2CNdYOgD7xLxIylQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Recursión numérica: Factorial y fibonacci",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "WH0mhuEJQGz_JJ72v6a0P0ILYhoMkmL9rsHwUygmOYPzz0OOu21-1z40iwH58luCjUnJ99gcXYSy-q1LzTI8iWhsU18kxxHS9RavFCS1zHSr_1vt-I1X8nCDaJgJd583pFebesa6z3PRrA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Recursión parte 2",
+   "descripcion": "En este módulo se introduce al estudiante al diseño de algoritmos que utilizan recursión para resolver problemas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Estrategia divide y vencerás I",
+     "duracion": "0001-01-01T00:05:30Z",
+     "token": "zyPPPYIwYMM_03xPrhm_sB7iERkhqIkoHNzEtes-s6EBVCmaw1I5mcgmg3eteFa2WUOCPnsMcDn2b3s6jgJ9DNvgehJxu8D9lXAr3KDgL7b5-Z8iwLraLYfyb0qHf5IYvjszhrzd0yq8aA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Estrategia divide y vencerás II",
+     "duracion": "0001-01-01T00:12:44Z",
+     "token": "K6qm1gh9aqaCS7RmL_5V_1b1CKOaU3oXl3HNpMC2L5BV0geeSyKpWKCrlYtpWSjZiKw9TaFCEoLErvV7q04Pp35h2-IEqnqa7qGP4ifFQeAdSqJ6QweR7fro3_k_1N8thLieBFaLoWl72Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Diseño de algoritmos bajo el enfoque divide y vencerás",
+     "duracion": "0001-01-01T00:17:36Z",
+     "token": "wK5ttSe32AxN0mkUypLlc-NEVGmxSscfzJa0vfgo1yJdkVk4SLK0NaVsSXZVxIJymMl3hnyKNug8x7Y3gBMISMUYYmRBWJOCuXu-JWOdTyzDFmz_xJ0QDPgpxql8Q5cNadoyQZS1YKwvEw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Ejemplo: Algoritmo recursivo para la búsqueda binaria",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "KTBmV-VBMRqwVKSWN7evkSuIcj8_qAde3YS1RmeaKRTVDjdV0rA-mfhzlduRdD5lBeuEglKNM8dzwt70hBhF6Lmkij_VY25pVyU_9Pwk7RnKMtMIrCwI0ks74eGdMZ-D5aj2OTmrnL79Kg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Ordenamiento recursivo: Merge sort y quick sort",
+   "descripcion": "En este módulo se explican los algoritmos de ordenamiento recursivo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Merge-Sort",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "mGNX9HeKN-sQ8RApn0E9umrCGWHD89j1fn0CzH5CeWPpVQW0r6YNLPjtyeTBYBOf9G87THON9cTguJ4uY-KG2A6WQOlyv_ZWZbwhJTDShcO0ThQxxLswcq7iQeyikASani8T2gZbExba4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Implementación Merge-sort",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "xmYntOKEorZ1Njz25JWV477XEd_7oGy8KMTg9c51dfNd5c6Ucc9fP6TIqc3q2qTwbQqisGhWY5jwaa44C2EWQX5BEtp6NMiCdS5dmPni-VdWBPXcjmYXHzUhsB07azGvyEu1_or_7j7grw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Merge sort en python",
+     "duracion": "0001-01-01T00:12:51Z",
+     "token": "QFoLT_zsqiFpggkiXGrkMORqEfsZ3wXQfDvRbAEHFc56ANmK7kLWUy0iEZSbH3satjY9Jr2J3spPqDONQWmlfIrBKh_ElnxMOLFtPhZxITI8SZ5XSXdsfVtq1V1wEXdVH3NKjRXlKVZufg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Merge sort en JavaScript",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "jMyD1fsKQJ17qMivAMM3_5CjlaAIk5JBYKWksbj4OozpANzBEuC3LpzXwKPgbZ36aOYHKm6i-O_gYlgeqllMuatpW5RdswGRel8QAlJaezBtbacE62zw5e9Qjo_M2DzEcnLqyiTwfzaPkg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Estimación de complejidad computacional de merge sort",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "vNmbE781mIYEPLQG2PiLGZx_rOUM8Ys_eHAvDgdqKk96VVMFqKk9WrtVlohrhBc5SUj_7XmC0XSypyOxlL-zNDsN6CKJMDoKqzMlzSHWxpFAsuKX7bdjp6GDmcpl-FFvU76FOjs5PpvUPw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Quick-sort",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "ChCmuvMuAcAdpg2L141mdOwj2ey6HTZn11NduET5qb9gHj_DKcjVYTMlS-ePwklI97IPt2hX6M1DSgj-pmtvwcxVdeTC48YVi9HG6vu8x2-6d914s_JAerS0g2zkC0q-Fp-rE4r6wWw5OQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Implementanción Quick-sort en python cortado",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "kJfncDMC21CJrBYA7mOF2M--AsFT3MXQP0ovVC5gvMP-xg3je-2oDUQXSqBgzMV8XymaTA5SBwyqx84w_bfRTcR2g9nVUCPcoNudJbDCWaantwzS5G9QWdKSDKkFqirAO4Fltb-eZ3e4cw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.8 - Implementación Quick sort en JavaScript",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "lzoLlb53pOv6jPRDdtb3JLpblfGfW5W726cXYzpPeDruuQ1qI74odguhtlztdMSXm3RT5g0KD96eRhT_QuFT-l-2Uo8VRzSMgkDy249rxEPGae4PEXSqL98HErqeANiYsmHg-934Ufg9GA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.9 - Complejidad Quick sort",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "XVWIEDYrz87f0G2UBG4_JXGg_NBujR2x0OPKAKhX88poM5I8oBmqX_g4FkV1Uo8aIl9IePIMiwqMW5hsKsznNoRg_Tr4WqOyCGtfpGdXt26p6cX6Mg4696kMBLZ14W8XaQgrC6JuJkQOAA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Ordenamiento en tiempo lineal",
+   "descripcion": "En este módulo se explican los algoritmos que pueden trabajar en tiempo lineal bajo ciertas condiciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - El problema del ordenamiento basado en comparaciones",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "d8Cc7qBk7oAo1LvMa3IYamB3_4El4La0uBICjbvxZFCPdw7DLuJ8WP-cSJE_p00UAhqfEAF7Nt3t0iNX5P42dnnANUiMqH--plFPYa-wwqG9DHhfOrytJLNfcAVlIEmVE4udR_pJqv_2FQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Counting sort",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "bKE6sYAT9VFNJ1VSvs0nqUACa93tMe_Uo-IazHkQKZIUl_KaP78cM7X9E4BAtGTvd69RFT16vH6oyypXlwr76qjI3iF84766cyTJKHxzU-0aIHvYbwahAVxFp8ZjTORJUiH8qtz7zUZ4uA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Implementación de counting sort",
+     "duracion": "0001-01-01T00:13:58Z",
+     "token": "HTXk7hg1gxqXTQ5Wp4CVW5vZKNFf6ch3s8EL45GApR7RYiQmG6j4GzhwSSzk21bN3k80pgs9ppWh-ptk331U047vpQwBOS1_nb103szc9kesT2DKqMibaVOZEIDe7KstqEmh0oziGruuKg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Estimación de complejidad computacional de counting sort",
+     "duracion": "0001-01-01T00:02:13Z",
+     "token": "jRk4w7FoDmcRZwl3k2WG4VIuHY5qcZfwsgBrCtl03iCriLJzsBTzauBFCpFHhRy3mmVU4gC9362_7SdqcfM9tjMfxjbtV1TEIk8c885NL1fpccqoXwt26OKmipvPJET4vKTyfXH93AUyrA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Bucket sort",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "_H0t_tIzMOxS69EjzeLCP75M5-44U-vgR-WmuKr2JJxaGMo4T94I1l6uW88WXasZZw_V3NsGU4U6HpvQHmfOiGzLnRl7H3fWc4EZWW3d9t4bupv_SzRDgmKz4Xt6LxHE14LljEJVcKvyuw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Implementación de bucket-sort",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "D0JMk4UUHz4okc0nZV5AO4VeTcRLt4Oigl4nUDXc2JmQcw1f4R-08VzrN0NSDSqD0VGLxtt-iux5CodU_h1jCGDc7znBXA-4d1wgwdTnsRk1lBhlJaBwapUWyXI1CzxkTY14cp5NbYnejQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Estimación de complejidad computacional de bucket sort",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "XBU6S5oZDUmUJOuBdeq6u2dZ1FoLCmouTwEVd295A63bk0sg8ruWNmDoQ9yHuQEJ_IBzRQCsFxPYcz8Y5orOjh-9ayem8WGLdwGnidorHmZXHoOnDOmMII-cP8qFSJ5iHChL8e6cuFFFww",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 90,
+   "titulo": "Ejemplo práctico de ordenamiento",
+   "descripcion": "En este módulo se muestra al estudiante un ejemplo práctico de ordenamiento y se hace una comparación de los algoritmos vistos en todo el curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "9.1 - Ejemplo de ordenamiento desde archivo",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "pjSi9aYB-sooy12nO9Ls4Ey0kg0AHhY3Ia2E2-KR_VwNHTSpTvfnNweN8iTnNS9Kpr5ZIpWLCFF6YWX1uRb7m7T2Axozkkh0qiSpVOeWsBmtLcIRkdozFFC9BhmXFzKIh4NRbAPZSbCQXA",
+     "vivo": true
+    },
+    {
+     "titulo": "9.2 - Ordenamiento de los datos con varios algoritmos",
+     "duracion": "0001-01-01T00:12:07Z",
+     "token": "7det_bIrc1LcF60f4ikaGNTOlqSTYXcS3iAslZ6DVgHYNOR_a7zYRD8zEI9niXn7k1btjFDZtI4N3LRqwYSmhM6FBHpgola8WTCrNDxMtw4TsHLM_PI9S832taMA-vdzE9yyudDl9yxg0g",
+     "vivo": true
+    },
+    {
+     "titulo": "9.3 - Análisis comparativo del rendimiento",
+     "duracion": "0001-01-01T00:18:13Z",
+     "token": "HzZuUYKgon2sD88chDrIzgz4csA-Xcg9fTTNRZ9Ii4YyfXPsuZXyg-yGYNgbxY6OETvMgmjqEjlEbc-3zD4avVQYevYlYGAdSux-XkgzkBE8ELzGWYZQfrZbdYcpHAK4-aDSpal_LHeiLw",
+     "vivo": true
+    },
+    {
+     "titulo": "9.4 - Finalización del curso",
+     "duracion": "0001-01-01T00:14:38Z",
+     "token": "va501PhufkgCXjVPpqxZe4xxAhLN3RQMRXcJlPD3lVWVu-3BBF9D5Ayswg9-igSx7a8cNt5QytsBfp88OIHsk-P-ldvnSk-V6IAwLNC26svp-a0CD7wpwWWQeN5e0nhdnU0ZfpZFBWio_Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-04-20T15:01:46.324944Z"
+}

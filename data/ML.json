@@ -1,0 +1,193 @@
+{
+ "slug": "ML",
+ "nombre": "Introducción al Machine Learning",
+ "id": 898,
+ "imagen": "1c13c67e-6070-471f-a6fe-0c8ce67f0fa3.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo de introducción repasamos conceptos básicos de Machine Learning, además de configurar nuestro espacio de trabajo y aprender sobre las diferentes aplicaciones de Machine Learning.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "_BmaLrx6hmVkLF0h2d3T5OfncvYY6QJnRi_58fNWqGBxL7aIv0o8-y2VCnmq8jT1bC5rRaCRzqV2Rl_yXkOPnKtZpY77XKwO8gVspzg8pCsRPaxDQGFYDK_kJx57m04KCZI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Machine Learning y por qué los datos son importantes?",
+     "duracion": "0001-01-01T00:15:41Z",
+     "token": "cDI-Z3XiNQIVo1uVYF0wUTDlpCC79BKc2IxmqauUcgTynvQ2D2ymLt991TmN57W9lycl8382Li6XD8lTpzcn6S0q5NJ3ywXHAUrrN2aBS4r00D1cEhXX8W-EVFsQ4y7IKwg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Herramientas de trabajo para Machine Learning",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "lYjbcUWIsFW8tdSSuRVGOOwnin2WvabQnuD7qqg6GPLjmv0ZSy4azp4mBz7gxkUR5u8cl7z2sVe3oNEHZN-Gs4MCHVsbQaSkbuFxbyT9xomaj8VmflaFD1RuVaHsKOC9iY0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Explicando el proyecto del curso y los retos de cada clase",
+     "duracion": "0001-01-01T00:03:13Z",
+     "token": "uWuyWJz-32HGTdQdZ6Kl0brXwCJG4rH7TilYn15p-0kKMDf51Ognx_zi8Nf2KaTIy_4w5rlHg765oAuTcoZ4IjlJCpNiYMc8IcWeK3ljoopt0QiDSJQ_VL8KaVkhcTsah1g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Aplicaciones del Machine Learning",
+     "duracion": "0001-01-01T00:17:11Z",
+     "token": "ahp80Z2DBLj4-wZs_xv0Wpt5b9F2IoNVQi7XbVhlwyVfRcBi5x4dnDcNTnL2Swxht5J4E4FVVENLcoMJshKy2OVn1v8hEu6naLGCCTiAnH3EQlT0YoD4YZCbT1S5TzRi5-s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Datos para Machine Learning",
+   "descripcion": "Los datos con los que se entrenará un modelo de Machine Learning, son super importantes, y aunque podemos encontrar datos en todo lado en nuestro mundo actual, es importante conocer técnicas de limpieza de datos y qué tipo de trabajo tienen los científicos de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Dónde están los datos para entrenar modelos?",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "2A4X8CmRH666EtX6-4Mv0gotYG0LQqMK3_bsANk4r-W4kubnRw9CwKymSap1NJ8Nt7Tk4DhHxUYFcg_uMCQuvoAgKdr2246i9M0dEeslyEaMYQM7rHO-6o0TCZC6s-PSW7Y",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Cómo deben ser los datos para trabajar con Machine Learning?",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "F-UetyW39EDV2NG54JiPJ_4U_OJYiiGkHOygSqCiq2BGtOojPBMwrWWTVgCQh0mLnPV8KMXZu3v5Z-zCMA5-e0uq1DEcvcuN6f-sCiqC16KZS5Mg5AAOxcw-m6ZKXIbtIaY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Limpiando los datos con los que se entrenará nuestro modelo",
+     "duracion": "0001-01-01T00:17:10Z",
+     "token": "XOUqiXxt0s7rhXgXo-SAE965hoFFfTOr2Zf9dw7HWyEtuOTMEzwJZRRl-MPLzZD6aVc_xYdrxhSjgJOzYZjCVYtBLdYN6S4yvSO5lyeArMAN-XPFgOV65XD-XQVtkWIcOEE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué es la ciencia de datos?",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "deC2MiVUgAcCzPNExy585fBcmYVSOIvazRXrnxWrIyVJYjhV44MXBCawUrU5w5UvZBOpVzplBNM7A8vNaXd-hu7lOo5LX7Lxj3ENqu1v5cuT_VkH8vksh_Du4lHP9gFxkuA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Python y R para análisis de datos (Parte 1)",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "lHlDDezW6qM6L70sx_ZnBo979hnP-mge2lP2YN-DxsUnWJ7FkZu865dF84Qmfd1oTVs21RAqFKQisQam16WrfHuYQFfvM8_eNlny9SBfBOHmI-o80vvh5YRfvwRGX3WAAwI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Python y R para análisis de datos (Parte 2)",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "XEc2e81IHsDKQiUGNTVjw1xzJJvYm73FLdWzm-YuJlrJmdjJGZ-W0Qok1M98XHUfSKMusodsDauk1PzzcvVmdXPKLPrYkElIDBRPLcX-pQreWLj25BjfsYl7Hx4wktwhRzM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Tipos de Machine Learning",
+   "descripcion": "Machine Learning es un área de estudio bastante amplia. En este módulo aprenderemos de sus dos tipos de clasificación que son Machine Learning Supervisado y No Supervisado además de conocer algunas librerías y frameworks que nos facilitan el trabajo de diseñar y codificar nuestro algoritmo para Machine Learning supervisado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué tipos existen de Machine Learning?",
+     "duracion": "0001-01-01T00:15:23Z",
+     "token": "D7gq7Ttf5ME5jvEiSeM3fPxKyweLkrtk4K6-cLDXy5bBoNGUxW6WoDpMtBvE_D-ur6ofk_J01fSUhdXsLUSLMYQqOK3lvE1EK1QNrNRATmcL704Qg5yfw3zowH0S9ujHg6Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Algoritmos de Machine Learning supervisado",
+     "duracion": "0001-01-01T00:14:03Z",
+     "token": "JlECvUpAkpfRbG54ERw73fRbQ7qCsgczHWfOLYKwlE99m7nw0zmaBNxylGUNzGDIS807ltlDQ48KpHMjKw_LHJv6DFQvDOZd_xKQcYZweqeC8WZRsmkS47bP0Et_zaPpMkk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Algoritmos de Machine Learning no supervisado",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "aKvS7xxk_L-I-zL3AT_UTf5I-JvnSyM6bOS-Gj6N9XnvvwupE36lQFGtIsjkWwh6vbYl1ZMuVSw3tXUPQDTboIsLlr91q-WWt6UfYXWDxGaXjP9dx2GoOZIWR0H0xA8AG28",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Herramientas para el trabajo con Machine Learning supervisado",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "839BABX5ETSqFAYtPDiFcN7CM9WE6kFyQwQlRpQN1VLbzcuU0l69orkJNAyVyvfPtQuZtqnEcTnTVD7gMX7dD80NvPY7eYFwow9E42HcrqgGH7XExPMWW9oY2QivQ92PYQ0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Manos la obra: codificando algoritmos Machine Learning supervisado",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "v_eDKwXxcjlB2L05z69gZuoyBD4N_kWa98oh3sHKSEJzxoPtaZb9oiUQcwX-Q8MQVEAzQk2RQvL2xxjuVXILyyBgG_xsnETmSoPemyR6WlhDEidnStcRafOBVkGxDdULhe8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Evaluando modelos de Machine Learning",
+   "descripcion": "Una vez definido un modelo de Machine Learning y entrenado con los datos, es hora de evaluar su rendimiento, en este módulo aprenderemos sobre diferentes técnicas para evaluar un modelo de Machine Learning supervisado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Por qué evaluar nuestro modelo de Machine Learning?",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "9IdJu5stAchDvceuWE62HDEoKP69NgjNM91fnztMaFcu4Pj9NARmlwhtRVCqFL_8cZI1L3DFPhbJiQm9kndhSQrKEDGls_r04jzhaYXii--zAw4Gxwsy10IJKxKggUu4mys",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Técnicas para evaluar el modelo de Machine Learning supervisado, manos a la obra!",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "E20Wymn2Ys51ckA_ky9yqiPe_3bfA8X4PPk8f3kKs2dGnxRgiSP4Wi82mlsb8hbjI9RnLRqWDTQxa-QJ---lYYO3mOHDAnUXqRHqP8yF3RXNTPh6rTL9pAmpYGCTKo0n7Qs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - ¿Qué información obtenemos de la evaluación del modelo?",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "Mf-POKGe8FPjhMpbzRAdKlRqXVZ1DoZB6JTlmcolCJBlfWTsiNtCGBYgsV8nQwwVKIU_IkDBIyDJvlXrhMcaIesKx10DiK4kL645LkDYYbfjzy0s82VgXDibwGa3JvCxY2s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Nuestro proyecto práctico",
+   "descripcion": "En este módulo, repasamos todo lo aprendido sobre el proceso de trabajar con Machine Learning con un proyecto práctico realizado en python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Guías para el proyecto del curso",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "JZ9cvzL3RQBc6OfvK9WOFxuuKWKe6KcaEcJKem2hgz1Hxk8c7V3v5g3076kYRPpu0nFXWusLr7wEzWBzQE0GTikn3X4kT63CNEV4h6Ox_E5CNlVQNvGsf0Sqbtf510Yahls",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Revisando nuestro análisis de datos",
+     "duracion": "0001-01-01T00:33:30Z",
+     "token": "3rsVGqCTIHi9UfIuQerUm75Rw2TdYN18PfJUhhVeFqF7itvLK3gFMmMpDCtDLtKJTCBQnKCTRymHAMI2EQYY1M1jRrq7VQCbovW_h8ib2VK3dxJz-EFMDK6v_QLqs4471Kw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Probando diferentes modelos de Machine Learning para nuestro proyecto",
+     "duracion": "0001-01-01T00:11:39Z",
+     "token": "XTLq-8Z-TmXeA5FBS1szh9cCQ_1COBU0jV9KsnwI8-T0tBwFHgPvhrJxScGskUYG2WI-rH6rG6jANaPSwjJVS0UCYKOaBAHperZSvNabmpDNuzGWhwW5u4SOu1-SgOM0o14",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Evaluando nuestros modelos de Machine Learning",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "UMkkSqaJONp3lV3prdWMyuyM7uY6kwSJ_WXleT1361OT1hRT_QnQ9dUpqmfOqKjEe6ue5E40b03ngDmQFYsUkxtCY3Ld7PwVn3hTShrcc88Y2g1d8gpiX6BwZneiKd4ddAc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Palabras finales y despedida",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "aRV0oU1B5PlEKISDglelaI00WpYHivVmz7AwO46Y044WUkLH0iNowVKDbxNZBOSDAvG99Ebs_g2Pya2e7KTAmnr4aDdU9o6wvBRDCfqnePHtEQuLjmMfiWzetMYa_VJOZm8",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-05-06T16:52:14.386227Z"
+}

@@ -1,0 +1,167 @@
+{
+ "slug": "canva",
+ "nombre": "Canva desde cero (2025)",
+ "id": 7234,
+ "imagen": "c6dea1c1-1439-4ed2-8c67-5de592531a22.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Arrancando con Canva",
+   "descripcion": "Crea tu cuenta de Canva y configura tu perfil",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción",
+     "duracion": "0001-01-01T00:06:19Z",
+     "token": "794VA7kDCKfZQgTYGdub7JSb-YeTaQLUmc_o-PcgcCTEnefpT47DdO1-y_CUb2Xv3yDjusmZa4xwGNoliNtGEaPmxr5KbJcRQmYWvYtwJqtSOW4OZi5kIiQbSO2b1Vg365sw5cew",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Cómo Registrarte en Canva y configuración de tu cuenta",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "K1P4tkzF6AM1gBGUN0ut84-FTcvBMzS587EhecOizU_z79ehUjzymqqYv9m2WKlG-QR_LaGgLJWp3M0ZMHmMjAODPz-yqfQEUkf5yR2SEIg_BYTlJRn0PVInE3xeZEuixLYBp4Jo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Guía de Inicio: Menú y funciones básicas de Canva",
+     "duracion": "0001-01-01T00:21:05Z",
+     "token": "Ahkid382pUXOQMLr9z_jvLNxPMvbFjyD8UfCYwSeHhdkINuAwni7Z4oyibENRfr_pKM1YYwX0kKg1LdxREn-qeNyrxJaJGJqEZfeo4VMPB64UuRziPofOc7DRFkWHQrDydyAqXfM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Canva FREE vs PRO",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "_1uDJG8pT65eiTAzTUCUPf4tkxh-WOeu2YBOrwOIj_iK0wgxQnUxF5Eprh5B-5jj7y0MBdkuIJ_CxT_bKCw4PMPduV2lLcV7OxlumMt7HcNGOLwrVqGv4AJ_qX-8rOvkndRAafY-",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Diseños que aprenderás a crear en Canva",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "616IiU5Ad9o2uMrjLfcXmVQa2O77TjOCbU6gKt4xtC0eeHr13ar04wesB9oi7jcsseYzURnqfou90yO6-ePfl0k-sFw1BMfdvExGf5mkktOuaM60wUFzJ4sYyGJ3fG43Qa9xWrEf",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "bVgFIfIR9TxFvYUvvcQ-gm3GdE_X0VZJTXNZEb1iZkVOIqj6UftWIzEh9JSkf_fPvkYgf-9qhD_PWnUD8EsSOlvo9-MTOr_1os5inK_K3XMZQhwx8FuvzmRIUg-uYBjaa6lWjrhq",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Editor de Canva",
+   "descripcion": "Descubre todas las funciones del editor de Canva para que puedas diseñar fácilmente con Canva.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Interfaz editor de Canva",
+     "duracion": "0001-01-01T00:26:44Z",
+     "token": "pEtnHG6T0sRfDb5qB34bA1zC6YZjMQtxhEV6QptL2eEtbxL0SCHTE0ik7nojv3re1eIuPV7UzdjSjczSJef1gL6Hogr5vr8L710Dzd0eHGwS_GwqBQvyyZInpO6ovINer9Q-1zMV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Personalización de las funciones",
+     "duracion": "0001-01-01T00:12:44Z",
+     "token": "TDvFodKzLFWYucMw0uiRA-m-RH_xGYWOYxdHmHYZQd63i-C9pOWCDjROaAiRv5qvisWhu6_Bn9peJ7qL55I24VVczXWa5fTLpkEUE9AOycuvi9noZFOjsDTYBZmD2YHb8tmYemYN",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Opciones de compartir y descargar",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "WWwFK0KuAicYlEalnAfXLkBZdqMe4x04QCLFqL14XL-DpH84m6AKgPZeKNbkTI1gQyFbbqWvfPDOkI8PqMBvLA27nIqTi8gA6ksIWXFfgGqyzA0scSv-aRy4N0GZN_aTxPY0zEu_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Ejemplo de edición de diseño básico",
+     "duracion": "0001-01-01T00:11:16Z",
+     "token": "B9hS6xNTL25FMIf7qXctFklf7V7x3-ImUjLsXojdJ8M6rFjhkCSVH2z9KwAB4xsWSZOsr9sLFiKysYfBnhmRXZa0Hue8_P-2HqxCauYY3AIYd7hSHxUpN3xXZ1HIeKGnnguKn4ni",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "p2GUS0158USCC98mIvaPV5r3lhy0WL8VDeLzuDgajob9yFpuqaJHr_BVnsJKKaJm74wj4PXwC3iD-h7-Fvl_2wnDMW7OBJ4Ny0oL7sCvVSs5UnRcnEKNu5ylF8DQy28CCKNLrSHj",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Crea tu Branding con Canva Free",
+   "descripcion": "Diseña con tu información de Marca añadida en Canva para diseñar de forma profesional, clara y con estrategia, aunque no tengas Canva PRO.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Configuración de tu Marca (Versión Free y Pro)",
+     "duracion": "0001-01-01T00:18:46Z",
+     "token": "mMKLOX0U2HFf5RjLQM1u7C-iX-7XwDtGLago0G6D0vx-S9TgCrW-le4cq2OvItd47EKJ1ZAXd2grRqEiqtNNREWuWqzSrfrD5Ji_stf2ylJEnqeKGzeh9bMdLMcd5HJGD_iUZzxt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Crea tu Plantilla de Branding",
+     "duracion": "0001-01-01T00:16:02Z",
+     "token": "uS-C2P-tPULPa8Aj4lyRPP1fAZzOlLZh1CT67_J684xgeu6M8IjwQWlOTfuutoo1Cx8PbPyt4SR3AK_K2jVE494YKq7-bNIeXQuKlghHw-6NpTN1xvAF_6NeKY9AdPB2AXn43Kjf",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Utiliza tu plantilla de Branding para tus diseños",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "kBq7K8n2345-kvUtm_xGQheYiuIjPPstsbD8wx6BfP4yd_HkmzhouDctNZoRKotHzclmheCnaKNw7wwoQzleYiZEgZT3-8QvECNzUeva4Wnxot4Etjr9mt77dzGZbdxwE1A6iR9-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Adaptación de Plantillas a tu Branding en Canva: Usando Free y Pro ",
+     "duracion": "0001-01-01T00:19:55Z",
+     "token": "qa-UiEvKwLF81PGuxrSIshMa6rH9jeg-vrdIUWWhKHpddcPoUqNN0sD8MYyly8Q9-HXqJDijCoivLLJYBcFFltMcM3v1QfBfoz27KLXB6W1vlORqQ7FDYm0H5hDTaNUiQJbq5J4h",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "M_sq2SkKflNqshw71xq3z25CpSXa24YPyyBWFVxnMDT0viHHMSH6Ob_RO1HNDsf3N-HajEywL3eR66P8ZgLYdgxDiau3bAuzuV2-RScH8seXEvqZiwipZ8FBCr4qzcfIFnIrxuRF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Diseña en Canva",
+   "descripcion": "Vamos con la parte práctica. Aprende a diseñar publicaciones, presentaciones, vídeos, presentaciones o tu primera página web paso a paso y de forma 100% práctica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Diseño de publicación con tu Branding y Mockup",
+     "duracion": "0001-01-01T00:17:39Z",
+     "token": "nmNKgvRff4Ux9nS2iFKY1X9j1KiT142m3I6WwPukF356N-gCys_Zt1bCZ8LWS5wjEmSxTwiFT09a26hZxyxzs5PGjevaagoiPkphD5BfVawBjayi6Yp6CEdaZyQ4wfHIPGYsMfoL",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Diseño de vídeo vertical para redes sociales",
+     "duracion": "0001-01-01T00:21:24Z",
+     "token": "O-fvRJcirdt-l3Ja4HbtDxrU281Ue9yw5GqkdxvDD_-js-DeHodtY3C9F6R8XPyHR_ntd6xoW402g1jThBhoRxohmaorerDvrCYQdnig7mlfUh4zTP43317VGAPc1C0D5t7lLIFb",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Crea tu presentación en Canva",
+     "duracion": "0001-01-01T00:20:07Z",
+     "token": "PYN77xN6UX9lUsCfaSYKwU6PDZughrSSK4AxnUgBJzNK_-4iSHe3yS_MHSNZEYYBaapl9XG1cM1xs96qzFAr1C3GqJM5kwY9bEExQdxWJ1HBWIDL8fSQOjvtZYNO0eT2wtlFu5uw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Publica tu página web en Canva",
+     "duracion": "0001-01-01T00:19:24Z",
+     "token": "ZSiWNaPMQMQG7INK3dmi19ELwCKoT4qXfKOa4K6Wnsuw-CfV62EOmwhuC8crAe0JX3x9BOzmVp_SPg67Z-UgszXrmWeZg0DNPqZf4BiUTG59lA5KX0QL3BqdSHUOXy1bjsBrhSeA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "psC5ReU7mvl7XV9Jwd_RceulmGA1IY6GUwPoCRext_rNKmbbHqnC4rtNwIJHGEuczoVkGeecSDuYq6gI4P_98-ESw6rKevwPiCkWxhm1GPKCTdKtoLE7vy-dKAN6Sjlxxi8A10aH",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-12-11T18:28:22.559104Z"
+}

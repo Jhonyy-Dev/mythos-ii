@@ -1,0 +1,173 @@
+{
+ "slug": "miro",
+ "nombre": "Miro, la pizarra digital para trabajo remoto",
+ "id": 2086,
+ "imagen": "e80b752a-cd89-40f7-8815-f37d8c83b424.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Primeros pasos con Miro",
+   "descripcion": "Conoceremos qué es Miro, cuáles son sus usos y aprenderemos a movernos por su interfaz.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es y qué puedes hacer con Miro?",
+     "duracion": "0001-01-01T00:06:07Z",
+     "token": "IrtPBrWdej9ChUM8PWTQzA2Pv6_0Q3Mmgl4P9QX3pOlS_kQl9aid5f2Mh-ztg6Wyg0rOeThJe02vI6086WDm6_490Mq6xQO6msij7ELfIo2JyAgpO5EcUbNgohbCHbPKcmpzng",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Interfaz de Miro (dashboards)",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "i37HcuCBBHLlcEiW8NugnaBmwfmrXugRDGpBTrYJfk-sdOQWge5DmE4jsd-H1IwVURIbEJ5oI3j-b72f7Quxe5CCoDbzmbMkJo_fdJeZM5OZAAU7JuB86L3gPzhmfLC3MxaNdw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Interfaz de Miro (boards)",
+     "duracion": "0001-01-01T00:12:47Z",
+     "token": "iWISvuofYkyJ2etbpzxZTgqIg1J2VEyHE3QusKiRVn0Evi1d5QD29tG0ks4TmnLx1tz-jx7pUmu7zdueStSn-ITbRiOqz3TSvzL85VtrqdQdKTH4ELlaRehKtj_EQJfkUNRw1A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Cómo trabajar con Miro?",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "ESuRjfUwp8H8Qu_nP1yedDF0fh_-azBQC-at_IJlypsTM48Rv4ne6CTfC_uR4dAnVs0_hrBFzpbBYz8MEnAzfji3hidAsFiQ1s3r3374tgX5nhfxf8Vy3ZUCF_EPE-7plS_wFw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Apps y planes Miro",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "8EsHjVJzcC8LkIHN5OvXZ5BzDeRoxkU8DwyNfvs3SnnzbkpuGZqHejDwxKjBX5AZwFW6bT59gsX2AKI9Z35uRTEFCNtzpc7scQruVQQJBY8XvwrldH2M9AJE0i-vdwZHQyl81Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Herramientas de Miro",
+   "descripcion": "Aprenderemos las herramientas que tiene Miro para crear contenido en los boards y trabajar en equipo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Herramientas básicas",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "TAnTe1XxUWSutod3GbeBjiZz3KtZJQ0NcJJx3fyEmi9XhI_079waHETyNVnkOiqvaFe4yP657JWTTQTBqj50ImiS6Su8uE16o3Lwn7F_givkHucL1QzNzMU26xO4IpiGZd3tDw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Conectores y sticky notes",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "j6WzG2Yv-fTUgMscHuvQVo4t4BHlLnfgp9olO_igNLXo4vh_RlgpT3WvtlZeRZfxT7ceK1QytLlU-Drq6q5omk6hR_eAgLC0K1J9gMBNQjFQuAGLJPFVhH63d8G0wUtFYxnp0A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Insertar contenido externo, imágenes y pdf",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "uw9KoB-hoMBQrF64js-bCx7D-7btfbdq_krG3AVy_cPodr7IFg6-joAYbJ4GSDHY4d2M3v0Nf6DcqvOMg2af9uchvU7oWuj6S08R32f_9nGsctdO65knYDiCl5d_UIIh-RhLLg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Trabajar en equipo",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "S5OkjhDeM-xm_UQRfv2WVlGgQp7QkCeSVYe-SRKgzs7hdTLqfhzCVVgEFH-OT5CuI1A6fjU3BySIePDsoUNOOLYgqB30VQNKrrcfmzYMBPzFAaMXQL7tk3yWjoTOazFj-GBUGA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Escritura y dibujo a mano",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "NCSDuCGnTqxiDsqtBzWIn_Xmv4ARn3mKJwdOYZjGadWgWFB_Kg-rgr728z2lXiOVesxIi_J4LXent-cd4z-zeLVwZ1v-r-EzzhWdLDQWeopIyaN0UAWHICFadionQdKszn9ntw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Opciones de elementos",
+     "duracion": "0001-01-01T00:03:59Z",
+     "token": "WjXuYogHlWUr1zPYltkKvPtP1XjSfrLW8HszGH0SDTEwMGXEjFFT42D34UqUayao-4old8q4dUcHC3ZDuVphs1iaE3Awy8c0RTBfo0RrIZ5RvTOVXPLxKBZk0fyQbPiJayXfGQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Organizar elementos",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "gvZ07r6wUpR2ofxztniDYQgkG5cM-65FRm1PcWNHxSWE5pK9HOSBSGCvFFQsyd0WDAE8uVxe5WYId6IpkwSkjg0981_yy1ymFsRftBild9i6NxdNSc7sfZLAcLEyRK_AgmO-NQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Usos de Miro",
+   "descripcion": "Aprenderemos en qué situaciones Miro es la herramienta adecuada y como sacarle el mayor provecho.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Reuniones",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "wJF-M6W9-XzyzyyR92d1l5jZ1jzM4SAATft4o6N8r1CRKI8kiZp4xmbyoCgDwAHbXTQDfW6dU3myjcEciWZlSTpBkZ54SLoDtR4rE2FK4E8SFu6HUQvT5-Ii-OOUX9dgibns_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Brainstorming",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "j_4q7Sz2pO0WgVPANGeN8o_B0XeNAU8KJ1ikCSuQTu25skxLNn_oSIYn3Sn-64yJtd9911EkoCVML5IFg9M5311TlUExr1M8Hc8mr0QPeE3OuNyD9T-jT-zNcaos4Z_1gxqLwg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Planificación",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "XqGMeRg9WH-ZqG2RcDckx3ev2ebS4HsIlTgOE30YEYJuA_7jnJdn5vYi1Lxe3eArxiGIuhTIe5tHjnPwydVIMXgBnpLnzspdlBs5wyFVbWREC9FK9ctGtGUtht9EEpis6okNjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Investigación",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "9bfQEs4RM5yIXnu9Ajy_rOSwHlAVBYu1gmeThpXxif7iQZaH1mIlq7pwGCD4lMqr93zCQRoBiV2IpR2CzMGX0B0Scyc_YyWnY9oYdeg3gkyo1kQd5rsJ5Iq5FWUmzCtgseI3bw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Diagramas de flujo (UX / Desarrollo de software) ",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "qRApRH7WzYQy36oW3o1aFwiQjCt-vXGIsJaMsLfM-O56bnzojvQE0amTu8BLHaz81ieQsyf2F9CWFBYuT1TdOCxr5gp8PSjdb9B6vc-7Qf5nYCXLYDGDodzPl8gs-QvI5mhUgA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Wireframing",
+     "duracion": "0001-01-01T00:05:48Z",
+     "token": "P28J4qJBXXoZn34LjeUU_Npp2PBiDjaowVKxymIlK8AQ0aiLIUUNPzcAln5DpnbYOnMP1dwm5ld6K1Utc6sZV-MPgiq7Dvtdn2RwFD5x4D7KRVsLCoEdyPs-4BcRj_WMW3CV6g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integraciones, trucos y buenas prácticas",
+   "descripcion": "Aprenderemos a integrar Miro con otras aplicaciones, a usar y crear plantillas y buenas prácticas para ser más productivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Integraciones",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "lNWZi_Oalt0ZC_QNswbZfXFS7YhiOxhBoy9ZslWpNTJaKovFAGzj6K-r2vp6NI5j84JF5cz06_yW4NJmpr_pD54raX8f6lNNqrgSexv5DsnSOm-wohRYkPbAEMkM7DGhTp_jGA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Plantillas",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "O6-60llh6lEHLVU_vWmW5AFw_k5idrPoWZ6qsSdlQm7QtpsMgZCdyVWAf2Hjh6oK67GD7cT8B3a4MIfIWYNKJ3bdN_36GpmGJhI1dr_mbUBj0jRBryQz9HcTqQbk-uGiaWFmkw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Trucos",
+     "duracion": "0001-01-01T00:13:07Z",
+     "token": "BHC1z_KQcquUlfxXoC5BOXFXXxzC3v12pi6p_U37_6DXSUY320js416OBrGPHt2Ci9R1UnHtY486UdTX7CdZW9zVbv5ZrbFOGc9SLKvPSfTCAW6fPmttMvyp-a6Ak6eNj_Hipw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Buenas prácticas con Miro",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "I55jms_hUQphl9rBvocnHkOebXgZiIo59UzQbs1n4VTa0RQIa9gjC-_TdFBdGwPSHAHXYVt8EvRuhkYzAV1aXqIFq3SzsqGxK0RyQFm_ipV0yMp7pZHagccVZAu0xT3Pggg1jA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-11-23T12:59:12.572689Z"
+}

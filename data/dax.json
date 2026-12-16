@@ -1,0 +1,193 @@
+{
+ "slug": "dax",
+ "nombre": "Power BI con DAX: Análisis de datos avanzado ",
+ "id": 4462,
+ "imagen": "a49c221a-256b-4404-9cfa-a7c8a4311f82.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Analítica con Power BI ",
+   "descripcion": "Se realiza una introducción a DAX y su potencialidad para apoyar la analítica de datos dentro de Power BI",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Qué podemos lograr con Power BI",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "n4BNodooHlJubQcsr00hfTz6TzRo7zmJekpRkbloAlidQCfNaW4NJ0qHU8sn04x8zQ6S0tCLimgYa5qZxlHOiLt99AS30fjk8ayNmnIYkF8WRIBtt_vcgw9HR0J3-H2WoDXE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué es y para que sirve DAX",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "ZbR672zJAfcslt69jz__Fnp9t1WmM2NWnEkGnhEFpY_SKkBquUwkVCfu6_ybCVOWTU1pLnC04OkADjzZmwYEPkRCPL2EqRProfSKmxxiqsGJyZTN3VJvAaYlI6sZ8GRIGBPd",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a la sintaxis de DAX",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "22gWApnXv6YfvdmG5HvxWtKI1a4Nr_Fci1dttiD1-hYMv4zcl8L3gaWX9rbg5d2GqFeNcWP31OVUgcZUFOI2_i0nkn9ylqMLYKQFMe9u-TwUcaNZ56aJWYl8VZa0xykubJpt",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Lo que aprenderás en este curso",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "5mQOsKwaqjIIzHy5Yr8w1Lu5Q6g2Xxw_hPVwxBnbdSsjdhGAfzaUC3i8qJ0Q2jF0qee8TL2q7wSSwtB2uCLM7XLiVz2U2COhfQGfEzam9Xl4SZgBpJtibKxsIksNh0lUGS3W",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Modelado de datos con Power Query ",
+   "descripcion": "Se aprende a preparar la información en un modelo dimensional de forma que se facilite posteriormente el crear nueva información a partir de los datos del modelo y poder desarrollar la analítica de datos.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Qué es un modelo de datos",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "T2afqIE5ZmtuGUGb2hkfIr0iMfU3tQstl0DZcImMHu1bVlyiKB7iy10DZ217fM2JcTp9siX-AKjZQh03hpBZywygs4GJZAMkUybEW1pVkFrTPA89yui9pyGyTZLoqWy4soST",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Cómo crear un modelo dimensional a partir de una fuente de datos",
+     "duracion": "0001-01-01T00:17:55Z",
+     "token": "TpT-5l0lIx-1I-PdkJWC6E_fi4p1F79SE0MlwJc-0mETp5RFOSj--oO4fWg5M42wcBmCGjRyvsS-yosQJFexsGEOzvLTBiUoIwNqGOYG2B8gUaNhQ7Au0U3G3xxvXIz5nNIa",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Cómo crear un modelo dimensional a partir de dos tablas transaccionales",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "IO1vm9q0SEcOVdTaZCXueMxG4zsgOZyLsf0t1Ml4zBj-xQrjf151DgXU85S_SjzL5IGXzMUP7ueWUoNh7MgQq0MKuxQpb6GnnXNujZz4Fhtn-i14SLNzPFGc05kL2bAU5gJ1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Preparación de datos y creación del modelo de analítica",
+     "duracion": "0001-01-01T00:19:09Z",
+     "token": "MoWWzyGhMBuxeriZWsPpIrhY_pFZquwIaiJZ6UvKWLopZ858R5uWlyldZ5P5RtpIEoROXAsm3k2gWD-Sus35GbHCeAM0CYYvHHg-eC_6b0VAV2tRQOXC9Jeryzqj9h5Hkzz7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Visualizando y ajustando el modelo en Power BI",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "f2Am5Quc1VHT3yd1_lDw8FJHB9TXhqFR7vPMcES9yAl2ySVi483gn8bDW82gvc2oinyfp6Es86JlqpMvzgEFGcsubrKR849XCrgJvw_GVpRyu32ACJFdanN7OGq90XKQYjp0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Creando columnas calculadas y medidas",
+   "descripcion": "En este módulo se comienza a crear nueva información con DAX, a través de columnas calculadas y medidas.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Qué son las columnas calculadas",
+     "duracion": "0001-01-01T00:17:04Z",
+     "token": "PTO96-_xoVOn3_BD5cibqdl6IPRQU1sIHai54lDhcLq7u2W5nkkm1goecHibtmlW907Cg9TLOZ28iHCafTl_XhsoKGN817q6ez71CNw3IBG_s3uqRnmE1bKqPw6iO3iPm9iS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo crear medidas y cuándo usarlas en comparación con las columnas",
+     "duracion": "0001-01-01T00:16:48Z",
+     "token": "gylc43G9cwoFabz2bhbfbGfkdrGgsf7Y25HIJ2FecsD7CliaNqGUlclbN_wkZ5P7pGPGo2daDHM36umYdHwgJ_WZ4EUSwkYvcVxQjSSYnPqqhwgQnNEo35g0UEJLHJ3UUqGT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Usando funciones de agregación",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "wsQMDTGCCc2Euks2nuuBKvGgFEUVA8wckdVgSaH2ZRYcWlZdHBj1wEQ-riNRPod_LzQ1OU72_7muiRB8aVkpyqEMzAmrIVAYy0P_xGs4CkZq_4uCKGbZkzrhN1DKPYy7cnFD",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4- Categorizando información con funciones lógicas y usando funciones de recuento",
+     "duracion": "0001-01-01T00:18:15Z",
+     "token": "2P0J2n-xYCv1gYGa4W4uOBaD0TVjyjpwNX7obqAY1d4U97youiPc0VbdgHEp-GjbpNNhxb5eX1ZnFx7bQ0fEjaq406Nmgpt-fWQDW8ez4-VEENp6Djl9I-fFaqzc3ls8Udy5",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Visualizando los resultados",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "IHDvVSUYHhGtcLurEWCVQjSf68uwYNFBibgw7hCmrH6HawkGi4KAlFF2ZCm0iCnt8U5hY-1ql_LAP7M2wuCajT2ZQ_rqdeN67LsLCWu-8VZleWC5PxqaGq_UtYL6LJjFaL87",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creando tablas calculadas ",
+   "descripcion": "En este módulo se dan a conocer algunas funciones DAX que permiten crear o extraer tablas a partir de datos del modelo. ",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Para qué sirven las funciones de tabla",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "-Rqyis1BZiW1VaVl7_5KvfdhlBimjLckwCdHVpZBfSUQIA4U_791RI7FyWzqbNUrU-0fVB6z6fwQWMaqb3S8GH3hIN2X8BmaVbKBOvFrCJt0TEcmubCgjwa9Pc_cs0gb7U9d",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Calculando la participación con ALL",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "8wKBF5_Mo1appjy5QSBErjOdjJAxhi39dXDA3--D0Pad4PM1x3_Rt0L5HGd5k3ahH8X_1I4HgFqCL9gae7aQavWSJ4qsieYIo4w2Qhmnk442Fvi9mmZyQEyWGTiqzHAGq1bV",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Selector de moneda con VALUES",
+     "duracion": "0001-01-01T00:16:46Z",
+     "token": "n2699KcSUPGxboNZu8jLyYlOpnAYIiLsMfwvwIkS9NBTY4LDKByyqI-t__2t-VMBxMmiz0fqhW12ca1nW9KpiFCm8kzfcms5ee0MGx0Jxe-nLaieq0gqBZv0MG7iuSMOjk9J",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creando una tabla resumen",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "QWEK-PsffDoHWenYZeGt40gMcuWN_y8kRDga4NO3kKwes96iP6u33_qjjeoIjE4JS0prY5j1GcU5hOP1y2RuxBj1AaQESKONN6nC9ezbpjvAdDLFFvpa1FPM6icm-dC5KU6h",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Complementando el Dashboard",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "QwojgTr5tOxD_9UZlK1qVS2-VZozFXUVsM7iHARyExWdgVQJngBPqEp15oi3sbRi07jQLliK1PVWCroFJAMz_yb-hSMMBaqVqTlR6Rrr7HC2NEWvCVvdRepuwXaDv0lByj8M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Contexto de evaluación e Inteligencia de Tiempos ",
+   "descripcion": "En este módulo se hace una incursión al concepto de contextos de evaluación y se comienza a trabajar con funciones de inteligencia de tiempos, útiles para contestar preguntas tipo comparación o agregación de periodos.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - Qué son los contextos de evaluación",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "PGJR6SmV-zObZz2YXW1n9ekvj84lJWiIs-4ZF767p4a33fg5_j6A2MutCYjSsDPWBeuUS-96mBUN2M75hWiV8xYH4mHMoKmOKYobKNI5oycg6ugCNfOP_3RnJGVqEqVn_YBJ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Usando la función Calculate",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "ry73TKeRZgd04WT7-jRF7mHyhfJcBKLgu_fkY-5DU1USFPItUcAqXJkLRdOEq56B8J5EFyNWlFTQIKjSF1w1sJCap4sG7yT8PU6XGlY96Ko4v9B8fYh8y-wsKhC4b3nSdECQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Inteligencia de Tiempos y la tabla calendario",
+     "duracion": "0001-01-01T00:17:22Z",
+     "token": "n0tJqnLkfyEHziVLfm945GjuzW1DYBZnFX3s5muOnasa7z6eGHqHK4-_zMC8SKpQRl25qSXGqPtkk6DyDluuQ9G0-BMU8uUWkkrK1Q3SbZyT_WgXNXp655M5bLZ8N56rCQ-I",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Aplicaciones de Inteligencia de Tiempos",
+     "duracion": "0001-01-01T00:17:59Z",
+     "token": "TzHS_ULDYbYCRINJIBgC4acuV2lKMtHHCpJuZmRv2K2IYedAWsa6uEPmP-ydjIUajcQazHj08peIynstE91-xqNRphIUj21ECv58RyVQ0Tl_jdKeM71XjINJzoxEAflyVXWG",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Análisis del reporte final",
+     "duracion": "0001-01-01T00:18:33Z",
+     "token": "Nh50kUGZ4PjkrvoYvn8u_56b45SbB6CeIEw8QbPwbUHFnnFtuvCy47j5Rn7mA8UuI5RJBwBnkN1h6pX3fZtucxQO2vlZMqwDTYzRYRJ_4Nlm2hfRHaNLzIlpKYUeO-bGW-4S",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-04-27T13:34:32.484719Z"
+}

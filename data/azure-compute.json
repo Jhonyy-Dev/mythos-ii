@@ -1,0 +1,263 @@
+{
+ "slug": "azure-compute",
+ "nombre": "Azure Compute Solutions",
+ "id": 610,
+ "imagen": "5f643fb1-fc5b-4b0f-8b6f-13ce58d1aa5b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Máquinas Virtuales ",
+   "descripcion": "En este módulo conocerás como crear y configurar máquinas virtuales usando diferentes mecanismos, adicional aprenderás cómo conectarte a ellas y configurarlas para que escalen fácilmente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:02:39Z",
+     "token": "givyrkRdLtheLldH1NswlF6X8ScfVjf5PzOxvLvEdHekfJYzbSJboAMHGCiA_eXXWP2HrYf4NmV4FaU6ACdFiyloXue42riIiTeBHYk3oKwpYpEz3pZ2T_NETkjsgO7d4ec74797MuDzRekMnA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a Máquinas Virtuales",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "EZAATPqaLpWMD7D4yaaPSV4T3gT6342bfclHFkPSOb-tR1wsYrT7QKYKnVEu9FxEhbtEKE21vUFsHeOI9ziXwkAolHfR2QC1whR8o4cZXsU3wDR_pLCL-0WCO266wwtzmoq8i9zqAQ2J_XFc_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creando una VM desde el portal",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "aR8d7LTf3Irh8VuT-wY19BDkJaGLKhCv1aXnWjGVTt-7ctaxnFZlTON2nCFvMJ32il0puR7ND3mQOWTqI-K9i89qEueDZM-Tiwi0OKvYkts8gljb5APueq4f9MRAw4GwP_Y5YeiZ_8d5nEEmAg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creando una VM con PowerShell",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "xD3Aoc4b_DtTRgPY4sB2hb12CPXi430fPmjPuotQO9M96trzYUX-vbKeXKEKvx12gEVsBt3_y5J6igGNgR2ZU-z1D0NH9xBatbHcHvyOWPml7s8f-klR2htcxygDkynV6Pbpy9GuL99OFIDCvQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando una VM con Azure CLI",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "8FR710WOzVYNgrlXOVLT1Oss2KbZtDKZ05GVDbhhVB6-aBvhA0Ti9RbfY0M8MgkUw66bFa5wmK1Nu5mVE_hCtFn6Q6Y0pVa6YvQw6djIyXtWXlqVOvpM65BdUCSLUhhAWe7ZYJTrmC3wQzP_aQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Creando una VM con ARM Templates",
+     "duracion": "0001-01-01T00:11:51Z",
+     "token": "Vs-dwLx4sRzhJPftUq6EIXB1oRKooCerA36N1wwKtJesblESGSWUCGOYbrSmvIhlkH5_JWg8PLc2nSiK4fyrG6wMXovxa4H9pMYjpvhw3lIeKT2FR2u8ty1xSgWXtEibKX2BzqeB4HRlwnVD7Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Conectándonos a nuestra VM",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "KKQxSNbL5VmLXw7qhHEbV3c13i9GDaQnSh_yht2nkMNXhXaMwp3hiaHpHuw8sTWqO_8I3W5YpWW0FRSl7PPhnsEBvIEC6BQmSrF0Tt0sB0Oqb8IItBWRNY1czMlOHLoL3lcI0ElR5cMTf5Naqw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Imagen personalizada",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "jbYPpq1Sfy8d2TYRKjOuN3A91kPzwszJPJkSCSv_ztMjh8NJK1MjiINrOrFrrz5crECLhKdu8ZC4umommgNmm4waXoc0lUoA8C7Koj75zDKbjUzztkcKEs31_PxCU93Aqkq9XDQoRVhlLwTmbA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Discos manejados",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "7TRJDwLHoXgu7eogrev-ydALCy0wzLYjk0MRPxeJPl510sawyTEfFwJETvoTunPaLE-RW7_ALdvLioJFuVMzWpWQPXUsLkwAEmVP3m5GUwnx-2yD9fC5gkkZh10oKNPun47r8qWGZaU-pyidKg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Scale Sets",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "SFg7aoIC28f8XX-nP1PMlljANkYBAjoXv_owoSWOmSD9EsgLtQKrhedKlllD8In0I3EndYkQrzTeKWEOfsgjgza6k9alT9Zx-E-40Va5vkNWMccN7xgKb4qVDE-ilNwR9MCX96fc-PoBGrJNsA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Contenedores en Microsoft Azure",
+   "descripcion": " En este módulo aprenderás cómo trabajar con contenedores en Microsoft Azure, a crear imágenes para tus aplicaciones, subirlas al Azure Container Registry y finalmente cómo ejecutarlas en Azure.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción a Docker y contenedores",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "7CvWcTv5aS827-X0lOzBXpG-ZimIQckNJs3-OD1RgEXLnHfowtnOJM3n4xs8O8ZslFEi8cFXi433Yqk7A9XsbMY64ta9fMa6JzL4cIeXyJzk1xGTxYBBKhS0IIuLuiYOYm6z9iuEU5o194Ur9w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Introducción a Azure Container Registry",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "evQqYwyFbnzGxA-8jIz98e25MdoEp5gG_RmyuJo6ryvEskNHI-gcTWreZ13yqk-RuzBlIpylNagH6mJwXZG5VyK5y_dbbr_x66PTKxbD3f03qH2TH6S4xBvjMtzm5R3cO4L7g5TGBNnh8lij9w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando un ACR en el portal",
+     "duracion": "0001-01-01T00:03:37Z",
+     "token": "56L4Aw3y90RIjSnhNkR_dbtauvsQqkYtOwyAleAJnRCj04DIdmN9ZFZynHEWIMsoWdf74SqnCoTJmlX38_b1vRMrGbgRl8PoaaIUkAlzbJOeIakiJU_h6W-DupCfkWFZv_PqhJmHzB2-97EwRw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Dockerizando una app existente",
+     "duracion": "0001-01-01T00:07:56Z",
+     "token": "QMqxZ2IQ_B0sK7YqtoXmv0z0xINuMsd_vpEfgYf2vWQwZJ3yTnS-mf9tm5QtGV9yrYmvdr9qmhdVD7i7FBDlwfk0Ljg7CgCz_9Pd8jPj-NLBQ-HzAE7bgjoMrRaF9B0iuh-S_QQ0QP6TQjX7iQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Enviando y obteniendo imágenes a nuestro ACR",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "E07kApgrNTnyFGhEmkA0HL692tN64iSxnojnx4MjVpoi_QhJsCHPgtrqExw_NypO-V9SZXLdnZLKM74zuqpFcNwkoa6h5h1Ji0YZODRzxqVkNaYNqcEzN9NEsQVgABatw4Wz_RlU24EIkgU3Ag",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Introducción a Azure Container Instances",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "d9Hcmfj17sd0e_CFKuQQOfnFDY6YwTbBpvCzyOsqVu-VLl7V8zhzGSmRjNJU1RrXgoNtPPJIvtCnkr0tPsJj_PWbQ8dYHZmgFVOxycDAMiU8fwFlG56_eDlN8Ihl_oqrLKrbfk453MWa8vYCYQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Creando un Azure Container Instance",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "CKeJ2hcDwHIpf41Yaw1v8R_bi9dTXJIz9F1k5f4jR1kCeAhFf6NIdl3QwyofvzwOL-fCMAgBB4S6lesn7_-GYn8W-aQ02d59ts-PrN1gC6Rs79c7bSWiU1yB9Gb4DkgG_E26-GYX3rHzLduD_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Azure Container Group",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "40_nuLCCQlYIOZbpkpM138sdZSZopVMLDzURX8jtv_arJprbrI_GfqT9K_EPwjYdVSiqZp5aWDm7N24I7slxCQAe8SzLvLxYSpfKQMoyQLkKvCq-jNXxx7NyPdTuUDTc6ow3Z_985Mo4X0et4w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Aplicaciones web con Azure App Service Web App",
+   "descripcion": "En este módulo conocerás cómo hospedar aplicaciones web/Apis en Azure usando Azure Web App, también aprenderás a configurar, monitorear y escalar tus aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a Azure Web Apps",
+     "duracion": "0001-01-01T00:16:12Z",
+     "token": "MHodHo3iGnF-YJiP2mYFeFeYRm32JGwkid6IVrzaXIp1pQYzgn_R2FMhYF3r-0E42K-ZAYWzWU_NKZyEOe4667bCDETYHZryHw0uinhoaaK57gac68bLTh8JUK2amzVAeZFS-ec_kl9wa9laHg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - App Service Plans",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "JFdpkFeNPGANKmzUKQx0gaAouwy1NW7LCjNWAdPFg8n2EnkJiqjEP4zWOgmHAFGwox8RIU7vXruGOTxCnds7zEdtmVWs6uCRvg8KXk4inNuYzfAq89s-8CR-l2rbnN72wJ7i1xqndVhVaWfy7A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creando un AppService en el portal de Azure",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "03gcG2OXhlsrZWS1glMpVf8K6ME53F1aEFrtvoRauNF1GCZTtbc3zLHpt-H2A-gwatoflpsykhEJE1Uc5BPNUlqszDxscCAFW-5LOBjxdYpVgqSWh2XwrOFmDgRMeeeVmnXRykCANkvCptAjew",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creando un AppService con PowerShell",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "xhEngl57ZkyeraWIhSHjz3GXtRdJe4KxhxweeEYdbRPa44UNm3bZso0czo3ADM1007Cy13WhAgWF8sqvSKlTBDMNwNOVlGyoRE8Zx5QrvFu18VXoyX0Edk1TltKOVodJ0XgTsEP8gUXAoHP4fA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creando un AppService con Azure CLI",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "BJMZVMIHxqpDwpXrhyLWQxVbH_4GZf3UXM7dC2hT1ARjasVE_xlV4a0u6T98lPsgwh2R3Udjh_5_HfszdtJ7ipirRGgIWESCcaB9deiWbEbRLo4j6n7f46_IK6KvD82G14KJrzSVg8v-rxLq8g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creando un AppService con ARM",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "rlPj-bbTqQN-XkPMR7C8PKONkkOYQqyNynOfyu8noRk7oTymhGMAzXjR8F1AIY5n4HvVxJBhQtk5iqpm5J4h7Crn0vGhH1rBNOiLEzAiLeN7CzC_ZR5D1hL-KdEreKxIb-GR0Pmu-fOlRszLXA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Desplegando mi AppService",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "TYAQeNecNMGan01L2MSHRDOa9cnuQvexOLeuv6INFVklUFEHK_2V42KI4zQQrzvy-lkUhOosAmbtxF-JZtA-1-GWGhU0V-BojKSLq84LLsa-4V--y54aAm5uaH_vLrl3gDMuRGhg_LgZI2HIIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Deployment Slots",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "04N8ce0F4oN-pyneIEjHVIM2pj-qMv5j8UMKYzdRA1yMxQEZxIjGcvxTPcw4G7Yif9lIvpNWpQbmYwZQNQBBWNH3OVwfBpYuBw5TUV6HpVsqLl5-psWVt0S21oXaQ__H65ZiaYF9VweUIb5QMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Custom Domain y SSL",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "Ar8DwvZ7s5Uq1A52zWmRiohvvhHp5wTyHwHn0zMR8NL9icjU-F27rFCYbdHL7IJ9PYv78cSJ-AYMaLaI3nATPHep-eFBSJpD0qeuyZTlF86rzBS_sWDM6Dtt-a1QLtnMSBZjSTey7eUazX5PqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Opciones de escalabilidad",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "dyeZwifv-kl7AAPpt0ByxfE_wtNKRCI9MDJu885mkbqpJ8I3JcK7TMz93c-LUCpn7culoArDNAY2EUAVR22o1srClYO8C_-G3Sq-lQMn-JlIT9Pu3RdNEXHI617m9l9LgCzTOs0_EAxDvCyrzw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Azure Functions",
+   "descripcion": "En este módulo aprenderás a crear, configurar y desplegar Azure functions, la propuesta FaaS que ofrece Microsoft Azure.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a Azure Functions",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "itP-cT4MeGiZ6afTOK_3Dj5mnJfWiDQob_tazx-jlXqG4j4EJ0rCTK_XbdGtbliaQCNkuzr20epB5Gl1OM3ryXStUf2D_Nzf4EVTr0zTnGA_Ugvv_QY4AOqaEht4EgxX0Ewrf7dxc3HOfGha-A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Triggers & Bindings",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "JFJDo7I8ZIrRV2LfNQG0KlHyGmI_KWr33U1eBbSlAIOqYw0E0t3g1BTNPdXM33pvsOBnDKYvk2x8I96xjRt2ABdy7uSAIGyGDeFY5m-WR0K9sKRXFnFyeYM7cm_Vs_ROQkgsjlfTUSIwumXI8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creando un function desde el portal",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "nFGlUuTgnu8HQx31OX6L9_9LA4mBp3Cz6yFua9YSPr1_dzlK_YO7jnzSkgSg_yEZBTG1PlWHS9mg8O1OaZkkW_Fmx6yUti1CD86wEictZWW0dMfr-A50vyfXrRP6hQnxxRCGYN5AqZiih23_Ww",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creando un function con Azure CLI",
+     "duracion": "0001-01-01T00:15:17Z",
+     "token": "GQucFPTlU4kQ7cMFsoEwgyoT1mm2d6H40MbXtW0mz-vLHFpn8L3YC0mmtUT3wonslPuz9HpX9drpRg24uYIWOW0jufDjTAMNMz1RItUwApoZIh5rwu5P5PCv8aPJp8_uhSdUgCF65MRps2_bHg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Creando un function con PowerShell",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "TrTHQgK9Cp_wc1aq20m8rEIMLIQJ2nKaKvp4E-eEcxfr8Hz8r-nPCV1kIlU3HFaXL7eUKbGlV5EzZTyxcfcyROd1PdJ3sgO-_Ypf8s-wNI29KGdfuEFEUAt4zaauDLmVRlofk36CkmHuphGUZg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Creando un function con ARM Template",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "V5zzhuMJym6rebKoMZIHct0C2-qETEvMf4F6DQKxnk-oSeRryb5lNsBg2PunlLDaZeK4zk-tKNyYC9lhbilLb8KrHYnd5up010YEjnlOxZ4-jfqLozi3v6HTIhb1SatGD11WxkdU0LFpeeBwow",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Ambiente de Desarrollo",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "pbgftHESoSWAjWmuhqDSj0p3JC2Cu0YgIt0KngClD5e3dA-5rC_3-SQ8PXiTeit1G8jRJjSwJM2IhyN4DKZZTHPl7eonhLj0xdXWAn94sEH55hsbO5DQo_eLkhA4eCr5fxoV3jNLf_q1TQ7W2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Durable Functions",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "zdkZl--sd1jTiOfBq-NZOniddZZqEoOT6ral37L5TxZ-L7mB9-1-1UOu67KE46wqV221IOkl9h6hQWr5EviObb23DBsqfA0bENTjEGQ7BduM6X70HzD21FBulgvFfcYTqz4awXDL06fVFUj_jQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Cierre del curso",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "v3MJbPT9fLjqL80EdlAxYjIeRJWJ4Jn9l5u50VgesOf1EbX3yJF1qtg1yepykwuE3OxmNC267ItTTKgoN9_CAV9ZI_huY-bpEFRL8susxi3e-8aU2jA7CqnUcDCmxqB5g_Y0wYnM23arfdEViw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-03-18T17:35:59.03764Z"
+}

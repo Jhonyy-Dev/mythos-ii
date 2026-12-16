@@ -1,0 +1,385 @@
+{
+ "slug": "angular-avanzado",
+ "nombre": "Angular avanzado ",
+ "id": 6607,
+ "imagen": "f53bdf5e-bdf6-413b-80d4-2e58ed023591.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Dominando Plantillas Avanzadas",
+   "descripcion": "En este módulo, aprenderás a utilizar plantillas avanzadas en Angular, incluyendo ng-container, el operador Elvis, ng-template, ngTemplateOutlet proporcionándole su propio contexto, mejorando la flexibilidad y modularidad de tus aplicaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:02:58Z",
+     "token": "m8Nxe3CkM3JpDfXsRO9oseQ-r7zHbbTF9pHzAFUF_AL4rllYZU8L7ksdPeGbnFuF4_GZmgbFFCc4KmHCQHWpj5ELGBAWPujYqVA7nu6Y_F1VpSIUTVDITd2zJdubYMbLMn5cj9-LcziPOFhAOa3wF-U",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a Angular Core",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "9SHXlMyIuKP9yECHsWH0r7PKtP6n2ZxWeW7gybW9VlIsQaSx5A0jx08G79amHw9GnPceEdgyGD6mKsfrP0Nz83crTL2UQll4EzFqg4zqKO5MRpU6TE_D9Yoi_SlEGdgGf6IQRQgQnF0H3rBOaII7xOE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Uso de ng-container y el operador Elvis",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "whHjU3xvmYhxVmsGgIpI2A0fBCmq0sMmGxfTmjhdNeEqJS2OZvrUyGqMMXtxXBzvtfbB4mUys5oz4Ah4QPM6_fEmXUIBy3ySx3fvmWsLCjrO9vsNYV2TduOLSQHvHdovrf932JTYjpTDXqdMiDLrK1E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ng-template en Angular",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "T2NeC4q7xT8ia3bB2ufAa_fmdkZOhQHfada-HkEQ4vfaPcx2nkhQRq1SUHXQSPGLRFDre3LGzYsh8r3HiiLwd1WOBnYgGPS6h1mRy5ygLyApfmW16GrOZ_Q0dyNitsWr-45nTgNi-h7AS-UTDimWf2E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ngTemplateOutlet para contextos privados",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "Q-EstWYm8FCODRwrMeDnh_aqBS1LrRYwAmEplz6_f1TCgWFIxvTpA6rCW1qLe2S_f6NzLsqbeURP4irXvm6CqgtcJhbT4n0073fWQd7pelIcm0z5VlPjE-p43EWRGmj0Sba4B-MwJuC3RsBK8zqyKC8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Referencias de plantilla como @Input",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "sMqR5ojNSBolXj2GVJyOld9lcHAoWtqBAqgqw2gyQi5AtVTA9YqSI2_W-V0-xCgO4OTUGUDA5wN4xlbSe9RSz9QLm_mmPD2zrntzxFv20g8O8qav4s5jJWHr8QzggZMu3lSkepT9GSoEsHuQz88E030",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Demo: Una vista del proyecto final",
+     "duracion": "0001-01-01T00:02:39Z",
+     "token": "xeuwIdnIT_uY0COQGoWNC8BwuB4LAxt5LXVYhMfYttJiUDrm03NVC1Ld06LvMW5kDKqiiodVlRZ418_sdg8dY984DyhFzeGAUBbyxLJcyYLfs_RMQ-UpWXCbO0G2QX08FYdQbMtI820XLjT9f_s80CI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:48Z",
+     "token": "SX1D4PI9CMN4gQXgC5y4JmaPKvJucAYnWLtMjWTHx_o07sMPQvkZEB43aD2DAi5kbkOcbyE14k3z39F1qxbBjJig3rlpmsmS5mh3eSJzZMMaT1X5G2hguwEN4anjQZRYW2ciEN9vG8mdyM7X-hT-dpQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Consultas Locales de Plantilla",
+   "descripcion": "En este módulo, aprenderás a utilizar consultas de plantilla local en Angular mediante ViewChild y ViewChildren. Exploraremos el ciclo de vida AfterViewInit y las consideraciones importantes al usarlo. También cubriremos las propiedades read y static de ViewChild, mejorando la interacción con elementos y componentes del DOM en tus aplicaciones Angular.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción al módulo",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "AMGpyEExrtP5eli7erTcevcuvbtUlP1-_Wk0NanfICTudII8HQcL_WLMytEFTyTvBRYpxeKMnIW8JzL6ahSbd8eVV-mKE--FZPwe-Wd1IggEMVY7Ke4Dc5GmkLRMyLIDVgFq2V5t-4tyN4pP8FrbGvI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - El decorador @ViewChild",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "nZQSb-Ah3YM6MSSGmY4jSgQzioYVcy5GDo5mPz0LUm1BeTJpBwwAN8x0AF0ljaG339uUtuoXb7LPdXKNpNMhJ6xaK1rCUAP18Uq5WrF0gZa0T1nfjoHa-6QrvPXiXY6q89oTyW47d6SWoAinDYFnUZI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Formas de consultas con @ViewChild",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "7AGa40pdMYjhVCugAEs4FavHvPZQncP9NqFAnkq9N8jQm3vcEgWBksAnWdZcuj2xi6CFOm59LMKpjb3QwGDGnoCrlWXsbxpX8Akd20uaIi4CC089bPk-1g0aIMnMk3uKPtBZfHlq7wzF9FgecLDgOd8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - La propiedad “read” de @ViewChild",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "oY75QO4Pmd55HOsulKjMfjL5rZi890Q-lOxKCFHi1yrtz7fBR44Jn6eVut45JDEr9K2oXzyrAx4cQgoE0Z5PsqU4a1rNIJ5AhuzsIKyYPawVQELfuWqGy3UvVcvJJLEHXWhtwMxieBl4a96XZ63d030",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - @ViewChild y el ciclo de vida AfterViewInit",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "vyklK-IzQZiiK0VCobFbFUV0YfvbS-bMqxAR8E3Q-FpNAMV7_n4fQMSZtDFDtsn4hLRQcbAQE8kQJWsYM0bBtnseHqOYr6qGyA-H9zRJOCf2YkUsKoNmCYM1xjOpJZnyjkwkchEIPlQxtiGGSXCSpvU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Consideraciones con el AfterViewInit ",
+     "duracion": "0001-01-01T00:09:47Z",
+     "token": "z-mxk5cCwh-LIhR0pZZJQcZSTTSxddl7Oo246lEmAHfi_xnXjWd9X1eQAxiChbITQz9YVEEFHK5LeKsP3AoV_hT1_NkrgwTEelX889FUDRlarSgrHrpO86hrXdQohKi_8TBSr7FRIGtlC8WiKZR7bNE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - El decorador @ViewChildren",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "jk18-bTvso-fmxRYq-_xlUDXvujtedpOlc1rHyqWBih4YLc-4lG6GOxa7XN33IQTLZFUU8_fkbY7ZVzOQAu3OAtL_HhAMh793WNM-SJjbu9Ag-7S4i4o4qjs0i4oTANKedDbGow-M5b2R-mjoj7e5MU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "jbAUWyTe9vXolNJRO6Vm12Bp0RmcgcHQo7adZkZTPbLV6PXHpU8TrYBhk920qguKW9zd1_qZ3hpv0zjE1aJ6UUz40Cukjw4J76zyDZbbACTkmj69LmPFx65_PqbnSTIXz-T3ViRJoPvxsnItyFdcMTM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Proyección de Contenido",
+   "descripcion": "En este módulo, aprenderás sobre la proyección de contenido en Angular, incluyendo proyección básica y parcial con ng-content, uso de ContentChild y ContentChildren, el ciclo de vida AfterContentInit, y manejo de contenido predeterminado en Angular 18.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Proyección básica con ng-content",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "zwBpCECFRwXQZDj7mjsHTw4FVFbibSbq5AKpOI9G_225ioSzke2uWeaxN34-bDtm9kk5dzyUKha8Yz3uucyPP1NVj7GskAA8ZBYyi39631vZD7SKex1svqr2m4nWnK9IFjapJYN3zRH1GU3PZXX6Ewc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Proyección parcial de elementos HTML",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "D_oPPG9orNNcOhjGUlnce8749_mxkOKVC_gD9z0woL2uqwQH_ZuTtEMGKCuY_0wWydykAQ3N9n2KN_Y9XC-ENhRo0wP5RSBgEoKlNvHyzVW76Oml8ImZXD1Y7Y0zWrrpMnH48Kygc5dhieiQKpjOE6o",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Los Web Components y los slots",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "zdYwc6MT09gtthKIhV4SX2T8fUihhJY0Q1nZY_vuD3kE22eDwp5eDn8CLtQIXVc9vaF3zGjWGyR3aPJn37weTzy80Rt2WFCFhvwW-Li4-EOCBB18our_8Vp8JmK7nVAyon_M96yqFOOYnYlTc5JatPM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - El decorador @ContentChild ",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "EsxLCuOxFW8bC73N8i-OmBciwY1Blk1tLHjduFsyvsM6ZDCa9-caXdWNKfryDxQY0-8i5hr21oSXwheGKXaO01jmETU_s6nuD-BwUKbDYa8AtsyI6iuZJvaIkqLPDqW-ioc1lt3c6nENgMVC83nR8c8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - El ciclo de vida AfterContentInit",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "opdjOVTDXpalqHpV9Rw8RyCdKjVrYgxTYVZc6c2R3gU4y_HOfBrEFJuIUm2t_5mywTKgYcSzqhaOIBX9TaM0F17tGM0vrWUjaWh2tCBEDJ9hDLfy6ZV8-iBWraQX8MoadgdcKiRfhYQtOHwCKMhH0nQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - El decorador @ContentChildren",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": "_ZcWuDVuAvkSCDe9Vi1ItdFASKWrGTIQ85MVHLyAkxo7siAIaFYZ3swtZo-0IKBu6va-E-KcJfyzV5KKwpHQrvWMmF5dX8AQIrGTp5cWe-73lvZjZ1GDjSuF9fo3fR_2s2KtwBvA8FsVCjqfUBs4YMk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Angular 18 y el contenido por default de ng-content",
+     "duracion": "0001-01-01T00:03:49Z",
+     "token": "s8WsKCzfBn0ubFFB-neS5LPEh4H5SXdAwytQ45Dnb8-4wg7ez1XlLRBAT9sLEoPteGd92SG11FXVzhaMBAe45PHuQr1StuzIHCrKluHVP_G2CLPnjJqsaGqGIDMB4CceaJWteR8d9bBXaT-jW1eEovs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "Xx2iy0dWLuzIzGabqpVMGHo2X-gGrA6W32jPnMCclL-Xi8zA35gjaJM1cX0i9yYpRbigC4eH894TI--4vn4dQ8wOseeg-GnS0cKzTKpFbiVUOkw0bGE511AkRBuMsGKkgSw7Yy2d4cxv8g_EsHmMqFI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Encapsulación de Vistas",
+   "descripcion": "En este módulo, aprenderás sobre la encapsulación de vistas en Angular (View Encapsulation). Cubriremos el encapsulamiento por defecto, el uso de host, ng-deep, host-context, y los tipos de encapsulación de vistas (Emulated, Native, None, Shadow DOM). ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - View Encapsulation",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "l_l8QA-hQTwl3U7Xrjm_Z1wgC3usuz8UHCTahJAh-OALFILLL2Zowu5V8svprQgtqzRqf8WGcjaUEtdJtXbldG3-BtbV2CtX4iSuJviV_QVE2EdMRVvM0tPFoEM9aekANe3AljeVYBLCk_TLwJBFeHo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - La pseudo-clase :host",
+     "duracion": "0001-01-01T00:08:59Z",
+     "token": "pr94f-lpRVA4meEAto421kBqLUdyf2zRQlWYeQdy6c5loqfZQe-ivUm_fRlEXeF5PzGKJ9TB0toxd1E3ATKgFzeLeH6aQ3gbAsDeSOmvHKOfsGc7hYkVBTqmv2BNc0zSI1GRrkO7gK81lq_WJyk5Auo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - El selector ::ng-deep",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "rE6i_ShbN6h-ZdB0JPi6YpioDfv0t8WeSfs3PgaWclyckb8k027NoqQ-RQQDVk942dSg3uTmYoftwYRAbRhh_DNszO3rXFjCtSmaTNpdW_AZmazPifoCCCoelxAsd2pNkitPVXVWUrmXphbQyy8fDh8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - La pseudo-clase :host-context",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "SI3W4mCnHfph1B2KCgmPrTCO15kdHYVYVN7cjChvOaBzNRkfkHelS_fBa0n1VmXhfGurFt9EmZj09gVyB-5-INE77cu8m60ezqhpz_50EKd4qJ2XTXA8XCpHsVfGrnza3kIrggUscgwEtrDScx8n4KA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Tipos de View Encapsulation en Angular",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "L5ZH3XaMGPn2gj7Jv7lPYS4JNopnlzcU02OFx6YUgkoH7o_G_g-qnT8p4EDkzfj4vpPeYim8ctAIaTvmqO8bl96K74Ut6DFEQTl3J7NKLfyflizHFeuc1vdsD9S0oPLAf3dfyJ0kepGqXnlNsHGtacg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:03Z",
+     "token": "vcwCHCCnPly9oCgrFcla5u58A9iYyVcj4p5UUUwhfLP3gAiKHq4DTxFF0Q7ea2B3U2bxslNUXR0IE51UIX9b00we-c-X2IszFwsIGaJTWSyCCxqvl7v5T8BQ2K1GYqwPfSaSUGsFfsuWoweoChBvoTA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Inyección de dependencias (DI)",
+   "descripcion": "En este módulo, aprenderás sobre la inyección de dependencias en Angular, incluyendo la creación de providers personalizados, el uso de InjectionToken, @Inject, tokens con nombre de clases, inyección jerárquica, servicios tree-shakeable, y decoradores como @Optional, @Self, y @SkipSelf.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a la DI en Angular",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "u2syIGi56CCN6FJH_ZYnhaf37xST6UBJ_VIFoO1Nb7CtrNQWrHWxhKEjjRUt8zZRr9wvSwwpUP0LjiEuScvSfGKUPvBPl50PKhJmGXVxy5ZpczMzAw2QK0SGOHNWdquyYdJ7-hrA9tyH9REgz6U56n4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Creando nuestro provider personalizado",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "M6LoQNfK4UeEwBwO7QSJ9dl35eBNZOzxH3-jzVVVDOLB0yOqaFveimmdZ0M4tFFScteuAphWL0UAkZ8uEa4gAXKYZqzpXcD2PbdQXAHU0nUCmFMvNX0X4vkWyzDTF9Uum3clfOeNllTpH-kucFZ2SrY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - La inyección jerárquica en Angular",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "BGpKCFuFvUK7pmyjhhRHaECuoDTyeT9LX4DugsEXxbCbBoHerPVAbI4hEUV6ZKROl9ek4nswtObv0WKzNMvdBUghRqhdmBYcGWntW9hapmvdqcBekrlLrYkxOClkKCVjTNDwFkD1rnD7ER8qlcwrZbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Tree-Shakeable en servicios",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "gPipkEuiXC2tObvsc496erK6HeAr0fJWmhR3_JT1s4keOMC4TyRWxqh3CS2xVdlmfIaTVjEss5iQVSSzZkN8uMiZlWow7zJVA3drZruMiz6MI5u7Rps-XwUN9c4RPXSxFFC5izA106SSeSB7yTUzsAg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - InjectionToken personalizado",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "3J4gpI9K7cM7Okm9nODSyUSjC-Ps-Gw80vTCTTkTf2bsfRL-BBvjvJJXjgZjKQ_AAyfEcXhi9wKUIAfkvZv8FdSQGaDLcETy8zDvNlAygUMz0QTSnxDyPTLwSW_jg2baD2VkCxjGyLWglw88YsCWhpE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Decoradores @Optional , @Self y @SkipSelf",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "8pedL43LN6Mqs04edBVqGNwF_1enTkMTga9LdccXoWm9SmuKfAr01V45mPIshKn9CEOlA-ZWfWXoT3X7vzqtR0kHIIPH1fucyYqsE33nd8kwXwaWi3TuXODl02je-Y_t0RP7oXDDZxi_1h1Y8dKdHVY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "I69JDGFV1XwwS5n17mLu1h9JxiBQ4k5My8ICnohT05xgfkZYP0eNzYRKylqlcu9XgRKsHOK77lQtlRwIiriJMM84ijgFJsjaDeGHUYv0bNdJZBfQw7d8bTvLVR8jk6DZl2_b4tx2sMwFwNhZ7pH76gY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Detección de Cambios",
+   "descripcion": "En este módulo, aprenderás sobre la detección de cambios en Angular. Exploraremos cómo funciona la detección de cambios, las estrategias por defecto y OnPush, el uso de OnPush con AsyncPipe, y la detección de cambios personalizada con ChangeDetectorRef. También cubriremos el ciclo de vida DoCheck para un control más fino sobre las actualizaciones de la vista.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Fundamentos de la detección de cambios",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "7xy_cxnsLTd7IhaNI26ddGaQpr_zw3gxSXSy0W7MCkH_5KYpU5gAGPJeMzSkCJhQREKpMJsv-x8XPkpxRlLHAnHdQUAFf_PGf1QILK35wZyZ0_lSweQ4lnElgpQw9iCn-zmXeVtcmjOEusv9gE8pbSM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - La estrategia OnPush",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "b3uO12FzljzwEvj43g6KuhaJuQQ0lgaJeDFc_njPYrHWx_0KFJNvBSWJ29MUEEmGotZzaZ0R33aQGuUhs3isqNIzAEOjx-T4A0F6zOb8GXvsgWm91OnmolWkC_B9R68U7k2hoOCBJXc6llKFgofI7qk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - OnPush y async pipe",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "5NH6H6a9kzZoUar9OvEYHnSb9CGdVqV56BE8JP89uZTvtVISEf48xGwUgvSqaFObsX1A05xXmUDCW8rfKlnUnj8jMktjVIqOJGXgMZfA2xelqi0nBLeMz5Q-Ce4EWsdNTi7n9we_H1p251JMoCn1-dY",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Detección de cambios personalizada",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "xSSnClU6xx6GKrl3jUqPYk-CIqB7m4j7VPZml3bTW0RMNgMqjQWE9xnCp0ZxjUiK4ZFocfnjCWpZ6JJZPPucU7sBGO-TMWaf2ZBM7IMrho_Hyv-NWV3xR1QqbeMcj8c1qW-vKJgH05zfEsUr9yadtg0",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - El ciclo de vida DoCheck y el ChangeDetectorRef",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "gZmqskjIl86ib0okoLLYCY5djgDrgdRpg16oRidIy7pdVJAnty8OrF8qDwukEVEE-b1TyYQE3Kl8O9oBruw64WbS0qrTPeROXu_LbFVnXmUZB38dNQW3SkZAvtVY4UkwmUKVb05PeeXfDslSE7IEKbg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "4eoEB1bfVbva1jrNfE2JHpcwIRj6FKMcGTCBoXVSw-bpP4ZPln0fq_xCEzKAzb9TibELSGxHW8J4ZWVtm6jzr3iR69NX-HY95J9HsTArZH5HVKjo3vSqvCbLlQXAK0KnCKpnXZ7YOKulXR_prpPMsx0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Proyecto: Mini Librería de Componentes I",
+   "descripcion": " En este módulo, aprenderás a iniciar un proyecto de librería en Angular, configurar Tailwind y desarrollar componentes como una card y un modal, aplicando proyecciones e InjectionToken para crear una librería flexible y reutilizable.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Introducción al proyecto",
+     "duracion": "0001-01-01T00:29:09Z",
+     "token": "OaMPJKyqjLdb9CZwD2DcFdIGRuouLOo2d45so1KYT666TRREBqcFXsct7pOlp8OMmvH4AR85fa7oLA51WuINDIVyE5iOiylw3k6gv-t32yk1vkgT6As19LUf2cF5jRkXmbbMnaZVODNvcqYvNSegzPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Creación del componente Card (Parte 1)",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "pdngPJ5j4s-Ha9ZYdyEjFIKqcxBgvJXz-onc4YvyFgad8HMqR9J1xTzl40cNNkEI8SN_QOJNj6fMcOiDyxev3c3P1aq8YGVi8wqFSfSZ6epTorfjUJuMc9kw-Q1eeIPC5SrhYsEZ2nBQykCnq3kxfvs",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 -  Creación del componente Card (Parte 2)",
+     "duracion": "0001-01-01T00:19:04Z",
+     "token": "jvtq0-TkORNy6glXMPlIYR1aSR7mwljR1V5nI_J8YJesP-R1mld9NAAQIIAtjzAMU8GLZ7Ykm3L9ZShAuMCbPAlPwuCrmCgJSLwlntEqj0JcEXbFZNfPNX7hhDA_UuSq_CR5Kkyq2o3SI5ZF20SoU30",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Creación del componente Modal (Parte 1)",
+     "duracion": "0001-01-01T00:18:20Z",
+     "token": "-Ek9jkmo82lnPhTfPuqO1hG7y9RG70-NrP_BwtpydULxSMWFzxQ73cScGWmMdYmxAXXnWAX-19tHzTbhrEH0RO_22cLdLew738X-AFel7mG8jA5EViUTmqTdRovrqQB21kDdR5pWZYzSMuYX1Vrovso",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Creación del componente Modal (Parte 2)",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "bSJiy8bJYNreX4ND4Y_auyFoemOBGH46vrGwCBlm430ay5Vl1kZ66IpobTBdXcs4L9_YkAGPcL2LPmi2y_1siC4ZEByTQdcezQfpWYAL2NFUtAeK1pyLy0_OX8w5Zrv4All3rLcXMUaUOoLE-8tJDps",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Proyecto: Mini Librería de Componentes II",
+   "descripcion": "En este módulo, aprenderás a integrar Chart.js, crear un gráfico dinámico y empaquetar la librería para producción, optimizándola para su despliegue en NPM y reutilización.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Creación del componente InteractiveChart (Parte 1)",
+     "duracion": "0001-01-01T00:13:40Z",
+     "token": "nrRZLX0YkXoKzALzWIqPVtobKZakoxvVT0_2-GCGczzNjvKHEiX6FSRgP_2uOHBW49XOT1U6RG_kFgdQCXu3ykBnlpktqpAu_LzxU10kSH0Oj9AWi4JFmQZToUjfyxP_J6EE2T-BZk0Re9Ai7rgxj0o",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Creación del componente InteractiveChart (Parte 2)",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "EJwY-vZYWFTCs6kGhAngCBcY7BWIW8sNS0LxWUwkAaJToAs9MTN7DxpNFGlKnhDmFxm1GMjeQt2LMlNzehzmBZyv_JO1UXm-RIprEG-kkl9Idi_sDVtc80vVpW8HM0eV-da71rsxvSsYdkyaJkuPam8",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Despliegue de la librería en NPM",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "2yu6jtWmA_Mkb2ciNrgS7O_41aN8eWHh6n_-v5_hLykNYfxtVisiNdT9EpoPP6cqiB7AjxaPjo93hop2h5ORkkfYvljciwbMVIAu7yOFlbQ8Du9Q_l1G9IPnZIxAr7C9xSc8FWMQtxfazXjPuZJlqeA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "xZziLeqDhTegOPiFedcCoajBmEMudsZua7n-htlm2_FsvPDpZwHpmwUdYiizn7PlftfeY3jHwvJ5tBEV-TvQdh8Ox-K_1c1eGJFH6VkraXg8fWYxh1N76CRyz3aE-9BgpVdBKZ777ORaP6gALgNC0PQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-09-06T16:04:11.823743Z"
+}

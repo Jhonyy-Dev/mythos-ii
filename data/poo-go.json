@@ -1,0 +1,185 @@
+{
+ "slug": "poo-go",
+ "nombre": "Programación Orientada a Objetos con Go",
+ "id": 235,
+ "imagen": "bd8b449c-d796-440e-9b2d-d9c7cbd79862.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Estructuras en lugar de clases",
+   "descripcion": "Aprende a usar estructuras para abstraer elementos del mundo real o ficticios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Es Go un lenguaje de programación orientado a objetos? ",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "s9k4ATWvotn4buS4I1oEqexetONui30st1KwOSPX_0ldqv4Gxrt8bvvIxEhD4CuMLPpx2cwnhRvcPwtMoy7PNWpnlhKzr961gEVKXvF7tSUPCbHHcvNWxV_3yh69kGQc39Y03ug1",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Abstracción a través de estructuras",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "DNK8iXsMypkcL5SohKzHDZZutjrERQcDtIKCp_sKcRiIvDN4Dr-CsDPkG29j3SW48YTc-HmbZbCUAWdFH-FiBJn_DBPVspAnXRZe34H53jpYUGzz6sqJG7v5I3PXTtBCW0jmYHfO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Métodos. (Parte 1)",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "qtSafiCqL3BuhGrOtA8qqL3IClwcfN0z4HyUHyCxmAFw77Z9fYCFlol7tmQUUWJL9em7HmVeNysMMxUkKtBlBzFcqGpL992S1lzliQgfPsz0oUln6oBntLLALP8NyUq27LqBkzWq",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Métodos. (Parte 2)",
+     "duracion": "0001-01-01T00:02:29Z",
+     "token": "g762vTI-aVLb4OiQ1kb21pRjS1OtFIc8QU8cnRLwMNhelEpgC39U3MraZqzrNGbiZpzQkLGobxXA2rL349zBydCIGKdpkqeIFTJ-fEdsxOs6X4EaKthkUSIQQ_FwXv8RUdmcO9F1",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Métodos con receptores de puntero",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "Fd4C-pEjVSdfbK0h8Z0W-BcdZ71cbLX8p2dh-s2S_Czxx5goabShjQjv87otUbwxX_MqKGCVeWqv39KocPMPf7DF0A4sDgqUDkvBki2CksinJcmnJ6ylwDwQBtUKMRTIzJLGg5w5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Encapsulamiento",
+   "descripcion": "Aprende a proteger las características de un objeto contra modificaciones intencionales o no intencionales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Nombres de campos y métodos exportados o no exportados en lugar de modificadores de acceso",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "GjvgQLWt9_QpTLsnK20lArAIFybbOtVIuPIgZv494LMw9M5PNdM7JHNtbaqx9ydgIb5m7ZwWVNG9pqXB4cGbSlHEdroVSSGgSVBKrbU-DJI0buG7LEvZ41AqTKYqQe9dEzzkMLSn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Función New() en lugar de método constructor",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "EmeKBMd5m318BwUa02IcWz0vZyGdnFiiS3kc8qMXnVINTcK-eyaa0UJn5TVg4jI4PJITvb0_mcaT6cZA8FatsF9X7tqfWVq8lURRBw0B1PWkgsVVdSYniz2rC80baGBABoWjNXOr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Implementación de métodos setters y getters",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "Kig0bk8oEGHjVs_kS5M_R6WBtCl5TdR5boJWe7zf4rzqCamT5tCD7oihsAmym7YS7rxg4h2bjvOkVEQR5DB0zuasLEJ5Qdgp5S4y89l3kF4AxEff5S3zJDi-AIdr3WGSjJYUjCCA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Composición en lugar de Herencia",
+   "descripcion": "Aprende a usar la composición en lugar de la herencia.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Por qué no hay herencia en Go? ",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "QSdcmdbRy8NTIYLnhEiEsw6MarT3Y_6f7qRRbVVaOKud87rCMvS0Vi52hnuQBE0joeoa1r3nk9MQxqTW5y7qaKu32w5eGXHeEiqrrDzmGlNdPap0PkV5e58Qtb24xi2qZGSuTdi8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Composición de estructuras",
+     "duracion": "0001-01-01T00:13:30Z",
+     "token": "igu2UfTxOVK679ZfVAVLSQyLNdgMnvZCf9msVqXH0Z1_qW4cvrH4LFjLkB0xfvRi41xFKLHajVzzjIEXjdkfgfjo_E3eN0MXeUa9HWEi-nvwWfJ25VvtuxjdXlLpOM1p1_4smr3k",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tipos. (Parte 1)",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "FoFFY32aFdzNayzX-o6td9p4F4hpLrKwJkVlpDL3hsLMR8opOkmA1jyOEozWQzyJRJGQYYNJdC0Ma6wjdvY_nNMuyhqw7VP8J5Y4OZWWlXpITXvfwg798s_RusaCBktP7B92vuv4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Tipos. (Parte 2)",
+     "duracion": "0001-01-01T00:03:02Z",
+     "token": "u25vVtP3oemN2iyECCrwQF0dr3hmzxLt4ep6j6il7AzBTBK881jFZNXWUZ8AtRMvxV7tEQXmOE154myfJhTxlT1zFurpe4uw7diflU_fUPN0DQTtGk-CUZUZclZo6BmuNs84Dqnj",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Tipos. (Parte 3)",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "NVCEQduXvn617BJd2WqrQTqmt2RGMugHg9Rl8IRdpC5LUycy-TjHckq6_v55ElVFqpyCgO3H0tw_1ablwNip4NujoItEwtq9zxr56qEmTzWD6XZQYBygcT3RmW3Q2dtyebFX7Y-H",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Cómo embeber tipos en estructuras",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "evSLXs7_Yp_65RwnkABf0tL2folrO7Hz1xkKU-cvShFRHS-186R1EhFlB3vUhbD5qGyv7DjbVUgwHfwxUZHKpZ1iXLzogfzcy_BVKp3o1JIzKnZX8rZYnIkexXoo9WZtPIOoS5ud",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Sobre escritura de métodos",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "QslzOabJCzLvCf03MrxWvCiqkQj3DUGNzawKQyTuef9fa5qyWyxNOvCrFaF65lmNjZhVjH8Gx4vX7DHn2wfNRqJ-7_HHtG200xlL01XAdTId6JHrvBvadiksO1NhZgwGCFt0b5V2",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Polimorfismo",
+   "descripcion": "Aprende a usar el polimorfismo a través de interfaces.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Interfaces. (Parte 1)",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "n3uJVkNaA7njcRMgmChreaqyNcmiq4sljk9TBkSf4EzMOv8_ElYUeKYC03WpDiBMq8qf2ieGPy7W_vNhJsUqehysFZKhB8uYmaFalRi8EQKTTwcqwyb63GVJzt8a_S_M45qO1EXK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Interfaces. (Parte 2)",
+     "duracion": "0001-01-01T00:02:44Z",
+     "token": "KUBHiwhE0SKIrktVYwlNSUd6ahOew7oK6LWJzJl7_hZPJ6iaiBi1bwUoOLIXb9uHFHw1wEGE2lZacR2iSxk0buSHwREZEPwALNr2UkNaUTrQzOvqowu5UBEttb2yPnkgoziBlXBV",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Interfaces. (Parte 3)",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "TxVUtwMBsxkzTUbcxHJz6yt2ENqS7rPYrL4f4eyoRTY0Y6Thi0suCH5BqDaIw3u595RjiTgk2zrXAY387LwqzjMKDfrd3A0Hdfquoyf2Yz2qKCZD-vwkChk8kJj8V2Vp6fD_tH34",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Interfaces. (Parte 4)",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "7C-ZPdW-rIgemAIDUdXFrGccJzJ8KQ22PzI5UFKDeP6GUB9yyq6b4tDPk9dehxN-_usOzS0nunHMf_3I1nn2OvxKuFMWnP7LrvzfOJHjzI-g6S56280MGPs4rrqXz3_J1uq4acha",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Implementar interfaces usando receptores de puntero vs receptores de valor",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "fhTf7ezJhzeJTJNYLLMGytwqYntzD3c3kLHVlwhuyYMuzVUObQXLW2M5Hezgbex4DMQ5WWjKTSI3y0eXGRWAWUyUml--_TjPYy0XrzJ2-mSernGeDdMHaNjFT2MizHth7VewddGr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Polimorfismo a través de Interfaces",
+     "duracion": "0001-01-01T00:15:07Z",
+     "token": "auyfl0KnAuqQidSkjABat6MdXvKJ-NxAhXZAOlKdDgyKXxoTxR8xLrDlPjnr82q8CF6cTu-ISuDU06_japl9C59bAGl0xSlc6EZAfyI6j4D8hAYHnjGa-VEpnmdjbQIWEjHqibHz",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Empty interface",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "nqh8Q3Ma-XmqkIY_Wly8LGoSpLvEUxl-r3uiv7sZ9mgngVHDEVZ_mXQskTTKo75zW3qzR-bDps8JSfYe921IyPRumggwI6nXyC9oQSFHC8VV2Ll2cJpIYldgZadBKmyOB_BxR8U3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Type assertions ",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "yLHtU3-qu6WLCKK5lRYL8Kx4cNBe0yJ1ZZwgIroO-gv8Pz0BDUV9RJw94aV1H8hP1q2_XxlumF3lzz4jUjdjcGW4Ibc6iZUhm4jaJS2qWPuow2QfyCqHByssVLAa_54oWe37PXXU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Type switches ",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "qDa9Ld-oVOfD3dDsxC87gDyIbigKIJ_cVwrvEYIeWcLSYKologjfaaOeGt7Au1YfEYbXyNoL1PrRVKOR1co1JbcStsK1KMI9-mEZhQ-35gmlj05i0CIrobxfcycsfwQWpeL0kbGu",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-03-31T15:58:53.890988Z"
+}

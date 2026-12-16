@@ -1,0 +1,391 @@
+{
+ "slug": "data-cleaning",
+ "nombre": "Preparación y limpieza de datos para análisis",
+ "id": 1132,
+ "imagen": "28e1dd5c-b52d-4e21-8aa7-fe0411685b0f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "La preparación de datos: paso esencial en el proceso de analítica",
+   "descripcion": "Introducción a la analítica y al proceso de preparación de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué aprenderás en este curso?",
+     "duracion": "0001-01-01T00:03:17Z",
+     "token": "ALmKmUuk2ZzWYMzGGnkd02InGIpyaSVUF2YlJccmRQx5eIVzJd1jr4nCMeZjJErUcVfmzq7skuUytCjEWEaxuWPxFhUw9LtorBbvMi3hmXrAG8KzrHBPtZsZKuIn4Cpf9PNUiQNDRzOqDq4f8w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es la analítica de datos?",
+     "duracion": "0001-01-01T00:17:30Z",
+     "token": "t37NFTXtR5sBKtmcEu-Opr57MwcBJ6E_qfwaIISJg3tMQvbfY4eNxjbZa0YBfc-P8hImhlvfnSN4aOGUDO73bReEHg1OFToBrfe81tIL5soW7JUK2KA_EPBWrN5csKNS-7XIG4MdYWsZBwCh1A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Roles principales dentro del área de ciencia de datos",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "GPV3Qdx4k6lzOhM7N8MAfGlBilU8tWNt0lLLOpiYAlM1udG73hNujuReQkEYhfl5g4Zm2ZN3QhVXVj98xpy_o1i9Ix48Bis5MzWyhO1kOUffprn72M833fYQuNWhfBVoPcaUEOdeuH0iQQsNAA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Introducción a la preparación de datos",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "yeiV48J3kPXktVkaCX_n0UcsfBLayhAi9DOWvCKufYbgVu8NQmefNJN_eWDHh15o5u-2LvjfQeILNr6zYIGy6FVci9w1cOiqa_qk5DUsDCBgn661YI87-ly8odV-1kZpDqkSm70GY9UoRdN-xw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Actividades de preparación de datos",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "Q3V7oqJ-RPivCTvsawZCm2B_kJX_-swnmkxJgbCN8ABPpFAxKxlBdWeAbYELrAnfi2g12WCw_LNEml9Q2Cexqw_f6xs8lgpAAJ1gkuhMI-fhsqxyvc9YQe6QRJAAgbD49wy8q_iB4nstPCUj3A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Herramientas para el procesamiento de datos",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "goudNFg78fxKYq8UsEkyzy2F6dPiwaDFtl5yc9kesQuPJMq93DtunXHDs6PWJosAL_1zu_QooCzedDm57BhbBkzsyChk8THh7LAPhcvQ76k5uL-E1UY1NYAejXefAZ9oGBnstGr0XbffxFAIEQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Recolectando e integrando los datos",
+   "descripcion": "Principales fuentes de datos y cómo obtener datos de ellas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción al módulo",
+     "duracion": "0001-01-01T00:01:38Z",
+     "token": "D8PokGS3k-ShYn02-PHMgL6YIBb7lO6j0x4xe2I7Gi4B_MFLa-dJtf0xBu801Pf2ZfKlll6CZI01awOqRUBasKGc1iXue5SRz-wmfwn77aTgcnlVetJAKq8tK2AeR_kkDbEQ86rla3OrO66Uwg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Características de los datos analíticos",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "w05-L9BGTYJCZEgKUQOxXxfaZdS_QUiNelS5iKfoYN7ryU5iZOdqkvDo-ajHIhQSg0e2n3Szly_WNYHjtWTmLSIJGqnJJBfp_8ZjWv1nDwHaeocI4TNzWZMw_kjN7bT1A_57GaKweBzujdZZng",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Fuentes de datos para analítica",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "KKUJXDKM22o1d5wopwP6Qkjky_1iiDJfMEnTFaeVgJLVPRQWcxBTOhLimLSM-QtmYQPc84qGaS6WL5QUnPAfliK4rrfNynSHZy_C8OFbJp4oDBLM5QlWxSbdFM9uQBTOsp7HV53XdzCA3ghxLg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Catálogo de fuentes de datos",
+     "duracion": "0001-01-01T00:05:48Z",
+     "token": "axb850KzKR8tF_kHstxBlKdSg9fq5HDwKaNImRKr1h1Ac_veb1Upue7hwIZXOe1TrrNjuTngaroYJRr6yLv5UR5Lt5nFYJfnm5OQH-6G_pcRk4ebXGh-SqBFgiP-BgaS__KPrG0doar63rAiwA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Recopilación de datos",
+     "duracion": "0001-01-01T00:04:32Z",
+     "token": "h91RQy4jg8HUNcis7yqYxvuxfp13eVqtp-YOWf8pfOg2oH9dyWRgHcy00fLrYOzrgk5iCs9xuyWT8Sbw05jVma8Fx7wChp3OLhrZBKQ6GNb7MUfmXffe9kMrp1plyV4B09Yu8wHnBdwpxtCd6g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Integración de datos",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "zfYN0BTzqfRMyF7ZPbSKJagzcaCxIOafi3dt9SbxutSmXvokGguBhk4aPC01QjEjFWp9eZGWJz_iKUbALO328N4s0PNO9gdx1-XOAH2uMKbEGwiDhYxWCvSE5vGyceEBuyCTnCUxHhHcZZehSg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Introducción a la herramienta Google Colaboratory con Python",
+     "duracion": "0001-01-01T00:12:37Z",
+     "token": "7X_yzHe-epWqLYcNuKOs9N7jXPnLXeGUsrC9pCkJc54VWGIlibQLD_xU-P6N4ISiaKqfMWvjBuFVy-AmBrC5PbLFWuGH3mzwq4Xmdml8hN8hK2h_3vKW9ne73wsATvzDv59qYTQPC9-YzPQclQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Ponlo en práctica con Python - Importar datos",
+     "duracion": "0001-01-01T00:19:59Z",
+     "token": "hkCB_Ekb6_dkrnMUQ-rllKt16RVDqHCLKFO_smAk1USYbAVqaAycgVLZS4dU1EhmHscQ1kXb34r--tdrhRsskHCK7gAyUuKAUimV1rzqUIBhnoRYdHnfDJW96PnmssCq8FsbSEntrp_-GwiiVQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Entendiendo los datos y tipos de visualización",
+   "descripcion": "Un acercamiento a los datos para comenzar su comprensión usando medidas estadísticas y distintos tipos de gráficos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Entendiendo el conjunto de datos a través de la exploración y visualización",
+     "duracion": "0001-01-01T00:02:26Z",
+     "token": "gA37zsMVip-U5H3v6mpjw0nZM_6PBXj_5gCXOXFNOv7bCGhuSSsHHwC6XMchED3JrnJvSAutBjRJW-Nb75m7UfYE91Gen1TebGLtXU6mfJbzMkGSb1nDrBwh7h2ljoyV79Yi2nTo_52eCEedSg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tipos de datos: numéricos y categóricos",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "2Er6g1j3dEDQmUSFuGNJpzKx3_I3UFq-h3B42Z8GuoGAPZLnswGQWVuNJLCi1C_HV_snZEWw1AR5lLZkeC70Amb9I9x6henfn8U4bq09p2F-MM_8JFay_duLCZ7UopuIRlM3-c867w1WugdF3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Visualización de datos",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "dd9b83v1BXK0-sewkL-ApyWXBEb2wj6RJQZWHQz8dB10NPBLFIt9gOcTKm8MphhVnMfoOP-nx68_OviCjTnskwwArrXwDwX0o_jUA8p8SGM_XbzaUZ18kl7xgv6o8kS3RDE7Dpw-oTblxv0TZg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Resumir las características básicas de los datos",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "mlnR2lA00yJAjsAad8tiz0AlTXrOaBI6OgRo6-NEWGZRvYX7pmR4HZMHnogB9kzR4034Z1KWC3xaoZ7v0Ri0LeFJUsSmbMVEZTN2NsiQvCT7lwBZO00-2J71Wky5FsL2iOPNhT8hOX5bkqBYRg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Librerías para construir y visualizar gráficos con Python",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "gUSpVEj7w3p7e-5AdqyGfzK4xXckmgMAPO_AQ56Fsrfp6NoE8LA_WZlRbq6It99porxeWR-5dzbn3CYqDVmWrNZsrkFbNZ2OMVl0EMOU6JA0Z94HRKrxf09b8xe1QpL-89G_3Zj8cMleY9VBRA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ponlo en práctica con Python - Entendimiento de los datos y su visualización (Parte 1)",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "y4HVNAhXWLv2_iUZKrkg7GkwVChYO692UQ-xNyco3Hbrf9GbPUEapfo0SHYQyvOp8O3TYD_Ka6DSIkj3Wqd-wcMU8BsPfQasEdvX2XPzQAgldz33o47c0M_1p8J82qO20WyQjwjxWlq9tKqPVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Ponlo en práctica con Python - Entendimiento de los datos y su visualización  (Parte 2)",
+     "duracion": "0001-01-01T00:18:25Z",
+     "token": "oAo4GkWzOD4hN_1vbcX_hk5TKUQTxtHX84b-99XkKrf6fv6tk8wqiubN197t5er-pkCNiXFE2LtNm06s2O71fpipWYLwM7w7AoEPjYf32yPmN8CsvXOtPiKQEgOHBZuXCiI1SM77r3HOYiVjfg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Análisis exploratorio de la calidad de los datos",
+   "descripcion": "Realizar un análisis de la calidad actual de los datos y descubrir algunas relaciones interesantes entre ellos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción al análisis de calidad de los datos",
+     "duracion": "0001-01-01T00:01:08Z",
+     "token": "gIugVpfiBwORNQ44xeVB5Bgqtp9lSQHzaTNtE7GjQ6_8PjOPw636PNmPfJ2OnDip1ds0eeEn-ah__rgF375KQaEP6NBImvo9B-GsER5PIirJNEv7hKTEDr0tNjwZJsfM2p341AHXqBMTsmPmeA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Análisis de tendencia central, posición y dispersión",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "NtEbZmzzWmZn5ngsQM6g1sV9mtHhLTzz0SMTQ8se-8IJY64dA45SdOjNGMd-l9_Rcs167ssHBDdSOE_BYDK6RjXgRbgM5JQwcPJh8N2F2d-sQzKFH8Xpq1YlRwMIahjMDzPXCI4DB5eSxH3JiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Perfilamiento de la calidad de los datos",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "ptnPReWKYU05jOs80kGLCqaOyZIxagMfajnYpR8mlY_X02Iel-Mv2EfG5n_mPEYSVno47RCQXGQ3oD3wvhDGg7yMytLeJnW2JZSgUX8r_vBy0RO9gVW_3FE6Dv_rDuOMFKh-igqraUsnG0Sk5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Agrupamiento de los datos",
+     "duracion": "0001-01-01T00:02:13Z",
+     "token": "rXZ8EzbnNM3y7ZlMHPMaSJycpRB7THLG-KAlatVf3fmV64hGtnFGKtmvhKUXCmB4cuPW2R62dwjSGTUon-gxRnWOOeHNSMBa2_L76rgOhzixVDZPQv6UDKjPQFGvOdricOo3dEnAnt3ru4SEIw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Descubrir relaciones entre atributos",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "AbD4SIb4y24qSMuPWimSPMBRPweIQdsPNbqbnTO1rV52tNUT82SCWnkmAXbUlFyUlUIhb8QS7VKrsujnQ6lKJR9boU-W0CxgK_qiTZYTsI-SZksln6LMidNT3XNi4jFmpmhY1QDYBnvdkUfPuA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ponlo en práctica con Python - Analizando la calidad de los datos  (Parte 1)",
+     "duracion": "0001-01-01T00:24:27Z",
+     "token": "OlubaEsUdqY-_VogA-iqVUcJ9XGNbkGIZ12wdKUu9LIJ4iMphASo00P_NmuaFBXwxFnkatjPbk0egQILGO6lihA5TlKW5gJx7wvCrQF50YZfx5XZGPnVm-EM5wjOa1zFzG9W-_n-oGeM-L-15w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Ponlo en práctica con Python - Analizando la calidad de los datos (Parte 2)",
+     "duracion": "0001-01-01T00:19:19Z",
+     "token": "Ick2QZuahZrIKY0fln3sIGhGTrJrk6CyHigl7XlfYLZjMgCD_c0dZ5VNrTLLaWo1PAkApsISPxYEVwJRUg_T0f_h0lOVec_GBUjM29WHq-nbNgxL98QRaf7gcduXVHJoaFf9xjADrRuHoJ403Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Resolviendo problemas de calidad sencillos",
+   "descripcion": "Realizar la limpieza de los datos para corregir problemas de calidad sencillos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Técnicas para corregir los problemas de calidad de los datos",
+     "duracion": "0001-01-01T00:01:52Z",
+     "token": "vtzcGWObKms33DJ-O20WxfkEzy6rWj0Rfn5qdlQaiMUaCJCjeaYDCMe9cT9tcUocEadkpmqSXHFv9DHueyV0UG5W1TgJDe-AMuIPJvCb-AMU3EMt5TH_AebPADy0HT8Yn6eHgh87qRiqYSFtIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Formato de los datos",
+     "duracion": "0001-01-01T00:04:23Z",
+     "token": "u9pG4bkKZc1R9bqxQXaJ4jSaDb8N9hJop9r4CbiFUVpVg-_pVjhlJXFyDaTbpOEHJ_wxydWfFpbzXOT7YAM0cyB379JeYS9bBW8OoO3Vp70evdaE24IOyKo5LKSolqki4FuHiWFS8L7fouxUNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Tratando atributos con muchos valores iguales o muchos valores diferentes ",
+     "duracion": "0001-01-01T00:03:45Z",
+     "token": "zezRi-hOtCqqGKJodXrFGozcSph3mjEK-HiM6hCk4uqwtrJceiI5o_RuOcRI-GUCk_0bi60c2E4fb8PS1CQB80EocwUZT341Eu60f1NWNtuHhK2po_IIQYzTRE5Y6acTXa2oYaUvg7DMDbG0gg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Tratando con datos duplicados",
+     "duracion": "0001-01-01T00:01:17Z",
+     "token": "Dy45rv9imtu8xmGopCZ1A_Ttt29CcvbbY4udhHQp4AAqY4w6IOvRr3JnI0dGlMGF-0SSWuFFiY0Qj2kFUS1986r_siRCnOlY2mspQ1h8prbZ0pKvHDZCEZBQvtxmMMq4lhwY2sSnx6s60qN1uA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Tratando con datos redundantes",
+     "duracion": "0001-01-01T00:01:21Z",
+     "token": "4nQYJGFCpX0Nms-g3ZuVHSyIWO41jp9dEnzEAJFb6wKtoPa92-rDMQe3FOEKfgqfQk6dlvqYI0LCO_3cMpHgecoJNC7XHXBUXmrfDk7wTemwS-Z9Pf3x3GNIlBAEY4uKJhokM64_a7_mry_c0g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Tratando atributos no observables en la decisión",
+     "duracion": "0001-01-01T00:02:05Z",
+     "token": "fLfJRwLm76_uVGBgyYhKjoAk-F5-iai1-tf9je-_FbNLYSlyvYZR5r7fMPd3woWFFZFVgVciM9DZD_oai_IP9PlYM_XQJ0Tkyitk2cC4IpswkEZ4qwQ9sF4f1L_QVv87qXkwHzPt30JedeeIfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Ponlo en práctica con Python - Datos duplicados",
+     "duracion": "0001-01-01T00:18:06Z",
+     "token": "KIydKuknoqVgp86dajZ2buFgLtHN6LkTi7LMXJQSdbzNY-gqFh44lz1HHHyTXlENA-rIFuZ9f4wDspdfGKFhCJg4UgdUPwldCoZHFBSaLivpgMTbrkQwMLvHr21hfSS9P6Rfkz4CyhROhAMgjg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Ponlo en práctica con Python - Limpieza de datos 1",
+     "duracion": "0001-01-01T00:16:39Z",
+     "token": "1BCbq2joyc7mos9q3DYU97xoIq0T_YeKLUWdeRgrudfM5hTFk4xBzzIiZs4yghceyjlzE2ItFwU902n9fY34Q_ch0Soy65FY3bTWS1dKqcwTCfMvpkPj1Bmx2Ewu8o08a4UG48cMLhLh_qt8mA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Resolviendo problemas de calidad más complejos",
+   "descripcion": "Realizar la limpieza de los datos para corregir problemas de calidad más complejos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Tratando con datos perdidos",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "5WS0P-W6QuUQbZCqcVBtKrx6mESm16C9GyTEc-dgfhm_6D0NW2zbcSwU4R_olprXCGo3y3pUd3GrXERpbKhhnLkzmPb_PZQDvbO-9uc5ukGD6ormwhqyYPMt66MBIM05Y632ARBxNYvctO7gxw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Tratando con datos inconsistentes",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "ot_axznSsXneinI3AdWxSuSF-RlqHmbovux9riwGfQDqAKZa-ObzmngGl0CsXxBgnPaS5PRO4QbUIfNW03y3333LzeBeQeBiRO3sm5H1d575oxBBYj4FTwwqyzxYYU0z29LZbzUhzSyc8aEULw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Reducción de la dimensionalidad",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "CKY_0MsFzjz9-A26k0SwHLvwxX6afmp-S8ZGxCbT3Fgl3VYpjGC77F-TNM_DClZCQjpv3UCq7RpcsiP9NlwDvwJ5dpmOK9-RvM8x9ETBLWPdeJPaAZa2fh3Jeun7cxfhuEpHTlTsX3Hzs0PWCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Ponlo en práctica con Python - Limpieza de datos 2",
+     "duracion": "0001-01-01T00:31:48Z",
+     "token": "Zdebp5scHhl2dksUXGWvBJ1QhUqd1h5VCEpQHW4rAjlmuBz81DF6UjrNH_LL8RNDhFrd3wWzZD7TeEurcM1bJ3GnlCO4cLuyxPRUIxbpZ6Nam85boK71durzrA3x8etf02ZMkbSrmi8srh9_ww",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Ponlo en práctica con Python - Reducción de Dimensiones",
+     "duracion": "0001-01-01T00:13:41Z",
+     "token": "thFN0QNjhQbBxht6dxviWcP3vdIe5aDR62JYptr-tP2AycEo89eI6e0DOrcgXWuo9jfdZrLds3cIGoZSBrVu-T9vizm9Hy1u0CxYgYyX_Na7IE9BjhKEdDSr--4eQxUFQX0xHobX6lvaMlujtQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Transformando los datos",
+   "descripcion": "En este módulo se realizan las transformaciones necesarias para obtener la vista minable y preparar los datos para la analítica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - La vista minable o vista analítica de los datos ",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "3WH8rX6r4L1Rkp-K13NjK7rf0aqvkhsnrCxk09YVgIAnASX8HQ51AUoI7Cr9rwIPPmTxK1IRbqJ2lwfQjyqVJWDnw0AvR6597kMHdz1eRVNR_VY8Gf1ioTQjTpj-X2rUCEOV3MBBzpcFp7ZdRQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Aplicando normalización",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "KJcaZ3bbIG2yI2d120W5vOPSUymRemFxvbsbyhAdfHpxZM-uFvxGfro1msAb4002FW-nCfrJLckKWGImdLGgR22qQ3GOps3HimgpLeR_UzpoqipfBQtqbx0eyXVOJ2X6fVg1iqAAb9eCpHwZOA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Convirtiendo variables numéricas a categóricas - Discretizar",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "QUO_AZu_qU6QPAztm1Dt5He4Jok6EEq6iGWc4iLaKaoL-90f_hZ-4RItp7xFKidbjjR8pNFUFOpgXL7SBO0ynlG980_sxZM11wN-OD_KsIl0zkBeG-Ubn2R4REYd9ziDOkg7sxJLQqQWattaZg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Convirtiendo variables categóricas a numéricas - Numerizar",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "rmimW-Lw_nMEYh7tou661vynUuO2iL3YGXzj6mTLVo-Da8Y1vq-Ikdte5Ye2UutSg-catC_bZEGtaa6XF1RbSP2L4oGfSnJLNvnPl6iLwT45iVkB_A-z8YqcFYjVmJkLSosRYccTeM30GILT8g",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Generando nuevos atributos a partir de los datos",
+     "duracion": "0001-01-01T00:03:48Z",
+     "token": "RGKFVPRxRrS22n-zu0RKAsMuhZ-HlfATC0Whj1HjcNkD_kCCYlcCtLPFDnwK9zHJXsWCSBh4saXRYrX06SgmiggzKQnazaEwQbTmjpVsUCKlOyhBCHFfHSd0AJtOsvF2Bu_a_pMZp3cA2MVuRQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Manejando datos imbalanceados",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "pyL1MYGfwP7cvX_nc_h-IXHT00TRr9vEGL8IzNfov1TJ3A-DsEMhjthvoHt2q-4Y-r3Szl3TCbJUrdiMwEfZ7expn0dzJ5VAqSCRjXzzI9vfT24NhqCMeoWf6gO7wSJv-nZAQXc-scWMaTOooA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Ponlo en práctica con Python - Transformaciones",
+     "duracion": "0001-01-01T00:21:06Z",
+     "token": "lGdi-pslcR2kkOH_i9XM2I2xgbACRBgr_OU7oOobSXmAkzJTUNi2cOwzEeM3IBuJ74ra41ooTHjU_UtLnhH_0jEUOoADsAK_bDVwczCt667kWehITq_K2KhA0Vx-KWso-eN1oS8dWu6x_YB4Ag",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Ejercicio de preparación de datos en Python",
+   "descripcion": "Ponga todo en práctica con un ejercicio integrador y un nuevo conjunto de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Cargando los datos",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "qkp6db2UuovypLL_K_cezDT1Jx4-XptO1OrAYkPNcsvbRoqHP2z4g9oKAHuoYeDotcaUBlk2hYABbux-KTF7hMk13KjwdWaeWRUSFzz7kPt0BnqqSR_GGlQgHPmXUDpu3tdrkjSFjvzG9U0ktw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Conociendo los datos",
+     "duracion": "0001-01-01T00:17:39Z",
+     "token": "KCTEQq88UtOugIix3OYFMhwP_gR0Zm7KvFSYrvdX88GVYwfYU6MFAHMYFF4WDcT31wVAlmX8AVJGKjPHdrTG-p-PHCIk_w7wlpumgyQNR3FOvBV0aORxieHLevZyLJMI0-10__OTtMgVfdskEw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Exploración y visualización",
+     "duracion": "0001-01-01T00:25:47Z",
+     "token": "e-LF1GWtXdcyI1zPclo0bqBfzIZXnIT0weuLVuk1FyoWU7zIaMbGRAtjl8Wl-0aC1_0-vAGt0_KaJf-cszpMqM7LNHyltuboKkyQRkBmxIa5TB5-n-MqGUR-fC3tp-6bgHGSfVYQfrdeBKyqfw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Limpieza de los datos",
+     "duracion": "0001-01-01T00:15:18Z",
+     "token": "1-OUQH7ydwhrOMLWWsPCZ9WSDdApfu-pVBr8-MWrC3i6IHDL3ood9mPL_qgF06zkoJscrlaaNIYQ8qyuiw_YYX4jBRpBFHdihkErLtaM0XolNmsKNKqF9FCO3u-fmkc2jtYe-6mS1Ztd0fhBTg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Transformando los datos",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "FgUKvlv__IpnJ4AzD-sYCIZXqKjbUJ-O1NYW_8TB0JV2WlIOG2xgv4IJubQAz0JwH3BVtBvuvG6bX4L4JjJYsH7XYFzjY_2wp80sosHuca7QErWcGnwqHv2_xodUV32uQpkVcwdNiFvtWaWxlw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-06-02T19:01:34.526979Z"
+}

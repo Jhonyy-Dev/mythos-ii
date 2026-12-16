@@ -1,0 +1,149 @@
+{
+ "slug": "database-design",
+ "nombre": "Diseña bases de datos relacionales con buenas prácticas",
+ "id": 106,
+ "imagen": "00f8d194-fc8d-4281-a05b-8f2780e16d71.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Diseño Conceptual",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción del workshop",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "PByHzTGkWQqfJP5-SDwnokyn5Aer7j_La88rWftyw3pz0LhuI24KA8DD8lJQqctN07Lf5AN73zKQ_0Anl-56wSy1QXwHLMjS1E2r-w1vQQoZLJbXnWV_dbQOx_Ly_noDf209brEQ3aFOV5sBxQ2E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Etapas del diseño de una base de datos. (Parte 1)",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "X2h_j_Wukz1OBDro_OFeqfq7p-be3KeM7ysLwe4EAdXLhF10U0aO9gudXDUoy11iuYupJ8eq5Vl0GQZ8glQU5plUNjnTd56aFfHJea_RYSLAEMdMQqsbJqtotpBbOk6hbSZfPi9XixyZ2cCfEivm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Etapas del diseño de una base de datos. (Parte 2)",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "Aiq9eV_9DnSBIXbTDlgxY35zy0X88ny8qyWm09hHNPZOAIhitBFP9fXL5QMztlLOYU9tZ4hIorBSABtX5mtJsf1D36spAvAnNb0jX-GQWzHtpxBiLRmLxgQkrwZu39tBjPEaGx-ppWnzJ74w-WPo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Universo de discurso",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "e79ZGxGmLg16VqAmzNYaa350z7-14Y163sEwTh3UGEtqgkydIMdt6ZoDO8Q8D7Htk7TR_rwoCgSvCSosjCHvos3tEUwziFQD_xC8pzAWy3PKbFof5jCzdeTqEFzbQ4ObloBZ2mqRXnWyM1nCcx06",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5- Identificación de entidades",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "cp3dCaWnJ3we5Cpx7Mn1NQKYToqJpOZMh_hxQv-J0G5J4iXb4hrSuJbawdKSUWkGsPVzQlApP7ukSg_6gl4FfVCZKfKRQJqjMpPgWDSKtQV4bl1gabvGrx5Ae64M_aBFZvBs6hQdDzMfKk1r6g1B",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Diseño Lógico",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Identificación de entidades implicitas",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "lhTiRq0hG63Pgz8pz1c3AZ1EAo1qYKK_UcKGV_leob66hLtvqTYxJA2ZQWpw7ibZfYZ5B_oITuSUxowD49Ok6HZChA9pSoi2tjeWIhJuRePmjsVOEBlRCW6eGwV6gF4WWobEVH0jd_f-u3JmZv1W",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Modelo entidad relación",
+     "duracion": "0001-01-01T00:15:14Z",
+     "token": "T4JWHsG4-3Nfx27MwbNhC-FB_2M-EONvJrCZ0p5iQ7-1jJT4Y4gDM_D7ZmjlXcF01RbSkt7ccGEXtYhasUkOKq2QlUvk2B9RGrxdXsPzLubJN2FCpiRPeI6IadOciP1WknNjQid8iXjM8ubcEQhl",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Modelo relacional. (Parte 1)",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "vsaAPn-i3jUEbWYFjiojOBbzAsSVL6u_6z7n4wP1G-RFi3zIApJdiHb_ZO8ysPMg26ENieOdgIuOscydYFM-iTifrIAnZ1JWsSKAKCrs-Y-Zu9AEVtIR3djb6m79L8iguaDt607qocKLUnRgvYaU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Modelo relacional. (Parte 2)",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "gDW65cLVDW9S3Zm1YlmuJG-Z3wihv0nFN-Pp_QD1MNTAxj4CQC4mFiV52bgKiUovxqLeT9VhpbcSrgWEksX9SvhwgPPFtmPkgPE7ctDb5pYBviqWmjQvzJdikG_QrX1r0HLka0nwN1Ny-07H3Lws",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Diseño físico",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Preparación del proyecto",
+     "duracion": "0001-01-01T00:07:38Z",
+     "token": "OtfYJBXHg54lEJ_I6iwDieY-pG9tTVTpEXIEGk3XoteZQ_usUBMAzO4HUxZ4xgAKKvDkQQ8eyKasmiGbz4H22ONuzZ_HmhHHy6lG7EW4VcpmmPO_PD8SlT7N1BVnzn6NDqhW9AoQ3F31rXokt3Z_",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de la base de datos. (Parte 1)",
+     "duracion": "0001-01-01T00:11:24Z",
+     "token": "J_Qd2-a_tHIPJSn7BwDxUatk_ZNRcZJmKwbeyCQKyxnr1tg_E4DqNoIyxoOCh-37dXPy7Hgq8rWTdwcgP_Hmq57GXsOyCP2YLOw7U4sUFsuxT1THbaz7iVPnwoyydbbfhMr2d8twEcq0Mmm5whWB",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación de la base de datos. (Parte 2)",
+     "duracion": "0001-01-01T00:16:56Z",
+     "token": "d75z57HTmQLa-dXbrI6tVlkKBY9355_6sl0puDTi_rPD0S7JfA6ywuA8qE3qFKruZvr5GqH2fKtEqUoSkYsTOxYVU6ruw0ufVSRjzlDhLZrITP7LEPQ9vEzhaqGvqj4n7E4nnI0m30BdA72VvhBH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Backup base de datos",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "Gv9YK7eCaUv4HqBA51rf2i5sBHW9bTPJOHwZKPMJm5tKtNmbBqe30e6qMGcaMMWlYPs2scIpAg02LxUQIBCA1SENr-wbbdTcH8gipTe8GY892kaNvsTGk17X1VklPc9TevTdccgqZxkYvAM2iW3B",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - inserción de datos",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "6X298BssiYPSuxWTiHAIHSfZI0Vmflcsu_hGzwCR6FOxjnNC86LGVZ9F4svNaRiysstgCy8jT3dPUVDyOrddZHz3v_OMntl754bKST3R_L8aJE_oyKFuumWa_DlkZTYsnKNviW4WkyZ5j53RTYKj",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Normalizacion de Base de Datos Relacionales (FN: forma normal)",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Por qué se normaliza una Base de Datos y cuáles son los tipos de normalización",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "OSQNYYKcQXFb2NSmByZWCCOG5js4PePiCG0LY8X1I1IpXRH87oBdeVBPj7-wsmElrU7OHknRWl4RfQzjg73i1fnHKvLiPrmAhP_hno1reMfI6QRyBd7WzL8ZYLbFHriBbD1jUn5vSWFKg-G9Ng6A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Clase 2: Primera forma Normal (1FN: Eliminar grupos repetitivos)",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "GmSx7f8exdcaw4eDOcEM9FkgOtNh9EZQXHXKxqch3UTEFuwHo6CT7mUt6YtOSOewm5dVVmfPmDpRY70Gf2kPScGNn8T-Xk9hBNVSLHaa74AqQaIBQuG2NzwoHcWQ5qdySgihQ1DpAX7Zjmktfigp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Segunda forma Normal (2FN: Eliminar datos redundantes)",
+     "duracion": "0001-01-01T00:22:54Z",
+     "token": "pYfR4XpMhKNoWKi7DzBrlMBUooRTf6YDT01YUWV4ObswFPlyZVLZC82WfIg8_AuEg7lzgIEitwfjbPWK_HwH7oW6d3gcyFkE8yGGvf8dFZGjf1F30AFmLX0gNmNVmTlu8Xpb1wbDe-zElpCYrBhD",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Tercera forma Normal (3FN: Eliminar columnas que no depende de la clave)",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "lxUefCDeoePkwzXDJCKyk3X8nRMmWkmZxd_J4H94EqHaAe0vPV2hGZmSuw8oXjRe5mJn05VSy8knR18zWroY3wYtBIATJ9_WnwsvgrDzTNuPyxTBH4MX54Nqx_tGt2soze1h7pWhkmEe11xID65h",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-03-01T18:59:46.767146Z"
+}

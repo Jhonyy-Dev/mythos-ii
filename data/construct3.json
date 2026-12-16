@@ -1,0 +1,167 @@
+{
+ "slug": "construct3",
+ "nombre": "Crea tu primer videojuego con Construct 3",
+ "id": 6377,
+ "imagen": "0ad71cb0-8168-4c41-bbb7-07d48d3a358b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al Desarrollo de Videojuegos",
+   "descripcion": "En este módulo, los estudiantes serán introducidos al desarrollo de videojuegos. Se presentará los objetivos del curso y los prerrequisitos. Aprenderán los conceptos básicos de los videojuegos, sus componentes y géneros. Se familiarizarán con Construct 3, su descarga, instalación e interfaz, y comenzarán un primer proyecto en esta plataforma.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida ",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "wXCbgna642bQt-QOi37lFynsqvICtlf65lXwyOw3lkae-iatpRlSc2n36Pl0vSQMIpGYiJlaBnDMTjkHW_6-XeKl6RWGlxVaswkHDDjH6UXKUv7UChEks_7PcKkRhW0Kw7vAhqFxSLIUjw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Principios básicos del Desarrollo de Videojuegos",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "TNedykzwbm097n-7zrhDoJVL7mCpp9BovewG82if0SHK8QwgTwefQoac0lUzw8mVBfmQAyLq2GYt5ouvtUaAw2sZ10PY8PRS1zYJXo6yZkuE5dG88z_--LOTzwwHt6FnMPzkFoHCvkfMgA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a Construct 3 ",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "GRFRbdb88xEYni9_w1UWiM5hsBRwSXUVEIkf_cy0q5GuaxlicBMHSd-v1-1xVHQG1dh-kM5bmbVVqwFictglsREV8EXKcykTeuSYVT7Hurx7NRgLjLankBwZesVcmvW_xJiFDBUq7Kgy3w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Sistema de comportamientos en Construct ",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "NxpCyAfsKUydkr5rQHdU4PiFwl1V-Tln4Eh1cTvIl77g4cnYwGOfggisab1qUsNNi5ugo5q5pCAIg-6PBkTjQlbpaZdVbQMs_btLGRadNvRObokk4f7cORGqYFvgro7SS_WLl87rpWsMSg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Primer proyecto en Construct ",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "osgVUurvJwVd53WBT36KjsepvzIZhKheh_c0RG6Fa8Gr7MvpJVUs845IbucqtI7jL7_nr5NywzdWmrB2GQK_OKO7MaKjjrwgtgfJroAi7ZG93SZmXV64X9SujxULdHUVvkoJkKagVbPcWw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del Módulo",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "7N9L8NynCTLRi_85dkMdPfJoPus0UIPYiSm2WNHK4K3I_1_rpso1kshPiEulJHm0e_qnG0AsAWCpRJGuLgfiNjoJbbXBPVjhEElKe8Hk_GbzZzWueNMUO_mqvD7g0x2Mn_qSTli0DeGNIQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Fundamentos de Construct 3",
+   "descripcion": "Este módulo se centrará en los fundamentos de Construct 3. Los estudiantes aprenderán a trabajar con objetos y sus propiedades, explorar la lógica de eventos, crear animaciones y efectos visuales, e implementar colisiones y física básica. Al final, se repasarán los conceptos aprendidos con un EDquiz.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Objetos y Propiedades",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "92zw3VRUelfMss1J4K4HxrCcBySkz8foRroc7f93JOFssmvgsfsmNIlpBwLIGa91CJ9tLMRX_BiwSXxnvS1jF7Te5Ja6_OaHf0SIulqMqgXSfdGNJQuS5rK3SY07r5IyIod6dd9FnH-FXA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Eventos y Acciones",
+     "duracion": "0001-01-01T00:14:15Z",
+     "token": "uv11Gjbcyq7-OCc8CoPz0U5m2qpp3PVKPGzprjVTNupcUoVB3tbwtiPI-wx1NFlVZJOaCdZ5PZbXnqUvngpuutjA6rbJZCTG1NUO0c-7Yn53aF4E4Ld-PC8Mo8hOH9aPSBjiCB8cK5m2eQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Animaciones y Efectos Visuales",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "Ejv-_F_05_SIb3TBInwV6z42LdE22qQSxcBFf27SBZuvAOrphYSADA6CtbLAv4AzDmTXse3eSVfHwjIluaQ9Q0CSGIlbYTp77GDyEW55HpWTGrwmXiAwfPOvqo8xt1NuIyQwH6L1Gu27hA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Añadiendo comportamientos",
+     "duracion": "0001-01-01T00:14:49Z",
+     "token": "p8fGbsWznnHDlV1uxn8U4R3mMIlPmH-PU1pqIVCHRyI6YrSCAlfgstaJJkORCLHbNXYI04Lj9xuOqs5gY5_sjMijBjfTeeP7t9HC-r4KQgaT8GeBwsBmTPzUxgRReLOfbg2wjCkfKT2GpA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "0eJ_4f3na_mOFtnoDs08ahkqvtDumsrfol12ZGMKhOEsm6oq8wy2BqwyqNtoOFrL0a3bckDVVEysIqCbdvFlFND3_ezRuQUnYIM6LtomnoUCaqapb2bhOXARBIqEjLoZaD3-dF9kmtOwVw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Integración de Inteligencia Artificial y Generación de Imágenes",
+   "descripcion": "En este módulo, los estudiantes aprenderán a integrar inteligencia artificial en sus videojuegos y a generar imágenes con herramientas de IA. Usarán DALL-E para crear imágenes personalizadas y optimizarlas para su juego. También implementarán comportamientos de IA en Construct 3, simulando decisiones de personajes. El capítulo concluirá con la optimización y pruebas de la IA, seguido de un EDquiz para repasar lo aprendido.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conceptos Básicos de Inteligencia Artificial",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "T4p2Icag1G5YXMicdrq9k19BHeksAo4eMuRA5sQcF_8Hd338WYtZ1MRXVc_fGlGEFxeCIro3KIAwVEn2FA517YxsJb4BdNP-ScOqsVbLT5wiI7Pox-SZxZx8N91M50RyKhP_9vYRLsAf1A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Uso de IA para la Generación de Imágenes",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "qzJob8PD1V1y-lojpYS0c2lS7A8GhDE9EX4IlUhPFSZ1kBivQyBD8MM1a9MFbcIaZRhypmDWtMqCYv7D9i_vUWofcWiyfckhe1gTe6EAoqyFg8AAJqYqaDpn-GlJ8Z2atAoxf2VuVq5utg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Añadiendo comportamientos en Construct 3",
+     "duracion": "0001-01-01T00:12:56Z",
+     "token": "VMkfXh_smgS89Lh4hcKe7yOMr6SujTP2FTBsfufq6-zCPwspzVyjFTaYZK0HjBMWS7QJ7L7valLVj7td1rkMO_fjvEL0Gx6kltBMjcDjJ5nIvJHhNzPUyD-9gEHi_s9e35pAwdOTAUYbJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creando nuestros eventos en Construct 3",
+     "duracion": "0001-01-01T00:13:41Z",
+     "token": "9D-rk_Xlj0jgIy7xHmXi7THfItB6XTIdKTG_ac3dh-PxpzDqVMiTZFRyTySnUTk65g_JhZZvwzrQsgSTdS0OnvqCPtOemQfkg6jvFXQjMR1EgyhqeEvYionT5NPTYKCtyy-dfSrJKXhrgw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del Módulo",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "GlZZ2LfNO36MXHBOXkXSq4U-JIe3GPwgriOJCsSNMJ7ryoWjf17NVx0tl_ZxNxBF0kRpW2jicmvoPAMa9Gs_zcXBBh6TYt4sJu1zSO0vH3wAtjkIStkMauQLReKT4TmjNcl9wEMrVUAK6A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Finalización y Publicación del Proyecto",
+   "descripcion": "Este módulo guiará a los estudiantes en la culminación y publicación de su proyecto de videojuego. Integrarán todos los elementos aprendidos, realizarán pruebas exhaustivas y prepararán el juego para exportación y publicación en varias plataformas. Se destacarán consideraciones básicas de marketing y promoción, seguidas de un resumen de logros, recursos adicionales para aprender más y un EDquiz para consolidar conocimientos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Mejora y Expansión de Proyectos Interactivos",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "W8PoL1N7qdmIpxi068lZ7KUvSDp8Ixya1-xXCqOOHtlo_h4JVnUZXK_Z_FK0u5I93VyeEYwePxj4dp5JqIp_3_KGxWK6fhfRHbf9Qt05jNpOm0KY_IfvRSCDGjSFlqTm6yG0Mxo1_Sryzg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Proceso integral de pruebas y depuración",
+     "duracion": "0001-01-01T00:11:41Z",
+     "token": "l9Rtyb57xhbIrSVE7_nyrFzLiZZWTOfciFyBr2SG3yNwcifDvDiw7Hsl1lDobOnLA9kGrJ8EivKMXC8KfVF9EdgZztzkXt3BQE00fP2ZP8crBnXDmDgXL8FtV86jMwXWDeUcqXb-LgtzxA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Revisión final y estrategias para la publicación del proyecto",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "hMj4WvGeQyOkiSWUB6trhCUWOccWnH9MkIz6GtkrlXOXZTjmVjoUEtL6L6T_dCVLiYFrVFHQQ4oYM-xaEkvUVCN7Ew9y5mirXJ9Soan0x1t5y3koJcuMoymqm_pBW16C9BiUDBSemIawPw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Aprendizaje, Networking y Planificación de nuevos proyectos",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "YWTT4xp-PCiS3eIO5FvTATY8Y892vtFN6E04bmN1oxjTxWzseU2LSf9TYslsSgzuvmeuPHhfQOH9KyjJkqSNLLL8iVUUqBPmJU9CzwWDzd4AkhHy0wZ3CLqXaBNewZeLiTpD58SY_jhD1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "RPiq95oTVmkGD5IumJt054m5uuGhswzfR1CaCNYxXTjBOH0E1eGdsvsbEsph7RzVFZjUu-0R5ZT5gfwv81AFJWDVYgjG5_Z3XZAto1fcQGKffM-fdBE6BHMsp0DrlMBBYJ6Pf0wSYBEWrg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-07-03T18:39:48.567318Z"
+}

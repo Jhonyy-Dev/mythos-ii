@@ -1,0 +1,289 @@
+{
+ "slug": "empresa",
+ "nombre": "¿Cómo emprender desde cero? (con Inteligencia Artificial)",
+ "id": 9478,
+ "imagen": "e8cf1fb5-7185-487f-b543-02055e36c044.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es y qué no es un negocio? ",
+   "descripcion": "Definiremos qué es en realidad un negocio, desterrando los mitos y creencias equivocadas que tiene la gente para que estés listo para emprender de verdad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida e introducción",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "hGCtmTRDUjDm1sNQt_a5gYDn8qBzNzGOLLSLJ2IQFmHdulnOUR9_zBuRNaK2LnZb78-Peab1Fu-227Ucl5SSiXrwaj7x6jKzujlAZ710zHSavoDs1-77d_cWSWpIN0Dl_PXsa-3GvJU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Eres un emprendedor?",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "Jl2Mv1La6SiEJpV7LDwMo2DezdrgrH0LykqwY6TwDnXNbX-moQfHT-6EDHPwZScBcUKXshX0EEFpQ6a0p2PmsxVuQnNbLBeJkPTi6BZF0HrB8RpR2je-JTaBNCkiuO_mA0u3TbC11cU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -  Mitos como emprendedor",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "So3YSULIak8L6UXAMIEJqxvReSgDaz5HDPeH_xQwKJUvMeqP2DRyKvoxmIr85n7F7ukwJGxvDw1dwqlMKEYnw3jzv5_cRiV3rOf42AMajIPH6TECqrVifSRDOf28OAtze-VI6ITDqtk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Los enemigos del emprendedor",
+     "duracion": "0001-01-01T00:04:14Z",
+     "token": "47HEDjCY3ybUniGMedS63omtc6J6kub6id_focnDKaQo6yYBj5XJcwTZs5RlHClWlSDfFVlq9jHkpRlmNanIx6Az45YRwVsbuoVd7N2meTlRlSuCL-cXRakCvrt4Yr7XViN6vvyTtl0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Los errores mas comunes ",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "HTpRyryvC-PsBFZqK58y3PQaBHRFtgucVwL-x6Vj9LJAG0MR1rtlUphVBq2xfN7n09MmnUDN26JGRehiSMFmKDCFSynjn1H_kRseZIqedozrv7b4D6SK1mmj8e4OLCYkxX3B7sHh9dI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 -  Decisiones racionales en el emprendimiento",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "KWpXQnlS56vocfxeuxYF3xoNl6fzFACQckBNs9RuAcH7qqVVtADU78YeQZIFMI8I-Nx_Ttbh5j5Kb4aj_HTNFbev4ugEderfziFLzfGdg933WlZFznAMdRQJ7xY466N7j5iLP9QQA-U",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Lo que te espera como emprendedor",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "-5KAEGZFJZSXcZlAiJOZSFi9JZ0fYTq5QzJd3jXQz5acZflNK6IleAtVm_M5rp7NOglmjf5yQPiyCNfDsENMoujfFmBjM5xiDTTq9FCww1Yp2oo_7RdoIcGOkJn6sswS6QNDFlzabWY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 -  ¿cómo crear un negocio?",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "wkLool8-0GigmZTr0ettTvEBFDSNOM6NVlnMTdtZaeaOU4mx-Qkl2qul5-8UPbF8J5GLPPrcGt3pKEzzdS3FD0FK1JEF7cla6qhaaTiuDZLTIY8b_94rrUpXNK94teaoA3W2revj7YU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Pasos para crear tu negocio",
+     "duracion": "0001-01-01T00:10:03Z",
+     "token": "qBGCIHPNclNAaoVqQPGQiK6Cj8RWmqJFFQhyHhpK3gKG37hOvVzYxEHQl7OFGuRosMvV5ikP9JltRtWuUCnX2X2SiZK01F398386G05tnbHOYDjVWFv4RQMs1LMjPwsZTvtZYqMMGrs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - ¿Cómo optimizar tu negocio con inteligencia artificial?",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "EP0tv_3EXmnXQhwD-rrIUGY0MJipppU3QcD5gvm3X8EXBg3xlBug1a5r7NRNBh9skzbBi4C1A_90WOSMnB6CVIJaPEM02PcetZ-3EH0kosHl1iRHs_mGeqXtNCNSOAMHg1t4LSCp_fg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Marketing y ventas",
+   "descripcion": "Sin marketing tu negocio será invisible, así que necesitas aprender como posicionar tu negocio en la mente de la gente y como convertirlos en clientes.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es marketing y cómo funciona?",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "Q4prQz4oYMQijaP1ldxAQu9SgmkcVLE4gG-eCAaRyRwoRgMVrP1uQM0FUrcU9odRzMupb7qYVuXLjqalH8iLP-8AMb_9TMjimzyzZqqpFzfs1Vm1MtTG4sT5iffHgcDRhVjaMxDsBNw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Entiende a tu cliente y construye tu oferta",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "6ElXjdZrTytmtHaKzS0m4X65qSI8-IUxrK13IIk918g2oczkLA8D_lO09ktDSd9Y6qbUx8CXg2uXdbXjqKKJx9Lpuajs1BG8AI2z1de5akPNwN6al_HcwkQmEnlUlv8Zx8SG5bGLNrg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Atrae clientes con contenido",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "8X2zmtyB8ZX5kCC6tPPRQ4mwup5hFbCSnqzEBdPFoi9H3Q0macJidxKa_y7XIz6q_LN572iLjK_lBazYVCDs1oxV4CP4CJ3JkH62ko8jrr0VDFLRB158uO2x3mkG-Xxbu3EunpjhEPc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Cómo grabar contenido para vender?",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "8bYq3b5-cKTtjC98cNWQ2JXMQBnkG_EctWmaT9X93lKcvmW14T_4MgNQdEBCkWh8sPo7zaRI8_k7FJHnUjbQSg6S3ws6zYwQ8CSUe1buoEENbluB5O_FKlIu-4R3aSeWTS_NhaQe0bY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Convierte tu audiencia en posibles clientes",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "lFSprXylmuKJcCT4bZM01ISeLbC6vNTxMZauRJyTqnJoaW0r7uZ0xdQw78HSoHGf76y6xs6d-8v4NvXCOFPJ3cxbvZz2aFAZXn_pKslfBJkpUl3nt7lTWGIramgu7K3eNDRCpgHwCIE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Genera confianza con tus posibles clientes",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "fZqdel-isbhp5LbbTeKIep_a3Daaw2PaUlAgaWUvJxPsf6JLvptF9bHyDfgGxdyEHJSQrbkzRe25culq-1nn7GqPLOo_LCVrm3dl7fyXa7ZY9CJkOM-_PXktLdEL0ubvmVabM8-2BIY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Cómo vender: cierre y objeciones",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "BI47_dImfMeSqOJrR2Km7CehTwQuu3IHx10Lv9Iof4R2h4BGQIz_xMqYcJBRzu61WHOdY_Hu28QGtjo45vZwlMU32edV43jKkXu27GNwIx2C2z6QoEPf2edyMkVYak8qyVUIvaeXN_0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Cómo mejorar tu embudo: seguimiento y métricas",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "uX-35P-r6kg-rPTdrHG_ndHo57t_OFJloFCEBJb6bpnbeJYzcz2Chjv_RFOpebrLfBv9sZXvjedQoNbDNtqcmU5N26aSST5bwhEI8AOPuRz5-MrofgnE1kD1qSEaGnbCI8duLua7fNc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Finanzas  ",
+   "descripcion": "Sin dinero en caja no hay negocio. Así que aprenderás a gestionar el dinero y los conceptos que debes supervisar tú y cuáles delegar.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Bienvenida e Introducción",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "8ustp-TZMFfJqZKfihDjfYN-w-FQLv1FGnKkHczPUfY1Mq2igV84TQwN8eKHIX2zRQYBCwMjIK1vr05rtR31Kcjv2KVdgjKbfjusuOFwDQiGGhkguA59royxZUkuFCI7n691Jx9ejPA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Ingresos y ganancias ",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "T3ZVN2BAA-5TW3WloASOqDzB-dSdG_ydostvbNVEOV6zK-jwpJk_d5MGzpRit3YFkWidgTx4pDEetFrQwigrmNCjS2bfzi_ADTZSOxIK4AKfmz23OpZf5Jw4mx_PSedZJY8IFF_4zGo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Costos e impuestos",
+     "duracion": "0001-01-01T00:08:37Z",
+     "token": "kNNliSHwGad82kWYW6sUh9uZCJiwabLl2ZwYTQJAUeqlh1uE2UJ7aa7aeY710z5lzbCZeLggolsUFxiliMxVP-J2uS4C5Os4tk4lJ_ou7CXv89SSFqP3BFmd3Dd7Tj16EdWXFtGjKeI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 -Flujo de caja y contabilidad",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "M0FZIqpVKE_d66UTiOhGaO5rcVTqoS2qeR8BVYWLPviCxnUw8q23ioUWhPO1ogjMwBsCBMwiCtbeuFuYagUTZpiGJrWyjy2PVQuhHEMIZ1CiJzMvDtQ86JJEVLimuZREnJ5a6yinlQk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Estado de resultados",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "CICmVNL8SNjqngbwsk82WgdlsjeM0ZVivwBrVrxR1mCfNhgdCCwssv_M8BMvpgTi3fFJAjHkbgjiOHdNuDnMaOq-nF34X1lFazf4md6x-J73PYPN5RgpEKdDDL_vTmlEOVhXC4fTbjI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Presupuesto",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "9nhEq3lDl-zd3Qa5KSzCqDNWgiyVTUolqvvBVqHYiOc1SV1no2Cv7ROoWdPGEEJ3_t8O5FtrFwxbwf-KOf35Tz8GP-FhUP2dDCwEyUlveZhXYaPy0xrLBDJS40NQeP3aturcx3HHNHE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Operaciones ",
+   "descripcion": "Aprenderás a gestionar las actividades diarias que mantienen vivo a tu negocio y como no quedar enterrado por ellas.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué son las operaciones en un negocio y como funcionan?",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "BrRcR5r4uZYSiiYAtacdzM87vw-sEWoLzypABotM3baFHUopFJsnO472hOlV5rzsoMvfF0lOZpONY6lR5MV6PayEqtRuAn09DDcJvfEJgWbISjp9oNWXWRFbDLW94FoXidAMrD6TiCA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Como gestionar y documentar tus sistemas",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "GHGufXhVTsqO5aJYQklWUfD21mLxNtYkP16rUQMHJs9tNWikFc7SBofypjyAJIzwi2G0zY-lat5XIJ0RhrvEO-0pWutZXtCPIvlV0gqOiUmc78ZY41-6tGDdNtRikISUq_jVQJtYeBc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Documentacion de Sistemas Problemas y Soluciones",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "6szsPucnv27nBP3vGTYgqszEBxiiNi2rBQsvz4uDaaR_mVVK6nBfHYkmzJwHRDn5SM6rF1FoKlz3HgzkINQoIuSC7ljSxlgmJijv3UXjaFgEsq-zl91GQm6z2gV2dDD25gpHM8t7-BI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Herramientas para operaciones",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "FmM45v_WlQCfNZw-lC--NTzgaxM8tfEVAvO5tSwdLYJ_wpM9v-pHqATMGQ-YCdQmFRRFUZunOT423KWT7bCGq8WUDX6v0fxa0R0iXKc1Vto0IXIPqVdthr9qbbU34dbrRDgXqcuhptw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - KPI: Indicadores clave de rendimiento",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "Y4o8HznGbdhOWCKQS25K7ct0BZ84WfSFeuFoWUTQnLxnVrZIy-tMeLnrF0la6gC7aV9CB7vNhxpcDVfYBbHVY_7S4DkyyT4juR3Yy9KUStjeEzV1HErxT4Y_zKyRMdNWzE1EFsyWNYM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - OKR: Objetivos y resultados clave",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "gczed9aiXmIz0d0umpwssvRj1ajCaiL92MoMljJpk2g_wivETFGEDnQ-NQzfNvV9-pTLnUfUZO_a-hvtIPwWSeSfhJB0UwRBGIz8aWrZ9eW2ViIGwYKJ5jlFMMrfMy39HWu8TIsDHrE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Las 4 disciplina de la ejecución",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "pfw5Pk4EHOOYhlQuliB1nZiv8UHM6yWZYh4vkxsfUPefGJr2ToyLvmyiXw8d8_aQaAQW7OU5wwNIBHa2ex9e06KGLsRS6baIJPQBbdGvSFD2SqPmQflXIoF0yTAq6E3kKQt5Tk7Y5LY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Liderazgo",
+   "descripcion": "Los negocios son grupos de personas satisfaciendo a otras personas, así que como emprendedor necesitas liderarlos.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - La trampa de la supervivencia",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "EN1Vo84h3jFI4rJgr_NQjMHRnl7ltTf9qPZaWUedlg7K0oBo2fLnMseEANV0VTUb-Wx0FNPVgKduvw3XoAJZ2-lCo0Vhm0RPczMP97Pae63zxtWp6wMgNpkPt0hKjvtj6cxydgBC87U",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - ¿Cómo convertirte en estratega de tu negocio?",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "l99m3WT4GowzZ12eY3hvWbRWg-aQFnAlLVTt_1FJVFsqwO9atQY9ELd0TheGoN0XCCyrt-oqQN7u7R6J4l1T6Jehldc-4Y-zzBoNvqvePe62Hqh89tJUbchdv527pMxUVPjQI7oQWXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Encuentra tu porqué",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "6AHZCIOHjth9l-jdgC2h6I9SbBKpjpKM_HGnnf0yJfSl9O7PtUnT9UCJe-Hi5GOzqieZlchRTwaeMd-KuqfmQOvBKbgVI9rdsGYv55KaHzzfNauoD-Ro2VRsTQilylCDM2_BafDi-YA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - ¿Cómo construir un equipo y cómo contratar?",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "DblMLtI5pCWLYizMfr6OmMmuXgj-tX-0sadQ6eyhKN6s3vtEqm-Ykq2SJAfZrDjJx8zKLIxW0BaN1Z9PpL2sDnUTI6u4wDSAF0m-6ePs2_TYA6CwIQdpELUD_mgMd8t_tMPb5rWJozc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - ¿Cómo contratar con ayuda de IA?",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "fBmvsSgAAi1ZHkiYfnNga_14yzcdtblAQSvg30Cpww3FwYvNekrLINwx2tMXYEnj8MRWUMfLytfx6VEmzbgPQ7U1tpBqDhcPFstYgQpPjnllS9nw6IzIOi4uQiEALHYSMifR_QlJYX0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - ¿Cómo construir la cultura de tu negocio desde sus principios?",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "faYBDCgM3ijGwPm2_ZCAqCXA4im0811b1W12wtfPIGPqvo-kjUgg6HggdRBq8Rb72Z0orkfSSJajvmoJbDGPwAtTO7Zv8p3Ztvtgk1zLCrWSMvWivsyA-XM7udanPEm8V1rJ1JR961o",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - ¿Cómo construir la cultura de tu negocio con ayuda de IA?",
+     "duracion": "0001-01-01T00:03:45Z",
+     "token": "YqdtHj4vS4TM5wf53rK3M-gOfK1YRVvBPFWnp9EwfQp-wtIQjGnBwVbTw1Qo4I2UA95d5Jw_GdufvEVr1kykRjNRfF5fKV903gRheQ4w3FEUBJc-RpZikRE2Blt98Qz-lSj8PNNoUfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - ¿Por qué debes construir una red de contactos?",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "FthaLcTwkbYO-JQWoCSWxLsqYZ61fNFXuPNnCtQMvUqchwSppKufst7QaWlRLNGf9MmQ0JUDJ0DsNXFlG4wk-qidPy3pcAUEV6ywex2ze5S2zyTCml-xMQL0QkRo6l-eklZbzGI6XCU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Resiliencia y mentalidad a largo plazo",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "TduxoD7ZTsTKTXGNh5tku0bcMD7xj_dDm9A9SIcNMgr5MKcJVPFqnrULe90sZkR8i3gzUsWNSonhyIkd1wMwiB3AXbRL9b2v50yTOiciaWfZqFTdClF-tkZcHVMg-2CeQfExrYEKjDk",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-02-04T17:49:17.877034Z"
+}

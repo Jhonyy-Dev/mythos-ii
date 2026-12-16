@@ -1,0 +1,319 @@
+{
+ "slug": "db-java",
+ "nombre": "Bases de datos con Java y Spring Data",
+ "id": 5287,
+ "imagen": "b5c0ee4c-304b-4cc9-b8f1-3be8baa89594.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo, se proporcionará una introducción al curso, abordando los temas a cubrir, una breve explicación de las tecnologías a utilizar y su relevancia. También se presentará el proyecto del curso, destacando cómo se verán reflejados los cambios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:10:03Z",
+     "token": "ZfLpOJRQuF3BmUvS_swfLQIG9pOLC9eWw0avwspwoW0HGabgZGEfd_8GlQ2F3Crq4UT09RIgngsDqH8z4ajhghgIGpgHn2DcyVDkSiRiSTTA9XAf78o4gIyIDAW4cf_-GhcR-pGW2g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Guardando datos de una reserva de vuelos",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "t9p9zV6qeXqzI_yrjSCkusKxm6D0_yIrlNF52kgI1yB4qJOBI34xAvY9lYGkBtJryVlkTioRi9rKiqZJzdlpXBPf1X9HPPxiHyy0vU2KeqnOtrxgjiqn2teS3C7og5oz2l4eoE2ctg",
+     "vivo": true
+    },
+    {
+     "titulo": "1. 3 - Introducción a la persistencia en BBDD (Parte 1)",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "5gXKla5eL7ykhpZiT9CqSCdv_w9Si1l2SveJMYk7b8dWqNqvzVQxIAinBpIvBGEh1mVwwuYRY1LIcAaRuYStedw4VsMG8R30sVic47G1AbTVGbHPs0RJ5fitmxFKb-3ZywE9uFVXvg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 -  Introducción a la persistencia en BBDD (Parte 2)",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "AyrgwnmR81iwkIBfLnTFVjT3LgdvbyGy1mlYCgBdE40LgAjgxMfMBt2NRoeSZzazewZWdeCNaTSW5CgkyE9pZUTGhPOGeukKnbXNd-LafCFVj_UPdxHE4HPxR1awlWv2gKzobPCK9w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Conectado contra la BBDD (Parte 1)",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "A8YDMtqGZWaO7ar4zEsl7zlzbddHwrmlzRtxfPcVH6UYOtliRFP3hH6N-RHjZySul-qpW0VGQ4kimLmzczOEzUK60e2DgCN7GRAFyqNc2hkEaruTkXefN_nLLtB87mYUi5uPfjI1rg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Conectado contra la BBDD (Parte 2)",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "7kvDXp5GbnC4r6gLQBqg_wMuTmTsVSEp1an9vv1y5gJX3yNfuwGluzgNW-9KBHjs02VIQd_dalYlzdUcxL5i_8xqWEXN7uFF2F8_JBYjaAziLm3PMx-Hjfgt0--tyvzLd2cBTE6QyQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - ¿Qué es JPA? (Parte 1)",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "pDwfW45BhocentZbx-65tSSApYU-PtzOBlNt5DYmquLIwcRH6WtlDwGvQy3sZk57VCBg247jRIQ5zXKe91b3aA9wQDTUOD9B7Cqh-_y90cF1cdzuiqyB81UTndJ0mizALVICguhDqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - ¿Qué es JPA? (Parte 2)",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "QeSs-jdYcBAA80O2pnHbXyZMBcEK0ksny12HMUHgS1PZ_kLjgNi-fSFJACaVOawmJLPEwBuIEseU2tdWefVMdCcl7lEvHfysVOYQjOZgergOIwsUkH01mFK1YFyA8OgGOUWvaLh_sQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Accediendo a la BBDD con Spring Data",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "52tZ19llh3xSOGfr4TSV5_g3lvwgwzSx7_5ZRKfK9IuCQ438h4HAw7kkkHXXNEy_aKBogiAJfZL20aA4DPEBjzSXMyeXAIFhQsSmHXy7lLj2YtbylwQoHpHusLRFIu-PyyJAoOtN1A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "TqMkrUOK8Uu4Z85YudeKXgjPHrRmqEjPCiO8-la5ZOGTuf_b3O1Cd5aUlUnK3O-dMloOA9P-YoCqS6qL6emgb0o3pHz-5P-bxkcVqG-bcWB4T_0Ds-mU8m0rfDapHMcxQSOLRSOxGA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Mapeos y relaciones",
+   "descripcion": "El objetivo de este modulo es brindarle al estudiante el conocimiento para que pueda modelar todas las relaciones existentes en la BBDD en sus objetos de dominio permitiéndole obtener o persistir información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Trabajando con entidades (Parte 1)",
+     "duracion": "0001-01-01T00:08:12Z",
+     "token": "wjb8FmSmkHC-M-M_zi0zMUFBNxgsDqjboiWRMTUk2jPXCEqMSbMsUAVWwH7tWmI-MlW_cqOJDbQSYT6ElHPa1_v9-FB7ofR3_I7T9Q-wF1sOV0lpaiK_tvLP_Z1trIUE04ov1MmxlQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Trabajando con entidades (Parte 2)",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "m4Kw4rknQSQ2Uf03kIovgn0KzB2Ef1Hoc65zwqzE4g7XaQnsR5qmUnH67zznwBlx_5aQuXKKbfcc9hLLq1p-5QH2PDnUfTIXiLmK6JVf6wftFYwnrkxr-SFxRjGLAvfpw6sW17UohA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Relaciones de las entidades",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "OKkQiK_j7Rwxn5z7FuqfgtaWUg6w_Y05axstcwTtwWef91UPYXxs-XR5zCxurP4R1Gl6SKY9T19M2SXmQY42SAhNEoavyLJKj-C5GxgDW0vuOZ2PgJSc1Wf9PzysfX0Fitw191Bx0A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Definiendo las restricciones en las entidades (Parte 1)",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "tHblAO7iGEJyJh0l3sCbOpAiF_nYlliafbV1VKHeJRxK1dXn17y3E2RMhvlD2fhPGJ5gO9dR7BpjIDjWiBbo4JJKmYgY_lrzRcPOSJCwW-nSFN3abZkxSnMuA7bfcTPZAey97-xH4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Definiendo las restricciones en las entidades (Parte 2)",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "xXY6zFRkmfQDO14fGw-eaf85bI88hpL90xj-kCxSfh5n-KuC4_dQbdZtUHHJFplZW4IujI9E7QEO8C2pFPrJYwKzwpE-CoobKVBSmeSDIuHoYaUFQ9PXeHEG5kRvyVXNAwKJBMXibg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Herencia en las entidades",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "Y6ATEih5KjQNsFORmufEwlD-DmYqXh11KAM63BcRtg2XH2-IAagKZ9W15IFvrbX7z4BtOEBcm_qiGQ8GM0XNsi2uJzY7Z3tFUKBKKiv6-oTv1T4oHlpzFFIQMT9063iVoaGlgpUyvA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Escuchando los eventos",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "RTipiBvbqhoukqLCJaVRdRORb6FmOOxzAYKhis42WMrGguTigjRwv9cVZGbecZ1fvMnHkc2pNq4DvdgLyDGVC4Adc4ErFn9mTHZMimsRvEIQT8drOm7_g-T4A_RhJJJS9u6iMcXsoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "ri2VxR-1ASGfFXVrtAiG2RW66NDtXZphlVzupjAJpvnBzfyEhpcclpxJ3Ny03yDto8Jbd8FLeZ927HzrOqTnx7jmxj4vI-sIISsJ-gXyDk7fPIYrKUzhmNblDM4n0Vzby9Q3X-yMlQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Queries",
+   "descripcion": "El objetivo de este modulo es brindarle al estudiante el conocimiento para que pueda ejecutar distintos tipos de operaciones contra la base de datos ya sea usando los métodos predefinidos por Spring Data o creando nuevas queries.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Patrones de diseño asociados a la persistencia (Parte 1)",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "6rOIW4foxxotH0YFzqWruYGDkdq1-28cGLVv_qpTMXwSHJpKljjKv1ApacHVxV_bjJeZUj81S4OP67VQWkmTTtJK01guOSYp4xNbieWKNFXpugHfdMC_iXJnk-tWLmnKTTZjK1mipw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Patrones de diseño asociados a la persistencia (Parte 2)",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "LTqSSY6DfmrSYGlD_f62KcB_2XiWi46ZIOO6CUYYEXWlJx6xjAheFLc5lo-ER0qsKWEiNLrT2K9PqmuVSdUvPyC3VZSU55rMZhihFIDMLC6xe_KxLI5dN_DCMnsptQYzU9SqiYKcAA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Uso de los métodos predefinidos (Parte 1)",
+     "duracion": "0001-01-01T00:07:38Z",
+     "token": "tH6L2kAcUOYFr9ErD9d7MMB08ecCfO0BLPJDF-vVccX_-6zNeH4xcJr5N-pXIaBGoDMYX3zhx8la8Jd4YBeRdVaRdX5EvetaIcPq6Rilcw7K-IBF2bij26WvPP8JRG8Yi2L0mpkXfA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Uso de los métodos predefinidos (Parte 2)",
+     "duracion": "0001-01-01T00:04:39Z",
+     "token": "ciOWykCw3lSV4BqIX3lhKWaiEkcQZ8Yv55uU5PuidSQOz8tjXxtmlQb7YvLY82uOHzotlE0iXzv5H9SsP2seIsqs39NirLHgnHDusiaZuCCwEdojtpioQkdDgF6PWpjV0SB-YVlVkw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creando métodos custom (Parte 1)",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "R-XJ3xoJKiHco8paPG17QO16A94dSJzzwI9tcYAbO2j4jgSqoWOxRt7eNcOQ8zyMoT6DgLyJWVgGH30AlSNr56jYo74-Kh6hl2HknZDcFR1j0Fj2xNpwiIbUVtu3-fDg0YsXPWDpJw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creando métodos custom (Parte 2)",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "_n5e5jia261dGH2uALb4-mj1jgHXVnkk6R0MKeuDNXKRKF9U_SBLT8lPq90Dmj24w3d7sBP5Cj5QWoh3JxYAkMXXmxGxU6viKwEIcI_n2p5f3nsRBdgz1OttnHUPQz-Cl-0fKifmZA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Definiendo queries de manera programática (Parte 1)",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "m93BCDLDSWK_8_kDdCnRn5xZ636yxEWeO-hr9rlHLXYDA-pVgwfg7Hwr_2bebfarEgZmuJ5WKoMLB7anhHWn35tOsiT_U-11pZ98gszfwsh6Oy8VSVB9DkLCx-fNhEymKZRQAf5w0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Definiendo queries de manera programática (Parte 2)",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "229ctZ3bzOp2nEkxOlUv_vlfCPuiFwcd1W7rjhM7vAY2QBEFh_04X0Qgfe-EXvuT17HxjVq0QynbE2m502OzWQBBHQFO-VCW-cu81bh3xTBeFRQmAVmpdAD0ZD4ssFGJy3CVrWUvAQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Conceptos avanzados de las queries (Parte 1)",
+     "duracion": "0001-01-01T00:04:36Z",
+     "token": "uaoGoDgjDoiBkLD5Gei7tId4CntDTlCNk-2h15bSXy--5tm4AjrpUHWnuRR-S0fiVVKexi_EnI-Pfjon7pN8tMcGPBLkYqmlCQlNHMZ6MVFJwqLGiBx5T86Whfi2xNiE3pe32B6U4w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Conceptos avanzados de las queries (Parte 2)",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "u08FeivmS0egT3RLOlkr6rlTpIqlZWb12opU9JSmWHo1rJjw-eFm9qrgox8yqDCYe8WuF5HOKSlm-6I3B4lf0ZCNt44ZABAz82N8viy4cilJnQs8EwLmCq0Qm9Dcl9uIoQPlguwh1w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "_QA8cC_lhWj_5P7C-VWD4QUlh-IzfDsR-1sjXxv6dvYLxXM3iudvarPxhDXUtQHz5T-f9-XFVwls6oZ5zegpgrphCIF07AfeSEQKpI3MMgWlM55cG0zGDMGrBCay0ArxgzAyQz2deQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Transacciones y concurrencia",
+   "descripcion": "El objetivo de este modulo es brindarle al estudiante el conocimiento para pueda utilizar y entender como funcionan los estados de los objetos antes de ser persistidos en una transacción. Además vera distintas estrategias de lockeo para asegurarse que no se pierda información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Manejando los estados de la información (Parte 1)",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "e2NloBKrW3jEzMXvh62jfFAEyCVHvl2nIfSgIc99dl57jptbHIp_DKn9hbFxo5Qjw4sgojaHZ5jqhOY6uXtzQ4c_uaD3q8nQ3QmsrKa1uGSIh-Q7a4imzi_nbc_unklASXnAX38UJw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Manejando los estados de la información (Parte 2)",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "4xgPZlCwf5nPbgDtlVrfcCEveL0mDTe3nqF7A5BQSxB3igsVJEG8nFvNZL4SMqiWCxkfpx_4Apm4xMEZIYAxddnZCIcZtFf5NyXpOQd-YKIcHWF17NtFcgEOE1HUDfgaZAtXAAvhog",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Manejando transacciones (Parte 1)",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "LB7Oyh_3K_n4C9iv8FfUPSsqnLDjd4dmcKllyULeWOPsu8_Zd1elePLT6y4F-N5dv89ZyaByRmG_a4ZwvK5ARFTYJgLELJlD_slsAaHgHr44WaZ6pJA22Dd3OABu_fXZxAe4f9HFwg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -Manejando transacciones (Parte 2)",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "xquWB4TvS9JXSS-34LCgY8SElNbES5CBlnV7qepzXAWjsrHoMFyKgDKZiSNQTxmgRI51ky5EnzuwRweg9QFL-kRbro177odn0oKDiRl6Iy1D-d3kpak7jNgtUE_1-wXv8xPjHuNF4A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - ¿Cómo funciona la persistencia en cascada?",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "kEegux2ScqfFk92qkSW4IG01109Xw7SRHjJMulBJqixQzaIRszydU-EbyWa7klMH06-kGIDpucNM2OjoLH_LIKHo5IOWcTRlOJjWULdhfuOaC36UKEYGN7FvtVhPlaKzBnhl65RdJA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Estrategias de locking (Parte 1)",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "uwZt5YlUSEEk_oIa5D5LQ8XGnMY-KpI2nvkZnBeiISeSze7TraTZfv4S3angJDat037fcQzRSVj8rPZIM6wx7gZh556ZNGrJ72EFFMOl5dO6aF26oN83STC6NaW-UeytYre5sZ4yiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Estrategias de locking (Parte 2)",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "-SrvjebFIp7cbDCqNsWWoZIZ8cyvkCpAMzmsfhC5Jllnj_-4WbxgmuYTGPC_UDuldoRmOzzul2kOaub8rWRKNzutaH30RFllI5dPlBTnoBMVGi3T17_enV1d5CcJ_wbusEwHwC31Ng",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "M1cD1HeSBBWN8q2XbcAzeT4kfi57rgGl3heDmUzO01Uk7KUYJzV29JNJx9rJs_QPSRThiwmK6s9Y_Pn8IaMR98gEOD7SuayxPldQaiIUQI-FHEq0j8J2rdU8wrn17gtGAJOsG8p4Lg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Buenas Prácticas y optimización",
+   "descripcion": "El objetivo de este modulo es brindarle al estudiante el conocimiento acerca de algunas buenas practicas que se pueden realizar al momento de trabajar con una base de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Evitando queries innecesarias (Parte 1)",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "7MuNN8DD1PI9DRZgzj7uSy_FQqKKbpa8yZ6fIMwRywSlrreAhDhay1bv4RJa4z-Tn1mW_8RB5aUoSpRK6s332YWLzEUnvpaGLe-qkjYOfQsRcPf3DdtuE34R-p4WRIe2uyTF4G3NiA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Evitando queries innecesarias (Parte 2)",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "W5feAR8OzArjmZp_qlNnA5-a9kTZLQmYpgVIcqesS6m0ywb2D6ak-6hiZ-Rew7q1Kxtnl8HDEZt3NFGMgzSCz3msdsQKjmd81IFjMo7c7Mox6JZ_gcp8d0hLNsYKds3O16h-oqVuWw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Ordenamiento de los datos (Parte 1)",
+     "duracion": "0001-01-01T00:02:20Z",
+     "token": "6c-FMmPE9U6EPGc_YmeC_teY8Q_wVZTTBU-etPye2dcF3o-SKrKXbScPmhSbtbkwLE2I5pidMPNgY6t0JzLvXlcpBZwzY7xKPbhSNndrjYxA8hmyo2koml3VT6wvxabjkrFdvMBkdw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Ordenamiento de los datos (Parte 2)",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "h9yCPGsoCfqOd8ybgPMaHSkz4HhiM-JSOHobPDOUQYWAnMtx_Sl76aIoDtYXFcb1I7AsA2cKhbGbQHE8Tg33EQWbtj16O6kXPhdEES_nvu-uEUGH4VIPG3LTq5PvE3DxIifQA9UsCg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Paginado de los datos",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "ohEILYv52KSL_B7yqxgDjhctLk1bz4Cx8XPYH_Za5N9QTopwrYdmKddjl6IkB0cIuJL_iFohyiaY_X0ZCxhiDRcUFty4EwOB4Fa5jVod9Yg5miXa6c0Pugdhb03ev1VOKor4pmFraQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Generando o actualizando la BBDD (Parte 1)",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "sefNAoNvfBBOqeef8K62tq5R6Bi1azMRXyZvZbLmTCFNhoiGylskWIM8s-5xTLxQxFzWa8DxR4C1qk85EDWW_2FEU2b__oByZZKPlS3ma-evHY03GVIpOxx7-NtD9loBaCk5AXbBMw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Generando o actualizando la BBDD (Parte 2)",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "1_9PlNH5-y-PzQ6SnL8TU-5_h7x1KUVbQSRWqBJ8I_Ik8Cb-mJeLsL-ArWpya2_RTcc62-tjsKKVyzsr29HsCNTdZfOjfBm1AYzx-nFkkDO9LrCYbGV0SKh_zn27iXOlGTIGQYeneA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "uuXpIe7d76RU-sZ6tj9f7vz_qCC8kmS0fhq3TZy8KRRlbvWr1YVqM97hrwsKRRGbj4zw4ZDCqWNbMrq24eJYv_9MSpuasJhicwFnigBsba1V4fSBLHT1ilkRQT6k7KA6ivB-PUPmsA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-11-17T14:08:04.083003Z"
+}

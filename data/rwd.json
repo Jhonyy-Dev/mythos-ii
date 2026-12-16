@@ -1,0 +1,255 @@
+{
+ "slug": "rwd",
+ "nombre": "Responsive Web Design",
+ "id": 75,
+ "imagen": "42ed9c99-efd7-4018-bae3-93c3c467dfca.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Conceptos de RWD",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Concepto",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "q2AOrDikvt-FZvNSxKjSwsbCGecvwL3iqLPfM1u6frN7U1kk-6U2VhQn9Cu8F7l4TQi_oJwKM4FqT6C9nLN608YLzAwseYYtruyFDDj1kMUQBuz16vBeifDV10kKDnnNWZnz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Viewport",
+     "duracion": "0001-01-01T00:13:34Z",
+     "token": "CiJLBqiTbcAEe5wizUL4tQndF_PPJcXv-nqsk6R20Q9CDqoshkyoCLTyChYpi7F8pOF9RmV-2K5Ot0rBwSCtR6G7COY04erlS6UmEiRTvETY1Mos-gA8Y6MyG1NlxXWiu6s7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Media Queries",
+     "duracion": "0001-01-01T00:14:10Z",
+     "token": "g22xcXAG3UN3WLs5IKqf4zm6nbVwszT_BLVONhoJEsDFCsWBnuzjl9JrnOAJkD10ethkcrLPFgqLMX6uMjhNIJpObPXbUu5x-GrypSae3KsnXe1beNU5gBGgyujpgDvFEPHI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Metodologías",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "DHaE8hEcfON4s4wma-SSbElrBukMrkjbiFFF6HjDFbFrlzQkFL5ceWelx0gM7ojOPWTDSsl7gHrI9I_5UyFDLLEvtvFJwF2Cz_EfnwY4hId92s2CL8stfXpN5t3Bc6LmHoKB",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "RWD en la práctica",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Unidades relativas: Porcentaje",
+     "duracion": "0001-01-01T00:04:12Z",
+     "token": "RKdTGdU9HuxQ6SqQQwlHzkO0hxHPFLGNGG3aJaPjgqyDTKAWAB9HppmLgrV8Q8njMd737LVvV_aPPHaOHW7DxnyJtC5bDiZZN1HXZV--wkLZ5njEmqhW3_5fuO79BlH_y8tl",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Unidades relativas: em y rem",
+     "duracion": "0001-01-01T00:14:29Z",
+     "token": "LPey61IwQvs5kFiQjminsXI0SNMV52Rgay9Tavbe-d2oougFMyx9GKpq_XN331DdqoYT-71zYcgwJgGfv-PRlR5hEOUyS3ObEZzAH20hPk-sm-EoEF4MG2Odh4yyX_eLNM2v",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Unidades de viewport. (Parte 1)",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "chmAaUqdf49rAGqWRNs3VOU9A3mv0ja7sHnyLtxQXkG2uIiiGweHtgbUShwpLPo7ghljfj02PC8VlzVSvTs2pFzDOJDsMrThLD-FIx_uxQH2lMNww9-71HYgT71W_hVBiWum",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Unidades de viewport. (Parte 2)",
+     "duracion": "0001-01-01T00:05:04Z",
+     "token": "6RTOARVcdevomOW3F_JdD1xuCfwZ6cde_l-2q6k5COa80FAqgZADSO7dO1Qap4o9FG3ogWKISs-LQyJnMTMHy8FNw3xSWSeK8nttbdjdQUEMCKRaGruUGR6vcvTb2mqASXny",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Responsive web design flexbox",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "vfSgmmrKWFkTc_-rtGx4UlorzEMxMGBqfPULWqVgpH0zOV-nrp82PppDxvPbWuAkEjRf5spQYFDqo8GnRXS7T7wJZz4GIsP-tdwWX5wtipRm9Ef0D1AjGif2RgNaBvld624A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Responsive web design css grid",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "fCkwqMxCipx30d-EhvIimd_pYABJjjJ1QFCfBci0sdXpkUMQRAzV7sdbgpBGqjhIk6BwVSjLku3Xoc3-5uKR1b2EqNCzNXMvaVIJBSCyAQvS0V5NEVDY_xoRvELau5ArONcD",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Breakpoints",
+     "duracion": "0001-01-01T00:12:37Z",
+     "token": "TW17r5J4MPoGk3JBZ9SQIwzQUZV8ofJmZd84NeMvCogj2iTEJwpOJ3g5tQGb0x4RdMvvMAVNNe0me22mw-p8M6jXxLauA3BI-pqFmhj1FuvvDqZiyAEppNwPqsmzDbSw6llG",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Imágenes y videos responsive",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Video responsive con css",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "7R3Sx6k7_0TslfcajDuOQ2k9gL3ulggG8WMrbNsiubK15RmtC7cW05AkMldTSTzKio5IXpWNwH1b4tXhgCxApODAq9cASZNLHveTXAKBVQz9dAq56cbdEQ1zMNl7fCgH6OW4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Video responsive con css grid",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "bPhb0ROA1_F0kJPXlRp9Z47-Eo9blFiHMVWuRVz41Hp7UdcTsaFrmQRQczDz9vaHa2ztnpjr77M8b7s8_2KwJ788nmQLeNhkaMjXwzI7JOcGi32k54FrzPomuS2jxZ7zLQXq",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Imágenes responsive con css",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "9ciyVn-Hq9roHqZ7p_VL4BJSJfSHNtUNEeAvh3mI48OdgQyy0lVevd_KKe2iAADSlFjXNStDoQmWAFfBz-l5IcZMplSGjlPZ9gfufJzzFcLxcpHL5X_IEMAunnkTN_iIY0OF",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Imágenes responsive con picture",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "5fVT8h3xCFCx4PP3cLRe8DenAst-44wRWVyoc0SA-9scLrdyPbWYUCY52V98Pg-jWE-Oz1CtOcFBbKUSXN6a0sbhh5VuXzjN0NrXH3MZjm2FsbH8fEoCg3l0OwRDj0Mvrxwh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Imágenes responsive con srcset",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "JzkLjOsbwmTlnmEDAmWFoNgZMjh0RJl1L0o-Xv2DWADEa5SGVECmGjYlSqy0EodRYBgj1LYXsQwe_1BqUaUc718ghWXsHpnYMyHZYh7qVdLXClOTDnVKwmiyrsU9A7Q9pJ6F",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Javascript",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - CSSOM",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "ZYfpr3TY7znLHX7lsB4nnHPLDb85cl-rRGoUtHhGgXk6QGG7bt1L10o-yPPBk1iS8PcP6khGB6BrqUHHuAnlmfvINk_x48tdT38vub-qNVsgyCiV44E3Dp8yEEccmHL-heh5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Propiedad style. (Parte 1)",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "wNahx6As30dozFzoHQs1xrK66bsAQrY_jin2M6tJUnlT_1WYO3cj1cQeGzzaMdhHLRoOO6g_cs8I7jzgnJ6GnSgwDdzvanrmNrPOFDR_iAkz0WHWv0uMAnoy0FTJye1C3dZp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Propiedad style. (Parte  2)",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "X_7njixUN0sbOxQ5XmNWrc9jY_knkvClCy8Tpn8iceZeC-AHl_ddeIM_S6ArKDrVC7dBYq7ScbJY0B6TnOCVPjDB9d9Cuja8sH8Gh-lKCFjdLuzkHTORnlx0AM58kSKhMgzw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Trabajando con variables css",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "X-6Nvf2wFMaDS6mV3fZ3G-UrhSd1RPYzuscLEBVAdnHaMnn3WCuvTG6btCezce4vyWAsOHK9gX92TnuYe2FtAqUUu_GE2Wl7UVgOOoEDfUOrhEsQl2ipw80bh926W3OfQcyO",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Media queries con javascript",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "VqrQTeKJGMjHq7WLP09_2FUzIaHERf_KTE2EJ0VMzfiBmps-ben2Dde53SdnY3n5oDL76Iv77j032L_zOeXbOmzm8z4QKQHpLQ-me6O6UxpJ3oi3_P9qSPXfaR0ruy_nb-6V",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Proyecto final - Landing page responsive",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "5.1 - Estructura básica",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "nMJwdQ0Pmxkwyvo1ePPU5OEamWe-bCCyCJIRD68beJ9TI8eQjmJjKK-PgNKTzCvO1lyKtEJ_pIQDEhAzZIiKIeP26iXgoD4CN9bbD5ZbielEMeq9e-EP9YfFu70xm-5-VUb9",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Trabajando con el header",
+     "duracion": "0001-01-01T00:14:04Z",
+     "token": "7MMeOz_sB1Zq_aavMWXekjbynFkDlNmRTmUV1LU2GOfxMBZOCmSby09m-DIQHfPpM8bwFH87T1t36G2Q3t4IhMfbxFlHUuw_Y2VWNHQAHmf6Co0-p_aabqfhZ1mP5P5lrMOx",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando menú hamburguesa. (Parte 1)",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "zb3mHLnQ3mKDgQchu1VDjU_afIHOki8Ks9YMEzj4nLAS_wbfP5hv4zXoyljDv0p2eZbsmAGhkKCjNtb3iv6DYaw_A8BRuMxyqj3y2wZziZiDjA140okcUPqu67xUsY5B3-rD",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creando menú hamburguesa. (Parte 2)",
+     "duracion": "0001-01-01T00:13:08Z",
+     "token": "9alHCPkFOHq6Cz77ubsNuFj3CW_r43jxaHh039y1vPs_mtqaxFPIlNTX3krxxYLKkxy3efB4VclceciSXU_ojljeaEoYmYsnEwcyceSMuv4IdPEJLy5QSjcHm6z7VIl0ae54",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Proyecto final - Clase Bonus",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "6.1 - Creación del banner. (Parte 1)",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "7bDqpVYQ8xU4zD_nKhzVW8Dgz3pe9Vc_h1owKVL_D4h1p4rowhErtOFQ4dFkItSht5s7n-h-xXUYtzd8_B_LHVEjr-B1jOVAePt9lfo6EvqqJrhqCe2s_LDzWMldAeH8QURo",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Creación de banner. (Parte 2)",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "X2H0MtwKj2K08GaQ2wHKRA8Qr_EyP1emiYTwX7tsdRfxBeIKmYWPxh5rMtHbjetVihjFjhJBr8tA9efJXdVdsB-88V4UVGmXAwgrvDVNe_qD9wbdQGEHvHnRuOVR_glVgrQ-",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 -  Corrección menú hamburguesa",
+     "duracion": "0001-01-01T00:03:38Z",
+     "token": "uoGIk-UadjcbcHeftg-7pNDXfVtUX0kvP-EcHaKYMA3aJSWYK715R0KL_EKtFV33OcuhRHhYeuIr-l_FZmrbCgxGLJMUSi8rLwpn3GFsA63ZCoSl95v6NQE2Z9Hxvv6HQqz3",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Tipografía y variables css",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "FTOnxHHjvRNzF6LhJkWlDPlr7wA4fIel_Rhvh1kRPBQZbwj2fPMmlOVcoZ-EjF8cFnl13PelgpkS-znchsvdIjy2m1BeWLrgoHh7Bh-bljlTj72LzOBjfO_zEJjnYZM5zLNz",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Creación de cards",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "7alwVMSGWbllosWP53TjngL6kH-MizE3T-FRdx3qcbUEGv1cENh6sT1XkOOjrg1OdOi4_KUjMuQ0ht0vrRLfWHaSLg2x5YkwaqQ8YEBTQhbmu7pC9W9YOlxsnnum7nl_K-4b",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Creación de cards contenido",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "nf1_iu6cFhkTPy5XjiZqhsGna8hjqTw_VC988ymV4Krx3mAeMzcnEWSgR6ZZVJA3gkPndJt7bH9auLSSNZxxQp9eptoiRFjFPTwTYvErpsS4oWMFEFapoponLt71RCaJzqKu",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Creación de cards detalles finales",
+     "duracion": "0001-01-01T00:16:30Z",
+     "token": "1fTpiC_H9DqoDwX-068r3D2h0LTDTeIeDHT77sfTbtOtB-mkQUoRMy60xtpH7g76490Mzvemi4SPIsq5DgrX_8Yu479WhiCRWdeYQdq1dCLkeWvFSjtNydUi01kiX-Bno8sV",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - Detalles finales",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "nch6EUWfBsdb7wVX_yH09nBxPeE57boAvclqaDVZG-kJVGzsX2g5IIPf94fbFj-VJK-2w4TTxXAohRTqCU-AWUub_rMUrbpc6jLcQIXydgDs4Mwg_EUQ2QU73qa5U5dcrGu0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-09-04T11:45:34.946377Z"
+}

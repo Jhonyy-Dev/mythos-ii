@@ -1,0 +1,243 @@
+{
+ "slug": "seguridad-linux",
+ "nombre": "Hacking ético: Elevación de privilegios en Linux",
+ "id": 7399,
+ "imagen": "7d810773-b366-4445-b890-f825eaa26cb9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la elevación de privilegios en Linux ",
+   "descripcion": "Este módulo introduce los conceptos fundamentales de seguridad en Linux y el objetivo de la elevación de privilegios. Se presentará la estructura básica del curso y los requerimientos del laboratorio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1  -  Introducción y objetivos del curso",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "50YyNwjbgsDJc9dS08bClDeN6UMNq73UHRu3--7ahDqlm0C4BxrRZUpYF9CfahhdFXVPruZKhO8Qis9eSRQqtOsfk2H_1uRe90dNCGaVG9pP8_cVvZKJ6Lr72IBJpB49R_qKC6uye93MxCyDpxKacg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2  - Preparación del Laboratorio: instalación y acceso remoto",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "gRMgw29RShITyNvswlhxENwIDEDCYUY9BeIxcLVdecgFlQEvppZ74WPo1vDPcDlwSVoRBkatocj_xTzk-QqBxR1QxfVoxs_ZgmChvY8Va-_sLpLQO4CW2ez3cS8kToB3PMN_mOrGBVMAh5HNLdW0KA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conceptos básicos de usuarios y permisos en Linux",
+     "duracion": "0001-01-01T00:19:47Z",
+     "token": "g1K_BI0OQ_TLyGgveTo2Hb1sVlfXFokWvi75DZXJpc-whNQjmlVSISlECYWUhd-WE5e4NBQJdKL7IdUMBoV9bd4-roL-xqtFFa4gxeA5ejOhpUGE6djwSLmkJzsKW7U2qSxcST5DerHKMsX1AxM0DA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Modelo de seguridad en Linux",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "cru8o-3akw9lHZ8Nf3BSezFPqUHyCeQACdrkd9H8jPzkIQm65VQEtq2zXanc7NyLQz-vR8ujY1DbqXLCUoj4yVXRSsG3huaK8Pi11JP54JqUIMOtZmfNuOqS8N61VwlD64XMOI5iPUvbep0_BQ4hYg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Demostración de elevación de privilegios ",
+     "duracion": "0001-01-01T00:28:13Z",
+     "token": "Q9R9-5mWQIBWTbObBnrxO6TJeqD0g1Txb8P-IMvPTBFoMw6UdngV7_LKj6eh0uLhif0WWS_gsAhDzsPnoylzQx2LyTOEA54OHwNIII-aYHQ8l6PvMTz9Zi5aBrk7V41tSO3Mc1scvDFt6pHdn0fxYw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "ON5x2PpEHvmxDDLkHfXv6gG4DdrkcG7pwaHcz7t8ASc-wNwVcsgVjO0wN7WsuqvwmSXvg8Yw_evKVDQWodJdnNDHFnsJesjF_qEUzjKz0JO43C8htJeQj-sSgnWsoMMMvgAgDBIYo6zIXdf69O0kKw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Enumeración del sistema ",
+   "descripcion": "La enumeración es la fase crítica para recolectar información sobre el sistema que nos permitirá identificar potenciales vectores de escalación de privilegios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Enumeración del sistema",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "tIZ7DzDy_UqRdXjsY6VOR9FGo-4NRO8nICifXSYKmiC7bOLNpcyu58LaGqQ70qpRuK1bXCpzyiQFLOt7YiymrqMEudaXLuan10GeOKtQ8wetlR4GapUS1OIcedhdXXuHLoY5GYtpqT11qmfeU7LEZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Enumeración de usuarios y grupos",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "pn_lpmoPbV3ld8zeODNPg91R9TndtSJqXBrCBfJ6Ljkn9E1t58qESmQtFoeWEtCOpZ6HDZoYvsT85hPvyjnCDotgK3uZYhaDr4yKHGQMRAocOytUQVUGjeb_EzcZ9zKDcUQWhR58imeeii7u30nmYg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Enumeración de red",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "MwCEQnLjyyPVVHFQShqI2phRxDPSZQI4vfhTCwRdsoiti6fmmFTdU4vDA7nalFvb2drcx8clVQzKf_IThjwE5OXL2m1WydwlHDtiSjyesnq3OZHxTm9oRRAwuCSfCvAxmGXWBizu7PwRUyx-le4yGA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Obtención de usuarios y contraseñas",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "M0C067gfKCmGoE7-eEmWT_qyWsaF6qncI3l2vK65nCTfZCfu4mAoRYDZM5S47pMAjyEEy3f4uJpzuV927Y04H8zqTWyNDkUR7DQiEtscGxv4e9B_4LUmupA3gAJpv6rmhGoSTuqtqn-oMeBvXYJgWA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Herramientas automatizadas de enumeración",
+     "duracion": "0001-01-01T00:13:02Z",
+     "token": "6ebztDeFyPG1I6XccqF2RVupnxazFX2HnRx9Uzy0R6af_FjzkzmiIUlnfwbaMolBXviIEKOl7LBGfqhQTaa6yYRpjkKosPtMsdKoLEUoi3OTfeNeJSbKfdqPyUinTvnvhwrsl1X-F2AWMAvxeNUETA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "mDRClsJT-6jzMe_0g4xIVzGRiYJD6amRq-0ARUVDEd3mcJXoYMNQjmDtb0yxn0c3qaC6yUv68g4t1l9YnzFrdmJs7yMgxGa5jv2OAa3fscQsYyAE1vMXXX0aLaqLf4gHHkMr_4KZLv9wsmvdja1h3g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Elevación de privilegios mediante kernel, credenciales y permisos de archivos ",
+   "descripcion": "Este módulo cubre las técnicas para elevar privilegios explotando el kernel, credenciales almacenadas y permisos mal configurados en archivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Elevación de privilegios a través de vulnerabilidades en el kernel",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "KDsqDUvE_oriT45K4C317_i7MXi19Git8WoLGCbO3bG6ExboMYFrJ_nNKoo5IoF3lhnWPdDhbemhsyG3eR1rFYVHSe0X0gPdXoyG4KSaHVnfMobKFRUT1axip7wGgRcL2Ngr-WsLsOEP4EYoyL4JCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Explotacion de credenciales almacenadas",
+     "duracion": "0001-01-01T00:13:56Z",
+     "token": "pnA269XiKU-VxPrpFl9stPIanq23aTqwb5-suVBzMd3sEc1q9rq6PwxNmYT6nQTs0rTp5eC_7-qfd93r_7-5tUYIFGdizaJf4OLnucp6m5uTnFcJdfsZvgeIeKSipxpuSETMYZV9bdDUWW2oiejrxg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Elevación de privilegios a traves de los permisos de archivos ",
+     "duracion": "0001-01-01T00:12:07Z",
+     "token": "tSsyB-MW2PCE6ogEqOXC1iTCWId3BRfPX7U9VA7vt2V7MXod1rdkhzmxh17RmihpjYUhZeFUobkLchMaqXDNfRCSp4ZLDnYU_Ds5m4ieMlPMA7XkF8A08zYchjIJxvvpMG1TNydWURI3P11kImTSUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Elevación de privilegios vía CVE",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "eLb74lJ4QZTLSpXgX_FESHOyMJgbU0GcTL6REBp-sQ6mA18LvdppdkjkPJWXt7aS3zoH8DpcVhk061DI1vxEWQdaFkH7fbbq5pxJohw_c5SMwDi2hHHNiMbEZb0t_6HMaXZgkswCi3oNrSDSAjyQyg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "Aji2tbcOHEpzROrNfIvdENNUTs8aQMNQ3-HX7CahwJQ9Yupx2cZqyTkSk95XzPqXEjnR0lKLbKu64vDUGFJFA1A3n7pcawSsRl6-HTsOc5Yzg28746Lcc0bYZFqEs2FfiQJu7BJZAz6nGdoJ4aGDWw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Elevación mediante tareas programadas, NFS y Docker ",
+   "descripcion": "Este módulo aborda cómo usar configuraciones incorrectas de cron jobs, sistemas de archivos NFS y contenedores Docker para escalar privilegios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a cron y timers",
+     "duracion": "0001-01-01T00:13:02Z",
+     "token": "f8Fz2nh4HcDfqQLV-etoqLhYGncUUYPNDiL7kpQGTVUy4bowi9sdZQfncGbhQE5WPs457saBrnrtR94GKFl744iIxo7XfvscUifaVsi2FNPlaL1GtbZU9_qv6oYKSl48QuOOVTkJRe9Yvml8eXZWtg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Elevación de privilegios vía cron",
+     "duracion": "0001-01-01T00:17:31Z",
+     "token": "suF0QJttf09jbvy-_NZ8dWDEKBeSHyviOmxt_6VHcG2xrERk9HqHptJfYi9blgfLdiaBfDA3YpKMyuWPbghpHelEZrRFWFOCxEk7EbG4iwpJYMldRyhKMo5zE9JyVj1zfHw5YWuJxM1G0PbP9L_AoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Elevación de privilegios vía NFS",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "lyV1nTHIsJ2bGrroUs-Zin1LsDJj2i5n0SjHkYvB_Nkferyqx8QaMhBsQZP2z6rqQmSfKvaGlse9adk7bbfXZgt-dVg7L0Y-trUvy_GcHL38fkTRwSA2R_OioOY_6d2YJrh8ljIXe4_wW4lmwa2jgw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Elevación de privilegios mediante Capabilities",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "XT7Sw8xQhA8uD6Wk-Dp6MLj-1CjQXT1tU_Wqp1Tf7Dr2fTDvre7O9Y0_1GZcrO0aA1MgVk_X3c33HSj70OBmu2OLoX89_0VfAelD8LXPxT_Cw1kMVAn08PLbGjYJsUJsMftdgeafIon0ZgY9q0ZKVg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "cETeu19OMTqBeefhlDVR3IVaCu9NemWGhM3BIe_CSz8TmAChlxTXJtgVeChmfvL6cwkAscWyY17inl9-pSBzx7Z3643SYghuMCuR5dAiiA1jayVyN71_2OcEgJmBiAPLEjSPkcfJEr7Y1PV1_UQIcA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Escalación con SUID, SUDO y variables de entorno ",
+   "descripcion": "En este módulo se explican diferentes técnicas para elevar privilegios utilizando binarios con permisos SUID, sudo mal configurado y variables de entorno.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Elevación de privilegios mediante SUID",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "NL8D73yYf-uQ2gCvKim_pEvrxwZfGQx8swMF0I5DcY8_uLQMh89L6l6CrZYCKeI7cV4B06ZUfuY2Yy_bEl95t7Ag81ZuByfSwP8PQd-e7MI8DRO_iZaaaSdYJRMEKetaX0zvOjdfeCJ6Vvl0NR5n9w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Elevación a través de variables de entorno",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "HXfTH9zwV7VAKGe-hPbLLz98Br5boPczwuN0UJTjXoQ3Luhj7-R-wMoLFJBYsi20HbFsHorXDOhTCHv6nOslky2LCmiqxLP_K9CccwfMlKRZoO8JETmfkzTvRnOEZs-vWC7YVp46vxWwqEt6FPidJg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Elevación shells mediante sudo (Sudo Shell Escaping)",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "g5oL20gA_HAVqiE9AG304fh7xcQGTSYjjYj2J-VxjIPXlCc2bmoawMIS5V0QYfLvYnDh0Zvnv7quOctcuozTWB6ZIbM8ru-3ly-_xQ4fqviCbwsVNljAq120DyrBVnIbnkozfXs6nEyHOc6ywMALmg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Elevación mediante funcionalidad intencionada (Intended Functionality)",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "RnfEe1NIddtknZnO1356GllgZmYNsqHS3liPW43W0X4siqfFfreRVVhwB1rwIqcGH8Qi9lYynN91q__deWtRHGcuOYBmpB51jEX31fIb0OsdHfMMzDvJQJSgwT10uLybOR7yijnxwynQwIP1t5tiBQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "SI4lJ-Ui4LGxZmKteQtwxFDTOdSKXtTLrWIzOF1mYa4B6su-PjFe_om5Er6--ZEfwQb5R-flo5XRDGCMdjY-VDp3dffRRInIoksGJUqwNF1S0D10IVoJRXZQ9GLsgQpsdMIwAjt7jTi2szm0V4T6VQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Análisis y explotación de vulnerabilidades ",
+   "descripcion": "Se realizara el análisis de diferentes máquinas virtuales con diferentes vulnerabilidades, para aplicar todo lo aprendido anteriormente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Maquina virtual 1 (escenario de SUID)",
+     "duracion": "0001-01-01T00:22:28Z",
+     "token": "NHF9IjmX7PwFA5jQJKc5vFpS2szs9wL7Cxay6MOkpTVc7hBiVK5uvtNbPDHPFSdWdJV0ZgHoVTnWUFUxlOIekaaVdKSlQuEDLiVs_2iqdil7m-7zqdt6iJvwaF4Ee-WSoGFK_l-NXfWCOw_wx43CIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Maquina virtual 2 (escenario de CVE)",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "ftfZRlPKG7FJmfXnwLmgDkhi2GLh0iBl72W0ThkGN-1fD7ddvaNbhUkJQ7A2Ve-RtlLSYw5OsYdtkpQjvl6ZDBQVztPN9Spy6b2_PO2ibvYv-o3nW3Fg_jTbiI_2FHMcc7gWEUfSv-nQJsdEHRvFyw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Maquina virtual 3 (escenario de cron)",
+     "duracion": "0001-01-01T00:15:19Z",
+     "token": "iPmutcBaVLO5ofUirHr-ln6SrtOiwOQ_JX3uySgLC5xJAtjs-hoQsgMRaMlJR1EQ2y7juS6BRmBbxIbdBieA7mbz9vXtyZYLGYs6__RvX3c8M8Rxs3WzpNOnwXH5ueoOKZI6zX-rFyDwaPp-oyG60g",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Maquina virtual 4 (escenario de sudo)",
+     "duracion": "0001-01-01T00:16:18Z",
+     "token": "0ZEqhMxD-F9YUSJber5fMCyClFBdYdp2R_izFuCgcI46AARV_xMj5XXHL57pTnMwH448JuhrrCCZkTP6Nd7P34VObae_gV94kolp3L90RL3zq46D-Z74UlMSdUrsYlnc6TpZdEOBAYAHeAOUs2uApA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-01-08T17:02:22.99667Z"
+}

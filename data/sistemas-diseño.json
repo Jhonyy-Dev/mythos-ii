@@ -1,0 +1,285 @@
+{
+ "slug": "sistemas-diseño",
+ "nombre": "Sistemas de diseño desde cero",
+ "id": 5419,
+ "imagen": "8f721424-28b4-49be-926c-fb594102680c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Sistemas de Diseño: Estructura & Design Tokens",
+   "descripcion": "Aprenderás qué es un sistema de diseño, cuáles son las maneras más eficientes de organizarlo y aprenderás a trabajar con Design Tokens.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:03:14Z",
+     "token": "Ird2-Ngr9B_vdgwJw8gJznAFLUe--veqWrWT0nyry8ayewkIhWgBfddYDszP6RZFVYCYke2zrwYxHSR4uB3KkS1AcjpJHZ8hdn3auOxb6vVitbzEskN8rcLqS2EGGAEzxQrfX5aT1RspihG2h6g34g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a los sistemas de diseño",
+     "duracion": "0001-01-01T00:12:47Z",
+     "token": "aOS9ns7hMWebrj9xsf9QboY7x9_Zm9m0rUizF07TGnL5y7A_DvWgS9Y0PO0yOUFjofkbdwIFdb2RJTXUEZ4audcb82b5kbASmBAJDNwS6ZY-1uiOLsr7EbZeTw70MfrTmPQah-QMnXxFHkH8X1LQMw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Estructura y organización de un sistema de diseño",
+     "duracion": "0001-01-01T00:09:06Z",
+     "token": "x44uDI-tLD_Liu6ZhZlH-npNUYpwrr50uVcmrVKixAfUPnhzkz80e8dHKor_HHO0QNRYCLjfi9Aqvq5NlIVW01E_hH5r06pAfKDZwQfj5X_LwHOl3WUEypbXz2xz1e5uSMVyONj9cNs9KNYVil-ooA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Introducción a Design Tokens",
+     "duracion": "0001-01-01T00:13:32Z",
+     "token": "UgZpv7KvV5Yx4ECS-72HszxixSq48FNs3etEQKiSiwijTeCUq7Q2PkCXFLLYPSc6I7UqW19b5opMiggMS4OTG2dKbAM6Th6ZgZA54-qUqv4jNNjYxvr2R0gP_-l-rRM2NSIwSdobn8uWBPAjoRIPmw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura de un Design Tokens",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "BTiwGEu9t7uWhXeXLFYSpgntdYrd4gP-wAAImy8mO3V8aw-cw2ibmGjw7BixRfcyFdOpA_X4U6y0FYCGB1cd_QUllIIY8bzR_7JYHqmUWXyCjgNFRW1M-fmqNw1tgb6_1WkmTgGQQ-esICj8-qBTsw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Primitive Tokens",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "F-r1Y1PDSF21qES5CYnZMZjFR6Y6yFPYZigQUelHv5F_Dh8Zhwz5zCG8In9rIe02nyqkbjYcVpsPG5mkij9ubbiwPlfFTSfIKXGoYm6ctwkSNf1Rdp_xRTEA0zKtyR9yQ0B9SnPeLE4KJsUSPLrFqw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Semantic Tokens",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "N6BCwt8m94pWQkyiytyA5bTtGwOvs3GYk2nVgCIafY7o00P0A_cIOI9mcW1W__nhrn7jPPDsKG1KDMmIeFNyPPSbm-05ZAP7B9FMPm7jTzJYSOvOGy-30ugZXWqEq5xCVciHmPGb1Rxf-OCiqfWZ9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Component Tokens",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "hSAvWFVw-AXe-te8csXEshEm5We-KCmmjnKAmrK15Cw9cIExqxmuhzvpHo6LsxGTSnq5-Wp68tzcjnfTpIfUVFgKgI37-QSmNY73fsn67uvWfa64PZpfSQy4As1sDdXhxsxt6wjmX-XSs4tGOqc9YQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Foundations 1: Estructura, colores y tipografía",
+   "descripcion": "Aprenderás todas las categorías de estilos que conforman los Foundations y cómo documentarlas cumpliendo con normas de accesibilidad y almacenándolos en Design Tokens.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción y estructura de los Foundations",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "0new9U85FrmSmtwm8v_mXQSe4w_DKAUjSD4nvOSmSZqQYNDvqI4ELNf4bbBNpyRJWFJ8nrZlx8EoH30-acKCp_828rBM7IGVRlQmLvn_mWwqt4FC6lIecnUpAlr4IIknmOEmupgA8dqrrLPiZI7MZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Elección de colores primitivos",
+     "duracion": "0001-01-01T00:13:04Z",
+     "token": "zNomdyO8oANtWtSqPB1Uof17Gaec2t8fnyED9fOtGjRSbhjnaRtb-Ipyo0duugEj36hiuREcuCsfW3wXZ7WJ0a7bdh0_MuETNe2XGW5oiTRgqcpE0b0XxKY3Zmw5d8zToZ8Kv8EMa8Jv4ZJyJvfaUw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Colores neutrales y test accesibilidad (Parte 1)",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "4Gjg_qNbGm6CDYfEt2XhWNF5cR5GQ_WZEXt6P5YZnpmDj1RU8oFmRz9g_jmvPp9RjRq79uRyR955mRdmTACYI_n32ddXwkeYCyHlrpW3NiakWeSmbq9GWfXGVMSvyYPm3NZEySW8cXPHmBlZc_i9Qg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Colores neutrales y test accesibilidad (Parte 2)",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "Oyx14xocziIasNGRIHovlj-Fa6xXYh5URT47HpYi9Sr6kOiG9S5PdbnLORNnNHYJBzk-oZf1mo1jrXLsglCF_yKtSp7RuwuWG2lUmToFFozW0e4L2Fmzjj8J09emA-OukrIeayE4truosvQRKtt1Ug",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Elección de colores semánticos (Parte 1)",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "EnNSfpnuAY16SH4UZ620hfFW_-RkruqnurYyyqdIJapRcp7GTht5lvCo0CdIQAdMIT_M80u9RBTyFLYVryfnk3ioWf2YEyy3yjh21LaQD_NYhlo2ioL5AslMBNNI5HSHfmlcoUOVIaw0et0hkyLWwg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Elección de colores semánticos (Parte 2)",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "ojEfkFhE-ZHXdnYokuR8gHkOzfC-2Cb3uZOfnM_bcw1qhO7rDdSl8E0qap0A2Q1sw4lBDlZ_HZPmPstEgD93adj7nzzZjAvmz673cwgrpfa-bkNqKjfmAzMgwfL9yOR7AHQoONzcwcRWBQx3oQcoDw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Creación de tokens primitivos de tipografía",
+     "duracion": "0001-01-01T00:13:16Z",
+     "token": "INIRsi2_DOtzBGaijrvW5mzHCY2YD9H6OE55-GjvVUMWPQLQH81ODo1U_F6jhpwYfRp74LWaa4nbExOX2zwnOfRBZ6Tii8GcQMdGcidvyUv0oCfmoizJn638IAWGD7NGieRc226YbQGYXyUBNrfpAg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Creación de tokens semánticos de tipografía",
+     "duracion": "0001-01-01T00:13:34Z",
+     "token": "0OSFfhieT2w8XedeGO-bSHAiXY5B385SK5O0DWIv8991KhvYqdBI6mics8qVdYr6avkahPFoAeh-DBsaeK5y7teBuyq-zq8JlhuJ0JVsfqdbBeVdlvG4Mkh_usWZhu3BDMASe8Rrhg2WHvi2irusZA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Foundations 2: Estilos complementarios",
+   "descripcion": "Aprenderás todas las categorías de estilos que conforman los Foundations y cómo documentarlas cumpliendo con normas de accesibilidad y almacenándolos en Design Tokens.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Tokens de tamaños y retícula de 8px",
+     "duracion": "0001-01-01T00:12:04Z",
+     "token": "XVH90wYbD_Dh-mQBN8iKmOuIrJfXNZiatCIDRJhxaUZmpqghfTzUbicwJ7IZHMEyjuX8Ecom59nzwmryZjqF7G1kDtVqFHfnl9nMAmmsWieqJs7iZ2KlsWZ2r5lqumDVxiuJdSbPUT6z0WD9z6ryEA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tokens de separaciones",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "5o3yDe7LueD_YdOSi7-tG1FSvogLS32E0ORL_5HJ2a4_oUJeTW8ypIJocQLXoCiaVdzlFlXIJwZOIOEBZxI3PmyuZ1ZRq_JX17XKN_mCVOrnK-DnC0nqPVkQGtqlpC-mYLeFs_SkV_P0FhEZk-MXfg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tokens de redondeados",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "oX-8_auApB5k_JfDpf1S1U1Am9gy2re_r8Sef-w8BH5Fv6gP0MkEpN9lBYvJeI9pGff4s5Ry-KcZzhhGQ05Ibe4rWuexdxoyIcmNrdNW2bdJvXzYRH4-xU1xRv0wLRCeMpEGCwE6DQmPH4ZRmY97uQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Tokens de sombras",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "VZWPZE-OE9raf9fS-YhZAwAl5vCBv96hqcYKnTQkcnYFnkxuD95QUbSh9HDM1RtFaS6Ln7a-4bDJ7Rb7dyesy2rfBBzoE9ABypZyzoeReNfHnYJ9oq6fmRZBNn0e1UJ8SJm9tqhOPmZ48XjQLepGKg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Tokens de Grid",
+     "duracion": "0001-01-01T00:08:12Z",
+     "token": "5vbEhAI4CKrpjmRk9seghuGrZZsE7aKWZZqeYa-GT4K9zr8I6CM2goI1qDZM9DXQaHEFQ6mNfEYQyf2jE1u4m2iT4Zf7ly6GNBCWNjILg2gyVn9Acrz4peBe4x2VpzD1bhntDRBRg7tJcJJokTHNvQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Componentes: Propiedades, variantes y documentación",
+   "descripcion": "Aprenderás qué es un componente, ventajas, complejidades que se pueden presentar, cómo resolverlas y cómo documentarlos para un futuro uso e implementación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a componentes",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "rTUDVFhYtNiLiVn_ESaycWE5ASASFCjYvl88JNQ2LbTOmPAsLSYOYR9cIS1FQ2_pBb1pVIfB1fBLPHENUNJUjorgjfNYOhsHBj8c2Y9Jyxf52braU7FTsQ_RuV8RTAa5jcUUQpERlxkwuCzvq8itxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Propiedades de un componente",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "rGJvXUTC-mgN5O_h8_dYRffRff12m_GPAZ5tAV6Yk4Dk78i3q38n81YpioVz86XzGsRItOAZ2bHAYLBRjurGiHBNvzxMvEXc2uCkkHRzqwODKi_Lsg_-68CKHskYBBzdFSSxyqlZ83Vsi_5HFd6Omg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Variantes de un componente (Parte 1)",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "sBiD2yIICJdSSEMkUBqh0rEiWYeQ1OAScbMeG1LGZ1rX8T_pAaJ51uprHdSu5ot4M4SzE0lrtGqW_ipw7tbtXHZ173MEDYQkXKpLuOA-io_SqcysbNXp2VbMNocDK25l38J_346ETOXbkUV8g-iqNw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -  Variantes de un componente (Parte 2)",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "tATS-RAJC6KJ2dvAj6aiENJH2yNf6Hq1Bxnf1cEj5Y7E3ZCiQC5i92JQ2R8JbxFfjqw6P6G_LpNavUffA5Scrm0gN2-KSnT6eO02ltrF2RR9OZKGd595M2e2Vo-GV-r8kkWTUyJlgcilads-s3CAlw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Componentes responsive",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "JS_X5vgCSbE8PJRAVvykCf1qiMOXNRNboHtiCWR15xVlc3LSRT4MTwW-Z1bmeGE8HMFkgmVdhNJrweUXf86sA8sPESge-N8EAZYp7gxHpJI0q65t1eBVH1RTz3TLNQtBDYHh7WW8NZv5bBCnpAS_Jw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Documentación: Anatomía de un componente",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "-PJPv9aO1raGufMGPjNEJoT5iQokFyWd79dfXLifpqVfIc7mIECEqDkE7SVHAmJSqokeEZ6rucpE22Dvtw0YBYpeKdVVKsiVR3ib7NX82ZLS6O3mkxxheHULVJCqQ3v4DZ6_Y2njnIri4J0TjajuOw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Documentación: Casos de uso de un componente",
+     "duracion": "0001-01-01T00:13:14Z",
+     "token": "MDjPiD58pNIecD236v7-2hEjYeNFabIhkYEs7KVVXSeQUaUZxg3mWW0nMqHgmKAXHW5-dQxAoXSz9cnT4HDdVNtIEkV1Mm7fT5Hl-LZmzd3cWr-fufdh3OWmfClQ2yeElGByn6vx7AlNLElwb2M0cQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Patrones: Propiedades, variantes y documentación",
+   "descripcion": "Aprenderás qué es un patrón, en qué escenarios se tienen que crear, su complejidad y la manera correcta de documentar un patrón para un futuro uso e implementación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a patrones",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "FtqGOaDQJjFcXGeoBZmIfE33bkVAYjCLneulW-03nQ2-CEICO3TNZ6rKMH_nVFiHjvqVlMDV0mErZGY4gHyrRZMuYdUZtjTJbMoY09cKmvSHilwGGb1wiUjDvjgrMM_RW-uWPSREpTIhv1Jm9LGXzw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Creación de patrones (Parte 1)",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "2I2hsCwOy-qCVpaZVUbqgFO_F1fMnpVAtaBT3qZim_bpRbDCH5UxP-1926uNJtH06EIdssG5h3qDtGplrLbi1RmGxlTSEgDPFEmBCEi032bXJbJSZmFx4A-aW1Zexw2o9cMv2ZJHvApobVl1b5l7AQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creación de patrones (Parte 2)",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "bLZzjDc5LvBPcRa51t0spB-qIoUoIXSFy88I8aKfbPyQlr9bb9qQMrYEbn5sSiENoquWI3TiaYkun7YSwxup78fG-7MSjg3l-FhoFJxR7B0VXdvascMA_dgIzY2fA0f0Tz0EJpVl1lRsUuMtktNWEg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Documentación: Anatomía de un patrón",
+     "duracion": "0001-01-01T00:11:58Z",
+     "token": "S9Bo4DoY6bswIFwY09UddseumiLgTBaehIev3ZZkMMWs7kDd0khMRh05ch5VE8noJK3BWgMYBTL0SKC9H04i488kqXrk0VSE2V5fWjr4S-x7wcJnfybw-XybF-bPUWfUfa6IoOliAK74mBNi9qkSsQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Documentación: Casos de uso de un patrón",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "Z_YpKBHBGMOWhSAND7gZwCJAS6rTgw2KiqH7rQa6It2anJdsk0-mjjpfVE_iIgQXMUkUtzFXnnfCH2C2duFoGYLtlSOeS6UtC39hcp0Xpv--QejsSyBGsIyCs6Z1k2F6SkvjQge57YXJ6XbysJO4nQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Governance: Flujos, roles, herramientas y recomendaciones finales",
+   "descripcion": "Aprenderás los siguientes pasos una vez que termines de crear tu sistema de diseño, cómo mantenerlo y actualizarlo sin que falles en el intento, también herramientas que facilitan la documentación y recomendaciones finales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Roles internos del equipo",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "QedZvJPG4plZfrgguEg8TIdyLhFvgAK7AYSA9Bd93dltSkqFyQmD56EwMrCCfoMM4d77cd9zyTGlPrdfU6-VpIvQ3P0QlnMrsuKXE4FiJCUoLa6jC8YNGq3VuVD3oq5S6_rXWN_E6EDH-pD8qIS8BA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Flujos de mantenimiento y escalamiento",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "Nq1ElJMKUXbWnq9v3PVkvH1kx9mwrTrlVnWMpL1ogzoYlGJL--lPl1DEngI-zF8xtxZ5guPEJXnkfHXhMyz7jO-LfVx60mN2S4oBKQwaMJFhik9NDuXT99q0V8jX0VJ0BD3hn1oWyrdFHW1QIDrhQw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Integraciones con Figma para documentar sistemas de diseño  (Parte 1)",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "HJ3Y0gbXFwzI8Gv02uO9m-8Nx6sXihri71oW3hoDmnnoeHwks13FSIOwqxqCPWt6Kwoa253jjdX55DKSBGA9bOe2eXXOVrVJm-C5oyvL6Jbj09gPyjxc8stlfFE13eYjYOIj8hSubauS01UluTGr6g",
+     "vivo": true
+    },
+    {
+     "titulo": "\t6.4 - Integraciones con Figma para documentar sistemas de diseño (Parte 2)",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "K2VKw1E02y0gL9WWxjLWlj7mMEAlbdmnhkuPCk_59SIO7jBvE7U3IxkcU0ljuIcGdmHbfMO1BJY5N29Ili6asTHNmmxoClUcRybp6_0_0lXQAQ5es0zwsECuQeoNBzbOjtp88vasUFId1r5Ymbi1UA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Últimas recomendaciones",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "pq_vzJUSNsPPF_wfM_qmVGZi2ygZUFcQLV3Iovmt3kb_3BLrJLW0TGdWDUO_Ts308LnBx51rzW5UQxu3kR_qlh7i4Np0uwNCC7IOgWOo2nyV7Z-jLIhcmptBBhmxfPNLWTAwD3EbJRxc3EKZZ7T5og",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-12-12T19:20:11.783668Z"
+}

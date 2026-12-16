@@ -1,0 +1,103 @@
+{
+ "slug": "github-copilot",
+ "nombre": "Programación con IA con GitHub Copilot",
+ "id": 9841,
+ "imagen": "0e06d164-a020-43d0-b1d0-784f853ef007.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "El universo Copilot",
+   "descripcion": "Sienta las bases del curso: qué es Copilot hoy, qué plan necesitas, dónde usarlo y qué le entregas. Al final practicas completions y Ask Mode construyendo las primeras piezas del proyecto: un Kanban estático con columnas To Do / In Progress / Done, listo para desplegar en GitHub Pages.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Qué es Copilot, qué plan necesitas y cómo cuida tu código",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "1nsNLDFw5wD0IGohWp-zN0OsbMYY5YTRWgv3w__zWPjb22LXteTGZjfXb7JsU9J0knIacpNWIwldvKqZVTMj2kvMCuRXoVYD-KBsQXlvA4NalY4KEQZv1B4MZjZ2EiU6jkWCxwgxZUFTyjP3srZD",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación y primera configuración",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "rTyKf_XQ9ObWDgxGsY3AddoWG8RlvqQb-q1quZ_wHMKhFXMNdVDbnds39dERw5NO2K6hl-sW6XJbagPlauBv3gic55dfPfXRvcWipqvPTJ9r_5Nw9or8qTyPFgTukJ9uoEaU8JHlzf7TCeEhJYXz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Completions y NES ",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "St15TJCHViE6mpzxLXtA7NhaNXDqkZHq1e_3MxAnCDXnO-QmCxV65TqhE40-guRdoSVDO0FsJ_s_JMX0X11il8t5c-h8qrdO1QCu_zsIGsOxbHO-coBqPRQVKiA6KaEFwVBrvgsgmkm2AFAUywid",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ask Mode",
+     "duracion": "0001-01-01T00:05:48Z",
+     "token": "azzgFVNiLzn0ouIQH6QtD5Gg1TPnTO3hvYIqDiBzZHjoBG98aQ1r1vNWl1HLJXw3y4L4o0RVxB_DnIQD14mtjT3mN-0XEoguH3yZ5oM8no7wdnFjqFv1RA21Aw1kmVBR1QWBzi13LAkNfE-EyF_p",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Copilot Spaces y Copilot Memory",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "1JHZTf8-zvi1iJOW2iTzoBfeGeEmIH36yX3k1UszWOr1MVR5gURtEpi4fD8gfA7IsoSzk4QOdil2EH9tdEHyW1YcgIBscBz_xMIEwiJxsGqN4nsy7ip1sF2fIJUyQcEPS_9SHy3l1bHKDE2fe_JE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "3Owhh_L8od2w8xhIk9bWSR6-1eJJEtL9JgheZ-vNRhPgmucDBpnLV97NbqN8FMaD6iLcubRQ5v3Bu3tF-i3zUeg7tZ_YoBaBJnvfw9MneWmvUqHI24vtdAOZuL5GJf5uFPooWB3b6q1h909dA9s7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Copilot en acción: local y nube",
+   "descripcion": "Aquí potencias el Kanban con los modos más avanzados: Edit Mode y Agent Mode en local, y luego el Cloud Agent opera en el repo de forma autónoma. Al terminar el módulo el tablero tiene nuevas features, un README profesional y está 100% desplegado en GitHub Pages.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Edit Mode y Agent Mode en acción",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "rOuci0o0hVJVC_FmH6DDJ3HV_J6SR_R-pM9FBIKATPUx8kQy1v0tik3YqJR8F3edolJL2zd-M_Ee7UFmQb58ayTTXmpVSvNkUPQQYCrmYTJcLT2oIykN2WrEBO6MIABG997HQP29KSh_fSZKbQA9",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Plan Mode y custom chat modes",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "4LoEWWekfYpmkPMwQrxxLO7a3L6XqdblZoR0YuywHv6uAQ_7vaL7oYWBwErMr4iRsfwZf4IcNl6aR71gE-t_DLefm7xQQLvY46zwBACCDGN7VUnmp-zpcJNpmQU2fIbU3DnlMRatHrvOGH-5IeU9",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Custom Instructions y MCP Servers locales",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "BZyS1BmHFOhV8j5Isn9D3nyDA16wW08PGR5tx87v5SqtHKiVN4IuMZpP_YrAaNy5wMcktDGBOe_VoeltVV-4ZrHzYOWTLuMOce6WKofEHmJsmPf8ouniPW_2eKuVc0tZrhVcQcdJ_Y4pmRU6gjnT",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - GitHub Copilot CLI",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "fFqVHn0KoBzsOuqsIKdH-49Q301HxVGWDbXQJWwdMcfUIKCvwVOSjcuGkHy8uc6Xx-ZM3RAwVsprHhGuVPSeVMYHuTyyYMgBdFvfG1HAjoRKbtXvXoy-yskLpC3L5YfdbQfI1TvHt_aCdjJorX7j",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Cloud Agent en acción",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "uoYMPezIiqJUQibP1mCRGORuc6Vo2tbD4_Ro0I8kuUMDHJWL9bhnkYOi0CjiptRuArczEBqmcPy8qjI2mFDGls6EIjxB7BqBRNpKif6zoZbGAUWc97G-ERvbxA_73vKEr6jvs9bzaWS0slDWbgK6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - De issue a merge: Cloud Agent trabajando en GitHub",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "OFsakvmaqSwHHz4qSSq5V_Yy5qnZqA5LnYfm9NZFTxaSM1hL-B8lJCRU1NAQw0P0erqJwE60HCbyL8cRjQP_Gp1gmi78Gez1OyV657cXMELSnbIUq9aO7HWzqEBCS0XQyfq9eY7FuTDZuZMooHVa",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "PYuASXV5cJ0J4XBpvc8Fy7cbZY6Mrq0OYtvsmu41ZDqEm8oaAhBAFHuZA9O_Tgvuv2KmyWHU7p16Qm9x73PkunIkoT8D9D18whDu81BDYSRN6rEw8tOIFgYBtw98GQC_QZgIXo2zA9gVcMfTuRg3",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-04-29T16:30:53.283635Z"
+}

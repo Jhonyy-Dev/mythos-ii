@@ -1,0 +1,465 @@
+{
+ "slug": "svg",
+ "nombre": "SVG desde cero",
+ "id": 30,
+ "imagen": "088ef848-0f28-42dd-8da6-3bc4584e60b8.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "¿Qué es SVG?",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Mapa de bits vs Graficos vectoriales",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "4DOoCLWHM0pBFU-xwXhIet_tv9J52W26jMDbqpD0MtQUiWnFFSqcviQnrNCMySkHmTLvUveL2iz5vqhUSONbrmULfN2-vzD84E4LaG3kbgQdhObPyQlkg9VgWr0te7Fd4aHy",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Graficos vectoriales en la web SVG",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "EY6Lwcywp4ksvtcHK6KLCPira_msSgVSCxSnby4cGaLRc-qLsuJCZHDGAKrrmWcPsMZz_RNgf33aDl1xbPY9P7umhmAPwAF1ZM-z_MJjVGn4_IEpu48LSbm2hUltiIhxJg60",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Estructura basica de SVG",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "AU7FVpW4TAulzAjZ6L2uomkM9UzInrxRmgRqYEsRhbmym03sXhKKPLGslprRvzWv6UMsIEHaeJ58UbZoGzEC6PXedCb8Ux9fT59Skzw08kELa_Qtkq1V9a0TaHyHhvTHC5pn",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Sistema de coordenadas",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "wfNUCmEP1cUMlq2ansgqBlifM6M7hqa0nGLUdbEOFJGuJLs6_ajSQEFGHafas19Uj83cSPjBb64ifEibUdWZptqjqqqRLKTA2dReL8ZjUzMzn5TjzAOqsFB_TbAOQtxtvUqA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Insertar SVG en HTML",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "0LmxwfsYIFcj-C9ugK8mOla4G6BqS8tSR_OZ21QknZm-mngYuvCISnk8Yq-4anvPuZPNqoUq29_XYNktO0Xa8hTTTuipjoHLRD--OluvNv7cy5XS4FzckNBMQz6FvxkHodQD",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Exportar SVG desde programas de diseño",
+     "duracion": "0001-01-01T00:13:45Z",
+     "token": "AEaUeSjV6WAgfp45t95XlxrFOOzCyavqUkS7Mfo8q3bFySJCfPAb3PYUrknG1CzA741UKamwbmR5CEws1XMMA9z8xPqme9xrLtlCeGbjaZuJrO6EaxJ-r7HpXnMnioMdEGCC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Recursos para obtener SVG desde la web",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "C6sl96uuJXEHCIY4FMw7ZePlBnZnSh9SmMbeCXFWcf_U6MxSxFo9IojTt1b0WLuLRNiv9zhCTdgGz3ZpHwlCd6VvdTwas_8fZSxVi0QFw0NJScAMzKPcUrI8c_PMAIWJ5gLE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Formas básicas",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Lineas y circulos",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "rcVen67teXUTqYQsOshOmc9qi_dJpNkPapgdvIlQINpFoL6lLlYacZly2epZ1xlvjG_ohi1CmzR6v4XBUFz63Weu4T-oAKC5f46fqH-vJHwfADGpY4hQVwFJ7P_Q84n_KVCH",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Rectangulos y elipses",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "69-mqMt0fBW4n_CLye7li9p0ASM-Jg7aWIfYeZ1K9EOym3t36TwDOuIwMniGndXKdA2h9NhRIkRXL2uknrEMdyNltluzHt2ARKE3ZcKSr6RdCrKTg9V04CzDOi2oreQDt0-n",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Poligonos y Atributos de estilo",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "qFPEybZ8UsjWW1m09JnfBs2P2EY3FFJN1zpEgFdhNB9PfJQULgqBCwWbq52Ktyu8oe3blQjlgKI1vNvedbwLLLZkOcWFQ_clfAfY8I4x1229hJJjZlxvHLFLsZAVvigSX0m0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Atributos de trazo",
+     "duracion": "0001-01-01T00:11:39Z",
+     "token": "IdQx75nC08bg7NojBXVNjsfk51eH_X2StmtCoUZzQftCI1t8MEWuUx-11dy0NPcbkKImDJWkUjzQBxIkFFYjD72nJm6Spjh6D4hMVKovqJF3WuXypwDdq9s7Vn9ypdwELYnq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Atributos de relleno y finales de linea",
+     "duracion": "0001-01-01T00:13:37Z",
+     "token": "Yjc0EmdfohNbrB56H13V3mVDnWVr7RKw0Wrqqt-7W9BGHl57jzmrvqxkcXFE6aBKrX7Dz84HwE1Qpn4IBcnzwsJTm4oOKaW_iLqgp5tFc_yBuA5ZMoGxjuesZow-WuFLW41j",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Dibujando el logo de Vue.js",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "_XdCIKZY5tXQcYmePrq7MYgB8sXl5EOgyY_Z37hsmFKYMLJKirFdYnd_hn8nXPR1_VccP-oKlys4EGB7ZZzRFGolZfudBI5XSEjPfIVgAeekNEUBCFZpXZKfSLZwn2DFzpGQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "DOM SVG",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "3.1 - DOM SVG conceptos",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "bqYGapQiy_kII7Q1KbXjFSXEkNX8FUL4vPU1FTSH_GtH6e_hZBYGOmkeAIhrtzf7a3HpmIv48xOXsb-_v97eGOUoxun4DK4ju6HLiQv3WyakUWRNLpRgfAx71t09YGB_xr-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Namespaces y Defs",
+     "duracion": "0001-01-01T00:09:47Z",
+     "token": "FxIVhoUNfBDYMmNTjkE6sebU0CbBNYL08-lzNYyAoWWR4uitoIylV1kmNzxsUIftABmkjxTePIC42Qrv5mM_nlWNDbnwGEcPFDBzFaMRdeTvrUcIz2KAan0rm4sNDWhFn-Vf",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Elementos G y Symbol",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "MPRx12MB20L_hhuNuAzgsvzOfG932n8ASw2dJGJ2a65JBLXoYRDyc7CMFETF-yrY9yKvd5iJFUvGaM_0HqHs-ozyYyhVeXhQwicH2yqTwjNg05rCW-XoH4htJrS86LpoVwpV",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Elementos Use e Imágenes",
+     "duracion": "0001-01-01T00:16:13Z",
+     "token": "CvWwgdj4FhjLY8h10C2wX-6WiBeCMZwrx1aJXUL5CJtyw051ggTjGTBZSL0ckcvXng9N_Jp-SnPGkF2upgDzTWrrRuXabyZ8hoNLVFazOrbVzmmLGXk6PdSmavYLAWZM4k5U",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Transformaciones SVG",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - Transformaciones SVG: Translate",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "oZ_ML-MEwj_APDJGS6nOTw25Du8-K54IrisDtZmXRkF8gPNKVJRpXieW4gbhkKcn21gyG5VylWGBKqcn60UXYUhmdBYwabWyJco_EHi5F8ByuB31z1m3uZmtqBSD1fga7XM5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Scale",
+     "duracion": "0001-01-01T00:17:10Z",
+     "token": "W3v5I84ch3adf24AXqQfNTUj9MVy9TObAoaTOZervPreo_UAzWgyadQXw_GpY8EaxpzeZktulL1i16CSv-OACsIEloiZp7P16lH5-7eL0QglXSAshxEsjWsck4r0dbbbHxMm",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ejercicio con translate, scale y rotate",
+     "duracion": "0001-01-01T00:07:00Z",
+     "token": "2U3rnwcQti6jUL_sLUdRtF9mB9TeRehEhvoR6a-dNXGNet0pAEj8wD3IgmZJ0pavptBeUdiWMDpUmp-ufGnjs4PVQLzMEEDQWGN1tJB6hAD02taYeWfMitSONr9qc5i2yOUu",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Rotate y Skew",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "SkRHmR0WI3IMWRrmvo5diM1Zf50E35o5ZCwkjo2yZDJvHixXQCLX5WqLJqep6V6w9DKA1miLYKXonZp14YmyE42eLwt3ROBuoMc6fdb1DFIpX8d14sRaOl4nDQ4jbne-04-F",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Paths",
+   "descripcion": "",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "5.1 - Ejemplo de Path",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "POFVrpuK0_PbeU4TfQjtoeRMIs2AsPqTNYKhIc13HnjB0WYd9Ga8lLJJzT1RIyfVuH7eMN-caZSmwX6OYVi_SaEgMEroihT3EBHZohIaufMvKphuVsbNwfpx4vwTZeMEmzPI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Path: Lineas",
+     "duracion": "0001-01-01T00:12:19Z",
+     "token": "GHn4hkvwc8giuRUGoTdwMNqs0tQ9cBbuWSqsti1lGrwX2siE-Jj-_W3vxI6OMXqEo6O6Fl_lVIRpwiDZg6uxZf3SAtz5ppu4BGRFNAOZSw8e_umdwzVi60YyJHeqvvaRhUTq",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - SVG y Javascript",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "sCYl93Rzr125gJfmXdgekJRTvPwdIibShao6pZ5HqX7_uR3NbzBvuErHOZ9-WdBstY5qOt_nEwfJyqAUeEXlo2w9EYswKcSGAmSROn-Xo-CneO-6ENLJAX9iUueVNN1hTM1a",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Path: Arcos",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "Kr2jTWgnjiXjKojT646KAAFhRatP8ap-ueXLcZ4NVoLf-Zn-Q0wF_0h9Ehei5AGyz3_j-nIP698slUEcSLMn1aJ3vjpF9nwnmd2CiiP45tY-RxVWUmfOBDDfPdwIajbZCP_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Ejemplo de Arcos",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "zs25_HZuqFVCniLN1BcvtiPLqjqjK3f9D_ci1HYyJvTPee7A4RswGqyBslVrfvxD56jBFvkdq7N1qmBY0d1gkVkGSxaI9avY2Q6clITxhdvUTbiESqQ-uwFTtwrNDSWNkSz2",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Quadratic bezier",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "K5IW1YJJ5C1vtcSTaucHZUXMwD0OwE7vJSvX11lQtR221_pMx3sxrRpFp2DC6PkvOIQsW7ox-V6vni86ZJ09uNrYWLO0vnEVslWOiGqSekI-yfWiUTFhFAvh0NLaWIDFMZzQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Cubic bezier",
+     "duracion": "0001-01-01T00:14:23Z",
+     "token": "0yI00JnNf1xfMUyGK0z1MFkjiFmjmOU5xqT8PGLEiucteWduzgBzKPW7oaU1oVFJ4rRCj18JQ9O4Q2VYg275LPYkORZPsJmP6XDqArtNgJY_NSAUdjeaFujjyFsx-cA85g_h",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Degradados",
+   "descripcion": "",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "6.1 - Degradados en SVG",
+     "duracion": "0001-01-01T00:13:37Z",
+     "token": "hkY4a9XC34kOhGIO_64K6dvZCPHPfKMSONQY98OdK_KrGVvUWxjV17ueuIQSr2lND8CNaX1G37Xe7xzufdcSWmqAArYbul3xYTqPWA6ILmJoPZ6SZVyMDpxspqsK8ptKhpf3",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Degradados en SVG con javascript",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "8VFaWsgyEJaWp9YVMTUSGhFu3NAwWtmzbsmHDeuxo0rV2-mfHf4IPCXZzWsaTl9AQ4g5QkjToj49wBLrjAuZrk10K6_z81M5Tp2sBDlYES2wn5mcTVyXFbpgFMqlQTm_9e3a",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Angulo de degradado y spreadMethod",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "tPo539l6ce_JO6JouUNHENhHTe8fCqbtA_BarQus3Ctxs7AUkk_eZ0RKa88L-EA8ejs0NRs3pwnO9jEv9imE2AcoSqh8mPLdNnS6JveQ-4wndK0TKEDoa1e74-7onp-B6IY1",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Degradados radiales",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "YSzjsEwaTdSlwHgD72wfym4Yk5Qq0RJuu2nLOgYTuFletI0SpZEc4K01d6MkQkY9Vxbpw1EDIrzGRWI8-tBp927BhjAdMW4bZ_lxs7ppq6izNfYKiUdtjh7PXgsezB5wqpBI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 7,
+   "titulo": "Textos",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "7.1 - Elemento text",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "7nKioWEXag0u4oQCOW1Q5WsuGm9sKd5SmTarkt6tQL1jvrtZW9cWjDSYM2LCg-RkVtX5n6hLAOUYIap9bFCZq_G1TC7pQsuLe5TiLiECl1CYHGS7NoVALvX5Eg79HmbwDUv5",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Alineacion",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "C5hszQB7cE3b1-LtrbX-j0ND8Vmo6PblhXYCLQumPqXcPa5k5XKKMHOr5LR6dSWA_WJrOUJKq0UBFRPB53FmZ63UWYV8BNFpcul-K5Js6k4DC26AK8GluT7eU-AqVto621dT",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Estilos y texto vertical",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "Q4hI5IvOdPhDvadkN_qbDc4ZWt6oHl6w94QVc3TemQtgEi5y67G5RrltwMUFXXoup7E_XIvGZJMjg_-ZtZx7WJXumH_Yc83Ceh1NicLAKvKatR0lySQsXkv_3KDHMj1htmFA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Textos en una ruta",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "thtWx7bMLQfEq0ttS3-1zcy6Me21ZEI8zIv61tStwcthW6W7UE_jWX8U_94vA78yEt1j9IV7FXhAblpbAc8O1uGZE1qgNKp-ArBCuF6nQVjkBMwmokuFPDnG0zWErUP7kuGp",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 8,
+   "titulo": "Máscaras y recortes",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "8.1 - Recortes (clipPath)",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "khOoEeuweE_FJMltUMWBNx0jjuL866gBKYIctUzB2WeGGhECZE0S6XIDhQezbkm1x93D268-jEWYsOQgIEFX8aah5xfi4IWpqW68vSQdD3q8pBrg70EZ-WK1khQPuTxw4TTA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Recortes relativos al objeto",
+     "duracion": "0001-01-01T00:08:54Z",
+     "token": "PmHZHpkcc2huVuKi44te82SXQAcR9uPoUKVL2Nhcib5yfaOxD51zuLzlt9AhfnyyxldrvosjWAcrSrMZ4i7ODrByVJfa8-ChNPtO5RRmUvRyRD3V2tQeWDB5eWrVojB1abgZ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Ejercicio recorte de texto",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "_rTryc7IzcK6TZBltOxoBm4fsH5GvP2mxHE0ZcT_11Ho2MDlsPj6igLP_rJQYSYMdY48cQZsjCEgIkcMbwEX-RMaxiAX1hEYpZ4tItefhvqN9lpdsHHv_pIcW55sdYY7sTei",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - ¿Cómo funcionan las máscaras?",
+     "duracion": "0001-01-01T00:05:29Z",
+     "token": "cgKsOGSITdcg0xhQ5yUPYl-ph4a4q7znjAUZoZHEI1Z9JcUkNYrmYLohPUdr747Y0rE0uiaVBvorFsxnGPAFTId4qO_8inhRFs44v2DHNBbtxLpV9vVWZqItEvxdrJCaOqyn",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Máscaras svg",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "ZnDHqSaJv82z5qVmaNvab8XQ2sLUYEcbzL9B4A6776R-95nim-cE7qBnIjwxndwaEi1GuWCOcE6_5-np712hgtm2k_0KmJi143srpjfMcjvAI37JTqYE2ft9BW8diLF-UbeQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Ejercicio máscara de texto",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "jH6ykZlWJbF7bz6uRobsUy-AF5MpW6O0lSkC9nvd8VLyS3FRzKYjagKHVy2P4Pbn1QYijV1kWO48THL6Miss1ImgeYnusQVN5kKfu7DAqEVg9fP7xxMoDPvV6x1xV-mYwPp6",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 9,
+   "titulo": "Filtros",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "9.1 - Desenfoque",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "FrFmfliyGQxeYGjlmrL9wbzI4i93ufANbI55Z8ZlgaMngOd13gTM6iWbjZksF4PV39e7oxeExf2PEACTfVIlksg3SXASkJRyyz9spY8vVxKjyXmv_xNnuiz8t6APB23060ec",
+     "vivo": true
+    },
+    {
+     "titulo": "9.2 - Color matrix",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "r6Jyqo4geRSykucUpT6B-UW_RcfUEw-aw-qrTv18r6Kv02MiyutaIkx4w2MTzfxiBfIO7Bjqzg1Q2VwHP3Wk3w72F4XarPlaYvrFKA8kvcRkS6j82fyiipGPmvw3f2glrSbI",
+     "vivo": true
+    },
+    {
+     "titulo": "9.3 - Componente transfer",
+     "duracion": "0001-01-01T00:11:05Z",
+     "token": "nMuPg8tSiroPYzTS2O8f1hTeErw0SB7nQquDUzyk0gNDRj3GMzloBxP_tD-hwfRwLmNreO9U8SaWOxv_fO68TrSux3hxdsiFClouLqVX2hHU-T6LqIF6XlbomTTXIwVrxFiV",
+     "vivo": true
+    },
+    {
+     "titulo": "9.4 - Combinar filtros",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "oDhwxrDk6d_KB2rZOluN4c1A8CmSxMzbk9RlsymYTvpvxLzeAV5N5iStwWKjvWbc7Z50pBqYhreCsGHMwg50gb9qLJeTmuon71kzY1vDzx2IZwaoBHI9fui2hwoHbe_oyfL6",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 10,
+   "titulo": "Iconos SVG",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "10.1 - Iconos con simbolos ",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "3d9x_z1JvDvDU3p_tFUw8HBMCWAVKAgQ_GO7hJ3SWU-8rnqX07nwOe4_PCz8qnfg4HyIXkdgWd07yF1p3arWQ39kn7BPq_o3R6o2PgUGuvc3rNk1AYmHWv7l41q6IHhiStpp",
+     "vivo": true
+    },
+    {
+     "titulo": "10.2 - Dibujar iconos con Adobe XD ",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "GKJ6mXEGLCoCf5Y7B_QHkojXMZ6ZxpNWpWyudGNb4_UwDgUAbHwkmu7PpGK7X6HSiLVEVqrL-x3lcqefs3Ue3soNca_5uMtg69BTHH9_81o_YzHFE9rYtczflyOxoxwHOX-B",
+     "vivo": true
+    },
+    {
+     "titulo": "10.3 - Iconos SVG desde archivo externo ",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "gPOLFVPnBoI0pPUzpehq9ryus1cmUwpsM2tRDAfAlcBSDtDae6cgVSV59lNd5XUw3jATD8URNVPOncJk9sEp3sk5rn6cy2Ez6hz1DHQscdYJLh6-DWXWLYUCg4k-CmaeP6WX",
+     "vivo": true
+    },
+    {
+     "titulo": "10.4 - Crear iconos SVG con javascript ",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "mOHCyfIeGRKF12QxqyV3hRQgMO5Mlf2DNR484c_NuRLYMnUcv0BuZc0BQefh6Dg3ddR_F0oOCN-9mDtP-jZtNT5NbGdZySk6utpk9mzgIylwf7Hj7Lz1UEHKVDnq-MhcXIFP",
+     "vivo": true
+    },
+    {
+     "titulo": "10.5 - Identifiers ",
+     "duracion": "0001-01-01T00:11:20Z",
+     "token": "lrllEiJeFmLKcRWAIyjcjSGwyahzznfuxrHKvFTJEp6SbKDZjAfLqf43tLqZ71urS8ntgVjz5P6j2k76_fD_Hio71x25feVFFMlT7HMbpKbpHvjH_LnBe-cIC6aKDltuVxLN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 11,
+   "titulo": "SVG Responsive",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "1. SVG responsive",
+     "duracion": "0001-01-01T00:21:03Z",
+     "token": "acAPn2JAmtlmc0BMwamtOkg9dTZ4vvw4FaIBlVcoMjkXRA_LlfhM_HF45730bzAqPLWjhrHc8AgLZVNy9-jXiN-6fNSxOM6Wiv9VVqthdf66KwUP_fplbBdJC3tsmqA_ug1A",
+     "vivo": true
+    },
+    {
+     "titulo": "2. Logo responsive",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "uSImzq8WttUMgW26dcjlq4WnwkLJGKRh8PFI4CZqJdc_lBSuGBL1EzHEQcF18RrXgUJlL-MR4izIClauvQ4qrHTyVTHs8l4N30_4PaDw-5-5Fu7bAV10tqzz08sfcCsWQ8RM",
+     "vivo": true
+    },
+    {
+     "titulo": "3. Hacer un banner responsive",
+     "duracion": "0001-01-01T00:18:50Z",
+     "token": "WBviBMyuK1UPIMk1etrByE3BQXqgd_0YfXqmiA7MykbVy3FXovozhvjjCGAmJMD2gwELjbfZHtFPfNRhvOFWv3o7wZBnAKNbEmkks6tJ0GIcgfBzpAvuSbItIMq_AErkFXa0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 12,
+   "titulo": "Animaciones con SVG",
+   "descripcion": "",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "1. Crear el Loader",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "QZWFlSwkekkvTkMpqSYF8jQ0Y2Jf60jvMBNTkO9oCXwwESft1uIUmxMq5mAmk7yBIHLiXcMCu7jKiTWRLKcgqSD8RsN-_rzaA-2IEj0L4VDKoJZV2-1g-00bPryriyKfz-LV",
+     "vivo": true
+    },
+    {
+     "titulo": "2. Animar el Loader",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "XesHWhVnX1uLM9BiAYO95wm-W4TrruLEsKGy7hVAA1SN1gfXGrhSI7kSF1xIZ_Xpfklnecoouj4E5RtOcD1eYxSzRtdWa2hWT8piSuw12gKTBvmvxBdiuZI9CILWVuWC4uqD",
+     "vivo": true
+    },
+    {
+     "titulo": "3. Dejar la animación en el archivo SVG",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "L6YVHQm1B2U0OvKdZWuKKeeuEue6h_diXWpTSyYkTdAnYfmvMhDxU0Cfls3dsvUKSUaysyLMFtrumF9nmAqUAmj-4jA8X4nwDOYhaebBrcCrQR4JYQU0NCSSZh3A-iBpXSzM",
+     "vivo": true
+    },
+    {
+     "titulo": "4. Dejar la animación en el archivo SVG",
+     "duracion": "0001-01-01T00:17:36Z",
+     "token": "_9BLyboz9dDe6gWw7IFhb-eUSoYyeMVtxV_BEdCCvJX_JnZJud2u12G_Gk7WXyigIUb6k9jKKn2PeYyA2z1MmzJQkBoOwjUpetuGJXFBmb2EuNshs1_1oPM_0jEozBKIakU8",
+     "vivo": true
+    },
+    {
+     "titulo": "5. Crear animación para un menú hamburguesa",
+     "duracion": "0001-01-01T00:14:30Z",
+     "token": "M6ub_fu0uOHK6u4MPoPoJnrrbxZ7gjt9TFcyDIhWgFxjhUNx4bt0zWjqSzlhAvUelf368HBh9mCePszdV9jVCzY_3YPxBo3bn6DEg0Fm7nFmsxx795JplJe--K_LTaYzMZON",
+     "vivo": true
+    },
+    {
+     "titulo": "6. Crear animación de un corazón ",
+     "duracion": "0001-01-01T00:13:02Z",
+     "token": "tbqsJS6lpBbKrLrr21NqVuPHc5eh3q3Yx3t81hJy_9TG7GhIjRMw17bkfqeIUJxgm5OUrHqTrcDfxq2ci1SHIa5E99L5E1OVNunnu-fNmRrvx8DYl7s0mI5TA8GeXFfXdvzA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-03-06T23:17:56.608819Z"
+}

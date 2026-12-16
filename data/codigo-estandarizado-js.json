@@ -1,0 +1,109 @@
+{
+ "slug": "codigo-estandarizado-js",
+ "nombre": "Código JavaScript estandarizado con ESlint y Prettier",
+ "id": 2779,
+ "imagen": "c6e5399d-bcbd-4677-85e0-5302a24d75a4.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Linters y formateadores de código JavaScript",
+   "descripcion": "Aprenderemos los conceptos generales y su aplicación a nuestros proyectos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es código estandarizado?",
+     "duracion": "0001-01-01T00:12:50Z",
+     "token": "4Tscu7Gt4P2_6J2eBA3bzQNTY8pjmujTzymdQ1zp6mM2Tg3ksL1uxTF2s32FwkUdUQrq7jGTG3d0r25ylM4tH5kOq0DzQwl8-AxFhZVN25B447FEM4kqUbPSgBx1lxqdkM66IcnZcjfM164m4BcH54TTw8zuFcs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Guías de estilo de Google y AirBnB",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "rS1mQQhJVyqdw4Kj4G5ZQJlzZqFYhYcV5eM2jRnzGR5k_0UChEoz0lshnFpgYBOUclu4U6LWcay3mtSkc05oi-15URUHPFFicDB0SHZvvCKRHqreuKVBheH0cpKJ3qZ5GNSPNLIKjmvS7fww5pFZplaW25mM9yc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Standard JS",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "h3aLGPVuEAaz-McKcZSuh2mxoY6WZApKLuBG4Xr_OSq_1Xbfv3wnvmo8I0n5LD1WcOvvxpHDDVmviNEBvm83gxM6FAH65shlMxmJ-Yc4azFY_0Dm01RcKUsWts3DQh4Q7aFdk1A2u7dO8MvrUMH9uxVCZ7D0BM4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ESlint en nuestros proyectos JS",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "RwZWr2bQMEsbA4MWHfH6oVxsxce_2bf3oEuaY6b9QiTf9jCgTqz9n-gQ5foGN070ZNOtUCHUq9IeKCsPjfzIvfKgKZMV_HiuSjI4sUODRDBZlEJsKQP355jcsCBZLywwTlzzhj2rMd2hCOh8NgzO-Kgc6HM2EpQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Configuración de VScode + ESlint",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "OyPOMb7NJYS6_YLPSyMuQQmB7oSHNBXBjeAyY4TuShz9zrYPeRc2RDKAjo_yhNLNfczJrTOEBH8rNWLHCmGkdDFMBYdR1p8NKSCdkO79zzKVEodvvwooIYphy5ZS5sr1jrIufIy7si8-PXcBw9UQOPLXweAuV1Y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Resolviendo problemas en el código",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "5SUkK9McRZrNSNrnhNy7BO5uPAzqFj2jJ8R2hlJ6U4oxGkUO7qtCWCOJ4CoFJAEthKz2YXiSMpB5aY6YxPx5jQ5K-YZ3ef-hULkKbkRR9TpO4YYMcDWWvjdA-0y92eKF-mx0E784iG0kW59se_InY6w7bbbPzqo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Deshabilitar y configurar reglas",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "M0NWOGXSPL3u-ylmimrQdHyFpTrY8BtT1_8_4wWPTE6ojMiYM3IlqzvKzZyT4JyvrzuATHyJJSSyMZ91TVcw_3Kwsh9CeJvKgMFP5jdRapd1ItPKByj_yzvzEPJO9zGdgiwTbtvwRx3PsggZ2ixwkgaVuu9QtUk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": " Configuración, reglas y uso",
+   "descripcion": " Aprenderemos a utilizar las reglas más comunes en nuestros diferentes proyectos JS. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Qué es y para qué sirve Prettier",
+     "duracion": "0001-01-01T00:03:55Z",
+     "token": "cCSnXsWVvbW87vrfGB-4kRgwOQ-2byZm9qpkaIIrUOXZHUilSiun6bWWrqq3QKxq_obyIHiRm7b-HjgGhI6dxS6a_vbonaMgjhUCamlyNBKzg_ZHjsbW5wWBKPi9YpZC_Oa-hDmzoIRyJkeGjwKC6FKReKScKRw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Instalación de Prettier",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "qxWUNRV48XRh3aXEEQ5p_2niBTNMbkfsGeOyRZB_TRJcNrcYQpIlGwVc3Hi1Ju67Nfbehzo3Pk8U26nWjYwBU2fRAoJJQfBq9TFZsVL3pJX6Ii-4y-MBFmKNKoPrPMHwtsvkf-gPV0XFbDdHY4C5e_VqSsvkyHE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Prettier + ESlint",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "STb_MqRCWLHwnjZV66oRSrlylRh6Dqm6H8VVRO1raFhci26WLbJhrdgor-3XLYQxtFdfPZxqrECrlF032n5v1gLFm2qbX71b0R5xgavmvFehQ63AFQ7TNCqveVYF5Zy7K5Cv_29GC0CGIa778ciXJEDCiN_nrZo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Configurando opciones de Prettier",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "MF7fDJr_Ov0BxHF3CH6pvVeGsuD2I-r1eiJAgPiwp4amuQTUnhipwCTJxU9p3N-C0K64i5vC8MZ026QztOkGNJlISyXkcOFu392sp0HmfKw8w9dML2ptrS9IsP5sXogdV76Uy5f6iqziWVjbNbFlKtJBNc_4vt8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - React con ESlint y Prettier",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "YGABuZGHviSpcMbe6C4DczYZv5dvd6apBCA4-M763nrk4CPd5Kaa150aOE3rv4m3hl46FJl0-Rtyjg2yrKn-o72MJyFmovalg87gsTb_ZH3YDVIme3TBHFLtWxROeka__ivCdcnI4CamzOpEz2xMiQ0th_Nqs18",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Configurando reglas con el plugin de React",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "YvyVy7YfFITcVRYABn_-zP1whLwWw3gLkrfNqXvVqx2D39WiQk5BjqBLWVIji1hIJJOKzBF3uK6ptLo0kwXZX-3DSw3SCjDWB5iMVwaBhuc9dbtFtanS9-pfd0Lh1aJjUOAqLWLSDNL0iFn0eGlfoTDTuIouu2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Despedida",
+     "duracion": "0001-01-01T00:01:09Z",
+     "token": "3HY9jT7jbQdjh9Hks7KKdb8pxsZZZ73KdKoKx9Ovu6n_l1f8bHxtjPkutKbZHiGbU_tOCzVAw9DpTbwedjutTqncSSpAeLRL3zf8zRxZmexyw0a4TquZCtIBq8VXfM8lECnQZnWApvoivVqIiuTXlQekeRqSibI",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-03-16T19:05:31.229628Z"
+}

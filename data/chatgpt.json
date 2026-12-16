@@ -1,0 +1,171 @@
+{
+ "slug": "chatgpt",
+ "nombre": "ChatGPT para todos. De cero a experto",
+ "id": 9148,
+ "imagen": "9068f7df-a71a-4550-8ce5-ef1d134ccc2b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es ChatGPT y cómo usarlo?",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:01:53Z",
+     "token": "UM8it_y4KzHLkuMbnW9heEOvtPMeNyOj5EYZxxza5gFjkJWuCr-RVh8ZQGTj7WIqc_UO0JzLk7flb_VRRUYPnzNBmHKa2gV8kShZ1g7KLHmocf9iQqsMpurF5Nm4pw3zua6mX-1NJPw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es ChatGPT?",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "PrRgi4mITiGSNLXOzDZrYcZ3KtSfA6qzix2jhBPUI_SdSmcQLjcT161enMxurWB7yGq3T7ngQLqExFagiBwNcKthlwrO-Ovp8YDONSp3vuWPY2KLv0NT08rW202PN1J7D0IoofQpByk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Qué son los modelos de IA",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "RNEFIR1UrW0jIFAb34-o3-N1X8f5WG9PoUH_Jm4Zth6KjWNkbLdnn7U1RyNTehsZFFDJL6QiSScuD531WLOpLnblLal0PnTsIxMCe35YDiJBKKXa9NNVlixIAAF55BXdYd60b0BPRXI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Cómo se usa ChatGPT",
+     "duracion": "0001-01-01T00:04:25Z",
+     "token": "W7Hkgclq1Uya9T4jY7Akvc5UD-EpsBXxrb3z6F2i9tUpITMGFp8DUCWodryMUFjDZ4lXhTPiAWLHFYvY2cfp7H7UXqjmH27CCDowbanc0rZr4R7kL8kSLxasxxT8vtU9Y3h-zxznHOY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Qué puede hacer ChatGPT",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "06uJKOlurU_w5oG6an1lb2zGV6eKLBSsRTTcjqc5nZ0fcp-HwrSGC8OGubEZurmOjmClsvL-4iqFf-1CXUVlGa-L-a4r2DUEY1E-HznnTVD1X1qT1GxMKDBvTNcqlHzORHm1dZVxLoo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Cuenta anónima",
+     "duracion": "0001-01-01T00:03:19Z",
+     "token": "KVW4LGSJhpXHsgbJTPioEWwZqxZt0jfUyVmt-2QBAzoM2kAHYnPb9420tqW_5DROC7AtJdHJsIF7b5godYjdRgvLGGgEpZ3Jj1z3Xar60SWHARgS3MAV8Q6GmiOL2eBnjoAIuT9Vw7w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Cuentas gratuitas y de pago",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "X1ljlBjtvTsgw1PlCX5B8_u-2Ap-MfaVvHgoCgZKLO1huGliWp7a45cS0yUKciqgSkVO2HAu0oFzrlnm8enJSjEGY2WXycH1IwWnbXheV89p-bjwoniwUuFXtTyrYZb9m3YF0nduQrk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Interfaz",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "8hmO_XCJPtXAAc8DN70tI9PbeuEBb6NRc_UHUqEp3xF4T3_VFcrOWSPJrLG4uI4fakyv0L6KkbFKLwRlSP0VemrlyTqitT0nhvBT6pg7tkcS7A8UueC3ALIwHq1ug9e8DqncxSF5kv8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Configuración y personalización",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "bwgJ98Luz8C9Uhe8FB3_grGCbYeMw6_BUTQLXXuN5adyJqYFeQM9x5Kxau5M01t8godvsN-fEXFsForUg7vajJ9orlTYkavcqXaCB13U8sIjKFqNQhCCkvzOyOvXaNl05HcDq3o6gDs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Herramientas especializadas de ChatGPT  ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Análisis y trabajo con documentos",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "92p0D5hG93SmXd3yd6wS7I59rNw4Tm-rZD3DUhMwJMmweIMkJav4JuiEHaMB84mK4TEIRkoUXS1c93xFMuFY9lAWzSWKGGQ9MwKalTCN0QsQaLI7ahjVLIySidL7fZ23skXIaqqgyek",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Modo de voz y de visión",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "HacwVjUdN-3VRyKETcS-ceN5qfeHTb-i9wHwqZCpd5Y3sPv6PQY3KX1bqU66RKRHpk1XPIid3tf9YXzt2NvQ3WUEDZlCzZbD106eWJO_ZQRk_KxuS0TSrP2ki3hV8VKegtM9bFLY8nc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Canvas para escritura",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "cO0Pt1sK3RbzrdQMdW08O5Sy97R2Z10uup32mglqN8083_ybWpOWXoURNe08WBHOEyfV2KBLi4JybA5C6W3qbITTv73gjYSjaakTQIO6vA8-ZbVrYsmSXTSEvkRUcVR5-4uMdfSdMts",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Canvas para código",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "MvfI0iZOwWA-77AFH68TgDfYzZ4tZ0RNv5zBnZu9mONsDOwFAdHQ4SqW-qht169pHUlUfzUYfa3HT0ubtyXAj1B4rMGXdYOkX9HB9S2RWGv82GJxUxn1S3S-LEr_dcRSDRYNginM5zI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creación de imágenes",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "4NN2yYV7Bpm6Ahyauu7niPjHunnxehyxSk8DKiKIVpTZ0q2OseiPOo-SG2IXF6HJ5Sc17aPEScnRKRrnb8VwPRlT2PEtTR83nIJ1S7aMyrL-H-SnFjMERnQXu4up8jZ1RWsBMzGV9LU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Modo de aprendizaje",
+     "duracion": "0001-01-01T00:03:08Z",
+     "token": "2V9l48zv7uVM9HowinHg3C4KmGl7U4jwpXHHE4428Y4tFfsZfq40ZYR96WfK0fHlP8QuJ5UkLnP9-20S3e7tnXdnCvo-5RM1dw-BN--hwq-3aaKjT9BLv26RtYN_LL0MkfVh49ggBdA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Asistentes personalizados (GPT) Modo Create",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "AmBJ4S_M-ngWmU57gswPM0WvCZ-hlGzUv1ppmDFOWsrTznGj7gln8xgtsZLL17dHMY6zUD4mKdE8oF8-LbHQ-xhfZkaiBX1Ev54KSvklh4YT0QoBHJuDZWT579x1mwUrG9_HOnXbCdY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Asistentes personalizados (GPT) Modo configure",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "DW9L31SjpVi7i37T5Vsk9Fl5A-AYhdaXeUkfB_8fGy4v-1ohpzdVwy75UlnfLhsmYtSykW8VzXVw9FxFekLUbunte0xBUlB6JvddqnyxSODj5QDYHSWKS6KVZc_oRKbKudTBAuzzdBk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Trabajo colaborativo con proyectos",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "y6k0stsRCMJq2p23uasuSdiktTnW83zMr425VTsIsbjlx1cuVZUvxGQb92a7bslNNDSnGLHFIFE7TjWYXV3C5OT5ng7Xhecvx1z8nfrpgj1BW1pHUhB-aujR2yr8_XJN4UY-77fNJ8g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Funciones avanzadas de ChatGPT ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Uso de conectores",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "U-1_b31WPqD0EaIHEfUYYgn9p3Rtv2TUrpugovG4FGaOgtKbQVFPOXhbILf-5gpcyJvoeqo0jlr50VOIOXZqJmVcATjUSP6N1KbhKajAKgynCoxaPKK-YzrBcdTK87Ig9yN4_scGpqY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Investigación profunda (Deep Research)",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "KP0jzPIy6U5WaGtgwdxWxKtPNjZUba1AQ7iif_lbKpS0QcjjASAZv6e0-ESrCYr7ae-97O_ImTbOfcQkbRQubefO16bHyVwZCOXYfSvqhccmHbYKPQS5_5i4737awPW5C9aarLNrNEk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ChatGPT Agent",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "Fp3ulbhoRV4zz3tKUKbRCCrw3hFIyhmw6_jKi__L40t6bE8zxcbKKpfzhI0cxuTpJpxEXc1mi8dVWPf6Dg_YIMW7ZNSpw3LNdxZjdPUPj_8RgBqW1TirCsTAuvcsHmWSCbr8tQuQkpc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ChatGPT Atlas",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "EItSVuGJKEh6gHJhSsY0692rLHWgtTzaU5Y4qR3InmtMTwZAD0y-tKrJ6OZeA2cuMa9xnDFF6PtEO-plnuvnP0u0LyPZTev9Wxx8mxUG5GSPIwycOaXnjjagthES0WM5vkM6pr46aXY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Aplicaciones en ChatGPT",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "nrxQtR6qoOFCglARKRvFb31iGlPv3ewg1j9z67csuesMxJDEofnTXhAGitx1UoYruXUQRDpo2vxZeAk3unm5gdm9QwNebuf1I4xS2dkof7ssIV9CRrVoiK2_woP-L_nEEpZC0o-4rhg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-11-03T11:42:27.854318Z"
+}

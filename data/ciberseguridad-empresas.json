@@ -1,0 +1,193 @@
+{
+ "slug": "ciberseguridad-empresas",
+ "nombre": "Fundamentos de ciberseguridad",
+ "id": 1789,
+ "imagen": "aa74b7be-edba-4f7f-b6b6-56f20fa310aa.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de Ciberseguridad",
+   "descripcion": "En este módulo aprenderemos acerca de la naturaleza de ciberseguridad. Recordaremos términos como ciberespacio y cibercrimen.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a la Ciberseguridad",
+     "duracion": "0001-01-01T00:13:17Z",
+     "token": "e52AxyExl8BxYlX6_m3BP5Tr8Y09yUmvNO09EQfgXtkJfZCG6NlrhpqBgOX32cR02dMtfOYTc45HdZXzeiG6dR0ROqjCEKYojpYMbkFiiYGRmaK4dAgJYhxFQ_XAJLlzksP_5LGzTgmpgnR4w-5n4gr5m_wSM74",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Enfoque de la Ciberseguridad",
+     "duracion": "0001-01-01T00:02:22Z",
+     "token": "vjVuZXQDMlEyxB91gb7wvubCh8ge30458ZypWcjhWKWDEE4CL5S3lbGFy9INKH1DKICPTS9yVpviBxmXnz29on07HFOU-FsXA-gYk8BGk8fjnn6nw_1lIwKpzl9c5Lczj7wXxU7DHPU2apIKS8a9OWndTR_KUaU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Quiénes son las partes interesadas dentro del ciberespacio?",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "clZssdHdwG_k2yhlSvrSjVzoMpWQ8VNiDKV9sIkYDpQoBamebhfdpC1O0MtHkrvfFuzsekdOhG5wM12o7ldwwWo-P4KDGJ7rVvuOHR9-LaIuR8zOYePCNHDgY6Dz9Sy8QZVfUGcNeMFgAHWBT0mJitiECLWjb0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Cuáles son los activos del Ciberespacio?",
+     "duracion": "0001-01-01T00:05:04Z",
+     "token": "a06TLxrF3PvIhc0FVG2U7LGPEVoMrM8Aif-mWAkhsWOaOgyKv1bqDt9qODZPT9-wIWPNsFdF87FAniEZVnabzIJgVnjoiuiFDiv6iMX1PdTxDYsatGH4jd09fOSL6ATBg8Mnbzc6JAKqB3fSZEWE_BwZndKxkxw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Las principales amenazas del Ciberespacio",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "PZiNjKvik7ZIMthBuYtccH1v8iuldE-iPn85bfg1OkRHb4l04FoRRph0XbT8lSfZVqUkbvfCLxPw08Xf5MSTgNuR0J6x4VrDv6aoObqB-U8WkKT4gAAm6mhIcEeEQ3JOYgvmK05IBEavEdmqg0_IrtHiUq6Dncc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Los roles de las partes interesadas en Ciberseguridad",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "UFZMXCIYF5C4WTYzMl0IxmZM6MorPD0D970Y8u547RMqd4dc6bQdVM-WxGWVwHfeL0YfSZE27dY5Og5REjRqUEvyYLM7ZYED_poXLL8ZdccTCp0d39JLjVigiuc3Npt1B1szyzNDCh9xv3qPtWBs1jhg-g22-jg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Introducción al NIST CiberSecurity Framework (CSF)",
+   "descripcion": "En este módulo conocerás acerca del CSF, que es un marco que permite que las compañías, sin importar su tamaño, puedan adoptar e implementar ciberseguridad sin importar que herramientas y tecnologías usan.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es el Marco de trabajo de Ciberseguridad?",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "s-DW8AcBJr-GkVAXifd8rBSlt4jomBC_FIeqs6E_68oJGzURjd-pmC6jqPTVBHNuJXNjXSMRFeFLAEyzsrW7mr1oBbq2a8q04ywySxj6LjLtWFGj9VioXLYefENEMPWxi8iLXrX7289DjRMbY739sa_GyIXcUbM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Núcleo del Marco de CiberSeguridad",
+     "duracion": "0001-01-01T00:03:20Z",
+     "token": "94JgDHHlsbI3AprSjDiFucFOmH-OuavciGgrkxT4WPXYt_NTJ2z6-BbeIvrkNjBbOmhprNTTtSLMi06lQRtKb5URcgN0dhpwyiz0cw0tT5vt3X4EiyIEt5khUSDOFukMrfNZkRxVHt8-kaTyHvvK6NDUT9rscY8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Niveles de implementación del CSF",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "p-l1PmccxwqsqGZtd32pKGxVIQpKjM4eaW-rZ-7bCJ_PRkNqZidTb4VC7CeWQvJ3ob9AXX5wE43sN1o2YS_uND8YyB2SqK9bzNTLCM79NLJumYQ0x7bCTVYcpHzUVo9m4rsxFuJ-dTf9A4PCWYMZrk-WalxmpzQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Perfiles del Marco",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "-JstaWIQcnah6_8pnFN4q1akPJvw--L3YKiJzM4zxguVaGUuGvl09jNwBmhkiqMxVfoYUx6k6PrtJVulPlmua_K2qcvQYYsefzhL-q8ya_0TaOKyelnrnteIk2BHWRkxJcX7fXIXdvfAE6RaORaca6AtNYS_g1M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Conociendo mas acerca del NIST CSF",
+   "descripcion": "En este módulo profundizaremos acerca de los 3 elementos claves que componen el framework NIST",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Núcleo del Marco NIST",
+     "duracion": "0001-01-01T00:15:27Z",
+     "token": "7GgL1oVgMfhNk18RPNk8IobC9bU7uhvOyrYZsbvWPl8yifJinmayhrB0lIVSeJDvQIahfzNRgQSaqBzoEvzZqjoKYz5pCH8zbtv6xEDSrFvuTG79zEhZnFIIvvNQLxYXjxmfJ7fdiDTSW169C3-g8KrfGd_1wKM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Las 5 funciones básicas del Marco NIST",
+     "duracion": "0001-01-01T00:13:27Z",
+     "token": "yU2POZIt_daPIRZxSHlb7X3Snkzqlfgy5e-CRQtctGOyRoY8GzwKMflLZ_agMJYjp66qF4HbVy96UiXsOYwpamHsFeqVEH_Z75qWp2n3UbRpZ4-BvacsSFLqaXVscYCBYI56w-Aqv-zyvhQjZetq5FdpRal3eSc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Niveles de implementación del Marco",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "bHK0Rvj6YJRhDPudXRzRJ3l6sYZMdmTtt0Hrrm5DHM3KFl8DIa8L65mqVqj_B8IE5_799H1sh3168lqDIMmI9DmJL_pixLLkTF6t0i7NlnMtBPeuA4X2yoIwUdbTMM9H4Ak4HidyRDNVZ-EqVsip_mmnHJjjVbc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Perfil del Marco: Perfil actual Vs. Perfil Objetivo",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "pUirCfXRg97t5rp2m7fGq8DrQH8i52D69dfwvesrj5hOocZi6zowmddqFbj1LJYV7W7ON40ia1M1Pnsu4sWBN4PNFAxc8aAuS0PfqeZJy-Wh8SV4HT6PuS0QYlcJ2MbFbctJwNgCx7_ZPG8oI9y39fGULm0CvMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Laboratorio: Herramientas para la implementación de NIST",
+     "duracion": "0001-01-01T00:33:33Z",
+     "token": "WONaFvfPQAm_GJougsAd92AMs-BstxcPogZVovxrJjJ1dZtf2svWr-K2SkadIAAOoI4ovyB20LqEvS3gjnETk--I3zjKc66Ekv1BM07fkqk811pKZ12aNYMlhw-uL8DN5ITZem5AJcGcrmquaj8-yMdpoc1CLMc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Fundamentos de Seguridad de la Información",
+   "descripcion": "Aprenderás los fundamentos de la seguridad de la información entre otros conceptos importantes dentro de este vasto campo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es InfoSec?",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "L-Mq69jH8ial_VExYlvSKa5H-yNLna7nU0cDEANPADCXEoEkPA5MbHZaeG-M0_SKnak4jKsXk7CSUxtOgKlVuIWo87uEINvffMV1FYW9aaRRGHPcTzQWb1UBFAAuKu9nlAKUqaVfooXa4QKnwZl5RmFkt1LCcLE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué la Gestión de Riesgos o ISO 31000?",
+     "duracion": "0001-01-01T00:18:38Z",
+     "token": "rn0kEddmSlvfhe-p_s-MtjGXVuBU-AHQrsNWY5zLEg9sE1qB2-riiu0W-mOcI3Z5bbTp30G13TP7cZzo7svnofgBaB5CVWBMm7WJceel2XRFRf-0VNa2LksGS71VXMhubNflUQil7ycDW4B5tmvl1_fVCD2NARw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Red Team Vs. Blue Team",
+     "duracion": "0001-01-01T00:30:57Z",
+     "token": "W838j5B8N_pNN6SOtsYY3fh2fRdR3spaV85X62jdGkkmwAMIwdt3mj0SdUXy0K7Jhv9RF0OJ3eWhjVEnEMTo7lOH7sA0n5hNQzfMdyFDUE7c2xptnYFh8IlFcirMUPThjhqcn8Wz6_pI3aDO2bJSQzwG-RoIntg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Laboratorio: Como implementar una estrategia DLP en AWS (Parte 1)",
+     "duracion": "0001-01-01T00:18:13Z",
+     "token": "J74fqRqlgPupzxMH1TT2EbINnjyHLsuVX9uyhP-V07t88Lv6YLUjdASUjtb0Sq2o6MiBm5z66AbpK67eMd8xhsXBJGa7O7UDDQCwYdhs_oEQiHMivqmfj8e2PG8hsAaZR-E7qsIQPl_yv6wClocYHeWn47IYSJI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Laboratorio: Como implementar una estrategia DLP en AWS (Parte 2)",
+     "duracion": "0001-01-01T00:37:45Z",
+     "token": "4fi0B5d0m_ZTiM2Uf9IpR8MBBeoyUjA9pFXrkXOY4HSNB8cj8h_R5imPCdC3b9mLKFx9fVT4-h_3ytrsPK63Ipx5E3qH1EDI_1NbI-0EMh5HoxQM-uuaG0_8paW0LWYMCxOfWj1NsI8Q9Vm1_25RFXAJ3Tska4w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Fundamentos del SGSI",
+   "descripcion": "En este módulo conocerás como implementar el SGSI que ayuda a las empresas a adoptar la ISO:27001",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es Sistema de Gestión de la Seguridad de la Información?",
+     "duracion": "0001-01-01T00:17:45Z",
+     "token": "rPtt9epkvpg2ona21FL_9zDw8qjVylHkXRdPNsrhGgSRdbo-SAlOlGLxzmzpjbKIGl7RG14UdOeo0ycYrrn-kQFzIOnRSosDnGD1e7faiBOvulTDrS4AT50myvWGKQA7SYvzN9H5ISXAa_nav8zLo4vVjBczQTU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Estándares del SGSI",
+     "duracion": "0001-01-01T00:12:39Z",
+     "token": "kwgxKmgvgJimUQpuW8HvEWfreNW47VsT7s0x5pSR4ZmHvOoTOjXehA0j702zEvd1dV4tPccqO5hJvihLCtEK3yXgknRq--HxN2i10P2hLg-yWLjIT4qS_JBnqD7m7LZm1ij3MsS2Ymgp4wnuX_NiwBeX0gS5yLc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Implementación del SGSI: PDCA",
+     "duracion": "0001-01-01T00:11:40Z",
+     "token": "rVQ7ik_FBARMDIkQWzhvF_ahlz3gCGXTvi8KHtoASnEgw7jDKr7QG1LOQPH0ZcnciJqCMXMjumGYFz514oISXEK5enXWMQCLw_Lz6MgjXCfjP6m7NW2rt5vSBs2sr1bUKWNRE9O1yQ3eEj8MKOcrLVee-LI1K0U",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Como implementar un PDCA en AWS",
+     "duracion": "0001-01-01T00:14:05Z",
+     "token": "8nyQBwLqCEArIXno4yY38DRTqgDmwFtXfD8kdTswWLZPUDrRY5Mh1GQHLmj8QOeA9gAAdVHoI4y5k6uom-VS1rFha67RRW2Ft3iyWMvZc1qqXN4bYWnEDG2jks510sk3ePFuty0CvndopoHYPC_JuS6EZO0XSxw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-09-15T15:42:50.029909Z"
+}

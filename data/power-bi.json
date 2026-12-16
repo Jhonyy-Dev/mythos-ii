@@ -1,0 +1,199 @@
+{
+ "slug": "power-bi",
+ "nombre": "Power BI desde cero",
+ "id": 1822,
+ "imagen": "becf0223-167f-4b5d-acbe-db1e7cc93453.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Power BI ",
+   "descripcion": "Veremos las características básicas de la herramienta: la instalación, la interfaz gráfica y la creación de un reporte sencillo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a Power BI",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "OoT0PIxh-1rP402yjwmkCtzMvujrEpkXyx3CgO25_yIunuLrvfJMcMCatgfT20CdlHoGBffmkxmueOjC6pL6flqIHouncqIoqErsSZ0GvRR0p39aeIXdejGiJS4j-NUVtKfvEHeAJHw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Conociendo la interfaz de Power BI",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "RWgSLl-vNCFCI_i7AjfEAnNu-AXTpvf6GgKIMUsE0E02oixPU4p8R3z87SbMtXlTcXAowKfTTTVfsgUVyoTuqUtl9EYpy8z_C0eTbM6dpAi50q4j5GxWvXtyErpX0UMUCKzy12ThoP8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Generando nuestro primer reporte",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "vJwkJ_-dwjYp8NMRAaheO1D6dRK_0HusX7c_ezMx5S4WmYddTio_T6F4sAtsSdcf6BYud8RNC2M0R5ag4hfArckgjJxOo3nHdPOiAJbLPuD7fn7gV8hlyobyO0rNT_drgjlGalga0O8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Entendiendo las licencias de Power BI",
+     "duracion": "0001-01-01T00:11:18Z",
+     "token": "bjI-FZajj9TAzZDaql8-Yjtu7Qlxl8kDYE1tGAI7fYICmy27I-wgGgo8oCPXtU9HRlbechB9W1lLPJOn7fibrZYm7MMYhy4Aj_FWGtMFLrEhN2RA0JBUSlMgtlxaH_RvsPaDpyCTL4c",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Lo que aprenderás en este curso",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "6PU8SUwwi8n_22b-wgoWtA4nj32VQP-KhOO_YbCH4WDp-O-iPhCuqvQKbvXbCjQI5TRbyOPUX-xNTHroWeoCI2qLlfthkRWa9qm_8Lgc-nfJtS7s2SDy4scWjK0m8VVy7445kc7iSmM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Importación y procesamiento de datos con Power Query",
+   "descripcion": "Nos centraremos en la preparación de datos para construir un módulo adecuado para la generación de visualizaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Configuración de Power Query y conexión a un archivo de texto",
+     "duracion": "0001-01-01T00:16:15Z",
+     "token": "FWwcxs1WE86tiQtMLl8CSoGpXnzbh05xO2B_exrmfI_J1FVqNRwBCFTVM-2Rolnrq3iaez8HXiYzaULtDPNhP1-lGJ-Q9PdiuXYed5ClESAWgNhtmyNHQJ0oJA9yxG21GqNVgiKMx5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Actualizar información en la fuente y conexión a un origen PDF",
+     "duracion": "0001-01-01T00:15:51Z",
+     "token": "sxdKKhZ4UzFMNqFm8KOlUMjy_iIvt98oVakceUPAupypKdGW-qsdM6xvKBwC7Vu-54TWDIOt49vVFcj5XTa1w2JpjL-AooOX-bzOsLhGfWO5rE9GLzjGKny3vCeslWLCSaNeyZ9TjEo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conexión a una fuente web y creación de parámetros",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "JSjYkwvrOFENQ0erVRQ3Ab6I36SHFmcrmQka0o8rDcmNIhZulY7seysSAJ63L-FEtgUdqYz49DcSZsyacbpoGzGntUgojE75k95LIJDVqiLttkLdb6741D9ZCG56CmwkFolg1-4diZU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Crear nueva información en Power Query y combinar consultas",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "jMc5KujTXnbiZlFBgyAJ03sXt_yGsfZsCv6VpZT4BSLeWqNLHvnUEyjwBc8kizw-MbWeZd2p6J3BGoRVCURRZ6_sevy4__9xHMDFg-sqEkUjpVmlJAjPlQusGDc2Hgfcn8Zh5sEYNvk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Alistamiento de datos y carga a Power BI ",
+     "duracion": "0001-01-01T00:05:29Z",
+     "token": "Yk4HqxX727xnhxu0LD3Xy7YuEY66eL5J1L4-dd7LGDBRqelyVOiQ3cxKz3ybN4C805qnugqhQVrujnORlWLudbBbA5NEpqerV7J-XTroB3zKpmkkGrnGsjKV6nsKR-jjrPOea_wK7tM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Modelado de datos y creación de nueva información",
+   "descripcion": "Validaremos que el modelo de datos dimensional facilite la interacción con la información a la hora de trabajar con un reporte. Adicionalmente, crearemos nueva información a partir de los datos del modelo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Revisando y ajustando el modelo de datos",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "e9zsPJhohxAVLLZqGFYpCwfpjUEENzmWU-VIxRpGws2aF-HvKg8U6KDvLk4ZkbIN2GJsvU8ffFYxNOLieEsNsg0svA57gx5FzWZ5UzEcm3Va-KThsW8Y0HRjzCU8Qzgvor6Y5sVP1nI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Formateo de datos y visualizaciones de tabla",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "8IBNRW06jszYgsgxvC_toD2P0MgyJmVdEGE5B2nwQR2XSrTE0Cll3cbhWcF9nMflNRak7QZPkxNez-0zFEU2rnNcd-ORYHHMO73mB-LniopqIKSbU96Mf1BD-xK2LH5yyjW_ok-UJN4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Columnas calculadas",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "FU1N9rjfPQIUP-kG77PzuOpScfRQ_hSpgXiGn6SdciCI1rY_PdWwOL18EazTKIdxsA0cE0gndDrt9o1ZxL-FutyK1ITkjN1uVnCUm3GTGGgXlobj7UOcZZIr55lfqw5FY5a2CLQE9eE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Medidas",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "lwZeOTyomtcm7PpCQ0b4TMO5ETXT-HUXLx4LToi0KBuDyjgLzcPm559W08VBKOayQ7ahZWqDS_yqWKZZ_HwqGO6spIety_te6yQXz5MZ99X4e4rsxsvVndHG6NNGY1Ht-GYHYHeaX-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Crear selector de medidas",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "-1tok5qF4OCaWKG4g0EBT0PJQdQ2PwaYH44--u_bfMI3XKcz1vPomg6TcM2aGniLX3CVsDwrLscaNIjhRgs4E0wXzjkxPCks9dqj5k0POy9D9pfvcxjZBEz46WoKFt_Wqc-HOWHAK0c",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creando visualizaciones",
+   "descripcion": "Nos familiarizaremos con algunas de las visualizaciones que proporciona Power BI. Veremos para qué sirven, que información podemos incluir y cómo podemos darles el formato adecuado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Eligiendo la mejor visualización",
+     "duracion": "0001-01-01T00:13:52Z",
+     "token": "3oIuL2Io4kbp9cxFmX72ZZCoEZ3gPL-ku9xfAdssIO8nfTeKQLMqrail9LVVIVjlDfyXYFv4g4DbiyC8jSR6oq0sowL7POgmOzEnbFecQYp9WB9dwZJqCySZy0lukjGBAkWxjw2YNMY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Visualizaciones de tarjeta",
+     "duracion": "0001-01-01T00:11:58Z",
+     "token": "zWFpekQ9YvrryA0KGTPJ2ABilQn9eY4l1Q8kNdHOelw26JZj0jYo8BccvA83nwuv5PD8fPhbwl9ALSdhvgGbp579UQGxD_KhkZZHLbhnDTue4SeR0uAJE4r4KECpDplEe3yUs0_U1T0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Visualizaciones de slicers y de Q&A",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "2FZRrWZNGuKdMICsAl-ZvaeioilbKIbC0-lEbfxGdMXkeLziL-q3ewFbvAAdaaYFmkVW1mLEVVIMvuO0RzzErDOTwP75feuJ2O2ZqxKg7m19DVhkHaDzX3VLHrPj1s84TbC9EEgPnFY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Visualizaciones matriciales y circulares",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "NeArefxjzdyeywSkHlOD-y_v5CB_35_ir5XxZjKb7XgGUi5NqPmbLQTfop08XAfwhghpAZzObn-sm73wMdcRXHcUoo1cEHe_-8VOcDAYXXefjQPrslmkmN3XGzJjNj2R-8s3FgQ5J20",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Otras visualizaciones",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "sSlwUPPYF-YdmfvMFxh8un3sRnmnDPjFm327oUDM1w4D-LzvhMOG16slzPa0ZkMxseAB3vo9kgcdr7_eVm0XbyD3EvNzwvI0fnXOmbQixhjpSjfnC65dN3v4eVYkTxw3WrvOBCTAtfc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Diseñando el reporte",
+   "descripcion": "Utilizaremos la máquina de Inteligencia Artificial (IA) de Power BI para crear nuevas informaciones y visualizaciones diferentes si preferimos no interactuar tanto con DAX.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Preparando el área de trabajo",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "7AJEYW2PO5g2EtClbX5rFuQ8dS_x0u5AtC4ggWWNmlFovt6huIcoKPlsES_AdOyAMFCQcinmSStvHPuVfdJYIdsrHgDnVNXp3eqJkqHAZ01GPOGKve8HfRX0yG2biM4qGTXwYnbrM3Y",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Visualizaciones de mapa",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "kBMacUu5VHhGaRFjUvE4iBfA8fnAwNQUbi9iVlsOv2LrXIo6JtMOycRKIbt0IT_lXIsQvZfrHvKZkO0uZXlNsAy7Ga6-obkk2Sxjg4I8h40wX8fOeZAj6_8JP6NKfz105LgW5uyYsgY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Visualizaciones de barras y slicer",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "RHzaRa7rrcR0t-1DVk0j8PP5OsN-27DkynAF9iDhc0KKBZFZuqRE3tFl4uNOKua-Lmcq7oJ_1vw8t6r6d_DeShgwJR5RaEJcY5v4Rco4A7K8wP3BlTUEIdpVeIMt0pau4UcUJQtGe0A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Ajustando títulos y enriqueciendo el reporte",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "vpNzrU7VhJ55lqX_jjHQRu23ZieyGgKaDB6Bd-xpPr3xScI6pgrpzr_5ZPwK8RfKQOwJ4NtjR6Ti2mL3Yr_eZCGcrHr9RCbnIdR6xrRqH-yZ9Y_NUfbXS2hCJIZSpq6ju3Yksa6RR2s",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Tooltips y visualización del producto final",
+     "duracion": "0001-01-01T00:12:16Z",
+     "token": "8fZoy6krFBEEFXBgSgxhPWFtR2mkKEZvTfrO9LjnlLL7JyvnqP19K9VzsK2_797pAYYvnmiYJC_FCFs3IgpyRzvjkmCf-0_widG26T8WE9Zk7qPcjbUCk5m9RqZDrnHKl16S_tp9yL4",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-09-28T13:51:53.558407Z"
+}

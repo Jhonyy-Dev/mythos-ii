@@ -1,0 +1,191 @@
+{
+ "slug": "tableau",
+ "nombre": "Visualización de datos con Tableau",
+ "id": 4396,
+ "imagen": "f1c1a233-d2b5-4b78-af30-ff3a3b9d2e17.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo aprenderás las bases para trabajar con Tableau, cómo se crea las  conexiones a los datos y qué tipo de fuentes de datos soporta, adicionalmente entenderemos las diferencias entre conexiones vivas y extracciones, y cómo podemos comenzar a trabajar con los datos que poseemos, entendiendo los conceptos de dimensiones y métricas, así como agrupar dimensiones en jerarquías, así mismo personalizaremos las fuentes de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "rJFxlSBFZ1C8xuxv6_6FwhVe3vrd5guL0uD0uveIyKSd4U8EeW2k0YXNiFjk1UGas-DZvf4PJv_B6p9SETjdR2-LqaXmjKzj5Js6_9VOuvhfEX5ivybECf00tCfBSgU_G37Wi41jqA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Conectándote a los datos",
+     "duracion": "0001-01-01T00:07:53Z",
+     "token": "hYOXO044VD6myFTaVkubRF7uQe0R1Xl_kKQVe7P0dLodnQmZd18gCZZcia1mMM9kFzMUqTW-GT2ATycUsa0GUTZqdr_CvJz55glQbsFWpLsqsbRCVZeo1xHv1zT1KVe_4s3u7qpcgg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Personalizar una fuente de datos",
+     "duracion": "0001-01-01T00:12:55Z",
+     "token": "vETV7-DTY1isgFPbXaTh4A9qPLgLxPOeKk7a3mxEtuviF46cn76L4S-Pv9d0-aWsnpA8RWabxISamNycfodPiXYsCABKiDfs_jqT-DRBOzf37DnEyq8nHJOBHa4VA4dmpYFJy1vU9g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 Trabajando con extracción de datos",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "4Di-7cqByy3KVwupn1q2VfkX5TfTTB1uKv9vDS0JQV3u_7PuSrsGDoPNsQ4vcI61Ukv7XFF4ZLN2omuDBcBJMqfWf9SuGsQLszm_v4jmcAC4UsjKVUoFFI8K-VvqDaNcXlGsQdLpPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Crear grupos, jerarquías en tus datos",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "_OGwOk-lR8ofbFyxQ8X2wSIL-d-rCxpHrc6fZM_XYxgu3wtLz3uLgqB91KEQvJMWYYgvEUWg-WHzUNxnJnOL097gXQbKMIydclxqJBgPoHLUkXCcwyWUIjokfrs7gpGfzvSTemoBxQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Organizar datos, filtros y construir vistas comunes ",
+   "descripcion": "En este módulo aprenderemos las diferentes formas de filtras métricas y dimensiones en las vistas de datos de Tableau, cómo personalizarlas y cuándo usar cada una, también aprenderemos cómo ordenar los datos de manera calculada y de forma manual, adicionalmente aprenderemos a usar conjuntos para comparar datos, y finalmente aprenderemos a trabajar con fechas de forma continua y discreta, y comenzaremos a conocer los vistas más comunes en Tableau.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Filtros en Tableau",
+     "duracion": "0001-01-01T00:13:14Z",
+     "token": "dlkr4zEWv4Tqnri_59MInGXDwTWfitpPuWurQ_9Tzt5nkL0XsaJRl5K3ukSwUPMV18lWGyDiaspmgpXKfUcs_ZgLACT5xZPfQL0YBKtR-4YkbvNr2ivS1Nf7QQMQv2dEwyQRej0ieQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ordenando tus datos",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "seugMGby26Xv5LqUYqRJufvHxDU9mx9MlSxMRehPuRgiCcK23K8jYYULMv9TOb_vhJWq1_yE4PA-EshGPL0BHF_2syZXIY-aSgyInwjWrZ_1wWUVJrO3QMOI9CNBqEkmntPBWLP7-A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Uso de conjuntos para resaltar datos",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "GEWrJ_g2-_WDoU1TJuTLy7JWsQyskpPXsK4QGGLZCNVuJR6TGiFsxWuIBEdvt7kry_RY7snp6-bua1MkIZm5e7L2JesaJMMy49buKm5hemEOWbgQkDnRIBJf14e3F-Ox2bGEhfY3Bw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Trabajando con fechas",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "7ORYT0IXucymNzuCuG4xN7mk7lUUNNBqbsf-vv3RofSTyRcoAdLlOfIczUPMHte5RCKKUhajUZukzRp9O-hvjWJsKsvQy5K-VKCvbqlDYU1zAsW-9If76FzXuDOgArcwY8sN71hNUg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Comparando múltiples métricas en vistas",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "x6ZvTGiDMfioq8zKnGWfo_77HXN3LwRwrRwhqlxlKsMuiuK4TDsPnq02LAVmAILxB2tNkdZ2BJKPzBwAA6yxKJlzZNARu2HPXZw8YoTUHbfMFW0_l_hW2CYvQO-CiG7iNUY4CoVaAA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Vistas de hojas de cálculo y Scatter Plots",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "FZGZjwqzhVwBwijtFPzz1G-Y2U571uWBZhbn2exXRmJQohLOufb4VsGehiaruOkUB_Ntn7gvGe3OUYTwkkzIjA6Hxg5-s4NZxGE9XU-ZGApVNmUTT6c5H9RzPPnDA0FFi8PuSkLysg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Visualizar Mapas con Datos Geográficos",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "_ykRVxTrENZFlS6fy4J-xsKeUpR7IS8UEH60Pb8H_T_u4HZYPSjDeoFHj2MME_JGpcjkCEeZovr5Xq6ShNkzzq7CmxVG3ilT1MjEiak7QPlWX-LuBY-oHBBm4EmeKtSlQHSuBhOr_w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Más Vistas Comunes y Analítica",
+   "descripcion": "En esta módulo veremos más vistas comunes, aprenderemos a usar campos calculados y comenzaremos a entender y aplicar la analítica de datos.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1- Usando tablas resaltadas para datos específicos",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "C-1J1B5X4j0r74cxHm6a5GbQZKfmWTu-6zoSNO0AP8UbxlXWCgXR1VWKcmD3bZl9Ty3GkIfINUysAIFZM2ZyI8BL1FZJqwHtEBEpzj7h1CwUa4AVuDZmh6QLQvD4ULLpkN00E0q4Mw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Usando gráficos de Pie y Mapas árbol",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "1LLP5WNCAanyDkA--asy2-OsTQMIAP-BzV_PBetAcRy4n4Slgj0GMpu6ZA9Me2jBDxaxWfx0K8Q8BzKwiXxXtDYgT3mjfSSKgK-63pEWNHVgiloYUQ8lZa1Fh8-QDAbqtWv1cSrZqw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Usando Gráficos de barra sobre barra y gráficos de viñetas para comparar medidas",
+     "duracion": "0001-01-01T00:13:48Z",
+     "token": "6kDTFKz8XBZAN71OwnF6CM-ocOG5jcyapM8b9JF3VwElsbQwrWuATsb6vCS2qvh8EV6kZ7ExmPxMiFo6PrAzSYjM3Cr1em3ryCnabIvXlGBDuA8bIe4kaw2EIy9eLfHfi953lYI6ig",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creando campos calculados para un análisis profundo",
+     "duracion": "0001-01-01T00:19:51Z",
+     "token": "2c7sxTCjRGPqqQph_JKw4Pn2le72jnfsAYbo2-y2lgK24oLdy68YINRqLvai32P3x5fHbvBw47iRVu2Rw_YczbIqrgbT6-BV5l2NRI6JtRmzC6I2eh8yHOu9LQ9HzOKf0rx9D0BGIg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Cálculos rápidos",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "Z4grv_wlXBjzScf-y3xedvcIr3rlZEnAJaMMoCtDAeIWBdV3vwHP5QNmBTrnD7b0suDC_UiCZpc9ySB52QceewUbkgzcQnzwVrKAJa5C6YT-xGY2Z5u6lFGup56hYDDCROKq_CRcUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Aplicando analítica",
+     "duracion": "0001-01-01T00:17:11Z",
+     "token": "sT5EU6PKr1Hdyt9HIwqk2HioBZGHZIKbMHRNGB27DM62MIOpHDwwMq3Uar32wL_bxdp_n_NAtXFTbvFmLUqksc8RVxwfAXX2VmfFklYbo1lknELmbyGdWpx960B0xwqda6p5RLfTwA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Dashboards, Historias, compartir contenido ",
+   "descripcion": "En este módulo aprenderemos a usar múltiples fuentes de datos, a crear nuestros dashboard a partir de un conjunto de vistas, así como contar historias a partir de nuestros datos, finalmente aprenderemos cómo publicar nuestros trabajos, exportar y descargar contenido público.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Trabajando con múltiples fuentes de datos Parte - 1",
+     "duracion": "0001-01-01T00:14:06Z",
+     "token": "r1G4xEuOhrCv40xdDkjwTyfQuor9FLGoH_cAInzTFNrwzmG1_Tveg6j1hKfeD30dBMNndxRv0pmUSPjAJ8ZQjEusHuWtJVWsLu3rjMs57rn2xHD5uQLQzVnMt6hAmJuAMEISAmRMcA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Trabajando con múltiples fuentes de datos Parte - 2",
+     "duracion": "0001-01-01T00:11:14Z",
+     "token": "hyiO1-FowjVPIplZhbvfRpw1D9VeDZ0pv7pXE4B1qAgygHjSz9ltZxKbIARG9D8ahzBUsDo01NKs6v3xfINOG2Vyn683VpkG4olQ_BVJNsjJxaPG70cAhVFuGGl-CY1eZ7y3wQ10Tg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Construir un dashboard",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "Un2SwPHgMba1ps8CP5ljBldnv9_Usu3nS4aQUNktpAX26lX8KbfTBWZou06H_7DCGye_Rq4_Oi7P56ElfOePB_mwlH4Y0uEysgQ5U7Vo3ReEyPQ4Rfhbeh5NM2RdtAlepncM7vxihg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Crear dashboard interactivos con acciones",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "KB5vdDV8B3InvOcEBXC6krnSZs9XHCgY_wBUyIfzD2mlBPEc4NFIqTdWFvYhx0Z93XCyRtkUa9iwbdN8K7iTIJ-BtyXsuBUNe_9bv50oMcuRFe3OxOQEyt6dktm9BzqtLfV92im5sA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Refinar un dashboard",
+     "duracion": "0001-01-01T00:08:15Z",
+     "token": "YbqXw6Iov72r92lT0DXnZPe8YaQdwweBf0qbf2OGYTDD-WkTt_IG7tEf2xCiqamiqaRntGXwp7HAU2vpiCx5AlY3QWXyxfXBKNCtC7St16F6SoMf-c5DlD1454FwH9fV-wKhr3vc4A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Contando historias con data",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "ifVf_4TSuFVkzhHr5lktI2uCZlpFHduQHX5IPSMHi9fX9BVjSv6ZRp5Lslb9XkPAj3Q8CvYm5VgPOR0RPoKGvfY1jJlH7u9DEYwr7k43_AFHbhyJddWF_JMN-IOXIGv-hQD9lUUnyQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Exportar y descargar Contenido",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "PoavfRwrHvH7STWcR3J4MffQwq1EFJx5hrOqrWzZNqi_dOUxa8sIWx3nluYcjbhcCi18EUp_dID6FkGHokgUiD1bOCIdR6cbo4PQpCVFKYaQaEW9CpYnROZLKCq3eDIAruKequqPjg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-04-13T18:15:26.271838Z"
+}

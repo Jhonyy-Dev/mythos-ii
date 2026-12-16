@@ -1,0 +1,177 @@
+{
+ "slug": "power-apps",
+ "nombre": "Apps empresariales sin código con Power Apps",
+ "id": 10171,
+ "imagen": "6494dd98-7dbf-4027-9b9f-66aaf66ea34d.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Creando nuestra primera app",
+   "descripcion": "Construcción de una aplicación funcional desde cero con datos propios, sin código. Capacidad de crear, visualizar y editar solicitudes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:34Z",
+     "token": "F4yWgqzsB4WhWCq3ykmQ7HD4C8aw8GjuvUGaCigDitZ3XOyz2Q0IhgXlsZiGMmWyGpHd8ITfpjSU6cp4j8GUI8wD6FuWYvNgMU-2kHHOln-MVpAN82XNdUAOAIOh0CL_zMD8H7dNiJnjSC8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué aprenderás",
+     "duracion": "0001-01-01T00:06:04Z",
+     "token": "3OJi_iXXanX19W-OshmaakOsHTANp2BB1_Ju14V_ZrYEjhjMmJzQyo9DNvOdCuZm9pX2HaJlWOLIKYnksOCi_m32LeD4GuZ2OoiFp_6gFc6JD-V1qKMpLG2RKUDNx3yoP8XhPxrE4SSuXEs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creando una app desde Excel: preparación de datos",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "cj2_A9XNBi2kcoc8rI4NBua79B5QogIq_SR98ugcpvWY7H-gWiW8SELUH8AWaBSGWPgWbgdFKPbCSwHsQmrk5qkQA1ZqFJ6IN2PKuNRISRwSB5SN99KEz_6SzkzQY1MZ1glcbXbnMjzDQ-8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creando una app desde Excel: primer recorrido",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "kjtl_HgRh84bi8C_7EEkpx9f11eBgM6br6V7tMjjx_xMWvncTmJ4ygnlZrRU9Te9fajAZvawxn6lZsQl5VcyC39toCA0bSx-XYYUsK0eBNLeaDbkZBrgnh4ZUroyhKs7kv0J8NMoz_vf75I",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ajustes la app con IA",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "egTrXnFM2h7-BmpueerU58fb2pW4UrBuQFYIE5q2LtDp00BDKJHQp9ahXWyg5gI2LPR2_--HUogLxFEqsKLKA7nZrhWlOT63OdFu-ubb77kxKELwmWLCF5TZ0w4DE3VrgpeFcQJcylRKsC0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Nuestra primera app funcional",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "V50msc_kUPQJ6Mp3eLYs6LJp9xS2KeKenE7dRkqyliS59tpFhG15PPGBcbM-tGetJDHlUZg3ZcxmO3fYlgyxyVSFQwmqSaK07jIRzveMpglQI0SPKB58mEzXrd5sDiIYi4JuCZKq9GCoaDU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Diseño de interfaz (orden y estructura)",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "6zTsD9gjHj4KLAqwBMa3x6c5M07GAC3SXXARRBUzolP1LBDBzhMExqDHnqdX1AkzN8mpT0tPYT1x3FeLcRvZNB78KEFXBHYuRAnkympLfBB0AEAG42WCd1gGDx5xiDZKQkrlRQyL4qbGLgE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Diseño de interfaz (color, botones e íconos)",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "2yUzfICxXYzloHFqMBOc-4c27ZfxX0fj5fvfH0GlYEBTHUm7sGQrxoinD9aG2eBtrgR6xdzWglaRGJtkZwjjhOp_Q7FK_JYCM00A4mjD11KfKZFoGiAouftfaPe84AXl08ZGmOfYQtpD7Ts",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:49Z",
+     "token": "zxw2WYwXPWIJ6E1W7cHuZrQn_Uenzq-NLOCHF8t2RRdsd--5eOU8B3oSmsRSyKTaZfs3z3I83UD8EdJrR2tVJZW4pgsxHE8ZFAAbDLUwDqt8xDZIy7cDcPJRSDXYWvZGB5ZzaPpN4h_SPQ4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Convertir la app en una herramienta que usemos",
+   "descripcion": "Transformación de la app mediante la adición de lógica, filtros, visualizaciones y comportamiento dinámico para mejorar la experiencia de usuario con datos reales.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Agregando lógica a la app con IA",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "MzaT2jsdXigsPz1psTRMyILLDD3dv6qWzlMX8NY0SdrwlmAXlSrv2ecgPwKGDrkECxCH5fDOteojDg6lBTNSb1ysu3TpNkzn3LZzz3-k00kLP_cu_4IUig9OwZEr6GyLoYhwDlR_MB8Ifxg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Comportamiento dinámico con variables",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "8KTpna1aqNPXIcQDOG3DpRkuu7sDU0RCFKbAMjpFNJ5N6SY_9ElZjF9hITndzRBwSpeiFZqEPDFEN3oTLFXmKyVVFWR1nk8YaEfhu7XWA5p4zI40fP8S68X5W-HKEIMIBlERRy6Aiimdjqs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Mejorando la experiencia visual con acciones clave",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "0h97a2iGwLlcZQxYQ1PT7Deza8ELudXB4tfP_vSK8Sdlf-nlracIOeWUAwxzRg6MC0XLv35BBBkryUs9Df8ePwNmvn5eXpMiw0v7ntVKQ1oo_Q2Sp5giwQqYAQL9icx-jxrjvWdHB3WHdK4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Mejorando la experiencia visual con botones dinámicos",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "sM1js8AXITeN-t8_S0P4sy9iDU7BmRBxQQ7z8pPcIgIgmwQ5gMdhAfPQ4d_LnUT8KOlgX3Z7mWMvdWSgfMxCi0wf4_5iWj1ZkccddaXiLjkqLrAme7jLj5pTWL_S5MZsdR1OOqSdj9R3lEI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Navegación de datos (búsqueda, filtros, orden) I",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "5gMcPYU823BO-S-Q05He9U28hkWmLMFnklbZzU7S_cMGc6gmubWy5xQ0t8xw4o5dJk64yIadpnHD-WZ4p-m3vJwvJxf5yGi_c_0-w-bXUif3DiV-ZAv_T4oMBLiUKi7SiyGm3-MVBkQ-E5E",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Navegación de datos (búsqueda, filtros, orden) II",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "cxHmp3SaIg8JzK2Gz442KXm7UV2o0zwf8N0xZVPechD2Fb7rrChcm3Q10NQGesrqyZOGh9Ndd3z39i6Xc14x6JkD-MKK6vZN9tULN2BqhX2UI5Jt-V0BiF8kAccHityB9Qv6dcegU0oXWAc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Casos de uso",
+     "duracion": "0001-01-01T00:03:35Z",
+     "token": "rTQcyX835al0xhcRq6PaAI87ABxvzpWVT9eCPjdgRQyBjc_2Wiwrc8q5oxS5bY-7DsKh15lY1vUPxR7xnlMExcKlH0uy7Op9YoykRU5Ci7IX1qRAQef3suVkv9GXyqLH0cFXXbTz-qJTMNM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:07Z",
+     "token": "fxcenpoDVtozDe_-_7oE0CJ93JZHE0bTOZeLVIIKp_fgUiZvxFyRJYC3B5WfY17_lOtgrgRlbtYVSP_VLQMMqsG1BAvrubIah27TDLtIVJPLpcX51C9qnnc8_sR7elFwpC07rXaTduvzdso",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Convertir la app en una solución lista para la empresa",
+   "descripcion": "Profesionalización de la aplicación, optimización del manejo de datos y preparación para integración con procesos en entornos organizacionales.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Diseña el modelo de datos con Dataverse + IA",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "UXY-g7gvNgoFBKakCjBktQCyDqMCrVFYKiO3b8XfO0IZvaHvuGsX8FrI56Di2OrQkUNbu4aQhD98j9BQelIgFPtkhtggZsmd4QERGrkt43SNFcEeakvJv8QiJRhylz21JYVSlJV6AmWo5ig",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Estructura de la solución (estados, relaciones, reglas)",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "VHtkpJxVzdcLPSRYmGMHeL5PRhNz5fqtdbpI9m5vVAeMfDLaneBDCoI4pacx8hfe-AAnNER-_RxpFlZMEbqlmZe4kG6znI6CghF-2_GnAmGa5ayN8aNnA2To8NBsBfR4E9CAGJ9AbyzGGjw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Optimiza la app con IA antes de llevarla a producción",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "1Kwk_NJtLB_FpDPEq3Q5Fx5gJJgiFScrivcv8iPqlhk7lvjE83V7qCvrUYagIl3HzU59apGkz30O9lRABOojHbQ962VyUYzn_3Xs262v7oK0Xk0VkTcLOgbux3Ufs5R4_6D1RyKqPepxNHI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Optimiza la app con IA para cada usuario",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "MSLMfIYk7-bcMZ2G5xu49UmOrVSvVwwjlivfzbkb7RlyQYK37HIaxFE8QB1xl6TpXcN-aH5eptIKbYgpZ3OXvnZDdHji73rcDvI9z1Qob4tCkR9WpTW1yvGxv_H1TOGILGj4P7qbIF_6axI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Publicar y compartir la app",
+     "duracion": "0001-01-01T00:06:27Z",
+     "token": "AtDQQS3HfeHJtdYxltshoro1cbACK5J5jPqPD5tlgnNkajgd2gKqwsGUQGZ0Ztpjn-5vbcINpJa6s1L-iorloOhH7oXLoUEBrhh6rKGgrrFfxHBsuuoicYtVtN_rciyXxVPOKcNgWDHCVsI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Demo final",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "rvRN17ANASDbKsk2rxltp1DVrjCYYgcArHMA91vezWr_S7CUlH--x2O5H-kTAwiqIkomjklaA4H5q9uD4J_aQD7aEW_EfU9uLhzRcnw3MTt9tKuDjiDsGFQOLP7u6EcGjm-KCzh1WtAVZbM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": "qmG8b2IwwnWr4XnRgSxIOmLzuWXqAymde3_ed6vZ7ddZgyjxCucd3uureeldWxJ-G_ieXL8gaHShlrNHrNWSy2UH64nCqyLu5rdizGUCjO_CtgbibRq3p3LI-KH5wzb1VMBXus1SpfLpzoQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-06-09T09:50:49.268782Z"
+}

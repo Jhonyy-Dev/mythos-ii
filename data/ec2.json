@@ -1,0 +1,271 @@
+{
+ "slug": "ec2",
+ "nombre": "Amazon EC2 (AWS Elastic Compute Cloud)",
+ "id": 5716,
+ "imagen": "1c7b4a55-954a-4deb-9d29-aaee955adf1e.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a EC2",
+   "descripcion": "En este primer módulo aprenderás acerca de que es una instancia EC2, así como de sus tipos, componentes y costos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a Servicios de cómputo en AWS",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "IajaAtF30tI1eV7VGXysThTbHP0echW_xBaG8ON2aUWv1aNKV76wpJr26FCLVNCa13efdoTE0Ii9lZ2qskO65jeQRBEBO5KoshMmtd_QAaXhJq8q2toIqEvM04_36JLfliSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Componentes, tipos y familias de EC2 (Parte 1)",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "HOuUe6ADXb2oDfzbkhc4mtzJFjn3ZRysVCiIFjYyLwgAhap2RWnfONYBUXFTXMVXth6Z86lbsg1BHHl_F_hGjH2L7TUM3W1Jeu-Bh6YDYFdTyk8UTFFLa5fK3Ke_Me6YC15C",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Componentes, tipos y familias de EC2 (Parte 2)",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "UeK5qd8gcQb4A-Tes-GCg_FFNdId6ZU2FVsOye1res688o5GYyphTqfmUOE9n_nVH5V1GsgKcUtjULj2I37qdDIm0L67HhWxPXD3uQak06YuyFuT1a6RVjQq7TbzP9ErnHa4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Regiones, Zonas de disponibilidad, local zones (Parte 1)",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "F9Bp9GaamUpU15AOad3ebhyV208-BMF6PLr-OPc9ZN_M5xkRIDMaTSCVDjtvc0Gh3nn7Q-wTvbBTsjL7gHH7e48FmbA5wtNKQGBkLTr6-H-4_JW4OV9-1glR_IpCqJsO7JB8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Regiones, Zonas de disponibilidad, local zones (Parte 2)",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "fYpGJIFwB5OYB36P45QRl29PflG752zVeqsbVYa8HEYn7mSZR6ZdRLlStVPssPLw8uC210BjJSpn6QqNgo4h32lboefoJRPYvtTOZxNcxekbv49r9Gt0B3bcFJwmfG3IeMmB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Calculadora EC2 y opciones de compra (Parte 1)",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "0O8q4lbOaM66tcRvPTOTSA_tYgXuNEeEF26kCqV81hYXF-_ohXZf840zSIP5gebkC4_J_jU8uHmBKTHlHJV7-bKpHeLKIlYW-7fKbbMKEDuENkHIVFaB6KolO60IGjeUtcFk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Calculadora EC2 y opciones de compra (Parte 2)",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "_MXY5P6bgCWvJPV88GYKorbFpfAuK5uwRmv4G3kuUdwplXFtG3b5Lt-kHgj3RZgQ4KHOIXxSVXLLwHYtEuOQ0Y7XDViN9zLuxvzx0ngUuIVRUraVF1ccVE92VWMbiJYW7kU7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Crea tus primer Servidor Windows Server y Ubuntu Server en AWS (Parte 1)",
+     "duracion": "0001-01-01T00:11:20Z",
+     "token": "5-A66mX7anYolossb34gKSG5NRhK3CNqFYJnAPv-3UD00O8u_1BC6xP1Qp8AkqNX9TgLkj7J7Zke8SsapD-HBUFcOdmeHRS3sv_efyc9KQOQA2wX9yCRJ9oRfNgGbIyGggml",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 -  Crea tus primer Servidor Windows Server y Ubuntu Server en AWS (Parte 2)",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "Y6z8gY1Arydvh6mjdaq-tOU-8YFEYjBb9ptl4Ziw8eNXHjihvV0Y44jiBTKlTXR6aEAh14d4K3iY1-12xa3dAw5s4P8AEgPBT9EPs_bHkcVuXvcpok1IRNLhmCe5rycMowXL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "KjwBgm9OCcviulmDUDLHd0GLgLzEGKFvJGbe7edPqFNv8V7QzXvEQ2FpkrDsBy8TAug4Rml2srBjrdZhODhZtwkpf81nQlJI1cNu-Q-HZGQh8M44NAiKjLhLEtGCQypCSnBk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Almacenamiento en EC2",
+   "descripcion": "En este módulo aprenderás acerca de los tipos de volúmenes EBS que usamos en las instancias EC2. Los volúmenes EBS son los discos duros que usamos en máquinas virtuales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Tipos de Almacenamiento en instancias EC2",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "XfPO9nxPrGnLI2875epsSOwFm_FNL6yDAqs6nJF8KizV7s4bc3Ape966FMBXrjCJuqRvoZl2I_CecTuRRRBdF6JKzg9gf336AJ4BMyAO8ca73GOWaLJ7e_dm2D52O0VA7Wmo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Volúmenes en estado solido (SSD) (Parte 1)",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "paSD3pf_zvcJ9OizEEBPAwRpDWBupnsoSPGtKF1gCqP5a2TlbMG4Ig8lhAhIvcysyPiy43JxzIXK2_jigUyBp_XW3kBuMYvONQq9l6V00oYQMUB7Ad7LzqMtRuZK3KTgD-Iq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Volúmenes en estado sólido (SSD) (Parte 2)",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "dlFZZ2ir2ZHt3yuBwQlaHAEQwUp7eenUkZu757up5tFBTSpYlZnS-zqeSwnyX42M1Q5f-qMbtzjhi_xt39uKkSN3vtx44sfr5Vp51fmmwESTRvg0EXydkNQvq4NFeUltrLd2",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Volúmenes en estado sólido (SSD)  (Parte 3)",
+     "duracion": "0001-01-01T00:05:29Z",
+     "token": "GHb-_V4qHjpqcgSYa8nSUYPAZBweKcUN9gHPTqhU2gTNhPcgWN93O_TyqKB0xPTL_v_XDIZdoNL88qlaLM1QjcAXva3qXjOyl6cFiwB1ddfsmMDv5HcVs-YDtds2YZRa0MMB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Volumenes de unidades de disco duro (HDD)",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "qwT6xwOwvvYpcVTJkjsdNcoaFneh8YXYc34iAXYVZcTIzyclU37dpS5I-_-Tq-JxHexJ0dZcICgcs5T0vuOeTE-9iAh5IEc-maUDjLeuwW8YKbgXwcE1xviIIk5ooE_NkBk5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:02Z",
+     "token": "IzE6poaAwB7T8SjFRSxX6WnWPNUUWg4OJz8NBoRiHpgbX1_JDeFvdRT71odd0kdPiB_esEkXurZLrdCmlX6gdVrLL5J6KRhgXna3PHygt7Kl3s3RCCt8SkDiOlYpI51l5671",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Redes en EC2",
+   "descripcion": "En este módulo aprenderás como configurar a nivel de networking tus instancias EC2, tanto para comunicación y latencia de tus cargas de trabajo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué son las ENIs, Elastic IP e IP Privadas en EC2?",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "vSsnBEJ-HJtsiTwKN0SR-kFzRVn8sPN6V4OQH9wlEJYFQdLXnMUtlIEv8s_jjGzd1YrQAbkYYqiB2Y7ShNR00KrK4MbjqnIBGt5N_GvKwtHYw2kx5hx7-aRsAdUnpx2v3VhO",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Comprendiendo los Security Groups en las instancias EC2",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "L3Em6YQOpSJYcebo6Irm_jVZBX8Sd1Fg6taBO5Ae__1c7uZU4htr6Gbf1pHv75C-zVAqe4AYsBWZ3eTz99stIlM2j2AxBW_-x01SuWiP97Y2ceiOjvX_ar9JvQr1veD8wnUC",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Instancia EC2 privada o pública? ¿Cómo configurarla'",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "6Clm5_wyUGpr0st9tpyrvf738mQYKbKG8GOLWVfDCywPM3JERvFwKYbib-LEsax_zLidppDJK3901A0iQxScayvJjTzEuSuwRKt4sBRZI61oAXok1VEZt0OnaWpieyWX6hyF",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Tipos de placement group, cómo optimizar la comunicación de mis aplicaciones",
+     "duracion": "0001-01-01T00:12:23Z",
+     "token": "NzmO0wAskq0iT7KYRSrg5XzbOZkP85dzEc28RtaKMsv1BX1W79pTXXJna-utU1BQaG2b6e0R8CoLhIC5toc1ZmHoFzcN1JrTi9tJ-uk8xxi2_KqYDLEPKoIXeBeto4-x4dVL",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "3f6kRJ86QNeMJ-YdMhuFmJFU48AO8lnvhhiWE-2G9e72Mtnf1QEU5zM1trE0XT53qRsUfOw7dg-DC5DDosOv5MaxGffnzLQ3rl_4hneW6mkWWjK1dLJJxlvjMFgWLPFyfrY3",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Seguridad en EC2",
+   "descripcion": "En este módulo aprenderás las best practices a seguir para crear y administrar instancias EC2 de manera segura.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Tipos de autenticación a las instancias EC2 (Linux con instance connect  y session manager)",
+     "duracion": "0001-01-01T00:12:12Z",
+     "token": "n2PLUjWZHjkfbKJaAr6LtEov87sd_-G0CAPJnJig5TpAao52jtlD-EjdqnoFEbXYPkCvJHwXuKO2UhpzyPaDV1vFzKAPopMOe3TcRXAQcbQ1JIeKQQJPfrucxTnceyxwMkta",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Tipos de autenticación a las instancias EC2  (Windows con Fleet Manager y RDP Client)",
+     "duracion": "0001-01-01T00:11:34Z",
+     "token": "8ot-lj_y4i8XzOupGuhS0udzcVVM64q0KV-7sbJ0VdoUSLoNoHNkWCB1wb2KL7eezOIprnH3LKXx3v_Ef9icaRzNlMjbHs8x-UsKEtlEaXHrf2BmHpVofn5n3pDUfxPF1eon",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Tipos de autenticación a las instancias EC2 (Linux por SSH y Keypair)",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "5ZyKc-cQ87lE-URJ3H-0Asv5XwzN-1QUYb1sroXzskfRJdIHlMTpdjiYrt_9vyEJbMhv7fJROrFQ7feyFND_6k99rDnxiB6_NFtpMWRTWQWVus5YzI09N09_tWuigiHU5fKJ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - ABAC en instancias EC2",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "CWlyX4jCBZ_5GkZkghUkY1Z-Gn13FVEglKkoD0c7d8DVt-pEFOXcekIvEApCbDy4Sc9eP6rcQ5hxMCDWJKN57FpBMsg3xj9ySjud1BP_P9R98Y8qVNS1CATvjavZIWQqInUl",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Patching en nuestras instancias EC2",
+     "duracion": "0001-01-01T00:11:34Z",
+     "token": "-2ckg00LO7aLIwSWFEOcXkIdok852-pM2Hk3x5FniHYMfEodnHmrsk_RPkbs6tZto1c1tS1EkqjkC6hoNcBV8F4xrwB-pex_HG83iesjs_qiUHm-Qm6EYDr3gzxNSVlyuxPU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Hardening con EC2 Image Builder",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "u105Fe_X-VpKhjt3DNkZzuIfXpxHtR-afx82ADqx9ce0pif6UQnqmW-KaRUUuDBpYLyU3obYLDPqjg70zcZ2fBi5hduMDTuUtlvMcYm-EV-b4J4AVf5OOBG6DDz8wraL2EHu",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Metadatos en EC2",
+     "duracion": "0001-01-01T00:07:53Z",
+     "token": "nlxrcBEOmOcLyLbDBQCz4LQxj2Djm9z0KfK0XBZIKRAp9lh20rZ8_0I8RrNRyJvlJaiYFVbkhBma5cS_yK0Lr6QqZGWAYuzg3Ajk-I__2lDdMl2GFcykTpGFMKqmtgGmCaLK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "Me2Sl5eSvFROXZ9YnHuJPg1OLfwV8ngL0IzMXojfVmVkYptd9LIq3xm4vJh1Em4U4qELrgwahFmv8eSIg9UfkCiC8RbPID4_3UQXfjJCJQjofh3ddrAeq3CeXur63VYNZzj5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Despliega tu primera web en EC2",
+   "descripcion": "En este módulo deberás aplicar todo lo aprendido en clase, vamos a crear una instancia EC2, usando varias de las configuraciones que se mencionaron a lo largo del curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Creación de imágenes doradas con Amazon EC2 Image Builder",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "yZZLeJUD0ASTjahIWoZDlZL_L_QGSlJqLJcf3ldAN8RwFnyoT6DnY80-mWofoSl5ODpiitJI5RaV4H1oLygaBUgt0WCRDPUlLk61Ap4SMDnbavkwbC50IqYYoI4B4lGcNFN9",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Configurando el image recipe de EC2 image Builder",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "urNM5nGrjWvQ-2lQIeona4kpBCN8p6ZkXWvNcT1E_sSMbHnFHGt8KorZFMOmUr584eoUR2P4kcyqAM6O51Q9TQhL9uG9Ps4hhTQgVPulciATIFmSVStnwVBYBiG61IwK4tSF",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Configurando la configuración de distribucion de EC2 image Builder",
+     "duracion": "0001-01-01T00:08:15Z",
+     "token": "MVB0L-S40vpmud2sNStGUUVNkDWoLWRkVIY-flB3XMCpgwDbHqdzM_NyQDkFwIT5X-5oxVvkDzkacmtCkk-bI7SHtevrlc926z2vyqujC58FQLW5ClTDX-j6kvrYEaCWaTTL",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Ejecución del pipeline de EC2 Image Builder",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "H9kxkqRv9gfuqXAaWu1GCXsNticXTNDy5xYteBM-Okfs8Wa_nTTIE96oO9pyXTLoy4rGP2kbP6Odvp16DUAyZ9ylILN9DJOOx4iCqI7Wd-qOFd8h1AfOF8Meo4HdrRr1CZgx",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Administrar tu instancia a través de AWS Systems Manager",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "Q7a3Kn2JKdhYZawpYU4V_zz2Ho5yLRoy8IKaeVaBnhUIAevH3VXFXiTPCtbEN0fQ1iVpefX_YrFoo3d0tmSGjBH8bQt4HdbKEPPvDqPfDnbRj2JvnPI9HpAKpEtE3CK9QPta",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Monitorea tu instancia EC2 usando Amazon CloudWatch",
+     "duracion": "0001-01-01T00:11:50Z",
+     "token": "JmTrvWX3a1IVVulNuRD1Lnq0N0NXiiDXu9YdrsBPD9SittEp8EbjxUdueBf3DEpBOoZ5jfWq842kzJ7ITItWwu-JjYyCFnrUw4NUiCn8Zn97XRzMe9s6tYhBqZHuV6LpIado",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Conclusión final del curso",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "-DtsAEDmojhCMoEzNEQLMthYz35OIw2iamwPwFeXcLhFgTTBqjkv13aCh3-EAM6RYVPjy5ewPe3zqNdxbb6b5OJewVVtskTvIIUcXr9kbQlPihG-UsljfpKkBbt9OtRQVau4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "z-IasAM8OtWXPc3F4jeM6SyWz_DR7AUd_u_0BxRPI6J5cRG5uNQ91sUAwMeHg700Zz00nDMAekT0iOmQnzlFzY2DhfAEstyG1Xr171uTsars4sWocUYZl0uO2gvEfNHWJAxZ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-02-27T13:17:29.872016Z"
+}

@@ -1,0 +1,245 @@
+{
+ "slug": "java-concurrencia",
+ "nombre": "Concurrencia y manejo de hilos en Java",
+ "id": 7927,
+ "imagen": "05b0e717-4ff8-4482-9052-02219364f186.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introduccion ",
+   "descripcion": "En este módulo se presentará una introducción acerca del curso, de que temas van a ser cubiertos en el mismo como así también una breve explicación acerca de las tecnologías que van a estar siendo utilizadas durante el curso y el motivo de las mismas. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:07:38Z",
+     "token": "p9sl38tTKqUbJAuImRpLZtVO51H2e6NeJHfTmY96wWPKKByZUS7hXYXlQazK3FpTu2w1ktNAowj9qaZdQgj9c2gC5jkYUf2ItCbBIAEpyRvtSkZB_Iiyj7pvpaj4lCCvhWcOfLjAb4rc3VdRUpI9ijFE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Optional ",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "4SqHoPPRf1FYlZB7sgvwtyfOlxfqR3hyAXMXc-78sy8IzUgeNR7IXeRigoaJ5qJYm-EaBkVeQs65RcXm4L0L1aLJyGAjYQeMkxJem3UNb-krHrtPEFhhrF0BWNaRStPRjEPwDgyeGOZUgtcXDMa9f5tv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Probando Optional con ejemplos prácticos",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "EBLwzqTtzfegyf9G1n-XCz5xeYlivDr3Dq34Z1amebSwee2CRVIV_Ly6F78Ocxmp4xGfZ3hQbtS39Qzs9UidgnYnSllKD4L1A66dMbWx28gvmuB01MyGsBUwSOgmAavGLZkMMp1wJle7OxNmR7JDPmV-",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Switch Expressions",
+     "duracion": "0001-01-01T00:13:21Z",
+     "token": "CGwuE0I3Bq7ubg_SoTuftKKN-Y9v7Q63OeTbLMVveTFDBcPJ1cBI6n4UQWcjdTFAJZYOVDQvp-R2FO1DWMCbBrk3phF57tH3WpvVkP1dkgmBuWlNDslrtLSWSqIg2b2zSa3ZfV6rtUPsFifJNF0pZ7Or",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Text Blocks",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "X94HG3LkwLOaYKMCZGItQDgxl2mxFhiel1EqnbKQCoshpY-bgEEYFXQE_ZDEDS3Yb6ZwThKA3RnE64N8CPoHWsJWGCx-ZDSKgHP9TuFWSqFQ7UO6Tqr3qxQewGOWTLttLKqC8AwVWWCPy4vNArgZA__M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Pattern Matching",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "7N6ZtaqaBVBR5msKj2Y-ilLT_Hm2l7TsFek6RaephJD7-Cw1xQj4Nu9uoaa9SJe7KrDwghFVosZk60f6DXuHHYGGZVnbnSigV3k3jzy7FrVGgtpkz4f3GoYlou_kKkQuv-4mqyWXv7SvUXy-a74KWkJd",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 -  Value Class",
+     "duracion": "0001-01-01T00:15:55Z",
+     "token": "Yhe_dxvrz5BgGkldTJKbi3xV2iRH7L_CzaEmcw1aJajAlq7niGNApWCAvNrDxT8C8oY2AhdiVrOZT4P4spsx2MxPpCkMU3UaNAsNG7LnXAV1GEAYIk730FR_TX8wGfOzNtHE9DbIAPGcck2ZnxSyu_pC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Usando Value Class y Project Valhalla",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "6R6YdExvWcMvILIpJ1yQMoJy78C92aoXQ34pOiVhZY7fxYgBUIbV2eJTP_flEblqhoYoxiuPLMgzK__hZFlL1fwDY-lcgTWVaEF0A7blU69hJae7aN3YRsPXTdSt2SyJ8rItinfAxOyqWCag_9GVMmO3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "L_n54zUvrDwPJQKCyVGVQ8TCz5rDFoCFg0R2Hf43zA4ZKCuI4NJKVt5Ps4Ggz-zo4tFspXfV1jp-BBaAFCl03sY57W-BtoelnV-8J2GYID1_oIM9B5Appd1PQ4VdWyfD7LFtnyz3ar38qw4ssRVKm-21",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Concurrencia y paralelismo ",
+   "descripcion": "En este módulo se explorarán los conceptos fundamentales de concurrencia en Java, incluyendo la gestión de tareas concurrentes, la programación asíncrona como el uso del  Fork/Join, el CompletableFuture, la concurrencia estructurada y los Virtual Threads.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Fork/Join Framework y ExecutorService",
+     "duracion": "0001-01-01T00:14:05Z",
+     "token": "BnoYNJh9KptyxEJlCDOjK5H03Kr9MlAOP3ohY6UboXhXa9mTGg90o7cMy3ULbIOOwmR34A4FJg-fqzkJgblKnEIx0nCV4MIbsGIuHYyQLG43QrfyBFrQtbiRT9tLgZqCDBvccsqwXVPAFPyNLmQDEhof",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ejemplo práctico con Fork/Join Framework",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "e3ALVY8_5M1tORyKTKRQR8pbTw2iMDedOW7YgorJdFPdV1ZIhs03IjwbiUNesgh_OvYgYRDDOViYl2g17zogkSpcyAKntH4ixRf34zZFMc7QVRS7DEZSO7AQiKGgU2pSvZqSYp0WWayx_9yi-BhXo9JF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - CompletableFuture",
+     "duracion": "0001-01-01T00:11:03Z",
+     "token": "hI-DI53hGIi3nN2RpLcFqD9WPZFmazMNIeVyavZU5E0XXvzwW9U6b1YBh6Ba5Lk00l7GdlWhkmha0dWGTBucdyAD2nO5gunGpBhpGxlPHWEv9QGJDDJJdxkHdfxLfK2alOvP_pYs1n0G8IWQ1n16vgLX",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Usando CompletableFuture con ejemplos prácticos",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "VHztZysztlem1aRHA5qDUS4vt8shjlxJXkKzdWo29HAfbl7Oh7xcX7sOfdteP9HYnLUBcdFLPvhvqRi6ZY8WAEWnrIHk-eYNQK3DbE9ZmuyumqtA2utgflQgzbqS6mAhQYsMvkUVXSHnmb09OBVERBvS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Structured Concurrency",
+     "duracion": "0001-01-01T00:16:39Z",
+     "token": "u_KP6Yi5ScEThsifxZsrRyO1ARutKFqS-ythAFpWHMwV-e8zxzTFJ8gTI3P72D6GkTN8G6k_O3AbeCNBsVbjNxkiw6YLg2wwtOlzSof8waBW0TO9Kiar9-o27QxJ0YFwcexqB7fe3XWjR7ichYIj4JcR",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Virtual Threads",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "3G0c-J8zfbHQyTuODwqBrTyJwcPilJSra6_QkKrWmqDmEATBmAbbJeGNnfvSIpRGpdGMJbU_e9Jv3rAZyEgso6ABcVxEcCZKvJJ3JDXvRmkODy_cj5fc5V7uHJsKt4mt1bmVhPiOjJUxUtKBc9M_ppMi",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Ejemplo práctico",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "4Ey4w3MeXHBz3GSUPNTBDtrH-4AlRaJrDawnwd796GmuvYcsF-EfzJlSOM1g0xSVSbSL5kLVG2pYn-DEtR4Ak-7MufLYVL-TqX08Ne39NUbDki2F--8FZVu2j01cpwS6f_3aoPzE8FYnAmNurJm800ZK",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Scoped Values",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "Rkov4WhyCxQ74adBogYbTusyjUiGP0Ce-lsKMkagtv6eQh52L2_ulAysMFO3aPO91DYoFeUC-UeMmFSVIkfZsqwN5kfBDAOmJb93ckRFxM_zpf6Vi21zLAiJlOFOnNjK2cZV-3uS3b0Bxp7y4n2chtP7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:14Z",
+     "token": "aTmB9rACXQicb9mYYkXXKmVrySwKUNNLrUohXHV-ggy6Bf4aZSvaoD_1znRDkKv0F89sHOHGM7BTVDMAMANQaz2-vAcBAD397hL3madPMzE-ZbkNMh0BDqEsMI9YvmyOD9lC-dqMqPIAakeDzp99p9dK",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "API, librerias estándar y herramientas ",
+   "descripcion": "En este módulo se presentarán las mejoras y nuevas incorporaciones como los cambios en la API de manejo de fechas, mejoras en la entrada/salida con NIO.2, y la evolución del cliente HTTP. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Date/Time API ",
+     "duracion": "0001-01-01T00:15:35Z",
+     "token": "Q3N7Rm1tyoWG9gMVSb_StT91zLLvOIQFfQAZPmMXcrsQxTrfxb8ugO-8g466SkCEqEXMSFyRpdXZ8S9I-E4OnDCX5gFNRn3p9i9felIj1ipiaBjgytWfbYICjrRglIxx6URCxCJXNMLQ1gl_HN0N4KXx",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - NIO.2",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "WAX5tVwiPiZKGSlL7UiNSnQFvPQ0bV-7fD88Y1L8y7Yeljk23WVeHE6LpwF69-PV237TAjZnKRZALTZ9wfw3EpcLAkGle41Qlv9abma-2KVecFNHkkuFD9SD36cICc41D_5ZA0vYYdYIphYa4vZpQzmK",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - JShell",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "VvnNwRqFWOFIdbOMExMnMxejyHADnlApPLG0be4_31oRzC_bT_6_G1Nesf2860qMZlPUKyrl_ttJijZeScOY2mh7hMjFBezT33-ppPoEbxiDDTt3-vAEl8FXxjJVYSyIuNHaqvmLzq-B9UbLtREaBscg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - HttpClient API",
+     "duracion": "0001-01-01T00:16:56Z",
+     "token": "wt3CjyeLeB_Bx1iiZiHeIKg01_rsSw9x9YeNiqji0ZlfurLZAlh6Qg4ut2Mxeq87wb5RU7X0Elm27gL63rQWEWLB0V0D2ix_iKMGUOKcoP1lylcGVRrtfUzCQQEujs5q5gR5lmLwg7d7NBnrIbgRGgCB",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Ejemplo práctico",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "627ZQoDoi3BuNG4bgY3fGk2pztEtm2ygZEzqknpdntLn5lOvKNFtWsu0QLvqR9YMkBIQidlo0AGC41MKUZq4MNjDVzDMVKIvqLYHafDBEOKJC1POQuLuc-uHjYG_IO-tI01-Hus6GidDsnH2yWXBG8HI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Foreign Function & Memory API ",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "YK3bJr3pAz3tll2mUXnxRnNJ187aOsKcsN3sBICxykuxBKmzBwXpiSQ537cAWY4PE204Glgqj4WbtJoJ8XAwHxO5KYCDTymngBQ0K0bg0vX-qspajpQHyzdcBF-mzeIiCQSu3oXLQKfJ3RcIEwwstx60",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Class-File API",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "pZ57AS63QAObEze-U0tJTcpmreXgZJrcsBBqqsTcJ94HUmA-nVP2nYPO4cghuYecDl-NkvXSaYJDJT-C6ioDhhY5uYMM3R8FNiFS-DP9CzSsCFVI53uew_iF9_ZQs9H46jXmzN1-d3Fhm8RUAigaNcIk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "OqvkypvutVBdYBrbPf0_9s1A37_bP4R0yKAv5K3xg0lTNIOaTiK1BMSYKAoRMKJKhzPyiG-w-kb8An9NCifOVuod8Ri3zI1JsT7bxYYkbt5x-btgQdHaGmm91O9l5ws2MgnmuRkpoQy1lQxXZ54nK1YK",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Gestión de memoria y rendimiento ",
+   "descripcion": "En este módulo se verán mejoras en la gestión de memoria y rendimiento en Java, incluyendo el uso de Garbage Collectors como G1, ZGC y Shenandoah, y optimizaciones en el uso de memoria.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - G1 Garbage Collector",
+     "duracion": "0001-01-01T00:23:54Z",
+     "token": "XLvq4DpH94jXUSxc-UjibxzmEHKngAe4kiFaCRgStUdy6BHyVYR8747EyjhuRHJ-RExhXliMvr_xPWpH04yM9S0jrqZm8XAyRVkp7zwJv9uGPKCuRHQ5kuJDg_PlegUqcF4eY0XA71rrDga_LwjrnJbW",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Ejemplo práctico",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "CpLJI7QjBALiiuEQB3iEWO2Oo7Ha06DI--DHCg8x4Bqa06L_usoGavfJkWHEADeqkx8BCzuq4SM02Bvt96ybp06Lgn5bXcVwLzmou1B4wnoZsJwHkiJPIWvjty5UmAXJww9cclzxN8azuh94PYxO1F1x",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  ZGC",
+     "duracion": "0001-01-01T00:11:55Z",
+     "token": "r-1JCG4POKOzmWnVeeWMpt7LFPZT5GyWiVgNYDqRcoKuALvoqYIBPi-ZpyPrVwccWJ6K7PM9Ra0RD4E6jLXlZGWv67_WfRw464UxBetz5RLS3GPITCLF1Zc0ntHh3_Qit1ksklF7_fSoiWe6MgQ3NGTX",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Shenandoah Garbage Collector",
+     "duracion": "0001-01-01T00:11:34Z",
+     "token": "EBowkDrI6MTDimit3_z6r4CszV-xZrnw2wxFVN8vu5qu7ZWXkqgTXS455yeAl8Fg9P4s2YP9u_1bQEbvYUzKlTFwxtX5h5ApFDNpDURagfgMifpcpmaRv3Qu7HCN00wC7-mX5Ss6ad5usrz2vgUB91z0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Compact Strings y CDS",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "Cdgl5woe1WtlOvCXDID_InejkgCs0_-EJG0y9SjEyWsxG1DdXmLUF2a3Oi_kgAXRaqx5Ig9nW6IoVZa1I_JLFxKuZvlWxsY7oCaJLp1VuuPrJ2_1y-Ip2WnIFoWolNnysIVNgNRigl8QAdhffRFYvKYN",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ejemplo práctico",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "eODKVGOz3y8BKxOLV8NEtYN18kD1iKI5Nacb2k8cxI-61YCY26Y-22egl_ar4XwQMyQxIsokMGK2lpM6d-8_dDELFCYGf4beXfWImFwDo2P8dNvzD78gpA3eg007HKPQ6TnKzY_hFh3Pl5V1Cz_5yP_y",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Optimización de memoria con reducción de encabezados",
+     "duracion": "0001-01-01T00:11:39Z",
+     "token": "3zlMgik4RpbOZl5TjhJvK0t0-BRMrRsJzI0y-ZWd2UOAzZbW7aqaGIHY3T_alXCJvgqyFPuNzXjNUhYFiJZ1YpK8Gepp69cPh8RVX6CzZqyLvUdzMu1WgWe9WfqJYEUutLIa5IOrXr_HmKoqQ-4vK00-",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "5F-P0XNxIWwH8lIgHijMIvsFZAVtjA1u7u1TP6Fvevd_ESebNGEqSMiLSBzM2l0ds0-rs8eKvYYshfo00il3_T9OmXJx4rhoa_9jurYSe5Hfiv5DIK7q1vf_DFVMlCZtKC7HfY-m1EIHWMfBgO997Neq",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-04-15T13:28:17.313051Z"
+}

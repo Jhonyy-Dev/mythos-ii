@@ -1,0 +1,323 @@
+{
+ "slug": "tailwind",
+ "nombre": "Tailwind CSS desde cero",
+ "id": 2156,
+ "imagen": "44201488-a2cc-4e19-9ba2-f13c407a0622.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Aprenderás qué es Tailwind CSS, qué ventajas tiene usarlo para el desarrollo web y cómo instalarlo y configurarlo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Tailwind CSS?",
+     "duracion": "0001-01-01T00:07:42Z",
+     "token": "jADcnfBnnwaXD60QJff9bktmHSASO_w9eDkjhhFPufNSt4u7SjviDy06X1xtVoibaY1ozufwmq4ToFJQEPVPrgkUc1AMuQFlpntZ1l6y4yZObDdtyFNMgBaHWO29UnyEW-H3DlyfrOc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación usando el CDN",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "QHpvDCp_J2dDWn3o51tX6Yo7dCju1HlnqrfWkvYV3XHmU7Y4UwfVeLhb5jF-kqlYLm8cokyvEFwdMh84KgyetN6B8LtE0czn-sZdrPiMUxKDi22MmD0s-lmhzErid-6YAj6jGGDGB5M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación usando en Tailwind CLI",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "fNsPISLAAZG279baGM_aYfhziOczbsee6VFqAzC9us1I-WZEym_JmUJX4yH-rH3u2jS1OnF6NdblfI5Bf5PH5eSp1BTNiheB38MEy5EM1JUxQMwnLBx63446B3ooV0JadIXC_4p2XQo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación como plugin de PostCSS",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "BEqlb5TtJjWRSNBBKYcdLHJ_IyX18X1ghpZlhPJHO7eQ4Stkl9BjOzAQlgYQRtBlh3HLrTUlGJ7HzmfCJXJigFEH0QA0dNnynykZZCTIh1W_XIdJZuroHmcO9eUtyfsfn801WkEVjNg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Iniciando el proyecto con Vite",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "lUq3WE7X3U_qg40vxV3m19tK2REoBXAHFPeEea4jyQdPLJBZScw7vw7HhCg71elApu4s1eL4-vsVZoSlTKtCQAep6nnro4cQhco_ntWcn6ZHLyK7aoMrAfKre58Yv7vSlBbX_LvSxe4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Integración con VS Code",
+     "duracion": "0001-01-01T00:03:21Z",
+     "token": "a2DSZMyNEOmS9-YA7NWtKIQHFOm7qkHMqszILopfRM8oNThHeetgaqub3kgMCB-yd0Kd1fVm8X14WilApf9RalY3qh8o-4Vjv-KwyfmyHg4OYp4H6BhCsGarEphCfbjd0eT8LJ3stP0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos básicos",
+   "descripcion": "Antes de empezar con el proyecto, hablaremos sobre el flujo de trabajo típico al trabajar con Tailwind y otros conceptos básicos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Flujo de trabajo básico con Utility-classes",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "U0SZR_fKxmr2SF1J6udRyevncv9bIglzIk7xGSPKbDzAm14VTvoMZ3rwSOJpeh40v9-zXjjTxd6QrzY55eg3WSjqv7RIdKEL8MIrFxWZHOiI5onY--4KIoKT6itKxjmL2GCuKOebuQc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Añadir estilos básicos globales para todo el proyecto",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "z1huxHOydBQudOnI7PUusjqYpKv32YFiqv9osdLKHDZFU5qUYmnq0SegdDoqYO1XljLJ8-PmYzTnc6Z2VIIWTxk54nW9uykot9NfKb_HKpujo1I33cxUuafSB3Dcrh4BbiZD571Vf18",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Extraer elementos comunes a componentes I",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "9E0pyqrRSEjEgllhztSvPWrnsA2yKn5rcCZ8jCc0a1eYy75NQRalrai2upzXZ44Q31gtNCtY9q_iAVcHHWQizxURlY3v0RJiDMZWlXbsjoDmnS6MzwCstbzHFOcCP4lCjfbiYsWymok",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Extraer elementos comunes a componentes II",
+     "duracion": "0001-01-01T00:11:16Z",
+     "token": "KmknOL-miQXlxA28YLQRtV7P-PMv_3nFuUprTiz8JDUZ-E719uwKaR6IdSli9snE85IE1EUgAo6UmMmqixk5bBu_J_GiHgfaew_226Pp6T44sd8ICB5WRRJnMT-aF1dUTTd22wzd5_c",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Personalizando fuentes y colores",
+     "duracion": "0001-01-01T00:11:36Z",
+     "token": "rlrr6F1TOq0-2XJtt5mS-IuVbpOaIANXNVHUbepIR-c7MmAQhJIy2Ex-uJ_sYmtpsw4CSEJPqH8RgCu6Ow75cYDcjD_aSB4GWNVEIJg3WY-9rTEqhz5-Yco73rN-7F9UExfkzbLWVdk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Maquetación del sitio web I",
+   "descripcion": "Aquí empieza lo más divertido. Iremos dando forma a la página de manera que poco a poco se vaya asemejando a la página de inicio de Digital Ocean.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Barra de navegación I",
+     "duracion": "0001-01-01T00:16:44Z",
+     "token": "7-LgkGvOV08C0nAvK5FaSPRP_JlidVPcEc5X6XX-WI4NzupNAJOBD-oyJ-4-iwEDbxTsLEMAXYmbQu4880OxUm91xd_htf-M-cv57_8K-pk9vF6380OYXREsd_vXePN67Xbe5iCG0_E",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Barra de navegación II",
+     "duracion": "0001-01-01T00:14:53Z",
+     "token": "Isf2a9tmRPwGFFW64p-s3sCCdVSJzmT1WvZHhD-IAwTg8x9KnHr_xEeKqSiVpEvTbtVnr5c4LA7ov7H0J4EZQQHR_KctkmxhB_CdGOxwGAWJM_OH-jB9EnJM77h28c-GanVGbS_-xRw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Estados hover, focus y active en los elementos",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "HjD0oKKiBga4XPEjGoHPyBYy0QuB4IUUYdUgwvjNqN8LQexHGY5YYOwoDZJdib1tEWIQrDmhriByydnjkF19J_Sl5pd571SPdJQWpcF38ciIOIPpfsOy21fSjf6UgaIOj_dA1TufZOc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Cuerpo del sitio I",
+     "duracion": "0001-01-01T00:14:31Z",
+     "token": "4hvTEBN3KB6M3YTbYAyxG9wex1aeP6x3KL4UKGVBNf795x2Q-MSWw6WQt-SI-ey7m8vRaz4qq1sCVjj6euUmc5oozbrEcU--Ohk3ZmylrXqAg-ujAKWgmIJ-QBRyif4MO0LWe96-RMY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Cuerpo del sitio II",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "mM9aF9cUIbbj6Le58jrQOuC8SJFE5ivm7aDjCwcDXlPbkHI2zC4K6u1DMoHWiK6mIU03wqQDzqfXU7foAY2lRi1xEb1RyMSyilB7KQG7Yu84lrLRrPey4HZFENUsQGNiFNeN9NSlMZw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Cuerpo del sitio III",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "ITQnSoBTmqq5mFjDGsXbNHD53RJmNRlcT3Zy4pwRtwdlox33CC_8aaNJVGRMQy0nzbgh0eaMRFxm5s5-eGXHa_ryCKgFe0HTgk8WrDb2LoB-4I2M5yF_bc9arF6i7_H6Zzs9DG2AQxg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Cuerpo del sitio IV",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "6XCKGAiemr4T-fu7Bh91-9xYvQjNBXa4oISPPl8wvbGLZP5I51qvhLIkKpr3EP8HC91FFHZdfFL4BLL7nm7nXEx2niHfa0oMAR86JNXGG5vsiON7DllRpV-qxnpGVORTRZ2TrHFoqhY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Maquetación del sitio web II",
+   "descripcion": " Iremos dando forma a la página de manera que poco a poco se vaya asemejando a la página de inicio de Digital Ocean.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Cuerpo del sitio V",
+     "duracion": "0001-01-01T00:15:14Z",
+     "token": "OjuK4o6JxfkaE1e_ZGQW-HYTjQByPYTxoPqTltLeCoeZa9jQMhv9zmJzF_6N9IxRl51KDuMoxdG6qWOdRqo6aveI_lA4Pj6tVJSsmvhzWrDZ-3ENwVg_pQcKLfXn9sBP1Hwvl619xDI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Extraer elementos a componentes reutilizables",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "1VwLJxQ8TVDjPWJLWV9XVrxkOnHNd_nUeU3GjUy8CMMTKVFhZIc2NPX-ll4RI_ImRLEMc6S9xFcLOB7ZghivIiJcxwU_Y9sHlLdGR3EM12Tn8ueXVPL05ioM90ueq0XwXidEb3PWbJU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Cuerpo del sitio VI",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "-19BTIO_5R7lBale0iAdIjVf90qW5qu1sXBz0IO643A2rgpNx0zMNaLtT4x3GPv9wopovK3B9sFXI-w9A373fvH-nPHbGXabmihl9wLXaaIsaeAntSRiLO5v5EFfcc1y4SMkJWGBJHI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Cuerpo del sitio VII",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "QGqp9quUYctsQ_CR4ltlFTcItuzXylIv1Ib_PlAOnzOE0tmoj0Qi1rDPILEAD34J_vAxXCClsUICpr6bBax74NjPriD_PMN4hMrBWYS0X3jc5AF_yuc4eAjg03NkJ4HeUhz0sV_bBOc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 Cuerpo del sitio VIII",
+     "duracion": "0001-01-01T00:14:41Z",
+     "token": "vK5Q1glW9S6AFbU1ydsr-4y-sQJm0QTb396MGIo-dmTVIIVLopoamKhNUVLCJ7-dZzDUxEV1O7QjLhsXLR8DgWQQnN-KVtgN8F02IOIz8LYZNBLzl_3pCrqPq23U67snsBSL8Xg20g0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Pie de página",
+     "duracion": "0001-01-01T00:15:21Z",
+     "token": "qi2CLtS7isdDuyth_CaKCxyHst_XP_Kn5jfvYnf9EG3rG7IiHVW1WMXVfJW6Si1MzYmIoT6mIfqILiLN20hjPxQtFDNbP500rSdW2yXkr3Qv4_1smt-l59ekvyWZ0XzlHrAzu8WFDMw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Menús y Responsive design",
+   "descripcion": "Es hora de hacer que la página se vea bien en los distintos tamaños de pantalla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Menú estático",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "zd7LnfFUpKZ2po4kyHA0M1_NLPFJSKODEtp_AmWfEYg6qZsWmAKaoT1JJUnDd5vL0PHl9Y2VZ9HyCkjdYH8A0GIF4rIWMvKYEspyzLEUYlDqSJC6unS0un7VAmUkOd8iy0bNjYqjtoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Menús desplegables",
+     "duracion": "0001-01-01T00:14:31Z",
+     "token": "4lnWbAB8C6iycu3dlnil4HzWF3LxOWHTb3aDgGMcnC0FHuGkZF6F-p-59aL6_DNMjG0hrW0yoYKHB8NY-FYgHvApi7DgV6rebAEACsrBH2BQWH48VOWb8YQAV86yv27SOlqEV6iUoeo",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Intro a utility-classes para responsive design",
+     "duracion": "0001-01-01T00:13:31Z",
+     "token": "r3T_FkHCVzG6IZt0DGq0V-mWWJ3Zcmw1MqEpX_39NhM_jMyTSmQL-tlMea_kRBnSVIEUg24CCs2Hu-X837fA_mAK6jQFVU1sRAcKlqGRXNqwsiZweJLQ6q28GcoPmyla88-geRAgajU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Sitio responsive I",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "b2-SxRGhfi-W6Br_28x_KfjYPyXobjLXSfZ3-htZUdYdeMrLHXsaJa7C_J8EtrvqeyDQeOeQz7V3zmVjXsoWuqDUy0uAaoAIDsvKsYcs8QuQkWvYiV5sHu1I2G3fimrkHplzJvrszuY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Sitio responsive II",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "53ukkSCoumbDL2smHCDib2L8IH_e2JYGtYOeJW3bTZ2G-m1T_0EOO2Gbn4pA3OuLYEoVxGSd_foIo5SA_o2NS1IDuuTmQYAjK2wBD5opLaSiw37W46hRDQ-g9gND1EP4dmdA7DseVag",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Sitio responsive III",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "2gWlujdL1A9TvKrjD_l9I2xN1NGfGd9ktDo8g0dQmYkjyZ_uK9VCXNUOokrV67x7tABmHdiF0xAsC8MZpjHW9jASW6y3CQrbFI7e37Vr77iRPAIox-Rek-u-751TKEKetoC6lEjz2YY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Sitio responsive IV",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "Xy-wgBa9gak34Zf8CY1zsfV-mfuU6QHwS9q-BQVsZaiL_Up-uVglPQaj7jNPFhrK40PGMdFD_nCKCZcGCNr2kyjDEUd8gKIBdtMaFpIVx6gjiRzkOtWch3doWiUf6kEGkUW6K-0r0dg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Sitio responsive V",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "yi0poCCc5pDgJgp591yrT_2VeJkk0T6_tSmR2HmySIqePFsrzNDSNb9LpYJrVKcTLiSj8SYQRZ5SK-cFgtGJSJOPQU2F5N1Y62c2YOVEyRiFp_45EyN5B_8ABrQNvhJSdPGRsr7zI7M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Transiciones y animaciones",
+   "descripcion": "Ahora aplicaremos transiciones a ciertos elementos del sitio web para que los cambios de apariencia se vean más suaves y fluidos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Transformaciones de elementos",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "i81XZrjmh_gcC_hrGRKnotxV-mz0dviZujYYyfZw8gZyhzLsHE1ya_nczhfWm_fP7DK_V2OOE9PHhlerUyrldt5b6Cur1fMtD0P-BegAvO7XpkznT_K8TfFqasjv_HGaGrcbLInW3Xo",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Transiciones en elementos",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "KOoCQafL7TyIoTyvlDRVEpNpcFGq1BbjP8YI_6iK8pl1EcMA3QfNDT-tHaR1FOPg2H9Js4FaIXoUkQH-eW4wuYf3BGcsR9CErdFPouAhTV3cE4VN78MqaGpxZcxpzzBipOOIGrXZUII",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Duración de transiciones",
+     "duracion": "0001-01-01T00:04:39Z",
+     "token": "irreUCEdFF6UQSiyDgESYzs4hiKjXgZ_-o7oJGtg8Q9gMEqCI0eQ4pPSYzAbt3RtrvJ0lDS6aIZJAMVv3szJ2RCGAD79ph55gQoRuBvh_gNXCUqlbC5_lPLE_qH0QC2zmw_H41_fWLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Delay de transiciones",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "nwgAi_3GMB0fky38DS8Yshs-7IZ7Nz7imVU8cdwTXtezjeAdhnMCOAojqGrGxz53Q_7zugWCtPfTRdU7xyZftDdI61VJIIK4oVMbHfU4F5Xp7x-NQUnihckB36UcJyuvzJEcvIg-TnQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Timing de transiciones",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "MnYIh_9sIsuh2om5jWihYC4RZ5MeDp-ove6cU70gJwg9OxMZcbP3FMPfVntOw5gyCYjeuFBBTgS45LvNfD4rTAmYD8dxARTu7jIDCTyWCajZ1fsuQbH1y-WnUOCp0fThDRNEzxcIBf4",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Animaciones en elementos",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "uQPPnKi-izv-lSnFJSzUq6Eh88A_nIkfgVN9OrP3P2cDm8DsEag0S1YlRrKLf93zots7JoAcOAvl6z6ZT0a4OqeSYhLmgF_XN_e4wXFbB8DVlexrH4l1n4Y-QwHEQLi9203667J93qU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Tema Oscuro",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "SF_uA3ZAvOzJWdM-7II2WpJeb2QwJzAWPLYNaEQUbcrjp4LvtRcbAWlhaoN2Fs0r_381xSup07HeO4r16v4B5YEl1DGLn49FVGYcAyr5A6KylGLYrOd5gl7kM_XvrgukDtHIfK3uTl0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Formularios y optimización",
+   "descripcion": "Si bien es totalmente posible dar estilo desde cero a los elementos de los formularios de nuestra web, aprenderemos sobre una herramienta que simplifica significativente esta tarea. Finalmente optimizaremos el proyecto para ponerlo en producción, veremos como mejorar significativamente la experiencia de desarrollo, además de algunos recursos útiles del ecosistema de Tailwind CSS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Dando estilo a formularios con Tailwind Forms",
+     "duracion": "0001-01-01T00:17:03Z",
+     "token": "AyRlk1BZQHRb9BbtkJ9JFmnCy0VNthS-O2FqyJkT2oa4Fi4FQg-iJ82g39oN7obXjWjtgMn3sOYYBDqjHc9hz1zDF34x39sXDxfBZr2h4L8MFkBZ8N0w48ANNX9Wwcs26ODqsD1Ja68",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Just in time y valores arbitrarios",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "9kcoZpQs0aGOzRCL9_mXjvG1vFVF9YIRg7PGgywLjoIxweQopgetT59y9p7fQd6Z5fk3PG7UH1Bk7QdEvDZ5o5I_I5-RVmk6bqA-cqXBJYCv67Cls2Gevbtshq5gtzS0_WeFY5fO8tg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Optimización para producción",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "UiAyoxlviNTnX228lFm6z21hNomKCgjRCy7c7NfiRGEMTHCyWqldMMKIHWlYm6JsZxatq6Y_CpCy86E2W0gwidqkFYqUT_JwaZaYUmv24lv0PnNoEdDbAXX6970fyTWRWwu4te1LzWU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Recursos útiles para el desarrollo con Tailwind CSS",
+     "duracion": "0001-01-01T00:15:16Z",
+     "token": "Du5OzNPT8H1lruDV3qlXRk3bVLaZ1jSZ2wtmByy-v_v_-O_opSCFMyO6uw6uQRoip1pJs0PgnuJ52HGGWqkdVaaA5katUgVsV_cueNOiJLPRMSdeCyJ59k4vpDZzr2UxJ5zrhPsQcjM",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-12-24T13:52:51.758759Z"
+}

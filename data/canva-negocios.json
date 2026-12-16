@@ -1,0 +1,233 @@
+{
+ "slug": "canva-negocios",
+ "nombre": "Canva para negocios y marketing digital",
+ "id": 8455,
+ "imagen": "682671c7-7d96-4efa-aed9-d5cd530e8845.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Cómo Canva puede ayudarte en tu negocio",
+   "descripcion": "Descubre el potencial de Canva como herramienta estratégica para tu negocio. Aprenderás a crear contenido profesional usando plantillas, herramientas de organización y marketing, sin necesidad de ser diseñador.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "h5VQLKgHsC472tYPUBo8o8ZnvBI3v52jtwCBlaq6Wzj9_zxJwyAWphOgJ2W7GhT02j0ZMgrKIBTNzeG7RS5ApbEFg_zz0T5M7XT6nonF2a-yzZyX2esDb7njZg726AIBaciTBbSCe5h5sC-DVJKd",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Ejemplo de diseños promocionales en Canva para negocios",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "1dg601_dxSKNwl1O8ggC1vW3mRbAW2iFhLT1JW3BEoqKk7x7mZVVPbDkDuBnEjN_behpcPNdj5AuWx2AuKbEWL8cl6Mf0wVqPxEglgL98ioaFYkmf1NXg_hti_9VOQYtiTgsleSOacl3rtl0WnKP",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Ejemplos de diseños institucionales en Canva para negocios",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "ThN6Od9Qt66BrNVdiBQKMBZyeka1FNue7h88z0EMcxtJz-57lnn8h_ZERRwSLHFnbrWv6cEmLse_lJ_b0nCJNrnvTdZdAAE2Cp6O0DjKRVhAFl-1F4iqBuJj8SizDt_atDKN1fiJc_M2kMI38l74",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conecta apps: Contratos y documentos visuales",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "xJtBeE8GDyMvLotT3Bv5onOHjIstaSrn_nyYEUBW7pOAyl_k3yddxzyHxpdE83khUdAxwWnIRtVVTOGU3vJRcOPruTBo33ONijQ2zcnYPu18ozIAKdODVHhk_tPut3fgm2_75u_q6x_0iQyqfRUU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Conecta apps: CVs y presentaciones",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "3wrD_nrU2Fvov-4jNkQrPJbRc9LLuHG8ySFSajG7uM4az2gr1lN06jogeexbcUMEvEBxdhMsRUBb_vGWdm5_EKIEo8dPE967x_l6p2-FvUXl7VKj8VuF0o3jCVDHzbtmEXId4DOX33EMpZOLW93q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Formatos de subida compatibles con Canva",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "mTdlDRngepgYLQ6QSW_cDJvQSHmyrSqSnSwECfghaDdI8IyF_rSzOVVtILFFw91Mj3vrJ0KQhJ78NKq6FifT6gew78aQ1f09iRL4HzT4EbfIX5fMx99CnEuc-jaC2FQoISurT-Oc_wAiZ_0yVLtD",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Configuración inicial: Planes y ventajas para empresas",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "zy728V-ACdyTAT3_ZYbUeqtgQcDsefBvU7ewtc8AtFpccNl3RY4ze3OcmJ6BvE-9Za4AkrfuOpHTe9KemU12PR0olOs9KWAEHiRFO0Lidw59zGOxJymZGpzSCdEklkGEhujzqt3b5FANFoHfT6bw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Configuración avanzada: Equipos y organización para empresas",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "WPibiLEsGlkVjP5c_t2sMInVA_18vCjQvk6hqHxEDTuw6nd86tALNmP-WW_AoKUxf_lS4EOjXqEXvBjOwSkkXgPAJ_RMZiK6A7FgSg3ublvPSUKTUkr76jbhxKhWjfgzH4l5qG4gTIOlBNml-bdT",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Todo lo que Canva te permite hacer en Marketing",
+     "duracion": "0001-01-01T00:02:38Z",
+     "token": "7gLyM_GAn4WoWJClO37vnJfQFwl5xu9PRUYCmmmqdQdkSCXzLLcha6f12PkV0c6i7hr6_w9yCj62_ax11wur34W9P3p11--ybqyOI45Tsou8TA1Tw-AV5rYJruM9NWvFOumFnC1g0yOsNZOSEtN1",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - EDquiz: Repaso del módulo ",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "5rVINXZBC9VxW-D8Z2pU0hV9Fqc7mVSHMh1vKVfKEX_xB4TmhZJ1I3ekHMo4rZPLciEepkiEnzAE8C9lA6SGkdrf547x8-c4niFvlcRULUwGmYUuIIDzwD6GZd93Xw8Ys1dqrCCtBiyEePyqgFJz",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Pizarras y hojas de cálculo para tu negocio ",
+   "descripcion": "Descubre las funciones organizativas y colaborativas de Canva. Aprenderás a crear pizarras visuales para lluvia de ideas y reuniones, además de hojas de cálculo con tu identidad de marca. Estas herramientas mejorarán la gestión y productividad de tu negocio con recursos visuales efectivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Qué son las pizarras y cómo diseñarlas para tu negocio",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "55djNZnf2xzr1RuKzybP0YC6fdaFWRXmW9Yx_hRsXZfi8xFLnoDI7EWuQPoa3M_CdbhqLpApaHYZMO-HjMeT5--PT-bZeKtUIcjKMzQy3-A8v_1wY4E0DZiTrt5u2wzzAvlQgTZcwfoD2xb-MJsw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ejemplo de pizarra para lluvia de ideas y reunión en equipo",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "FGYAuqzEcGcYNUUEKuKkmaZtppvq914O4AdvuGeZLz83V0voucVrZP_I7xjS0e6Ibzti4lI6lrfx4_EKztjf-LwW8xMKEX8QsGdWm3AeR95gNdhVWKolgWg0S_rKA8-BuaZKXf8gediZ8a-5Au9L",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Cómo hacer una estrategia de Marketing Digital en una pizarra",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "0-A9_CFlk42TMhvbbTnfmLMKsWveSpzkKQhVrOUJN1EKub3qANo1sE55E1nbXKQhDOuwdjeM65nE9JE6SNYx_SBP6n-KGl81oh3jvuvWmsz-1PxG9mcOXRKwKRsjM0BDJkND1cuzmAqyrW_egFre",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué son las hojas de cálculo y cómo diseñar hojas de cálculo?",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "Q-PWtED-vwB6GZiWaB3ljS2yEuR4dtVT_PU7hzWkp7McGkpKguNP_Q-gvSjQ8heIjBULpHqMO93yj4QedWV8OgJTcJvXW4A2f-1i8dnk-pSJc11QXoJPbkrRzQVntBY5YN1L4VHXXHr3PDttVSSy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Ejemplo de Hoja de Cálculo: Importación, IA y Seguimiento",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "yQjfgr4qXONQlvu0VoFAtUMGV5U2LRQmtq6w0RaqyfpSRSEzQKAedGs392gOWX3aHaWmXflLEmdai7Onvgj3BDlJ6whvp2zYPnQkgJM6P_P6iANLPOimKpHgBGH2Vyq3WwJ3TZONcjBUxw5IgH6q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejemplo de Hoja de Cálculo: Personalización ",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "pmT10vGf2HzknAb2m8E7DkfYoHP3_S7tPkCIxA3DLCKmKb6Fo4YIDPq2BDriy8YucB2vtqHheMmbRn8gJMdgE207EV5xC90g7fxp3H3N3sUj0FdHLyfeY_2mVLNjDbiV08nevQKA4wEYbeGlisNC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:29Z",
+     "token": "128BeSVWUCnGkih36X753eKVrYkCQZtp8O6hs32Ls1hX5-vtZRiwCRq5DSgtw2x74vh8H_PUUjKlrCnRiTK64lxTdnfmSZw1rpqpfknm-IEC2fOfJHEqMRieyTfqxqg_XLwhwMRn3BLDlXIiEdBx",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Marketing y branding para redes sociales ",
+   "descripcion": "Aprende a configurar el branding para tu negocio y a potenciarlo con los contenidos para redes sociales, aprovechando todas sus funciones: Redimensionar, diseño en lote, incluso crear tu propio Media Kit.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Crea un Kit de Marca profesional con Canva Teams",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "IxkbrMxvcBjqO3w8--5vRw3OJj74FxAsjrw_WwibwORaYOr6Gb-Uhd8lqPvoxBvJ6Z__fCB6U-paFXnOlL_z3O175CxOh9LZKqo1UNz2VcXF2B1vJydP2z_utIV4MtdmgdyUwwPQILIUW7HSiPBt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Diseña, redimensiona y programa tus contenidos para redes sociales",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "b7_JoXEakZfibsGst34vHj4SA7_Ni6EX4JEJp45acigyfZek0ht8DKV-MFNWX6nVtx-qnXL4rcn7TeJpIw7t7jtZqxvpLfE-q_cB0uVt_Xl-WCRDBb7NW8dBnXZNQTL7crlH83V1iqWUyT3K5DOH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Diseño en lote para E-commerce",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "fvTZKyyv6CHcO1d3p14KVbREJMntHNJoPVxmFhGmi_QB7cLU_l87ef3FXM0EvQA8p6TbwVOSCfVRDC2ni4QASyk8LfROzkkJdqoS9niEEryNY_2HiHxsL68WDMfcbEFNrpCUUVU_MKsQdcgSCtHk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Diseña tu Media Kit digital en Redes Sociales",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "0beKdpE9zwqGIRigFhE-3ybQ_n_6Cn0EEvKD9HI9eAb98jQDI-2qdumn4ggRGSF7U_w_0afKH_gQED5iw6ny8JLowfJqYfSfGEcBX5foHBTtNbtU-JJQRMgbgYV40vEbZzXFaIbrTNZiQfVSiOLw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:08Z",
+     "token": "D8daOre9yhHDMWNCgIIy905HbHdSUIflk1KumNR83pIvx1dUALnGTaVkVl0ErDlfTk0f-3j6ZSmfKSBX2P8uZOIZdgyaN3S1xcERaes59IXmC2D9H9JzQ39DK_LrXb9Seb_3yfBdj0SjYxgpDZs1",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Diseños digitales para negocios ",
+   "descripcion": "En este último módulo potenciarás los diseños para tu negocio con tutoriales paso a paso para crear tu propia firma en Canva, correos electrónicos, webs de eventos y funciones de Canva como el multidiseño.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Crea una firma de correo profesional con botones con enlaces",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "Ay5zkP7uFIN8VQ23uIL6vOnU298ketQo4b1zd_5VhGFQ4yHnjrmO99HN4xb_lWn5p6seWnsKWALfhQnWmJJ5CXLEs4WXdWT14U2pHiWrFQ6CZZdTZRm_OMEukM4e5-3jNADGRaHVlfUdPPLMX4ef",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Diseña un correo electrónico con IA ",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "3arMHeDB9kSXUm3WAoA-oiki23a-8hU6Edbs129MQLeamdSVoF-O7fNhjadzX-x3ulpYBKoGDxlNdCJgdCXHY14gqJjMzGhrzPwefabW2naZDFztcJE7fFyRYc6LAWDvkpz4qKB61uOX3pIkm6K2",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Diseña un correo electrónico con HTML",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "AnCCkVkAmDx_1ivjc01k2ehIPuW5Lx-VUenvsxSLPwUNjbRE3Bh1uEuIJv-nuU36whSp71CDXlzOgIVNdboBkRzJGH5Fjksn845d93F0Iomnwjxv46XLW67UVZmpdv0gKEaYSBRMd3X-O7iHLIqw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Diseña gráficas para tus informes de Marketing",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "vblpY4SP6ZJQEhG-doyvb8Dhw1XLa-UKROlRg7oTgszucuwsUhx1J2tYE62q3ynLWDPCmZTbJNDT0X1H-w5QU5lewaRaTPLW5X_QCTTV2LIUoYKnfxEcp78QA24WxRteS32gbUipe4BbZdm18I0M",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Diseña gráficas personalizando y editando informes de marketing",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "FlrU8JAmRfbTMrWsALGKLRIn4opUWQI4WG-KR9bJwTOpXeCIMApzZ08PPyCTkVgBrGbYkPSHBUl1BG9RxdbHmwd6MEoAcaxaH4XvxVY-XjDIt9-N3f_O1_89rO1dR992VEq2V3u25DOampvpIC0u",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Diseño múltiple: tarjeta, flyer y presupuesto en un solo archivo",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "EAgBm-4uq-xP404iCdF8okTzx0kQFaHqwJIeMt84oveP22MJvEtF9sm58ByU9ic6vcEeOTZxG6xzprSKvLxai-Pfa9ymYvvehqaRJH7-tOpwCqd9w1rSRDNoU5uPbN1AZ0YnCXLlSkjAJ8AQfA8u",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Diseño múltiple: personalización de tarjeta, flyer y presupuesto",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "Y3jEnx5D05EbBmSQrdTDbyS2uVMUGsXvGfh8qn2529zuca6vXf3sc3qK0DmLx3Ly7sBOCpQAVFy9_6EVcNYUgxusPBhzhvRN8x5si9Oa9uSiMZ2W_YyA_pwYeccubjv-e1cmoB2YSx-E7MwLkD76",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Crea una invitación digital de un evento con las webs de Canva",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "9rz57k9PL8kVatqu8TjAZ1JN2XsiNBkVkPDqgm7wdZeuoTU6wHYMzMsxnrdvWLiNTrOTF2lwlK982bfnFwrbJJ63DgVVInd3BUW-k76-WT8imwlXyiCw-qek2XmlMReb6xxNSUd26kJHpbcC02Im",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 -  Personalizando una invitación digital en Canva ",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "0Un9lzA6ta6uXph1cZN6YoepLyfob7VwIsepoHn7M8VESnCMFr9zNpyWW64n6cZKUiS1ehdRmjtNs2GsuMjjtkb-rZprxdjZB0nRAoB_8VXUjcp207P970ADazLYKnvmWRQofTHcKJ6AX2qA2yON",
+     "vivo": true
+    },
+    {
+     "titulo": "4.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:06Z",
+     "token": "q2OAR-xgLzJCKCmf8dXTZDBFLG865tp9gWyLmPtvzTiCv5Qjcgf4Riq4voweJeZE7hnfXDMfWM6f0D7PsZhTLUpZ_BDXm0DXiqesPgUYpCeGgKBoh-H_GWNwiDbPeY7Ibq7SQ7Xj2_O2mWASMfCe",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-07-01T17:20:28.397136Z"
+}

@@ -1,0 +1,191 @@
+{
+ "slug": "community",
+ "nombre": "Community Manager",
+ "id": 9577,
+ "imagen": "5b3956b7-9a8a-403e-b56c-a6033297e471.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "La profesión de Community Manager",
+   "descripcion": "En este módulo entenderás qué es realmente la profesión de Community Manager, cuál es su rol dentro de un proyecto digital y qué responsabilidades asume. Es un módulo clave para sentar las bases del curso y diferenciar la figura del Community Manager de otros perfiles digitales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida del curso",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "s72QUFBz36oZ4RQxq74KdVzKEWoe6TBtCKYjLxJCJxkrDgaPybTvYfU86PmztDoyBo4e9FYRBorXAN5d5Av_NRyGeRVsvy0QiNCy8vMfU7cR0M7h6RcLnFHMBkgVLYmF7jilZYyfJswd-A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué es (y qué no es) un Community Manager",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "FTN823oaIghagme_KssYheLz5sIJsuhw-l9JjM2Lo_VxVCsyimtV9tlkCjSXdt_3-43jtoJfh4Bt38GTpZoBZ9m35TbKSt2qFyKWsmWSrNQS6JULgT1n04oPA3cP8zp9lIM9ynQthoG1VA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El rol del CM dentro de un proyecto digital",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "V6K8R4T8e3FwTJz_YSV5i-LhFtveojLjO1KLpi8E3jFu29n22xSEbWP43kpX5OwJxrpPyUL5g0FFXrvZ9WlYvCF0YPJbYsSN23qUxckoFsJlWNM72GRjLWks45DqkgZk7n3C6D_o76psMA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Qué harás cuando seas Community Manager",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "-dZuQGUpD04w2IZUSw2knW7kF7PqPdVN2_6ImZ-boPQtpUvIZY-ZEDZIH8nppcvGZnSi6VptMrOp3bq6CIVW-CNmUj9f7bDZTZ25cEcuv4ggWP353JIFHm0DPuuMUvJVsgCRH0E-qmGLhA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "veyiDwUif5WAcVmHQT2-ePXnvBN1IHP8uCNG83IaDPjwTlxABF8BepoDHvFaSBCvN1M5HAmM36uZnkft8tyUPpEZMdH_m-qiGBBR3Bf-h7QLOekmH-PLPTqtsk-w0gIFe9o3vgVFdZQNdg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Estrategia de contenidos para Community Managers",
+   "descripcion": "Aprenderás a crear una estrategia de contenidos desde el punto de vista del Community Manager, entendiendo el proceso completo: briefing, investigación, objetivos, bloques de contenido y planificación, apoyándote en ChatGPT como herramienta estratégica.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Qué es una estrategia de contenidos",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "c7HhU71w8sSFmvqCRPrIQq5ixUxIso16SD2S05RqtYxEyi5lfl_L5kYFHNk3MppjO-hNccWYSYqUzt-NIIjVNfT17ZUcQA1bnr-Ysb1Kp_l86dbi86_1ayFFS_ElgV1gpNsf9yxAEjLSDg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Briefing e investigación",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "DsumwgtHe5fnTL4qhYOzdqpiBb9VfYE42DvqFLVIjaykngvqquaLpbjlWxSV1F37H4GGCwu_Dt2T4_g1DLEcYNod6Au8Kv2FwkBCTwIo-Z7okCN3M51XZhex7EusS9p4ZRW3jkeQ1Lruzw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Objetivos y enfoque estratégico",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "yAxaXDxV4fS1mjGI8LwASvRWXEvw8rhqiD_yfJz6lmYJWN0PNN1SvM_Ti0hyScL1T3mB0k5A0H1ZrolvVb0QjZbFKrOtP5tac2ZNUpi0zVE8CTiLpbYKeu3lVGn1K11ntqOtVOiVifOKhA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 -  Objetivos y enfoque estratégico",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "omhcFuW1gHnoRFe_JIG6fhw4Tq2s7p0MwW_oib6COaeAYXMB-AApJ7GJvQqd2le0x3jr76eIs0D2raYCVzl-VrA1DtD4VyQyOtPzDYClNzrVvZVh9ALe_JJrH2ADOj3JH5IR9jB_x06dQg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 -  Bloques de contenido y creatividad",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "EiOKTpxa3Ub5o8pB2v1jMKpsQo7m-NwfLarV07t_RjNGtSRUpoXulNaqV0iELxTwG6J5l3CxqSWfjhg5CDMRIEL_Szers8rJv8lolRbyXhLcSxQb3oA3bXVzeyk3xsUvH-O7wjGBEYZIHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Uso de ChatGPT como Community Manager",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "QY2J54B_aCvG8ZmuLGzhngNzHhO96ZA_j8mSoFfikTzJY9TXfRMgNCPFZ8qBacmM-EHt-ma5tehPnDxs1YYQGD4TL6F4kVwuHOqUnxTkMJX3cbM9N2tbbzzY3OmrEVz6nPrWOxTmrnMe6A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "RtVDB9j5XUPXuRavYy6G2R6NBFW6FzWm3_N7U-6jaox7xLVxJDVBwS136YRnsDxild-KYIyBxWrOB0_cIpTTjrbr1VjnGB_6W33iDECtNKEQMmPUfAVG6R_5OcwK1ugUKomkjcDMKD8QhA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Gestión del día a día del Community Manager (organización, creatividad y métricas)",
+   "descripcion": "Nos centramos en la parte práctica y real del trabajo del Community Manager: cómo organizarse, comunicarse con clientes y gestionar situaciones del día a día sin caos ni desgaste.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Onboarding de clientes",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "YFCpbRHyzh60sYBnQmBx8LpWkfK_OwhRomW0UTdF5e8XRqriV5l484N5JQFm0wpDdpz873ikmLI6vFMoZe13qx9ggIOdXwvfq_lBUk4zuL6GjCbDg-v8IzMF3bjYMD2fsDOyRrbxTbjiYg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Organización del trabajo del Community Manager",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "amhjqjiIiLNW-ZMcL_Q5ZkasCfF4BMJUTCwTfuwJyvk1hbet7atBOSospx66UryVavTTVMWsDQ19iBs1zTHsqabcFivKMMhEVMwKSXbwlWMvCG8IIAcj9Ow8uVcILmJfuVWFa2bNwtGCjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Gestión de la comunidad: respuestas, comentarios y reputación",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "4UVozRwWtHDFIUJ-cDxVdzrM3EKsUsITVbbo_1E1LYFNkimqcn9wZNco9_MJCa9S0S3nvkLskWFVTuE9lm4Nh4BcwkpOmnOrqgKC70fQwLnqjE3JP7AwLsPGLIo2Y6cTiv8GJplo8CISzg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creatividad aplicada al día a día del Community Manager",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "4CyRM2cxBFJ3gbecqaYR40ayJEP-yQCCQk-8z6OYhcoWaSeBXp9BDo12vgioohBD6LmdrG4K3smC9Mzxt9hnfwoyP38dPAeimQ_25aySVDUKmh-tkNZfqfl5n6Ak0fTUKnxcJi-fy_j_Xw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 -  Metricool como apoyo al trabajo diario del Community Manager",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "FtWEdnUvno8SsvqjvLHJjclAWNW9u-oPejFnPr-NepsSUEw4OrefAyWJt8XVlikiacVlICU1u4NtjpNY7CRx8BTGmK2MDqurmanIah5xJ6C3Do8U8yQ2Z9kBC9w3uRDgPSYLSjt9lZpmoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "S1v8WJKnEL_V6PkkTBN0XWY1lsOsopwh8ciU6NFN3BIOpgMd625EUAuBG9X-Ciqp2SlU091HgdwoC_rjRyHlymWlzcF3CuqVPAmJ7JAJTD7tFiQK-csiBYDiETNFH7CF9COHT2qnsjhQ2g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Auditoría de redes sociales y visión global",
+   "descripcion": "Aprenderás a analizar redes sociales desde el punto de vista del Community Manager y a entender qué red es más adecuada según el tipo de negocio.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Auditoría de Instagram",
+     "duracion": "0001-01-01T00:07:21Z",
+     "token": "hU4taM4NCK0JsYQjR61qs3mNaBeD8xFRVl88hiYnrl3Zrl5dULE_tDbfLWRBPnA2s39_Lu8fyN0DpwGWWJMUwdhhiXEwNw1xJFFkr-aGXZ-HCklrbDxD9TDjcYQIeVr0Y3tS--yIqGNPlw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Auditoría de TikTok",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "7wOzjtppoO8B90WZF3owT90G1gsT5Rd_aWCV9za_owBxQkxTSKHbFvZii0-qVniIcdXp1xBXFDtY-i9ZSsmgWcJBHCZrNwIp4FTxxss2TClV1C2Ts_2bquJMePrDNEqR-PPybnNdtx7vnA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Auditoría de Facebook",
+     "duracion": "0001-01-01T00:05:48Z",
+     "token": "uTjGxKtZSTcnt46oyDrVhQ2g3jRumbBpXnDwMiDuhtwo8SLJdiKjl0WKUeRcs7kIpiJ-Nh9HLDbPL_UqH0gFLtEbfwBdWN2CfbStxgOMtqqx8tOEWZ6JTay8Oicyhg_CmpKqzqyzzzGokg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Auditoría de LinkedIn",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "8pbqHwU8XyfHUNhDwRibK280V2JOT6vkMddZXV1MuYh_hYqTYAa28esV7Qt_GKV8YlIJ-qcBW-K-o_yFDypVCohm3ihUHle8x3p7-zK6fyCkT_jiW0JfcaYSvwtMEuYWAthA6doMyVWMkA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Visión estratégica redes sociales ",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "Laxl_SjPQo9-WTrXRw57M_uBkAQnK5Oc8NSdSx6oyuUCQk7gjdbfuSX38p1xNaoAfYdfC0OSRX5E4AIVFgexRaq6GL_XGKCzuJCNI7vqysfIOJ4CDvWy7JP9mFYbgTpDL_oM8fVLvkpY5g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Gestión estratégica para retener clientes digitales",
+     "duracion": "0001-01-01T00:05:42Z",
+     "token": "AAHyLrfJqTSEG3oTg7N-NMmk4biZptaRYb8BK78jPpGHe5MaZ9HaQ724kTDrnCPKHk67ve-ohn4iEZivN-5o181iQx9wdR1cDnO_ZceOXCQh7dOlTOMOWYWjP2luVK2Gz0iLb5fBc_pSaA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:03Z",
+     "token": "6eKpHfEu81JxjwPZ3NYL0lc3KyzYT5pChIh6fc4pCHo6k144-bfUirAKabp3lKzAxpxJjKG1WEgxoN-swE39dxS3Blv9QFK9x09Nj86748CYuBtOn5AOBjkC75j7PKxo9NO2WRFY4Na37g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-02-17T12:37:20.729104Z"
+}

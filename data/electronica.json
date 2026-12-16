@@ -1,0 +1,471 @@
+{
+ "slug": "electronica",
+ "nombre": "Electrónica desde cero",
+ "id": 380,
+ "imagen": "47766c2e-6ef7-40a9-8c92-50939fe9bfd0.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es la electrónica?",
+   "descripcion": "Aprenderemos como es el funcionamiento de los circuitos electrónicos y el comportamiento de los electrones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:01:45Z",
+     "token": "BIe58Z58xAK-rrEfI2sUjHJ62lXfxxA1uu0zKMy1gO3AJEUj0qFBq5FcaKqZNS9sX8RxBEW5d4mBwZvnaX0Nw6Og0_wMZLjvp5J1xjXbW9nK_RRmHxwPWCdbM1BfFqZwFPOnVKfCnkxzgr8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Un vistazo rápido a la tabla periódica",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "5jzk_IMVj5GxPrGv2wAcitsQaR2dvq-q2-GBWH_XWNBuYlZbLIGnU7vUK7MNLIdKi145ZEpoGsbUEVNc6OI-sl8-na_CU_9hUyUp7FdaDArwT8LbjSpLV97TdSRpEEClvkvbG7zemarYOcc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Flujo de electrones en un elemento conductor",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "VlfaAeaX0LdU5xsQLKFc4qQzArXDTf8xw5utR2fhUq968tG56LFzClBTZtX60_8zKkOXU3iJrFoPUcxMnpiQHrVGO-jOUdhSfa95_06bkbZmjfvZyakJ1SF99gIHzfgvRQeos1QKT7pTZw4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Voltaje, corriente y resistencia - Ley de Ohm",
+     "duracion": "0001-01-01T00:13:18Z",
+     "token": "wkpH2YI3YhljNYsSmR9IdIx8nzIWhuzZmvAfBs_ZTqdHYgrqHRU_5f-Non0OADkoHH81D8m66wEhuPawOaBNlEJrq3cLz0NCTrqsmnNfKRuL1ggAOq7uWm5wviukEPx55SwFOhVXvo7swko",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué es Potencia?",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "LUUFFO82l6vrt0uW0HNAWddVWkQIN5tfaYT2ano7ve31vsi1o00PCdk2YgZooSv0ydZ1ultLboLuOoPqovUD5f2uSznZd9PH8NuwPny6eBsBV0i_yP2_OwAUtIeTejsgMs1RZtxKkMsBZN0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - ¿Qué es un circuito?",
+     "duracion": "0001-01-01T00:08:15Z",
+     "token": "S5uGrQEjBjVs9E_rS1iGj4tRKsFDmE0bodktf0UjIOqCAI6UNFb3aLRSZzfUpJuDRv276-EDT18xnid34X9jshoniRmd25U7EsN0mv924yExFFioWnGgRiJ0tHCXSali0bogGm4kIsrMapw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Voltaje alterno y voltaje continuo (AC-DC)",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "FogVKlkC8JdRvgmCJLcxnvlbg_7wjsV8k4obIMqrlhpSCvO4hi9rIe-UackRFX1cNAFmgAohZ82JqfiYH_fxaaYLcHTTe30DeKEVyy9JYLHvR2YwLyEzPYCm6ITlMiZ4GKWEkkgaqXHhB8o",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Sistemas métricos",
+     "duracion": "0001-01-01T00:20:39Z",
+     "token": "_wAg-lswV1YBOV37phyGNtjsGg0O_N2DuLK5Luzb0ldyxZ0lVm4goLn0oV3sfiF1Ll9SpZeGqcKBtnsmLz5aM_XPwseGwlGbscdpNz7kh6S79dkzf5d3VRFhuIP6jelN8oOorZVl9nQw4ik",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Laboratorio 1",
+     "duracion": "0001-01-01T00:01:41Z",
+     "token": "b-avWEp5YQqMI3Md2Ul360fiMoFsbrNtPi_4aE5IK6OeAbbrQ2RP4b3IGvln5oDulnscdNXTaODljMSubsd-T-4aCc9v70UNmlFpNNi9PSuAecCwz4HqFGfIyySKTSGi2ohD_Oek1SjIXSk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Herramientas y Software",
+   "descripcion": "Las herramientas nos facilitan el trabajo, y en electrónica necesitamos estas para la simulación y diseño de circuitos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Herramientas para electrónica",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "5Otlb-cZHG1m3jtLoqfGhokmO6QpQ8DFoNLzVYVtJ6ttIlzP9tOptv-qk-6SQ825MAaLNUocoGu7eybR5Dsyrmkq49Bpt7eovCKEO2JhsVot36tdtqjibnOSDrtYr0AiiBl2eQ6WngCJ1C8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Equipos de medición",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "gfIWZC7upO30VOLX8C1eXR1IB7S0WLLgoIpm-QdBh_AaTT1okkZRjpRCX8Ph4HdCYq0jsieaJWNyBCvw1O1PlGW0sqmTFJlFbnJgoBC9HvjVCOT54VzWiG4SULFvKDIFuP85hgdxrugX74U",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Software de Simulación",
+     "duracion": "0001-01-01T00:16:58Z",
+     "token": "cv3Xo019jWCnU9yJk2g2uE_hj02Zo9Nj_D6MRlwVLkoLJD_jB06MeTGfb-u6k_q-685I3BJ5l5aFiNenkrnRjjNTrdkVKnd0sa5FiVZRwwQX2dRxK3bd4AwIMTIgyXKydSvw80niMkW5Qm8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué es un datasheet?",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "q98exjABgYuWFslXuUH6zIr2UXIG_hgAUheO54iokVfDS9pyf9aiKY8gDslJ_gmFpCqKP7MayR7CaCHcZ5XV93QPZg--lsMOHVN4a9H1zeHdkTV7ug_CFPGUkAOsJItjU-bRLlNAbjILZpE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Componentes Electrónicos I",
+   "descripcion": "Conoceremos los primeros componentes y entenderemos su funcionamiento.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Como usar un protoboard?",
+     "duracion": "0001-01-01T00:13:49Z",
+     "token": "7bVs2HFyKnP7pzDywnI-Hie2MraOvCQa5FKPg2LNHOdZFbEC6SONNE6WqFS1TGhVI5mDrRpbca9i1vviPe45W37fz80ZfnKEqD7q-5Mjc-KwuyyA0najRuqBDrNKMG6TPKs35Y26MKKskmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Cómo funciona una batería?",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "KoXkAuC9NpwJXLqA1FltWxCrmgak13tIj_3QI1D0I_011g9uRjBrNY89r1jAOecqQoMhLv2crLl3CvNSFyscuFem_JvA72fwqcHvUBk54e38dTJqdVlRQtpKN9GV5pzVkS9loHYPUcKljsU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Qué son las resistencias? (Parte 1)",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "EHI3PQR_yezN2x_haA8Y1v6cj-PFSdIUGygHCxcsKmcJpxyJHFqdrFRJlgIPtgvTyF7Nix0J1FGWkhDkgA8r-XjfApSQvvBz7EWggR1eWZn_Yti2FDigwJb4NJLLB7NXk_w-m1kVClq-L5k",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ¿Qué son las resistencias? (Parte 2)",
+     "duracion": "0001-01-01T00:13:58Z",
+     "token": "Pp0rUvK9bGDDTeH2susP5EpQVPT_hmoUU4f4HdDCF6LoY-TPQNDdTQVUAljuRTvfqiE5-U1K1R4tyfE2EbYtyUuQzDTDGCCMs6qxT9TS9xsC2Z-aqzSbvt1L7d48V7w6su3gyp9X6a-NYjg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Resistencia y Potencia",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "kK2twhEnYUYVN8e8UEuvR8EVMbI9cFYqXn0ithc5dgySeGSCpAz233UQbttmbUNiGAyswSGCQoOyEFcBEAiRWYriQNAc3Hwn30UbLyaYU0Ks7Rn8P8u-FVQUKVwrLFyBxhqYTLMiEH4frhw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Resistencias variables",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "qY9kZ1IbNLb6pvQ328SpD1opsa6RNOSxWz45utuwgdhTTfQ27-bk6FbkN4w4y5YVqW7E7xgvt7IOFQiRT5Yi5Z9SLLIAqf0aiy_cjbpMa9DTES3kj3LHzBu7CRDRR6-YGzS9PXVRXxGOoyk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Fotorresistencias",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "iwKfcZQRH8Qu39etRgc9RJ9WKa5TF0yYI40-6rapn-OwOxFK0HjghYweAhw86PliezAbD5b5exsCqBltlbbfjMZvvGjgrrAu2dWuYM7OgFqMSgQHYJMjyPUIyD56Su9-1UvUp0oCgr_mQEY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Resistencias Serie y Paralelo",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "wwY2pq46ynIwl4iC3dXQrDACqMXSACmtJxu0K6IqSCOLsLLgL-vHskQuJsPdgyA_4bdm9jbi7NVL5X4LWrZ3W3aYf7w6SJOZ9hGnkStP17qDbizVniFm19-JqjDEpzCygqx6Z6aUROCURn0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - ¿Qué son los Capacitores?",
+     "duracion": "0001-01-01T00:18:52Z",
+     "token": "puMvSWQlvA1pT_r1pWdz-WmN8I5muezNKlRQQCTsDxQLp0Y98o-mcMIuDnsrhcw_mTJJjE7v-J3PHY_drBfLLnz7AMXS9GhzwiKTv19oUS9k6rTRyq4b0hG7t5uKT15mPP3BnLy9FvotETY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Capacitores Serie y Paralelo",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "5KPiAPvTAV4yrqmrKxYPXGXxsIaxL4GDvVfXjsuQPAEAz9oMRpObHYQovOBYSDWMokzhgZHBcWomMBAm9fVr2VCumEXRhFYrPsnx127575gGFu-xZo2T9paCYLK96tVpwjIP5Ydlwcyj--I",
+     "vivo": true
+    },
+    {
+     "titulo": "3.11 - Los switches",
+     "duracion": "0001-01-01T00:17:53Z",
+     "token": "CBUC0pbWi1F_0CtQWaEoxzGRWpESabKOF8yNKyIdTEZ-tQdgyHRKIOp4ZSmDcvrvFgSqRrAK9qCKWT9b9WK0W8_lejK20AL26mjIk8gyie_SQasTUG0GaGaT2iZyFg5AcL9BMzEbGx9PRpc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.12 - Laboratorio 2",
+     "duracion": "0001-01-01T00:03:24Z",
+     "token": "jBpsRKMaHIa3R61DKRiJG4D2rVx49ideOJvFInZxGt66h8lUnEyj8cV31b0hw7JUFUzo1DkPgRXvKPNwKTJzZ1NiSvzHA4z1r3rrSRXamVdJtJFeM5lllwkipix33ONhQLfVbdtHdROhUnc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Componentes Electrónicos II",
+   "descripcion": "Conoceremos un grupo de componentes especiales llamados semiconductores, responsables del desarrollo de la electrónica moderna.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Componentes Semiconductores",
+     "duracion": "0001-01-01T00:16:27Z",
+     "token": "a8koxWSr4_h35hu8aGyOh9R2yPiP0MkcCV7gnDCH-wsnlTVgE0c5TdH-b9jp1AGLdq2vGcsZPpcF_EVVEwN0_wI5fo40K7EsXLjj6RcpCh_b9qy_kvzoI_4JOcAyiTC-te6o8lG6Hd-fL4A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Diodos",
+     "duracion": "0001-01-01T00:20:54Z",
+     "token": "FYYWWROZF61swzMdAju8qXhG4i2B9mveIyt5TZFLx9Mlh3KzGbUVu9SlRWfwPH9TcJgZVjzVq-Ds0UrHMxQ8WdQWQe0lXBd9bpBAYkLmoilG2I7GClQV2Upi-URDE-QQr4XffJG3u1iHo1Y",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Diodos Leds",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "hmFO5TCatyaQhXGDoPQpV3Pqb-QsRQkbv2s9Lg9aertBJrYph6fANlKbBeB06sD-Bf8PbPHLwT68xBJshEWxfQJsHosk5Q1KT-1Ig5h3ar0lFLffipimH60zAl8t0HOdaqBUdvDTXryaz78",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Cálculo del resistor para un LED (Parte 1)",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "o6m6X0lltsgKVtFDY8mvlUdly_vW7XET-BKVlwCLy3ppMWJjlnnJVz6QFbc7ChYcr6xW94RmpVGhBcqDNH3Hyg-Sq0bvhiVxU0DrhPQlC9Locny5izC1jn1awoDVzmL9c5ZlHDi4kyunhKo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Cálculo del resistor para un LED (Parte 2)",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "XKoaNje4yI7G_P9jNHCZduf5D__E5AK-27O6mhf5bDpZYaclYcbQ_Asx-qZt-BKbCMugvOkHarFi8-MJQeCaCT7VhJJojruGxCBOTUXQhh8vfCL3kdxjqrhIfpn4gPjfuaHXTwwj8Xcx0SY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 -  ¿Qué es una fuente de voltaje? (Parte 1)",
+     "duracion": "0001-01-01T00:13:30Z",
+     "token": "XFW8l3sMcMTbCgbJD4PGIh2gDQELBRfuzVPqqYPEG11V_-4Cx5CdUEHpEGZZAYodQ9ZInqwqM-mm_8nR4nle7LzQzPbppraPD95q8NvolrRgN6KfwTYsNok2vJXtoBBHxivID_G4tokUGbA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 -  ¿Qué es una fuente de voltaje? (Parte 2)",
+     "duracion": "0001-01-01T00:12:32Z",
+     "token": "7zt_oXn9lvzSs_12eWLlb__K5pmP53B52CNJhAsQTgBsC8HRWHfXHZvhMQgjuK3fMhm9_C8aa3telhR9TVkKa3Yg0W2J3QpaqMPke8Sc9VVgznXKak4aiNT5h61zRZvkiLEuvOVlZ7trrIE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Componentes Electrónicos III",
+   "descripcion": "Entenderemos como es el funcionamiento de los electrones y daremos los primeros pasos para el análisis de un circuito electrónico.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Transistores",
+     "duracion": "0001-01-01T00:13:48Z",
+     "token": "y1ppz15XTpvzPrJGm8ndoK8DdtwoOGpFZvz-HdC96yKvLiRD4A5ys0iy6tkb7ZX6gf5_G5ognK4jniAK5ux4bSpHSGWhcy-ZVz4Am1MjLaMPbOeRoHc9eZaoieGMwmUqPZ4qNfq3yqZ7A-Y",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Símbolos esquematico transistores",
+     "duracion": "0001-01-01T00:12:29Z",
+     "token": "5WDQPU-Zf4NjIZYM_ZE6-RBrY_Roaw_xItQUKiL1Y0nb_f4TTW0-lTmNsvNr03GYqE1WAR89-B-IXmcHEwW3RQW4qlAzQsbhq9gNSjK9YNBWhLW0EtF3_NaV3Q9zxhytmvR5-aDz7ZlXa6w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Inductores y transformadores",
+     "duracion": "0001-01-01T00:19:55Z",
+     "token": "GDrKr9njl1C6P0IZlCMU_FqBOapRwgCjcTMNtdlbU3p0AxoHBEr6pJSFQQX5LmmbnK8CJ3smF6JiqR7MwqgwCvQwyFDAfe2lU-ppe7aD0GKosNOZVhI3CJjw_V9q5amodoZu8aP5Cv_9ki0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - El Relay",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "H-CqczxW1QRAVRX25uU7UyN97ORbHSsWLu3ubw3w4WC8Qc55mXXKJeOCvyyGMnp1PV2BJEztJgkEj0O8qYag5L7OUVIwfGKN3aems23NNl0pOffq46001IeEriMQL2AuMFrJtVP9jVhvOP0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Reguladores de Voltaje",
+     "duracion": "0001-01-01T00:13:54Z",
+     "token": "kRemMXitic-T6K20UYNMcpAPk_h4iGooZUowUEmp0lfB4FRatKVSr_aGO9BzqkFNu4zUsUA6MJ0rjHnE2ErUGFXV38kNGviROjeiJrFhtyQKAf3bSSmPuybvW-4OjQJ4mOQxkL1KKAnthaY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - ¿Qué es una fuente de voltaje?",
+     "duracion": "0001-01-01T00:16:20Z",
+     "token": "rIGMYllrXinSPzCCVYspfCyKvM1yszhGKq8W-qCizC_hfUcQTZfQbT2jiqgATalSp_nemDszZ5b6b3tL6B_9PmCAkkIe_DWGB-DGlTNvPUcaJLrsXSC4Fg0vYfes_tAfE_IUZ3MrEK2rKok",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Laboratorio 4",
+     "duracion": "0001-01-01T00:04:58Z",
+     "token": "vdFwTwMmRb70o7Ai8nmEBR1b1nhdkhhWFcKi2afWtytH0YlGi6HqxzMZJ2DRFb6rAtc_KqhHuRfmdokzACMox9LMN5gStXybi45lhywB0g2crsYKaeNhGWayPg103rKdy0Pp_OhcF7t8ogk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Análisis de Circuitos",
+   "descripcion": "Aprenderás los principios de como interpretar esquemas y el proceso que se lleva a cabo para el desarrollo de placas electrónicas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Cómo usar un multímetro",
+     "duracion": "0001-01-01T00:19:38Z",
+     "token": "HD56lS7GjMMxUDC0rYfPfxGJSLm3oQsTPA6ZTx7tztAgnBsXuGoOOJMFClKBxPf1VJhLhspVlU_6gbyyOql45ic9uo3fnMcJ6r-WX3eKyhMstOa-mhzgBp-TXk0NsPcXD3A7zt_x0HUFQTg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - ¿Cómo leer circuitos esquemáticos? (Parte 1)",
+     "duracion": "0001-01-01T00:20:31Z",
+     "token": "mhh1jddX-7wp6CgM6Gqf8JniwuqHlIb2DZWMRfz_r4nB8z78WcqgFEV1geqdS3uatS67iIsUqpIyFNsR-xl0oxYxlNajwPyXv1D7UvqQmEh7P5Jx5ir_ldMufp838clCXGGS6gdyjFH00Q0",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - ¿Cómo leer circuitos esquemáticos? (Parte 2)",
+     "duracion": "0001-01-01T00:17:22Z",
+     "token": "Dv0unhsmvQzMfO7-0dV7SmSSW3GKvJMx9wGQ_yFsq6gHTVTYBj1EWw6mzaJVB-LnrA-pU_LykdSMiRxQ-Y9rRWc1su4VXwn2Cm-iJi3TzlXuYP7a4qtNq2lWN9LGC0TwT46hiwAbDWioftw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - ¿Qué es un circuito impreso?",
+     "duracion": "0001-01-01T00:14:24Z",
+     "token": "O0SBqxXn0oa2wWMX2aTpEvl9rZt4VOvoYVBewtRmqonKC1Tv01Lr2rGgk_gLLpUYcIjDAGY3Hba5fNaIKjTMmwOSzvvmiTDw2VKl8ZiGvIsElIgixffU4ecS5vKQCRmW7xtQwWoSyNfJVgk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - ¿Qué son los circuitos integrados?",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "R-gcARAHH49qaeKSVp0gj5aXyRLIZ0xDguw-TWhqYHTKX6CBG7AyaI4qLFMhLuLUr6UXo4WVTtXLOE0W0FKxPkpDn6oO-8Ab7lGT16U7joYaC2J_jc23QHYrDxDhgvCl7RWXYLFN5TpbXXI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Divisor de voltaje",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "SGxoCCPNMfs80VpRzGcbDz_d3Q-PA4DQGNIpfdNRPgEcMiMlxMN_f4HRNBi40_RqM_YSqpTCvabUp25t5WorW_Dyz_0V8R0fnJPR8FaQcea3OlImL9qcZ7HmBBF2FnHyh1pKzn8sMcljVYg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Ley de Kirchhoff",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "PFjn5ZK29gYCKNxdwK025P88ZA6nSEFb0PZ8q3WaxSr39xy_6ncTvgE7yvfSy90T-fhD_3gNr-Ye7kuzvb-Q7DGwRh7CN9xhANlSvedyoEkC3h3LowFWgxzMxj-cblrv4dOiSCLVHrD6ulE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - Laboratorio 5",
+     "duracion": "0001-01-01T00:02:27Z",
+     "token": "OVkBnkwFZ2Yi9_dx0zQwunRWfccrB_QU-w2XooaksJN_0CZavre5LgmnayKl2CubXmoeIqJbdVo_32ASsvYhB28BaHhR0rAFCmv_maXTQ-eW27hyg9kBksgiVuCg_kcFg_esdB1383wgZCE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Introducción a la electrónica digital",
+   "descripcion": "Aprenderás como se funcionan los bits y como manipularlos desde la electrónica digital.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Análogo vs Digital",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "GoJ8lt-nFAnt7M8X0jeU8mSszHmzt_IWBL4F2-kHNFrSshmeMkeJfj7n7dOPhQHL5EyGLkBulapxzO9wvcgCk4lKSVGwY4P-ooeFayng2YH_PeHGY6HdYArZr3N-Cf3xLhPwLqoGzOtNPzk",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Niveles lógicos",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "qZfjR_g_HR65-kE5VT4heBC07rPUVFTJZ7mSF6SyLvleMtAveop2wg3EzG-jcSgSgDQUpSFzvifN9-ADNz-H73qztlLq9TOlq4B4NgRx1oVVNlruEfaRElqPpIvubiUAYeb4bGSI5dnHqZ8",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Números binarios",
+     "duracion": "0001-01-01T00:14:26Z",
+     "token": "hw6imzKZZJxEiHKTw7ibi-aLiS8KiQ3U_oYbBOl6-WHIzjo5wHRnYi42QB9koJFMlF7jLoKcOTvgC5KEokvDmrHkJvjtVW_m8ZPHb1NVO0euhZk7Hqx1rKAHHLclnBZtyw3A4Ms77eDgk_s",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Operaciones con números binarios",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "XHTDNbF_0ni3gG_ARnE-yDFoL3gx37VmRAMWnEy_gufVxzLcapFBQr9BHU0ZXX5MHNyvsInDV_BkLnaAZwV7LqSZ3ZUogYpJZ2tImYFNrqJZa-QhJQDjkESvl32QVUQlyZKEEmALYB1AnMU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - ¿Cómo sumar bits con transistores?",
+     "duracion": "0001-01-01T00:21:30Z",
+     "token": "MdJDYDEfCOzT23LxZbwr9dbse-wcEFL5KtkMLWTjH6pRh2dO7V5ar8zFu4uQRAuTlJODVPL9cbwWHTHRLzNrhzCsNeufJW1qBmjp3yx5KR9JMIMa3jDKyvWcT7MEychOU3b7QnHzApuvCRI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Electrónica Digital II",
+   "descripcion": "Conocerás los principios de la lógica en la electrónica digital.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Compuerta Inversora NOT",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "xKmZIinNfxy3zlW8nKd5694FBRJx9rTLikQxXxbUxGxvtfoUtpxs_ox0H26GikrLsmYTJewyiQv7IFK5rW56H_v2jQxXNWCJwk4wKtm25d3psQD9e1MQFMsFo-IS_4N-qbeT3rPIwaDCpOM",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Compuerta AND",
+     "duracion": "0001-01-01T00:11:10Z",
+     "token": "TYAx_0JF4WB0UiPhCqJHR8Vcr8mDAMG8BpwXmuZfPwf0ViYWXKLtVZUG67OjEPfyLnh6V0HIJLvlwwklCNYRDU2aIE-06l9wRicLHdfRU92HiA95Rto0HyvSM7mNY-QuKxRzpbiOlVH_rb4",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Compuerta OR",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "VCbtTwjDcRtCHz7UlJKHNMILeJFU_te6lV6hs8bJF2nUb4FMazd71JNbl5Ett7-INfkJOzEFuyiWjAtXb9eenY5M0lon45Ms8jDvAnz9gkGMM47kqVpqH_sQlD_ht52pI28wf-wuyA1ql1U",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Compuerta XOR",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "naVGSlpquIQGjoAHGclwAk0uHW3QS1ALYNSCE-hG1Mh5v-w-VBTg5QtdPVu77HZYNmzqhMGsjqrkaV_BkcnVosX-155RBrSdEc-koEEoNasNoqirzbIX1vuhwC0vEaCrKhqTNfxt4uXQwF4",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Compuerta NAND",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "-Pz_9LTopPYupA7aWw4Zd-qwCyj4pOsqnP24dZTnaoxg0XGGfzRZkD5kN6xYnyjDeOwFeAES2LGNRl6sjX6BV-5Al1UhDy5NQJ03lpgRH8crbZk-bhw_ZtWE-KGNfhW5oHoGwZPxkyyrfTg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Compuerta NOR",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "ISbxNDDDvsgrQ45VQmHQVUeNa8lrM8aQso_qMTW98P6o172jKPdS6dVhQbKRsTgtoGMhdj0zy2WPK9wk0SYgPTdlUTHUdEaxSg_8qtNGnVjcXtjwPBqWmgbZ4MFD9m3qDUsuUR4xOn7shdI",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Laboratorio 5",
+     "duracion": "0001-01-01T00:02:50Z",
+     "token": "ZURGGahHTIMxcQcF_6bUYHFHPlb-x5JaJwxAlfSF1iX5FGnJFX6SKPf0ACQzoe-k6uRGIUB_-i6AFU-_1ybJ7UCiO2cbmi76Yjqn5R0Ihb3i3QAHlzcHWL8xn4IalOn__Y928QERIEF_zwI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 90,
+   "titulo": "Electrónica Digital III",
+   "descripcion": "Conocerás las técnicas digitales para simplificar circuitos lógicos y el funcionamiento de los decodificadores con un ejemplo práctico.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "9.1 - Diseño de circuitos digitales",
+     "duracion": "0001-01-01T00:24:05Z",
+     "token": "4rSVMYs-UYRKLCnfIuRnMzgD4GtTGohTBjXo-x2KzPlbiFqiNG09Oczy0Qs-_Vu_6q_VRfU6elY1NpPf-sRxWxPJE1c1LWDFRKlZVMDuOjwY5oP9XblgXKdWNTTnYWtY0v8fnN6NqKVXi4E",
+     "vivo": true
+    },
+    {
+     "titulo": "9.2 - Introducción a Mapas de Karnaugh",
+     "duracion": "0001-01-01T00:24:34Z",
+     "token": "0bWbY-eGVrAfTphPWm_SKVMJE2D3olfTpsb-hQ2EYUAKVfz1E_Pp6nUH3UhYLTskCrMDRs791ImMxEMVruntnVXxmzvGbfYpMnxmKO1fUHUdGytAfqeeRzEqGBKG31VKzQCbfvcGmFNTJb4",
+     "vivo": true
+    },
+    {
+     "titulo": "9.3 - Reducción de Circuitos con Mapas de Karnaugh",
+     "duracion": "0001-01-01T00:16:27Z",
+     "token": "xalZ28wRJhWRw4eEnUxZpeUVlqCyNOd0ImLp5V9R3HR9I8mFsUsBxMjn4c8TXb5TjAhc4Fn0e-wJKAgmj9whFMsRR0NX-vcSgt8kgo4vKMh5zMf2nXqh-1aKnq6VWRelgw2eRPEXQwW3_-A",
+     "vivo": true
+    },
+    {
+     "titulo": "9.4 - Decodificadores BCD a Siete Segmentos",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "7mHXTsdmV7fAMcB4Z2JxVpC0YQmffMYqCmTbbPeMYqFfRDJuOtnjddOlN_okpO-qDARbgRYKG2fTPVjEw-D4XK2Ys0x1W_BqIgJWAAJgcsPo_RIojPBix_OgeBRftiKSflyDzcCau6hQNM8",
+     "vivo": true
+    },
+    {
+     "titulo": "9.5 - Laboratorio 7",
+     "duracion": "0001-01-01T00:02:19Z",
+     "token": "lQLIRHFzAyYs11Ukq9O9x1HFgFNb1seKLG3plZFKOvpxjMkEs5riKADz7qGe6TUXC0YsJ89Jq-Nj3Xym9WPov5m5bJwiR3WO6eDgN9JBBJ8vR3Z7NqVWo59Pj8fPsKQpH_swiNUKO-178Cc",
+     "vivo": true
+    },
+    {
+     "titulo": "9.6 - Despedida",
+     "duracion": "0001-01-01T00:01:59Z",
+     "token": "JSkPMGw4JRVEkvkZTfjX-cUgZIGxH4MDV7LM6VDc9GdV3Ye7lIUKbFn5Ymld2Z5p-J9f7HOD5U5qM7Fw-PIHlcimKMkM7Psj70zVGfYXXTxGey8xbxP0HqQV5Of05wdLhb8NaiYdDAduO3M",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-08-27T09:30:32.799381Z"
+}

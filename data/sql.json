@@ -1,0 +1,269 @@
+{
+ "slug": "sql",
+ "nombre": "Bases de datos SQL desde cero",
+ "id": 1096,
+ "imagen": "ee2d8a6e-b1df-4f4d-8fca-47d0ffe135dc.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos e Instalación",
+   "descripcion": "Veremos los conceptos de las base de datos e instalaremos el motor de base de datos de postgres.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Conceptos",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "VWAFy5HraIvQ4yVNeSWuzSlSDhirynrKn56m5pYXeCb8rz2CZdledP-ztm5yLI35gQzDc8Pp702cwyaxlKgHM6S1OBi4SIFqn9uOtKi2M7IYgnza-oqyMOr6krliy1FYU66l",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Aclaraciones del curso",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "w-8FETQXn7QZsNMIDA7SjmPsdMDyinxKJliWTSESojpK3CtfezzJs6mFPtaWObDEB7rAWI-iQGF3TTmPye-prey3Ryd_MPfjJqfOJjmfkY438JDeyOlg9l7Ml8xKcI_Fb2X2",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación en windows",
+     "duracion": "0001-01-01T00:08:54Z",
+     "token": "7ro_rUCK6NA4KrxboUkK11lEWRmbZdK1AY9eUiTJVNtEg4gTFtV_QxxJkN40fDjbMTKwiNMG_0FXTiED-Vb0jTVPfM06wWHqG8Jt1maccITht-AP_01skHouTsexjATrQa8V",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación en linux",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "oc9qByjrimbfpQABp1HFjmK7_f1Her6aMLpHfOTRsCEIDksAcz44vzGZvpgLZBsc2ayR4q9vBS4jBySY1FHbPQjeL-gpOWFF_VZvUEmqz9A9SOyh08AodU4gbgfeVKYsjSGv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Archivos - configuración",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "_EjAgHl2w87YpUG67sbQQn2Jw4AE-3KsX3c5i0wXTraoxyfu5z1C2Tb4OTgcCGHPo8yXLuu5XHSIK3X9ic6aX87zjsYi7UndG97pQhmQyUHzPt55pdrH2ANWR1m7sIXuluPl",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Instalación docker",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "Q047_tgh4kqkD5gA2UbZoo4Gc5ndiYYugXWx1fsDuV494Ulzh61OfPmxUZXF10lO8q6TkhzORdWoYwlDowU2cjS0aLtKeLjEH1batt_LL67pcVGCU6_LBpxkY7uT6hFa6-UX",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Clientes de Postgres",
+   "descripcion": "Instalaremos diferentes clientes de Postgres para que elijas el que más te guste.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Cliente psql",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "oo-HgtVIPe7a2RWFMFjE42BMIcNr-Y67_hKQhpINLtDEnOJ-qrUVNlmRtfsZVvARY8LS7Zs6nz89tKqPUEhv5UPUzSQSAGaiJyBfJM5psyN2pTOGDzRoh1HujA-JlrIB9JQ-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Metacomandos psql",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "nggnS5lVWq-r9V50aLlC1mlv2Z_P8WoUrWEuTC3GTG4DvCO_VmAheoVWf_v7yvkHcll8qiXl12KsmTBzko3gZfbIht3xKx5Jdta6v4kTq7SVCPng61SNBmwrAfKwYBOx2sK-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - pgAdmin 4",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "C9VhdmVi7UXA0yDVqBNn9CFbffUt3eFCE3vmnZV0NTYCSGYKEXl8ZOZWH9oLW6CtDEZP7AAYQdpfRQaQe5QZNnoxz2iAHUyG7ZMYIUrGGH9V5b7JKRbS3NhnavwzZNCtGLPs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Visual Studio Code",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "KrayGWGhLRhpq6NQjTpRGyiona4ZJ3Z1uI8cJY5ezBc7qx5k5HeblTXJTqdEcTNpH5radacpR-hfwUpj5EZnk8tzw-ibewZpW9YWAScLESoRd4epJldjIl8UL1-iQoPKYIiO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Lenguaje SQL (DDL y DCL)",
+   "descripcion": "Entenderemos los principales grupos de comandos del lenguaje SQL (DDL, DCL, DML). También veremos los dos primeros grupos DDL y DCL.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conceptos",
+     "duracion": "0001-01-01T00:01:10Z",
+     "token": "-LY4SXsPra3hVRlxkdnthm41_JZNsTYzfkOAvrmaMy0uVMSxT_N6v4q_FYb3T3_kIPGvLPfMVpJE479ceuledpjKa0i7mNasD34ouzYkZdSHkDcVwOli9K0UjW4Os327PgRn",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Crear base y usuario",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "6X_jcrxJiFVcPoLmPfRH_Sv1kyJDplh3Ir6i0YZlNS21dD_Cz1rTXvSmWT2kvPKBIJSxztabv0XiCpgN8ZCHiroq0RbQiabm3758nOIvWlGPUdiCrAK_17JbvsRFHKy7rhvS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tipos de datos",
+     "duracion": "0001-01-01T00:14:09Z",
+     "token": "BTlK3rWknjI1-ofkGZfZFwsysTbiGqAX4ww4RzYV8xBOdC0Vl5dB9mDUZjx6gZt0sP056UoMc84tOrSItnrv6dYcrtI942tcnOyiwTbUFUx--uS_BuuDqJq4M_JYsQJVc_9-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Crear tablas",
+     "duracion": "0001-01-01T00:12:28Z",
+     "token": "xNBoTWpyD0j3G4O9ig-kyLmVnu44L92bbhOSZE321tcXuz5G8cgjdZaB6JoBW5B6Qh92vkG9JR6xdUH2ulZL-5UKBzN-QcG52CitcCAAZGPvZOVCftO4jQbubIiKq_qj9hN5",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Modificar y borrar tablas",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "AAmGRQ_Hx360HEuPmYLhaZCTQKOGxpK0zkam_KkNNp7YPtc7pPGDeq-VJCv5cRMu8ExQdZ0YBiHILhXVLarMFx0xIUoftIMeht-v1W2xrhE52epOKXy37CgedwSMNjKzMJrD",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Otorgar y revocar permisos",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "barjpw3C4ibaedTK92m1AATPxj83QFAEWL26b4jI2Tn7y_4XBlosKP1_OSspGQyQG_T3usnbHEvWsWKjwwG_8LeLdJiOabinRq8jC7VZIS2gENLaDo3MAoYYt4veqj_K7v_V",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Lenguaje SQL (DML)",
+   "descripcion": "Veremos cómo agregar datos a las tablas, actualizar dichos datos y borrarlos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Insertar datos (Parte 1)",
+     "duracion": "0001-01-01T00:15:42Z",
+     "token": "Aw3dt0-1gs1rKcLFo7jdzhs3Hg2B7IEv-2d4m8m43-t4xtH1dPQuEwdWkui8sWoqc3HsFcjbnnOWHpXIwiDXS1s26aDXwzbZR_DFPxWUA61YL54iVXXvts88uY_aRFjQqzdV",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Insertar datos (Parte 2)",
+     "duracion": "0001-01-01T00:15:23Z",
+     "token": "oSiide6kLzF5eMh-c9aoUwSC_Vp4PhI7ugBEY-jthjGLa7sjl8Te85qH8XHZwU_14Y7VKgi98pKU3Rsv-epRFR-nHbKpdAGXMMtbYPyeydv9aek9XZdHa-FmpYBjRm30cazo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Actualizar y borrar datos",
+     "duracion": "0001-01-01T00:11:36Z",
+     "token": "uuhw-yjNPrPBgKFDpm_LC_var0qAZME4hqdHFkPzyUmUNp9aVdwgl-xZjGvbRl-YZ6h_hqUa1qe9Deccss15NzJ3_SwUWDLZsW2l5vrCe4SFR7Rxf_MRQhpPy22gor1vLodZ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Restricciones (Constraints - Parte 1)",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "Ll7x0PiYrSW0X8ReNqiyhZ63Of2iLKPeAyU2YEVQ72IctW0hd6Pex01WSt0eithEoA7gntn4K3PM88GBtsHWhT-NwYhedVBegIPTx6BKqGJhFp5CdGcm9baQMhAYCRY5dELl",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Restricciones (Constraints - Parte 2)",
+     "duracion": "0001-01-01T00:14:25Z",
+     "token": "sbJVwT1o6xDRZBw2Hg-KdnaWFm4auR-7Z5dRlErnYOJR3_j2-vDqPPsQy4ZkpbKvSbn_R6DIxOGyvqKJ4Ft4Jvq3jXgnSG7GnY6g4fc7dfqrxdt1iGTAlRfWWvgWRHamhmQU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Lenguaje SQL: SELECT",
+   "descripcion": "EEn este módulo veremos el comando más poderoso de todo el lenguaje SQL: Select.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - La clausula Select",
+     "duracion": "0001-01-01T00:13:55Z",
+     "token": "gRSEYVbRpQA6-r4m-8thdhmuPuVcTD5iQWuVlKGvQibsitTqnqsKCKYnJak2iAcKVgrUzYDY5gtVeXHj5dpM-5hWNkeKPJ3kalMtAlER2P4eNUFm1jveBoIG5EMjHI72NlZF",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Filtros (Where - Parte 1)",
+     "duracion": "0001-01-01T00:17:37Z",
+     "token": "kSwrPXYccBbMY_XAYiiWVAysiORRMUy6UvLeh9tubYi63hmvYn8AoCSq4qQM7HMKdO3nXm4p_3VlV97JQgESC3lkKj0SCUCoCuOJtL30YBxP9MA_LtVHvdBph1GE6BSxEQs3",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Filtros (Where - Parte 2)",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "n3VVTrKcyeXtBU1JUDz9uNC9YFEZmEuaLikpC80InkAUoT7eP9lwKm-X4IONxzkcBrbE66lG5plYp_5jY2IbQ5_27JPSG45BnEcvrSjaFk_3KvYvbuRoDEDgYanzDCkRgTMa",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Ordenamiento",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "J0ph99HbWTBhiHm8cPlyS9pnaZ24TROxFQLLReK-fthaCbCHeiYXOhB40P0z5CSUATcKWreaU57jyELPkp9sbyGND5K2XGU22xfUOFgOTzXaKlGavsuFaD4FHfsorNppxaCB",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "SQL: Agrupaciones",
+   "descripcion": "Aquí encontraremos cómo agrupar los resultados de las consultas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Preparando base de datos",
+     "duracion": "0001-01-01T00:14:19Z",
+     "token": "hucWHAkIBf9vCqV3pIEI486UBfV-9DoX87wBHMEz37Hinn46XXt0ORYHeL9rz06VleumR8yH5Gc1pp8bKxpr05FtJcXmW8P0W94oAmj53I4lDZS8DXQg8FIpqlLCz5-I-e4S",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - GROUP BY (Parte 1)",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "DDqqq2PwCfihvaA6K5WwBQC8QMP54xTjRRcls0IlFYwR3s6tvZ3fCE0X9nA-fY0qgeBE1bY_612L_kzdlPiS7sIKL4R-ccQ8IiZJluPWPkIXPwYPvGoLTOA3wR2VerifB1ld",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - GROUP BY (Parte 2)",
+     "duracion": "0001-01-01T00:19:13Z",
+     "token": "vxLr0iXHe7y-FH1DMz1hDuun4EWgJaVSB3SG10IscM9peKdDmq10ZPwvn6fPooT3_inwaFIOxw4sdZPUeSIHyETdomJfjU-XPBg4zNTeTS-UJuxAIZPSpenzeBhh5uA5CwV2",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - HAVING",
+     "duracion": "0001-01-01T00:05:54Z",
+     "token": "K6YCPnrL0TtZdzPzS6i6XXkIRdcz96yUWJaDJMBJQjklbgxwOPCxhY4zmco1xhstxb4YQVVbhBW0MBXN2J-MDkpzhzSIWZlP7CUIv6XOI25eUpQafZnGoNFF0RBaq5taVHZi",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - LIMIT Y OFFSET",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "I16BXcZQJFJvrupD5JHbKXD3vgLoiT46Q4x63yDb2LCte6GYwzUyui7-6LkGn9hgF8_sIAW9fYlJPjYXk-XcZbCDuDXJxr5to8ra60V6cTDgBLwZM982xCXR8xBL4WhHktBu",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "SQL: JOINS",
+   "descripcion": "Veremos cómo podemos relacionar dos o más tablas para consultar información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Cross join",
+     "duracion": "0001-01-01T00:15:28Z",
+     "token": "G_yfWJFmgdI1Hv_NVUE0cN8PqHYIgzQIgg_1igugd20qTKvqQglaF_It8-rNltyyaiGO7Kv4uK5syya2KXZj22FR5_-YNdF3CwodVX1yrBcivRvQ8Xk6B2R_NaEt0_MGJXr6",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Natural join / Inner join",
+     "duracion": "0001-01-01T00:15:48Z",
+     "token": "MMHCC7C0pRY4n4zkJWPzRKQ59JIDiRlBi5eZly34rLG1OWQ4wdnhawx_utlJIeIIWQ_nVZ8_0EhkQI6eK3xSocVVBVv_PWk5ZqLFpWkDukhwhIo7pP160XZfvCsPe1dFq4hD",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Left, Right y Full join",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "dPVwVTkWVcXRkpKNXqBkWT9SNiehp3Fmsi6m691oo08JqkVFoUSlBCAZyNS_O0lReghXynw38fqa7tjUD8vR-qX9yFe8tWVn0-wY7KAAXgXIHWzgvz2-4TBwuGuytIMB22UJ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Clase extra: Generar backups y restaurarlos",
+     "duracion": "0001-01-01T00:17:33Z",
+     "token": "7Y3yXYsfRgVT2KaQQFgwMSa7C8PxgBjWeBw6MAJAKjwCHs2kwJgxc3ncSoLXBGmzWp3ZZizFKJJrHRU25n-v1XrhdcyUwrmJkl0Q25PQSZeE0lwcAfIMrq2PqvmDKsvVA5WH",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-05-31T15:45:38.706184Z"
+}

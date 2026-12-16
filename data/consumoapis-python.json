@@ -1,0 +1,117 @@
+{
+ "slug": "consumoapis-python",
+ "nombre": "Consumo de APIs en Python con Request",
+ "id": 3274,
+ "imagen": "fb482f57-1e9b-4075-87db-067cab0660a3.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo veremos una introducción al consumo de APIs con Python usando la librería Request, aprenderemos a utilizar los Métodos HTTP para poder obtener y enviar información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Contenido del curso",
+     "duracion": "0001-01-01T00:01:01Z",
+     "token": "QEPveKyUwQJD4hOayzmZGKRLyZvaQJsl8jNqlKwTw4L9gSJDol1Sya02iQh_vEzvQBB-Xkb2lWeMu_-MED1F18nt9-8uO8XEUvjeSl2FHjfsELasMb5EFFi3crVDdyrFkJnk44mvLAbd-4ZcTzx44P0q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Uso de Requests",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "_B73qbkmCVJwDflnWDiN4oFg6TrXAV7unRN9hW_Q272l6BaskHrG4-XGM_DAfZAN0G8A6z-UacZ6jUmJq8qMCu9tL6nmOkK9FvXcEqWYVHPsj3JStKVVv7xgbo-bXJZQg9_ZUH5RaBFCeL4uFBQwi_X4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Uso de método GET",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "tVztK28SscRI0fMJW5BCflH_TIHwr0PMWy0SL7t_6tRtxjh_5gzUd4MQ8_FGkSfydEpZsNb8XsHd1JO1GB7WxpVpTPmz2G9hd77wqb_ff0oIyixgwIQXJ2UrTUk0Lt5nA861evN32P0gsIBG4_WEwV4k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Envío de parámetros ",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "Ry01s4kGVEjeFni21HG90LxnYe5VIRrXeicrZUXGNCtnKdqGzUpeZ8oYG9osToMputRNCe2JhkrNG7KC75EWvmpYSy3Y6a5FujW3HH9Tl8VHrFPIiEF4I0cXHOHzOuN1PRi44_3Z55-ggb87ncrFnhSO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Uso de método POST",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "5p7FUxU-OTe80Jn7X58dB9I2Cfug3zMSF8Co5sAP0T-Ss_ieJTrCMqEG-kALOfAj3D6stbScrJZXfVFXRu5PxsYeTtV77KPvo-YZliBGPIvCXSxwxBDHlr2Ix4Togq_ZzAasgOGKABlLnR75wLYC8Ua4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Uso de headers y autenticaciones",
+   "descripcion": "En este módulo continuaremos con la utilización de los métodos http que nos brinda la librería request .",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Uso de Metodo PUT",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "PciJ_SxiIQmXAAZJKivdBRF0ERrEb8MSK4LXQO98mlW9uVwGyLCdhw7CdbSlRgDMtpbNKiGVxzUkbH7Fjz5ntDza8YP1ucoWRVnLL5EZWlo97ydnnlrD8qU5Mykc-Y9HZvAOj4FKloq0JEw5MaQ6Th1D",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Uso de Método DELETE",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "VbfabSLVRGL88mMKGpmrLzlmRsVN86KCU06IcKbXXqQvYtHZ-TtxSfP93phOOdkS2YzkEcjtWajslA23u2oC8E4-m-GjRUyLWt2HrXJVmtjepc-CEPCOBIx77r71iMcs8--F8nPT3wyX2I2q0_BJXykv",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Headers",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "aH1vuHSng3Eab_yYQrgqYkK7tbeIx9UlShGlCfvZUQrQ2fWGTxOfw4X7yd2Ju9euVthcRLlacIKaYNGT5oNlQXdutFzrsO9af6Hcjbzt20Y5F9eTvaMvAMektJx0aDa7c9jgn3rrHVO_GikAPD3UXZKp",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Autenticaciones ",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "V3_y-OJPkCBmFzU6aS57p8zLwaa9I-NuqefEyjKyaGXOirLqWONo1z4izv96apQbSkolqOYDAmnYrSRTn5B9t5BdCDE49_Lwp3CUjc2yxOM67K7UbTyRLHdPj7NyQoSI10_CCGtoO22vnNH778WHp1rv",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Proyecto de consumo de Api",
+   "descripcion": "En este módulo aplicaremos los conceptos vistos anteriormente y consumiremos datos de una API para poder mostrarlos en nuestra aplicación, además enviaremos nuevos datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Consulta de datos",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "vQn1mfsLATfAz8YKwCkwXluogpid8F_TNvrxuN9S5g0w9aaz34dMRmDpH-KT_h6ZZOn4-l52dpCODkmN_TarWGWXQer7g-RKX4AuNkLgO2JVGrLZbEbDJYJ38ZuLZCIqgiZEqZ8vVUXTOoAq7jct3en3",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Registro de datos",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "OfIgKQBz2rulQn6eUyApFYEEq1Ys_6QGAZMHtMNbPNMpRzJFX_UP1gpVfS06U8WpkhWxyatHWRdL7AGzV3faV1oW0aOYIJbHm9MEiub_3nm4tLscOR0XVjSvlv8OiQbH3PVgHxsET-4jxqHKb-EsfASl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Modificación de datos",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "LuR-M1laXGPBiMa-7uvOIFGsUnheDzCnISwYvpe71RzauUNeaIWHrCwDG8KVv10T65ha90isV0wB6CY4la8Oo_XChOXZQa_djqho55mwPotq74ftPbSROS6KcZfxeB0nPcjAI308Q5yvjdem5Hj05w9v",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Eliminación de datos",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "2zeVUIDD5mm1iV6Bu3mB_eChRGH9XpCabB6pZ0AFrTmAfT-NmEDnPMv3KrBB3S-w31OEg2I2P-AesDPv_ZSqWEbR5WfWUHWTEt_ZYWooevWx2Ez70NYCn8FGT1Lwn-IZy35LTARlbkiTuvJAokUPb7D8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Autenticación",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "2JFyiJTuyc2woB-2Pov7k0h2Am37agvVt-ES4PEVql2OMV-OtMTVj4LAr2lbICppodl0olugrj2F1UoU9cF5OgYcrh0MapeGidFBZNw9twIZqb4VOKGPkJS1tQBBBIdBb0dw_BNmNTOlV1OqNyB3NXkW",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-08-03T00:41:20.104283Z"
+}

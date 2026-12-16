@@ -1,0 +1,211 @@
+{
+ "slug": "tensorflow",
+ "nombre": "Redes neuronales con TensorFlow",
+ "id": 1756,
+ "imagen": "18718a50-fe59-4f06-9042-3f2c88320717.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a las redes neuronales",
+   "descripcion": "En este módulo veremos que son las redes neuronales y cómo es que aprenden para clasificar o predecir situaciones del mundo real.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es una neurona artificial?",
+     "duracion": "0001-01-01T00:09:06Z",
+     "token": "agHn6FeLT6eaFsmEg0pbsa4KYW5kokMB--YpKP3QQ3pYn072RHndBgkk3hWUXC4jvSNHql8gEhs1RwDZVuitcCIt5xB2Q9qurN-pRRakeD1j-zR0yhS3aaSQk3Q-1yeP7ngFwfvz2e2NjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - La función de activación",
+     "duracion": "0001-01-01T00:14:47Z",
+     "token": "j2d9uxaF7J7wHXuGSuoP44eM2mjsw3YCsjcJID-dg5BIG_1AesVaUd4L17u-cw3LBvVwKxnInDhIDEYH9G31V3L8w9mMTrgsmV37R1zAHEtcxBxjDt239X42HncXfbmfvXg_VvZC2YX11A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Aprendizaje en redes neuronales",
+     "duracion": "0001-01-01T00:14:32Z",
+     "token": "nTzShmK2Imoq6FGasD4AbP73HQoE5uu5UPATi-vjby0Koe8r8Q9Th_N-hZyMWMINhiGgbWfGOztIogu1pGrBUjruxt9IvP19NpZSmzomugXqUuvg8RAYbNKuA0noKrnEbqsoBhyPbXfZIg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Redes neuronales de aprendizaje profundo",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "4WJzh6cTVm-Ua3R77yK8rO8bRCL0mkAXnALLXWJTR6vXyYslbsXB3sd8B9uzKdyZVBQLf-a0WpZLpcmMDlwVeFmriBSCUr276-oOYJ2iTiB2d_DiTv_1raSGa4DkvxQKXOl7ZGXx-k0OJA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Problemas que se pueden resolver con redes neuronales",
+     "duracion": "0001-01-01T00:11:52Z",
+     "token": "1mdf_1wNOGeDnKbGyBNuoBVMAwvTecM-Pw0XrHYjKD6nEY9aIQ2XerQDrcye5qCL0E58SbZMZV1MYmn5AlUf466uvVHoA_vZzrZz_DRv6NNLILe8QKMckc3yFcKGFNm2l9TiXg6CJcwpog",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Ejemplos y ejercicios con predicciones en problemas reales",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "eK4ZhRdEr-6L48O0KtiABI_nd3HBEmRCFEWkboEGb1px4XI9nO0bHDcZgAz7cSita2Hz1n6CnK6b8HebDHnbWpS1dkG8xEgBoLVEUMCpJ0nynMH5byJCt7fa9sdcgcC1GQ-muKhg9SUTTw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Instalación de Python y Tensorflow",
+   "descripcion": " Aprenderemos a instalar python, anaconda y crear un espacio virtual para instalar Tensorflow y las librerías complementarias para crear modelos de redes neuronales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Instalación de python y Anaconda, conocimiento del entorno",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "2GFKsQ2inKvqKHFKgvyDOL_fH_7cHxIUBqzYksDP4QtypOmxByolmvoSqQaSuBxSsPqsatVmIGkCEDtqRb1RM-4EuxsA2Db0IhGJMniIXwr0Gjf2KGy43EL_Vkvd-CB45KvCB7iN7rBViw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación de un espacio virtual para instalar tensorflow, theano y keras",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "2A7o4xDrph3-UuovDoDs_x22Jb1Kb3mSSQu6nelPwCHC_IpzuC_SN8tVM9FdRx8ivIEYBSn2Ho-TDl53tBAjQNXtweShiv926vg_Qp-w6myHAB2aeNOpH6zeOu8sRiyyfJyhYV5Bbz3RSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conocimiento del IDE Spyder para programación con python",
+     "duracion": "0001-01-01T00:14:50Z",
+     "token": "yuudzG6k0XXB60vhcGk0H0m9IVubrKMJL2EHVislzMyrd6ZFexTPvK6fZ3LI9hTRfEVwSQnQ0X6YPlsOGlbFZtX5rJWVQByNpo3Lwk_HtWGC7IH7_rEdZdzlUBCapuaI_--IpIYj_CqtfA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Repaso general de python",
+     "duracion": "0001-01-01T00:17:24Z",
+     "token": "0kcPmt1Cqf7EhLzWKpEqHPbWGdhzO92j_nBM4j5ZW56Je6aiWfAgTJMZn3D2TVPLXcY-fWrRySgYzzMs1oUv8JEazwh_FDLn3O7TJg6zK672LMPYNsq0RGHqv80MT4SxbRfySIfRdowx5g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Datos y operaciones con tensores, variables, constantes y tipos datos de tensorflow",
+     "duracion": "0001-01-01T00:22:56Z",
+     "token": "fToAEHnfSxPZq1sOuxvAks_U-PPXLeRIijiZsh7Fvnx9L8UXzUP2a-hW-86asPlR4nHdHE5WSe8aWvLC0JjEFi0o_DLrJzepISkOUOzJnu2ftPebVb9FE_q58cJGB1OB7gEkDx_0fLHvOg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Mi primer red neuronal con Tensorflow",
+   "descripcion": "En este módulo construiremos una red neuronal con tensorflow de acuerdo a un problema planteado y veremos su arquitectura para clasificar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Planteamiento del problema de clasificación",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "cdmg6zXCff_-CUO3I01wwJzw15P9IgciKy09wgQ8cfDpBFDfYAvp8UJXG6tf-YSn-eKNNdJVCYBV4CfVf4oKdq85FyXvkDYz0EEt89du6l8HqkG36OcvNxi1JUmLKl31UC91vbHGTmYb_g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Diseño de la arquitectura de red y codificación en python con tensorflow",
+     "duracion": "0001-01-01T00:18:29Z",
+     "token": "ELgHCLpT5gVUXYy79KjJ5UF6Axf14c2MyjXmNScmHViH7aOQHzS3HkrevirJ_68J1wD31xt13HScR9aSJPVjQS0Ht5g4eV16BRDMrYny9wXOwnW-OKcEB9t2z4K_pVKE6Ry-4YxojhDmsg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Compilación y entrenamiento de la red neuronal",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "x6Sg3_-im7JQJllvnwQSKElAMH6fOwEAKS9y6CFw-YzeTN24Xm_knS0r1rypCJ1tRQf-wPFFkbawfc6qr0v1IZoBNX4IwWN-LS8Isg6jsqUSMbASB8g9Lb_VNLRQgrWcxZcNXYz485Dnag",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Validación y medición de la eficiencia de la red",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "t0JksLRdBltRbgM2roOWUUWJ4qkciZMbzlePc_EbMDKMmI9dWfhJz7p5qrF3XTZo8cRmmoWyaqF0rRVaZD1-E1Sj51GblRBNnE7395yrkEGVk5awALLys_1soV-7OXrBTcy62ukzarXkww",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - La matriz de confusión",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "2BroKfp_kEKJajz8f_tt23HHbYtDX862GyTFmMsoJvp54OATEOoJrtZ3LJq9KuSYjZ4mFR-P1n2cAtAUVB331uSp3pJgV3_Ya4J-sWKTjfvJFEVjyYoQFP5R8Cj3qR32AvuJdxLjahW-xg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Optimización de una red neuronal",
+   "descripcion": "Aprenderemos que es la función de optimización y la función de pérdida para optimizar el desempeño de una red neuronal.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Función de pérdida",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "MaAHrAoq14AhMA-AJV_CQpQXdivi0Sa08u-8LBTdrqQtzTnyZuu5U1gk68zXSRzq_-PmFGKtbEcD_jpPpt-fGXBEQxj1v14VYjGmfTAXwGJs4QoYkqANLBSHIpd7XE8aRji0xK_64xmmgw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Función de optimización",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "YlcobsbpwhPvp4Rq2dvG9mPXkZPqK0Dp9ac3DcnTqAMQcxpom0a8-4lyu1xxCZRJ3DzmAZvPuAET3AgOzZYQPrTl4fUPLQphzWXuWQPWY-MOZdTr-NvK_NjsIPfSj3Uuk4jwsTGGS81Qkw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ajustes en el desempeño de la red neuronal (performance tunning)",
+     "duracion": "0001-01-01T00:14:23Z",
+     "token": "I-RZA4MdlavZ8AbdmLj4faJ8Rnm1XUXUWWubZ7ShgS7Y3KO0313mTJlfIT3RyhgSvvCQ7AxMEtlwON5eMFA0MLoMRKhlVsfVgMmkMobmiGSBbf2U4FgrvCz3NtZ1pCoGGesHtpFHOcD-7w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - ¿Qué es el sobre ajuste (Overfitting) y como afrontarlo?",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "gSC77R7eFQbt8GzDjMZqTNv8DMwNPY7kGWU0SK0Qk8JHh5yvx7E6KXLLgDcurAQor2rI-T2NqExLsej2J-Yl0NPvSqwTf1t4rxlNjSCfhbnyryksqgjut4ZIvKKzjc78U_5Eqa-R3mcj_Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Generalización y regularización del modelo",
+     "duracion": "0001-01-01T00:21:04Z",
+     "token": "otzpHbrQOiKu2cCA3xRjlwIY2BSwT9LYxD0zodMXGJo0W9ebP5Q2N05GWVxpDbebYciUxVR8wPW2C9qMMFW7kMHmIBeNtYRw5HSSzEVsdsbznRCe3cQs6wKDkElz-WPMqgfVOK2J7XVblg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Clasificación de imágenes con deep learning",
+   "descripcion": "En este módulo aprenderemos qué son las redes neuronales convolucionales utilizadas para la clasificación de imágenes y lo probaremos con imágenes de perros y gatos para que  el modelo nos identifique si es un perro o un gato con imágenes nuevas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es una red neuronal convolucional?",
+     "duracion": "0001-01-01T00:16:02Z",
+     "token": "t7U_z6erD4jvxL1iYMoMf7JVhoynlTSDw8znZZngW3fRjDSVUl1CKy-oCgeyvw-fYfrHk_uL4MSkcxRHCGUxqmPjJIQEKcDs5aT12SmTOrGwj04BXVxuCRuFUAJVxbGqZznaIeEBZHrDCA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Descarga de imágenes y preprocesamiento de datos",
+     "duracion": "0001-01-01T00:16:27Z",
+     "token": "5GnkN0tfwJlKeR5zCeST-dcpnnSY_YCO85DmnFIWXFLOjALvjd3Udc9mv8lu8x7z89gHyNqixV8wqWYpi1ZsocqHUcUkya1B-8Te2Rtz3RRjWPoCl_sZ-rvZ1mCU1KVDnvZLD3WU97_m_g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Construcción de la red neuronal para clasificación de imágenes",
+     "duracion": "0001-01-01T00:11:38Z",
+     "token": "H4tucfNS1E88YHWjQgETqBCRKS85Wku3xDnhEOoCkcID64FyA9OSraksoxuHUJ0gge6GQDKIUh58TUkeCl1ta-KWfCI4_wx3_s-ZXgbhecrhkxjiloWuMyfELnpRAM-K2cG--uzqz3r5Ug",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Compilación, pruebas y ajustes del modelo",
+     "duracion": "0001-01-01T00:18:41Z",
+     "token": "yQ_rLJepb5A2RHp34QE2tVJ0Oh2MytqCFADuz4H7ZvJ7fdZpLcvTbXASq-l9qevmI8OvZ2trwx2f8eOfikJ4DMvs9sWi4b-mrVQ8OHx_aovQOEC_1txdhkEecMgxKp8kTRpMe2sJNlHJig",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Visualización de las características aprendidas",
+     "duracion": "0001-01-01T00:15:11Z",
+     "token": "ETIS6qFVCtVAJRUle3uMN_rkc3bVVvYRTdBmE392R6Qy3QEoLCHIbSlFzeGpBYYSTPwnmOI0tAj0_oFH99JzYNP_3TFhyLeRXQk9o12fEdNJwC29Zt2SGvtiJs_2YcChHQrT2dN2mnG02A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Conclusiones y trabajos futuros con Tensorflow",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "3Kp_9CWQ21-QNagk8T-cJoTiThp0HB0WbN4zsC0Met93RZ7asXcq45w8dojIjUJE8XVXLVlZYglz8xTuNa2IY3uhCQvoDytCKJMw9NsTCyDIXN6D3ryj7hPJg0a13syjthDx-8GkayuWpQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-09-09T20:00:11.766395Z"
+}

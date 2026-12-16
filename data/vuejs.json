@@ -1,0 +1,307 @@
+{
+ "slug": "vuejs",
+ "nombre": "Vue.Js desde cero 2024",
+ "id": 5353,
+ "imagen": "70e0dde8-b0c3-4814-bc3a-51f3f33c5bad.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos",
+   "descripcion": "Bienvenida y Conceptos iniciales de Vue.js",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida",
+     "duracion": "0001-01-01T00:00:49Z",
+     "token": "5s_Lz_P4AL6mWgoctb7LIN1Y0T17V0FVhUeIkPmOCNSP97hsFW9I9ifKR54ayFnGeODzjUaGRzd_LD7dMFbkAPIbZMbJerFxple1KADBsadBuUZYYChDCXzx8WJluVqYdoI-jyg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 -  Qué es Vue.js",
+     "duracion": "0001-01-01T00:02:42Z",
+     "token": "YcKrwjM7M92smoUc2avFShe-kLhCJmzIdGCWSw2u2Gqm9cPdPqnEZZ3l416eF03drFdaaUKqQD-gCLiHIVUyEEgtCfdM7HUrlWZfQtom-8AGeRGE0oip8hwdH5AHdok-jylXy58",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Mecanismo de Renderizado",
+     "duracion": "0001-01-01T00:03:49Z",
+     "token": "eGTWVaOm9bZRp-dLDaEji9KgUXEaF3Aqhfqsoq9Bu66FD1U7bkkszRNhl_pZFiKgqFTQewpO6-ftvuUN8u7E0BY-SHxtuXrb2T8cePHn1tgxk7HwVM-6QeVgKFiXreZPDUgEQJM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Formas de usar Vue",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "iHSHccWoJ2NLj0QVYehRIX8JLtbZmz0cSfeMYDdSjKiizeYJ1qvcRXIklKFRTyhhYwZWUUM2luF_s7dcThdkM4diE5_eRELpJiauShQaEwBEO8eqBnVtCFNY65u6J-B_Gk--0k4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿JavaScript o TypeScript?",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "GaIou2i_EMvlpbL0muHWi6qKkTD6DRHMFcVQAcTugWzXDibuoOVZAXmiMXq2dlNuov4Lve-k71ctT5dwQx78SxfNwanV1EwOVDBXQH2LFIq3rPatBAkNKYOCzLIiGX3VeBNBBKA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Ruta de estudio",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "5R55wZtL1KSMpQU9yTVpr1DY6jNc0Vgc1vSBq69hpPYvCZ0I689yZ7q7L59tSSqx89e8I-69p7x85WDdgFBTfNAiDd3nJm-H0YwuE1pazp8cpjInNmz9gkwRuF6jECioMoS8dw4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "HE2XOkKiEoV0orCPc68xyGS10PkEtT0-L-4M_MongGta8FtFqUwL8czcOC2EoH-TKSirHMZBDp-qkkr41FOdV8RCAz2AUq7tCl8ca2mvQwa8S-Mwj51gcdKeODmf2pgZXNubbFw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Mi primera spa",
+   "descripcion": "En este módulo iniciaremos un proyecto de Vue, utilizando las herramientas que nos provee la documentación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Configuración del editor VScode",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "hE4ZcIXZTrA_dwKY337y9HvvdNu9R5OD42EKAR4fkHK9QivInTWZnI0sTzxowxhjICRpAg6p1yLvCXKOx7f6gB6fViyqDbI6ySnf2JLGwAOT7hqYiD2y58vLcgFA8btgb6Z-R2A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Crear mi primera app desde vite",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "oTuZWhQP2Ma8CRAYUWZXEXCduQct9WKceO39k9vtLD6NksxrIgk2q1q5U0wkb4PtElKe5lOQlkANsAhEbRDZ8PfFcHtu5SOX_HfrHMyO6lXzT2PlXZj1LGMw1wz7SvkC0mEnq4o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Crear mi primera app con create-vue",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "HK8Q_TPTVR0symsWgdta8Oa5rPp8N-lNFOJIp_G-0U0h-Q3EWCmfoOQkbJFFrNn3vI54sPmy1D_s_zcj6wkJOv3zNzd294EXThCCfWbdb_4e8mBUubFC9cydM4UBWmOa_wsG3WU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Estructura de carpetas",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "22SrET-VkApqttcazqdPPtskT-83Aa79K7kCccve71_e1O1ybgT-pa9UVUuig3dinn4mYTu8SkXUiBrMo5n7S-PGIUBSgUxXqM2Z2G9kmGU22OdNc8pLNs2dapQYlMnjjLewttY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Instancia de Vue",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "Gv0k7CB6i1VricibDHlRYvEz0cZOIJ2MYco_QjutzIvDS2Ehd_gn76lh7pavH-2QlyiQHcZzddap-wtbKTcoDDStKpN0ec4gawhr0gvPdI-tUHSLQ6_I5owKDxBcJQPTLyHnIkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Options API vs Composition API",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "vudhpynfZOzf44Fhyr5gRK_PiRoOYxGSsDHSE-UeLatg2zrXQD9lRJI3VsP2CLM6GeKjeDvdgOefHChZ1XUo7Ty2pLgvkjNrFf7gABQh3Zw2mthuBVlGiylgg4UzmW0GKFRhFVY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "uuLPHm1UqN-UlQP71OhOsQ9ZOKMShb1YlAlVvgrt0BztHI50S5XnDw8bpCNtE7Dl87VicaizPflTSDCQdRyacuWDjloREFWA9jc6OnZekFvQTUwQhIG3NnGGqvyT00_ZcY9mc0E",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Temas Esenciales",
+   "descripcion": "En este módulo veremos las principales características del Framework, condicionales, manejo de listas y funcionalidades específicas de Vue.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Single-File Components",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "Xmk1RgAzHf2OcHoWgJijnk5jxG0753hkWQcHso2ZyUm5Gr_PbvoGEde6zXtLDld-a4yx8jlZidnMQCpsHn70-pt7VnGuWtLtvfI9MIZKkArV86gya0nJ2d5lVsOshjB9ERwdpqM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Reactividad en Vue parte 1",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "pH_6YwGsG-n9WTrPXSIpQeCT2MgILiFJlVlaToEb99se9SmYFwWn2FL1B1gA_EvEe4uBocNynhLB_oOqJ00nripFLK3J_8mgKElXqYuw-2-WLbcAO59HSYbuAhKNcVXU8499reg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Reactividad en Vue parte 2",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "x1a2uDXnoDPpbuaWECkkoGTEGOaPw67j_wewDBPnErmMF04NB4NqY3XJ9umSO1eABDxuzsltLqxujSTAkbi_L1BxS9ikiYeqxumvkEtlcPWfEnkUYIC5SeWrB2IXN2K98Lc7U0g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Condicionales v-if, v-show",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "-dEQUVbPUl8GfTJ3yFxMY_ZjzVraMssVaY0qe9Mq98LCsGAQJvw4_DMAltYHTwBe5q7xHcaLnj7_A3CSYmPnd2jhLoEnIt-DYEAmUnLZKaSjWGz0AHDNNrv3j0m5ioT3K-6Rri4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Renderizado de listas v-for",
+     "duracion": "0001-01-01T00:12:23Z",
+     "token": "2qsq48SsDogBg59GDtdRbLL6Olu3ZDKb2vH360y6w2jraghv1zhI79l_CB6XR1kGocmgCXbdikrDTTcIo4a1TktUbCR38dXZjV3Sr66BsfxhvSoo7VyQA-SfbnvcW2r5khKWc68",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Propiedades computadas parte 1",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "_7zb0-o8h72df_fXhg4f9ChqMCNgGYTKWlO-Iv4q6Qt1RaKelQ9fdxYCDkkC41HAyaDyjHKzAib93HzqoPSYaz9BaFvvoXt2Wghmseao7D_Z0VsCaxSGWrevXuVcIIYpCAqsD70",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Propiedades computadas parte 2",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "aThKHoAtzA9mJZ2B6HnFktglDhDEL7rQUJXcKjvQJ5ginIWpzEPwycr9ijOiD1iMQ0Uib9mZ8hDu8N6oJal56ey-TuMcF4xfMzcwMEqtXGRzgFlsJxDBSRvhuGnTlbGVjrzGmzU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Manejo de eventos",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "U_oCYbwCW146B2ndd31rFvBwC8R-W0t2iRt77yDQFyaUg75RTyaAiTlyKMxxv2pHAW4GG4zADa_yQmPK9Vgeoali0K2yCLlqMuY7jkSH5cV2gO_WRf-xx6fUDNJUUsBNlVwd6Jc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Hooks del ciclo de vida",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "zMLqHSbu4MY8XMPRui_5dlMbWEN9RS1P47vs4rj5hCUJ5Hq86vLbOvy60P0Tfc4CcCHCxNL6GJOD7whfPstdgCMGcrqDPfbWtTw8p30FvwaUbV-GjsKqIwLlnSZGZProz2Yh-Og",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Watchers",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "ozxJeDhMHE4EQRU3KoQGclqNiT9iCVoxpTUnbu_ekkSqTCLGTmeIbdvyb3EByFA8mTL0ZM4XSK3dzkWvwkMFKhwxBOcMmIElR4WQc6F6T6xo62zWeegjQmX4NwhuJ86FOFgVtI0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "Gbm6_yPerKchnFxog31k2EXqdp-vBzjTzfuKdSfrEjLJaoNs5b4o59EV-0p9H_HivsJbtMzp36J6peXab4ZeBlSLdJHjNMDLsqQliSf1ldJWLURzrN5ReAjs1Jy4kwVpVhmGBMI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Componentes",
+   "descripcion": "En este módulo veremos, como Vue nos permite dividir nuestra aplicación en partes mas pequeñas, que llamamos componentes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Registrar nuevos componentes",
+     "duracion": "0001-01-01T00:11:05Z",
+     "token": "8SI0UEInWZcziQxy-3IBu2w3-JZsTc9l7m7-N6_TWrsj0Ywb4s4V5P3hQgrlW8MhDv5nPZmfDvgx5gT6ef0rZC_WOeG0MUL7DC7IoPtD6jmNGsTQiNoYs26p1O5zW2vRNjFyrxU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Propiedades de los componentes",
+     "duracion": "0001-01-01T00:14:20Z",
+     "token": "BN9etsvqeGs8JzprinDW18Hv2YEfpePMM2g0rZPXxOouoWS_8cobQFxZTWnyfIYUm5pf0npzPFlWrlYKk_8ef-OLarT_UfEFXqwtq9jHLJPhKMGUztyJzYQdazOAQaJIDsovxeI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  Emit desde componentes",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "d6dsJ8lIEJo-lcWqiIKwpU2EyWJxqrDi6SGnp7nfyfqAHFVrCP0xNRzeE_VrZ7ZUG8MhWAhIftqLt16YZd_FGv2M31MBStH-Veq8Esfbdqx3SLxv2V-hesrgcL5Ff-Rpv59LWHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Manejo de Slots",
+     "duracion": "0001-01-01T00:11:36Z",
+     "token": "Tk72eCs8wxNXC-ppyX8JHJSsDAAmKnRmrLov-AR1BHgYAR7jhvGbyWqSvZK4BBtkXRnD26pJSqnEo_P-SgCN88IMdoz1l6KvpmBZfSd9xh5qYVCSspqmgbcquXYjsDu1L6z9n_E",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Provide / Inject",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "KpASBzHaAacXJ0RV5tSihz5BPEuGfXJibtfEx5w07abqi_fuInP3zpcWlLSg_vE3G3xyDoNTJsSIB8NfczsPNyX_ELDBH8JbuHE-AEdI377N8_pVqFyZ_OEaKDAl30QAN98zMx4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Style Binding",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "wGERCKNiCYA4AIINmDW0x_3vMf3BiIFRNa1PXQOUVEfkGO-42t89aW0cZ7MsWU8UjqpWRcnG4nHa3KsLF3xc-84Wyh782zoHtoc58FxrEUPrp6nyFgc1SQtmcRpBAW4M-DzQ3T8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "NjFWKamWjAPjCL106cDkdW2f-U9s_9yHpxrfruM4cWH2DmxjEhez_X8D7YIEkS-EezviN0DtMOYv0tyhkn5bQ73Z46m0iGim5OoCoD94bSRFyXsdCQ2JB0EIbx59k9Tj13ttg2M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Enrutamiento",
+   "descripcion": "En este módulo veremos vue-router, que nos provee un sistema de manejo de rutas para Vue y como llevar nuestra app a producción.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Rutas en Vue 3 con vue-router",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "UU9kMCX-0JzEgv7dha8tvJJcJzHfSi8zQCs_z00OhkI_ltWMkfRc2E2at0LaTNRSnsnHBCskKWsa-rWM-clebj8lZ7zuWUcBsjohSsTxjsWObWqIRT_pghld7F0Jf0BX1TSJT4g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Rutas dinámicas",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "PYNAhOmQ_G7C6uC0QBXeIgnXi_0lNELgoGab7VBdOkrzn6O7aWhOv_NpQiyRSBfHBKc4sHQ4JLmtbT61kDJ0OzGbqN8ql5-bBMPuLOpGHyHhQSrl3q8utt4dmyNzH4WXo_GZDo8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Rutas Anidadas",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "lQhhVZdPoyBgJ7vfN4LAmXmLuYf06aY2eKN9abGCV7uVm10fNArVPx06TyfH6V0K5AK7062yeS9LDJNsNWxO9jDjnSVznJHpkfOP4gaY1B99iYj4mrwRRrILCO4G5OBBbkPm9U0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Enrutamiento Programado parte 1",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "gI3v6CmzgvajiR8ylBZXLfo7Y0NsBHFfH57E5RLhzV6mANAa8DQc7ct0Ddtmh11k1KKck7x-9ELqXHYaeZEwf4F2dgaFlxlEWDlbTAPxoVJCnKyzV5JARrekQAKmOLWUhasJhho",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Enrutamiento Programado parte 2",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "HEw_4MEJ_rMzEZcHYWiw56TV_EcfVZzRVBsCESqZDEuPthGvMZ2L-9vodO2loN5LC-1y0y2DVcaQNgv2fOz5yycsSMTLdxpD5NmRfWTdE2WMzv-0AFicD5MTRfQ5xe7EPSv34Pc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Composable Functions parte 1",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "EvIdowYVyRwDkTlXBlaAQqf9V4U1wIumk0XeRQp47l9-M-tddARwlVgps6tPXJfvAY6vcZaniQ-JlsjiRHse3jHIbCwybZn_w9gd53v3VrmwMUofXnEMUW257anE-EIyu7p9MQ4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Composable Functions parte 2",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "zlPojKx6sIoh2Ez5ygJXFcMOy7LzWq39HFwiO9WmlOziHKBr-9iSK5itt4eeUupJAwDnS-GXM_z5wX0_SxgYWGAkNAahnFEG40G0ODbxHnPWBj854BVs-fWS_4zq9WFB0kEIxyM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Configuraciones finales parte 1",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "aFSpJVd2lxzJWI2ct-AYJ4fc9TYrNxATaNkagxVOm-p-rDQ_ImJkGBmGjTlnxdNbvKhhqFG_76UysIKwXQXmoDKlkn-xkq9XYwKw3RG2K09_MfQNBTr5zcr0WCDbxMvJUF-QcDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Configuraciones finales parte 2",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "8FuF4ZLUMyB9htyOf6PffDRTGYU_yZmo_QdQqul26UJkKZ2CKT8dmd30OPaIeh6hN_-2fg-BH7xBkgIW0XyrVK3KBsjtWeNCJjxZOmWb_M3t-7uZB3pcT_1x4IsK8t_uuNxoCdM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "Ftbt4xkdPmdvRL9KoOnSmQHcXgY97Ji5GUGRW0RXA2_4BHZtfE83sJDs1rg92RCU1dgWRyc03C_0SUHGh6cB6vFADjqLsXV4nain6jH1WQCct2ygIO4OlSvFhLBngWU7N3fTQ1I",
+     "vivo": true
+    },
+    {
+     "titulo": "5.10 - Despliegue",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "pnT_reJRd0-20MXO2Y8wtIR6qDZunmUZ8UcrI-e85ncH806l1j_Iz5uDq3heXLwX1mcISCeiDgIBYmPkcyCAt95lE_vf9ng-kgqQERWrvxZjDFJ8sRm41c0yNM6H-cZqC48f-Kk",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-12-04T21:23:26.490644Z"
+}

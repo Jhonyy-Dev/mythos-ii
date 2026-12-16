@@ -1,0 +1,231 @@
+{
+ "slug": "scrum",
+ "nombre": "Scrum desde cero",
+ "id": 219,
+ "imagen": "d9a528dd-99d0-41d9-ac8e-de3a2f5505ca.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Metodologías Ágiles",
+   "descripcion": "Una introducción a este mundo que requiere un cambio de mentalidad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Agilidad?",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "um6Opm32Dk0wPFyqX_8UoO0F7ghP411wJhSDpX6tri0Uz0404yYVzqVR4lvQarDnPaKxwGCSrkdZ8a5s8dzfztNd_8F3QYXdSh4iRjUl3N2Wj9OZIPlvaLvEv7TRXtiw6xuySiU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Metodologías Ágiles",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "z-y8Dh65V9A_ZFoOGktt2atJNOWWpftLemH1A9sOgpootXfAfe0z7oLPIhlZig9U1VtomyEy4MvnaAz-t6loKqbMCweutSoc171Xg2Bpn5teKXmMc0aWWKdnpIcTEoBMZX1VgQo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El Manifiesto Ágil",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "hkjg1StrPveqsxm2szTe1HkTnMnH2EIfukb4YxLQU-SAGSjvm4gXnf7EPDzEKTJYtYOBAh_LUz7UBSMO1lrVxJStrK9GX__5kmQV-JsTJoF-8COBU9ronvRuCayCRR2gJodRkz8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - El Framework Cynefin",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "LFIPK9y9bgy9QsBzXhKe9dzo2tKPSE26knkyCM2U1y_0NWBwFEV-HIiNQXy50XxRQHQo2sZA1cJIrZCP5iRzSGVyJIfH0QthkMBSt2yaJ0sDjHkRv-tPLFcaxULpx6LKF_hbOJ8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Introducción a Scrum",
+   "descripcion": "Las bases de la metodología más utilizada hoy por hoy.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Dinámica: Graficar lo que entiendes por Scrum",
+     "duracion": "0001-01-01T00:14:13Z",
+     "token": "iRv6nnXXHaeYSPOPz_Pnvwp3pwHhv9p7EF8wHbRhEdSv42xJo1-DXpiRNikP4MFO2TJ31H_T7xbD-mZocei9MGVz0xH50q0AAcihqOfHo2oWngUmwlpXbXIGbBgfcNBoaWuWAs8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Definición de Scrum",
+     "duracion": "0001-01-01T00:01:42Z",
+     "token": "N7drHMarmDqx1gNfDIOXe9odEyIZdAZK3IUKEgEK0iev8bgQHKHmTIlkL0x3IBnq8yNjesfrl-vYlsPuEs_KOwLkEGLOUzxrHzvgK3rrOOSyW9IccOWeDHJloLEDtACG__HCNrI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - En que se basa Scrum",
+     "duracion": "0001-01-01T00:01:18Z",
+     "token": "LVwuzl5NnrUHr28Q5i8bRe1P63ymcKiB3Wv1UCY-2_lGsRciWQNc9LF5ZBjpp0wJvYoQ3w1JkclqUNQnqOBoFXVNkq1SSSXqA4G_ON6OozcPHV2M0FuTbuX3tU7a8wR0n0d1xF0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Los pilares de Scrum",
+     "duracion": "0001-01-01T00:01:13Z",
+     "token": "of02e6KxP5b4HaTQ7-Ve151c9Mk5x6-2iuzbChOp--yj7YyqwW-sDvJ1m_lwztkfYI9BdGp8A2A7yXVeeIb6gqbY7VXvplKBgL3YHclLjahfnwacmDBlYZIHzQ5n0_chf3qIdUA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Los valores de Scrum",
+     "duracion": "0001-01-01T00:01:17Z",
+     "token": "umbyydyOral-kfL9O_EcHsZJAJDxT7bkhA6Y7ketORap6gn6UeIVNji81dgk7_c4E7xt4wDdY_6kDnGsfmDpR-uU3u3e-MDSHeL1p5E0BL4PIphWXbllzPrR3x4IrG4BFpvIXu8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Scrum Guides",
+     "duracion": "0001-01-01T00:01:24Z",
+     "token": "vCIWH0vCDFIIxLYk6OjAQZHbE9Qn1R_4K6eKI-WCCGSxe-JmzqnanMFxVykhhjufEiM1-i9ibTnR2CAW5E9IYfWSUb1HB57birsMbO_cVJsLI3Wcala_e8PnMqhBiSh-NwvMzSo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Los Roles de Scrum",
+   "descripcion": "Aprende los roles que cumplirá cada persona en tu equipo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - El Product Owner",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "KlVr9kUxzo1WFCgbreXna1dU9b-a8ju1Ki22VPzdNhvudJWXv3b3RnGUzkHlzBTMtNDyz7XSFnfodPKT4_DFGKxCHxXS_FOU-6Qh3QdoxY-ga66owaSuud-jFy0iTYaCJhKr8MA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - El Scrum Master y El Development Team",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "ue5M_yh86tKpTwHfVo21tSIjH2ASeiLtSnB8CeyDZSS4Aa9h6O9EXCHCquAyPfNjNQegFvPO2_aCRbOLZ_chzOIuUnoofFW84jH_twsSvheBUthDZ7VNSmrGA6rNPQowLtDTd0U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Los otros roles en Scrum",
+     "duracion": "0001-01-01T00:02:25Z",
+     "token": "_ZIJlzxjIF-mdhW2XSh_R7Q-MAYWtsiV6ogvxq6ZByusmm9FZGkTNYJ8-IyGfxmtADRY1KjvDYxgOQYUsaCyYAFP-DUtsKZHRU-1QBMG5zoJsao7nN_APPPeuKpel4SqgtkpUBk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Dinámica: Es, No es, hace, no hace",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "gW3Nq-fXZLLXQHsvdnyT7PKFooLD9q2iUzXEGAfvnCHOzRFqmQtBGoEqeUWkxAyPwOmYp_rVao1Ir9HOLzL88fIgbLYuyZtPwGmNj2XdYkumMLh9wsuCttryY15jPoBx47DnHK0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Artefactos",
+   "descripcion": "El buen uso de las herramientas nos ayudará a ser más eficaces.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - El Product Backlog",
+     "duracion": "0001-01-01T00:14:07Z",
+     "token": "SYEmjAX7VIQ5Rx0KKMCvTIhoVX7hA0v1gH2Hv84NK7o54NZ00H8Wp7eqM88fDztmKoZKgHbIAaWWRsTgprWRJtZzmkNO1luV3CR92-b9Ox3fOSI6wc1QhEidIdVyFCQKY8QJWi4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Historias de usuarios y Criterios de aceptación",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "E2ypjlFcKp4udw_7nDGsoA6fXMper9LiphUil3IhMsWosYcXcSpuXcqD1S714AxoEptq-f1PabSMVoy0tn7sFFteF7Yay-ROgNn2_6U9W59v33p3NAugGFyrFQofqDiTW4eGm-U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Scrum vs Metodologías tradicionales ",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "DZKb1mBYmqXPZ_ar4JtpxaMqcRrVYRTHkymyjlIFQ3BqfqCq6WBC8B0ueN17kGPFoJ_fDVZYB2ehXuOHEpWEk9_ABkwm__CYB2LkEWZKOrQtlSRW221mIMbhkSTePCVGY_Gx6S0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Las tareas ",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "OnsXR0VHHRUk3z-5H1pieveWuqQ5IcXEAvyvXLDJwh8OPMTbAI24eEh-TZyN9twitDWxgCbSx4IyI7vTkqHLpJ3nU0yTHrGKRZFOjYo6cKOn4xzHphgYAfl96-sGShKkt6uBs_c",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Definition of Ready (DoR) y Definition of Done (DoD)",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "lQF3fOZaTR20bWGf3vweojbY-mWYVioOo147yjD6RU0XSd7kpzb4Z6szTIS5og4F6gjhKyFudqNcZhjyci7jHdL4qetsjCtghANaOJfFyX9fsyvz53WdsG8A-qALsHa3fpo0pbs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Ceremonias",
+   "descripcion": "Una buena comunicación es la base sólida para el trabajo en equipo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es un Sprint?",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "ngZiuj2hHK18kpDZnqutH10KL6z2FTgPxnTbWkMzMVPqRmlZER0sH2_vErAEKBBKuWl8PQGkoMDiwi40qm2fIKN6g0SeBhxpKkz7B3KOEgJyzUORyEgdj_1d6eXtw1TKWDf1iRk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Priorizan y el planning póker",
+     "duracion": "0001-01-01T00:03:37Z",
+     "token": "RjnWQa4dV6brOyp4GdYcTiZ2ExZ58Vtttl5Xz4Oa6vPNY7G9sP3DnlcQlC0mIbcbcy21bcBTKYLw8KI-LEvoUHFFJJR4hgGyIPmrW6xblVZ-zjTWC32PE9f_0uHzdykXv4uTIa0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Dinámica: Sprint planning meeting y Story points",
+     "duracion": "0001-01-01T00:12:53Z",
+     "token": "eo8J744RGBIWgaJSZFQqqlsdULuLW2l_9HX0SW61qQCiN7s9hypZALdX0lgn5eNQEpsWO5dm7Jdx-Nr4z6zfdftgv1T11ht4pHiSPj8npck2R0oTpNNQQCKyB34J8IrCu-7QVR8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Dinámica: Daily standup meeting",
+     "duracion": "0001-01-01T00:05:51Z",
+     "token": "W-EJunt-8w7V5wdZsZZeB15ezsBpsaDlI8I_DjRo_oD5Jggk5IXhsIEwg1jC0ZHth2GAuErZsL9IvVwsNZrx6rUeckd6bBd7gnAQ8CzzWz0lpclYbF1Zo2wP9cUJEpnnvjZj6Co",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Burndown chart",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "7Egvp_V9PFTTfRIcIwTFCG4pNO-qSxqWrmbFN0laA00OelSR5g0-x38SjbuMg2PYnTNQjwB9f606_r1ANwq2wsSnK3Y91Jd5LSNKLCMmHwxeAvqM2MqKpys6omPxMhr9EjDk8vM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Sprint review meeting y Sprint retrospective meeting",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "m94juXnvsrN6SN8n7rTQ5_x9PBbS2Sb5Otjb2mUEryO5s7Rs7of-ey6w-gfGPNlGh5xDWA3j1Hk7ijiFiCNicDJm7etaCqwcooahiZU91mU2ln5ecYUtNZcn3Ihayb3y2480OPE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Timeboxing",
+     "duracion": "0001-01-01T00:02:13Z",
+     "token": "-SRSJkKUhpabnGTrbaefXsr9oC0ByzT5LgDzk_aQ-loMOKd8BZcLLp0njM6mPvllYtvNJuv5Exc45N_GIme5XVAeUX7YgzWQX8eqapWcl6rMKoX_cLcx0XtdM6vzE_X-xTennec",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Dinámica: Las 4 Ls",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "-LKAiTLy-zHc775OaJIiQF5njqCt5NAC0qk085Ropp-m51bOqc0r3oemsj-MYEigysz40xWS8e89HjC8mfTZOSFx9Cy03PXXR6Cc_MTPBhu-z9Y12iO8Y0S2beFHJ31jywj2Jdw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Dinámica: calcula el tiempo para las tareas de un sprint",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "LYkyHBbKddysCv7h5z4DnXwM3Imy2-SkCBJaJrNXVlFMRvt9tkKmNtihoX3t8z2iUuGcKt3JQKlgvRzD5gfYMX7ThURyITto4YFcwjInBcJSZKIYHCAxECcahhn0BdLtBCVaXHg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Aplicando Scrum en un Proyecto",
+   "descripcion": "Luego de la planificación, llega la hora de la acción.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Aplicando scrum en un proyecto",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "JKJzeUmloddviGwVRlS_sXynPv2yEz_j5r_U1RiKtrciiTISTO-7Kcq2k5288YdWdqTzOxVhc6-4fiqDMhFMPxkcG0-NriTJqciPoCsO_GSB8DUcFT4p8gxZQ66f8fYU8qyVZCg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-02-03T14:25:32.176633Z"
+}

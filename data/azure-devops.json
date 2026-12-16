@@ -1,0 +1,217 @@
+{
+ "slug": "azure-devops",
+ "nombre": "Fundamentos de Azure DevOps",
+ "id": 1492,
+ "imagen": "896b2f77-b7a5-4cc3-80e8-c528886b54c9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Devops y Azure Devops",
+   "descripcion": "En este módulo vamos a conocer un poco del mundo Devops, a crear nuestra cuenta de Azure Devops y revisar de manera general las opciones que tenemos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación y requisitos",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "zAKy2j5bgEXXBa04ATcAhZKiGhcF3HEh61ynHiQcIC8B0lGy-t-9VVa43HJZO768aNgQm5kYBqLeqssJPtI_mNUZKMbev63k7qhC_moZ9cTvEHQ7u7MjFlTv7GpiUCoVYamlKt7sEqniu-3k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Devops?",
+     "duracion": "0001-01-01T00:14:22Z",
+     "token": "ag2udilyMk2rHlPsOjwzGByCJOypuEvbvfqGR0ZKsv5BekKCqAs5WYP7SdqIYhloQRY2TgFv4-0BIQiLSxh4fIqthmc0Qxvwx93lwLC7KxP6m96F3SLjFT8nVbLbtq81da-gow7xFzU0o88p",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es Azure Devops?",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "baUwU6ChlrrG6fYKXip_MvK8TJca5-78sNYPWd_i_MP5n6TuSZbCNqPYJU_qboFL8TRJ49hy690f08m24uIaMBuneF2zwBCdLPk8maKKZv_IoQ_p1ZwJw7hic1Rq64JJqktoKsdcx6XmG1yV",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de cuenta en Azure devops ",
+     "duracion": "0001-01-01T00:04:23Z",
+     "token": "-UepJhWBOchC4WDgz4TK-y5kqbitjreNConGlvz4hyyE_hdxlCt8no4X9uRakDbe_1ifa4TzKgNzwzA6Z7GjtRQEZOMQ6o6KQSrO9M8cJ6MVGjlCeHvqic9x5v7w_wWFy5_wUE-YK7naa-lj",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Portal de Azure devops",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "tLwDPMM0yrZ-TVGawOrTtscdq582GY8qF8QKlQRTa-K82wKaDXi9oHRf4NVltXVaFh5dj8CF3Rxs9PDn0clpkegrSMxexMhR4bIvIWjw3B6dVXLHXwIdBeueyoresjyrP0L2AD5X3tNFIhD3",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Organizaciones y Configuración",
+   "descripcion": "Aprenderás las diferentes opciones de configuración que ofrece Azure devops.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de una organización",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "-DwfkUPcXsjpX7bOP6OCq93ILtm8RbMppBu4THVEKyNLhJdoVPpFhCVqgE1zSNqXYf8DI7ICVk5pkVsFdE3ajTokgA2KulfGawP_5F2ClV8tbXLVBtmxbiOpLLxz25sq4WekA6uwtpgdaW8N",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Configuración de organización y equipo",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "YsZ46PbPxtySeCnitnmh4z2uadhu9IB1_c9RO6CTXaIwc5Dpk2mnjy9tz0OF64tSiOEaegutROXhyeFvy2FZ-YkGuSs0CfU7_OfFwXq-06gI_31G7gf-nyBxgCImjYtDv0DAXfMHpIB0izhX",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Configuración de seguridad en Organizaciones",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "Ggc1905NGq1Ry1taDXCJlejwpQIM8RDv49vR6nTOET2ytgxhYimXymzCr7W-v8TtgQUIacdx2CI9-e8KjgtkAViVo4u7mWJnlUzCEqZsbZbJ_t0qVrrdC4c7tiZla8k15pivXS5f8rz-jKzc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Summary, Dashboards y Wiki",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "kG6wuP0Cx9kVVTLg3SlwDDIAGwpzgoCNboLu3IvuC8t4yITVaNgidILI8V3I_1EsN0A2beMu3weRI4YXXGL000ulvN9jN3p6NVAtQnpktFMwaHSeDloa2sCfMeFBGiW_aofDwrCiumKh481w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Configuración de proyecto",
+     "duracion": "0001-01-01T00:08:02Z",
+     "token": "o2f9YlodCKTbqFNSTwHMVop-lEUoeWksK6F4hgTmUt5CjRPYCmMmMcNnkToIDIiW3EB2nqJHaviqlj96l5p1Rx9_OJvGcAQY379MA5MprB78HK7sqDj3gZFuw0Q1o_hzUF8fwO2Nx5j8_geO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Boards y Agilismo",
+   "descripcion": "Aprende como llevar seguimiento a tus ticket y crear tu backlog en Azure Devops.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Configuración y Creación de backlog",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "HJkPJkcMMzuSxoNMqae8lnMfmzvkFXso7t1H5RVDJ7Q-h4BlSJXqMLm_9OX9r4VLYlaXGOlQpbxeU3v_OvD-zvuMKB2HEx1ENLRN_C10bS7NJehYjFh-geNq2icQ5es0nWvQdd8UJXokCCAm",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación y Configuración de Sprints",
+     "duracion": "0001-01-01T00:03:44Z",
+     "token": "-tpqCYr45y1OEBym2iWw0_orzxIWXagYrmALYCKfwMk-qYKT_ABNth9KjbXQDBQkCLJZAdFiBREv-zFcsg4any6kP8Qt2CxqCg44eLrOzq2lrVtFUnq62alg9xcQ5Wm2P-3PIDwm-zYSfqVM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación y asignación de tickets",
+     "duracion": "0001-01-01T00:11:34Z",
+     "token": "7wMoHSxrUYJj6fRvNRSwKGbJpeEGQ44TiHxMfcbEq-71GJpTbdizIxsJA26m4ngjnJRL8AxsX9q9IT3xfWF2c1CfxQtlHup1gZeaUFojNscyFUv0G6Fh1b4Mo3XhlCqXDrhhOTZ0BP9cfzWV",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de Queries",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "EP8sUkGYCxGi4VhJ1QgBOCQadJRj6cEL_ikDZsnq_AN0Xu8Md-eDxLRW9YUqsyNcsz9l0_54RLkExwZnYjNH_rMNvRmjET_6K4vYRMYXFWzRyA02S0y-j4VMbFyRaHxOR9CIgczI2YzrG_xS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Configuración de delivery plan",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "tL9n0TVetXEFdCA3cQ74Z0T2ut01kMHKmESnFzf3EU4wkem9YHwbdrKesyR7vKLeugw9-k2M1lNqvjSwt3HNHJdsibEYhnZ-p_lsUHChlS6Crk91VanX7ITb3pEzcfRJk85FZInncEUTTDdO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Manejo de repositorios ",
+   "descripcion": "Crea, importa y gestiona los repositorios de tu proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creación de repositorios",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "E7ct75Bs8vcmHxLslr8Kx1QV_KX0QQL3lcCI63y5E8SHQT4DSajZBrSCkdNIIq-3V1EDPDtf6LJLObHV_Ih1kJzWMSes7KzTPzw0H0zjB03VFKIO4GgjsOL71-_WPtvZKj-xoiiABI91zaT8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Importación de repositorios",
+     "duracion": "0001-01-01T00:03:03Z",
+     "token": "t-eBV-nh8ztJLyB5Ttd7Os29GzOdqaIIlwoO5rR8LDEtNQTEpnIL6zjU_ur7aLgOOWqAJUZt7lAO8K61aNCFr1R098hdn9yGFszPE0a-OiFwQ6r3GK2lsbLOvqgQ98EaQPYdqibCRJoXztx_",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Funcionalidades dentro del portal",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "PC4VM4Nlk5STHZxGBIg27FSHgQ0ii02zK_ys-qSIitUZqlw06PvW6Y_vWf44QkXPtVCup9CY22mAKbTbzXiCbVHY7HrXhyMRyJJ6bAuZ3nlCYFIc_kKFDCzU77QiJI2mKQAqyQ4m_aqpSSJt",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Clonación y sincronización",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "xEG2A0NhlFmczeI0bS4eb1CttbCd2xySBRk_V2fb3FAi2puHZrCWQDCGwbLlvm0cVEQYnhf-HENUVlpNuGVV-NG-CmVwV95CoJgq-tzkDbSP5RzJk5Ap0lnNriO4Xq0NkoCPDGQiH-dWNh-o",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Manejo de ramas y pull requests",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "POY4kCwaIUmxxc_-onfeWtADhycRdtjEC0ngenPwYXahpDoRi-x0xl54TXIE8JlJs1gg-jA0X5Z1aADEhRv-iJZHiJvqri-yENtDc2fv2OKq9AaMUDUdAH2d5gIWb_xc378s0UXGwTRDp8TP",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Configuración de pipelines y releases",
+   "descripcion": "Aprende como configurar integración continua y despliegue continuo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Creación de pipelines",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "VzJt0uVR4SlLcUf1OiZrgOPgih7MnuVcspp3PLN9X6zygyLHDMQtu_G0m2lX3A2dnR0NoqNEG2Ok4uUXtyls-eXHjMwKWyh_2DNG3UuleNYjlHH5IAW6tNIKNRdOhEGgVd9nmIGjRodXLKOf",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Manejo de Variables",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "K6gBATLjjdgPHbIoyBnMX9HVxldmU-G61i2wDfPArL3XJohRsa4dJy71wCkZoR1jEKmw7vfwCfF80pFhnpV7TjfW3kRhUIC1qD_MLtK6xk05eSPmwwI94B8_ZNcosaIDyhi-0OdhNAdfsh2j",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Triggers e Integración continua",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "O3iD4XPwcADBn_lg1mObxpclDeiuuFZ5yuuqvVS5zPWeqSwKaYM1YmFfNWBNwwEpTNqG1xNPDemDabhjE1wN71GiHc3qChfSkL2-ECTMKpHmMpq88s9TpANfinepp4vGSX2sY3zElnRyHFDD",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creación de Releases 1",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "0i0roCzlTzXOTx95nnG5BHIgaYSIvO8OJGQDV3eCxxjn5cicdWRXilfocXE_NH3jnood45o350efKgvGjlXefummO4DDffK1lFyWb0jWoaIA6VjU6eqjoUSMJKoL9hK75SVWiwIdKevA3az5",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Creación de Release 2",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "0cYVj6GS6dkAUpt1BzPM93Ob_44vGRakDzNvh0WDQmGtUVC0rX_Xgn8EqOBiRknhoFm9UxY-hlxinlvbmM3sYYvmNZqJJVka0GbqXuGh5yr3wqVOLLeVwrS8jxvh8_HPsN-pjGfFiu2EViOc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Azure Devops Market",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "ao6aNM4xGLtSU1Uyx2bnBvUt4zwlv17ZvOl9odCezbVAFxNKx1TwPalFin_3htWZRg_FIL1UGVnuj51vSXxzF8Xt_DGUbZmCvyIEnd5RMFY-vTwHzxLC9OKaGh_ANGzm8ZL_5ErGAcPu97Kv",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Test plans y Artifacts",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "ceoCRqkNWn6rm8sxUBqu5nyA4VhnNSHH3snTJcDtITOVfhXdl2QzEmMBU_IURjkcTgjPMuBXH1fSnWfHuzY44IGfN2w3KHBs9LAwqbfaUF7jL1NcpF7FqoMv59oUyFWMwakTUDTibz1XVh1l",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Cierre",
+     "duracion": "0001-01-01T00:02:46Z",
+     "token": "9Q68JOEOCoU1-0suiUG0P8mlX9mVX7G3Fv6GgRkWslHSlaGP_FkXzqD2ygJpbTfcaqZaQLwTXw8PzSbcwhyAuAwO1I6DrYEjN3egMFkXROgFqG_syo4M3ejpKrc_543FoSOnmfWa7YXWLePd",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-07-28T09:35:16.385024Z"
+}

@@ -1,0 +1,215 @@
+{
+ "slug": "claude-code",
+ "nombre": "Claude Code",
+ "id": 8885,
+ "imagen": "c598aa9b-f894-41f9-bf1e-09e3d022bf14.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Cómo programar desde la terminal con Claude Code ",
+   "descripcion": "En este módulo veremos qué es un agente codificador en la terminal y veremos por qué utilizaremos claude code como nuestro asistente personal de desarrollo de software para crear o mantener aplicaciones de gran escala.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:01:04Z",
+     "token": "uj820bKgmYqLMCcNMQedyJ6wIsdJz0iLeN0aOr1E6S3TZ1HXQzSQlYH8fWhLtvP9VAFhTmnCJ5tBxp0GSnYmOD9yA8tmgtp7eiONQhmXVq-ZxkrgDQYHN_GJ4JocESmXHoRQAIk5ps6clILH",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - La importancia de los agentes codificadores en la terminal",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "v42Rbbqsn3KQPQreobvE01mhKcsTrxJQalblYP0rdrzQ2sB7wd0vDMS8ysLT-SQKllRJxr1KFTZguOgGJEW8qDEOBWPvufoSHdmeR85VaONZgI-qpQjV3rlUPI3Kyjbq_x5JYDUvDU7bd_HW",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación e inicio de sesión de claude code",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "M1rx4_jtkaQNdGRlzq2RaaiNmN3BWApOegcxV-W1KflD4_HoiTEAEEsWkFumQFaCCViuoQqaZ3izA9Mb_PhiwdF5la0jsq02y0ScIFIC0LsQc82oVDnAiVtf2SLBsrvKoRfukTDGnu1Npyj6",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Configuración de claude code",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "mOBLNu5aLYWzHAGSyDCSIQQ7CCilg3Mz7SrOaAWZuuXVwJrn5PC-QnjBYshUSIqN1iEy9O6iB3p3AZMZHDrQTdUAbg7pMuvhZ7ciFUNKb7PQ69kb6cv2NRIUjsmzFhCcuTnC2u2syLSC5MQ_",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Solicitando documentación del proyecto",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "CrKPri9VzeAM-UZBdf4Yn0WXb1MWsapGI7mJ72tM2K_A1803q1h4Z6EbtL_1dcQfZS-ptlA65Fb-ZWQCBtsZnhEu6h-vgiSTAF1TeF9Q3Sgy8SuEbvteqRekimfMQ1gu8oQvxHjuqt2HU1fg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Automatización y scripting con Claude CLI",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "YNbmepn7F9k7IIRuxMNzZhbmBeFTNDXH8IgZDJk4yWY1H7fbqgpTzHT7TrdSBaoXgpnsk0OnTYwlncf2b1722h63lCGHxyCU_XLlXWQs2TJTBCV_D-AYqEdQonuwwEMHK4ZjTsx9vCUQLlAE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Gestión de sesiones en Claude CLI",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "Ml4vetSmFw7wywRWG-KOuu74VzVxd1FZIkWSF6mzFLQTwoJPVOYNx8wMIyCDsJ_2vcfa-TIr0i3tneAbEb_JSd55S5_6rEcPaIgKG4gP0vREL0F0wOGiKkYK7tsHYyE4qJ9bF8-99OIo3jz3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Formato de salida, YOLO y documentación",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "R-cp73k4X00XL0YdjxJUdLJ7NLQ3_pb0uNQ9T-msVzAuWiwEZTqZL3r8-mtMeQ78jc3O046WSNDx2io1yki5KqFcoJnSVpaT2uZjLSBsLIguBmEEOICrY9dDq9e1bfITOlD-107bZbefn7cN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Comandos Slash",
+   "descripcion": "Veremos los comandos slash los cuales son los más importantes para ejecutar procesos específicos de claude code, comandos preexistentes y comandos que puedes crear tu mismo para tu flujo de trabajo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comandos slash existentes: /help, /config, /status, @files",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "1_7jH1Pxia4dRh8UqPov_O5lhfTqttCtZgRLQAA9jVTdpMKLYYWHmiqfWTnMQhtLmrM5K_FAlKzQv9T6Q34OlTQYI1xP7T8UqhjqA2ty7QalPX93FVfAQr6kzY_Jfonotml4hmRcc-Nfx3AJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Comandos slash existentes: modelos y compactación",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "SGTNtvVnebjGlu1mm1oFtKPF_F2a8bx5ns04lB8arlPCoqRmG-spBXrCCDo71uJiJUDylbfyuinvgNTr7fbmR3DEPg6FqVnE7qHqK1ARFjiJ2f-Cfpy-QAhaHrzqjiq38stnhkC2AxkuMXz3",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Comandos Slash Existentes: /init memoria, y niveles de configuración",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "S2Gf5MySTFAQVH84gsRs19kS57CcYUPWH7Dc1_EcxjHLvxDIuh3QvpTkA4FYMUMFrx5jsqBUSUdS_OWvdoZjZzaiaL_yxd9zucjBOz_fRdEJf-yhtpkN8YhzpaQgB0E7aSA6heMAggn5-D33",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creando tus comandos slash personalizados",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "FOzroEQr_A_ZrElGQaufvSfXKvFcy-qGl_MGDC6LwrelW5jd4sohmPpbvopi2ayap89Fh9OSF3O1pCU4p-jShlMxCJ65UXD2iHyzE_AJ-4xKXK04ZZXEbuRyXX_47vj5DI_BQA0J-ps09Dh4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Agregando argumentos a tus comandos personalizados",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "naDESuWu2MdkjSeS0k6TODPggzdeI2c6ZFbPKZ4ngcXIJx_GioLIcfvUUDBZxFp15BpTu23pfN67ZqJKpB5b3e9uN-2dJ95C_6cuIE5sYTBlpsM8Zkj0oWOeaDpZzh6nNXfV5vDpoTJ1jX-Z",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Permisos (Primera parte)",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "YSITWh1g0YO-U_UFFpmixjU01bhbXroghSNb7YVOCHIWRauzIT4wVarQOkZyHwd2ZiH2Ji6E88V1HUhLgeC9zQhWsveEx6Ea6QEyT3CmKBPG2pGBTmdjNWZcVto6M42B_AZ4IFZC7CJEx7iq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Permisos (Segunda parte)",
+     "duracion": "0001-01-01T00:08:20Z",
+     "token": "7ORDEUccVzS-FYB6cbpn__IZKGEGhXjn3I9_kp3_Q9Z2Qn4tzCt3nrWloEYncCurerGUIQVv2QJD7TeJIhQ6I8J0RPgV3yjsG5TECDFbty2lr8timrG1Tgs1cuY09XaRVbO-FhDgRKGBKFTq",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Agentes de desarrollo ",
+   "descripcion": "Veremos cómo crear agentes de desarrollo personalizados o utilizar agentes existentes de uso libre.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Creando nuestro primer hook",
+     "duracion": "0001-01-01T00:13:32Z",
+     "token": "2FXZzjMOOkoHNHf3lsoRXuzFMiGJfX_HUWuHYGuSvA-5IxEDhcgDlDWmICMmDUOHfI9Q6-Nmv0A3Ae2gbjYwVmo9elmNWJEG2nA3BFZCe0-n5vVLOsg8FlpBAt9z6HcFYbWUc1afI9vhJsuN",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creando un hook que verifique la calidad del código",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "u6m-2C0zBlq1mb8imDaHYH-T3F8D6F_ELzjUzTAqPwshslKyCA2BrynhHIrTL7CqRI4eIpZY7MVm602roXCZ-e0B8z6-341ktGRf8wX94o2Cheosa7MeS-QuM5Bu8IDNJ6ZN0UjV8PS4yOS3",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación de agentes personalizados con Cloud Code",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "vGHB6gCj_ois9tfsN1qnGszcEG3F0KAHAd795WxDQAiqTjECp3qkw7vvVdTvRXvO4jM5cqHiLWhLZwlafeNx38EiXxncriPhVNXTz8mfs9y0vMG0gw5Xgbrrpgp30VRAOkouJgc8h4IQ2y9C",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación y uso de agentes",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "J6ccROVNVg5R5lAYboXLu06_CKGq4917yzce3chLEJ21HIvpdHVFtw9tzPfM9GTPJE2SnvP2-uU3UL4CWYkGoo2zSZf4uV441-AEBoYgKJkZQAZPlzRiWJiB4ev8jpk28W91vK_uK7yB_D8H",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Mejorando las capacidades de los agentes con skills",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "hPujqE24TuKlWg6Oqrvu1jZou9FRW9tn_bFssEOBzGCgRXJjrlIAZQcerP89Z7aNk4eEhfdS3BjzvPolUrDkVD11kwJo4EDhz5aOndwlNiChWFpP3SfiUI9pz6tucPQfJiOv6i5mqMC6VdTZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creación de skills para automatizar tareas repetitivas",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "wKRxPkgFwJko3Zkn91FOOr-8Beyt_f25MP3rWtBpR9Zret5yhR6DcFYFEpvL6wmk03RqE5C89Q0b7dQ-4PTic8LF03VBcp0T1fDdlMZhO9Y2xgENHZ4FXga8AuPVTOhwxte8Ys5udZMhQtSU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Usando el skill de frontend de Anthropic",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "eCDqieq9-rmDXES9Cn5IvA9D2eWFvkhqTf4T2lT0EnI0IQuaWszUp1DXiZvVpC6fSshTcFYVOmBp1AUq4Tu56INDNu6g797Wld2By3FQ1pI32FjxtCOeOe3qNll9lsj1HuVUt2kCzgzrVE-0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Conectando claude code con cualquier cosa ",
+   "descripcion": "Aprenderemos a configurar MCP servers para que el LLM de claude code pueda conectarse con el mundo, incluso con tus datos privados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Conectando servidores MCP a Claude Code",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "IwwVAtqV6Md8xdNnPsje7r-43wp10urSxxorlbb6Km78XOa5NXO4B_viEkZ5sioTCgDK1XFigEWonjxtWNI4WYpqdKeQ6sDymeaWtfiqOY96AGC5v1M_ADE00rNjhDMaIoKqqhp2Ff5Ohvu1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Configurando el MCP en Claude Code",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "rAHnM-5kHPOqgtp6lUV9dX5XHOrvQdDETrJlJ04VH1PUG75_PWGHk3FICTHo977sGe9iCYw-S5XYGBOAqgyvNZH_vZ75oaey7IvsMRQwRZt8Yeh19VHkNZ4ORyMAEF0FsXaYi_UlYWpb9Lx1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Configurando la conexión del server MCP de Notion",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "ONtqwrkyXf0M_e0xZSM3zrPkuOsMwmNy2RcteyN2OvKyhkpTYQUQzN-4pLPpOcNAArixkre8IgB0WUwEYOQWMuG_j7WS68Os2w6FUxOFxmDuJPqeO-sftekjYicU0BSvbNh1Q4wepilWh9Op",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Conectamos Claude a PostgreSQL",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "0TGTpQL35tUXlhCpbAgrIK2y04YD9wplxva72kChGpE9SrX3cccQFhW7gxdcey40zA-vaUkI9kx-naH3v8zENNpA0DlytYbglahfeiMVxqmqb1dZ4QlPkGG7dhmccCQiXh-7ccT-F1mYQcI3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Claude hace mis tareas usando MCPs y Skills",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "D0plyTx19ZHgtkDPa7u99WV2fs7oBN4-FVif1TuMBo1LXs5FKEiHi-jTnaK2_XtIym2AF3WlX-nC8HKnto_VTzxNpZ32WjRckJTeyTO8MSr472t_1KxUVGhHhvAzlom1OSKVBz7nmfD3JVh3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Cómo empaquetar plug-ins",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "2sx7KvGWBI58E0PjITZJHX2Rm2z2Bk-MhMK1BJAIh9yZ3ftf8PwncspIn4xJfnW2g3fpAcpdL6aeTRN8wVVejWx0K8xaS2S5o2E_aImgmDbH8b4y2eAI8xuhYMynl3r_jQccHqqK9iPhbIaA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Cómo instalar un marketplace de Plug-ins",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "4X8sZ-jHkl77dQsERzfzgNHj0UMSWPCPbvyggrNdmx5ldBk-3b-wD4NgZcoRQ2VBEqtQItXGqtzDI9KvYP3VHQkNk3aOlKDGeycN05qt1aa3Awev9T9TML5u5wNZ4ikSQMIA3D78rsayD5so",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-09-22T17:58:29.590571Z"
+}

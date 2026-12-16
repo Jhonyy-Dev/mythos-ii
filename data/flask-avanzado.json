@@ -1,0 +1,185 @@
+{
+ "slug": "flask-avanzado",
+ "nombre": "Desarrollo web avanzado con Flask",
+ "id": 3011,
+ "imagen": "c28c4792-2a8d-4987-a361-0f3ced1e6562.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Administrando un Login de Usuarios: Flask-Login",
+   "descripcion": "Desarrollando un login de usuarios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida  e Introducción a Flask-Login",
+     "duracion": "0001-01-01T00:13:17Z",
+     "token": "XujfqfCUMRkwA1rzhlzuQlQIJCxRLMZ_lo1eqgaDCowP-0k5bM0K9pj8Y3RUS1v8a-34YCk1M7AKAQ7vAk4SOPqImYyaksQS259G0kzKb0mX8usf0Typ4Fzz-dcDuZu7MK99GvWZvYWWPVGTT4A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creando un modelo de usuarios",
+     "duracion": "0001-01-01T00:14:46Z",
+     "token": "5Ul70KwKK7ymaz9FuKLYDCrv3Rn3KrAs1VM7muN10bbf2u6yvKUlSVLdiOP0bLikWegnkr2aMZmJ8tNZh0_xJvqDgGl857gpPKh0YHODQUGAkl9w8cqWHY5gWuvRF5J7N1qqAEFvRK3UYMykfz4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creando nuesto Login de usuarios",
+     "duracion": "0001-01-01T00:16:12Z",
+     "token": "MAfdnTPBa2uRdx4zYQ9gF0_fOgkmCZPFObluzRDKt-NuI9J8C61j_PSJfHJdj0PECQAak_H9mFW3FCjm3m8BPDVn6rDDCTqDDH2_-wOe-Vnx7yQBUniuZJ22O9ClXFeEr1nVwlVv5rm67x1N0XY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Cargando usuarios mediante un callback",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "17OLZNgjYHuI9_J2gHWohSyaYrejwAln_ZfHFN4xkPz81asT0SQQ-_KkOuAgw0qi2MVwHafumQ5hoRxHpGEHFlYrpe3tC4Bk9Mmn1rfrtq5KChDwt8FxSu5QOAlfUc2W1m7o6FRfO_tapVvRKY8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Securizando nuestras URLs: Login_required",
+     "duracion": "0001-01-01T00:16:15Z",
+     "token": "Wjf_pA5fFq-jVuwTLiWOw_YNbxtY2XXb6p251-SbKlfrvfCj1LmGz7Cl8m70CFUOWGP87g8lrEFv1WGhIHk0gKMTvR8qo2vaAbzPZGhFYpYQdx78m7EBifCbXLra6GtJSd_niP4Y43iigSYZ_mM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Manejando un usuario logueado: Current_user",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "VxhMjtTefS24cyLNxuBNt7_x4hfd1z49jVtED06mKi97bHhUvldsDltdErqIX284wtmWzF03iiJM6wP3cJgCbGr1B3CrVTCMWKruBFtOfZGpQiPrbMgwor0YEFANwbdZhCWUySlU30uoA6fdo6k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Deslogueando a nuestros usuarios",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "ykZq4flj1DnT9n-KN3yLt_dK6qThTlGkin4q0BW25H_xk4ylUQkm_S3bErXB8lH8nfDLYb68NF4DbeHaEGmLgsXNFsP0wghDkaobNQgmpjrG97qBulBq6kaYldX_NlE9uPnTsS6e5ocKCSYgmEQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Base de datos en nuestra aplicación web: Flask-SQLAlchemy & Postgresql",
+   "descripcion": "Conectando y utilizando una base de datos en nuestra aplicación web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción a Flask-SQLAlchemy",
+     "duracion": "0001-01-01T00:15:25Z",
+     "token": "Rp8xfZLIVenTcUWThKmepNo3nnRaKm1WwcKxUKe_JQ-xVmt6XTTAhSxU5QGYGWH0Eon6DPX00gIMp0xxw1aEy6sC-zGLR6I6xu1YUi2H1zBW30kOLeO3mTk_cDOPOSteBugPdcEo6H1bLtYZddE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Actualizando nuestro Modelo User (Tabla)",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "hp7RIFwVusHvUk6sgEqCs5wbepKC0q6i4ZR_GzCS0AsW6Kje1y9W83VMBCZPRJ_eQqQ2sBSQb5XBityBuQjsrZ871hxFjSvKViLBo4s4b7LWQX8ThfAMEZyvu7eR-6qbMwXGqS0NljEEM11GCCU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conectándonos a nuestra base de datos",
+     "duracion": "0001-01-01T00:14:42Z",
+     "token": "Z6KEu6GpNFdyqajO7coqwgGZVsBNG-gDBuH818tWf9HOkEmgFX_FWeYPTYCRbzVBBCCCLGZ6gtK7-wDPTq1kKwruztQzLuUzBz31kAw8TV5pI2lahwOjJLplxg0XdfmxisIpBtFi2hdA_Y4CAgU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creando relaciones entre Modelos",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "q7gNs8Z5h7Y33rbS3c0v0VTj6S1Pg-n1lN0vkDHRjMV5SqHwuzMpu58f1OeOuEohndhF5YPhaZKYxWdC05Us9vPAC5_uVpKzRU7JK2967fJQtE8MLqx4JrS9meDw_WG7sIswGZsFQQPPHOaBLA0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Generando nuestra tabla en nuestra base de datos",
+     "duracion": "0001-01-01T00:18:15Z",
+     "token": "APwVBRnsqyJFkm2no8_Awila51hweGqqfIV5aS3jaAIfSi0LVjKTGlzpgV0QgVTy5ZE2cY5kTsO7k-xAPIFDCwQnUmD9aN54Nb_tKTsv_w_wdwdBQQMrm9x-WFrn09WwdzEUPLz8lmHRqbnMDcU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Consultando nuestra base de datos (Queries) ",
+     "duracion": "0001-01-01T00:18:01Z",
+     "token": "N47U08NTLoLyGs6ZugZQDaN7oOIlY7KJzNhfey11OSbO5iY3XBlC-o_cGkUh_nbCEILXzHp7E9LL1IfI0_gCZQjTVwlZYJ23tvGdG03YIdY9mAN7wOqnQHSn5Hdfx2g51FS3mLfXdDEOEY-oZb4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Flask-Migrate para actualizar nuestra base de datos",
+     "duracion": "0001-01-01T00:13:41Z",
+     "token": "EPGbYDfU4pSbni1xqsnA89E9fu8uuSugmBmslqEDmx9k7gkLR5NrNcHNiEa_r-gd_puZw888z-_a-zN4FdIPfe2-GGZIVaL9dEmLCYu352PfTq0HTKhrpj356AqEmiAOVkykgY5gZHouPdbdPCc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Configurando nuestra aplicación Flask, lista para el Despliegue: Blueprints",
+   "descripcion": "Optimizando nuestra aplicación para facilitar el mantenimiento y los nuevos requerimientos de usuario y despliegue.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Qué son los Blueprints",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "cgM2RqUBisDinF86NbxTLYe3bgHjmBqFzVqI2jrvd0kuPRG72358hc5V_7EABY2rGce4qzBUVfDkHaT0l368YqvsCMr1xsFGY-JVDzr_0xZzZr3sNSqHuarZVXsBJzCiTDNZNsVW5JFSeiqaM5U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Modulando nuestra aplicación con Blueprints",
+     "duracion": "0001-01-01T00:15:22Z",
+     "token": "Au4x31DYHmCWUb27voAtzmX8ZC7sxkxYwlb6s4fgfdVFfmO1lA_sFwAuBrjVzVlfts0iTd2NnpwhOI0NOEju7gekbV1VLH4LlyBe8C0ta_qv0BtEnoYz2GUIBUTSQ4FWzD00_VAZ8kzYoLrboEw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creando un punto de entrada a nuestra aplicación",
+     "duracion": "0001-01-01T00:16:47Z",
+     "token": "EK_i0sJQ4lnlwTqD124U4xZvYMIRpH3rxd_PRZOK2eKl7NtWmReT_k0SQms75yxzCZpcJkKjfGbN4YFfPHjz9bUkie_OPuzwmh8FRAueGhWPTkP9c9FFFQdMz1my4cNTWJFQrWWL3JfUrAEvX80",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Configurando nuestra aplicación para distintos entornos de desarrollo",
+     "duracion": "0001-01-01T00:15:25Z",
+     "token": "0OqP1ak0VE2U33v1VJohL3_ctYVPzjk_sJN47lfEZVZjKx0AEi9mQZkTbFiMZDf9KFTEVLK4aFD5frsel_NjU6gpR_WHnkiQCpNV_2x-OUzR_tA1s5qTem-bHcCRo_XDDyTAlj1VjQqgH9kvOEE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Generando y usando el archivo requirements.txt",
+     "duracion": "0001-01-01T00:15:07Z",
+     "token": "2_L9IiNIizMebrPptsNAxKpUcPFvBS1vvYlnHPP6DwYhEH9UOog5ZgCurlwB7_S6i7u6RvQUzE_pncWY4bKsvhfWy94VVgsWwoqcw0VtdU0FFeqL-GFo9Mx2y7IvO78ZhtIitN8gHtHYTKUJt5Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creando un servicio REST con Flask: Flask-RESTful",
+   "descripcion": "Creando un API utilizando Flask-RESTful.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción e instalación de Flask-RESTful",
+     "duracion": "0001-01-01T00:15:20Z",
+     "token": "SaOCeBZpC3XL7NwqIfIu5EuA74QF4JDm5U3poWvc6GAH1A8t14ZcuknMQItSv1aOJ0ZuXRbkqg5-me1aJbNCe9F7YpN1MSo7QHDmD1z143F-_oKLIKR1fnY5_U6q_Uy-KHBxX_A4TirOAq2Sndo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Devolver un JSON (Flask-Marshmallow)",
+     "duracion": "0001-01-01T00:15:36Z",
+     "token": "9TNP9GfGHV5evEs0wA-pPfcdMJHdbBeSWj70LYbFWcKxOKAICuat_SxCOdMd6uokwsLYeSSadAUSXP4ybeVmDb3Nl1zG3_0e_dJ8h-xHtMNP4mtCxFuGVgKImXcPCu9Jh4vhTrGIFKsiQy3zLOE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Servir nuestros recursos (Get - Post - Put - Delete)",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "88MYS9RdzFBdj55BiAdj9Ik5IuG3VNNiWCvRySnTW1nzBZCL4fDYkjLH4Q72dvTdYjXHeyaC22JZqMFrJnsySdf3DRt17Y3cge0_6JkYk39GgWKzWwliHhiPdMDpKABDynmrKnnoXR7HmSc7MwM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Uso de decoradores con Flask-RESTful",
+     "duracion": "0001-01-01T00:14:39Z",
+     "token": "n7sGDKw4GPxlcj6ZIihhAhl54GNzaLJR2gNX3UwxMKar48BrX8NO5gt1mhWWm7docZ4v1nbrLM9HcSbQw9YUlTALwio_eH6bNEgFTNWK_kqPs7A9hOTv0oTQb1P6rTdb7kmdc6zEG_xjO_L0gHE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Probando nuestros endpoints",
+     "duracion": "0001-01-01T00:17:04Z",
+     "token": "I-7_UGj9WIzZab-TlwMK0vQdEiHDhgmNcOb0X4bgcvfPpBroExAVesJQ5AGaTwGpRc-mhELH7Wy0CbDVLglQt9Pf2adNpEHFMyjg9XzAvP8Z1LV7rFYtHYQkn5RMGifeepZTnW4WZt_wy3dugdw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-05-10T16:13:04.438456Z"
+}

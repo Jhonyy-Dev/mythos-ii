@@ -1,0 +1,179 @@
+{
+ "slug": "programacion-reactiva",
+ "nombre": "Programación Reactiva con RxJS",
+ "id": 2647,
+ "imagen": "57aaa16c-d494-4db8-b6b9-bb7297afe4ee.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Aprende qué es la programación reactiva. ¿Por qué debes usarla? y cómo preparar tu entorno de trabajo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es la programación reactiva y porque usarla?",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "eXAASCAOs5sFompIEqNkFFi22JTQw74Iz4Uro0jqUcn0zryn2Irx70o58SjJhV6hABfLzAzK1HIPCDKhnwRht_nfgjupErphKtBnoOEnSCD7S1RKiFZQfIRPWfbRby8G0B7GLGWbeotfZKMs0NhGeFWT-3a5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Preparación de entorno de trabajo",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "UTZvdqzS_9RTCfnebbnQzLgWNfkAs6_lfYf-uguWRvOAEwtYiz6s6z-WPbXypWUmvy9ZZ4TNOoMExgCry8_U9pCNWWHeDeTG5hqTebhWVyJrX8wmi1Nb1TDQTLjtT1yASddvEPZ8JzrEzhX2qUfNsF2JSSxA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conociendo la terminología",
+     "duracion": "0001-01-01T00:16:11Z",
+     "token": "YvoGbhyKB8nGwdo7I_z-swapj4j7ZlWlENOXcd8Bwt_38scP6qiAVT2SVJGkYxa_loYi-QNM_DwPQQtbIjfCJbw4k9v2XfmXYQFYRfRLXwFmu_k9kjEKhb8EHnYUDY8rGvOQteNFhwZn4BzqMcehmNZYQ8vs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ejemplo sin RxJS y con RxJS (Parte 1)",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "Mtt0tL20d1Xk2VvLZVNsqsaj9SUh4TqArwxi30ErTxCAky-bpeo-LNSCGicEhjLk1BihxJKUSJh8lRcIrIBJmW6gUf1U4qQ4fRKoco-lk5gUgEgpeB2V2xRd9CrXq0_dF1bsn6hhkwwEZfLJVAybMbjYRrWq",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejemplo sin RxJS y con RxJS (Parte 2)",
+     "duracion": "0001-01-01T00:12:52Z",
+     "token": "n_pnwweHU7gMejTY-h2jGSRtVxYK-Y2Z7F8xxgrnBSY9qrD_CmEuulj_o3ix5ZPZcckvbTe3Ct7kYoOL-1ODLtVuksydO-_kvDzn_kotjsc7m7ftKtJMvaTBDmmVtdLFpae63g7MA_vrOUC8oVEnxHelyeXv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Primer \"Hola Mundo\" con programación reactiva",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "VM8Ac2lsC0-dxpRHSfhvEO2sWo4t9bm5RljmcmZvFSTiXMTbauBH8HqYBd_mhBsBCh5HiVOoPs50cb_ukujHOzWZkNnb97ae3RYjU32MsuEEZPemTLbim1Qp-uVhcRZHXOUyYthRVmpYQp91Sj1AZoeM6wwB",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Principales Operadores",
+   "descripcion": "Principales Operadores",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Stream Source Observable",
+     "duracion": "0001-01-01T00:06:36Z",
+     "token": "vju4KYfWO3CZhDyg2cO0kpBZ81CbWc39V7257aJhw5rYWXJ2IMZ1xLuNAKXd-pDWIdGXIb5PQqFlW7ENCqxSxI563eLCpBoFnt8c4s7Puy1TgkObp0UePyirNfG-pAjzhf74aXqe_dAEDSRaK56ZRgHNd4Om",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Stream Subscribe Pipe",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "vVfJ8k5qcX-vk9iFBfhB_Ldri8jk4ckZLv9kvhab9eE3fN6HHq8A0OznLxnNSaZrAPTRnjphz0xsGT-DWEMJpsWuBU8WwMD-zCj6cVf27GKci9dYlRFzP2T1K6pFbbmTLVHUd1BUaO2eQsVrGfKRPLRgyDyc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Stream Subscribe Map",
+     "duracion": "0001-01-01T00:03:59Z",
+     "token": "ijPgf8Z9n4yvpOvfQEGz9teKqPs_t7i-n6Wy5Y-R7m29jEx0hAU-XTa88diwqxfgQHKDmkta1zd1mgcZUNp2u3fKltVo7yQnFdXK706b9dJQ4moDYGOugE4Pz6GXeYzIm8-HAQH6NM7F3cWQL1EuJKZh81zS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Stream unSubscribe",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "RuvWCvl3ZNx5iqjnsc6k2Mytuq5ZS0EISy0boDDXMN7zXQghQiLPIfyRUeJ5eFz5dAD2DAaE6QLlFU7F6R0PCeBl_naTAhOO7ZlLzwY1_ftunAIlr3lWdgCXxOhG747Q70OFHu1SuZb--tSNqgyP1niINpRo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Observable y Observer",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "OVOlSIINs08L8WgiCaxY3q5-vUDUyTf1E4mjIuC62iC0J3POkjSR58QV3K8S0wJMvFJmOQZgwLRUfrbzdoxePYEsfutd81Z65XhB5qBd3SyAi2YqFRHCQUPlDEvbjK3ngM1w0SI9Dyzc8xDPJWYmf6UfrW2x",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Subject",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "cVdlV-77XRBFfBbEZF4_QlQLh-WIpmyZ_QDLLTywsSqz1Q9rUH0gkyvVj_I-CkDP_DewXyVfLSYtypN-dnHt9PjCUVni1p7ZzmXqaNSdwyd9lYV1ZAgeG7VxfzfFkt17NmhiYq2TcvbxCeuhUwxnIaQEBMTO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - ¿Qué es un BehaviorSubject?",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "BTXAC0ksIAxNmCDDa7TDkuq22WsLtBNHLlwLF0Y9nIfTaE-YvcPz4Gtitmb4Zu7CDKsRKPgmRmp11iuTcdt_4r4GMpqvx6SSaVcDE_44PsG-8g0roAAwuEExOHmNh5tS2oAGwCFZBDQWgyGpN2kswMXGu4um",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Operadores (Filtros)",
+   "descripcion": "En este módulo aprenderás a crear y manipular los datos procedentes de un observable.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es un operador?",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "wpJOo2kCD7chF8YVecH_Gj3WQtlxTYSOnK9PB89-I1FpBxsD1Tys_1n134uGoazy8sKbLimDoObLSCuZ5kiNNqqwGh8cp7b2w9IE5JTPF-u1kI2Ffb2OAKQVjq4ZpTnBv_8tEeZQ_02AooyQfjDiaWkyrJbO",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Operadores de creación: from, of, fromEvent",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "owxbvKneUj5l4tgNWAMQ4iv5toZlWPzdTFrtfKb-36vBDXesrTpO7wMm64dECN2wsJEwuByAhVtasEOsf_Mv4vrsGXQt3pjY7ucEFlcIcchs2Cu64e8UZpTV6x_W_VsTLHruZXNHOz75U-A22L8Nmm3YOMw8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Operadores de transformacion: map, mergeMap",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "y8aPSWzdIiOuMOBzp-XTBzjOt62GCHu7PFx_eIEwgIU5YLTdJcdNaqfJ7-l8vKBX8E4RTQ3NC5jttomVkgkdmUyLWAT5ZF3fInQiTBFK6jnJcwG-HX6F8PW9qjYx6-1KhhU6rRbCCuY1jpNbXehEwhIXM1qV",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Operadores de filtrado: take, filter, debunce, distinctUntilChanged",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "u6jXcazBkfAkfFtQcNoFZ3rCNtoL_66HHA3tDaXgmYReUdjPLtxBeCqTG_veWsrvV4-RrJSOksGQXNG3gx2fgZFfFNRfxOGcmwbT4Ws8fQwIrRyv0Ee91ol0VfnWj2ns4tJLvAN7A0yp9itN4HKv3mGWoIga",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Operadores utiles: delay, toPromise, repeat",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "IzsNVbVY3fgJRuNZOUJBVZSs5Nxcm6LO4-5LpKjBL7GJRN1p7rXGw0k6-evq86D2a25IRL4T7zzBCD-VyFPMs5Trn9WWKxR3GUt57o44TGRiTFB6z7xr6KlDOWFwCQeRuxCWwCzMg4CVObsBIu0dUqoTfEPP",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Ejercicio práctico",
+   "descripcion": "En este módulo aprenderás a aplicar los conocimientos aprendidos, también a compilar el proyecto para llevarlo a la nube.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Highlight",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "EiVlE1dIH9q2vOswnME8BfDkhU7P1Y75Dd-UMIEINNCR_BZUt_xfrJhIBc8OvnHr4msAFkIkjVg3X5Bv0PibLivXdOg5XGRUIiyy8BQbx17_pyXAINu4UcPh_S8t9CUeFvYdNzPWZh4aKeMqgHsGtcR5mFSg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Colors",
+     "duracion": "0001-01-01T00:11:50Z",
+     "token": "5iIDTsprQvP8CnV7BsMe_JKdPp6ZGThNjiO8CXqcHcshFR06z2AjOcULERpVqtf5B30H1pi-xdRCo3Les8IDRX-P-akeFqnLZuUamCR1NsODU9OeVhWluaax0L_RoKIveVc7qjqxLXGaisTM14cMVkYZj4NK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Click color",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "rRXiKWZoLz23nyGbgMUYjzjUViaUgEBQC4SshUoLGjThB1Q9DrXGHeNMzS-UKlNGy1vSVIbkYiPyqSRAF_RCcOQQo2YLp3HHuoR8lcxqY7-jVg1wAnhVC9h5xvHHoYLug4lH99kNDQwPfBSBpobDk6s5kmK9",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Change image",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "uskAfutdVCSv8099dnD3aUbsb5JKY7N0hfqWq43NAOKloKKJK3FDzOOJbEex5ejrqKGgSESAuqUcRnCw2suqXnHRV-Ix4uKBGtcPofSTDXazXNgsiocEsEPkIjFOodXjcm2nBoXrkFuoqcOACUNIpp9KNmpF",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Build deploy",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "Mu137Gn0CUfns9rQb1JjXdShIHDH2hNlnXTQ3SZfhHay6h5U52TT61-oR6NRUT3AjW2dRnMPbIaEUEZp6xooWtN5UxhWRyYP8ZDN6LmRgc1WckTQlVLo7KOAarsWQlovjFLTKwStCa3IWLODv0Si_rmpRuWv",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-03-09T18:30:42.286928Z"
+}

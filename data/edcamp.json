@@ -1,0 +1,79 @@
+{
+ "slug": "edcamp",
+ "nombre": "EDcamp XI",
+ "id": 10468,
+ "imagen": "b17079c2-45ee-4be3-96b5-57cc1004da36.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "De conocer la frontera de la IA a multiplicar nuestras capacidades",
+   "descripcion": "Programa de conferencias por la mañana.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "Keynote EDteam",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "Estados Unidos vs. China: ponemos a prueba sus mejores modelos",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "Crea tu segundo cerebro con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "Crea tu empresa solo con agentes",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "De transformar organizaciones a construir sistemas confiables",
+   "descripcion": "Programa de conferencias por la tarde.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "Cómo transformamos empresas con IA",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "Crea un agente en Copilot Chat con Agent Builder",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "FDE: armando un arnés para agentes",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "Cómo evité caer en sus mentiras (de la IA)",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "¿Cuánto tiempo te queda antes de que la IA te reemplace?",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  }
+ ],
+ "creado": "2026-08-24T10:20:07.968873Z"
+}

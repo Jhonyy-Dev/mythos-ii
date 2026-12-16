@@ -1,0 +1,85 @@
+{
+ "slug": "terminal-linux",
+ "nombre": "Introducción a la terminal (Gratis)",
+ "id": 1723,
+ "imagen": "fd3a82f9-16e7-496a-8e05-b3f5ee4b7f93.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Usando la terminal de linux Parte I",
+   "descripcion": "Aprenderás a utilizar los comandos básicos para entender los directorios y moverte entre ellos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a la terminal.",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "qInWATDFrVbPsfoqc-uHcl5aQxZCdoGX6W2W6wCryCoyK6jBOkl_i9mrGkF3Gxfnl1TmgfKez0QnfypQclmuQns0bsYwlEDQG4d76gd2nT1kMEzaLnB5XomHIlMHcZDJdMk0m3NY5N3jbY7i7qc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿En qué directorio estoy ubicado? y el árbol de directorios.",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "7sSX92tv-5s23CUy-n0af7FIoh5Hfs_uG2PSdCa3wuxrjGSQQZINV_O5CdTtMJ9yiJjyG2AVLxGtaiSjIQTkwcBNVDpUeERmBVcaeQy7ny4GT01I3rmugb9Kd9V25mBQefTtwcKGRHCyJ4eoRhY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Listando el contenido de un directorio.",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "ewpaq7eJxRbw2__uilXetuv4IkMKSy7__9WPCuS-k1Z5ScF2JjppkUWf7jW9hF54eN_sW3dQ3RWsCXp3gXH3RQxDNk3RsaM-qlrnpv8TBoQ7-uld5386ZISesxjid7mUxf0OXtZmN6XCzzWguE0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 -  Moviéndome de directorio.",
+     "duracion": "0001-01-01T00:12:28Z",
+     "token": "YmUWAy48NybYcBMujmae0XExM6Tuyk4QS-iakEPaPgDpLji0eO_y9jQAUNQKp7pSRH88rr6y8-kd-bie6M3BvnVRnt-ED9bdqpAdn5V0KTaXqs-v16HHk-kqeuMMkPvU9ehv1DMMlFgUrnB6n0o",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Viendo el contenido de un archivo.",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "65lIf_kPJF0a5HM44tLinsuaGlWHu52ha8vCvNefGgl8hbYirHYF-C-dHxPfYuzT4Q4V6GB87SQ36Outk6c_59_S-qvo7eXgvf1tuCa9ViYFg3mqWyFGNEWAf-qitDcQl7ExWF6_7ykGZQJbwlI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Usando la terminal de linux Parte II",
+   "descripcion": "Veremos cómo manipular los archivos y directorios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Jugando con la terminal y convirtiéndome en administrador.",
+     "duracion": "0001-01-01T00:14:18Z",
+     "token": "iZkmgSIzPUutqVA4cO-q6hcpeJPUXWejTeoM2T9pNS0m6C0nerq0JyCqHKlbzIdQfWNB3jwV_IY4Ia8Gm9RnIizp9k5n63Nq-qpU7e1tokkl56DTsj1WQlZzeNciYgEaBhjZi1csk2iX0oApPKI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creando archivos y directorios.",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "4v6Q78DcC4R9zjrY77phVqkxXaNXBCv-KoTOls_wlMPMApKJRVZhlohz6hr8zLV6oS6MnJhM8DOGqfnPexVTnkQNYCRfboPZR_LH_6IEvdUz_j3KUYERUaClb851ib5_jlDeEf0JXHIyFd7ojJY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Copiando archivos y directorios.",
+     "duracion": "0001-01-01T00:13:43Z",
+     "token": "g12hbFScDLG5Zm4tsUTD4FcJ5XEM5uLSB9UCxqG3RNy4i_nrNhHOwtn6j7uIvWYG-8ZYWverNdXbH8Q5CqpeitdYyRw3AA-worCucNhxDozq0fahZieY1iEPaUP8szfFUpx24GVD7qojzFm7DpQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Borrando y moviendo archivos y directorios.",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "55lgyqrCovkZpyF9gjrYsP-gSnKNvcaSbTQjRnNovIyudNEC3Jl6qH2r46gzqeKB3J7CeVt8fNdbhlelY2LhrVY6o4wwhTMXBQ68UQj6pIBn827asdUf6ExWqzcLetyCH0HKFhY5r1JM-WtDMiw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Buscando archivos.",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": "XW81O-nEIZXded1DFkmcR1YkPsiXXbu1v4hbiBuSv7oD_8ZP-vcIdosaSEr6GgtC-5XDf8JixLukSmR5MShOdaJ66emnd4TLTkYUYhchx2r0w9zqeXMHfEbJ9Iu6z-9H-WGIhUhwZo_TtCSjNNg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-08-30T08:40:39.851216Z"
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "ibm-watson",
+ "nombre": "Inteligencia Artificial con IBM Watson",
+ "id": 1987,
+ "imagen": "64ea23f2-e4cc-4d00-a2c0-cf862475c50e.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción ",
+   "descripcion": "Aprenderás qué es Watson y cómo funciona. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:11Z",
+     "token": "3HjaQ3DLnCWPLALssZSuCca3j7BK0P7gDb-hY6ut4MJ8bxcJgj0Xhi7cJvO9b2x13GbVJbvVVs-KLS-lKY1MMJTeOjA8J4P4XJRzvrbal3Qmvlxo0j5kwwKLNEY2WPr6dlaQMZObW83tWQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Historia de Watson",
+     "duracion": "0001-01-01T00:03:42Z",
+     "token": "PIBwNBdWfbRKv4LW191Oif-uVBfPK3P5aGX-cCI1YzvU4fO2RbyNE9zPGqorjsp98s4lpjIZpM6e9JRCj3OMZ5jHCL9mdgDVN2DpmKDDIyHATKhwtX8Dzg73OvltdJp_UIsfFyheFKGVrA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es y como funciona Watson?",
+     "duracion": "0001-01-01T00:11:50Z",
+     "token": "-gDKzPhiZoTvfBPTGPiTVuEbFBXVfMfYOtiZZSycxAqiGWP9ohveMttBoUUZBWJn7agIUfcrJ4Y9FrvwRU2WinkqY6Fm2KMxdmRhZd4wJqy-E4pEzEo2Tq5uK1KZOYFwtw1Kzl4NqPJpug",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Catálogo de servicios",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "5IunGrG1xgPmbcFlwLTJRcBKuZbfPjNDDa8863cDI7HiZKPoM812x1ZVtvMqlmeq0VlwDIyOeqVsSk7TrpvKCrS9yP3T8DdTWVAMjo0AW46KmELRY_jtfLeDayg204tQebvUx8RPQaAlgA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Demo proyecto - EDybot",
+     "duracion": "0001-01-01T00:05:29Z",
+     "token": "6wT_8hGScKp2sQu5jD-mASk8FhumAJsVVtUvaQhgsjtYGrCOr0Yjt9oskJWgXTYijAYdLQR-v6fSyFRLTY0-AaN92vp_ZPpwdHKwYJiGcjSakmws-1TRjZqsD-lJPodEnGa2HKjFcbsoDQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Configuración y primeros pasos",
+   "descripcion": "Realizarás la instalación y configuración de las herramientas necesarias para el desarrollo de todas las actividades. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de cuenta",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "uhv9QnXaKXXoYUM5WqUTog7ORPuFrvJIkoVffRgfSjFVaWad8ExN_MgtWkCu8K7mBaQ3YtznRyLkTE1edxbYGFsPY-klh9Fl5RO6SX13jDV-8aKda5DTxbXz7WEJ9WBMD_663YAGaUmAdw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Instalación cURL",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "ttZhzP6uWUfVghYfsKzoKw3ZARka9z6v0Ywo5-xwd7JhumB3pj6pt8zP7maASlS0zZLHM5Qc-eC5hbQp4ANcSZOsa4hqPYyWmp1klBDyGyD2xRpsA419Hq1lfWFzKVNNNdilqXfE4sq62A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Instalación CLI",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "Q3tO6cdrohxmv3PMwZjLssQqk6mZsnO102p43DIS5B9a_A7n-ePsRAjgBu3Jpmpf-CBEMrUERXi6mjvaSWhp9iPwDqfXE7RMjxCWT3IMkIA0KmawYu30Gp5T372nM8yL7DD7C1KQ3mKRZg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Usos de Watson",
+     "duracion": "0001-01-01T00:18:54Z",
+     "token": "nMC29RryvlQ5zdBDjl8B8qmRjbKyaznL989kEoptOsgRg-zOYUWKbP1Pw55wX2ezqvVWQkmcOQZnRDXS0KCrqk6o9LYov39ny2jqi1TY98LjmUQxJByZTaR-QeHy3JrT3Fusth0lIEWoOg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Primeros pasos",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "Z-r8VpDBk1DqA4VuxfanuKzb4se5I8uiufr5P9yqmCAR34SfEvGuDBZ2jA-wKjjdJWVReTYwpdBYVKw1N_uBM66wlodYtODAYLhIM19ksoP2E_uiCw-v12-J6BOtviVq72vp-TP57stSwA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "El conocimiento de Watson",
+   "descripcion": "Entenderás como Watson Knowledge comprende y analiza el lenguaje humano.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Natural Language Understanding",
+     "duracion": "0001-01-01T00:14:12Z",
+     "token": "vZn-agkMc2z07iQTOIeF_4ze46_m-19Pzl0WVruLEvixbOxGsuWUDFUE7TFjzKOKsomFvh6sXdVFwOfJIvd8xV4T8TsdSG6gzfhPpI-k1QbULauCRYSFDeN4e2Q7VfFiXmMHD34eYhuAkw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Práctica 1: Sentimientos",
+     "duracion": "0001-01-01T00:14:06Z",
+     "token": "fD1TO27hS2ZYHcZJU4E5fTZeJKullloWJq9Z3JttBIpLIvLMsyXzbX97-NVMIl04o7BeziR1UbPRgi8efzXp6HN8S4dnNbXTegNPYj4Xjk4UsxgP86N5TORHMuPXkY5nzPLvjq4qOOfXjg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Knowledge Studio",
+     "duracion": "0001-01-01T00:11:25Z",
+     "token": "fxcZ92b-gH1zqtEH5qMSjX8CEBc-x5db-FP9HqyowK3f5c3ReW0V3KiO5mr-Gv2u33sPzH0p_OZnjaW-frMINGhO20tiA1prXWfXfVZUomihuYs_A0jZG_ozZA0vZY26ezGNXA8FId4k8g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Práctica 2:  Creación de modelo con Knowledge Studio",
+     "duracion": "0001-01-01T00:16:56Z",
+     "token": "4mGZwR-p9_19jZynOr4Q4b3CTPZAoR99p1keMqMiIfSJR5RK56-HStluSM9NOAUgIOdF59_hPJcDIqrKQPxs5djcH5pRVVBbDxvL_52uoYLfgyAnDuNR4CYhOf2kvECFa6S5Tpz6hd_Bkg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Annotator for Clinical Data",
+     "duracion": "0001-01-01T00:13:26Z",
+     "token": "KY2d7E_xzia51e-s3J6W1W_UTN65sObjb6ioAeTInzv2D6GjS4TxaRnSc8Hqh2fkVTWZ-G3OuXjrGdmlzsoGwHIcEUGzo-iTMhjgU4JZfNjJ5YakKNYPJ9n8eAYY0LVc6v1d_uF8zDTjfA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Práctica 3: Análisis de resultados clínicos ",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "b0p6VAGESqvExY3DQy_QeDMw84u-K8f7H3kF3pjMPIFeql7TgfNNe8cPVU3Y8mQQ4F0yGeiYo1oeriXYP1Z5uhqD2NMLPC75tn8loRAQmtJ3YLP5Gbcomwq3zSonivViq1psJMqc3jC9wQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Servicios de Voz",
+   "descripcion": "Conocerás algunos de los servicios que ofrece Watson IA, para analizar el sentimiento a partir del tono de voz, conversión de texto a voz y viceversa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Speech to text",
+     "duracion": "0001-01-01T00:13:21Z",
+     "token": "_LCXkoc-0oTTRq1KUIw_zajJMuYMTzUi4xF4ARyU4A9oZg_i4_Xf8hqdsierSNR6goikJfRGtqQ8dMN696XSLN6h8KHd1p0Pj6_qMC5VCVrz_539Mtyq1EJyrrgtVmrPd66ISghrso0ULA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Práctica 4: Watson escribe",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "aHezUB3VN4pYHJ-1HGOW2UsUTUeV6gBZ0IyPde3L6i2a5o6uqtbzmtnV2JHxcUGgV1SZsYSHtHBtOOpC5dJDGSQArJfkJMxOWi-av7ybu0E_OxCGa_Ll8PibjGBhTDOAAkA4eDsNCP-P-g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Text to Speech",
+     "duracion": "0001-01-01T00:11:52Z",
+     "token": "igdDS9uWHWxZe9NTGotn0_j6T1iflcysjvLFKywOQcvIUVsmxFHUUgizfLyLoDwmO1Ggl5OUuD_BNjFSPEvsrFsEoaxrlmP4znry77hQHQiT3C2OjbktcJUWP-7hfoYAwOF1E1lXatXgYQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Práctica 5: Hola Watson",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "QXq7_PKtOEOtl8NvuSMsLU7eKp9A74sNkNEfHDTc1WSasnjwjehtyESzAhVq6fuxRoddy1TtS7PrRj2Lp2Osck7-7AJbUrBcqFnRId8Sczox9OzURENPxUOzcK9_qYEElNxouUtn0R_6ig",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Tone Analyzer",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "KnbfZeeEW5jDlvyev2RkYH4VbaU3Ir1yjHMgG9mixG8gw-m8Ej9YeP3UQ47NVgcdR74ZEYy0CCZ4-LB_cnc23p_3Oglm9KtUe3GbtvPNPpLmkmtLu_XxHfpxFC5UXKywzl5354N_lWbdtw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Práctica 6: Análisis de tono",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "mdYVL-rJzvUKUycChXRIJxKHlcBPArqf50oPsgyEjI-tOVMhrn_4xswFubjDht3KOSkUBJpAoVRSNxvACsPC2tccDhBgA3N4leiAeYVh4P621kbluZnEQj6zLAtnBydlTej16gmsfcgZIQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Construyendo a EDybot (chatbot)",
+   "descripcion": "En este módulo aprenderás a crear chatbots para atención al cliente sin necesidad de escribir código y es completamente gratis.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Watson assistant",
+     "duracion": "0001-01-01T00:13:46Z",
+     "token": "ZCbyhq0aVBEhc91NUvIzE672begV7ehFuPuzhU32UuB44u7n52JuOquix5PUYZa8ON81TtMKH7s680FpuwidNlPzLWJfXLucKNItj4DrqyaFYdj8uYmz9Sc61aav2Pd79GO8nejzdKXcmg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Intenciones",
+     "duracion": "0001-01-01T00:11:05Z",
+     "token": "AtsZSatUtMMfNipDN9AlkHg2bqX4cBTyXZ4LlnA8wBbMdTOf_WzmNbHZciYJBrKrwhj2EeQJfHxQDtGLmPgbQVAbNy7lbOEVKNhpaQhEeSFtYXPHmWfChHiLGKxErN_088szV3ZkvSBawQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Entidades",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "xzbZCk-WA5oHI6dmEpd3C_ayuzX72twpFvNUIsV_ObZ9RrHzWlQzoZiFEgIigKPskYmgYPu7ukfRk8K1JSFjsK9We-pzuj5-YUO8Fn5FSSylUNNiwCwVRUKIDc4YufTWmQpL1vo4g722EQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Flujo de diálogo",
+     "duracion": "0001-01-01T00:19:10Z",
+     "token": "Pf7dzJBUshqi-MhPpBkyzmLG3pWpoDXdqe8YED1vVPmpig1mvUKcbCD7IliclKxpMeDaPAQu51TP_NQF13Nm1HqsHk2NJpuyXNmYyg3JPYnQHMdzpHWPuUu33OMBrDCacB5Qn3I1jI-s2A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Integración (incluir el bot en tu sitio web)",
+     "duracion": "0001-01-01T00:18:42Z",
+     "token": "Q9Ijq952Ya7w-wJD6aoVlFl6Gku-JOUuokW3g50s2jHxDGcxEM8lWs-G1OmjXoqPnbLAghQ8wUnEuLYcT5Uc_LsIaIr4LG8i1rgHGjLTgOZqVqwMbaA3TY6rquPB_BVQxGjGf1DlDLuGyg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-11-10T14:24:57.001638Z"
+}

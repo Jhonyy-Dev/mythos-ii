@@ -1,0 +1,161 @@
+{
+ "slug": "finanzas-personales",
+ "nombre": "Finanzas personales: ¿Cómo lograr tu bienestar económico?",
+ "id": 1294,
+ "imagen": "4c6fa20f-831e-476d-b493-65032b7eb07f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Importancia de las Finanzas Personales",
+   "descripcion": "En este módulo aprenderemos algunos conceptos básicos para entender las finanzas personales. Asimismo, conoceremos cuáles son los patrones de comportamiento financiero que son los más usuales en las personas. Finalmente, daremos algunas recomendaciones para mejorar los patrones y educar financieramente a las personas hacia el logro de sus objetivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:07:53Z",
+     "token": "BofXebxO6zAwnJo16wZShDNnNALis0eFz7m_ejzYpKYDorGUzXxi_WtES5zFM4MR890H6QHggT-9yaT7KO8Yof9MBhXZDhDhYavtGLCbdOZUasqa8haeP-W9J41-fipzIHaP_4sHI-K2q5LA6aDO_ay21g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Toma de decisiones, recurso financiero y plan financiero",
+     "duracion": "0001-01-01T00:05:08Z",
+     "token": "Jp0nl7FcMf6TL2-BfMJNxE7natbABZFDBGCcrgbkSli_rBr5lO7MBaAXwkGvwmKXPRgjv-161zegR0P13bUpswEN6adKUeSkfDysDh2i0ey7nm_fY6eBeqRX4FMDyUBx_oGZPeDrTapkI2KmUq8uOz4-1A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Activo pasivo y patrimonio",
+     "duracion": "0001-01-01T00:11:14Z",
+     "token": "9aw_-7SaQQWnqFRYd58-0nL2iFBiG8VrWNLMSKc00zeMdydI56viYyhlRzNAsSCiFcT9tos44f5G9oogUu2sjAIk0He6kdGmw0y7LdFE8JCpRNIgIYQkTBw2XHOX0x8-yD3yc5TpmTjIjmmREfDmGxqVIg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ingresos y egresos",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "olaBQwUFa_sbMXwjT_qC2Zr3MUYLw7MYybIzGhJ6QFsktL5-i_N-dzEEQT8EshAv7GA8QFdOcw8-3Q-CpSXJw-RSyl5lZip-VHWn2VBE80rzU1sJ3YZ6qaikAS0vlueT712vUgVRHNNpF7mccmCupGaAmA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Patrones de consumo",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "81So43PKhlOnsZ7EVg97RBLz8Gti3PrJXbXElehMeaJYxQOJUKmg7C-PaEHFLRxFlgziwKVapTW0GoKg6SugkuHFkNFho2Kj9rWtZ2tFa5kTe4ka7qBCRYS-9ePYm5qAbR7sHXFYi4SYG1XlhTSQnl23UQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Cómo mejorar tus patrones de consumo",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "SFDPl-U6vGzZmlJQwkGxUMMA2yf4O-dC_qxJ4a1zJst_hqlvV5ysHHvY0fXzgpfvhwrBt0NhsuBmWekxKbBzuMTqULReA1iyGxBKVgYjqx4b2XVZO8y8ixykjVDhxjRtN5nbq9tBRQq2Umsyg4O0KTxzzg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Construcción, Control y Cumplimiento de un Plan Financiero",
+   "descripcion": "En este módulo aprenderemos a construir nuestro plan financiero a través del excel Sheet. Asimismo, para llevar de nuestros gastos tendremos que registrarlos de la manera adecuada y a fin de mes verificar el cumplimiento de nuestro financiero. Por último, daremos recomendaciones que nos permitan controlar nuestro plan de una manera correcta.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Elaboración de un Plan Financiero (Parte 1)",
+     "duracion": "0001-01-01T00:18:58Z",
+     "token": "v9lPkZE9wHenI2Rcy6UlIsXSbTHTFMmltGWKD8NbrurRrrmtdoElPAxKYRS9E7h-yfm57dGluQ5jMhE89MrPli8MrSt7lAVa8onys82GtpoBf1zKOA17HuQInszi9J7sdA4MSEA8p2s60MgUntT6BDAs3A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Elaboración de un Plan Financiero (Parte 2)",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "kjgQqlAexWUAUUkLq1eX3t8epLkQA_qwbl9iIbsy5Z9qY-SZkkz7D852iApkokUB2KdqIuGnEcHG6wCeUaKFiWVX2xyVbuqzTAQyYJvoa24BG94AhWLZVKKk91ynr7JfF-4roqtglhzPtA5Lbftvpog2NA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Registro y Control del Plan Financiero",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "n6WCr59Hy_7OYS9_rtKQ6QlaqJre3cbhGTxY1z1VuE7KWKwJWfnuN9tGrYBKX2W2C-so9f06gxMRJI5CjcCUFiJ6IuzilP4U9CI00czF5gOOAnLQom7yMnZYciEU5FpKIxDBQkvxdmqIHg2TMvO6TRoiqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Cumplimiento del Plan Financiero",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "Gz8GRbcW9JsgPgyE1Mbr9eRpQrbo9DzcIMYeHQHvm37DUgHqb3pSCWHDp4mkPxLpTBbYxhLE5ec8EQRAQRK6Dh7jE9bIVntlkUBnt87wMEIPKHDzUPjgOYfILh5hJj1KeEq9YI4Sx4uqkTWx1Y-qG4ZF5w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Recomendaciones y Apreciaciones",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "F7SZ870g0YnxxFx74i5CvIjVaYdAcYbpTqbkET2HJ_9XMY1_HZWG5OgIARdPA7b90Qoe-K3ZDpwVfr-WURCX-8eWaUck8NP7K2lLco_Uzza32ylmAeL4r8u9Cg0rsalvhuBru91WmKlEZN-tOUt7dRzLdw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Herramientas básicas de Gestión Financiera",
+   "descripcion": "En este módulo se explicará algunos términos asociados a fin de entender la gestión financiera al momento de solicitar préstamos ante instituciones financieras.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Valor del Dinero en el tiempo",
+     "duracion": "0001-01-01T00:19:11Z",
+     "token": "080mg1FUXq5iyHre1bJzkkJtZFMUA6pSWaAHio094vwWgsOu4NuNPa6fHsQjNl_LQroRIwecjivxd-F6eBI5C7eptmkFw3OHjVQvZjCM2GKBKhdioHD2BkHq0IoAkXNG9q60RUhp0z5SieIBT9flvL85FA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Operaciones Financieras Básicas",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "XDfHPVpBiaJdO5oH3iRRomRhuSkxjPshUeGJsheOtT44KHdItFV5djjxn_-eNhvmLfiV1ut4hLANgQYunRXgoJK1MP1OzPkvcLFYFDpfyOcjugNCt0lyrYSCEdTaPC2dAIB2_jABCouvYtECnsIcbYDv6g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tasas de Interés más Comunes en el Sistema Financiero (Parte 1)",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "kBQ9_v9Yxvx3KhmnJugVSH7TaDmwHKdkp09f6qo6cLiCIio6q0iXQmeZY5Mw9QGixJWzVcy6G80G_EZ3fU8QCMcssQLwjbWlThOYoGeidiUyMQToDFFlLdHLsAKdHAzJ0m5Hpb3bFknHRX1pG8UDNoy5mg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Tasas de Interés más Comunes en el Sistema Financiero (Parte 2)",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "xy1WWQw59PaEglJrLqEwl54PBFBFBxIlRyutFuR6fd4-UC81qsTzal-q6ICCaELebKsh11IUFaCUsEdxv_nfraxbrbsDvbJ7340A3SstJkEpnZlKNtFirh7qZFvTBViRpxX33hQr6yH0yHAcf5P-SXjYjA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Resolución y Evaluación de casos de Operaciones Financieras",
+   "descripcion": "En este módulo desarrollaremos algunos casos de operaciones financieras comunes con el cual nos topamos en la vida cotidiana a fin de entenderlos, analizarlos y tomar la decisión más adecuada.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Crédito Financiero a corto plazo (Parte 1)",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "zWWjQUfn0WlcM6QrwueBeiCsspuOIYKhrEeinxhE9tcSCDyo01RZdUUyQfS0JlRNy6Pbu7krMSkY2gfZx3pfPiabi9KgrKll9Bmm1DnbH7f6AFAtE7u29EqcgDKblAN4o6MwSPorOfpw1xPzcwnAd50MCg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Crédito Financiero a corto plazo (Parte 2)",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "T5sAujYwtUhZy1bX0EQgv6QRLZUch2ASCj5M7LJIGEPEVG8Kstb05ZKdUXC5GusVMXon-QbWcnRSlk6gxSDGiWV8YeqJ0p6xLjwZNkytPC6cNCPU9GnFw6BB_8VZCZJX37JV0dpKE0JLDYer4EpCqr7Yyg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Crédito Hipotecario (Parte 1)",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "RXg5X1jdwTznwOFupSZ22B8r_uzNDq0gnXW1BIxkqNBPMoq3dsltk9fto-r-qxx6dN43hnwNAF0bc5TVeSpsILu6RCQ3qczqFWvXsaWv1H5fQSpsvrCqLGDwEK2K3-SYve-if7Dv6Ae1frza1AN9EnXK-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Crédito Hipotecario (Parte 2)",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "gkk5zmt6IoTFj0fRVCfVZt9Wnrm4fyWZZiYGf9RzuY_tRLliiVh13beZAAiFhJC-6dT4D9cTz5bvlqYJ2tQOGWEPYMoniSN-dPvClkxCgR_NwMz57UXzjY0DjHt7o43DKrjoVzGiXwAHIpUUDjQLiVk1gQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Alternativas de Inversión más comunes",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "Avkkh00D4VokoDPpSYB4zuj4We3kfplxfkwEHffj1GZrkP53fF555Z_CaMy84d0_OyU50jb0XKSvnapYppN4G-0c_tWCbYsdf78eXsoJPHTWumVz4YVIMq6fk929gZtoMoQgc8zze3cH5Z1Tvpe_AMtNaQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-06-24T16:37:35.980189Z"
+}

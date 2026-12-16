@@ -1,0 +1,191 @@
+{
+ "slug": "jmeter",
+ "nombre": "Pruebas de carga y rendimiento con JMeter",
+ "id": 6310,
+ "imagen": "efd02050-68b5-44b2-b170-b351005b84a8.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a las pruebas de carga y rendimiento",
+   "descripcion": "Este módulo introduce los conceptos básicos de las pruebas de carga y estrés, destacando su importancia y diferencias con las pruebas de rendimiento. Los participantes aprenderán a instalar JMeter y usar su interfaz.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "n30D7hy3_vvd2DQX-pfi3v-NHAZZvIhvWLZzqrjmx4a8H2eSn_qvRsS6Tq7xSXe-joKyN6QRG6ofLD9onZ_lIrzZf-AnHrniS9n1ePGkaUQQ9xQRfQkxi-bpZL-z2VnezuQlXHvB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué son las pruebas de carga y estrés?",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "1UeUA96rf8M-nUTcaYue1ta_ueIZ0MXxUQoiQehjGHvX3da8EhU_ZOfmBKN_ehHhDhlsxws4JwTD1_lufb1zYKn7As7qfpOOoEpyq0t7q-auR7G7P5yQ17mvy99i8bvD4iWUYHbK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Diferencia entre carga, estrés y rendimiento",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "lipNu1OxItuQjQsXaAqRSIPw6XahbFoynVcqYreiuzILHKWzdqYHp9zPXOJcyu9z525WfPQNUOoWq-tHFEaB3gkbBv-HCB8UyLVLr2ENpBUHj645Dtsge3qr-6dpto6OndzBele2",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación y navegación por Jmeter",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "_DcapvvdRkfP9h4Zj0_Pp-PhMzyW3vMZ9q4rlzAEaLfWpNIpPAe1GWq2yOOeDLJarvyiWysjGEwv_COa7YarRmHHVyGTHPTQssIU6tHitUg-oGKqMYnJB3KUvP1JJHkooCQ0KEr8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - De la teoría a la práctica: Preparación del laboratorio",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "WAlqvcAO_PQeRa8OAIS1K-Dtsm-xOJH7QC48Ke8hqzKr1Y01lffc-TAPcBNIsIo-9_YIhshEGTDfJZiYpVlvD0ByxLCGAmJM3EJfQi05jXEwG0sY-df3V6u-4p6zH1t7BzfjRXzM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:30Z",
+     "token": "x6gC9lmNsY-21OQGXT_pIejr4kqlo7L1lcfygz7vzBnHyDLzSyAWKSLy42WfaI0YC19Mjzfd_2W25rZ9-qvxhATt3GD8X3nTP3_totymVe6M6_Q5EF4hG1pEpNBVALQTtf9oETFw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creación de Pruebas de Carga ",
+   "descripcion": "En este módulo, los participantes aprenderán a configurar y ejecutar pruebas de carga básicas en JMeter, cubriendo elementos esenciales como Thread Groups, Samplers y Listeners, y recopilando resultados iniciales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de un plan de pruebas  (Parte 1)",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "zAhsK2Mv7UNONa-NZrC3vVOhxE7e5XcspWKIpOb58y5NQ4Nuno3Lz0r74Q5fSAK2rbkcqHRmlJxaXhAjcJQvtLHIYhw5v3AT0q0xz-fmA02Z_bgWcOILdC9sL7_MMyrFCJIVXfoy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación de un plan de pruebas (Parte 2)",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "tp3-HSP5_XEmbWgWUz30_jDxCZ56EKgWi8y1eWBt7BrHw_pNGvgxo38TJHZ4bmluSGViF-ZkNzZNsX0Ug6G0kLV37hPCL7pn6Hx-k32oQEwMSudewZkp7S3APg1JBhfpgzVnqo7Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Grabación de un scripts http/https",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "jk6G8SF_bbq4-PtE_e8BYSuHL2UfefiLENvmhK0ETaiDWncsE3MlGRhwZeRBUamX1EvljbhZ8OAIoZl-uQVliANRK_3DWHI4GPvZBLaN3-2vwfB3svqErxo7XYsTvS-840dhdxfx",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Uso de Thread groups, Sampler, listeners (Parte 1)",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "jWoQQLitiSU0cfrvBut1ZwVzKqDW5UeqbC5DDVNgCsd55mb4zziM-maRWcBoxeFG8KcoqXVHY38zD0JC-8j6T4ebSewf0GEcW_wIFGHvnjWN8v0ZvKn7kdHo2Q9Kecuiepf4j8th",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Uso de Thread groups, Sampler, listeners (Parte 2)",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "iSz4J_GML_MCEbrca9aZTqdu8594PZCv22rXdBDSm-l2ZtI7JCaVs1K5MYtj0kc7bv6fpJ7YIzjxN1aazvaYBwa1W7-xHHFnEDXR1c9i_RvWZbJMGQHZ-Omz8CMdTDMAReVy1GS9",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejecución de pruebas (Parte 1)",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "h-8JuIc6kGVzguHJE6Z68g7s--fPHwmSwI5KhSg5tprk9DWpWCZ5MOqWI5_m3hGenXd22G6LouFmLODySynr-LKLwYSVMqQBZ2qieU3lGtHiX_8cG81mpEY8jjh0S3hGPOzlwI04",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Ejecución de pruebas (Parte 2)",
+     "duracion": "0001-01-01T00:13:07Z",
+     "token": "CF7k6TllbptX9uR3ofV6kckCCoXfUK6vjcxiuA87EKDSJlp2qfD8_rG3b24w1KcXPYets-HjEM17WBodUPg8uFXbzbAY5mFYS2ogaZwZgD60HBnS6wYZwJlFavDaU6VnomzGNHQp",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "-d0m2QSt5cNASmep6O6JXmfvH-nWHjYiB5JrvtMrqonjYqt_Ng1ANhe-I64hPZOFqdrrrhorNqmw3E3Ge-j4M5zGpAGsTLiyZ8d-okC5Lt98MrrvZl_CIjTUcpu5sz2W7lMj9Nxl",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Ejecución y análisis de pruebas",
+   "descripcion": "\nEste módulo se centra en la interpretación y el análisis de los resultados obtenidos de las pruebas de carga. Los participantes aprenderán a usar diferentes Listeners para interpretar métricas clave y a identificar cuellos de botella básicos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Variables en jmeter",
+     "duracion": "0001-01-01T00:15:25Z",
+     "token": "XXdps0nwqAUFx_nGvueB0lgJ-gsuLer41U0nW-IY-Ogs53MQM8Qvs76fQXhfIWfkAc5pcVeeNR5-ceeQtgQBfsEm-XMqkZ5zFea_8ec1zkoiH3mwxygf-OG2WOql1fFLj_4-xKES",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Timers en jmeter",
+     "duracion": "0001-01-01T00:12:44Z",
+     "token": "-ysiu-ZLXWyRf7Uq5rE_fJPDJwv6i1IrOOV5Z8GhanxiZSpWx3GBwej69vVAN7Hu50mPshsd50nEinCcfrCDafPoHLF5GtJjFRs-gJiqazFwBK7r8EQf834ow0-k-WxIIaaZCANe",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Análisis de resultados",
+     "duracion": "0001-01-01T00:15:35Z",
+     "token": "ebTEzGMEcLfC3s4MoMfT3Nqc90TdxElsQpjgLVX0Ry6Y31iZ3bWEOAGzZUCtER3kBlwnCege_jFLVIRIPLjsOkgGhnDA363pjkRtHN_E8zKXW9WEzk5hpM6SdRWYaM32j8HQHnlh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Ejecución local vs distribuida",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "0hlYh813-D5_5dicgCV65lll3snDJB5r9-96CQNSjBFswOZvKmevoPoIdfSPAFtyCLuWQJdWNZx42FScaDAsiovDH5hk3ik01Wb9RPCuhX6tGcEmTuzQO9WJ9yTOHZ7-Z15R_o3u",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:51Z",
+     "token": "c63SVAcAvxXmMEzr2r33cTuLXMrawBB2NEiizajxSpob9cRq2pXovvG-98py-qQX_5YuuZZhUNbAcUIDJYinj5DmYqjZF4jJwEik-JUIW02ZGhkqTe0pHF9vxI-7GcnSJhaeEOT0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Pruebas avanzadas y buenas prácticas",
+   "descripcion": "Este módulo abarca técnicas avanzadas y mejores prácticas para pruebas de carga con JMeter, uso de funciones y variables para scripts dinámicos, y configuración de pruebas distribuidas en la nube.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Funciones y variables en jmeter",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "bEZAZvoGJuPeqGvncqyuGaYEFuKO2qW0yIvUU_fI9-7uFU4ZouscVWXCzmyQZbumIr0KDrAUOFwq_c23k4X_SOvXh1FuVv-Y_wFC9UFmZl72uMk1kiKChXEWK7KTGbnJig6R-3cZ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Ejecución distribuida de jmeter  con DigitalOcean (Parte 1)",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "q0Ee9FYd-Dgrd27IiOz-DvGLzNVeED_qspVcYgqrQvRfkJxVSbKOIG0nJuATHmBsZiWOO3WtpoLGXKYoxMR98G5cRU7dSmI2O9qb-dvyU_Zbw4Tin1i6ESeHHM1DPUzMMBe35Sl4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ejecución distribuida de jmeter con DigitalOcean (Parte 2)\t",
+     "duracion": "0001-01-01T00:18:06Z",
+     "token": "uh7hI6mbqYo3sgbv2p0W1iPc--NQkk6z3TnEYV__wNHv9tDmCpb3ybqkQlTu-VL8gDbQRWZ7GdeR2hCtJ1xceni8yCYYaksi2P4O_h21LqLkE5JFoqmSiq4j2-M9SRAm7KTVR-gZ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Buenas practicas",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "lnThTP-D-c2o2j_1UFnEiFoBE__jT-mj-ovommZka1j6NdSF7ueL1GyaEtP4kU4WdwDcTP4bc454jNvczUFscJmCMiNl_kkUaPys0ifzIWewZ-7ypB_DFCbQaJwVe582-XbnOcMr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Informes de presentación",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "-c7VUTQjRyviYv5MkOFE0MAbqSRdZtpYaZeEx1xfqe3V4tPqsUR6BABCkmvpCCHlyCx_5PWkcO-1qg_4cyDkysaAKB3neE4t1uMuJ1AKblQyMroQNSHY3tPtxjErPdujZrnxKryY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "ECkMm0qh3-S7_dxxOis8RIIdNIOoOV3XWx6Vun33g51fTo_66c7E3hMr6z2YIB30TTAsLv5j6b_nAfm9KWvUylSOScxFtn8VFfYdw0Mxo11oh-BfNpqBoIBFnOhVhnDU2Lm8CqIe",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-06-25T17:43:17.65936Z"
+}

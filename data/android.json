@@ -1,0 +1,217 @@
+{
+ "slug": "android",
+ "nombre": "Android desde cero 2023 ",
+ "id": 3804,
+ "imagen": "bf604a66-3986-4483-86c6-3ecd9db26aaf.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al Curso Básico de Android ",
+   "descripcion": "En este módulo repasaremos la historia de Android y su importancia en el mercado. Luego configuraremos Android Studio para empezar a crear nuestra primera app. Configuraremos emuladores y nuestro teléfono para poder probar nuestra aplicación. Revisaremos los archivos de configuración principales del proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a Android",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "DvUhCxXs_nbOhO3LNEfCmvePdTjXYSXZLwnS7iV9cZ__p4XlEQXtGoMOrHiof5YmQcEpfOYxaLULI2tQIkvxXufDzT0ilUN5t2cqYjwX9jd5JzIB8xszPf-7iTkqBJG1Dw12xUKssA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalando y conociendo Android Studio",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "aATdwRYzBZJEbcPefoVmaAR0vZy2ag-Whvqhm-oOfZNiMh6Do9_lecDLyad5247-8C7vHJdCkV7ZjTpkyPbC8R4EFlQ0rQysG_pwqW89C3qU02O0XxhpFLkteZLY3JIN7fvjAkbufA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Probando una app",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "v33n4d_JMtzXarHYRpRAS337PGHXQLwE22XAoqUWuBdvajRhv01XMReGK_F08FI9QVh-CSwsoPfUGGNEBoTCk5_1YKa3vU7xlGyKTbLjnxthYcn2vKoq__6x6U0vWIzP_eoUWzPAIw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Estructura del proyecto: Gradle",
+     "duracion": "0001-01-01T00:07:42Z",
+     "token": "_Tl9JbUyTUK7lvtnZtvduvE9-_IMsLAsDooRGIIsInk6APMYMsON3eVQ-TrIMuauIrnrsfFC9LlJVoKW8viSeyBhM5EkF0oeKts_XVW_GAI5Sy9ViAYHHY9mCm04YwQb16nekob_Hw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura del proyecto: Manifest",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "OSeBAMM8nupUBQ8FrH5fS_vmCwBls8sDr2ardZbMGhBhi6OJwxDPnnjCndZKPQVaBATbMe9UdzsYk91xCLO_FA-6fGql7HLNiRZRaPlDC_-1_xqrnPf-1O_DT2g0_mJITFAgfPKLxg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Recursos y componentes de UI ",
+   "descripcion": "En este módulo aprenderemos a diseñar pantallas y a manejar el comportamiento de sus componentes visuales principales.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Recursos de un proyecto",
+     "duracion": "0001-01-01T00:17:27Z",
+     "token": "ZrX4HgNLzYcdg9_2WbezyBEB2DfTXzTjPUrl09R8rAy6ZMPSvajk9NdwfpB_TYNqPQjMYMPzu71kDtPDXEBzARZW41e2V9mKTrHAREMfiihQ0y6godea6bGCM69XPY7gOQKZ8FQlJg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Layouts",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "4h7KZdrISh192dggz0oPYVZyRUMh5rL4YynOtEcEwC5O1YnLcoBUvMHyht-mwxDDaiqkpuqCUqXUM7Qwb33sAXg_hc88XwqMqKBP2HEfy64NZWq0xr0bjmPGi1y9htgm_pHalPz9tA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ViewBinding",
+     "duracion": "0001-01-01T00:02:32Z",
+     "token": "kKroUKPwDcIBD4ZoMJC01vQlc304pGczoCHWIfX5XASxBM2gGU40S7kzp9WGpG0G88xUgTOHGiR9CDu6kbVLjvGUDRiy3MFYpspvwUJmXNUZFrR7MDkfOBnB8vx5eHAzvPk-QbBr8A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - TextView",
+     "duracion": "0001-01-01T00:16:40Z",
+     "token": "jABqdIWL8vls1pFnjjwBqG0kU3DUepzq1ldLuoZc-yflv65yuhMbUbHGwCPsUjLEwoY2Je7plrLZNwBCMbPjDAbJysMsvYjCWMZkwHeYkBW5nBOYmk6Huxe7KnZKW3Jv16okiIFFSw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - ImageView",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "-ThlfHLFA8F-xjZPres1Dn3ymvwkYJNOqMxY03-IVNgA0oUo0SpPBdy1ZzVFIf--ldO-XaGhDdOOXaIjKo9gKB29v-gBUFyPtDQY8HH75wm0kccpSgS77vSkCwOoYLHrrcdYveM9bA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Button",
+     "duracion": "0001-01-01T00:16:23Z",
+     "token": "dSobw39fMh7EECgk0wbBmv5LcFC62JAWtLckOp6SxiCnuj5u2ZxN8VOvmRGiXKp-oWYNj_VeSVB2gBw1cRk6dqTy8v-hbIazGBxuDeSfCVKuhlxS1wwpwxgXG8XyBZpxA1AGqkmjqA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Activities, Fragments y más componentes de UI ",
+   "descripcion": "En este módulo conoceremos de qué se compone principalmente una aplicación Android, y estudiaremos el ciclo de vida de sus componentes y la navegación entre pantallas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Activity y su Ciclo de vida",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "9FfRxGtXp6RiRfKz2jsD2ZzFhCNyJjVpEODb2dYMgy6FUhGVVV1WoB2_xmyUNfJvXxh-IsjreBrfO-nLqP8KxxD07Q1gGLNUOsdWU0u1SFJiPktSaACrJdhO0QP3FEkNDBXgGOE2pA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Navegación entre Activities",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "QJybZgalljHD_MXAfFL4g1EWK5Bv2s-JREWuUjCBpuRYzFblAPKpJlmxF8ltGLTJkkXyGa6pswkR_wYTjjBgexOngkzx7hHvDkTUW1n1jhkRe9gXI_1TFJbMLKaFXHsLKw0OF9WNfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Fragments",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "t8Ely8B_lVzVQPKDRWEFjZ0lfYlWw1YCKwHy7TJZ10ngWVPihQ3EAZXQHVSy2nygK9NrtavM313_joO54oyGicEi5xroLfPh9tFuEgf3Z8Yfmd7xRa-h0HRaRoNAKqJZHeUagDZ9-A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - RecyclerView",
+     "duracion": "0001-01-01T00:16:50Z",
+     "token": "lr8uVpnC5jZDuZW-a8JpI2Dg0eUmUimizRgplS5Y_VNx1Hrn5THXoa4i55b8RCPhB-48H1xZKvBNXwX37FCdrByuu4yUS5473_35QGN3ulT3LrST3F4Wqs0LOL49LhLBp_eJUvoVeg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 -WebView",
+     "duracion": "0001-01-01T00:12:19Z",
+     "token": "OUXukNO_85CZwXHZU-4kV-1sFlH3M8rHDWltO9166bcOXdcaQcwDRZsWXWUXHLvMlmE5GqIHKFdBTFkN6Y0Lf7PoaMPRAiJPLJX0Av6gjMpCzPlJZcg4eaNYx1sy2ga3r7j3AzuWww",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "ViewModel y Asincronismo",
+   "descripcion": "  En este módulo conoceremos que es un ViewModel, su importancia y sus ventajas. Realizaremos peticiones HTTP y aprenderemos las herramientas básicas para manejar tareas asíncronas. Por último manejaremos los errores más comunes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Arquitectura CLEAN",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "goxxiNYyaXEIaREQW_kF9gnza6pNf4yLJXRe38lO0DtWZOc_kUgVCz7jm_SiPeiOYAvpNZ1dqemj8XYUEDaDbXj-eqRQcKi4Sl5Hixp_6mKMv6zAqh5-Feiwxyg3x0DwAhdOPyHPmg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué es un ViewModel?",
+     "duracion": "0001-01-01T00:02:04Z",
+     "token": "cOZE_o8SgOpM-aUD_0QVSVwmCqlrS1YoiRNTKTtOpABFeUA6fUM9noCxbmg7X5D528UN41sJ8pQGig614grIuJUtMNejxMK88s5NNe6m1ze_gYsPko-I1inltkcBVYX1DGutMqN0lg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - LiveData",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "eyVj3WQrq3QONQmgrmh2dAqPmneT688mZM5af95WJEcIvFy78KwBRfiJjJKDOGs60ULuSxL2IoMHnOWy6ZOjKRd8ITXRkcxfOFw28XrYxech91CPn3dRw4wx15PqfWc0NbhuYtl-ew",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Coroutines",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "5GuYN7zCHQBgkaixSpGVW5nw7seMZhUaMXWaU_TwvdwwEOhvUfrjOFuIas9f-ksK-YAwZtYErul4by54Lw0Q17JlfY9HVssOKkpN8TuSbXbOT51wbM6DjEM3w7A_pJou3bXu2gOHYQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Peticiones a una API",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "rQGDsZe-v5jH0YdwTcHpaV7SBclLLO-nlP4VNCB7PiwxRm9ZW9s5WOfs6LtsChg4X_LgTKEgVXzHFyC4kUBtT4P8d2qMz2L_NC09H3KQeDBN7p_o6Auit1o1I_LX5JBGVeJg_epS2A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Manejo de errores",
+     "duracion": "0001-01-01T00:03:31Z",
+     "token": "mExbmh9BbHDO8podFS7cEhkcEPyQ70LtgKnxk7KsBaiJK4NF2np9NlkozGSO3wTZFOj2hDWTkr9EUK12W4R9Y-6C8kfXw0smSkfRATV3yBsoskDdezoein4GsOHwcgQUzcP1smC1Hw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Proyecto Final: “App de Noticias” ",
+   "descripcion": "En este último módulo uniremos los componentes para darle forma a nuestra primera app en Android. Realizaremos peticiones con filtros. Por último compartirás tu proyecto en GitHub.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Creando un buscador",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "G5Hs6gqwJkvpIedPFVfgtDmVZavRE73J26NFWjCnYNtaY-jGoMt31t-N8YyRf1-6NJIn3ozMdbh02QBD7fpMX_6dWuHc4GUSuWmfP2MqVbQfmwwMd_aURhyCqn4428uEy_MerZ1HkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Creando filtros y loadings (Parte 1)",
+     "duracion": "0001-01-01T00:15:12Z",
+     "token": "V56AZF-nkZzfmtQwWXcOZVS06aF_Bw6COqLcZjPOMbyi-kg-X8QMZCd7OZRjE0m3_de8GtpO4lWZreYAaxMAh3ED_RAHxG2Yi8zwyx6anD0Mi9qfUqruy5huDjmbcNc6ULpRs5Rn_w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando filtros y loadings (Parte 2)",
+     "duracion": "0001-01-01T00:19:06Z",
+     "token": "Nzsspu5mtYB55ZpchXqNn7fIHNeCYWdEhxFGTbtuPWzYMTaV6cGO8_XpydMQZFI4gEJ8QStOczBH5Wr8ehFBDS2pn26DNlD0HEB3zbSCxQkIoAdzzH9aV9EYjXsQxoXP9szWXIf1Hw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Visualizando los resultados",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "scU0y8k43VD8Lvnm1Xd_4xLL49ME8qQ-FxwfGkgmfEeDYvCKhPYPEi1Fp_GQtGM6MgrmSmX0Qfz2uptGCBO68Leo73xCmgpqTMiE6bKU6QWB7ifdN1PNLbZSFy-F9t1t8Toa8g2lQw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Compartir tu proyecto en GitHub",
+     "duracion": "0001-01-01T00:02:19Z",
+     "token": "pQ_RkLPvLu8MItkTMMpUiAii9nf7ODieSx8DIMduKxr-qvqcv8onujLiIiE7wM0ePfGDgiq7Vs3Or8zldZfndHsvXstQhCOs6YLHklJdLm8_uNNOLProXcqU07BUVQrULZaEEBJrwg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Cierre del curso",
+     "duracion": "0001-01-01T00:01:11Z",
+     "token": "Kvn0Pe2yBuNVck97oNZFDOA5MlpsNTGf64uRjS9Tt_9sDfOuCbXNta0Bx1mf1jdjIPe0_lSfEKha52ZORkIZNRrQL-bIcS-fIyXAVdYbdZT0IqxAqWPy3goD4fLOwZ6FNfh3BF_9KQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-11-22T20:40:34.381478Z"
+}

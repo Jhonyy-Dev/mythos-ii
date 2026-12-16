@@ -1,0 +1,205 @@
+{
+ "slug": "data-science",
+ "nombre": "Data science para negocios ",
+ "id": 6838,
+ "imagen": "cd1f4b9a-2a29-4d71-845d-be8bc8004b0c.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al Análisis Exploratorio en Ciencia de Datos ",
+   "descripcion": "EDA, analicemos datos interactivos para el data science.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida",
+     "duracion": "0001-01-01T00:01:53Z",
+     "token": "oVGmvmHW4l31_nu2y_fDcQxfXSl5XHMdiB6rAzuJj18HcP6-FZU38jO5K7mVVYAtFAOMxLc3KCLo3vSlDcZj43lAnagyZAmC0v6Qa5p_syofBAdi9vo2xK5ttrHUtgAsuqpUb3AQjMOEXPT48w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción al análisis exploratorio de datos (EDA)",
+     "duracion": "0001-01-01T00:13:47Z",
+     "token": "051TZHTAF1Z-VCpmbXqmXq9KDRA_7ZgJwnkV1BTeXCrgPhfZ83JnveydQCBc0jJ0917MfefOrhdJSjqx6u7sriEcYX0C-KmcLBsZ-kQLZbwRkmh5RBedTGqRDdZVXpCKQ2KGkoiFM2GM2T1TTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Aplicación básica del EDA",
+     "duracion": "0001-01-01T00:15:50Z",
+     "token": "rF3zS5GhYGAKfuxC3MWjQOHQp6KSvfsx97tqdAE-LByKOTGwk23b7pbQOvGFBXd5Nl_qsdDoZ6XLNlf8_Hc_rSUF8NDh8GUlnXsSa4vlkMOcRYdM8fsdWWAQl9djelveMx6dedxsTqd9hlHfNw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - EDA avanzado para científicos de datos",
+     "duracion": "0001-01-01T00:20:26Z",
+     "token": "FJOXcmcgGowT9GFz1ZddCE32RYUzY4ug8IoTzcsby4ZwbRKDL0H8nO0UfqHpNVB-fzw4t_50jHMIJiQW-kgJfrmkUo5S7RooHmoYDVc7iJTG2d3MSv4viDTeO3oqThdDMeK9wEAl6Kfeqhq0jA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "2TIt-9DuAx9dbsQ0IGGBKOtqZF4iIiv1OWJ7qPVH6fjG-gnkE_5gf2PgFDSIYw5rmuonE41R8GSWtJS3wEBA5xJUtCBXzaZBskvGK6e2bkSX77vy_-8SLMd1jYQpGFnKc_p_71hkui463I9tqA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Clustering / KNN ",
+   "descripcion": "Vamos a agrupar y a descubrir esos vecinos cercanos como realmente lo hace un científico de datos en la cancha laboral.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Fundamentos teóricos de Clustering",
+     "duracion": "0001-01-01T00:12:18Z",
+     "token": "yksY8Ko_7Nm2ittXFC9W-iuRWKEGe46lcCJWx_sSdbnohnUQfIG4ZZkUuJkGjKS4ojzrclw4cneLwRwL6wBUnT0uB08YDQd5pDln1CzR3IjZUb4sogMVeXpuewxzxDy1JDm89O8flRX2IKCILw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Caso práctico de Clustering",
+     "duracion": "0001-01-01T00:23:31Z",
+     "token": "H5k5qkQmAchEuVqoy_5QPZVxNhYuYxGuP9IFGcg2uNFWIHVPHYrzQmccNVdPTJlxRE6537g1SNldwDPnDdw9Aj-CAn33WwuYbnd_fDTM0ZL10QDXfeTNRJM5i-bTY8jQhh6hZXkToXJx7KN6tQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - KNN: Fundamentos y código",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "qKPvukzDy3gFryQmpBuadaYnGh6-V4PwQaOsQ-lpRz407fO8RvfoMhaMhe-DZiOH7fNXkt5OEp6VrqYbYDzlPyBl4PuiUslOZr6cwlYMPJLP-p6Aulr7CtwDzVJX7UkcbLFoU-LJl6bPv7o4Cg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Caso práctico de KNN",
+     "duracion": "0001-01-01T00:19:04Z",
+     "token": "vbfrzz1E1uX5rqIbCIxZnKFY99JqH5TtlUMcqWpUpKILG3yyLbW0HGMCIHOrX2_q-0BB6B67pZTOOvvDyuSuJTVvTmx3wJP5rSWh6G76vV029ht4LR5w6oOoK7GoT8ZNIZZU-_MJPtLvGqV8AA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "ErWFOlQfvv7LSmq78gS-b2Wm1NGeUNLxLJEyA56wzmcchLQ4nvNp_DuQGTLoI4mAHXTLYSDkI3IVaaEZiNu3PZDtRLQW98jY5sCFXgkDk0th28O4K_C_hAICxu3IrIPxSxHIhg0Fk6y2y6Xjnw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Bayes ingenuo / Arboles ",
+   "descripcion": "Vamos a ver que tan ingenuo en Bayes en el mundo de los datos, y vamos a jugar un poco en los arboles del data science, esto desde una óptica netamente organizacional.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Bayes Ingenuo",
+     "duracion": "0001-01-01T00:19:04Z",
+     "token": "WUFiTIL0-wk272rArcYiaGbgs3cZjjvniQiy4c0coQ8YWwDs025a_y5RULPAlCl81QgzYUwHyqXnm5MfBs3EqMhXJ_azy6fIRPGYTGnzP8kP3SpVP6Z-z7coVmJFS_T5xK1Tc35GgdRzks7j0w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Caso práctico de Bayes Ingenuo",
+     "duracion": "0001-01-01T00:18:47Z",
+     "token": "DQfFlSJRal3Z31Ohn5wAQwOVfg7ZIzD8yo8V2FUGJVUGwHO-jMts1kBAsHJRqd7o_dok3bBwOpbRwQa3jVm8lgZz5xp_ytgczOkck8eSQiVIAsTpXprzuRDVfsFEmbcpcRxbZcp7hVWNwNP1lg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Árboles de decisión",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "UQBJuvAJupEej9cVF9pjOGJVaaKZF3vBsz1WVmrtJ6fjMI1X95IpM8XZ2gLD_EukBEyMsPJcdVVvFz1OGQ5V3YQfzPjWO0H_f20TOQliJ1IN6J0GXM8HdAHVvUfkufpz0iBEz1KBy5QA-DUxeA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Caso práctico de árboles de decisión",
+     "duracion": "0001-01-01T00:17:11Z",
+     "token": "SlKx_5GRu7d-S7Xbhx0kRXciDRyvYQBeZetE5ullxQ0ObKejhrY1617rzWyuRUy-LtdT_hpxUiEt62HQ6yd0fJm7CbDmnNtWCH8QT9RzOQTFhHRquza6Mrgu_PofxJePSznidxhQIAz0BcDckQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:55Z",
+     "token": "dnNlul23HJpfTszL1aQ3xGXDe-P1e4Uo01ZaYTiqYCQkRSPwTiTRLvi6DTmXvHRNpiDgQHT7JOMZvbSYO544uwoni4zG1GbmJSeuoelwV-wXbxRkw6QeVaHMRW7jaCI7D2fMWL4k2RuoQPgskw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Discriminante Lineal - cuadrático / Reglas de asociación ",
+   "descripcion": "Vamos a descubrir 2 métodos de Machine Learning geniales, uno de ellos el famoso discriminante lineal cuadrático y las reglas de asociación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Discriminante Lineal Cuadrático",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "HkMx1ihp47cHt4v5ByAXJyi2PnpoKnx1T2q3GOBKcLS0XI9GhfarsOuWGIEmlv-McQJPYkIILvhAerJ2bXFsR8h1d5hSWcy069Pvy7RAxdvczYORzT5kC8h4BjzGNWfRQrjJGGvT6uSvQqj16A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Caso práctico del discriminante ",
+     "duracion": "0001-01-01T00:19:21Z",
+     "token": "RlKfZ1ik7sPhtv9A2m9vrhkq8NcKopUBG7iEx1jQWzEe-6OQXrY5CkGQhq-_LB0eGEepJ9CGE9-lE-VchcYVrGJq0HUwNa5UTkF-MA2A-8vtIxVrGAhrCKrd7xL-XyX5e79v_en70Oyh9OhObQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Reglas de asociación",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "nQmLZuGkmMiVKoFP8mEoImpjlIkixwL462CK1Lzc_jQbKuczTdcLpJVid0Fg3nyzXiEJYgg7pc3e_X1EYYBSi3uNbcUsojZIjzqDE6AVu1sSOE3hyGwXHx4_0t96mSEug1g_uN7LexcX7Qn-6w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Caso práctico de reglas de asociación",
+     "duracion": "0001-01-01T00:19:16Z",
+     "token": "XpuxHRUC54wqjUH3zq-CEGOG3oRwdz77Sm53a_by47xyLAAhd-pBh-ppfo9sHN1G94eAAZVbYDmnchM5BlteYIkniXPve_MPGYtXUZ1AnybCVmyU1O1uFZlijwhSTMpZrToxe8n-s6ZavaCeNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "yu7TkIKRLoI3ymrJ4Q2N7JWQHP7Rasu6tqHK3UeMZPWTH8rKhwbkzY1o-lsUYbMdyLxcnZafvx6q5oCJ02xxGOpL3x9_p2w8FVwFfIYGrJ_Q4v194XJzKGB8GOUdERFhS6i4WzLM5hUDFiDlOA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Redes Neuronales / Proyectos Reales ",
+   "descripcion": "Vamos a introducirnos en el fascinante mundo de las redes neuronales, y te muestro algunos proyectos de alto nivel en la industria donde veremos en acción la ciencias de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Redes neuronales",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "JnFGcBc0I8sQ_-WuqZ2hi2rsknBx8dTZv8HMfc5xfB8UY5FZCVF2GimnrTstfhzPcOAvbo_wvhr7FZ548fKINwgCkMc3IOfuxfPoElJwjPEd8aSJWPnJXcXCtv23lb01PijLBZ_-G-u-9vx_GA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Caso práctico de Redes neuronales",
+     "duracion": "0001-01-01T00:20:12Z",
+     "token": "YGUG7Ks1Q4CrPcnX9TojC52jZS3iwEFXeOK7MYl4HPKssIJflWTcfucnbh029BlSUEwmSTUiZ6-CFVzqphOtHrT8nVCiXE4MCAEY4-nG10O0GQTMT3Nbev8I8oBWhMotzs1cOJT6g_davqGjXA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Bosques Aleatorios en Acción: Implementación en Recursos Humanos",
+     "duracion": "0001-01-01T00:18:53Z",
+     "token": "99gnCIGeCiEcuxFHUmL7j7ZLDWxg-9ir0QDjoPV-KaXOEZrjDNPN3SEOXEbQeKO4bx3IzgrlZqUAM0HD3Whgn1ZFJoy6--KpqbW_4Idze5Phy-nxtt7zTV7QrtZvqNwLpzCRu6W0KrQFASyPjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Aplicación de Minería de Texto en Casos Reales Empresariales",
+     "duracion": "0001-01-01T00:12:47Z",
+     "token": "NqoBELAOjR50VzWlnQQUr3dornLPnMqgemJj3uI5MXNUq2VFldcbsNt9JSMNYYdMnWWfWqTGPV42gjciBK6O1YSp_0wdxTwXq5HVVOPYhf9ut8MbuAAcULmcgRd0dC7g2rddfZR0cNkxoLaufw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Fundamentos de las Máquinas de Soporte Vectorial (SVM): Aplicación Organizacional",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "2_64CD6P-4Ww1Y4pObZF0D9ecv5qVWR7D13GCVxcgYxKepqiwwdLhod151CUz5s4P7J7ClU1xlqoOdmC_beLlIImtVX-SEQIWW6vvBi1AP90haKHOWD_9yPyU9dFNnWZ0X3yhH8I-peDdnNKxA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "_HNYfuF5TJlIfkepiNagvUaGU7HvDlp6IuIhJUNMgnSWydLdqLpbVgYExdeoSaMzUKxCmd8m5mA9qR-6SHBhlckLLGxwJazg8qFUZeZaUTEbPxNhz3o9eovDeNe_V-VjIzXKKvaxZyZrlW72nA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-09-24T18:13:24.469779Z"
+}

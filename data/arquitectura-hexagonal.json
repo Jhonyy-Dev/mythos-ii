@@ -1,0 +1,247 @@
+{
+ "slug": "arquitectura-hexagonal",
+ "nombre": "Arquitectura hexagonal en Node.js",
+ "id": 7762,
+ "imagen": "abf5fc87-093a-4aff-9736-417c333a8514.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Preparación del Proyecto ",
+   "descripcion": "Exploraremos los fundamentos de la arquitectura hexagonal y conoceremos en detalle el proyecto que desarrollaremos: Waze Inmobiliario.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y presentación del curso ",
+     "duracion": "0001-01-01T00:02:46Z",
+     "token": "nJcY4UPjQBr-OHNIWkirY3N5sw42qvBtz9PxUTRkKjdB2JtnW5zpECEPVnyEkQNi2NvYBwUoJxmpSgJtvz93Z1XB1Wk6hymwsu1LpsZzrPHEeQRWKdf22IWk2Mp-gFTZq0EAN5TWjYmPnY4oS-BP3SevGPMuoXs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Fundamentos de la Arquitectura Hexagonal",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "jhk1VfEYAOXkalc5ScV_KZCuoE9pZ_rUDBWnAsucQiux7c0N48hP3NU5oU7VvOcxHB1NxrmZrEZVY582APOdxRAA_4ab4gL7-fb7jZ4UcS8EVKdb7pstcMHcFrshJjp9ADh61ZRdDYMrVooJ8YE8jlsoUsCBwck",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción y Alcance del Proyecto (API Waze inmobiliario)",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "HA7FTbYh3TKD1J2Dnlmck0Kh1uWPmmTgk6k296yNH7JF3PTEcFsY_wsz1iL2Q-QIo5jz2PA_3x6R81Wq1QOCcoUlDwEQZeYsz1fGPzw93VUnE0tPGeiLfUeSpUCqDpfQuVaapk9tVkPRSwQccfScD9O-7LDEPCA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Demostración Práctica e Infraestructura (API Waze inmobiliario)",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "b_zknN98my2Yy0YcRR9eCkv2iyD8hs5qms-sXISCZL5Af65FL0ZRVr5c8UQMF7s2FGZQqVHU0uUlge722ylEibL1UC7FDCq77QP4pO9HU7k2o88W5AmkXZUMqTJNK630ojLHVnYKwwZOjxfH0HxkG0u2djlQWzY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "tKMhEZ-PbDhTtyvVJKgoYC_fldsgzbP4_X3T6B6JuE86hEjx8RSQZiW6NBwdw4nWt0JfWdF0qD5caNz-a-NGNm0QWr0tQTFeyWpk9I_SOrQAn4iuA3iho90-z1K8xgu44xp3UrevGXP7zCYGpVAAf0k2jtjh54s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Arranque del Proyecto y Adapters en Memoria  ",
+   "descripcion": "Configuraremos las distintas capas que tendrá el proyecto, así como sus casos de uso y entidades. Además, exploraremos la implementación en memoria de los puertos que construiremos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Calentando los motores (Preparación del proyecto)",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "42BpZP5BQDu7IQBKj-DuY4OOiq0NDNEM9QBUGeNZ_kCof3OUVKxEYoCePV_tBjOk8MoC-ymD1K5FAxpaO26I1Gep_xT19OcIy_MpoWgHR6s-iIzPfhYWK0yF2E-sHUPO1XRL3Nb96zfj0fBGFL0kTW4axC_Rq4E",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación de entidades y puertos",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "hWv8Zr_fY5cUI8ROGDItLf1NRX30XNvH9zlvfRNkiM2acQend380CFbVXmY_VGIXbQ8ZlNltodkCSlyOvZ1AUrOft6VSdWOLZca00ONHvgsQqUOj5Cc5ZyHooFXqDfLpR592SyjuFlkYvMpUW1m6vZ7krVb20mo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creación de los casos de uso",
+     "duracion": "0001-01-01T00:11:52Z",
+     "token": "sxH4AzRpezIn-fmLfwKs0maJudJvKRENvFBnYr7hkF_MLRositFe60ton34mhAYtSeYOutOmg7H4qsza0fteLzDSdB8iAks-AOUJXlV8-yBV2e0w69sKnet9Cf9JY7I4iphnaI2KWH4NTVPmFsMakYl-PpX6NBY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de implementaciones (adapters) en memoria",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "iwvXDklVnz2Zh458Rfeegs2MBn_sXe4YLAW_wupdmVGVfqU0yerDZzh6DXXcWUt7nbjE-VEQU2AOjVH4nHhOiApCmqpl-Uw2-kA3QskAuRn2G2UlFzJvOMz7tax-3B8baj4go4sHxFAg9hOvPlfEtFUET8bG0DU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creación de Controladores y Rutas del Servidor",
+     "duracion": "0001-01-01T00:08:59Z",
+     "token": "3X6g4S41epW8wK4341rfYHIxeNx1Y7r6nwtiC8rfbXhsrtIfD14GQN9hLrQg6_QrafMSgqVTaiD2chCICFYZWhtY78YM813bmHEipZWE0NOVJsGqXKzoydQW6hh-q71Gqgxxv9nct43SiIQONGehuyIyCnM39CE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Pruebas Iniciales de la API con Implementación en Memoria",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "dKoj1eeh2Bduvggry7iFrjUdB3jDaWrsbBZLLStiJYJipdJYpj4uw7tc0dprPYtN6hPGv4kxCjHqne0sbWt3RgkaMEXFHvP68FleuABU0CkHGKybrggqeSqxZO5OkiT-fCt8aLzyKCjV2WlNMepAeRBqDN6RknY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "69_Kh8Fh4PILJC68qESRaBojFZuYW9lQtn4Xexk5HV6khnry5ajbmSwnHfc0oa8vxXTIoryDsS3gZt2-lBKHE-U89CetV7-kpps2dwbi9G3TPH0zT3pDT-GNvf9zlEGzQB1JAV9Rq1gCpuqarXfzQVBJnnfDvuw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Integración de Adapters y Despliegue en AWS  ",
+   "descripcion": "Desarrollaremos los adapters necesarios para la integración con la API de AWS y desplegaremos el proyecto en AWS Lambda",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Implementando Adapter HouseRepository  ",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "ynwwM2JWq2XJu_G6XbaPTsy3m60scmjou0-OXSElVeM28HwxHJKJDVmzsEE6wd04RTz9fhB8ktYTk6gXgXFfVeCmYqttRfl006Rj3x2rOusag_h1Ik_zG8MfRvlGl8XPknfy82ERA0LjnwKZKDZe9iMT380uja8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Revisión del docker compose",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "-EVuRVadsvsb1dX5rdEy1IBZCD-7qhLH6Itd8JTzwGaakLI-opaWgDOZG73sV9MWhOkvbUPhCS7IpO-PiQ0A_HZVXtRIguKFcCQgwipi6Qkb89yEfkbH-CE5NDe77UyTrMJ5cXXBNhONoriZm4A3J38ABjRdfJw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Implementando Adapter a S3 y UserRepository\t",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "-gvHBZoL_HJE-ynk6Xzr6QJgVjpMVDI6mawmaounXwIGFWCRO-_Xzq7cJ5HQ1ydf6Zw01FE8FfLW3MyDFES6KN292gzfq2JrAqk8CCk0guqlfBADLzrgsiyaP_toNYm8lsrIbvDzefBDFDHTU9iQHHcfvLb3tjY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Implementación de Adaptadores en Controladores",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "VcvTYyjAa9_7UWAHxGGvVTp_SBsibI3RCsIWpPF-LcseFHaWw9h2aFTJHh3PUKJxI4AUnFhtt87zORdXPR7TpFF9IXyhpMDTSJ3gdIGxqVjdk1r0Pa2fCEiPeKJp-z08x7O-Y9zj5ArL0NnHk6cXVO83stbKFvM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Despliegue de API a AWS Lambda",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "dWyYxRvrAh8oNhmOYvkcwBQk8n9Xqcc_099iAWmhoesLc2_-MLghK3cakIp96rpUXIQmP_WDY6PczYTvsvBI_xSJdy4w7cqJaU-a46oksz8A6-J5nrb1uqrrH-_ZbkFr1-gpYROw44pxk_t3m2GnMxYaOyedTPs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "rGqbljoJyNPpXwyI4LK4lgvX8Jss8TpvQLW2FzqgXqH9CO0etjQa3ak7_F_nkKCh9132MKNRNUeap8YEqFy18Kgg0304amhjs6-fk4tpHIpLXrpYH8u_0DGzZJyWIBC3uUnjL4CoEJA8_TXkS19ouh0Grr3T1zc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integrandonos con la AI: Generación de mensaje al publicar una propiedad ",
+   "descripcion": "Utilizaremos la API de ChatGPT para crear un puerto y un adapter que permitan la generación de mensajes al registrar una vivienda.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Obtención de api de Open AI",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "Lc0YeGw4HhshrSbXcs9yUil_xBtCC0FlcFv52DqgHE0pUPuFxdQjlB6pHkSDNvD9PRSXzZ6TrOiCk0ecbKY_fHa_qVAypCwY7S2lfUFNUoVGT2xs7mU-8oJag1uVdZuX6ZEGcpLUe1twIWwn74GBzbOwaQ8rq2A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación de Puerto e Integración en la Lógica del Negocio",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "aav2Dx3KZEv79cZbvY-hMRheCCTEnrFRPbvHIS9vF1btLLP55NaGUz0d8_fZVOvdnq4Gg4gB5NAHgNtxc72MyVl-rDjrRD8B1uO2n6saCPDQaiCP3mv8e-yBCTPK-fEprQE0jpCJkVQLw08E_JhbMTzyXzsdFh4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creando el adapter a Chat GPT",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "yQ2dig9qipoRli9DGP_i0yuJlhQjYgCCWOaL6NpXAOHu2VfW98wjRyoG8G2u47IrZbyDSqcJqcq-JV63APyBHmKZEfcLWuyA3ZkALCOpQY4rYV5ZGpoai7mcl7V5ZlBP9zqq6QyIqclHreo0VTZsVkfHjiU7qk4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Implementando el puerto de dominio para el adapter de ChatGPT",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "f0zIxcONd2Fu08em2EwfaXc31Kemr9fvr2NxIZrq-b215-9SbjtH-9OeM_UDH0V1AvyQ1QvE7iJw7Vq7zjdvv0AiaSqvbqeq2ET2dCx7Q98HfA-cztdJXPSMOR42JHR66XyBKN92U8h2Wt9zgdNoWRelus3bmIo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 -  Implementación del Adapter en el Controller y Pruebas de API",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "2XWVqJMAFeeFc7gNfaKiOp1LbGip60Q-Vv3TED6yuwImZp256KvRkTZMlaLEN11_fkjjLrl1Vl7c2KJaQYiNovhZoLLnUxTW61DU6KdQRHHK8t-dvA-_JeLUrMMRcN0Y1Vk-ji_pLNOdqaxPT6C6_o4ZaS_r58c",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "Of1xpaYPs6J276IA8lHWynkXOnIPD46fj6cK8INWseLrvF6QNSga6gAiA1sgWnoXMRM3POmV-uznKHKO1pnUhBcaGomxqjINJJBkLS2hBq3C8RVlgBiasD1IC5QGO3VzGhmBsFhA0lfUJ0UR44EYqvVi4TwrsQE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Testing ",
+   "descripcion": "Nos enfocaremos en la realización de pruebas en toda nuestra API, abarcando desde pruebas end-to-end (E2E) hasta pruebas unitarias, siguiendo el enfoque de la pirámide de pruebas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Importancia del Testing en el Desarrollo de Software",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "pWji2gLnwgo1o7DJqPu6SOlCZN_qlGKDQwPvVLEW4mBLI4LgeJpnOoiXAPA3PUrVkrp8B-x5Q-5yAM6VcRaGt-7RhCD0CKtwwH8h-RohyOVu0ud3P60u7qvr5n28Aa5TWztswMaf8cXoKTQWnPFNW0LyzYMQdh4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Piramide de tests",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "ynaiKgRR6Z2sFs2T0dVVqSRleAeRNohS-T5Wd92nRjlRQLzWgzboV4fIu-kdbgpRwBqB573GpKvD1ZFFipC6G7GSLHlswH13sAfpnBT1raFpL_LhQk2BeKY8DBYtEF9xg73oVVfABHgNr365aGDcULxy148ZY_w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creación de tests unitarios",
+     "duracion": "0001-01-01T00:15:37Z",
+     "token": "refoqVD8Ak6o4MgHpDejpLyitc8ffcpq-GPVeAd2LPkOJi3YURcz8J39dQh74AEO-xutIB2jkVOKFU8iXKTfhtNHB9TgLl1acR9CgCnQe7sCY7jtY8qasBvSnBcuZV2fCExv5R74DbUoAxF2ZpGgNsJYWsUMpik",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - ¿Qué son y como se usan los testcontainers?",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "48aAJq-_cCVG9kw0xZhYCzrcR0JB_V_dI-lJpolbP9wBtKa7QDVTvMbGlVkWtlMZ69YiU50CO8qXQrR7nB2HByqv4fldcnNRUBIzR5o99_4hsob8ptcPjHQlZf9wlTfchi1ILdzb9B7UQUr38snyHXDSN9bu96M",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Impelementando los tests de integración para los adapters de repositorios",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "Uo0qZjolsqf5UccIui32kLGrcf7TbydJVOhne0IV2rIhW0nfx4pGLZ9Y1bNFoovNezlSrMce7WrO9oHKpj8eV27ABt2aS-szlV5CBPtLVJ1pvHKyAfFQOt8LvQwVKIoZvQTiU3OvruxdHTu0k7QO3laZOv7Qq0A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - ¿Qué es y cómo se usa supertest?",
+     "duracion": "0001-01-01T00:03:49Z",
+     "token": "D4GuYL3Qmi_6aqOFPh_LfUxnvZQcAhAcUAULdaSyULpTE-s1oYNFAd6RVa6DXW2z1P1Aw6-_t4YHSNj4MsU4A5Z5_uHJTQInxawHV_qmpYT3mNrgATszI8JPQCFmi83ptVttPQi72jOo5HeztOPXGddwFH_zgpc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Creación de tests de e2e para los endpoints",
+     "duracion": "0001-01-01T00:09:47Z",
+     "token": "2MWrDctbwewPXQn6DGLdNWQ5tq73qPZ5qiHJ1tmq0hyq2-_3xE3ZJ86KituhD0gxYzwRbgR_6UViw5S_p1may5KNpsNljbQfNBFmI-fOKgK9L1ANvmbkswYGhLW4EQQ_wBNnDXzr-72J0ziHIKgFWXgCUYPAWgQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Despedida",
+     "duracion": "0001-01-01T00:02:33Z",
+     "token": "KH6NuXuXap3_CjOD-AOBukyhbtrnrgdoEwPdlYrYil7jr6oNEb40PemozmI3M7TDDZkLkunZLrSgYc3RjuO_EVxqwQD7ZoZ3QqQZTDBv13bJMRyAorDDnOl9Ed6fmPN7mgVFBCcF-zq-nI6RNktVXpuK53AaA9w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:03Z",
+     "token": "dKzl5igz7V1yHoonDkgA_NwTPzJCKh93HG62cKCsLRPLeGxnRV1mseNq8-0Hto3-Tpuzn3poV20O-rCV7mNI8-hk0wx7AfbkEOHzvwV8f-EMibuGO26b7ehCxE6OW6DkUXeiIYDh22zKiTJhfaSjdcGrY6Mnq3k",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-03-18T16:27:11.157431Z"
+}

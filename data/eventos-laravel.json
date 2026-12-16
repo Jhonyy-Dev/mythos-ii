@@ -1,0 +1,215 @@
+{
+ "slug": "eventos-laravel",
+ "nombre": "Manejo de eventos en laravel",
+ "id": 7135,
+ "imagen": "a1dd95a0-a13c-4275-a2ad-ad54922c6f29.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Events",
+   "descripcion": "Introducción al concepto de eventos y listeners para el manejo de partes específicas de la lógica de una aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida",
+     "duracion": "0001-01-01T00:02:33Z",
+     "token": "6ZMbK2TQObOWu4Ylw0-pG8McKVWPshSyytbzloOeE9yLoy7P7cdG1ZiJ40cSsC1Gh7YGuBjhOjr_PPWzSxgZk0MoJpDTBp4C7cJ6FScXBncsIpVoTWcYQZq_6Ecv9ZFXs75nLBJJHWFg-JXbJVaLTw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Demostración de resultados: Eventos y Listeners con Laravel",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "29Go6mbg1iu86TQ-pGcmlPq73DOtq_wDFE8ziUsGWx7aB3zzy0OJufhl3Si0_rRNfHKv0VrG_EsVlo9K4G70jWqVmaKm3M37WaH_hBkpr-r9OIb6MgyhgB-WCk-oKaEq8a8-VwTs_LbXhMVbV44e4g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Vista rápida del temario ",
+     "duracion": "0001-01-01T00:04:24Z",
+     "token": "6bYepqsbQZkdPGCZK6qKF1dFF33F0_o1uVy6Cli395tSSXRRL3IzgbaKjZI4lBH1gV9yxz8zsI05toWVPDGkgeXB0ixNzk4r88lJb3cp3FXfoTNng84h9O6r1teaIM2bgV78KlJnV3XjRyp1FfPxAA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Introducción a Events y Listeners",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "f_lU1ekxt5ecCvXxIzk9MX7RKX73-251-53abk9tUsd2w9p0oQZXvgtuqfuiOZZqtH7qPpNjA-WNvDVNwupwnACPQTSziyoLZTE6RpamGCydznMBFMHfLYrfUha-pcK2utOUjWoyj6Laeirpq1yQ8A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación de eventos",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "jOGZCT_-1z-hiVBNf40G_3iXLbRydDK6P0BT02t0nyLxYIkGD2m-Xx3Mz9bnYQNeCzb7quAVIzGJIzXnXmpqZQCDVIs8yF0oTBRStMK4ta_RYgnAjXIP3cw_9TRlIkiINfEJn2APCBBV27J7MfRLnA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Creación de listeners",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "RrUrdyAvjdslcWv0H5mJZ4XOsdgkf3Cj5MKJWsUg9r4zUlu0JgvMpaXqkSoDMIv1YmRVnbqhweYCgnLTI2hJ2vRvzGYLl2Xha3odkhtt8IDpnV8SeK56gESc31baJNWaDoGkwe-sHfhUZGorWiQogQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Registrar eventos y listeners",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "QDoQg44l4Iw9Uk8r2cQ15V-VOP2ktcFVmihoaoql_B7yV8o0cm2kKgVScWs5jgHLQkTZBhByq863OTVC0c-JmryJhITfi2tzrmCf5yW_PBDxjiIUWOIiriW0stJY2FECe_JdKqYIly-hAwYrRB-9Jg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "r_QZKeJJSJrCChT_c-LaLuGjbC3QRJ0D63Fha5GMPufx0KzQbuTO1zFv23FYyhYSv2U7g9EjgAz62TfPw2SFIEsjkMPzPWCOGgBjYI_ZBgQLaHMEtrvadCTagZk7pCB_WhHtVe_TuB0yeYOOVuY4KA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Despacho y manejo de eventos",
+   "descripcion": "Estudio más profundo de eventos y listeners. El objetivo de este módulo es que el estudiante se familiarice y empiece a sentirse cómodo creando eventos, despachándolos y manejándolos mediante listeners.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Desencadenar eventos por acciones del usuario",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "lzgIksRYx9NF66qeB4gLDKwAejfwOrrbIrh_UzHnfBwGW1GRMnBs4v-q7fnQIZR2_CUzBDeiKu55Km7sfpPphBxOWqnBO8_su0IkZJpVKLAdpGDxaz2iBANUjPuJSrMz-XsbAUmGG1p4q0A-RKo9Fw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Listener para ejecutar lógica del negocio",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "fWPXN1ww8r4JA8z_EM2EWwi8k2aoOZzyRKnN0jmjf2FbrGHQ6wfzKZA2hkaVTOb-VK2kmOe2w72kSQScKLqNaAL__ImV0_4fpEBQzQVZoID-z_7o4v5YovHtPUxK8XMFLOwwAqB47ue4XaEhRfgW9w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Múltiples listeners por evento",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "HDCn2ZvGg2O64p1eHgEWoulN56p7O-TGjJTFu2dz-OrRnCpR61J5sEQYqXNvl0akFIvBEsOBuk-4xppbDgQGCw0o3BtnhedNTYUQvHRNK3kaRMdYLgVxtjfG_mzo8UQFOseVzEv9fKjyxbK802XIFA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Listeners que disparan varios eventos",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "Vg_5y12RAoT2O8hEWbZQPOyYxC9JjEoVskccDkqu8KwV0yEduTVexc2SW-XfgscKUO_qywaDzcct5Qq0QpGVOaIy0xiPJydX60WHIRLy_3vICVrLyjEvLZd1lPanmUl7rc91DIKjlvRQzvW7ZMRuFA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Suscriptores de eventos",
+     "duracion": "0001-01-01T00:12:53Z",
+     "token": "yoGStC2vMBCzFlUNMWrOQwRR4qJKEPwRNfr_pAyot65wGE-W8xfIl-J48lWXu2jKXHb4mejAbBQp0NIVY4ju8JL6FKRX7a1HAjySGAE7Ueg6EZceVmrU8pQHvfxJLmW18KMYRs909BLELe6agRz6BA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "de_FKHkyfnImr37kcd0VgLly_3hI57SGFKGGdJLSoIkf53fMR5GeI4NgVuysG0CybVTGshjh8YMXTN9m1m516ei22kgK87HR3ekz2aDLubcRjJURivZsZX02l2oZKiDaNId18ABa2J9SDVKhe5NPpw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Asincronía y uso de Jobs",
+   "descripcion": "Los eventos y listeners asincrónicos mejoran el tiempo de respuesta de la aplicación, optimizando la experiencia del usuario. Este módulo introduce a los estudiantes en el uso de queues (colas), brindándoles una base sólida para profundizar en esta técnica de desarrollo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Ejecución asíncrona de Listeners",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "EuYNEqnJTCHprHP899MwxCYjhmyci8bymYYkXtv-Dx7s4CLs5YXN7MtwGFEehjCLvWMU2u3N1VEYvok0BHLxwHxOyoB-gJnlqMrqYvOLKD6z0Jbt1iZ3bu3TT_xnsPYZ2Ut3SNDC8fMxfZxuQdlRxA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Modificación del proyecto para uso de Jobs",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "dNRvPtuhttuZHSo3iSxjpHBMTwp5iAXkxsmThaQjH1X86IXq5ATzdFruezCou-q1p8yj40Q43EuOo4JqRNhnzy76S3LhaelSIkBN57ZltU2n9EdIT7_kzjVAeKZ8THKwirB4YaZqkIl24mbwfzNZyg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Introducción al uso de jobs",
+     "duracion": "0001-01-01T00:16:21Z",
+     "token": "eyb1rOx5XRhNbum4kGGiyMDiFCNN8lI7zXbgsZ8pfprPbkgnwpuf8QpmJN-3a84oRCq9RaZJSZ7rrf9Y65kabYkAl1AHpGIWYX4etHJ8zseVDoe3fXMY09RxM0idJSChK2wU7EczhLNDbqpOFizWUw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Jobs fallidos y reintentos",
+     "duracion": "0001-01-01T00:12:49Z",
+     "token": "-vDS08Uk_oHsTwrM_FBESeedUAmT7nMTYxfyRym7OCpWivv34ia4EWyMNXVqHy7j9syiEMEgi-nHGCRMAFFcw06sgT1L8RUggqqlACXPabHhq30Nksm0HgV6g4y6rU-xKecfyB3S085HaaQHcLZ-1w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Uso de chains y batches",
+     "duracion": "0001-01-01T00:15:50Z",
+     "token": "WSbeZqThDI65Kx_eNY8YKoYjGnMlczGpitz2g2lbalpcX4CMHxpPHO0kj8_kJPB04J2u6kBJrZHKzZX9PE8ugO2LxrNvbbY66uktH5NUSdjEJH8l368_rGtBoLSE2ZqEmP22l00k3IpfKpeo9YglOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Rápida Introducción a Horizon",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "ZqJ6vuiay2-GvsdvfFtgrNq00JVTDfcBtBPZmf_OWWQqwFBBKKXGGX-ljIunGTE9KHO5KULexQFAVKHe1cErQSLuI-YVhGo1ntWyS9c1oNbYaHEo0dQsAy9r6mo3wIDU5uS0LW2ckU9kxFIKGLsGWQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Rápida Introducción a supervisor",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "qrAnA7M5F5UFnCLDIh9JqOIeCQqdg1viE5268tXzc1BWOdZXlYb45n02JQf1H9MY8KzpR5A07gQvy7HppdJck3xwndQt-CWc99NHiMwDcdEdObXIc5GvHFc0C8R0PbijkAs7gU2bv9WVM9sEA6mMjw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "nkB6sq4j757JbiJGL10e2F5AX6nidVkUbhKP-F8ZLYjKap6i8LT4wITjnPQqwXjZ-SNIJKf7UdfkYRxxXGxQUfUZBlmkc738Mnn_Uf4pruUDq0cF4qq2JTp6vEtYMq8ANCZ2y1hK-2v9Jb5OR9yd_A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Eventos de Eloquent y Laravel",
+   "descripcion": "Laravel ofrece una larga lista de eventos nativos que se disparan en diferentes puntos del ciclo de vida de una petición. En este módulo se hara un repaso de algunos de estos eventos y se explicará como pueden ser útiles para los desarrolladores.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Eventos nativos de Eloquent",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "S94OSFIjv9w2DKokBhgJ1QMhDdK4au9PPnUe9tbKaU4rUcx3YWhiBEkhljUpoEKBgxwY9JHCC-DvCALwVKMSb5qCpyPloFqUGXiz2f-7G-dHAll0-ngg24MnOrskxFlhEMnWZuHnKPzh5hq4329Y_g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Escuchando eventos de Eloquent ",
+     "duracion": "0001-01-01T00:14:52Z",
+     "token": "lrgsWp_jGEjNmqG_4F4kDiF90YVl6kv368pEoLvWzBaewlNDvZ7k5_lQvPcwOItrr_acVp-ziWejmjVf0Bn3skdfB4zVsgg3HQeRVDiJviPAw7iZtAVi3MTq0V5DjzVZvOrNkx50FCUdiEsD1f30gg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Eventos nativos del framework",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "iJQApu4oV7QVvgILdqNR0_XCX4EO_ezgxnpnuNKkEER3ACJM1ubMuMT64wibG3Hn9z6TPAn649Q6ErzVE8ZCl8Barp1JFUGX7L1wtYzfjgrbFsdIPSFeqzOLMXlB3actfZh3zXcmiOGmUdgkY79CfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Ejercicio práctico I: Email de notificación de seguridad al iniciar de sesión",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "Yvf6jEtG6StXf0LQuAAcY9cY19QkcQObOV03RjZoTTvdVxzuPv-p4LhJ6I86jo6z2VCWfHPXOuEq-rSGO_B0gisINpxOyH-MAPr41PWGpaDeP4R28ICChu8zKE99bpOjmZHbUMoqm4fXJwdKn1ibTg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Ejercicio práctico II: Ejecutar optimización de imagen cuando el usuario suba una fotografía para su perfil.",
+     "duracion": "0001-01-01T00:15:27Z",
+     "token": "TCCiGT854WlB-RwVV-ZvBSO4PBpRBqLwMFmNqRK6MHG2yNRQtuEKzM24lU2xu9ZQnGWBcORQ0tna8-IOCiZXslUetja-6dncgaegtkMCenBWrgQ-PLq7JgOWg6OY6HQ9v-sOoEfMM8ZOQefZxFIY6w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Comentarios y conclusiones finales",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "sX5XY9LgBIYfDx87qLMdf9s2hYnKxNgVNPgpKAjkshuWmEFqultEtVG83pKQEhwWerFEzZrZgqfWCfmDJ0kA9xbqOoskZVB3FSvMC4ho9HlLajLA1igu20282b0gSix-s69LvgXy9jArMFIgeIMx-A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "easMhZ3WRq9TFGkIEboGSxU8EN-UGpM80h2qEoFdr7OKqvjWINHuDW22h-VXq--J1NMTlOMmGOYHXv7mMlWTSpJcawep4ifMXhabxTQnQr17bJS7j9WbQmq4GgK_1spnLG8IN52TQCKhe6O6AAMNrg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-12-02T18:23:35.721693Z"
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "data-engineering",
+ "nombre": "Ingeniería de datos para programadores",
+ "id": 8983,
+ "imagen": "004f479a-8e91-4f85-aafd-196324973549.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Cómo convertirse en ingeniero de datos ",
+   "descripcion": "En este módulo aprenderás cómo convertirte en un Ingeniero de Datos. Veremos el rol actual de un Ingeniero de Datos y, aprovechando tus conocimientos de programación, crearás un ETL para extraer información de internet y construir un dataset de autos usados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción al mundo de los datos",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "6wds_UzGBZUnE918863Pw5oxqbXhbSq60QhUCDgjFGrT0FxV2hHvQuv9OAoCmzzWG8r7tdTg3cQzLwbBsagVDET4JMfK3Nbfe-hNaAwVnA7QD9BmzHmP_sa781Hs2MaHIb2pNpWRg_LyNU7dTSWml7Y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Roadmap para convertirte en Data Engineer",
+     "duracion": "0001-01-01T00:08:15Z",
+     "token": "TabQP9gBF0FjzmbxsrcHnSL7oB7sLBZyY4AhC2py3xiSydSH43QeXYuvDd2IrfkwpEnndgypjMa_2pouh_gB5e42rsqQyX9Ti4BqP-3zBpyqG3FlQRyZn5JWPGxCqmQDABPq8AVv51soY1KktZArJWk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Extracción de Datos",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "PNC1oGyAOk1jCO6RcXgoAIqt_IU46ftbuXmxSNhaqfYTMmjDDMOZJh_olKG2eLo2oqhUNaUpJu0NoJxtOgOixY5hc4IiywUD9w9lGTG7RLziJaRWyJLwQbPc2RV5-4k1IbnFpPe6i70gTzdedPZWNzY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Extracción práctica con IA",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "rrLyRF3_ZSRDfj5EIsppa-2J8DgetEUbg1-HDUSvFHsHh9Sqb8wC6XQ37Tnsv0EaAPswmf2YkxrcunCz0cJDSnI8TY6Knqyz-GBjJVBvSER7aXCs7tx9gzK6GphQVUzvOfA5V3fG53Tt2bVSPIgc_fw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Transformación de Datos con IA",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "zH8fr1OJuzppMNVSiTcy6PTxrxa9UqMPad-k6SqluAiOkNibMCyaAfOh1LKlMbkOc6BeBgQaU3Te1R3PQ4qJ0cg8Qbwrn8APHM_q9Pphl8Mub3i71WbwzZ0WBRqD9ctDMUoBBeFbAQZSApY5kv3bclY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Carga de Datos con IA",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "ibAU7twmuKM90-ErBaiWYbhPYp20jCuo6ywLReljGhr3CagvtrWo0lAzaRPBU4sbZdji3sTpJMROXKXfdpWDtxhtNkLzRJkShdrQGuvi3pcV66OpWhbmuifXsyli-UZlXNK57dpZeTkup-85nA-7qiU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Arquitectura de datos para la limpieza de datos ",
+   "descripcion": "En este módulo aprenderás cómo crear una arquitectura y automatizar un pipeline ETL para la limpieza de datos, utilizando la base de datos generada en el Módulo 1, con la finalidad de obtener una tabla con datos listos para procesar métricas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Instalación y configuración de Apache Airflow",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "w-c9rWzeCFauv7mPEVSYsk9BCRS0frWR_1xK1HbfZ9EFCcqzl0ste7imBM7Myv0nvHIuJjOOko1sYylohB-gUb7ytwWo56bTLBq5srwvM10UaSH5AHRFzrVx511Y_0mWF_0QS4D7P8pbKJKf-tMEtA4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Conectando Airflow a la base de datos de autos usados",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "9FpEfhFIyijUcpXN_OE-pq9CknvGUDICr4yzSYhlYtpqtjxJFhfLd2X7om5x72CdoNy7uAw4mySFbsd76dy2CaYuitvByV6u0yBOb1evtIPuRkXEPyKYKSO_csYCeiErSdznygyuxdb1ZiaarEWWUzE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Configuración de Variables",
+     "duracion": "0001-01-01T00:03:02Z",
+     "token": "Zly0t7dxSVC3BPvaJnAfU6E9aXw09r29e2spQjXowtrgN7ipHvafA8M7jNzkjVv2kXzuBOKtG8_Soznqf74qy1711l7ID8a2nxY9YCdgF9HPdGPILFsf29GazidW1jT0WRSo0T399YgSFVS0eaVhCS8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ETL para limpieza de datos  con Apache Airflow",
+     "duracion": "0001-01-01T00:05:04Z",
+     "token": "6rY0xn2oqOns8Hb-VpjpgYivswk_m9WnEkiSPTZJ4kQl9HN0d94pljLM6_gh84voJatSLhEuCeQVZkF1lzaPJhgoLTQf2oRS2HP01mZE_3xkLcTNHEfcFMlLhWH9YPDTS0UQaiIMqr8AVH3BXZfF2Qs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Machine Learning para predecir el precio de un auto usado",
+     "duracion": "0001-01-01T00:03:23Z",
+     "token": "KD8zQeCrace2HwwdK1OPyc3EsrIrCd5YpRmnrR_vma6hgNaAUZ7VC_X8T4COOtIEx6SSSTwUwyscVXIzPZ7lFwNuApDl77J6g_cEBGbNEq65ejeKB0kzupFdvbL--Yz6Z1Q3vxmT9FqXijLPnRVcMEQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Creando métricas para análisis de datos con Microsoft Fabric ",
+   "descripcion": "En este módulo construiremos un flujo de datos para crear un data warehouse con métricas relacionadas con los datos de autos usados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conociendo Microsoft Fabric",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "YhJlL6jHSMmAZLJg90Dq4MSSquXEVHSJUGxmmIZSYtAU6t5E7U7_U_90oSJdDqA_3sN2rhoS8gVzQA6bLSZbvQ9rWv7H4wbY6H74ceZxIeVrbAcWUz7VnQz11mqqmP3Bgl4zTbu9bbfulcQ2znvNRak",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Migrando los datos de autos usados a Fabric (Capa Bronze)",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "bfPd7MqEMEtluqvyXiWSeixQxPhkIpJDFp_J9g3Sd1-L-rtfZqouN0gAGofcUx0ZMiL8F_b71JZWkIkAet7G_u9VfcSKyHT1ktoXujfonS7UT8T_wyxg6oOCoZQBKRSHn88lH9lzGzABboRPOTzuNWI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Limpieza de datos para crear métricas con los datos de autos usados (Capa Silver)",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "snlwjxtZhYhhnnRJC0_yGHbxdOe2Xqm6xcDgfYUlLcYneWJucGmYz5UoBvGNfudhIRcYBDqLCC7tNeoylrwDxnQ6tF57baxeYQ2GQqn5gn0j3pDqBRw8Gi-FTNz2uOdkqpnzlY_jD3saw-b3plwaeXU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Poblar tablas de Silver para métricas de los datos de autos usados (Capa Gold)",
+     "duracion": "0001-01-01T00:09:06Z",
+     "token": "ufwxRXc6rQ5IwdguSiA__WqB0aZ0DWdHiddfAzhjS4WuWSU9qE8hSACnNRTl7YAX-7JBtGWohtVq7Rvofg8n9cNaqj6Eds3E5L9bwDPxOk9Mh15HU3Li9i3On2uP0RKvz4IO61_FriNRZrnUSJsI3II",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Visualización de métricas en DashBoard de Power BI",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "yP9eYM98fsS-mMuSKW5Ov37DK1KrmRPwW_vHbQjKewV0kEAIhGM-l0xZntbHS9zrpckS3B7WoNGFaMGJhS360F3GTP7vVKth8bcsooaREJi6OAWbsVmJqFOj6q5J4DsBgGDer3NF4mDZixkB1Ay0uJU",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-09-30T10:13:07.186071Z"
+}

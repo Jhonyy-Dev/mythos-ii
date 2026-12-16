@@ -1,0 +1,329 @@
+{
+ "slug": "ci-cd-azure",
+ "nombre": "Pipelines CI/CD en Azure DevOps",
+ "id": 7003,
+ "imagen": "6a313186-949a-483c-87e4-6baa444bf242.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Azure DevOps Introducción & Setting Up Environment ",
+   "descripcion": "Da el primer paso hacia la excelencia en DevOps con una introducción completa a Azure DevOps. En este módulo, aprenderás a configurar tu entorno de desarrollo, descubrirás las herramientas clave y sentarás las bases para una gestión eficiente de proyectos. Prepárate para transformar tu flujo de trabajo y maximizar tu productividad con Azure DevOps desde el inicio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso e introducción",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "7Dki2zOrDRssnTy3MrbtBn_9vLxOV7ISQnpUaAMNQhe99TAeZK_kgyP1UVGFfmv2qzjJeMnziS_9QP7Kv9lDFvkzLsSawO3KP0JnGN0nEK61Qd3bDVOXTmc7FoYjZly5w1mywSX-nBHW9ewc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Manejo de  CI/CD (Continuous Integration y Continuous Delivery/Deployment)",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "PTKYjKVJXOf6fBmwBplRSTOVO9USd8aIuBxnhC9_0zDBglgEa8cMPc54FD_azUKggMzabRpAWT-Cz1orc41cnKUg6c8gq4fFebhXLv7QchJ76r5gfJ3CSwmP44qUx6IPKKeK2KJHRireCQjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Manejo de Azure DevOps",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "doLlaBJ6lyLeEANcmqI4ZzNh0ioQRk9aoxPIf3g5inii44f5fVvHwmxlCpleSNDsNbfF_aVFLpxuU7gJADbCqL-tG37q92G7lLa5S-2q39MfDL2YJcvAb1LRB6T8rMaYsuu8jbH0ADcL2cqC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Setting Up Environment",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "m9YKzMHVfSjIO2iS-qru624YRZr1AACoGD-EzD2s_klLL0OYT1sKXS04INgabbSIyR60qCaT7IBGMtb6X4YOsWQYbZuJXa-tXlgU-sbRDiJ48s-IpHqARhNZfVg0aEviDHgJg1bXVDR3-4uZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Demo pipelines: .NET, Web, Mobile, DB y Kubernetes",
+     "duracion": "0001-01-01T00:18:50Z",
+     "token": "OBcidfy5l7PwLLCbgszWmWcyOxFwgclL-L0LpE2XJFE9kM8lxoNRoKtE1hw8afrVto4y2i76qNCORzaB7H1Ly13ods2M-01WAuRLJsjTm0K5cLsWKAnjO5yXYTh1XdtA3tDQE63IOHOy1Hqm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "DrhcCxT3SbwmWcaomWzBRQFAPujO0_gbhdqoyoaZRqEcUyTzAyEuw-VS3eKWb1gEOlnGu486OBRgW2xS1gCe9hFUKwE_vNIBlXGFalW1YBz44neUwhppaf7nhu3jiRSld3QXFYzghdNzNvmi",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Manejo de Pipelines usando YAML (Stages, Jobs y Steps)",
+   "descripcion": "Domina el arte de gestionar Pipelines con YAML en este módulo esencial. Aprende a estructurar y optimizar tus Pipelines utilizando Stages, Jobs y Steps para lograr una integración y entrega continua impecable. Descubre cómo configurar y automatizar flujos de trabajo complejos con claridad y precisión, llevando tu CI/CD al siguiente nivel.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Manejo de STAGES",
+     "duracion": "0001-01-01T00:20:29Z",
+     "token": "g_4MAnFoPF8r5HieD7kgyzxOeOxHvwxUm2owogodk-CigqhcaBzullPhZXniqW9pINnPIw7blbGFcftNkR_LpMtlLVV1Fd26Waz4D11-NfOD4L0cTQUl9l4MszRKDexZ7cFAePAUDoCOdQ_x",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Manejo de JOBS",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "KeXQgpmq1xNgah6Ko4XoBJnXdTxPki5iGKX19RxPOIMQbOZ2YN9kgBvGwyR7svQI0xleuQb21QO_8V_Qs4eEq9XDPnCbW0imkcnc9Wh6agVcZV0n8uJAHPxcZSh2nYzFQFnrOzGs2k_m5Tnc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Manejo de STEPS",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "HJ8lZfPmIZxc2iNEBpaQTEVcq2LSkgcAywAx2ZdD0CEOn5JGHv10yq9_c_kDSo_4TLylF5kX5GylRyKpgZy43MIEbFGQW1EQuZtnl0sKxA7XLg4Xce4VVOX-R8vy2Tq4eMkplhbWUwBpov9K",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Dependencias para Stages y Jobs",
+     "duracion": "0001-01-01T00:14:08Z",
+     "token": "ddfQ_DFyhB9gzEDC45MkVp4d273AjxYi_kq7JIrcAleNP8YjBs99ggGA-oWeE9Cs4WAKgFhaLaZm4itrbm6kjR0xDpi8wJAS9a7xqxX2ubzIo25NZeTQYlG5rbuB26Utvg5jlyQK0uW2F4Hn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Dependencias para Azure DevOps Pipeline (Parte 1)",
+     "duracion": "0001-01-01T00:13:26Z",
+     "token": "XDoGZwyt0_N8hn3FKLSzM50osQQvtF9JivdY11jGRUKG68uJjnZKjwEIqZZ8duOF9qFCxFp5JBb1DoI83gI3ADhi9KGPNGjbQSYwmnQLVjLGTPWUS6zEwsMA6yv4jKqZBdAYs56f-ybwnnmp",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Dependencias para Azure DevOps Pipeline (Parte 2)",
+     "duracion": "0001-01-01T00:17:50Z",
+     "token": "Vb-exFsVy14t1VuUDyhg4q4m_7xQ6HUF9xWUGrEoSquUR7gIMZUiFjsmT80ySPLV6O7dJW49m5PgzpvLrI5LOSeVxJHJ6FqjNmv4xFc6M6JOt74ua44j42oKSDTeT51xDOI9-4u6KvlXvdf6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "m08JUk5bW8WqDOQz8qM_02cXlbpa3eoTTvS5AgcVbPRFMuSxoeoXAWUgn5K_eqHs45Gg6xADONx8zkikeEMU7yPkvQXc2DFigDOmvi29-MJjqqj1aYZFmn7Ji9Kd_HzgxwcFieHnL8dqn6R7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "CI/CD Pipeline para aplicaciones .NET Core App",
+   "descripcion": "Domina la creación de Pipelines CI/CD para aplicaciones .NET Core en este módulo. Aprende a construir, probar y desplegar aplicaciones de manera ágil y eficiente, optimizando cada etapa del desarrollo. Con técnicas avanzadas y mejores prácticas, asegurarás entregas rápidas y de alta calidad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción y aplicaciones .NET Core App",
+     "duracion": "0001-01-01T00:16:36Z",
+     "token": "Rv6-YvMemqUM7GSBJYqq6KSyquD6Eiy6npqOp5RPW4WF6089fIZ8Cm6x7F1Eyr3BJQef6lJqIvVWzkY6nii_rkJ0prcXjMvxcUyAibqEN3AvlEpItMqS61Ebbsp8l-tiGLVpIXnOVDLwVqxl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - CI/CD Pipeline para .NET Core",
+     "duracion": "0001-01-01T00:17:34Z",
+     "token": "2vMo_nXDPPO0XbXDuQet5_vknqrwLrRazC8K5R1oNG9VXODDc3OtJFFWOXLmhFuhJc6B35nHxZOSdOALaLHvlNqQ3j4xnQX9oPyXBEgjCzmp744uY4VRwfd35MtAdJFMgMBqP_fZDpRRmeRb",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - CI/CD Pipeline, creación y configuración YAML File (Parte 1)",
+     "duracion": "0001-01-01T00:15:34Z",
+     "token": "2CN6Y4p3XfoZC1mQ42zwa6kCowb5b2wGEKhaRchQELrJTQdLF4vO58GYL5U_Vz9c8ZNq2LZSuSNUKgOGE6YVI1jWTBWGr-R5N8NezUelersgwH1c6RwM8npAcfKLbGFfQ0moYwYhu4d5XnZI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - CI/CD Pipeline, creación y configuración YAML File (Parte 2)",
+     "duracion": "0001-01-01T00:16:03Z",
+     "token": "EZduTooD3lEufBynAc2xztYlIpTft9PeYDyJsgh2sOdlofjgrmqfAfblfIaJuXxtZwtYGe503ssBZpcCL2gtomZVk-WriF-8hvIFZkfFYDBBdblNt9UiQ_IaIgleuG9uab4BsHaS-uk3aRyO",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - CI/CD Code Quality Analysis(Sonar Cloud) y WhiteSource Bolt",
+     "duracion": "0001-01-01T00:21:03Z",
+     "token": "x6lo_IMfXEgtbvz8tWHQjn0EMBsyUwcfLTqeRirvqqnHG8r6ndlSS1oKrHy0aclYLU0U7Y1XWWMcx7nrPklkNCSJ9T1u8MicCaiDuA2hCK0KLzn_Twjcj_tohNegDji0fYZTD8dLBRpnuTVy",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - CI/CD Corriendo el Pipeline",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "bttFhHulIflR2GguOwhCh7h6JL-ID016rgTIstNXNfE5Yo2wBPMKOdCJP8GYhFr1iTgag50-7i_tTXAq6LpVUZpBHMwgs94Uvqk1stYtxfYFJJN3Qt4zmv6r39fyD6P54jI8h0npmR_BhJ2b",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:30Z",
+     "token": "wO34sUNyGWiK7u5bxPGPfIp7-B8bYX0gwhx8-2qB7cEC6lK9IzjsPPBygtY-A-90JyqhTnuA31qTWzoP9w8I7Zhjuv3g-4vF1Tpc_hi9eOKjS-mMOkEkxwORTbaZLS8CJe7npXLankJHyT8Y",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "CI/CD Pipeline para aplicaciones Web App ",
+   "descripcion": "Lleva tus aplicaciones web al siguiente nivel con CI/CD. En este módulo, aprenderás a diseñar Pipelines que aceleran el desarrollo, pruebas y despliegue, automatizando cada paso para garantizar lanzamientos rápidos y sin errores, maximizando la eficiencia y calidad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción y aplicaciones Web App",
+     "duracion": "0001-01-01T00:19:45Z",
+     "token": "2dGlBZkAR2bK0FA9z9WWFK78kOaz-em5HUcHAOK_WDgwZNmp4BL_ajpWDLQ6h7MtNqWrty1xZ5hTBMRs1pyqoV6acrU5mLmqWPGEyj_Gnev9ky-3R7BCMQvBzCuoQS7VKrNVS_7UH9dztkNA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - CI/CD Pipeline para Web Apps Básico y completo",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "41PLzanwUgnfKsb4FE6LzDQ41OusUnVkLQKCdOgZHTbH5dgpD7HRSUeB1uViVcpszUZ62igCHdnuIEiNL9NKgnU4QEszxF8JIUxq2BLh6aY9CMkSEkTHpbW_fi-g4abbXp3i-JaibwVufB10",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - CI/CD Pipeline creación y configuración YAML File",
+     "duracion": "0001-01-01T00:20:27Z",
+     "token": "JpiA2eossHsKTTYhpbRngD4xeygF4sIdGD-RiVoheVFP2CH69dleX1Dn4k-3rE3BRaW2myiJmnJdeVyqXmhrzCnfrI_27AOrqlDl1CS1P7QS7L3f_Ddc5MtLJfxEIyeWSJRo-9nqI5lurRxz",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - CI/CD Pipeline avanzado",
+     "duracion": "0001-01-01T00:17:21Z",
+     "token": "RE-jL9bRGlHnRJOOEddRV45Pzqh37-zAVDfOZo5WrxRxa4kWNddi147EDcFDFi7KpAuIN1vn6sDZTkJrCqFUZKvfJKQ7aCrFdPmAO9Btcv6nztFNAGVQ6GKyqCWmUbcHWxKEU9R-43iCeUEc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - CI/CD Corriendo el Pipeline",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "itHIgoqxGVRGhq4_TqeNVw8Z8J3fYfRuLHx5ocryeeEnPvJxkO8NfgqzfOKztMhS1snaTPj-3LM1mBwxFEmQUdzdDIcjmzO5ARWLQMwLS_s8GKchpSgqOmORpKupC_J0CDF0COveZlaxVoCq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "j7Dq9UtFVQz1ZnNyS0B3-4nXc2R43evBpbK0j4XHXo3EevtjenNP16k-A-4M9TcBSxzeqROkriC4jNN0OBQp8YYUcGy_xkgdbNHHhMRuurYPGpKhMTfwb0vMIlhMomNppyokO81Zm0dC1TAl",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "CI/CD Pipeline para aplicaciones Móviles App ",
+   "descripcion": "Desbloquea el poder del desarrollo móvil con CI/CD para Xamarin FORMS. Aprende a automatizar la construcción, prueba y despliegue de aplicaciones multiplataforma, acelerando el desarrollo y asegurando una experiencia de usuario impecable.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción y aplicaciones Xamarin Forms",
+     "duracion": "0001-01-01T00:16:20Z",
+     "token": "yMRQnl0LJdoIfNkIHfBwjZbDE8Od-1IN1kyK1RP-PwQDwfvn952yDdgMUJHPlvWKNl3sEfdLUIwoTWE62XsKfrjJfWO7JhlyzlvDZBmc4tXpNg2AKRxTpN1Oi7muZ9otxUAjStibu04cNqOL",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - CI/CD Pipeline para Xamarin Forms Apps",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "T8SvNCQydBIwxlcQ_WBw9itzl0h4ZSUT-aY1Dbg2vnXmw6z-XvSCp3j-eMhxpPapCTxwAMKLJ0jPfK0xqDbLYMMIN6JrbdgtjzKpRDLGvBFOSzANv5VsaWDHS-ueq9E4z2PgS9Jp4oWJ2BkO",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - CI/CD Pipeline creación y configuración YAML File",
+     "duracion": "0001-01-01T00:23:09Z",
+     "token": "gIaM5kz2SVQUBS-bAEy5Sqptb_669ziSG5wjzBK-gqqBGQReYg25tnd-9jdjaeegkS4FmRo4tk-TCIDAXQuoawcUYGAGhoR3YuxpQ93y7E0NpO0FpCS7qw4aHMTpGTPVyQEBay4PsSJ7CWic",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - CI/CD Code Quality Analysis (Sonar Cloud)",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "8Fd4OiXA0vSNMRMsnNQlOTPBt9FFZwaA0sK48N4cjVdZbxvS1rlU5w5goJIhgXBXgOH9weKwndXSifmwEQlNo5CJhtnPOquAlm8_lL9eQz438p60uD0eS6EJO_b68xPftKwbVYzYkovIUXv4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - CI/CD Corriendo el Pipeline",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "eIeTSbr0fyjVO3Ee2m4U0aZ6W9TTnx6hFm8agtL95vnwT5HyXWSg_1Z16k67L4kppxVm_ETvjizVoFDGlg4Y0NFJaNKqzuUmoLHIxNiwX-Any9OKMsssWb2mqTui22sjXr37e_xKYkeOnwWU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "u_5SkCzMOOM1etin0sasZ1kUxHJsfixTTctPWo8dY-G67ysBdzU6_dKf7sV52lpAUZzPAe335cbuyPUoZfOzr_L0gh9UXc16dANuqwkxLubvfMJV4cKVSN___IowyQ9boTSzvKtT9Pf03o8v",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "CI/CD Pipeline para Bases de datos SQL Server ",
+   "descripcion": "En este módulo aprenderás cómo implementar un Pipeline de Integración Continua y Entrega Continua (CI/CD) para bases de datos SQL Server utilizando Azure, exploraremos las mejores prácticas para automatizar despliegues para entornes de desarrollo, pruebas y producción.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Introducción y creación de base de datos SQL Server en Azure",
+     "duracion": "0001-01-01T00:19:39Z",
+     "token": "ABQ_WgqLOmSujFhzq-1hinWduzzNeDLK7NwoG_o-k0di94JNel-JwDGbAFG6-tqwQND_jSU5_S8jHt8zMUY-0uFFUH3Mgat63y9iekWcXN1oYqtVXeOibLHkGJ6uGvLQZGnzxad1SGHmavgw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - CI/CD Pipeline para SQL Server",
+     "duracion": "0001-01-01T00:14:02Z",
+     "token": "UT0rZkVJOVE5fVd6i8oSIdC9QQLhubgm5_uZhBRYojlcT-9GK-13CZbMRpCCmzHEDg3UWj5exfjdYxDayu_nk_ShI9geIiPXbCzwn_oo7bZKAgzvBj6Hg6PzEI39CdUf1OeHG7hQddKT-E13",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - CI/CD Pipeline creación y configuración YAML File",
+     "duracion": "0001-01-01T00:18:18Z",
+     "token": "thFR_YGnYx3VSN58MHBD5tfS3yIsU4U24zaKYaBZ7Lu5ckfduo5ygXYgrusA-RLlHzzkwuwF3FTjarHw-FRqZ8mZLP-xaurnJTVkpvPoOjeWsTZwouA0Wnoqu4dCuwheGM11759ZU-U9Pcau",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - CI/CD Deployando Schemas ",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "H2rpzHBerSZphDaW3lvDZxTdHc36kkdMpHnQjDaoe2I2MIF7qpC3o-lslhdZ7H8py982_OXqrj2e5UIfFl3f4FbQG9U0hHNqO2iDwP2ko2DJWU5zCaACNjn8Cg6JQJSJxFGaGHALx7OUABNh",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - CI/CD Corriendo el Pipeline",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "Etsfi6EcSTdjdoQV7tevdJS-CyIT-ilyUkxOTZNAEFZAZZ5-dCGmb3eqdq-qdMIUp9fDFW_oKLxcWZ5KyBKbATVhRCeKTZNrFWxglfMeAOSXkkzo7DpHoJjDkiirpg_95r__2Ziv7XMKcrt-",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "ddrumox_CXqOvA_MxuB8H3E3O6mGBYfx7vvFUkLAeZWK3qGV8QoIY6rTtUOT9VGyvIWbnTowlvi-Rl57cEwxW4Svo1NqiowYsZ7wM5ThTWNzTtfFWJRSyZoSLKi55W_FUa08n-ie7kLPkQvb",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "CI/CD Pipeline para Kubernetes en Azure AKS ",
+   "descripcion": "Lanza tu experiencia en despliegue de contenedores con CI/CD para Kubernetes en Azure AKS. Aprende a crear Pipelines escalables que optimizan la gestión y automatizan el ciclo completo de integración y entrega en Kubernetes, asegurando despliegues eficientes y fiables.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Introducción a Docker y Kubernetes",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "nxCS3j22NvEBkr_bAiY6Uz_iFmmtThpjXoxuvPLnq17YYugaFWwwy2Pesbyf0K7etN5JGyhTmbAJz5zs9RlrbDn5e_g3MvndyzRrvdccBJyUr_QlcmxrprfbpZvJX2jtK_SGbrdOwiYElfou",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Creando Kubernetes cluster en Azure (AKS)",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "ksbH3fFExfFDeT1bXUdkFbwmoKBGg7Mq8-7V6btyftedDma51QtRRCtago5SJ0uJdjNTiCFv89loga9qCI4OqPPSh6uMQ1YCKfm7Hdybzju_dexWnoKMv9KZYmodJKXgxqUIO45E7uwJhAcx",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - CI/CD Pipeline creación y configuración YAML File",
+     "duracion": "0001-01-01T00:13:49Z",
+     "token": "rXHkaSapqBjaY0lHBZpLanrlyfPt7wZS7mL8pAdAWchzuF5enRR7aBQg9m0ts5gb1xvNfU9gJY5MFWTKKy6NeQaFJaPNaTYVqcu2nLaFLplnmlM15vQ8n4vI8PO8HE2fefPYrxpVZkZsBo5S",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - CI/CD Pipeline avanzado",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "kYb4Az0jut7cbf1vIDWyQH_Z9x7FBF2DPXfw2-j1nSzNd4L2m1YN1qv2LgnIPCHP1Ry1UyzFKZzUGyh5oViJhWqOqjpUMRPZEMzmFshVYdiDrx2IlZv5hanvAIciQpu9S8BOdlXTTlzWzPU3",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - CI/CD Corriendo el Pipeline",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "7KBiTYN8pOdAkuq0sfz2AMeUQQ1I77WdCTj-yduTIoEni58rW5JgKdL78-whcA7A5xbBDIELZmh7-akEZ2G_MxxyV6TPCCR7_WKyDRACl-xlUawZGYuSO_rYX0tiXq0xgIu3Wq9yMg7L5fMM",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "TAACd9tTBhx1yK1RnxUhseFzht__mISFKARY1TSKxMu10_aZhzsWttE5nA_KH5PbaperEw_gdYi0EYRHOBnWUT-4uXGZH2HchUuAuzxvhkIGRQQwsnNyDJLYBYuFQYI0BJ2BWpzP6X5nvQoe",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-10-16T17:01:41.690279Z"
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "jwt",
+ "nombre": "Autenticación con JSON Web Tokens (JWT)",
+ "id": 5089,
+ "imagen": "cd224d97-9f7a-41b5-a34c-9593255a3e39.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Aprende JWT correctamente",
+   "descripcion": "Aprenderemos qué es JWT, para qué sirve, cómo se crean, cómo se validan y buenas prácticas para su correcto uso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y qué son los JWT",
+     "duracion": "0001-01-01T00:03:51Z",
+     "token": "8airPeyPCX6A3LOM2I6rbHv1EWzDslH0DdlXe3HMXw_Vu9zRfdL7ej6fo24fzvHaxwX8HXB8Hpp_EpQRx1sBjxvpKFupNDzMTZ7vSP8qVn8u43wn0zSq-dVINx5t2cBjn6dn",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Estructura de un JWT",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "hP7EkGdZtRfgxcpGkq1XI1pMeP29tRfJK-FsCYaw_Tut992JFDkxU1FmUU0L7kxxUXXZhZHx3ZDx4g_P1RxKIHpLKsXHe2bwNOSZZ3byBO5LNzDeCkctmheEmGuZh_9JMNPb",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Recomendaciones de seguridad",
+     "duracion": "0001-01-01T00:04:36Z",
+     "token": "NZMkZSNqtA9AdAufwt1ghHffGdjJeD1RWCWp5pkzwZEBCRShAuueosmp7S_Kt55PtJM9XbU8syGmZPmPI_K_U36TfSk56vucKmueB8uRbrSMeWSuF6aqVVUDrf9MirRHRGbe",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de un JWT usando Python Parte 1",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "rnS4XJ4JcpjCk3Kioc4t1K1h99ikjo8NKvzEJCEevSX6Qp03iRT9ouLOQKu4VR1uHSEthmUbv_qefX4fM0erF14Gofr7yLqkcvg3J4xXUee79CDdAhNJex2M1ayhAt4OHUty",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación de un JWT usando Python Parte 2",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "nCyr7TZLZmBRzpBNMpsV_EE7lgVwbe15Pp9kJc6srDVmrFx-X4LkLPozp0O1ZcDjK1abZuReg-vT5KbBBGO7GPVZWQJyB_NJiPL1fE1OC4HQuF04sFQTKMO4njJFi3Q3v5nz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Creación de un JWT usando Go",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "wgZAbR6EcsSAuBEdDZAm7wqZt2uDPiZ15sSBOhh9azUkp5l4AN0zz-y0uW1hWjTVEHI4FONo1fYtXNVDkT4SmB8SDNK2G0DscDvm57m0c3TMX3gLRrc8BSUWiOP9rYxpEcQF",
+     "vivo": true
+    },
+    {
+     "titulo": "\t1.7 - Validar el token con Python",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "lmZUtN1kUTmCLMv3KOtiDUw9B_-5AtDmzjY-tGlNpY1MS5h36JCz6I3bKZLdwLnyJgYKq5cW56XnhBlNSVyPK6ykkhHj8491iwf_8NyFbwJuAEiZc0yYnxktrj5NQY5RhFHZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Validar el token con Go",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "KC4EXRoGRuDProonYZEeSyth0OUtAQMkyCo-6rJktCqmgnkO0v_Bb8ovFYx-IKMN0qfmRKt6xmq6BVoaIX-v0llRIssXhtB0MygTcaghaFmsm97JXPTuKUMslC9Y74FzobZd",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Creando un sistema de autenticacion parte 1",
+     "duracion": "0001-01-01T00:09:06Z",
+     "token": "VNJstHdPAg6b2JdnVqQK0hLLhI7Xmv5LdaFdoODR3BneeTYJFsH_5oEw_wX38azYA8tAp5QbXzR55CCiUk4pz_RDBvHQBufhMP0NupDMVmflBk1ouqjSh8m8uGvUSueNs-FW",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Creando un sistema de autenticacion parte 2",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "6K_HmMLDlD9mj_h6HtXmcUls_FN66xJun0y3v0XetmmUWm4eSUem1coragj9tUoMW8JhnRKS6fbJUKAXL4OeqLWCYUQAPlMSfRv-2_89srjWj-3mx0_7y-fL8iywxyime4pX",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-10-12T10:40:37.950902Z"
+}

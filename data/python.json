@@ -1,0 +1,247 @@
+{
+ "slug": "python",
+ "nombre": "Python desde cero 2023 ",
+ "id": 4033,
+ "imagen": "22b4eb1a-aa12-435b-9537-7b88911506c6.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Python",
+   "descripcion": "En este módulo aprenderás algunos conceptos fundamentales acerca del uso de Python,  sobre los beneficios que tiene aprenderlo y las ventajas que te da, de poder elegir diversas áreas de la programación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso de Python",
+     "duracion": "0001-01-01T00:02:03Z",
+     "token": "jrFVhw8YaXb_S4evrEk3BZvcQfpDR9gXJL3iQzGc-FD3ZM8vO3t_dhgiOWSBZJwE_pCJqgplNgV-Ia2DnaAK-1HMOnT7GvlHlTKAt96P-9QrX8moma5lvj6xM3iOGbHirWWM7LSO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Python y porqué aprenderlo?",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "RFZToHuCSf-TG8RjRO2nOH-tMLaPe-IZE2jUiagT38nbtfgZ-eJL9xTb5fXPPUAKhH-_RG__NrdC2vt7MyZ9CcuvD7fm2SEhYygcp7zT_ZCF-eHm8L64ae_BXhYGc939y3yl7mRg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación de Python en Windows",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "q6onSaAel90xhUiMZ91E4Z9Ijpg9mFIy7g1REFgPIrJHDc4QbSoick3N8KjYRpJZSNRiGYvRB8eKdWi7H0scu05enCLxAArU5xNZdAt4Cct2hNLHUAkfq6razqlU-QFF2zNpW64Z",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Introducción al modo interactivo de Python",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "b1kwwwZtHp3UOZbeajVC5Iumo5X5vZraIXViAN_JQwB2dclqoNT6JstD3hBvVXAHFNziat_A450_xJ-gTxfhupFOHR9vSGbBCf7CPDZm4mztW4rcWl99gyMJffyuRA_-leXPhHp6",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Operadores matemáticos, lógicos y relacionales",
+     "duracion": "0001-01-01T00:20:22Z",
+     "token": "5zQTPxG2ANnSZpS9XXbBgd1hveQPS-lD6OXVnAbKB3yLUV5IVYTyWTcd6SJsvtkLxmj8eeNL93rF_H2XhTc6nirHenPopaVuTKPSOGwGfVC8ZDGD9v9r1CxdZJg_e8b-2gT23ira",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Palabras reservadas en Python",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "6AdlAFhj7PKl596Wk9Yp3kDfgSazSgmG6Uj3ISLNUZyHac_chiCuwQAFOYyZH9MWp1GGhuwqsF-rw4X6i2Vhhj1C3Ex08kk4ZqY-_7f7mn9YbulHGHjW_R_qdKb8fTOjUU0XFHm5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Entrada de usuario por modo interactivo",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "756JVxbJQMFT4kVdl53yGIJQGM8eKHnErwrqakM8F6SHsfRMZE3WiGx2zvHBxivKXYsjVhw39edx-aCy_pgQWBhrzSNzj5f-T_rmPIbpXuR5K_pGis8KIdMS96kC4EeAqNLiux44",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Variables y tipos de datos ",
+   "descripcion": "Los tipos de datos son como las herramientas que usaremos para construir nuestra aplicación y aprender a utilizarlas es imprescindible, por eso en este módulo aprenderás cómo y cuándo utilizar cada una de ellas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Variables y constantes",
+     "duracion": "0001-01-01T00:19:29Z",
+     "token": "VZ0WKc3hiq-nP9gOVxgM5Orw1CyX3Y9bl_VmoPiJAWX1FDCqvbg1qYyIbQRlagGcEyx93YgjMbB__QgX4Y_I4Jl4AonOCpO0kIHuHuSEYcZX5wVdn7C9x0EYmo0SiNzX-nZy_oYe",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Tipos de datos básicos (Numéricos, cadenas y booleanos)",
+     "duracion": "0001-01-01T00:17:41Z",
+     "token": "rGFzC6O4yVOhdftU2Fb9faYka1IB4LvGabnpM_LrglrDFppnZqkc2lLHazrnf8xyTGPY_FPPH-eNZU-xJMjii0SQ_xuIv4S2YbsOC5IVI_u09FlAEcbngW-i9kq0TKSJCwDfhWF6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conversión de tipos de datos",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "X0l6JohHS_cxWmRA0H8kcipYx14lG4_VMR5vyUTKCMK8LZzUav3Mp4Gi9rk4SKcaPziSxl6D9egKDdLfxxNvx8o42DkG-TyFeDG3a_0uq5ZkwFmDisoiekWlywykE2vuExq3Z_HT",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Listas",
+     "duracion": "0001-01-01T00:23:14Z",
+     "token": "KZb_P3J_2YGwbV8BaO_0MPwYtp_t5o_5GdFEji_SHq5VnU_ZP__G0nSM-rt5LzGYCDneFXlac-I9cU_C8k64aWaLXLR78gS2r1vfu5Oh4VQz843cC9JdaRrzfX61Xww-Sc2y71Uy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Tuplas",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "bZiGpWjAeiBonmZSV-qfzQTiFr_6QjnLgdmlc6g_yP8tinElD5XyLBeYgyUNGeDwbQs7EiQj26NRGkKX4DNkfAidpcoPHYFWkfm5zZtYeegmlah6U0s2m3Fibt7b2Pfmd25scy-J",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Diccionarios",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "Z0lYwsM4p9BX71H8qbEV8ZIeyob7CHfnltfftIRar1CNIb_-q2F_PFcQwSDYA6_9Zyiw9MV1hIVTLF0abmwucnsrERcWqCstiP55e6gWvd8Mq9vkNtrn3DIkOHDSgl7MiWZy8HDF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Sets",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "yPu6XoI-yJEDvtYtEo_AEiBthUZWX-AX5dT7BKISTiSDrdOtcxvgGvRHDYTi6UZIEdA8Es6pMUxBysekfA8q2a0fQZqqAna8ZXlcdy1_LAsrnv7SlAhWhq9hgBN2yKQPuG7uMrLF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - None y Null",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "pQdSOPb0-nEfWd1dab3xhNkDALxkwulegNMMygZdvTRW6mk_vNLZR4kE4zmpY10P49BtfmVP0u_520mGFiAOCtQvfUk0ReVsKAZ0izbrafKm2oQlyE01TaTmnR-2ZqCUOUczApyr",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Estructuras de control ",
+   "descripcion": "En este módulo aprenderás cómo darle un giro al flujo de tu programa utilizando las estructuras de control que Python nos provee para poder realizar una u otra acción o acciones repetitivas entre otras opciones para darle fluidez a nuestros programas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Condiciones: If y Else",
+     "duracion": "0001-01-01T00:16:29Z",
+     "token": "J5c9zy_zUuwIfPTh-2B3s2V1Peh7_-gPnTCNvQgL018cVcBCwo1FdopbHYO8HxxFaopre-AqtMNCi6lgrxmxcOscYW-zNvNdTO0g4pFjFR5RPXz9IzD3ay8WOtSWwl_6WWL1jKxo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Bucle While",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "1it39On3Dsa75U3vjaOQYx_YRLOwHmQuByGroxg6_jBnlCi8Jf6_eFK850NIb7Rf70YvnbqaL2do_Oofq5fKFgzlu8tAEJpc4T9-e-OF8Pg7NDVRa2YbT0ztMEqQRC9u3C3px2Ap",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Bucle For",
+     "duracion": "0001-01-01T00:13:42Z",
+     "token": "ACTQqlDX-dbJNNXa_9nAo02YYN09Hn-lmsxsCdtmBHt-3kw7epdJaxI1pOq1tGYfEa_LPGfBD3n2lyGbZbvK5DqchrRzCxYf55MTY0nn3sduH6Ih5FQRQixjyPzGoaZ0czOsVdm4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Continue, Break y Else en bucle For",
+     "duracion": "0001-01-01T00:14:04Z",
+     "token": "6t6hc3jypjOEU83IAfQRchVkAgb_HgqbuW8T20vM_cw_pY_Lpl1RKmniZS6KFKls9LtwlVo_GLHE6MgLGA9maEY-RBvIzp8j5ZlLBFXiyWMNskgJq1yQY7acfqEEJodgzq6YCm3G",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Declaración Match (Switch)",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "W_W4gmX-IPuJ-Y-sjQioHg0mYkXLjzHZvF39p2Dfw2a4N-2qhP1evD7T95ATIIXt98BAD2j0P1mmeBDBDvKLQs6KJAYV1qPoe2pfVfE4h-K7q0PA5IgjzsWwGjSsJh2iVJw9Jm2L",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Manejo de errores con Try, Except y Finally",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "-WY5GOcLvxnkS4j_fHq07ushBUbB4zBBbaVB-Q0LUCJolzibcwV2IT0FwJ9BwGlWuA4gTQHiUwv3thDCe4BDVLSJjFM2EL9p4uUZBcn48TjcCs1gYt0ak__0rfGnQ63XfQjjgWPF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Uso y manejo de funciones con Python ",
+   "descripcion": "Las funciones son una de las características más importantes de varios lenguajes de programación y por supuesto en Python, ya que nos ayudan a reutilizar porciones de código en varias partes de nuestro programa. En este módulo aprenderemos a trabajar con nuestras funciones Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué son las funciones?",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "ugsOfAJyXScbWnLPFG0w0QUp1bL-Pqm2FifjhLpmoE4LuAfc_CMI3QPlkG8FNAK_Saba0Yr075_YmcDYyXSTxVzhs6kYlJAT52b3sE1YEXAuj14K15N8TRCRvey-c3sWjq8EnQRT",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Estructura de una Función Python",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "JEBIC6hK9sDCp-7DEZkd4Uzh3kOlEgd6czYblWFox9em71AfN9Dt4R-2Cf7IiWBoc9U_PxJEZYE2q17kBMq4Bzj90bI2tjkjZHbVE9Ykv3AHcHSEDSwie8EjQ2nnywzuR7WidD4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Retornar múltiples valores desde una función",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "HGJcBcJYDHcyidPRk87RWsD2rAsRIvPLk4XOIZtHwKsmFvrPy5khXbmdfeUc36fAfR2tIM7qoqFtX4Cp7y5d6ZtHBuvSFKiUaXexufDoFUBkgdbSZTfTnd_7jnUdm-dKxWPcaZWW",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Funciones y no procedimientos",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "fLiRHNFlQNDe1Fo-YfbV4ZcyiZ9Rjp7OCno-voCmWgJSzGEpEp7tMYnDq0ovuvS-_H3vA_0LkLvvlrz3HkZ0B6z3OYw17LRwgjaJrVNjSMZH_93HhELQ96dTw7IlXBHcC31S0c7i",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Parámetros especiales y argumentos de funciones",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "XVcpo6a2wFwOJ8faHz47HDz6QWI6rGMp37t6uCFEFTaBLzPwXzaF7wK6H8JTmtG8VLkqqBKXmRtDFSSOg79DFASzv7PNeTT6ikItf0IMT1pLCIIwA30Sug4o78RDhhn7xEfJ9psX",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Parámetros args y kargs",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "DeiB781hJd2R8UD9Rg8wWmUSY-t4i1ZvArA-Y5E9sW3QKZ86-lai7VuNo8Oq1PrVwuVWqCq8ZFp6dGMdT0N_zJ55vbEBdH-zvSbCA4Lv4z0GA-DQWqxjV9R4CZ9QUDLgxwtrikSq",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Creación de un To-Do List desde el modo interactivo de Python ",
+   "descripcion": "En este módulo pondremos en práctica todos los conceptos que hemos aprendido a lo largo del curso, con la creación de una aplicación “Lista de Tareas” utilizando el modo interactivo de Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Creación de la función principal y punto de entrada",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "j5cOV-iZhsA8sQ9yesAFenPL2-yxkgJ-PYxYo-xsyUcphOejunAS8MswahB4W-UVj8fDZJTo3TzJ3Wr8-eYK-mFcgTgOpomYLZpDY_ihUv3_EJvGNh1jOpRSL_JKErmzJyOF-OKY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Menú de opciones del To Do",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "Pd4mnJTtXGpC-Gku_kPRqom48equY4VI0sr6-GueMj41qdkqHKiCZYF6gQBQWe3UkZdM3FF1yZ554WobPZDn3iNngl3_rKkFv5BcukEa4J8AeCZ23FxDiHXqGNsZNJL4MArWAtWf",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Mostrando el listado de tareas",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "UuWK2odem6-lIPBH_tmWVYQdPetRkHMiYC0ljkylnp_nMLAXfEWNVOaW2dOAAdBG0qwWNk4ylh9EL5f7-K0j4zCxrdqihz4qjFLL7x1mMeFvUS3BVLAaqxjqkDzXhSrDS6dv03lA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Agregar una tarea a la lista",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "Dxjs2j_zoZTNjS7t1UFbRbTqhIXilumrfB_vLs7o2GpFRJzXvjDd-H-yviOWiV2mTTbHJ01hMBfZ9NEuUbefky2ipG2XRWWwB8XwVKOk5b4WbG2z047Gz8ZgqV8SXx4mlZCWjtsN",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Marcar una tarea como “realizada” ",
+     "duracion": "0001-01-01T00:11:38Z",
+     "token": "nO2zQ7gy-iL-k5YU-Tu-Ns0MJaPEk8ldlBd6BYo-PWP70bRULHfnCmWLuSpMC1jUGzYhg2COFYM_26Wcf8bEmS7BUn-Cio8dXRU-PmDf9jrDVxr2dbHSQscXaDYysftTXRW-B-OA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Eliminar tareas de la lista",
+     "duracion": "0001-01-01T00:11:40Z",
+     "token": "z6059NKB_CTOFKQLWbL_he4LlOhFg8wuufYo-yrHEEKhGzps0RPERUmKT5l6eBzmk6PXoVvSnatTEhDk4TzHB6InJVnKxAEDHQY_V8iQg46JiN52D9iM3gPp-GcM7gJHBFCp0ZaY",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-02-15T19:17:22.433282Z"
+}

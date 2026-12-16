@@ -1,0 +1,243 @@
+{
+ "slug": "postman",
+ "nombre": "Crea y prueba tus APIs con Postman",
+ "id": 1558,
+ "imagen": "1c2ff3b5-8420-4f6b-abd0-18dc22667705.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos Básicos",
+   "descripcion": "En este módulo sentaremos las bases necesarias para entender qué es una petición http, qué es json, qué es una API y cómo estas tecnologías interactúan entre sí.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Tipos de datos",
+     "duracion": "0001-01-01T00:06:03Z",
+     "token": "XpcmUdOgQeWnSXI45OCJd7CpESUhKvi9O2-Y4-l734eWLg-C5IGakzYf0PjykgI-jRfD0AjAtjACgoDtrR-nTQ0OqWuKwVWLp3EFesmo2Cr7qgEJLbZ5MTYi9LQsbHznIJcPR3PEOA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es JSON y por qué es tan importante?",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "lGHhIurRrHQG51EO5n4nzTg306nlsrS_HeIuWcBh7On_4N4xV6Ft6jT37nLiVzWbvJlmVlf5ahBMZhVC_hQ5R0irWcmrMY5gf3sDHs4C6md9bIwKaQF-2R186S2-fAdpDAeRK2pjnw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Protocolo HTTP, cabeceras, códigos de respuesta y verbos HTTP",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "xXJogV5MlmdQF9I6W-Q2IK3iTUp_f4kgRvXFagmGDfYXjTPvGF6kH5FASErHoL4MEmeoZB6FgAZ50u5uTzYfIyr_MK9utXpI4Avq_sfGiRuhKYcB7hY978i1ePJP9wv8KwzroXtUdw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es Postman?",
+     "duracion": "0001-01-01T00:02:05Z",
+     "token": "ZZdbYR3fp7TbyBufCW32ngu9a8t9mYip1irEB_ugC6fQwbBVbPyiu_WDgiPSxEQTHX16pPI5UyEG74cjirSAp1WvByEaz40nCTlSf_k8u67q46U9ga-ZDvHjkfhmstiGOS1M9wZBaw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Un vistazo a Postman",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "yykXpsXh0-gFhngYBZybHJCyY57wgGQA67iXEiwqX5ZTYOjKBdal2ATGVJzhsboP8yDadRV_qe6u8IH86hrRgiXymJZKyAU6Q6jCjiMHbg1mJkYjpPZN6Atr6ts1EQQMxzD0PTuyjg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Petición GET, Post, Put y Delete",
+     "duracion": "0001-01-01T00:13:59Z",
+     "token": "cae-gC39Tmc1O28LwAteCauj3ZZdYyGeSiDUq1rk7TOC8DXxch-zh3fwNRCNww514DNe82WNAuHD32ex5ll4mLl-9DWG99ZTKsxUqEwGCoqaWdodp8sW9EIAymd_xWCnUmID7G-KZQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Profundizando conocimientos en POSTMAN",
+   "descripcion": "Con los conocimientos básicos adquiridos, es hora de ir más allá y profundizar en el conocimiento y las herramientas que nos provee postman.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Envío de cabeceras",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "wqs9UhPhE6o3mpV11gz2BBlOVouWWtRspNPW3qgCnZoQi0ty19Au2M-iSPpNdfXk2Go2mekj3H7LS2Opo6g-UR64sz7fP6k5stwED7NelfpL1v5xcG-rtYr6KctswSxdJG_QF9kntg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Colecciones en Postman",
+     "duracion": "0001-01-01T00:09:44Z",
+     "token": "-jKXEmx7oFjHTW0tOgskMMJ1uoFEXY7oYc37EIYHTFPqOjnap6a_oQb_2foAaHxN11-9P9q7M_gOJNBoQaYlZ6K2IENCaFjhf7i3E3-ZlxxunEmlqQI9tZYqDdZzmYC17bs4OY2vCg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Variables de Entorno",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "aWT64I7En9MLaGp08Cs_RuDz4XnOdXvlthnbLwTnW_XK_2Zyu8I7uc22Hh8q3jpZySC3-fRb-k1ybkvQeO486GTHhOZYmc7k8sXIeuDsKpr-XRA4VggrEwJEYa0F2Ietuni-RGYSmA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Variables Dinámicas",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "_zQhbaQzCu1KQak1Jz_Rt1TwznFHnG7Nc3e0H_p_x5nlYFkDeupHLrbshwlbnZFdkkMtE--7eLJ7DS_MmQ6gh4nV2Tzx3R5AqAiDXaygeYnodb1JwAltuK8ZI0JLoVMWpiCtwKk51A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Fecha y Hora",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "RwxLAzvj367yMYHxc2oMUteGak9Fdz96-Svt9QMR3PRCGq9FQADWBd0zG-O9eioieN7cCwxeiwY4rNHASWOBIUCxz1RV5q_j9brV2XgBLwavleAeVrqc8Zmktfcu9JLMGjp9ko_uSw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Utilidades de POSTMAN ECHO",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "thoQj6Rb00juIvLXxXeeD8_8VhHnvKYYCenWYXC1n8N4mbeWl1AzwMPSwYmnPhtg8znAMLwDAgvqP6xrmrncF8i33SV9bon_liLIjzZHH91kFKOT6HYkzA-S-ZDw69XDRsKw5LgWug",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Autenticación con POSTMAN",
+   "descripcion": "Que no se nos pase la seguridad. Con postman podemos crear peticiones de autenticación y acceso, en este módulo descubriremos como.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Métodos de autenticación: Bas Auth",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "10mAmc3OQwo7ruArOS6GJk-RWFymgr7p_JWg0weIs_8X7l8SomtXA3a9FJrycPe2Q5FOOQXlSK0kdP_PnZS1yimYkFaY5OXMWvsYnxvWPHu-rkcitpaJxZArm004DH1sZ_JEXqBjeA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Métodos de autenticación: Bearer JWT",
+     "duracion": "0001-01-01T00:08:37Z",
+     "token": "Muab-WUkvBILWEWYAKrg917l_Sb7eEdWcFrc9EldpT_dZk9O0kfeU1-KJhaIUVoLnpu6qizz_oR7yHBWIFe_wUI-vVfKU_Z5uMaBblskZW8jbNGt8VdTVBFqGjROrCDOyu97fVV9xg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Métodos de autenticación: OAuth",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "nczRoMH23BJO4KsO7Agevuae-l-GUpkWRNNWecz2O-0R04aI2RSGhXyfTQ6447tyK8tl-zauSMUqlgXOlMiWyX_02UKiiAUTjqn3rs_aLA82QNxZzrJwqPbvqmWocdB3_nYm5VF-AQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Tests y Scripts en Postman",
+   "descripcion": "En este módulo nos adentraremos al mundo de las pruebas. sí, con postman podemos probar nuestras peticiones y asegurarnos que se están ejecutando correctamente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a Testing en Postman",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "szrIsT-q-B7TJylDsptPqpBkQN1LMoCmSZdYeAjd805ArvJ5st8nusd6NU3CjQUhTtpnXXMlKSxxl2qpq0xIykTP2zM6p9Nf8bpo67oGd0C_3mT9drd7n0Hcx8vZwokNAFIkVpv4IQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Json Test",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "4_CTv_wASPEnv6F4LQKfep9GEc1OVnZnBvV1UU2WvNu730mRyq5iwxBpA8mVl6LSTLOMH03bTmANSqvoYTTOr6Za901Bg-LcS4M_oMY40yk3DDOAqlJ3UXYkpmxGDMFmAWuESOcj0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - La consola de Postman",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "qPlXAavfZo9BWvLddyUHULiifxa_KMg3I12Ti6kjnzrfvPl8r7ISIck29CPcO8letqbG383Zn99kRfgfb8Y_1igy5SNOznbNUBCDtBu7bZAl1ShwoHPFiin5XW9HqGWFj6wW-ZrdIw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Inmersión a los test de Postman",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "CsWoTzj0AGQB4SR_oEK6cy61jpIoGUl8LnyHslal-fLTGsvAlC1tyj36LiuV25_k_qxEQSNg9z7h8yFvzGsxu_JriHFImO6syhgBRdKBB8Feh-yIhqWy7icQAkHFCyTWsfQ1nQTdow",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Pre-request Script vs Test",
+     "duracion": "0001-01-01T00:02:39Z",
+     "token": "7IKfpZMQSvXu-dwN9yBwuZN6c3wkBBnPb2cKNKWd88Av3V4_8cgQpcM_-2PMjcJt2NKZH-Y1gO8pHUi5xaDHr7Ky3iEIztQsMLRwFiYFWSCkuz6RglofoVB8r6uD2Wn2DTGkNs6Law",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Petición dentro de Pre-request Script",
+     "duracion": "0001-01-01T00:20:43Z",
+     "token": "tpRHYRW0NK7Q2sxHDTGtaa1_bCBJaxwwBELxmBCF7w2rR5g6ZLngyNMPxMOw_B2vYsY3_yFvu-Fy2hcrhSy3jjXPXFWL_KeCeTk5ws9TYbymkvFcSwE4MXRZmrNkK7irivu-8FMSdw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Newman",
+   "descripcion": "El postman de la terminal y línea de comandos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es Newman?",
+     "duracion": "0001-01-01T00:02:47Z",
+     "token": "nLTlyY_eKLxcuhp0xpssW_0U_WO7cFCsR0PPyIagi-VMrriKDl3qgCuRPhsfAdXHCDCxVyJGmtbJBNnPCKZV3V1hqVb-k-K9VJT5Z8Zukjh_TJxNDzSJ1ypjgItuGU-YhbWhSnu7VA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Instalación de Newman",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "Ybg9GYgQmz2pHRfzUcypj0qLMLuAzrDxl-ou0gZYSJZEbmDYBD48R7m-tBc4G5TIKavAkWGLFtY7gAEhckDHyVmw9J40nRfvbGsSW0j-88eY3l6ghNI-miLhV7LPAOsOPICTv1AgQw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Newman Primeros Pasos",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "ruGLHLnddBaCNE3MiHE1iPMu68FP5PA6PUAGQyF_cOlY08KaKI6Hry9FgGRGEDsJoQQn3071wyw6lxmrv4pf2WdcO1cxA0UxwHd5k_HTv0Ei9rXifSifWId_SbcRot2GI_hj0H-sig",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Integrando Postman y Newman",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "Kpvi28X_MTBhx0ZhHTcpy93PtBWUf1bt79EX-0NVDgz1Gc8gOiL5Gx0kGwVh-D0lA2jjwgMwbhxtpdKjmTHn4OZaUFnFOC0G-0Cb5E6Z_jkH8f9LpsQiQ7JYf_wfuAsItOocZhjuKw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - ¿htmlextra?",
+     "duracion": "0001-01-01T00:14:05Z",
+     "token": "ouleGI74bJZMOkvLJr5PGhpZBa9VS9K1HKST_bHtqOZXrSF9e5SDnnVvEiIUP9GnMZhcPFmtA4EJ1TO00eHWuVXWW8L090ZFFUictD84SOeFMD4JiEAZnx2NPPONCMVMH-SYxrx4jg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Publicando documentación",
+   "descripcion": "En este módulo aprenderemos sobre la documentación de nuestro trabajo en postman, y cómo podemos publicarla para poder acceder a ella en cualquier momento.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - ¿Qué es y por qué publicar la documentación?",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "m-I74KbISNydkAGYvUtIO_1NczQVoMltGLJ9JMiv-z_Qe3iIy1ADhZ1aQJl1tXBoOw_SuhC4u3ZhgXkpZHYr5kiPVVpFikXpwJJgx3_q-MeH3SMcNYk3WDSpEP5AIqR6TZ8CQdXwPg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Markdown para la documentación",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "Q5CYoqVH3wOlykjdtlq4k0vlggBPZFLTVuMgQHcjMBrIbFm5oKwG1AhrJuI_603flsVmXXLcLY6KgjSc7PNLx0yEs3vKQgkJzInNZYX0-BVkI9tib_AHMXM0jusLq872IxaLUKi1Tw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Herramienta Ejemplos - Postman",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "VB8NN0Uzz1jLoGIj3VkAOy_yDqfA8r3fvWoEwZes0RiQ_AlmqQOV1hnBKaDxGRaW58jmbEuwiHKSq5c8WFltaOzVc7b_Xr4YBtda7Ir3D_v2re_2cRYXCKeC3XQEEF3bOvWT0jig_g",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Publicando la documentación",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "mbPm4S_caBCXmBQQltpJ58oMPu5K3D1R8DLubbSkHhILr2-Xxj0YcT7DjQD9N75MYdSrO6EsGfXZi-KdnJJYjBeHhF4cL4a0XOzC6ASjWdNP3Rl66lf7xaR0hh5X7Qg57qGCn-bt4w",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Conclusiones y fin del curso",
+     "duracion": "0001-01-01T00:01:47Z",
+     "token": "UEagMP2q9ci4dahV-eNSkhokurZ1w5iNQeV8IfaW0Aekl-620veLi1PYlaoANZm5tSViPQH2XVEUiNDbdhSzK5xTxnZGFYG9KRWwk7VUPZ4q4uHeZBeT8vYTctxdMlO33Fbng-yeVA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-08-12T10:41:25.681349Z"
+}

@@ -1,0 +1,255 @@
+{
+ "slug": "liderazgo",
+ "nombre": " Liderazgo para principiantes",
+ "id": 2087,
+ "imagen": "701a7931-90a4-472d-a33d-1153a47a966a.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Qué es el liderazgo y su importancia en el mundo actual ",
+   "descripcion": "En este módulo conocerás qué es ser un líder y por qué es importante desarrollar las habilidades para ser un líder más efectivo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Quién es un líder y por qué?",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "pBYNQuPvm7wdf_n3kJZaZoq3nVx2JVrTjh_GmJSCBgV1uGkhJaXdO-KbLtfL5pNloks5hN5aCiZSKUvo2-j59ivKxqri0L0e-Ph1JyYNKvQfbI3s8kim2uPHKH7W6_-ljv9CWj4rmqRk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿En qué momento me convierto en líder?",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "zo2dCERLlPRe6fkvt1LgfaKuS0BdEKEhIZbqsO2u6YPG-zhqhU6Aq8uNLuqDoDioY25sJUdw0Vv6RHLGiRVHLBofs6J6Jr18nBci4XiKO3djiIbptJ1JiYznqQ3SpAsVtZzlRf0in5dK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Por qué es importante desarrollar las habilidades de liderazgo?",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "smTPwcz5KGQfKH2DUkxXseT0Khw5dPVg02-SJrz9U-fFlwGcflfuqB_kZuQBK5lcRFft4dIxxU4w3mlnzMEHHYazsIGjboFF9xnLYSkjMjpUWT9Pz_esfGDZhZHqDDSeThaWwq2SzoDX",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué habilidades debo desarrollar como líder principiante?",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "SRAXasKX6Cz7RWbrCeOkr6R9VxFqDsqLtTbCthn9O1bECwHZi2p0XwyGek_y-B2KzTZf7uDPdcBGXXzIavo8ZFFZvyToSVI3J0CXpV2UmeuQLW8lqlGEGVNJxe4ahoLkBVVPmQtGJ8Fp",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿A quiénes lidero?",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "9FMsA0Qdgvw5W9UyAzDJlXrnHRpObO3t44xvXRkEBGMsJ_bx5rE3_90zi9PGvgzUHfwPTg_KHBvYexB09-Z6jM0hL6XOd4G8inRosIAmlxUqvjESMjE1rr6-5xco3uBw1UU26yYuRJjp",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Factores de aceptación de un líder",
+   "descripcion": "En este módulo conocerás cuáles son los factores que hacen que un líder pueda o no ser aceptado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué características tiene un líder? Atributos",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "WJHej43NtCAIITf1IRJlZNwrJRFwqQ66z1P66LRrUuXSW-zJQeORxIM8ENciZkT9l1rEsOIWivlEfT3VZNVSE09vo0dsheEMO0IGkCapuFZocXdStZ_6AZhhXUgF4c1cM4zA9F8Eyyit",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2  - ¿Qué características tiene un líder? Talentos o Habilidades",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "TDiBm25V7v968-8duzfROgER2zk2Gq-5XI9TdlA7r2casrzXy5yoa4yaRg08mkQ7D0x54_KznPfEnNkqdBNVVQLLNlcJzGFnwdHBBejfPkMW-IhSoyXtNOEd_q9R1czwGQFkhoSpEIcN",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3  - ¿Qué características tiene un líder? Valores",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "oTw1NaS4Iw--I6cL2fa6p753Ou-4xeS3EI85pgF1tU3Ak-c_fR8_z_VGjLNcJX9mexkKfs4TN5HpcJ43R1oQfMPV1TxvKUHNckP9ZZU8uFAL3vZ8FqdczcZOYt1FNgvm9SHn53U31WCt",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Y cuáles son sus conductas?",
+     "duracion": "0001-01-01T00:14:30Z",
+     "token": "Z6y6E-UmThjv16tZgQYbc7FKoe1wizZsyYharO8jAkQvj1UrSXy4KvuRTTeZ3fiR4stb9PhBM1Nxiv00mKYZB1PkBBkIdtRilOyZXY7jmPITUqMGGUpl5vaJL4kprOcLfkaW3P9mWiVA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - ¿Hacia dónde me debo orientar?",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "sHgsuTTj69S5SydBuGMF6ur4JkJoZbAATlsOmpUdsIR5tcqZ9dRfdIlI6G7bbWMEvDU2dRWhTMgo0qIZ8_JgVYPFl2IZ2gHC5139WHh5DEhL2eUj2YNtm3S3_ji3kQ76rOm2kBwieOmh",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Liderándome a mí mismo",
+   "descripcion": "En este módulo podrás conocer las habilidades que toda persona debería desarrollar para ser protagonista de su vida, liderándose a sí mismo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conociéndome",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "jit50bGNjw7CIR_W5hT80T2CJre6ROwapjYWYuCgLOdSBUVO9SyhhW1Wwym5rdrL_1id2daf5ENoOHKGSWjrGqOpOVALQefuicjDMyeXH9QFnqQvimJ0f-ztdFWqMG07jgY9NmOc0_lU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Encontrando mi motivación",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "x3Cvpm9cedl1oM6Qu3GqJFjm3s7z3mGN2em86l-A_qZ52UcdDkH4z1fHv_JTJ4rUn4tjO8_iRiTb3f39taJEgg_LEczJztVCgHW_DrC0TyjsSPiohiOKogImshqtVTqX0Kmksl0gBqFw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - ¿Confío en mí mismo? ",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "Q5_ouvDaxtLkM_hIHvexTATi9MoiHegIfE2aMPXrjhjEfb8hgfOHfr8Q8tv1ZNfnivRfjqk1VYFSGRLW93tzXidbw3hYcwgz8YBTe0ND1daIHQOp8ip3gg4EaGzx-zrL1z0am6ZW4fqk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Mi enfoque hacia la meta  ",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "8VtVJMEONizTv3MKFuUDnOOr6VKLnWKeVrG_22ogJ6iBiL0jXPiIuAx-WJpeYvu2aajkaLgOKHOuCrFoyGUTi3Xt2wX5WV2LoIifgI_HJMCUq-rSNod3KpgHj2h7BlHLEHsEzDhpbYXc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Mi comunicación interna",
+     "duracion": "0001-01-01T00:11:06Z",
+     "token": "pO-tV47yhBvxgAai_EJm4wjQ7e1TDiNf9a7LJ4h0H10VA5ANlsOkUuOZa8gwP25JFNlO1S1QeJj4uE1Vafp5O09ZQsgtlzksY4EOGb8QWQR8437cp-KELfw9ucaiyr4uL_c14nhtCyU8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Encontrando mis propias respuestas",
+     "duracion": "0001-01-01T00:07:21Z",
+     "token": "D7yBZZkEWTXM_ju2fbbZuVXpJmJAVp-_ZeKnPbpMoF8RTfW2uNNNtxnTdZPXN4P5aIuSFDaiLgAghh8PBnhpAD72nCnOhvu4iTCs__Fow8qpPYw5I1UQTy-EwfS5QwgpEqoAtLd5HThL",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "¿Qué tengo que desarrollar para ser mejor líder de otras personas? ",
+   "descripcion": "En este módulo aprenderás las habilidades básicas de manera sencilla, que un líder debe dominar para ser más efectivo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Inteligencia Emocional",
+     "duracion": "0001-01-01T00:15:44Z",
+     "token": "Rq0BP6_YewQBRpPzHI51YVrHfZu0wbVZO2leJkmE_O0rGeL6HHBTEtY8Zu8vkBBKjM5_9xj4ihDcvTWAk6Z1nhLGtmqIwRo7s9Pga_6sbPzJ96t4BRXR67GccLFHOjx7d-TpBWTeXKs9",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Comunicación: ¿Cómo digo lo que digo?",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "V5RCR4gjblOZvg2xz-SasDBMBzW1oGt9yH_vB959P-f8RBxTP6W80npJNv4QvApEsUnSZ-gdhybw5KjzcVyD6_iR3onDVFwewrjJFYzNhBgrzjkitzZsRhMgq3Z_yJufF5YD5Psf-OrQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Comunicación:  Lo que hago mientras me comunico",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "BZJvPxzhTJqAIIO9Oprk58_XgYIHwDtb-Gt5uT5sblLmHGYMCCbZ0VNXWZQouDN-sMBwcEK55zIQ94L-YDWUdV3ewQNKFi-_D-5YMzYTCZMupqqbv3KYmnqqrtrVH66NyHas2P6BVc_e",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - ¿Pongo atención? ",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "1N6MY3rs4qeWbxiMf2G7uGrxwnQUYltR50CkZDBNpOOePQEIV3guFxMEMVU8Kai9eCJOuBbVL-p5SxZCm_F-8e_hKvrWrVxs7jnhScfBJfK5vEcKM0AZr6t8FVNxQqostbL6QNU4KuD7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Mis interpretaciones",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "FHRiL0hcs42lusv2kFW_f25yIBPh_kviQWpdMujiKhqE6Djk9Vm23gUwSekQXuOOQnUBzIbA4FPXr_bN3A7Uu5DMYsp7RRtRK0CMzUmQ0VXvkkDww6klCUbuEbyPnmkT1gvCjLVXHSqi",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Aplicando mis habilidades ",
+   "descripcion": "En este módulo aprenderás en dónde y cómo puedes empezar a aplicar tus habilidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Cuando haya retroalimentación: Cuando tenga que dar la retroalimentación",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "tJOS4X6tP3I4_JdKX26o09WxamTJ0aN5O3pIgiz1Z2yFN68tQHIBldPyc2Nb9wsRZT5ElLKvcLgbpwOK7w8A15vBrwDvCfLuMuwEbWK4YlqMLfjQ0GWJbGRRLxsQm8I9WxPrBNsZyByC",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Cuando haya retroalimentación : Al recibirla",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "ohD9vTu-HGXLRr9TOnQxW1bCeAV4KZN4KTnCspykZLaGZ2wO4uITcqeZ3dr34Kq1RM9WUSsk1LNQ5k066OW-dmVq77AKMVYv6sZnl7Le05jGoJd9KFZgd3LCKK38RHneqsEl4u-TSOMg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Los 4 principales roles que tengo como líder: Facilitando el aprendizaje",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "sJCpnNkZs_A3pHdDawEl9I31356nOEK39749IM9xobEbObzmRaA1srOx4fLbKh4bDZUxtXYjVLnDNuXt_Yc_WOJJ8NX3ao-4z4wfhsNjFRHsPex6FzDdQfRwH25n9wXD_nVQvngF_P5j",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Los 4 principales roles que tengo como líder: Entrenando al colaborador",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "NKjuj3J49EHipBTRKZVgIA6ZNIBoi22UU760gwX7TS0kCDmfv9ZqnSp_HTG_8rsNfz3B2qMrUhW6A5MFwhFVO3dJNxAmfYoWmhkk7UASp4gHKIXbKhgQLjeOXhigHB8hQsSaHJwqMfik",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 -  Los 4 principales roles que tengo como líder: Cuándo soy mentor",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "P-RuG-FFsiFdRgUJHsujMnLBpMXsonF4ZfjOqwr61jeXt_UTLRZD_sFx_dDQPauvDyylfz1Pso74j6qMP_X2jh4k5yiykGhi7NdbLdXgU7lwhjlgIquIHfhHhXEDZfdushZv04hggQ2D",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Los 4 principales roles que tengo como líder: Desempeñándome como coach",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "fXpEW-j_Yn61J0rzeS7JVRO5B6bGkslN_VAgRlFFlvAAE9wPuNJgZQYK0LkTUP-aij-smBR1lakfWxEJ6qV4nQ5qwvaHtpFmmutPoq87vI7xRnGk9jiWAK1Fcw9XQQG5XWXJ5Htz8Vdz",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Tres tipos de liderazgo",
+   "descripcion": "Una vez que ya conoces las habilidades básicas de un líder, ahora conocerás los 3 principales estilos de liderazgo y cuándo es conveniente utilizar cada uno de ellos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Liderazgo positivo: ¿Cómo que positivo? ",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "Z-hOTVbL77phUarTg7HCNCDAYxL6bDZa4-it9kbZ-GLqeYBvGK1dCDPMP9L7DuziQmQF0ntcYGwtab78q484LZBgy5bXPg1J25kBhC2NwFwrkSScqtA6dRFHkv4RPfp5-4HMSFGgWCNx",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Liderazgo positivo: ¿Cuándo y cómo utilizar el liderazgo positivo?",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "hGdr6OAgWc-LQnrZNhyKTQkC5Jm5owfN54l0-rMqo0Xt77De__d4TYiaUVdj9DX1YNcPKdCu1fIZA_RU5los5aMZzvJCcu2vSlPvdUxM13qvrGOzKgboqicvmnBhjE8ms2eDK-e2qe04",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Liderazgo directivo: ¿Por qué es liderazgo directivo ?",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "zMfMi36brmJqxvnW_kxklAnUvrkbfBsfTjpAVugha5gsGA7wzZIYB_Lt7Z4Fj3f03LfM6bYs2iMilq8dREYE9Qhn3phstDXoDQWcAI5XeBkeBbk6ZaLBeFp4VTNDRdTzDBCfTrjaghZR",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 -  Liderazgo directivo: Dando dirección al equipo",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "UyU7Xxe0didXeDyDNyO8X7unSTdyg5MvD_Fkb8sjBOsUckl_EcWpSqP96QdLori8lzEaw5KPZ6423I_wu3wJCRcBCtV5ReaFI__uApIQlt945luNtIY7Qi2tCPf28hP394uOsEkcP6sm",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Liderazgo situacional: ¿Qué es ?",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "-3TFEbxNBY4sYxw9TJwGxu2lwGGaEVeXOZiRn2AOVyJ1nd6vS0_9BxT6-usnln6aYsjTzUJq3O0tCBHMmFfJw66A0XMwjPYRxExtZxDFenuwv92SsT2Nb4sX9iN1IzKQtlc0yFdsRhOL",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Liderazgo situacional: ¿Cuándo utilizarlo?",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "CUDmz4pTRSmi7IjchCsF6dutCzdEx6VpyP0upE3xhIyHCIo59eP2n_cp21eWFIXpFvHxy2bP4LLxgjcjXtSf5oYgT2uCMyLRs4ZY4KWRTJgZudqzJlv6zNhdVbDIzKF2Npp0kuNcCRPm",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-11-23T20:51:51.518693Z"
+}

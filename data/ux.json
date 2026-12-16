@@ -1,0 +1,281 @@
+{
+ "slug": "ux",
+ "nombre": "UX para principiantes",
+ "id": 700,
+ "imagen": "a5bb51e3-b3af-470d-a643-c84e9dd963af.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Experiencia y Usabilidad",
+   "descripcion": "En este módulo abordaremos la diferencia entre usabilidad y experiencia, y su impacto en el mundo corporativo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es usabilidad?",
+     "duracion": "0001-01-01T00:12:32Z",
+     "token": "10d4ts-J05WgLhBtRd-HeoR-oIgAs43alg3CGZG2Xd6ZXWqWjBSbkI3_pxel8I9_aZCAzAzUIxOhqA7Gbxr1BDLuDUS-kV887UHN3al1qoiNWd_xtgfRPEZ4FMdmmmhMmjA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es la experiencia de usuario?",
+     "duracion": "0001-01-01T00:17:25Z",
+     "token": "gOsJjUcd7Yorv81TXdJpSi6eOXNZ9hYe2Gg4IO3oWxfLerXSGGSjGvnflukuNdKAR8EXs7FJKpwcSTatR7wmw7vt8ReeXHBC_Aazczg06ev1mZlIYpvDvee-IUhtGWcTH4w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Diseño centrado en el usuario",
+     "duracion": "0001-01-01T00:13:15Z",
+     "token": "4V-y32HjBIQ90q3ge5kwL530MNe5YIsjQjlJ31nMXPpSOPCtf9C6nFBqnJvX4tlEuWAhm1XH2dKBuy2twsdjd2NV0chBm4GTXRlhUIxtkH2hTz9EwtUOz794C55u4J_xRoU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - UX y transformación digital",
+     "duracion": "0001-01-01T00:17:33Z",
+     "token": "i0dyjhAIsE1CSDCYRr6YG2MU5hlEVDSCX6mRTljmEyQoaXVHwjwMP7DqBeCB8psnx3TJdNAxZEM9SjbNsmLzemwlv6sVm167UFSUesFcfTYiWMPsCwMpnqwp-LYMelN1GjY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "UX: Esfuerzo en equipo",
+   "descripcion": "En este módulo analizaremos las diferentes disciplinas y especialidades que dan forma y sentido a la Experiencia de Usuario.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - El paraguas de la Experiencia",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "SZiLF8NMArfcVnZ90Uyo8qEmOX-0sHW2NYwYYWmz44EoqFyWjoarb57ZkW8t30hD0365w54mLxIz2cv2OGe-HOoOaJ6a-cxAhDxZdfs6uM711c2nrP96hChoj1c8vR1ARMw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Los pilares del UX",
+     "duracion": "0001-01-01T00:17:45Z",
+     "token": "YWaTDvwFIaG9dwX1Mn2_r4-hTjoXIRohzyHuH7uyvbnUhHOe6Ul1Rs2AfACgRiCP-NqOv-9eGKOrzerw-gkGxpirfavvhyKTPc-2OA6LQEA403CotOX4Hv7xxbkJwhx5uDE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - UX Research",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "lbEyPvPenrMR5N-JqwPpTfYtXG-k0uY0fOldGKVAMDgaYhwaQGJc8VutofEaldrlhiOrJmASXrK41vgeoQpJCihHnACx0R_k0tsh0RJj9GXk5zEInIM0HVNN-Zf-TnlnyQo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Arquitectura de la información",
+   "descripcion": "En este módulo entenderemos el concepto de arquitectura de la información y las metodologías para lograrla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es la arquitectura de información?",
+     "duracion": "0001-01-01T00:14:21Z",
+     "token": "7GDnWj34DEaboJazeKIBfFPTxWEtWnKE1BduAiBk5v7FRwptNOzEGQf6yZKwQmh3Jd2BpAExH7g-GfVkFiDk2C6JncQj0bWMc10BxYTlCdubPOZkkeXhVa15knK9d2Xvi28",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Los sistemas de información",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "UTgPXX2mVO8yd5JI-n_lu5ATGPJMvVK47n6RDVUgEHu0exI1oGNcCIoxfkgBTc8Df2FlH1XIjl9UAsV9ZiP9roU0R2Ihkj60LtirUmsSRvMIjCDTe5UCfigln2nemJyMcRg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Algunos métodos para definir la Arquitectura de la Información",
+     "duracion": "0001-01-01T00:19:28Z",
+     "token": "bWzmxlunyO31_-3BBvLCLjHXHaTaAAVrhuK4qnvq4_wVojSnJt9kWabHRLWXNuUYQMBdGfarDx0pcXFPag21WVSszPQ_7qwN5_LAa5uKVCATNnXxUcHk04TDDhtYBcUtA_E",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Diseñando experiencias",
+   "descripcion": "En este módulo trabajaremos con las principales metodologías de trabajo para diseño UX.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Design Thinking",
+     "duracion": "0001-01-01T00:14:04Z",
+     "token": "NIwvGapKYM8e9VOCCZJupg2zw16AQTyoskgPDk_oaE9IphnDbys9FawqgdDUsRjZdemYZtX95cjF3S69KL1Q3o0pD9UQKQoII3rX9h1OR325U14tl42A-_eASF12zUi3F4M",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Design Sprint (Parte 1)",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "6aAKIV9AQTvfsVMXC4qvjrdMTTxq29_WZBpncaIKS4qkL4fvyokF8H8xBikSCfPCPA6yrSkYG6OT3krwYQlHI5v_6ZHGYUMCIWyzVIo6lx7NhkvlUPNSR8DrFXwFdi3i3fY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Design Sprint (Parte 2)",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "lTNWNVJVAgI3UsyQNqA0YIPQSTgS4XE58aumcA6gejY5FPan1CkLDOTmODSV3UMgPPG0kzqRtYxSkpT9SuOJpePq8GOqM-eV7nZkX7P82G3DHMjVRbUhzQORRC4D4EN-KmY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Inception Deck (Parte 1)",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "aOeOM87Ufwsl68f0Y0-KkQImVDCSagh6StYRIjttPiQ4IS3b_3-iFW2MWN5gM2kxeof9soulsN0R_oxEkpevy-GZvnziqo-1j1XknRQzQZbcD55e1HeWTNrw4X2iOb2NAQ4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Inception Deck (Parte 2)",
+     "duracion": "0001-01-01T00:15:15Z",
+     "token": "Ym28bNsDJp7ddKu6bjwomCTk_bJy_tmwm3NFnTXQQXzQ22x_G6g66WE5-PvapBD-kzC8cLZsPAAQFyOFbx9J2rmJuc19546Wh_e1LaKHk_8AcpTK3-Uf1ZUlUAPazfEhlvY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - La fiesta de la UX (Parte 1)",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "Zpdec_DXDuMCRhDgMvLz4rrVC3-lciftpFrMRN3dXBGKR5QByf9uThesrl4ljvnJ9yq7k-Kj1s9ndAJ5chNzY2hkYAGpISPUg3tZPb6gM7DukUacLqxc-NphW14884HWH88",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - La fiesta de la UX (Parte 2)",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "N6PtPn3Yay_JFHy9iK0hNDUyzdeGTDAq85GQPAf9dG0bNx6OWIDj_G7UGEeehse1WmT1s8CMTfCR_BVYCzHnXeSHU417qVQGlXMErZMxXSwMx1PeFC3jNliAYDK_fZKGFiY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - User Journey Map (Parte 1)",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "2wcZK7ppfuYfEgGzYFoYKN0SI9rT-vkDzxXkMkq8UkANxhQ1EJvhd1pgDPoqPAM7zHDN1A0qVj7m_ac1z4FkrnE-LgPbbstJ9MViAr7ARCakDyvIa716vNxBtnq594Hvj7s",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - User Journey Map (Parte 2)",
+     "duracion": "0001-01-01T00:15:09Z",
+     "token": "oZIKWGcPTtlpZrw_xJsSBmOmF2_GqXObfUyMs52Jdb54XDsFGi4z8876oIXGTyDZQ2rQ0Qx_u8uWoFBb60EEBef7t2T1-xbbESItVbfAzVEXvk7_Y0qnPh95cedRmlMiEvQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.10 - Empathy Map (Parte 1)",
+     "duracion": "0001-01-01T00:08:02Z",
+     "token": "SduNobmnpgpABM3bTmvjo1OfurqkmoHLzQgz4fqyy3vlysLqdBqBfctZAU7cMEZy9kR72aJZvoSOId4zzNwgD0hHDbpYfBVf6OP9xDpKBTLRPw72BHdVeFbcs3nBUUVjao0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.11 - Empathy Map (Parte 2)",
+     "duracion": "0001-01-01T00:13:27Z",
+     "token": "xN5FbW-TsLOViU9Q-mLyxLJSpZbyDmrL5_BwxK40S2b6-DFZ55Xk0nfPhNncxFOtttEWgyq7iR1VU9kddkIbBHRb2IkGkESPE4576xHlkaOVZR93oYU2cKQREXTTbouUlkI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "UI vs UX",
+   "descripcion": "En este módulo platicaremos sobre la relevancia del UI dentro del diseño de Experiencias.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Diferencias entre UX y UI (Parte 1)",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "boYgzs_nthCkTG40L5zcR0wB4vuwSNMJUGaTTeZ5SZekEQMpw3gMCs4cUB7g2sv-fbi5QKF0ovQTxOX5NybUt9lt3X1FKkEhEx2PjTAfuhCy--XPyflZFl_pcLs2FN0HcaI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Diferencias entre UX y UI (Parte 2)",
+     "duracion": "0001-01-01T00:13:24Z",
+     "token": "ZlL-MJJIPV1kc7AdG5cnRk_QL0QmK2pecFvWOThsZ_FNJItUxBu1M_kNX0pxfX-kxg8C352SHah6rpjieiE8gGLdXtBmLubaxebI7vfsCiVX90WUwHEQYWKwQHetXtsbGHg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Principios básicos del UI (Parte 1)",
+     "duracion": "0001-01-01T00:15:53Z",
+     "token": "Yqt_1tuaraOinB8IjwPqsJ2vSw0awh30BLgMaEIKoUN-Lpa4Kksu6aJyP_kifnsDROl6KG_iDLvnXnIoDBkOlPomYY-osoFcSQEQB2HvojmEzWzDnpXDQPWjW8s94Nd6kIE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Principios básicos del UI (Parte 2)",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "t-5pKZ8OsP72hzYbKll7x_MVUoH-hXTfFY0vDsXe4KctNzjtzKfEtMRVQBjFROJbw_0-tf1jd4CJtxEOihLIH2Sj0qYGENyOXp4Oq2-QeyS5TtYthSyeuxm_XhL_7rW79bg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Prototipos y su importancia en el UX",
+     "duracion": "0001-01-01T00:13:44Z",
+     "token": "-xbQevQcn97tK7TssI-fdS5HTXOXST--ASsLGDnilEXVZMUKvL_uhmbI6PcK7igiZDxOOhoGbw0IiGXB0w3nv0EeEugGeXTjXyjWDfZW70heI-qXCIcwn40_4QTMy3m8RtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Accesibilidad (Parte 1)",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "soiQOehzpoV67lfGplOZQ0dboH0Tb5hdALeNWTjCBurFJYOAq3PYW9B7WQRWN4iC7pf_BXKqYFxg4kdieQzA0cmNK90xGo9MnNqOyyIuUIDQTwoI1vvuGbp3OJOTh-Fp4bQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Accesibilidad (Parte 2)",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "rgjZsJGgNcBMj4Vkn9I4IS0d71Qi6hIMrpUoJuXf9wznusaj7qKtThz22APSInIV3pnFtQWLkYIZHdOZuNBsA7RyS1JOoMfFzlwPWat8SmtjcqE7geu0RSysCUgfV7lJaug",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Métricas e impacto del UX",
+   "descripcion": "En este módulo platicaremos sobre cómo se mide el impacto que genera el UX en un proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Técnicas de validación",
+     "duracion": "0001-01-01T00:15:45Z",
+     "token": "MqYRfADgxTQYpiDE3fYn06OSdbYqjLDrSLSND3vVOzY2AMP-8hgY9NqiqkVA14BRJfzqY1DuptpNtbHjM4Ff_Sdqp-JEYLgH5d93xGyY_m2Qu4S2sNXKvfl5yCn4e3fSydE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Principales KPIs para UX",
+     "duracion": "0001-01-01T00:14:56Z",
+     "token": "cw38pkrPygwLDH-wWKZDt9otnTsH9nxhTbiXWY7cNDU-DJuoHhE2dV8gnl0dbXZcJHbOGbn1v4w4EUWd_GwtDRTGtFdU1bmXYdy1F0z83ZLEmZDs-ENPrbOUHPHYtH8LAds",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - El costo y el ROI en la UX",
+     "duracion": "0001-01-01T00:23:19Z",
+     "token": "oi-fRKIV9UpgojivPNn-_iFAXRIe-aR3Wn2yO3gDbjVtY1Iu_TZmpGNSxZUKhaOcrILxTSutpzxkfpDzs0IbyUbfm4I8Uk-IXiNddGZjnm46d2nniUKtxnq9t0zgF9_vFhU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Cómo evaluar el UX en un proyecto ya existente",
+     "duracion": "0001-01-01T00:23:33Z",
+     "token": "Lv1NmjvefvQi-UJ5JxhqhNh7-ybh0A1TJtGGMtm1BfWiPaCZEOwkaptO0y8F2EBWOSIAoxnunY-FggVtfucCoAFNrOlGoSIgbw6wS2JVKrX2kr0Usk6vjRtkNrb_B5L0gvs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Epílogo",
+   "descripcion": "Para cerrar con broche de oro, en este módulo se presentará un caso de éxito y las tendencias a futuro del UX.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Checklist de entendimiento UX en un proyecto",
+     "duracion": "0001-01-01T00:21:04Z",
+     "token": "I51es6gKV-y0G6IGaO6y1XXKNMEqzMnkh_C438PQ9dKdndfv2S5MPRmt7u5vGgloSeNrdB7cjaQt7_ILuP9FdoBG7QKgmYAGOMAXCT6W8VHNGYWymmGPjijqWUNi30DIWOs",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Caso de éxito UX",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "WJ8TBInOJPFkBnUs-hOZJmoP87e1fIMrqzRyEEAd1YToKbigQffvaZRMOprN4WTacAeN4IjseKGx23fd0kLhlgqw5PozJJEhpyHtdTYz79ohcet84SrqjsA0V2AFWQZq5cE",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Tendencias en el UX",
+     "duracion": "0001-01-01T00:14:13Z",
+     "token": "qbTVlsH5r2ObvKhQLEUBg4Yov4Pu9aP7rjMFu-R-ivT9LnPwlOr-rWTDQTz7kNoisXgKA5H8qyeTdHIacsnKuFv6DO5vD8blGRoLqd1GU_bbBumSqHP8P2Bvec60AAKWavM",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Algo de bibliografía",
+     "duracion": "0001-01-01T00:14:57Z",
+     "token": "8biQigubaBWgVUKaBJX4ZmT6iHfDKSuf3lWcsveXcxvERSgmY8-DyHVLFvIlfeUu4H6M1wCWpb-nGKPnegr1QwC1zmaIX0LMFAGLWAAbQwWk3pn01PMMAWmTtYFGAOPTfBk",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-04-06T10:57:24.765287Z"
+}

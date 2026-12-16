@@ -1,0 +1,237 @@
+{
+ "slug": "notion",
+ "nombre": "Notion desde cero con IA",
+ "id": 8950,
+ "imagen": "87a4ecb8-c5f8-4bcd-a4f5-63607e3b9353.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Notion y qué problema resuelve?",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "DIog2IefO_rCe-GyFLU8ijquUrMEQeHRgjBBjeKfsVCBmiIln5eHT-h0FAPeazoAoEG6W5UTF5_yOneR2vnfm-9RTWp0KfugOVec2SSgNyhJvJdo8qjKpGYIwUXcCK27WQsqrxmJLw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Interfaz de Notion",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "Cj0VuI4CwN67wyHa48pxqprnuQCLh9m_48ushchO6WyWrZ4GmRBJzYgFiS-MiO_VuparJmDXODFg431bGP5C5af60Q0eMVfqpZiht34eNJWt73TmLC6kQ5EFjXhWpmxfNITjivkpRw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Páginas y subpáginas",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "kKKMDkmAGAEUtt08J0MtEV2JG19SRLAZ4g3xw0MEstP8DPhL7atUrCBWpElwEmy6O60CY1YB7egCseOUKa0_iB-eBFuGUS51x49OK37JXiutnBylGIJelsgPMVqx5pCzh_w5IP4dWQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Tipos de bloques en Notion: Texto e imagen",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "UKmih51XLLs7-e0g98L5hu0aFgJDnpuu9h-dASgcKxKPubfJ8E_X5oWIdm4KOxM40W3c6M7Gh9iTBiAOjNv1j3P-vI-FGw_wMfXr_3I3ErTyzB4vIvebcD6NBGIV8VQZKPbJSU-lyg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Tipos de bloques en Notion: Enlaces y multimedia",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "VaH62kya0lE_IOi1jzSieuyKBRqnD7-PiM_D5Wps9U1e0Vt9M0zkNTyz3N0uhWRpECTXMNXVbiVNccKBPxJzCMdzcRShkoJ_9EEy3GDHW-sRgwfR5kMnTy86MZxF2uGjE9EcCCQy3w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Tipos de bloque en Notion: Conversión y organización",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "JDbO-3RyzhlvO2rnSt6DS2CWMFZ_VfdoclkwBrQTkUNGFnrpqjLZ3hZ-BVBZXHyBu5uePWsbIaXT2YAKBrya-LZl0A56T-TpvHGfsw1QxjWzkMpln83j608PM_MDYv7aMULetGHnUQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Bases de datos ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es una base de datos?",
+     "duracion": "0001-01-01T00:10:03Z",
+     "token": "UlwSlA-S2OzD66At0E5jFbYx7aIrAllzjI_n6LhYwz7ZpmB5nde86uXoPYRc88sxS_-iSVPjt5ejcGq5NsQDGnj-1PmtXE4IlZVumCBBfnGXlm9xkBB3zXdqKkmXi9kDkemEKfzB2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ejemplo práctico de base de datos",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "6v75iCf01CMz9j8VHSXakoWaBXYZ-lmjF7hpafaobcq0h835Yn4NoFY4fv4pveKcg05laHF4Qoie2Dfj8jdLejjy-_ss8X5QdnV2FG32TZRDWNs4yuiodXV6td7S_-ByqW-0PLLAWA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Propiedades de las bases de datos",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "C2nZaTnw1dcDeeHNBA0wMU4E6Pozq4rY7QPeA9o87xcFDUp21rrzFeo5APQmYAk-fq0a1eT7I1oqZzZ5RgVcwgF2VXs2hHSsD4RLglDHr7FNHq8tSZXKPzCgzCcic-FGffBCNPbVWg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Filtros y ordenamiento",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "uw9LBEYtgTT3uORdnLezXUJxzeSI43EfiE49VTJgxDy-WtzV4Znf4NvEbAPIW30LsccxyU6ySXl1l8N5M0WlPHMoY57HgSMdn8H6AeOvdx6qZCKSXePiZV-hKDdKdBchDm6-cwMxRw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Configuración de las bases de datos: opciones generales",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "5ZIlXvRRuBLuANjxLGYG_NQftIQ6g2FEQL2-TBsYkCw5PixQ0n6AK5F96at2Sxe3aqQz8yix5RQqqnF8RqzlXe7oAnKfGHfKvvS8AAon7eSK5xZsy8Vl1NNlNUBUlrXcbK3Rys2DeA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Configuración de la base de datos: color condicional y privacidad",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "CeXEEKTEXv9k3x73DAfugNuk2iNCQBjHd72clZA_QSmOXiY4CiiS6gotr73NtPSy7NeyUi2R0vw55j3Lgy-kNSnwK8uDRk2P8D_SsHSZoeu6UcboCTPgJ_0wXHsrfirG9NHzjzOdBA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Vistas ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Vistas de tabla y de lista",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "xzKNjrAYI3dW21VBBiHmVOERGX7OxfGFOMnERUclbG91AadRE8UgiuswKrAdey6EZjZy1TA3OrAIRxrGX3aqaGU_hk4yWb5AUq9h9Pu_sub_ONjvpp2UafXAUttUEleBFHL6SZzVbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 -Buenas prácticas en el uso de vistas",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "VXQ5dzFQnUaWiFz5Hz0eSCg-TaUPOaRkNIllULGgC9Z5Xnnli_YKgnCZJUD4svXuXzCFP4OeCYqkkFG7sTsWvbEahoWvsbwQsfdieWTlegs4ONl59CUT6NQKT-NtUhIgH1MD2ScOpg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Vista de tabla y tablero",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "-_V1AjZySRgU6EbafoX7pWaZIF_evbrFVPOGx05oF31MjrU3njkBelLQKxMwzk6hRya0PSe-XIDjv57xhkNa8ZtPBiQFAAG_XPVx3ipRKKkstPwPSNKMrlQVbj8MxHfG6h6uEPdrew",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Vista de cronograma",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "RSmQzAi56Vgt9ps33mSP-XksyNw7-9jWafuuthdm01hNG8-HZ8T0nt63NQigwWDdPBP3SN3If4aHY5_S3xPIu1VdX0W2gW0J1TWUuCiBWfnoZDCbVto99s5GkGsNMlPISQz5pBhjxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Vista de calendario, galería y de gráfico",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "JljWdL26Ge-WEf557kLfAWj10Wqa83qjllfLhZ9BxzSyNGZa3fgOWotCfG0ehdVxXSamuw89bRpAXn4dwWgXELuIhvvt6c-LOKxMEcJ26hoS82baZqpjI1D7E8p-1_aAZv10gfgWzw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creación de formularios con Notion",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "2P_lurFr7_tnpW9wSo5e7ZsV7PKTR7JqwKzyCU7hBgdDs0nKKEhOIPOSJPiP8zGBIeFTaBfYUjd5Z3So2sxF2wCwOwru-2iffrAvk_G2EycjlbRkP56qgaVOdeOXLX1LqqgO8GT7Dg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Automatizaciones y funciones avanzadas",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Bloques sincronizados, backlinks, notificaciones y estadísticas",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "HTDF9PjKYmWqVw7H17ksdjlqT6hpUhE12jtq87_EthAm5IBC29M6f5aJrw4krKaVt-0skZZi7VLBNvAVydt_XpAUOWJJfEA_LvlxFmOPH8fcOv6KJYtcePGmDQAK5GSojmm5ZWOPiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación de wikis con Notion",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "vxVdTdEJYceiNIuCnekFQkGQI5vHAfx3c8alyCUw1mWsmqWUHhL-BoibyrGYTntJdG1tLaBbAUO0rEfzJv68a3vt0Rq86OCUelCD7lSyibJaT3SQLixlbthfpUGmqajXtnrPRkgA4w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Propiedades",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "UIVLxWpg1ayXk-5yFCNFpB1ZKA0owKzM_hPkFHwuWkec_i2a4MzfcVDu_BNvTHFTyYgo6vO-U3K3gi413dj7qCE5F8IT97Lib9nxshn6hgSKJ8Bcvpxid7mxG5wCkRIDePUHHbk3Yw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Relaciones entre bases de datos",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "m7Erwak7yrhXC6zzwIvuZamdKijHAMg--ahQYqSCCqKMtbHdHgh0gouBl5ZX0ebbbApTnBTlhmhWrEt55Xx5ZNsgvJlpzMZQiPKbfTxRLgA6kaCk4qReY0U2sFMs-sbcYVoAVp6xiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Propiedades de Roll up y Fórmulas",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "_rTip3x8qsd_HzqeLvRdYgvobRIZLZ1EwgpLU1lQ34JWJ7vXmje_UtKgCi7jq3cJYEiRoxPRn_Ec11eiZoBwaE-L_PJlaQxNLukq-_eN0h_-XplLXF7UyYCGUoWpENn4-aaoB3HHlA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Inteligencia Artificial en Notion",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Cómo usar la IA en Notion?",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "36tTVBEePDW1ZdknA85MMyvcL5vuBIcVQyIra-75KqhruykTyq3IrFyHbARIE7uy6OEQD0L7VlbuwDskTe5A9UeQQt4vZCCw779-WX0k15NjXOciBJeW5fCxTXSJi0dHBRmUx9Y7Mg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Configurando la IA de Notion",
+     "duracion": "0001-01-01T00:09:17Z",
+     "token": "KaLvhsHmjHzULv0WKEM_SL59-2MJQqPMmoznn_69b4mnVEbMk13wpI3imKOB18yQ8ooPiLz78f8gvIVmFI3Buf9Cm6hcdogBaIWNB_zmf1qnDtGdkjlGT1Eb_st2NAVPK6q3cVCyrQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Modo agente",
+     "duracion": "0001-01-01T00:03:46Z",
+     "token": "O9DzCqudSQhKkl7_CKCE0j5lHBWTvV-Bk9hD5ptBIn6QYp3WGrjijfagTMB0ayeuGFr81gcjRWawU4XFOp5scnFA3P2EZCA_RoeBvpybVVbkwPSzGfsyGlIVs4xprvdEGDjAyjYzbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Propiedades con Inteligencia Artificial",
+     "duracion": "0001-01-01T00:03:54Z",
+     "token": "RLK4epXaC1cgurZuoROdO0Z6rqE9HWKR_ORnKx6k0R7w5VUjS4F-jWJpzMuWwO7Y0WcL_IzHGxcAyXkJSKBWTXAiz9Hh5NvbQ079Tnko4FVQrL43doXHr96avh-fIOeKvadsoH8aEw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Casos de uso de Notion ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Crea tu página web y tu portafolio",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "CQEjSzfufMvmw4lrKhJxUA7dIxwJYP7SG1rEbHh0gRh1KDOxLmVrY2bHPT_kUmybSjzViN_h9dRCpjMp7NEfkjWRM0pRBf1-iXclVS8D3e5n2qg9aNCbPGYGIHUVAGAy26Jjk55gGQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Tu sistema de estudios con Notion",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "1kkvSIbx_XgcW2D_uHotWOzUgETVMp6Vw8N3TtLwotoXPns0XzWgwOk5Nnx6gS7ivNUaBNnllu-dWKPCs1Ggq7Q-lxVak9nug81C3N8EgUxPq-J_BRQXGlrjzQq9muTU2XoSKi1XXg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Notion como gestor de tareas",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "PDuXMVW2bF4H-X8LdzQ9lxKyvzsv1XWzB978yzDRaKElsD0klhA0EvZAoEH4MW3dd4nLCJJQpX5520fKdq_uFQrCIdFNvRdyGIT_lZtc-k-FJCcmwt19ir7Ixk6iXcvaFJQCKtAg8Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-10-01T16:07:20.951226Z"
+}

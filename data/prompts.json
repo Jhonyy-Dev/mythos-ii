@@ -1,0 +1,221 @@
+{
+ "slug": "prompts",
+ "nombre": "Ingeniería de prompts para todos",
+ "id": 7993,
+ "imagen": "bb60335f-7ab4-44f1-b935-28fd235c7744.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": " Conceptos básicos de prompting",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es el Prompt engineering?",
+     "duracion": "0001-01-01T00:04:06Z",
+     "token": "5kLSpKShWm5yC8D1fscJooI6DQZXKzHeGzA9iJbym10Vm6dVPhlUMOlVfoaWLm1OFt8NbP3Q5gGfTosXRxNLiLlaLn0DO1CrR8K39bAjCD2eGdouL7CcVdJKGIhZEoIWwDiTQjcuecc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 -  El \"loop\" de la IA",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "iiYYxMdAZAkxeTUTRfYNaXuEsbu-GuwozusP0uGnA6JhgJu_9yBI_J8imTavdilHvxs91W-O6kjtqGHN4WhJTmVfmmDljAgRuOrGkMFXn9YNOO77CAi-VetaxQ_mK_pEgmvVr8P1AP8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Pasos para usar la IA",
+     "duracion": "0001-01-01T00:03:05Z",
+     "token": "P_b0sW22p3vt2D8--Bg6lO59PQltSg705A_vmETYN4syQQDDRL0jqSv5jEIVKMc9vxoMGAxP4H4lyEBVIhgFJ8KXvy5TzzQHdym9yfDBfL-iEDNOl4cga4dlViKo1ZfCOxKjx5X7T4o",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Cómo funcionan los LLM?",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "FDIfKPNz08Ockrv7YkEB_J-THt5XKGLhpVp4h423PyXnrlGM_L0MfkKkijqbpqYhGOr1UVNUm6DTk8I0dznCMn5IASiF-MC0HlmT0Uf9HU_UTy2cjCwASgOogGZVTaMZrLat6n5bmr4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Técnicas de comunicación efectiva ",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "npTIESXH5DFZrCrH5SEvwX7HEIRWORl0cEGAqVKD6wKU0Xj1BgrHhQKJydOu4gP18nW9a9RES7YwmQK7jkVFiMsPBx31WX4SIVZRgV_TSbKwNB4GZvUvTA4CiHSYbjAJv13Dut8Xx0o",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - La pieza maestra del prompting ",
+     "duracion": "0001-01-01T00:03:57Z",
+     "token": "D-ncRzy51INNkwHyTnbj-qtlGif9flwJu_DVp6D4jEa9dIFSKNVCjmfufkECqIEO7CuucT5mb8F4T1vRbdA070OWvyOR2ZPWo-3gXiT-90f_jx44UiedxKefGP5tbiCGw42Wwmqmxbc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Estructura básica de un buen prompt",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "t_WUT99Cb85Ut5FFzoQXM-SlMRjqBCrWwIy8n0OMt7TaiOp5diN2mZAhHsjqEBoywteDHoDFQw6Lc26sy3ZC40b1YXHZuZet7E0liUqYHlYcO-SO1yELzoacNvj3y9oRPqECD1GWBfM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - User prompts y system prompts",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "oMUNpCsiZwnKf5MQJ24KFhTMNw2aIwYeN6i6UNyLrocYcVO-t43g5d3zoC5mNrNSaErAUmKDpMHo8K6fdibAOsqifyjGUtmJN5bHUIgPP304Kv8HawVu0Cv70kzrIrHkjr3vtfFTGZM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Ajuste del input (tarea y contexto) y del output (formato)",
+     "duracion": "0001-01-01T00:02:10Z",
+     "token": "Zv7b7EPreE7in_xgbGNrw-Pf0BnsTeGab0QorF66GIgSoLq2aBbXpI2kDtT31xq5iv_ya95j1G6Ir86y2Xu0QWxbzvxGNcH1cKQfY2E3Tr2pcjCMGuV_4Alr9Ie9uH8FVnaWcFIe6dg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Refinamiento del input ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Ajuste del input y ajuste del output",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "qR6S0iNx24WSkD93G3xnP4QZ-9aP6whv_Eug4RreQ042stfuzHZ8QFYIdvEW4u_iUEDoK0rVwXA6GylTcKRy2LOuApc45urqkUhuvv697i6oVDtNnD7TIfx83r2_4gAvniPHBy6fN7Y",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ajuste del input con la iteracion",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "n07x02y90q0iptX6-5tNDYAiQg507yZmjfi93mTITsgshCB4YZVUfE4dg0makLONNfN2lJ63x-nMe-sxZUonXw3nq8f87Hrs6W3Kjhw9gg7kWMwkDzEIz4-HQH4asE63Rsmkmq6vXZM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ventajas de la iteracion",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "y_RaKGSqaEhCmKVuI4Yc9MA08DLSSrNyFMO_8tJ82Xy4udG4-cJ2sRtUwnqrYQjPRyj8rheySQGYeTcvUvS5VMs90nGCEa5oouAVAFp7SVgU03ct1B3TLQZSmWCO69wXuVfGGK9fXAQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Buenas practicas con la iteracion",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "9AcRXSkwThqS9JyDoT-mrwI9NbUmT4TfdeN0ZoWGJiAmipMuspl9xcnS5Yu-qcl8hDHbQY1f-8qvJ87hcQ2w4jIF49_yDJlklm6u9Wa07kBTmN-_P0CS8hoSA6rHWMi_ClT-nZ1Jp0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Manejo del contexto",
+     "duracion": "0001-01-01T00:04:23Z",
+     "token": "BX88uVYs-SyIsYnS91ikuBg4MTjkrUU5w8gMzVCEs1Qcdp8YJfADMQnBTVEQ0z8RtkPGAsIrCQvohIqKeTg5UFJA0B5OaTPzCc0Gvb5xPOgyO0ZQgT-t8iUJqDI0o4JEQy72uaRzE2I",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Formas de enviar el contexto",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "2csTWTRfr49_xsBv_bvpdkAiBxUW11vVBM_TcejKEEKHpEdKuHlDnQnAIWdgnEOrOuuQ_jWRrLP70e7mYBP1o7hMM3rCc1Wx9zfiBgzIs_ceS_vOSDcKvs0gKrT6bAgdaeKfWc489k4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Buenas practicas en el uso del contexto",
+     "duracion": "0001-01-01T00:02:50Z",
+     "token": "OVQz2K2_jQ50lRt5idR9O2X1Ff5iXWjc2-1fWl0azolU0S2nQ9zDIk8_ZvO9hF9jUJX4YjTCqQRN5_liiMIz-m8NZ6pgYqDLpZiaNLeKz_dqrxxih_OavO_CaE3cmkCUTTBF0N9groo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Apps que manejan el contexto - Notion",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "s-T7Q2YcnHocdENvXr6HokkQaxpwqtR3yNMvESSlKTI1O3q_BgF9xjhufx6833q3N7TmOzF6ap8N3wV1KCY8fW_NYHfEDTdfLgmR-U8RlGAA9dvuQMgzfLcpxB8lkMGbY4_xHE5vGQI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Apps que manejan el contexto - Navegadores",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "rfTLGvuzXrloH6XlkTkAVcSz6htylhe31cWWUjhSV0j2icU2yGgPpI28n00R_ZdYhcBp66GPMB2Zg8IOAJ_gZO-oeAtY-Sgc6vYU2c8Humc0JANUWflSmIiLgyuFMME2T40Jv13vbkg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Refinamiento del output ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Ajuste del output",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "qUlFt3YAo6QEzrM1nYLJAzXl0WXs2HP8ErIybi5t_yvXvC1p2kCKc4ylQ22M_bgUw7tldmtQzxGmlzGtoB5ZtBzGNCHAumeHLhdYINfGo5_I5GCS5ub7HEggKjDCPAc_phinxntIu2c",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Formato de salida",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "ZSK3-8KVL6Th8ETpk-MO3UJpo9MelOKX7udP34w8jrT2c_FSdEw_RrDA3RclV06qA8iKb7M5Mr3cozUoqafJ8AbGPgdFcgaRIDq1cE2xxWbzRmLURtrSx6V6lYfMf0NY1dXmSQrX-Ok",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Uso de roles",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "bj1HR6fukjmELgejq8bmdUpN1CRBeJtPy_RlvFJMUDgOTK8e_--mHR0j9ZouUitcJLk4YEjoxx9HGj4TdioMhG3d47acyfg1fAYAcZI4VScd0JDaB5-i5fOX3x4X2lrsolaOiWO-GA4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Uso de estilos",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "ipBDHxrIpInhB8QAaDTUr6ax_eUonU4Rl62FfPUPmiRzdMxx-sXNzQZmpReWxQAJRAUecQmhABHNCSobAOd_RoUmeEiLrp4lLeX2eZZYbkfZULdEBzCQ6n-Dvnee6RQjndKBmTDnU1M",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Restricciones y reglas",
+     "duracion": "0001-01-01T00:03:20Z",
+     "token": "xPQU7wmtZXydm_L_Xvmxs5-Ktlq2_1wMGHVaR-lqa154Ec3-0uzfDbsmmywOix7nHLno3_ZTorvH4VTRwrGQMCND3gHBEQT75CWCgGCMa8E0sA3EEjvbg8b907CJPZ56L38_khxCswQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Uso de ejemplos (One shot y Few shot)",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "BGZ-G4Wc5Lsa3kDl7StThVEkmk5m8MiZd_dLUJzSTLRqGH8M6S4J2RaEue5jC7oro29kDOXaziSZ5obshT9kXIMiR8mldfzIdmYwthnNRh3GaSHWOdOy_pxg-551uu4VYLzIhsAJBEU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Taller: ¿Cómo crear tu propio estilo de escritura?",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "oNbfAQb1lde1uFL25YIrdxMpKBNn-RgVYRs-tv9iPvZtfIJGkagy-56fAzAK3NaI3_2gPp3a-PuFWwS7lAjscqGlYAb6QbP1hPuB5V--jelcQSPZ7VC8Xde0ag9UpAmv7mICVRm62f4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Estructura y planificación ",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Cómo estructurar un prompt complejo?",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "I6GQQSM-8HLy8eP-CBkvCe6dxi0SSWjSu5nozvpLk9CHUX2jv_kGymuz8WbSaHnB2z_ClHIknx2zaxE8De38hIzmHdHLrD3-FyHW3e1D10TIjnyD9t26jX36b2NvuoUB5NJ6kFFRqLA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 -  ¿Cómo reutilizar tus prompts?",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "hmKAQZOZg4cSiTwSyjXnV4u5cCWSpk4YS5T3-LKyLfuV12fy9S_t6Y7P7PwJORzwX363iLuqVMK6Kuy9CghAuwMqGd2r7MPIi_BY22wYOmah5ntT0lv1t3yTCfVdq9xanP4o8CcjuE8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Prompts para crear imágenes",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "h_J0EfwnPO4e8h5RGXhKw7Cp-e3p_w7ltgLdO0DgZipew61WemJsWIrSYMiWzcj8SElJonz_-J_ZqMuQ-NySSisflM4T_maIZyoUtxPtDdh5bbSVCOwCjjhGMl1iR6ezCuHuUJnak20",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Tips y buenas prácticas",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "9c09GGUAXa7bZHMr4nfarG9lF6ec7V4XNOXTTZaKDDaed6klfuaAcEKWe_rSskZKaL89CvsRrjcJztXYE8Chv_7-M8cOhgjINxcSmt556efbWc9M5W3mQX2h12x9ClZbGSRUrlNe5Dc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Recursos y plantillas",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "B6_uH44rrXe3J2Q5Z6OY21YezrMJDROxMIXT5YkZ-RELmi7BaljDLK2U-IHXKe7JWZq4aPJViK5G9OoB05R0Ug3opS8GCMcIwyN7d0e6w9-XMUy4-pqPoxdSld36OYQWpgWenMPIS6s",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-09-29T12:02:47.014203Z"
+}

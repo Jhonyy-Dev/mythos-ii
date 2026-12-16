@@ -1,0 +1,179 @@
+{
+ "slug": "devops",
+ "nombre": "Introducción a DevOps",
+ "id": 3638,
+ "imagen": "1d29c9be-3911-4ef2-aa20-55fffe00eef2.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a DevOps",
+   "descripcion": "Introducción a DevOps, explicación de la disciplina, herramientas y tareas que ejecutan los profesionales en el área.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida del curso",
+     "duracion": "0001-01-01T00:03:34Z",
+     "token": "aaI5i02Kx6I9IHMABOX9WKyyFZvHnFxcuVRFUTwwiH5PibHTAyG6f93mJx-iXy5mjlDZ3p5iijwJtnFfcOm8wpa0knsWwk4rcKMhsubsEvtLWbQcpj4PB7eNj9VJkSqTAlzGr3H1",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es DevOps?",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "6Bk5PHp5UbmnBlf0J3ScqpePBmrt3kbu5xxkIE_3wUiwZt0O7C8NwQGacRDUspudmPbdkm63oaT57VvwD1L9K6ltOZgulSK0OJwVvRrSZEsJ-zygKutsnRWH303Ah0qXJc2dcEWk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Objetivos de la implementación DevOps",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "hHaQnySBKChbdpmncSURnSYSO6QkwiNGGgkdR6JKd0ua-idEHOMpy6WMScfCNea4aNW12cnzIVZTufOMjD0PBuVbBx4VFQusSL9AVcRlbLz_zMMLmx3K9b7hqtP9IT18njY2Ib_5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ciclo de vida DevOps",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "Lcayd9TKc83RNxUVIqhmGWYemg2nz9e6TOvBSCJvaOWNFwHwma8YnBVs1pr88bCUGJO-eh-ihHVdd_4z2iUJKY98PWjT71uMoKpF6gAc9KnzXbazV4ysVP4cw19N3IXB1Gi4BoTg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Herramientas DevOps",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "ZtpNJbNv3XWBZ2gQpT22Swv2dkVIJOvfuuyIEfm5fC7GsJX7PtAbQ6sxndudM3ZvR0n6Q-l27RXc2vi_6b-f6OXpWukY9ihfvPXd7JmkHW1DVtWJSzsr1RGg-_LOs1M4I-X-Of23",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Tarea de los profesionales DevOps",
+     "duracion": "0001-01-01T00:02:56Z",
+     "token": "LcHC52ir5kdwBa83K8HC-pHqgSA0-dHHDnqyXArZz6mTQ8rOMcNHaExBPs5FcUYQ-y2nMXARrGfMO9sfd2-KtYdXErqDZHhLqdE4zyMtuWTO5-5R5x9yuilzqAaLFUexQhPUNB8n",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Integración continua ",
+   "descripcion": "Entender de qué se trata la integración continua y como automatizarla con Github Actions.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Intro",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "UV3OpEZ4ZDUp47WFMrzdwiSyeRoGHyC7K4UNfCPF_C1Rszqoc2xQWSPWhKtCWciPY675boM_8gt0jbFCj_k226LfKRSQ1TYsghjj5BDsBc115KiIpdv_6rAyglMmHPJyme-gOqpS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Qué es la integración continua?",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "VSbsagzcfzr3baIYYVFU5Nc49SbY7VOMCgOEcNeOzYkCaH-w2Mu9krMijImLs5Ph6y8YTTku8riODURaBalPKw66YJ080NDU6ll29BQcjUrsB2F5-KvskkJ3VjBvq7TlZVDGDXK8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Pruebas de código en DevOps",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "RtE2VgOB8iFy2hJT0MMMtkO_rT3ayFJY0N_hCVzSYsSu6EbJ7MBBEAHj1mvTSL4ECRJGoLLHW1Gz4mdspu5zl6Dzb-y-vZproIEoKG-V_C4w46Z5qfI42EhWVjgCAr3hWgEQ2bLg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Docker primeros pasos",
+     "duracion": "0001-01-01T00:05:51Z",
+     "token": "tP1kbBS1Jr0a_bnNLSpJCOnUdwzdmA0BOtpr0NYoB0xvs5yVfdxmDR9RMBd38jJBBXqy2b-KF5Ayy-oRFku8P1v66H_pJyP_vbmTj7bpIDmeTHlKQw2GpbCQtxz-p4gMO9Zmkhd7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Docker registry",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "xmi41WzsanrCdzkQNdLOL9-H90jYraDkZBiml-7HffAq1llzONBp7-7a6x9P9ewkzOONdW4tD1KLFiHjjqKe1sW4g0wHlBxHsvje0dk0pEyT9LpbXCz6UvHpPcWYche9NI_3GTqe",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Automatización e Integración continua",
+     "duracion": "0001-01-01T00:18:54Z",
+     "token": "5l9dU_H71qmPKcpSrNe9SCEfxeMUtpLCFKhHR_sNpIH1M0NcxOcwqx3n16pic2Vy5h5_2YMm2RoOY_eoxgzQEdrkYzW-1RrL_xxcdL9IZjwWDpzbJXniPWW-mByjHh73GTSQxipf",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Despliegue continuo ",
+   "descripcion": "Aprenderemos la segunda fase del flujo que es el despliegue continuo y primeros pasos con Docker.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Intro",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "hVpA55MB3gs7apK3HWBrptHZzd_epSF48iEMHd50bhaD9_NoQLrmZyRlP3tYM1U7EyowcuBfZlNH0H5HHKxMAPTjFjABo07xdN_JVS0SBeR7zc9Iig2FpuYwz4DLt70VnVnOkE0l",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Qué es el despliegue continuo?",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "BsJDNyudadr3v2SToroUZH6t7kdKw5pbs44f5tM3_vXJVgO-htPegj16FgSVcTr3aTPGQcAjOV9STXaqKvL9ebc5WqbeAFvHbU1qxJ7MVgt-Q6Y6JenP4XwfS0Gyu-iQvXb83pGh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Estrategias de despliegue",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "z_WSsM6JkywtegXrA27hHqvO8aDJkO73C-8NRgA1Qki-knlANdJ3IRN-Gd4YG8wM0Cgl-23bNf7SLDmCi9LRcOGLcEm54cbAURwUvHybpAYvRPqyqyNDIkxmpWrZVU_QW5SW6Wfq",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Automatizando nuestro despliegue continuo (Parte 1)",
+     "duracion": "0001-01-01T00:14:23Z",
+     "token": "8ZZOXC-Yl-btTb_zyCeNOZCxWKiznF3WbqD_vOARylVgPacI1hshBVzrrnf5WvAuZo8EqXA5lapX8VlE0M1FerFdtoDVNLczLwhzs3YmmFUdlJAkKGq8WvCyb-jvWDhr7Rdxv4uz",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Automatizando nuestro despliegue continuo (Parte 2)",
+     "duracion": "0001-01-01T00:21:54Z",
+     "token": "fnmIUof65srWzT_fkZCsQMLxoM9DbkeAEeCIIuHXlNXnPwQZl-XKVdw-AJmNW6k2Aesq8hX0HQGMYiifhJSIkb5mltd_zf84g2avwTWSBXmiIU09ZD6DUdpHCYKLvTGDThkKgddw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Automatización de Operación",
+   "descripcion": "Conoceremos aspectos importantes de la automatización de la operación en DevOps y es el cierre del curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Intro",
+     "duracion": "0001-01-01T00:00:53Z",
+     "token": "r_wGG_ANzTEcFjLXtlRokkZ_cvJSk0Cxk3l-cKoBsWzEcB__4mo_NVnLDEONyJK1SRkAK1Hz36ZkheFBuuNMC2cuFif_hUZG0njAXgrxuhLp4119bBiufc1xIN0a8wUWY8GTc8Pi",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Infraestructura como código",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "CPGFbDWK4DZvqbR9dqA9hRBSTgs36ThnAJCEmHeuUjb87h8MZngV2ocsBjvHdqfZsjMpfo-2fUhnZTfmyoQvtD-EsklMVlhCdP9Fwdhb0xLhjA3P40ieq_aL6T-2-ihy1Xl6E945",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Automatización de infraestructura (parte 1)",
+     "duracion": "0001-01-01T00:13:56Z",
+     "token": "vGG5DBvBCbXk3dYprRVWkaklKa1BWz5ULGqpndHOCA7zwy89eUw7_LMWR9CFvq_-NUK-ViqdhccPT81wrEIpslDaGZRKHcUsgXJ3-NShBZzwdUiZZ7apazN3U333fei3Jp-esTjO",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -  Automatización de infraestructura (parte 2)",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "ZoQysEIFuKal399K5pF3hwtbXTiOWRpjvtZTTerIKOGnS6Ot2p7b-mPoPwfXVrOyEHSZ_eQTauBRmuUFUfejkrf5WinPn4R4jD2kMwONDNw2Ji6M1_VvSPWDbQ-PW-Vt0hBAuo67",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Manejo de configuración",
+     "duracion": "0001-01-01T00:27:03Z",
+     "token": "0u8U50OYGXGo0NgUlw7_y454rGUppZ1DQWSXOb5Cm996oVx-c5xEelhMvTyKFEaqQP26YeBtZxDYfmd3YpsRCFOUbIT90Enxi-_h02WaeImB6EKUczHfgv2Z5P_ilfGeZGslFqpe",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Cierre y próximos pasos",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": "ls5gO6f1rIQDLKJq_u4LVCmz4fsZmEFhZC_csufSbG0ArIHb15P4WMxSByN83l7JvcgWGZlwe_ekM9zEDnzrYRfESQQcXy69seZG3L7_bVnZW1mYRyIdobOC6fLzUh9Ddis0glDZ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-10-24T20:38:44.171487Z"
+}

@@ -1,0 +1,171 @@
+{
+ "slug": "ingles-gramatica",
+ "nombre": "Tiempos verbales en inglés",
+ "id": 4694,
+ "imagen": "18f85e62-e9dc-4114-9778-6944aaa7f485.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Domina el presente",
+   "descripcion": "Dominarás las bases gramaticales desde cero. Usamos los tiempos del presente",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación",
+     "duracion": "0001-01-01T00:03:17Z",
+     "token": "HH8LX1y7OfWrlXYwEAkPZZH34ypDSmfVKySxZ60XV_kdtHFpp9DEZk0D6fH0UmtNmWYi8bsX-AXwakuZevO8WeePcEc6aoargIbfuKCnHU01UQ1iHiZdeWhrZLtf11XUKLFh_uBJQPFoBKEtNRX5zA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Domina los pronombres y el verbo to be",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "Rqar7lll06fllMFXe8Lc89RAWQ4H2fc0-G9uArtFJleftFRfN3uRMiMjAknxuhX3D9jz2iujeXU6m0scpM2Hv5tyM4MqyvsU4Yn-qeht0uCejhc0waeEg0eqoeusnjmofJQbAx3yTYFgAX6E2yhobQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Presente simple parte 1",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "_ECsDXeqwbxvQIJj4GU3pDvlCrpR2ws_tHScaOjwZVZgAno9VBjMNuL-AhI4ah9b7lAmstBTKB6tEmFVSw791Rce9OndapP_EEruBCoKF3k0IbM2dlE-zmekIje8oTh1GwbmjXEshvQGxtRwykkZuw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Presente simple parte 2",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "dGI55XM7hXa1hLnTanaVCc-NjQrrOXTc-xre_bBBNbVB5h2YS5BVMNFWm7TePeGAmpCcooMfAIWzpeOPHK9w1mCkZOdCgORDiL6Bpm12k4de7cldSBJVQhNQdiCCxHsDRsHdZwnVyz6YT-ILZTcw_A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Presente simple parte 3",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "MSLeR3i4jMcr3tqZwjd5Cj_jpaufjT8MfvpAVQpX0DIrxdsQ23ETZvhe4eRzRJyBR3q3gaeK1vq2kvbFpVI8BcA96Rpp_t4jrDjNenumIdFaZwNg6uMKOREIGoRLinkvqcwEKShKQ-2iu53M96O1tw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Presente continuo parte 1",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "t5HWn7RFV7I47BpBtNaSDOUmlUaNTKgGRjccca4euJmGbsgcqeH-vq6AHCF42yb-54qCBJxLuHsU6gh8fcFNvPuYBu9Q5ihzSJlvitpjZdoxyBSI-eKglxvK-yAjSkAiPCCUSV2CHE5mvJs-JFm8rQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Presente continuo parte 2",
+     "duracion": "0001-01-01T00:04:12Z",
+     "token": "Uv8L0HQbwMai5wuF-cvFF0v555A_n_DDqCqpFM9WKneMJDbgbId1uxfh6Lawza-7yvB_AOaSOH8luAT9swyVqYIbsrLuAm9KmdZuTW3XLUxrcvNYvOteBb-ThW-AGEWYQiiO9ykCrao_9QCusKXB8A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Preguntas en presente",
+     "duracion": "0001-01-01T00:12:44Z",
+     "token": "5LdnW3C2DGWmQuVoBseNe-MPOZtJBM4DphFFP35nOyft4KDWVsUSvvYCZZtHAojmalsjb_a34PM8TU8TQssRSHqaMfAjb8opuL0Rc-Y8o_rp72FMKNabqh4lmy_14iI5cMvPYVIDo50MlL1bmeVfMg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Resumen práctico de lo aprendido",
+     "duracion": "0001-01-01T00:13:01Z",
+     "token": "pBau5POVyx874DSDkmWLp-3jB_fMLJhFFvTDhFbJTIIpeTKo4R7Iu-ua_1naisywvaSVLnrVcJC1K5xMgCdNwDQ3-LjX6RR6qY4ruBxRoNzki2rAgyFQoJAZsfP5f7qLfUDKYHx5H7g2Tnt_2pxAWQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Domina el pasado",
+   "descripcion": "Subimos de nivel y comenzamos a conjugar en diferentes tiempos verbales, esta vez en pasado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - El Pasado Simple: Verbos Regulares  parte 1",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "ilU5yKdk1764dUDCJa77fpWeYTUqLZL03iDKV0krK6H6mjT50nqnGZj8liP5gWEJjms5Re7O3ej9Z4RadDoqzkaoxviKaBkDdoBFp5O6nSADIWTAhk-wZwjFiQuUCuvsw5Fj3nku2RzjmCQGandXfw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - El Pasado Simple: Verbos Regulares parte 2",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "raKU2H52G1mAtlIzulB0YrIiSrcbn8irwoKX7Ykl18tipBsult7Yqlp9mJSfNqDsy0iPSBkvXsyaoVYyqW-Ro6tRldEa1LEv_aqaKF_-sFPu-HuHT84nVVvNHj15UqOsKZxQZQ2rgdOnaPSnp7CuJA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Verbos irregulares parte 1",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "bWxz4DfNGLiVOYHefaCwiRQfpsr-6bQzzJCjL0lJ4t02YsvgucoITDM80rO6UA6XSC2H5I1LuPRdjYcuTo_CGldvHwHHdSB9nPimSRjVEtIcilZ3h158EftEWxX-yiFyrlICAH3n-DjmPj6ySjsQ-w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Verbos irregulares parte 2",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "Pi4lgNW8mojkVNNSIM2BdigTNPe6pfKO_Sf6BFKdQZV70PijZlVArTMMfLnoSp-z_oyIRIR7hpOqHywUJKGMFc89RnUWm8fpQsInPSVyD6yKaNT4gh9mlo7TELyRnenrKhA1MpWjWOAG24EsTeaQsg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Preguntas pasado simple",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "B5qfdcIeKao9WZvGhTNIMAuuAo06sFPDNa5S_OHcx_s1FhPT8fzq7NGgGnvgnFH0I7LX64Mes2HHuhKMmYD4Ce7xXRDcx_P_hyYtKk77waZxud3O5SiK7xSprvyC173vnGAoe11cqAvQLvWwSh66bw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Pasado continuo parte 1",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "OjXJV2XedsRE6HSqA3NHgu3UoPrR3YI5NA38g4lKQ8o7OApdqFB3e4VkrskNHwcXXr8wgZumuIBWm2ITcH4JBs1uFb4OEmhRHynw4haiNRofFpwszqRgSd9B7JdkgPYDtAIVFBEg5DCkhHUtGPKvIA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Pasado continuo parte 2",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "DsWgd9ukGzpaWi6fRRbtjRtlBg9NapOqP-cGqO73ygczBjuZw5M2X2gerX0ZMy4twQz-TjaFvhph-L2TfNo9CSDyzA7zRQfEex-dsKSmkTSDak3KZFPZMuEm2IWYuRR7ofBP9wUytBFSXJsLjvpGVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Prueba parte 1",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "ts5hxcWzHijL-g5QtXi2UfWcwdQerdNZGHipmSzMxCSaXwIb6X1NoliohQs1yqw16DaUziSzCkJlGkY5CbSmXqV3z8GFaB7x6kK8FNMCQmL3ULNbWhkEiVRHNNUqe_zN1ZYP9bpIP3Iw96VweMo_Jg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Prueba parte 2",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "zScQrzVEfVSMpc74r6SVtdSRsK4iSWUJHufMdFjEGgQyF7LH4yLHAEHXaW2k1ktOl4OX4Hc-ddWOBWh-C2JK-pFWoH83PJTQt-4OfguHO1VlWxzFMOcUuSvgZLHBoD6ncFFXiq6sWSjWQQmHBn9iZQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Domina el futuro",
+   "descripcion": "Dominaremos los tiempos principales del futuro",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Futuro Simple",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "a10aBwb1du7BNa9JVLxJM_bd8yFca3ddAu_k7fcCgou85V4Hpc-BNu70g_2LX7CiBEnTjiuX83MHAJ4_ZaCbN5MaDbm7eplzXh4m_PjmrHpMF1PQ9A9OblH5GUPMMNf0oCNmb-ZP0L72-nMT7_lGVA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Futuro Be going to",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "DRhFQbIDoa70sq3gvOPMm7zZgtbbKHHRkrOxsKJ3FC0Sh2EsrejNaOeEvK0_GTBfGT3SqmeWUOTYz1bfl4REQEC0-5UtUUqQ8Fhl-4Qe-qr8bST5UFUfrxvT25y4PUooIRxu6FLIQwoOS2xMPP1Xjg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Futuro continuo ",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "qRo6QR6cMaGnn9qvJmlZlIksauSon2OlPhInRCnMCN6XzZqfm9RLQ8wJdtbX98GkB9DeD6MrAGnp790DyroVG2HJh6ub4KcRKp193fOeceEjyWNf6K29PMH8CF9yFO0T9tnBE2F7-lKtfCywMbFlsg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Preguntas con futuro ",
+     "duracion": "0001-01-01T00:12:02Z",
+     "token": "0a31oCvSI3_arN0UlvB1zGtY-giYwSpTNjuVX39anxvlM9e_8LFB93NsFyA4fyH8XgC7UnUvsEorMAEfZHJs1UOMAVOijoTZa0P5ChEB3qkrNocWXdUkEvczK_z9Zsx6UMA6DRNMrL-FMJ01SdeSxw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Prueba",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "uJfGEjN_ZkHyTrh5ADWPFT1qpP-CWMsoaUxdkQ-rWOtHnnXqS1oHR2ojQdFqsEzDFmlSvmGQacebPsy64FAxCHOeGtIeyNq2B9mmhMOVckXbN_QRsX29OdrSufzdX_CMSb99Q3KtMWqoVv_y_fePGg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-06-15T16:28:41.937581Z"
+}

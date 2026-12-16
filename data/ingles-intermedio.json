@@ -1,0 +1,241 @@
+{
+ "slug": "ingles-intermedio",
+ "nombre": "Gramática del Inglés: ¿Cómo mejorar tu comunicación?",
+ "id": 4858,
+ "imagen": "12c8d71c-a714-454f-929c-8c39ae52fd81.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Preposiciones ",
+   "descripcion": "¿Por qué puedo decir “in the car” pero no “in the bus”? Las preposiciones en inglés son estrictas, pero en este módulo aprenderemos su uso correcto!",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "1SLIFMI6GSPCUkeWWxc3DQQuBF3Vsx427wrLxyH7GVoJ3UVulqndxeQbZfnNRJiJs0QIPNrpyiFLw1Wvi0uimSg0AV3dm3Dr3_-r0US0hIXKw8QT3xOaEcABslLdcA6ORuzptQpY9sRnbBr8yynNo3w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Preposiciones De Lugar",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "JgPoomFFYUOpFHEQIK3dSEFHiPBlFNjyMxSkLVHwfDsr_o4rzf3Swg31wF6ETiJaiP0YMVKozaRI4zqw_fOgUFtAJCrNLBgIvPlGcyi8u2Xbz4vouGCNEU9DU8IMGoTXZpK1g2wy_qxgnp23iXftoqI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Preposiciones De Tiempo",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "YTH7AZ1ZjaVcfeYFzgriXJejiDGeygDHJIp3kj_W-mljkudGRcaTpvBqGbjQ1t1yXNxRTW7MheP_l3cC9wuu3LeUzcw8sjJ2M5GD-EkcqM9jl0NyarM_OXHEG0eZCyF3MPcV06V1mniOKltKDmwxm44",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Preposiciones de dirección parte 1",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "eCpFA-iByO1x_fEiksPqV7yPTG16fYlkY1NBp-MgqZdbnP6G6j-9QdMu6C6p-oKBjGYohbajzTZVtVBwFnwNJTqrWfDcNsRfLJisi4CebK_WXTdCSNt2y-lfImSLTCHV8oBuuwhR7bHdhFNUOFz_zro",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5- Preposiciones de dirección parte 2",
+     "duracion": "0001-01-01T00:04:24Z",
+     "token": "efV577C2TckpejoWnVJ_VlyHjKP3tdCPczdvaeFFQPusFhqbeQXqkQ02q0WL0d3iNG82m9h8wtYzZcdNsx73NIqmozF3gF0-BRhHlR_uSDmqkttP5_0fqqJCUMLkXhRG36_zjclwqNnngIKFiOf5Fjc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Otras preposiciones",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "cwj_Lvupk9wJQZNzvQEZz5PaNbrWFJDz3iPovw-kK0haT3z_Y-Iz1xSQZ-DE6SmFZqFG68VFe9xv1Czp-lmw_XDYHUmCBxLB62z7uw0zwy4kF_99GXsch_WxzwYK56Mg-1KmFJPz2gJYuBLcpe5soXU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Practica lo aprendido",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": "hALYkBD7o0XZw8Ej7fNurlJIsIU_c1BiSUFxuysXYcVSfuCrDH9xNP0ilq4Yt6J7OaLHZhVcLN0Og0RBGEjHka5WpUaTMYEW96ZtpeS5JGxx1gors5RNZhMZ1itFGPfXKVhBSsY8x5a59p9OtnF25cw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Verbos Modales",
+   "descripcion": "Los verbos modales pueden ser un tema conflictivo, pero una vez que los aprendes te darás cuenta que los puedes usar en muchos contextos. En este módulo veremos los principales modales del inglés.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Could vs Might vs May parte 1",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "lPv4stLvV7_Oj_HAlqO8XHpVkQLY4n1Hd0BmUtWezk5n4E6Vu8eFmQxyplKyUFZjptbBcrWzUo7hIo-CwGtja3jfD7Xz--kiLPCqKEZkfGLQeJIXVRObNWfcK-WxJjvtTbe5motzmaNR9FfKBMkQPjg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Could vs Might vs May parte 2",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "7iG9sRl2xpecjy_4KpZUqML6gvbal0_hXLfSsaqNA2WEXr5PZzbk6GyE5z9oIRvwK_RCiNaElWNrGxSV6jlEcOv0YCMw-PsytzNP_QCwXuNiOPvuoXAsecxKU5mpKQSQdS8E0SZyI44B6Gp4unTXIJ0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Must vs Should",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "RpiEvgwzv0vDWLOjtYE8LPmylanBCXKIl5FSdt3CU_cADZGuNf0us4ez-3pjxaBS1kr6nG-g0fV4eM_I3ojpbbq1Yp_EnN7yzzC8OqJKkODvQeUXyteZ_xDT-3XvjdBdRVMzCgiVEoD6vfzU44smKeA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Would",
+     "duracion": "0001-01-01T00:11:09Z",
+     "token": "wghL1Le-FWoAV58xwpAcCbaBj5SWL3foJCt8iOFCzp0PtjBWAkWj80LHyb0PuDVjTTRcCrmmEz60bI_QLWl_SUP4jUMTDlgNQoxUNYdQF3-87d2AQuCoOefegGhUyzqSd9qieZuw1U0fNhuOqa4WlE8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Otros modales",
+     "duracion": "0001-01-01T00:08:37Z",
+     "token": "wyIvTmAqgbezpdQ1-B5YfrNX5L9opjCH6s9XKAgj0qGXwAPfmXE4YxegkrpmBvSvGKLuVsMJv1upI8f1-S_foLxb3tirXLuKsBH-SgbGV0I23j0A7BaXJXc1x-jP6sUiuWtBymbdJoXdygqgdUPb2jM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Practica lo aprendido",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "tCINBQsz_DG4tpwqXjMQ-_PapiFlnKep8HKYSQVEnqrs8xoj4jb-3OKUAj2azOTtOVTbOvMqeTkzORWKcn7h4Q76WQwWNqYQYBes-AAPiRa_MpOmkUB6kvowiZd-Rf9HDi8LVZ2PNr9tkQpnKEWeYgA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Condicionales & Tag Questions",
+   "descripcion": "Aprendemos desde el zero al 2nd conditional & el uso de tag questions para sonar más natural en inglés",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué tiempos necesitamos? Y zero conditional",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "xVD-fDglpb9e9S2IpzETEjnRNPZZjgxUdOSCOjC1cMuaOVMEZTUyyv5jGNLZ6fnIV6ZnPoiwA-Sa961-cuGDrBIpVGaXYBOgGwXOIQsG9qiUji0NAJXjfQkbNTgVcHMO3Rf1Wd9XlaZvP1GmmNn2pEw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - First Conditional",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "0BfwrHBRM7zb0MJ9r3w-rqobcIKkzHifn0gD4kEU3xGEJTnxP9qnDCUep5K-_UgNoZ9mft2WhSFwD0ZIklAOfdYHQafwiRgGBKz4BYqR7CbZx46GEYbbvkLZX7y5H8IHvGrE5eMkdGxgHiHGAWl9zdE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Second Conditional",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "a-XWyVhujAsPvW_OD2br9D4ErkJmpSJIxnmXk0LSVhcyh8nSXkZINJw_Z1lCkRYAlTLa-X1SYNEICKtYX8RpfU_NvN0EAi1TlIzJrUf1P5Z6DnxQ2Np2vOYeWROiUJy85_V-XxK5xaCQH-nmjRwL2Pc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Tag questions parte 1",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "EtGE-L5vJsUwQMd9bcgmFbfNx4oaAlplnxjNjotccRtZIGLqlLwYFWExlOZ_pc8rCQw2GDvEhVY9okkpwDbx_xAumGIfWKh9P-p2c7efuz1y-B6GjUMQxsItqeAcWMwnCtmOzsWdUgtTuHpNo9oEx4A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Tag questions parte 2",
+     "duracion": "0001-01-01T00:06:27Z",
+     "token": "M6WT9ktrFhsPWqdmqFDtZwa16Tjh1nxNlTE6EAzxS2YwVd1ZRhWSBOjoVpHrreLW58c4y1f4km9dex9sHiXWdC49faWz7nsujb4QOYrnvLTy3xeScuoGRY17U6XcG4_Er7UazAq-rKUa1MyEOgnqB9Y",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Tag questions con verbos modales",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "H_9UMZrzcPc3GYin1L2c4OAsb7muGwOUiwEYe5iG4FLQ2tIwoqFSZC1RG2LtWBcM_1swoRGK1jlSaWUxNiOKGeQ8ITrBzJI4xW74-uyYJ4fySsJjDtd1M7EuZSTiGva2HQv-oGuYUNcl33r7oGToPMk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Practica lo aprendido",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "2NRukdiNOOaogolKCJ8lsZPJjmhNC-E_xKV9fH9a6cGoUy1CXR9ygM_z3KatpwLcsUaAo5YJLKPcIkAxPH5XpYYjf-JNU0okDLnw5nvzG4jLGvr83Q1C4ioGoEiBzRCYlbVt5JI9MQtirYsHUd4VnPk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Los Adverbios",
+   "descripcion": "Aprendemos el uso correcto de los adverbios que es pieza fundamental para mejorar el inglés en general.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Adverbios de modo.",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "zJsc2uTGKvR07JAV1lcqS_bp4BPHvck2HxDkS9Zdm2jro-p7Um4wRFN1W-xvqokwdRDUVdVfZmGmTc4F4jPrCCIuZ7I4zjOH0ajlX3aLMmAsCG3bD8BnT1MnT71AVMHL4XxAV-Eh3OMpZPrmUAbk4oA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Adverbios de tiempo.",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "gvT9cKcWsplhtP4Mbf73vRD0CB3kW6Wf-D8-RiV6jItU6ZzZtmIbau99OYWLlp2H2BiPj6yKHgCjBuSOsOukAMRE8AzVgDa5xT6k2gPRStTTscqqlOnnTG14vqncGQvW0TbSpLVLyVP_CZAveQwbdNY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Adverbios de frecuencia.",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "K104jKmbsG-ZtJd-FsJErgwYhENklpKzQYSRBLaGUoD5zslcLX0GFIMYjtswaUenk_n3GzPVoZl6qC3ynpEOtFeDrFbRTz666fmktsT-TMXRZgym4st-Cj1ZtEfk_pHru_ItksCDql7GWTGKYqZCH0w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4- Adverbios de lugar.",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "1x8J9u6SovLqWPSjMhE2DQBTNOQp1Uooa6eQl707flOToFxnAAjKvjHOsiN3PJJmfU65uNoHrqyiKp26a1bJFgtDAAwDeZTCQ4FWhw-DL2gZnR6WID9ZPK17SGhmJmIxNam4mrTxUfpat_E_ejlSiK4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Practica lo aprendido.",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "t57Ghbyz7w7xIW2ekjCSav9rsSJLuzNo7vWrYNWbyVFLpld_zOAdKyKhxPGH-lPsojVxdhMp6IJbDhgl9hY37lwISpqz4FuelLKiZdVynKZpOyKk7SG3s9Da6UftbI6AT6ZrR2apLXjiGZp4_dDfNb4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Conecta tus ideas",
+   "descripcion": "Tienes ideas, puedes formar oraciones, pero normalmente se te complica conectarlas, en este módulo aprenderemos a conectar todas nuestras ideas en inglés!",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Conectores de adición.",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "wDALpJ4xyjh2a-Y47hf5rBiBN5ayqumY6wwBOlOIG-HdaNeERUVEJTHy5fsENZArt9lKKF9ZuXx_x1SEu1A5E4FDSUJONdOwZVekjoSSe3z9e76gwMmyScmI8oZHWA1yb92g0RV6rX1NEwzTzDTo-UA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Conectores de comparación.",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "vUFMEgUpRJmdhiWb5mTX-yC_I1rxdglLRpBXK4iJhtGgzHyg5u2QKZcHSi0XphE4dARiHtxYsLU8q3Za-vb7lW4cxz8lk1RZjvVKbMZCD2UWeSms7Mm3Vw6-7ihtOJZStbIHPAy4F4CgpJNViM37Rrc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Conectores de causa y efecto parte 1",
+     "duracion": "0001-01-01T00:09:43Z",
+     "token": "gzdiu2UHfAc7yARPjjwh14w6-nidi83WLNU67E8cl3uvlxN32pV7JAddRqVG4Ak-dWsQnvMesGKzApkZCrkwl6y3ZOoi0h9bmeTrsaM2Y7lpJhCdx5EFi-XOwdDzT2bXG0nV4KqrO9eBiYRJSqPcCS4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Conectores de causa y efecto parte 2",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "bz2ZtPhUE4unqWfGO_NUASew7tibfZwdpAQu41e97ZY8d0mDBeih90VDO5KKI0pw5YeeCqMiObQ99hk-if3djx7eZqP83mf2B9yieZ8luy_WyNwMn_msoL_IpILhu-bfo057NoJgm_rjI3SWiRhmNqs",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Conectores de contraste.",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "Ai4K2o8_0eobsKONKIes8Uu6N_2uAub2bnm2spg782xsw_P4Di57VvfvO6YOlj0B0LJ9Zv2WIcXmWkXeyjv1OVv14H0o2sRGSU1QZU3amyyUsofUA_miQE1liojErAWqC8iQUhr6jiHh6Ug9z6Y52J8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Although vs Though vs Despite.",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "711nWkcNua-9NX6b7SSDPjEC-zefwzR-V7jcbs_XQNez9kmmDbNkPFkkqjfZd8ARRT8px-GT81onjgzjNOruU3aSR2Wc9okeypUO_tXGV-Xczt-d5xNwt2vQVnU2R3NaUhJSgxRq8SRm4gPGHhzV9m8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Prueba Final.",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "Ky4JF6C-V7oxPPN3ugGsO2ITAm3sqJPrCNuW_ClrwR-L7aMqpICp1bVmjja9RIg8utHGptwz6KeZ_WpCiOLsfKaOaAB4ixFSHTewrNZDIqFx8-Jp4le7ysG5GMSa2ue_l7wOlpJFnDu2DFTQ30LQc_g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-08-04T13:46:04.028522Z"
+}

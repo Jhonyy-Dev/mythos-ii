@@ -1,0 +1,279 @@
+{
+ "slug": "microservicios-java",
+ "nombre": "Microservicios con Java y Spring Boot",
+ "id": 5056,
+ "imagen": "d60325fc-9670-423c-9329-baf9e73e2540.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo, se dará una introducción al curso, se presentarán los temas a tratar, y se explicarán las tecnologías a usar y su relevancia. También se enseñará al estudiante a crear una estructura base desde la página oficial de Spring Boot o desde la IDE.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "X8GfY6hJEjhfgOId_AmPsygCZuaZxgulRBvjALnpaYWHkq8CnhE9HRSbu7ccRxbzYaEfN4qEcFMeswtgSAT-pJ-ZVJW_qzGWTBIZycQN3O_ECOFvnT6fn-8U3-9JSZBkdoFNPGcMBK9cu3weoY9BpT_nlQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creando un microservicio de reserva de vuelos",
+     "duracion": "0001-01-01T00:05:08Z",
+     "token": "ZFTS368-7YKKijq71xawBULyCaZnnK9HXCQEqCkPzp0syjMUdGPI8oe-s6DakPs7Scu6xjoWjVB2LQPTQVIB251SKmOIvtqnfL82QmFBMLT2S0KthdrTz_cQlsEeeJgZRQwHuxez8ogBBwVlhokor1C9xQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creando un esqueleto de la aplicación",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "QmtZlFDmz2BsIAJSX7jRYNWUhUaJ9fghz1G7knmFmg8ozSOl-Nfgmu-Gm5oNLmFDnbqMS_tVv0M7U4fJQfJZfrh43NlZlFRNm1miSsWus8XQ7nVSOmW6TqZrwEv-RvZPVPYzqqHWR2oZgjz06DK7qZClQw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Cómo estructuramos el microservicio",
+     "duracion": "0001-01-01T00:11:50Z",
+     "token": "o-k0Ey5fRKU_IH164SGqLA88WzVWN-KoIx0yaFTSjW0c2YZzXlySnejxuWH0rbn7K2rPPIlbTtAGW2ImCpJ2ns2uApBKY9iJP39wFJcJtPO2Z7FyIwseRRK1qRrkpVnN68bU8KC538zWb60FYxNyrGwPIw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creando la base del microservicio",
+   "descripcion": "En este módulo, el estudiante aprenderá a crear endpoints y desarrollar una lógica de negocio básica en el microservicio, explorando su estructura en capas o utilizando una arquitectura hexagonal. También se abordará la exposición de información vital sobre el estado del mismo, incluyendo la versión en funcionamiento.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es un endpoint y cómo se estructura?",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "1E7DAjZBO-vt57UtAkSbUw1tr65MviH55Wlie6n-66FejMyh7ByWwiBbCA2NnLK4PIz9oQeyopvYMHClBqcZ1DtLPKg2qGYwJt3Hfq5VyiU2FWiEAAkVRMxccqG3Ndo8aanx-j5Gnvqik3622Rmyy3aqyw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Definiendo los endpoints",
+     "duracion": "0001-01-01T00:11:55Z",
+     "token": "O9SpXHgutnSFLJ_7oMJdG8G6RsEtV4g9dFI9iW9dtoOt6k6YGKIrn8YSHH2khKHhjtoCtems3fIYt2K5mOEB3qlFrOQruOxR2QNH7X52rQsKM-3iGqxqn2RCOKm-8Npd61Nx8_fdBap87KZu9zlJQ-0o1g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Definiendo la lógica de negocio parte 1",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "uWgtLxbRfZ6mLBvDaLCWbvHEk4z8_ZfoMLuB0al-LRtndJ5WHQKsd0nNk2HE5263duIxztirkQPvc_o_cIryyTfPS_k8ADW-B41fNcmGGR0z6W4fIoj3uTjGLPdpMfHPxC-LMLlhxwbO_KViy-zsArJx9A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Definiendo la lógica de negocio parte 2",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "sEfwKgdRg9oIG7hB-zbp8rSJJWKeUsfc9wOTywKb7wRkDhVS8dEa0tKy23JE7-DrZARusZWKyUU4iWU9lRN8EYiS_dZrQgUpqXhN-uhlqfbJ_FuYC5TXz803heORZ2iu-C3ExqZbGz_xAvNK7NdmgtzoFQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5- Cambiando la configuración default",
+     "duracion": "0001-01-01T00:11:28Z",
+     "token": "COzQ7Q1MsoA2VPiZ5YEJ7y0A5izQ10Z-uDlXPzn2DqTL0TdgUfU16mKVubLvhH0vAvZ1xDt6UpHoNxIgFyzG5yUUByET5BiCVhMk_ji_4UpfWHnHTswclDNr2WSaqN4YKRVagKw1nlPYJ9829w_6NWMnDA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Exponiendo información acerca del microservicio",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "ZaBJbyO4xY0vkbXjSMcsHseNslhKgNTxfNj91bd40m9fhh3WH-JthyhREwUyNoRPNYnbnX-lms9YWnLgvt4_e4v2CEWA6jdeYQShCkxGTbGd7s20NPdLcpiPcUj50NM9VqiLX861ihRWTUGNBWfySWjE-g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Validando datos",
+   "descripcion": "Este módulo destaca la importancia de validar datos, ya sea manual o automáticamente, para mitigar el riesgo de trabajar con información incorrecta. También enseña a presentar errores en un formato comprensible para cualquier persona, facilitando la identificación de datos incorrectos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Definiendo validadores básicos",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "LDnRttBKvGNBurL0avZCDnYiIl_Q2KGQVeEAAuGQkHnxmDy6dXDoVTirYCJ3S2glg5sdkOaPTOu0rt__huRhn5PH4W8m_inFafltXCP7w1eibeQ3AP5HLwkPjahszmz8t_NImbIlFDbd6KODV5Xo-wwRhA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Definiendo los validadores automáticos (Parte 1)",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "vZJIpYbuTQKHDGQ0eHTqVzxS455QXPitx4Dx97JBtqALtRQNgH3Kb13Ls3HQJ2IoftciqPGDKDIgh8N8AHvgXESuauJ2vgFf4oZcP67GbNPMshaWezS_o7AicL_D7hBdGwF1Dub7BWgb-FHRE9xvBrlSKA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Definiendo los validadores automáticos (Parte 2)",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "WC6IBGr_ZFL1Ghb23ZdyqrhTjHI9jy-tU3jzzKRGc6Nzh5YmcA1W7UuzVgRsaT7zfJ6_BYu-RqVsVrGbfzkZE9jZMgadwAtf4fS-Fzi4hiPzwD6HGUGUtAFhbX-vUfsTp51tYd8058Pr78xvs542tX9YPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creando validadores custom",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "K_VtTd-zfatZQNnNetYrEz6KZIkqJrjYf6IejAjn_0yfM5LbmXvf_ZRBEE7Sav_3gYFG55Y3ZPsapGN3OUG668554ZagHAVItOFAQ2NMZ54FMSc8oP6Re8b-IKtJWx2GmHdpFGd_wMn6XC_qABT2CrVqxA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Capturando y transformando las excepciones (Parte 1)",
+     "duracion": "0001-01-01T00:04:06Z",
+     "token": "WYjdLaXeKshrFZ0woULfoFCAtf9OiQYZliny2J5XCB8dHkppDROTX5PHVF3XJLXxWVAg3igxHLxdpGCGrG__D9lEnlGQdGrvxgzMShSH1f933YQBccEQAs0HnZ7wY_xvoRa4sN9Y6PLlnj7GE294dN4B3w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Capturando y transformando las excepciones (Parte 2)",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "YTA2TOllQ0BQm4hsqxXexlWSiDl-LaoAteWefzY8ZJJe3pY8t7LMJSdBs7KSOAahuzLvMKO3B8lZJE0XP4YxRxxbOCMaUnUk9EH7lQJbpOGG_mYdN8l98n9pp5LSnnq8f0RDlhd4YoZFH53RgfcebGESDw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Comunicando con otros microservicios",
+   "descripcion": "En este módulo, el estudiante aprenderá a comunicarse con otro microservicio, definir URLs y gestionar tiempos de espera. También se abordarán patrones de resiliencia para evitar solicitudes cuando el otro microservicio no está disponible o tiene errores.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Cómo me comunico con otras APIs? parte 1",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "BpARmotPY0SW3oYDCLJ8uyFp1R8mnamgpvMpDu0CmY4X5d6RvvtkJi1JdTRANBGD_uo1WNtQ7HiBuFo2j05q1svUGW9lDEUwXw5GehPEqs00sxzmv9vm-fLTnDa-JwJiHREGVohZjpd9wSm2H0iS710uAg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Cómo me comunico con otras APIs? parte 2",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "QeccY4pJq5oGNcLTtVPvPMiZESAt3mZKU2f8zAXj4JNDN43cOu4-JhEi_ZlkUtvWeIBrxlGUoj4zm0JkRmpISqRv8uZJIQm2nZk8z_ZMsKGyhLk6g5XoWcFTOqOM2CZ-ovHVgqC_3nra35OIcdwtSBSuhA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Definiendo los timeouts parte 1",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "5X54sBIasBy9c5hm8MX2vlWoKKvazB9QpTCvAma1hOvnBZdUAv_G1l_oaP2kT2zHP_lSlAW75Yl_fu_yRT1xKvBX1bRMNeW92SOp5QFSU2DCWsgAovu6bK3OHWUuQfRGeRo4rKV8_RjqDqNkipgPB_TtcQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Definiendo los timeouts parte 2",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "dR8og1M7N8zmFacG0bnC1b_BY0wYzJXjJc9t1ijoODmCWgaBiw-Wmg9aIi4D-i065OnheinKLqbZo9N570J8azgdSPuxeA-hesYNIUfH0yb9o3bV_nJZNBJLKhVCyFWbvtfspRHekbsrFJrH417wSdcukg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Implementando un Circuit Breaker parte 1",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "uY3rUfi9fd-ClnACfGmd9oc_-z8-rZYjsmLsYDDiJwFmqI_l04jdH-ElrNDlPcLAh30mBCnYQfTllM_KMi4LE2nUShKN3gsxMc1-kVINvbLlq2AHpGVC4U6An3cvoblvY0FS1GsrXHRWH86FkPTPHbnY4g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Implementando un Circuit Breaker parte 2",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "3UMzaAcz1F0MOk7l0Juw3l74dU1NPim1eL9d9raVV178fB5wv2MGdZQ5G8MObn0MG5AWSbwsxRIrSHtPGlUfsfWET0Qq95tVHFLupFBe_cKJvPG01-vvxEvuVvKZpHOCuS8Xv9reQyPT3gaANzh7PQIWHA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Implementando un Fallback Method",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "YyGLn0mYXXTznfkFLFhQZsD9xU0lyKgfSZxnSCREQZMSAw46G2tP0lNn6bekuKGBJVWDZZWEHeLbb3T8DF8ycYpxmAxXkRIgfCs9hrW2cUNkfoVoxhu9_Ogv3AtwntUzT6DDxhOH0c-R9Yag6TVch0_NUg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Implementando un Rate Limiter",
+     "duracion": "0001-01-01T00:11:14Z",
+     "token": "9lINjwG8n6lhL7OEsdt-VuP0LgF0VdKy54iwCgINz8jjtpcIlHA2HyTdUw4CPGhROCLA3XVYu8GFbOhPcQR0STeRRevdy4N9AxoIMWjKK_PIFlIrZG5i5i78bHNT1hs7wUoEaFRc0AvKMxYoErYhl1AEOw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Documentando los endpoints",
+   "descripcion": "En este módulo, el estudiante aprenderá a documentar dinámicamente los endpoints con OpenApi3, facilitando su compartición y la posibilidad de importarlos en herramientas como Postman o Insomnia. También se cubrirán anotaciones clave y la documentación de posibles errores en cada endpoint.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué significa documentar el microservicio (Parte 1)",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "VF4Xv60zrpOj8jcvU7izIjNBhzfYb2EJHrobZzCoIQ94DjEEjOnY7VVvoCXCgq28Un0cfXkbKow94ffkbwFpzrrWU3HJfExJ64tRK375yiex4m485jib1n8V0YsWRolIZFj_Hbs4HnzjEceQA6K6nUIRQQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Que significa documentar el microservicio (Parte 2)",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "tTyyAUaJtl00Ji3HuphdouGWPZRSSuuhaZcsTOHDMSGqQAr2ABLiTT9R1yfRkw1agTlsliGLnOfs3R5qiAdA07Xd9u_813qwIvtZOdyiqLNqok_EFVE52dFkuloxPf3brFWRnY2kwGIv8QRDyL08qG9rLg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Documentando los errores y ejemplos",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "Osb7EXl82SH-hQL22A7pBrYdNbyn7DBvBRntvTqvnPEtQh8hkZni8HmolPTcNyE-Csc_33f65fZezArlPa_Xe87G_ls9e9fXKuVJNWj1WW3s6MOICRU4n6YLRaU3bIEUQ8IKBCUbFzPIj1U3HXUx4Dx9vg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Como validar si mi documentación es correcta (parte 1)",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "llb3ccNXsb2zN0NihTMSFmWC3p4cvFz7yBjXauMhtOnpLdhia-erpvc25RSGxRCHj_0PFCI3SotlNusqtdFaS_4slViJJOKkuYoedvvf8E5_pNU_pH3M4bhJTyiCsEHnfxgCorjQA9RoT_-q0KXx3eoOwg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Como validar si mi documentación es correcta (Parte 2)",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "IBLJaLUtMWGGMC0EtDpjXO-dypA_xjcGEjx3dvAG7Fi8NNpqCGyqjKl3Kr29iN8dG3H9aNqp-leLVrr1w5yzc3eqAE1C9VSrjaCYxwx6jo0Z_GNgTdye4thEbYxuhRRnBeSoOSebpvnhv9evKVVhChTt8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Exportando e importando la documentación",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "a3OZoLSMRmuuJ83_Tz7LDbzYDTzSO4XZNIwiBvA3OD4AAGmY2CC_Zwdgj34U9cdMdW0nccHmSW1S-8KIQSXxzFdPPNUGsmZOqjKe1TOivVQi0OMRWS9i7peyzIvRgUdSpJJKNe8dWfWFAkRv-K6Usdy7Tg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Empaquetado y buenas practicas",
+   "descripcion": "En este módulo, el estudiante aprenderá a empaquetar y configurar el microservicio para uso externo. También se abordarán la gestión de versiones, la inclusión de logs y la uniformidad en el formato de código, sin importar el IDE o el responsable de los cambios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Agregando logs parte 1",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "nYqStqsYii5P9N_SmbliyX_-YHmHptJ98ITyjWB4Nl9Qw8lkxeRCf9E7jLAlVTUAiDSyQPft778TzMoE_5k8h2ieSafsHLsifRzjFho2oOQGMIRFCsYP6zUD7LUT73gGNbIK99bTZFB5HhqyxPANLM6Yxw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Agregando logs parte 2",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "rlbtU-yDw3gEgQW3V7Imosdif6WDmtZGP8b4XTX7TfBxvM7qAiVpbhf49ppYn3EtuZjDzLb0W0gWAceuLqWX3FZzxa0VY_7EBuOpt8CO_OtlslRY4xEvUKCYxRIc7V-9IfyZthl25tGWGb5NYwI6Ssv-HQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Reduciendo conflictos",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "F_ZEG5yAY-BecCNzej9kZjxi7DSOiXiLFWRnKh6kuWbL-LjMZmD5GqrzRdfG8xtZP_iHmOvzdaleBY9WEcvtuaVSeGC560d-vXfFajk8TNKZNe8a8y4lJsiv2WrDIwys2nGTesSxJk5KEvUYkmY7Lh9vvg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Formateando nuestro código",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "horJMTyo13N5XSDz7DYtIQ5OoYXrSDQmVLThTk5mcC0N08A6sT19vaU5WJEy_d9fSOy3bSaXkbI0w8SSMB4pJaN2UZsrS6PUO1WLoP6AFjOAXnsOyxTjM1OMXMnIOIgOqUpmeCltzK2gj273F4x4jacUNA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Creando configuraciones por ambiente",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "Z-g2hRbxinW1rIpxE8bAnFY3BUzf1veJY9Q8k9vGzAOuVwBrArsLhPLQxNHKRkx1JQBqtaWe6p6EVvLSFMYJRqun-KXJ1liEloHkeNZr6RZcRVVC2CqcGR7cpY8tlPGfSxhyiBGaCqj41xN2lJVxkVzkQw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Empaquetar el código parte 1",
+     "duracion": "0001-01-01T00:06:07Z",
+     "token": "7XlJVL6XhXYtr8VdEIkCfgEvSDZMpmxM4EQ7BVrqsOBpCqGNeYQlCy8JOkpD3Kb6tzZ8HaRSzd2dXOoBeb7A6gvGi7zkU6_tGWlbaZZEv5qH9YWRmQlYaSpJYlkuoAMT1AGDcgM9MpIsowdoF0CUbdJPzg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Empaquetar el código parte 2",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "v2-hyRWr8BgLekgyYgxQJstjyHiaUNpwbtTNKLGP39uFSuAOr2u9X6Tg1DPnvDU6QXK0UoXlB99DMYJBYWIuSq_mcasjLS5vSx3kVK4KyicxzTiJhiwvLGLg_OkDNGTIiPGQSPCSQjZZLZbx8DPutj1anw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-09-26T20:31:19.734632Z"
+}

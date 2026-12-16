@@ -1,0 +1,281 @@
+{
+ "slug": "ecommerce-react",
+ "nombre": "Crea una tienda online con React",
+ "id": 3472,
+ "imagen": "a7ba403e-624f-417e-bd49-bae3b557ca17.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Estructura de la aplicación",
+   "descripcion": "Antes de escribir código debemos entender el proyecto que vamos a construir, cómo lo haremos y qué librerías usaremos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:10Z",
+     "token": "oC_CmMq7I2wB38gGrhDtr_yiJQpBEfaDFzoibmAEc6f-MsQ5Dl8bF919UGB2cDWfInXRxJUNAzs0RE5rpL1dFCeYBqUeU2WvaCrzwrmbd0QvsMVyNhdwwDVBwpB7e0Qd2kxhD2eY_9d_DKChfAWO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creación del proyecto y del repositorio",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "RrxiHLycxzMkTQ2npnlIkUdaI09knOLHaKk4kjFXlbg3m6E3T6pV0rP8P1DOD74ZwGJbHqbKS7eeNwYcEDUhUZbBy5JTVEFCZWAMiw1OGuSsMqSZz-WHGoIP6fLsHz8u2z2yG_0lIZzUwoZA5d0C",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Agregando ESLint al proyecto",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "n_4_BEa8kMAQZxc-Kl1AqyfUl-BeRk1W-_IZ4kWfcHJ0a8GEk3Q1MnbRObWnxlTtJJbP3lVz7rGpG4Fmb0_xKC-20-2beC07s4iy-_A73D4c_O2TTrzXZUCmZ_pBSAQ4v1WbweHN6QmZm0QW1dj2",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Variables de entorno",
+     "duracion": "0001-01-01T00:11:40Z",
+     "token": "he_064zhIfRKcczqZtv8knhrlWBbkG_dRAf_dL1LHis_WDZAg0o-YNQkOxCek7XebpSC9Z06dYCX9hXqqbc49Dd3w7q9ETC1imhgDgwOhS-mbYg_u6Vf5sXoXEDzKOz_Chtuqa4gA32yecFVa_MR",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Vercel para desarrollo",
+     "duracion": "0001-01-01T00:12:18Z",
+     "token": "O4THume1sscf8e-Gb3JEv9G2XtctxRoR-3OYnaECmB0S2wCsHQPOzRuqE58iwFMSLjzmnn4NrVS9oKYqtCO_Sb3lIjfaCHy5iPpxXDoKbwYk3dW-vA0DwBAgw6RD57i4PE3sSHx4PNIs83aiVF-F",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Estructura de carpetas",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "Nt0fHQ47nTUYYuSth4J0oJDoPLe4ShVu1noV9KGgX6YXqrO6ndMn0WhEtKBAvjqa1UJfVsJdAru6T-Px-0lSRbuCAGYlt3jatXPi0oVR3Yw8UAftKO7v8fJlF4yih4X7e683_eIVY6wUhclEe9Bd",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Documentación de la API",
+     "duracion": "0001-01-01T00:01:39Z",
+     "token": "AMTPW2c6Hp9HiuZuLGDrQqqooNABQIpbV8IgcfWSipIw6g71_LjU9v8a2CpCu_e93-IAhoQV5LHNczPLhUF2DaNMfBhWy4kbpG_XPg4evWhyke7kr92Kde3uy0nlyw9sItuGPCFWNMZ-imqobKtA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Rutas, datos y autenticación ",
+   "descripcion": "Al ser un proyecto corporativo es necesario manejar rutas públicas y privadas. Crearemos la configuración necesaria para poder restringir el acceso a las páginas administrativas, privadas y públicas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Documentación de la APi",
+     "duracion": "0001-01-01T00:15:51Z",
+     "token": "gZqQtS7IgSyeUOYB4GYrbxCrSIZNFIa6Tr772y0WsDPYHVHXMFB2GPkKPjdMgtjNzta-FaDcuOHUIVuMdIdGjnNF_qpzaCZKiiZMQjggGdfX4Dl4K_P-Fl-nFP3am4dczZb41-74klto8IFrWmJU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Endopints de administrador",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "XAZnrxWQ2hnloEDL74T0NwBdwyGuZq6B_dM2K9Dxlz6f5BnBejqfbAnkdGu8MD_2GeuXTjgYZ7JsFlCX591UEyCeDhOmppJa9DlOxzd2ZaW9nKb4yVjIG2kttuZvQcslnTIgxTimcBaZkwFGMvRE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Rutas de la aplicación",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "SGSTm6hngk-EN6mTDHztuuWkTQuAiGKG2UQFmowkeqvHo1lu3wmga9zxFvHssgbJJmDAF8IEtDZp1FvVgRGySTb7gB6ahfVsoeM9ASVWu-v6EOq-0CCPjeEznpMpVPCDU8SQBt4I6IsOZ2qmp2UO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Rutas públicas y templates",
+     "duracion": "0001-01-01T00:12:07Z",
+     "token": "QDQ3c5B1W8SjIz64StBTnGqsi2C4kThOccc2AD86tXpyIqO8OO2qjm7EZjMOo5d5Uz6n8cuNdIHpjuzo3uNibgcIer7uSvJFjz07Gac7Sg4y_gza9O82P4rnr40IhySjbe1wWbNejARRabheyjjC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Autenticación",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "3VjTagLD83ZyOZbo5x06NzXjvGHMcMGE-y7587p84-PRdN-F57hP3ATxDvrnaeMtS02ommdeO24BAPSzUU8mfHE1CIRdRIgljziyOOhzrcCuyJXZ7X5_fNy3cCYPW_kMvbYPrPA2DSQSS0IHv9dZ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Gestión de contenidos ",
+   "descripcion": "El contenido debe ser administrado por usuarios que tengan los permisos para hacerlo y en páginas especializadas para eso. Crearemos esas páginas. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Menú principal de la app",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "Vw5p2wLc75cxU92WytXKdUXEvvdNKiVs15QIKyUzMogHa2YFaHVkr8JOBo5gLAIELYfdVziIknzfcSlst8eVUA3JISCHv-_WQabecNzUB_ns1LfcJ1FnbQgIJ7ZNTf7KoAdRpkwZdQyTvdAmGzxr",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Formulario de Login",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "zlXMuYvXG3dCw5t2OiLoJVw0x0cv4fD2ebHs8FDXd_Y2cThDuf3n2S1WJeCSKcLk0K55q1EQvKMSVdSlHJoSLg5Gu9x40dsr5ixqC0Lqu9CwnjWEtg0URol33slPKzceGredwcrRJr4RWvV3kyfA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Login de la API",
+     "duracion": "0001-01-01T00:20:01Z",
+     "token": "UzyI-B-diXKNkxA68r7JcXIxS5Yh7xeD15E2lILEsszE5mPQMW1lkGN3ZnDWuameuTtCywniQr7B98WGKnifAljmk9GTRFmA7yYoJ1O9S4vf6Z7oQ1HdhG8hDx4QLE2DtEUlb8Y12XUcRMpvU3Yx",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 -  Templates de contenido",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "CKn_quqx_3_oUIb0RQqKQt7xhuBLNQPH_wtAlQExJLmmWCJiccRp-M5OqJEGVLc3JjNJ_CBvxM60RcmJCmMTLuF8SpREYAOLpdtMda-OmLPBEzOiEFpQ7AEGMDwJapZHtyB_IQO_l7-RM-eQWZQz",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Página de registro y menú dinámico",
+     "duracion": "0001-01-01T00:15:30Z",
+     "token": "K1JT4-Q0EemgdY9NdAIqXIvLvBcqrDeA9pD_WmWQUqGAYE2lPgdH3Grd6lrRtdJpQi_29Nny_67aULX3uahc9JsUy_rJBzermP1_EBmcIhumlSLa2WV6SvvVXZa1o0O0R247mng4E4yX7emjzE94",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Páginas públicas",
+   "descripcion": "Las páginas públicas son aquellas que no necesitan autenticación para ser visitadas. Las más importantes son las relacionadas directamente con nuestros productos así que las programaremos con mucho detalle.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - UseFetch custom para peticiones",
+     "duracion": "0001-01-01T00:13:07Z",
+     "token": "_i6trITwuXUsjn9gslJtXfnUdk6I1FP4QfNuwyYtYMenrGygXq4BdbuBMtBMDTky7I_jQ5voq2BT5-Pb2QVGM1bI5-52FaIr9AjNrPonfAA7v5nWgNxK-MJuBoA_vXYsLClsn9np1J558N7jos9R",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Página y formulario de productos",
+     "duracion": "0001-01-01T00:19:41Z",
+     "token": "1zAdoeAJ8tIwm1_04iC4Y6wR1GGkOZDzPDwQarqOsEws6pmloqcff0jMdPSLuMHUosCBNeSjNdPEfNT-1cwaKts0Rj-LqdLYx13G9czSRFojMRxtktK6_Sy2hIQIxD3KSjBKszTgJ2RlzM1noD4n",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Estilos para grillas, forms y tablas",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "TWmcIP2cuFrQI59IlprYkfQzXS1uWlAwJ7fy_nKoYWxNYksA5_GP7TgGnjzyJH11x7F24zklcoW4TgR_pslh-86WRJzrSYSHonowkWIl2b5nptfyRTyAizuPLjvhyxULaxp9YM2-IX7P3CSrAvPr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Eliminar productos",
+     "duracion": "0001-01-01T00:17:19Z",
+     "token": "1ddCyh1W7B88xGZp1iY7JPsUS2UToPZn9fnCK8WhRnE9TY-6cUk6Y6lntZdWPTXmhBxMQqc9pbk3AdrvwlXNkDTqkKRrqhb-Uz8fNppAjjI6DzcnYI1lfNohr28ei-cS4u3MeRSyh5bEql6Gz_Is",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Páginas privadas (Por usuario)",
+   "descripcion": "Cada usuario debe tener información personalizada sobre sus datos y sus compras realizadas, además de poder agregar productos a su carrito. Aquí crearemos todas esas funcionalidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Actualizando productos",
+     "duracion": "0001-01-01T00:11:06Z",
+     "token": "dISxB5xL9BEoBw_-IACI1WHPcNKqq3uKa9CRFJR5PsHmmlT52_9d7mXtbEPchu_ieOX7lwVrUjD8Eg2tISCVvw9kF5-bV44tbrDBZwH-yg9jGc1JedxMWxehR34yhIcsjlZvmpU0HmWIYp0w52gI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Template para páginas administrativas",
+     "duracion": "0001-01-01T00:12:05Z",
+     "token": "QdRMAHm7oYNf7xKggW70L5JBV_pIWXmwVgy6sDRKGc5XmVs_Ujkg06HyAntpkMXDxG6BEAlwuRtnT1QEQ3cBV-EREl_BQ9gMRkTlXtKT4rivTmftFfS5dyuhDBCJ9_UEPEZ36J-E9sY0lNnSIQO2",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando contexto para el usuario",
+     "duracion": "0001-01-01T00:20:09Z",
+     "token": "05H7BiQRxRq9_-0Bdwj3gIue5Ua3MmkdfMkD7pTM7kpyfPGsNrDiif0o_RHAWKQVx8N5zNDXOr1CEUGoM6OulX626U7RItQZfb3euDhMr_CSlY1qMuZ5qdHIzleeSpN5D1fu3T4WpMLsWocBMgL2",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Página de producto",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "cZ0fiaH4547hgIIPe5XVFzi3TyBZrPNVASvqHzscXWTYG3MyDEAAyBMMYr8hxYhYjO96rX9Hiba0TzJpA4qOibiODSMz9_9i5KCVYmukKSV_Zj7n3rHtaaCrewKyS4cALOczhHRyuEHgknTpGbbQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Contexto para el carrito de compras",
+     "duracion": "0001-01-01T00:26:06Z",
+     "token": "bfXdntGrrHfjcXvSOe2QhuRZs5Ip9NQuzRDTQFp70t6e9UjE0GtOqBC9moJMTk0EIxUqKzSTa6HiENA4D_r5ubywIqdefbFCYAN50Nj5Fq4zGMWbzLRsCrch4t_Seu2zbvtBkZLz-Pd3HAg8ZTJL",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Pasarela de pagos ",
+   "descripcion": "Integraremos una pasarela de pagos 100% real para que podamos vender nuestros productos. A la vez esa pasarela estará conectada con nuestra API que nos informará que las compras han sido exitosas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Funcionalidad del carrito",
+     "duracion": "0001-01-01T00:13:37Z",
+     "token": "NWmwCQT8uffsKnI_yeg9KH30cmxOAUI0bqzUUSZadkrIZ8Gg5e04O1NLc6cTTQKfcfmm_-9xUGnBdAhFoAQk82g_Qc06p21W74oC99AHKKCjg2VA1PctXgdD02CNUxBoQ39SWQI3sXVjD4TIfuXh",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Página del producto con estilos",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "tdfwMNruk2ltyNFkT-5uW4voFfFgV0uFfpo_jdFZ6Zye_YeeYNptS182PQOyCR7iv93_qnPf5hYoEhZjOPAYiR3TyA7FPmbC-c8Kevd9yxq0yX5EjczYkk0Q_Son8A5FpvabDQzUePsHjbFYxdVl",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Crear orden de pago",
+     "duracion": "0001-01-01T00:16:45Z",
+     "token": "X6Y6-P_nBp6FEpvpja9DMYvQOl22uL7fhbT2qzNuQS780tyShXmTv4NQdAroAv5BSqTLkYP0MtwkkHJ5X9be_RC0Faf3zFypOChgbc6mM0rH1pWIc4EDRlG1LkA3INYzM8-P6-1Jo_CIxxRRuUMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Botones de Paypal",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "3Eik4jTZxsrY0HszwT8ifTusYfBaNiPKJ8wBu80YVOo2Ef1ABVfabsnPcPebHpYXODzbhWLoGYxd0fGAk1hsZpcmn2v5__0ySUn4wLb5ustvlqqpsE1vJViF_0b4cCyvJ8wjW1x5TZJKjDkxY3sa",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Procesar pagos con Paypal",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "BaHVcogIzzZu8QMgijTT5Z2VMCGy57KEdrudpkNEOF9l_1V4AoGms0kGNOV1yl66SmHRLYgr1p48op0-3fRrbCLbz7YXPnZUftbUDZIn8nAvsJYgaYSfFVTwonFbKIvg8L9kpKLwjfb9vn3sfAS0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Despliegue ",
+   "descripcion": "Desplegar una aplicación React es muy sencillo hoy en día pero eso puede ocasionar que se caiga en malas prácticas. Usaremos una plataforma que nos permita tener un flujo de trabajo con buenas prácticas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Filtro de productos",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "qhvTy92PY0cKqhb6PDbXwNLF4uHQB44jXZWj0gbePveskBcl_utQs8LzVSctvseNZm9x35mkXKRRRqDaEvtBxnrhWKv2oZb4w0NcMJwz4fX2s6-kmzVdaJhhIBQzXxPw_n_moz42HC8h9Wkk-0ac",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Perfil de usuario",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "vm6coFMvlZcfviyIH9V_v0RXfDYGnuZ9qBKuVVgmIDvlQXx-VuzwMcfv3RytRfiPSSja_AbleuvNMSy0DEy5T42ebtJkiMkeQt6BGaV05AGaLal9QDMNqTc9MEgWDVKaAPu588_vGK0BDzednUmY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Reporte de ventas",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "WYW7cPL_w_Aali_rkulXUro5BrDDLXVLXkb_PLOtK34xiP-tyfNy07uvwjwCdD2BZwUV7359pVOANxmSYDdw3tboiz2rHyk7NRYEYvSCvrXF6oB7LUb0MxXQThrH-ljrhIsCi7aeXzjAxTCkusAU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Subida a producción",
+     "duracion": "0001-01-01T00:20:54Z",
+     "token": "dKbMwJR2Y-zJlg4qq5_fGRFELZG1tUeoMB_whg904idgK_GQl7vJJWgnIW4xR6RwHEqSqiro1v0791qo-womanszj7yry8y3YaR2s7wjQrhSvzZNlbfg36o94c4lje75fipAC0EGTM3m0hAQhR9X",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Cierre del taller",
+     "duracion": "0001-01-01T00:03:20Z",
+     "token": "pTvmEdZg6_mTFQw_aUycSBWZ_0Ig2sAjs9vv_XuYT6TaAjwH4lhN20q7SJ3SpelIF1UocRZwL_MAOgtVWu8LY-PFq-Zhjrn9pvbenn0hiYDAjpRCueeIfEfadLu2lrPjRGaZi0Xey6ZnPhvCexNR",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-09-14T01:33:13.891959Z"
+}

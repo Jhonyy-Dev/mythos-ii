@@ -1,0 +1,223 @@
+{
+ "slug": "tallercloudfront",
+ "nombre": "Curso avanzado de Amazon Cloudfront",
+ "id": 1030,
+ "imagen": "2c52dd24-07af-40f0-9b42-3be0545bf493.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Pre-requisitos al workshop",
+   "descripcion": "En este módulo conocerás los requisitos previos al workshop.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción al workshop ",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "hLmaH7twe4_yUjvCm0vTjgO9y7y5Ddq_XtN5fuPMg8UQ9tU4KyBBnYbfw9z6zFMGOr0Kb27wd_ImeoO5NJa3Le4PnnpzrwVir0NGm4GHYwoCrWr9oqyT64iYEK74PVNsURN6NqwQHq71ADfAhTiC6Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - AWS CloudShell",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "igHxoq_L9F5AwM38dp8DhLQbtFMDga3S9T4fcWPcdXumGTVW_o85ZSuKUPbAf4U9s79jYyAYk_cwD_UFRdq5K8qEgrHxx9f4euHyXhjpUa4COf0rS2yETUXaUaCS9ftu_IPzasQVne6XAk6MlX5-Yw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - AWS SDK",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "xdGHd4HpsCmm7GwPMC9nLpS9HuPnpLN_DlMkesjPm_q7QS2uU5vlAtfqmLmax2C1w7cyhPTN2TmwyX7b8dMw8WiTLX6bwS2pO1APLkZTRH16MrvzgGSfWZ2LJgOVzEwz1N26hA2n84V9AEFB1Crc0A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Despliegue con Cloudfront Extensions",
+   "descripcion": "Aprenderás de manera introductoria servicios como Cloudformation, Cognito y Lambda y Lambda@Edge.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción a las funciones Lambda y SAR",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "OEWCXym1Ocw-niLTHernhzhy8HbLLoCIe4ntTXD7I1uACOg4Ea1cqYIgek8btGs_4hITJnEWM-k1YiiRv9B8HjW60FEZ9BkOH541vXhnVYCZ71tuouMSfs46_oe0uI6rlNieYVk1iF6xW6bOFs4D-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Introducción a Amazon Cognito",
+     "duracion": "0001-01-01T00:02:53Z",
+     "token": "ueQTtEI1pXuT3yElZ2dToMwAaKY0myutIYOcgJXXWbVZGn1JVrwqQVQQbSfjSCqx4UUa4JCCnyo6koi7iCS6JuANi49P81KDgnA9cc0v8HQ1c9ljhIIVxPcQk4jSq3HIJrsuRLaiq5frhRBs1B-Vkw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Introducción a AWS Cloudformation",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "sjjFHJ9b2mF8OKJCWGGtFPfSiFIPJe61DkVDU9G1HG3rOe8X52Y0qNak27lh9-GkefFN3SjgRVFncddcOfKnkm58dhvu3C-OP-XL_8JGc4V-YtDgS63grGudsGb70Ki-NChxs6OWuy4DKhwkjA6Cyg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Despliegue de una función Lambda@Edge para la autenticación por Cognito a nuestra web (Parte 1)",
+     "duracion": "0001-01-01T00:14:49Z",
+     "token": "nOPYjEgusp4p0TbsgvSHi3x_kuKXOmfhSeO9PBJEYZa1LA7uAhsjdQNyOEC03M0BGFk7hwJtf-Vh5z6TVgu_B7wY0lQ4bKatRCem39jvWQrCVw5JCMP1SeP2HuICCfpd2kvTMEenVqOj4qNQ6NDL_g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Despliegue de una función Lambda@Edge para la autenticación por Cognito a nuestra web (Parte 2)",
+     "duracion": "0001-01-01T00:23:15Z",
+     "token": "bksYCf1CNBRZ_lkGmVcQeiNbzSxsDlK1BbAM4XpNct7ClEBYTC2SxAiXTszLS-9VOljXOw11G2Jajc2TENips5hIS61F95CoqVlCKBZBdc8fE5TGqhazq2QrKQPMJ_zrAMvF4FEML0E7XjoSPu5FMg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Despliegue de una función Lambda@Edge para la autenticación por Cognito a nuestra web (Parte 3)",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "7ut-uof2Ic4ozdvFp9sf-iy8KrJL3ze8AVfItkyf0BrrJ7fnuqm6yqNqrZXS4ZncFD2I5nKmlAOQ9CmmPtMK9TOnYDGKqA_1j6_DVEEFWboTQu9_FbWq7bBJVgNeS55Gq5BZMgNlrMva0C79P3WIzw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Despliegue de una función Lambda@Edge para la autenticación por Cognito a nuestra web (Parte 4)",
+     "duracion": "0001-01-01T00:15:02Z",
+     "token": "HwWqFii0Ar66g77toAq-4-sVqCS1bpzyqHc_9dv-sBoDB49EKx9qp66HUzZS72cj0XC47MZvUrSiXz_4lqm2slTwDFKgMKosfKRrFRuZTDWfYXPpRXxId4NrD7RXv0Zu0GlF5VU859HcladPgCPyew",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Despliega de una función Lambda@Edge para la distribución de contenido según el dispositivo del cliente (Parte 1)",
+     "duracion": "0001-01-01T00:12:43Z",
+     "token": "rtQUTrCDMyDZETohDaPcUNZqP5evhXEr2PcDvlFTKEU5gveLFhgZ8KRODUDgaYZjLrlKjWy-zb3dBCdHCypjVWCos00_gSxgZ0VATpV8B2j8gHMePYdTF-pAL2Etuuxzsaa5GZpiqm5KdDhQ1xcmog",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Despliega de una función Lambda@Edge para la distribución de contenido según el dispositivo del cliente (Parte 2)",
+     "duracion": "0001-01-01T00:11:18Z",
+     "token": "AudYpJ1d9rF7AFhTtMxBRhrsfJgqMB2gW15bQ2pDTxXBjmwzowzPx2thQR08naLk8uo4kP_zD3JQ-tW5TiPCuhKg2LRNFCC8z5aTyWMM2RaIR1FFXLmHlKLbQNQEwUauPq3VxAoEEwXFYPPzWO8rPg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Despliega de una función Lambda@Edge para la distribución de contenido según el dispositivo del cliente (Parte 3)",
+     "duracion": "0001-01-01T00:18:14Z",
+     "token": "NEc4yeFj_HrczskgADD4sGqsgBJgQEqDYgoFlN8FBqBNeROkwuTaA3r7vHydLlwN9rz1xVtYIFmHfesdb6DiHmH4lkgbuOFr-icxl_QM2teCRSGPxpQJaTSZTxqkWKvBOw87kbbd0Sg3ss5l2K5vIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.11 - Despliega de una función Lambda@Edge para la distribución de contenido según el dispositivo del cliente (Parte 4)",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "51GUtD1cK_bnAHZqPRBiNdw2soMR5lIn-vxJEXe8LzuZC_6XuosCJh-H5PhHqnudzCEufpe0mRZ5CR8ZypUQPh9qZJ9UudYA3D4bKOZ4-Fy7p8YeUydwCa6gLFUyso97ifjHmXMS13JVmYg5wwLufw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.12 - Recomendación: Elimina los recursos de cada módulo",
+     "duracion": "0001-01-01T00:03:32Z",
+     "token": "w3XOo9JLr3CoIMPe44jz3qQO5M0NKe9exTh6ONlxvlxhaHJ85LgllJzvY3jV6Ncf8WX_mPl7lvoTdneg8pyHcdpibLbxh_meqPu3bumJ6xVooDLsGEIVUolb0RM4KGYYGS7l2K1uHQefiJy2xZvLiQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Desarrollo con Cloudfront Extensions",
+   "descripcion": "Conocerás acerca de AWS SAM de manera introductoria y luego pondremos a prueba el comportamiento de nuestra distribución web junto a las Lambda@Edge.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación de una distribución Cloudfront",
+     "duracion": "0001-01-01T00:15:40Z",
+     "token": "K5SXoQidsfDchNuNG8a7tEu0u1vQ2YtbTeSrzAo2k39RRqUi2a6FxY_a7V8AH67bmhbIlIA1oTfegJPQzrz9IaDL6nY2q2PMDmSiieeq_h4QlmOTk_qYqEeMtPxzUp-J6HhSpHXu-YzzZPWeFEQZKQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Introducción a AWS SAM",
+     "duracion": "0001-01-01T00:02:39Z",
+     "token": "eTA4aBgKNUBcD6a8IBz-Z1rH4A1wpFTG52X_kAOrZogQSgYJPy5DgP8tI2CZsMUTeEfiQtO1X7jgtbs7asLn8B_0-WqiJ-Ye4JX3sGEjK2eDK3Lr6v1YnPIecXqdMUzbZw2rl14wwv7QUonJ3LJnKA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación de una función Lambda@Edge",
+     "duracion": "0001-01-01T00:32:43Z",
+     "token": "0SQi_1AImVQ6tv7EmOJN7Pz7dKwUG1IIFpWNz3j_XTmSaYPim-2uIs9W2qFTbz-f9b2jq-lq2aElt_ycPcKnbSlzBizgBdU7ANpXXIEsnXLtSfeTNXSrDEU7s4EJqFV_bIQuGA4N6NEOHYUY_jBAIA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Testing a nuestra función Lambda@Edge",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "K442Dx-z8RjWviCNdOc-m9IIFEFBm0fXNromC65HhQ095ZGTgyjFvnQaJXCfnfAN3yc1SgM_lJHhLg-ESH9EVPIr1NcYBT_bTYQ55etg8h4sdEgSBO1XYWx7vOiEXOqrlc4Zi-XTALu3JN80C0kWFA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Agregando un trigger para la ejecución de nuestro código",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "ZDTKHpEwZjhU4mOei5_hg_gF5SqKKxY8sA_GmXJFDudyHPxNrVcI89sKGlVgkCVP89Jnm3WQNkvMW9VFaZpnGer_ms3n32OlR9nQSmNn35YRwQUvMskSJpzjtr85ce4GN-t_JPBu_as1lwrm-bjx_g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Despliegue y configuración de AWS WAF",
+   "descripcion": "En este módulo aprenderás acerca de la importancia de proteger nuestra web frente ataques maliciosos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a AWS WAF",
+     "duracion": "0001-01-01T00:14:51Z",
+     "token": "shVzcvEXV1FuKe9EBxJOGKU5FK3u89nuHvQFcCrrNhA9BVBLE-Uq632OC8nLLj8lTeN8M38fUmc81J-3E8wYXjpSLcllbPOw_N8k6Ox3rG740sGjq4D38zuHy62Zwzt77CdNaNkC72C7O7oJ45BgVw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Introducción a AWS Shield",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "5cxVwH42f5CBh3bNSE2UJjqmx5qp0ipbsvyJglJ2gKVNhhlxpSoC5AdCHU_j3CBjui_-Zt0wPd5ogVLuqBtn-No07KdphjZxzPDgI9NCFbnU-UIOgGwL6blgEfpARCNUC_xkXGO6QjYwmXKOiYgvUw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Despliegue del Web ACL - Global (Parte 1)",
+     "duracion": "0001-01-01T00:16:51Z",
+     "token": "iE0gSECqPzi_G-9iqbPNy0PPZmpF4TTtXMipfw_Ax8LyBLrFq4o48coR4UmGcmxxVhrwp8gxb16TgMCsxJW5c03KR2wY4UkE73CAbalU3E-Kp10U7IgPj_pDs9AZOvYNDXnrLbhYwbVECjlseRZ7aA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Despliegue del Web ACL - Global (Parte 2)",
+     "duracion": "0001-01-01T00:13:03Z",
+     "token": "tFX1iw9H9Rtn7ja65-KKs4ztw2Q-vUfSAkKdt8pexPFQkIb2ggq90esRGLCFvx6rmvFo7OX6kjgS1vxbsu8yt41JrHkeCr9SH0KgXahvkQc9RJ3huLCPatRrqSRV4ml_k5_AGQ4NLHmPK1EnzpQAJA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Simulando ataques maliciosos contra nuestro sitio web",
+   "descripcion": "En este módulo conocerás acerca del OWASP Top 10, y que relevancia tiene al momento de considerar los tipos de amenazas web de los que debemos proteger nuestra aplicación o sitio web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Despliegue del OWASP Juice Shop",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "Ts8NC7QMVrLgtSuDa9_kPWTNk4WvZJuYtZrqNVOhuml7beYT_IA3YDb1VxFkMtQDirBwG9K1tu6hGtzfV215_FO_5Am8W_mirOD_kQ11vTzs4tnB590bWg5mK3WFzqLHxCaINH-WdVG0D8a7iT31Gg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Despliegue de la automatización de AWS WAF y AWS Shield",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "46UirG7QBnDj3qigmVReQlWa4crh-UB16i5ifaeRsNgHpSZAKB_VNGQkXH0m0ywi0zqrmkZX4bEBYNG4aKn82FSWv6Cg9kfKzA8kItZ1dqOqpaxAR1sxjgP9OYFFvrsoceFkuF366YT8q4kQmURXQA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Simulando ataques de SQL-Injection & Cross-Site Scripting a nuestro sitio web",
+     "duracion": "0001-01-01T00:14:43Z",
+     "token": "6ojCZPNATWyp6Sm3LCP-ym-TTAuTHvDjQmyKtaZOnmS-nvXenW4dKsw3tKFCzYDmQhY9KlNBtJVzR_HuZnUaXkQ51jdqJq_B4PxvfXLQreMvtoo-emoO-Urq7od5_VdhImavpseXMSV-InQ0WCOMVw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Simulando un ataque de DDoS",
+     "duracion": "0001-01-01T00:19:01Z",
+     "token": "8wFireGoz3COGD36wjVrILjhTaMubcLLMLDSmNWs8PpfS_9IEi_VlHAgCBpDLJI0cvI2vmfHPIAShgzprUzmbOFsiszFrPlJXekpBGCNYsvjyiMTRS0RuDvQzbKTcTA9Icla-0qnPm1eKBMxAK41ow",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Conclusiones y despedida",
+     "duracion": "0001-01-01T00:02:09Z",
+     "token": "cMd3aFnGonWIUluVhwJ9tGST8sIPUiR0OEkCDXFVfmZzHXAqA25tjWQXA8-2wjNuHkyRmVbD5y3JbW8R2P2ju6mMDq3g2yRYIgZ96FG6ZKLet2NyIm7-WC1u2FL5nycmqdwvcY9Tyu_mmAV9MW5Emw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-05-21T09:38:52.112632Z"
+}

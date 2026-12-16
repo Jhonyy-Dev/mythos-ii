@@ -1,0 +1,247 @@
+{
+ "slug": "vibecoding",
+ "nombre": "Vibe Coding para programadores",
+ "id": 7960,
+ "imagen": "bde72ae2-beab-4356-b316-5d230be7d295.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Diseño de software potenciado por IA ",
+   "descripcion": "Planificamos el proyecto desde cero usando IA para levantar requerimientos, flujos de usuario y modelar la base de datos con criterio técnico.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es vibe coding?",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "lpF3_CewGjmhhyq1o4flcIxmtEWxvY41w94zjgb-6eEhD4x4I2rBLhp1h13z44EKmCTny2NwM952MWB_F7a2xSDUO8ephjfmP48B_Cw1iTN0QSr39e_kUAT-cIC5P9J8SHfCH_AtBdN4kBo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Planificación con IA",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "KqFHfKX3aDWUs7zto-IqZ7LLLKWFvjF3ve9DluOnhzGEZ-Pt9EekpcyiiJsYUEt1GD9rNFrN_VOKZ6NXJeDvRxsrLd8NiA4CPTnc_s53mD0Ha52NMabzlSy1c4GGqmVqcMc1HeJs00mfweo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Planificando BD para Backend y Frontend",
+     "duracion": "0001-01-01T00:11:25Z",
+     "token": "HMQtjSFcuhaXc__GqLC72M1Y7Mshem_qjdhFnaQA_hEHcElLBv4ijB4YqWcyUbqT0t8wU9ES5lWQ1nPI1tAFOIEu_wChB2AvSY8f8MymMyudgjQLgg_OcKBdlxP2tSW-HW9S-YqOEKoOE8k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Diseño UI con IA",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "UbEnTBGwf7S_2go7DilVoTou04GSHnGyTwwdm0dTWXFvf6LfHRz4UuGUYkmJhDMQ09KwF0RmFCfScE_KgpflWd4XjoWvNDQN1SuvmvKtKMNJ_Z-nckaB256vWzwXuRO-PmNBfpDFI1k2ozs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Iniciando proyectos en cursor",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "Sr6pf_VsGyPxjVexh7A2EWwZaoRraadlMwf15RLyzOzK0xWxKAXtWhvxxyWJTbpErp2_nEgcpRKcaK6TzNbT3Py3yHrkSSi3vhArQQ3OhqbtU5z_fZsSYVBtZePmHq6N_ev5I9IIqGieTi8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Base de Datos con IA",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "J1dCJUE6ZPbJ7Akxb5JoYbB5ycP0AeAQsR6M7fydkY7B7AgEbRxP1TkN_hfyAQe2_oYeHzkj7XYodhM1y6_voJzVljDL28bb9FtMXiM6oZh-tc6z1oYrJwtm7UrDt77OTDKw0TeweJf3FPE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Revisando el código",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "IVLQtp8jzpLQtmXlviYqS2lrTvl_5OQK8LgVRWOX7fc-aWUp3n-tI5LrfauUqf01QMyXN9_iCh7rD6H_zf-F9an_V9m5ueKIV3sZMdNAOp_LR9LDB26cC6XVdj6vERjlLihk7Q7dtih2eYE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creación de APIs con NestJS & IA ",
+   "descripcion": "Desarrollamos el backend con NestJS, generamos endpoints, conectamos con OpenAI y probamos todo con Postman.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - API en nest y autenticación en supabase ",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "ZTE8f5q4wX3C4btbbmcJYDGZVdx9M4EPy_W_0LiycBYYJOJmwhGtUjYbUbV5EqYXBTI86fQBLmB6rSmavpDp8iqvbRC5DJIQYDpJDzW4pA_ivM3GNYTP5z3P7we9BgJLQx8YG_sVqDgNG3k",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Registro de usuarios en base de datos ",
+     "duracion": "0001-01-01T00:10:13Z",
+     "token": "cYWMjppxooKd-ntEnjkAeakJn-Yy3WliGqc1ykXFZUkSpMJcmIc5mEL0WMvfI76afIqGmNJqjAiL5nBqtxAmu0y5UXajQ-pBtO5fn6okdoHEiBidHiH-ARBhC9wgk9dMPYzeeiIChQZwA2A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creación de endpoints de la API: Login y planes",
+     "duracion": "0001-01-01T00:12:56Z",
+     "token": "BEug03YXzMiPSx0rsV_8s1FFmehSDDIKwMyKuKYGxUmMkBpNNaS-pwH79LXd9kjoQ7c7IExUWrwltdFgruFBej2vCz-SahSAJwHk7npiSK8H95V_t8MS-ayxjzfYgliq0cPAiQjYHBKmwGs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de endpoints de la API: Suscripciones y pruebas",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "axmCvFSuaNPqyKmZ-P3MMMWqcemH1H84eeimVXJTQcCnRYlpOoVnLgrtFlQkDoojL1HqgmsGj5Cg9AwtrC_DOemdjrMOT_uZXnSgMBwN4iU-2KDgku6cw-FLszxfQI_AwzJiaVhTbhE68Pc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Correcciones con Cursor",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "LS69zwGkK1SBuSTSM9IggoCvxBgZVlZhfrt_q44qJTWqpagODey-MlOmy3qtpmgnqeJDTVtgj72hbM_q_5NM-muLHxYJYpGz8DURjDd8Fy1pMFAc5qSZyMgFgECEPM4P9_-9XhklxK9rVkE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Optimización y validaciones con Cursor",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "JEz9RjMWtl5TigAkH8hNcnN7JBjpMR1TkM6uR0CtSubOs072z46tzzf1pXqp920_nl-o6qO_Tbkv-cReN4omghJ6IUjNy8Wrj6PlqTBr4hFqMMt-NulxANLNF7KGYtM0g5i2khSduO2YaDw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "UI modular con IA y diseño atómico ",
+   "descripcion": "Diseñamos el frontend en Next.js con componentes atómicos, con estructura clara y todo guiado por IA.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Auth y users en frontend: Servicios base y conexion API",
+     "duracion": "0001-01-01T00:17:03Z",
+     "token": "jRG7zMRxm3d6xQuwmCXKN5x3k-j_i4qIoDDceDKsIxDSJs2VIoHVQTtHxtNNyy6_qvgsfIcjj6CbO55A9hZ2Yx4s5_jITO4GTTyOTx0JBxTtLaw1xxev210uhT21E1sMU4tj-lDeVV4rAss",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Auth y users en frontend: Generación de tipos con IA",
+     "duracion": "0001-01-01T00:14:32Z",
+     "token": "j-OD_HEQmRPr429v-ac56B2fmhXQ_RUSeQ4AwJOla7bnfo2oH_J4wE97xmoDVN1u2RqLZV3SMRPGteaG1Ujul1rXkFsGFPgH0ORUVnBOKmKyguoqWzZI95iaNcoeBHIEBTgIFIU_erZTFDs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Página de login y registro",
+     "duracion": "0001-01-01T00:14:34Z",
+     "token": "KTj1rcoVvn9CMPBJCZk6K02EAtTorvzAT0JiS5HK1XfZC24lNOMWupFHt8nx6OOEq0A4ONwt09rl7Xs92dkhsgtyECEMbHFOP_T-aziGPKaEV8pV-B0REQUIf-3FPMP3C0UFScJ5Gzj42GQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creando servicios para las entidades",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "86xHHC0MHWSFcWbWSlJF45Hr45auNDXFzVXIt1dnuQ24Vr3rGGuoZOZ8xzjp9ieIU1W_6uJ13kC5RH78IDnm6Ck2sDIwBCm76YpuwaFKC37vDCZdSAtY9H_SSdQXNnAzo5GMeBD_ykBuenI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de dashboard: Preparación y errores iniciales",
+     "duracion": "0001-01-01T00:13:46Z",
+     "token": "xYzdSUhahCGHirTYHRjGPRoPU0Yx80jTyC_BLSSJoJMUjVw5RBUCgh3NQHJG5o8Vi0j9NLUPtd8TAlI1VUtJGw9ZuZdPPB5PbpvrngBHNKKrkdx5eemXksIwezEwxZ48DlM_yhrY33ubPA8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creación de dashboard: Formulario de transacciones con IA",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "kVToqEfE3tHUMvj0FEx0I43g71y4Dcyn7KNFjSJTTrTnuOx34c1Wetu1N_PN9MbUTq0vc4kPVoqiXzN88J1gpRpdaIAOMDyXMRDkpcto-jqQIbkzWGsxuOXfIdqIJKxoKnFXBWMZdnosOO0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Creación de transacciones",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": "xa82TEwIOkHI3l2eETbr5-XYqWVZcMlNtkARxN3oKEMz3Q-ay5lPBgCbzD8IN8q0PIo-ypSz1QmvRzW_Awv5Gx3kxqT710UhzgNmnAzuppmFJHPwPItFZoAR61Bwbknnv4apGjQyPsE2zFE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integración API–NextJS",
+   "descripcion": "Conectamos el frontend con la API, creamos servicios, gestionamos sesión y construimos el núcleo de la aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Configurando OpenAI para nuestro proyecto",
+     "duracion": "0001-01-01T00:15:33Z",
+     "token": "Krn-C6ptSpvCp2grKCiQupgkpJZLiaqeW5VahF3_3TBQ2Ve2vBLDbu5eEx9WS7cjsisCkV0X_DswuGyue3B6Np7wE5hWy0OtDgQGQNFq6KR2uh_y1_spCPVbu_sjFw-KiJY7YjkKCA8bONM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Permitir imágenes y hacer la petición a OpenAI",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "B7WOswGmYWctfbAp-8YHLtVRQxHjBmgGBjKewwDHeSlfhmk44C89AdFWL4KwvQoMt0_UPTqg6cfSMGVBOoNZCg1_XHxOe5FUIR3Viy1u0-2ZlRpuas5n200-ENiMqeJ4kVma2pt1luh5i-A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Manejando imágenes y enviando el contenido a OpenAI",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "sspvRJ2Gw5zlDe3FpuIXNbDJxAiUOyZm1ukxabb-h7VEfgKI8WU1RiQ3l-swp11ZFJBjOr9d5_FOg_V1M3ReAeuwDFUrprG6EsAfbF4P-3bPtrIPfH3rFqaxYSLQkKgbS0n5ilhkOQl0R-U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - UI para el prompt: Implementación inicial y pruebas",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "QmqSzju98Qoh7tma5D8IzHeOQmDN_GRRoeCJiBFUcfP1tgUD1DwoP3DRcrRgmQ6Pt4a65tRHHrz3C523FOLIWdh7y_2W2WjmR5du_CTrXTMahCCPufAP2esaell6x4hy2NXpfYJIPJ5xcD8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - UI para el prompt: Corrección de errores y mejoras visuales",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "g6q5C1XuD5R17LJajkhLIp9CAJm-oKcgvMI_pOR_5URDlGsD3KQh3go4W3sh6q1i_Jli9jdL9mg9GKN-VEGekel8wSQC6VI3-TVcNMSx7B3RgKc4abAQK_eXJzKnoR4bfY1jh0zCRfe_hVg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Tarea de implementación",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "88O7oK9eyrCKbnIJvCc8JPwWwf-TSpIo_-G-Q9HQ8Df1GgW8RUJGp55t0D6Q29mLywnSKCal8n1bJmtvNvTJV_tpQbMHQ0QIY5miV7xypVQwinwbNBfeMMnb3Q3fk596z-LVJi2BTlwTzGw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Pruebas, documentación y despliegue ",
+   "descripcion": "Documentamos el proyecto, hacemos pruebas E2E básicas y desplegamos todo a producción.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Reconocimiento de voz: Configuración",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "qCQnWhpOf23W-8WEmTBgaoMs1f952eoyqPUUNzMp251CAJ54rIgQYTuZGu52vWelJsi6SyrsoGq0i5CwuBVYz-aDjQukQ8UatGUqvtQnelfPqvdPpZuIWwROrrx4UKSvTKNmo9a1RDQCAk4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Testeando el reconocimiento de voz",
+     "duracion": "0001-01-01T00:07:54Z",
+     "token": "X7IqopB8mTJizF73QKFhF2EJBXtIWbSY1R2kGCEwjvjWB0o5VMytY3SvDV7xtEHxSvmVcP_5vphp7ZIm-zzO5UJzkIhYxNQ476Qb_zlj2EpXuZeYmPYxHR5NJ8TBKMVssVVo1w2hW73ywwU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Dark mode con IA",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "COrwiERC703x7EGJVKiVe6gnk78njpQwYKZbIFms9Lv6zGvHsLoT6ouxBKa0WUjLDR0-WmJbVr8M1PqrgbHBlvbEaWJbPCLWAxd7L1QSRtU-FcNbW5ICGZFQVWBj5y8N-_PbitR9LIXcQ6c",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Despliegue a producción con IA",
+     "duracion": "0001-01-01T00:16:50Z",
+     "token": "PKkN90MO7AcpqI-oa_6BUeWQBoResc61nEPOHy7n226pardct-SpbV3P5f5M2HdHZO5Wf4G-hAPTsELr4jT04RWNncYv1_Dm2qZn1gRuggU8j_mJCBEdpUkk4v721j5sgekfs1qeifpu6GI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Protegiendo las tablas de la DB",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "gInShCWiXJnBxeF2HgmbKQckPREG0k1I_HzyC5XmDaDJ1IEwkylDb73G9vjeKRrxS9t8b19QD0ltE5TO0VENNoHbeeLTkLcjIPd6-MKfvMD_LT1BHQbitUuUjy_nS55ezgccAogJn7SO1Rg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Ajustes finales de Logout y CORS",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "gTfr4h6qKI3rV-KTh4p73MdEky9RlQ6DHbdTCrBzrwvWjXuhyHkOJ305MfIOaHG84uiaDsB_tkxQg5UUxA6ACfbAHyxmIkvHWj8M6rxU7NadnhdbfxFUtI1xKI0NJH26w4Iftoz6h4kfvOk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Conclusiones",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "2toDQy_8Ci0MWK1ptKMtZYW0en00dVUcrUh1plvNtX9nuvHjfN45YrbqA9sbBzzdjV-Ocx0QXOKDc3KvJZ0HRLTqsz2oFvvMHLalof48dw4RLnA_SkifTz7S1bCHF0FM4VGPOp5TiaYW7dc",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-05-07T17:45:26.246119Z"
+}

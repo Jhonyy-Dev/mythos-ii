@@ -1,0 +1,109 @@
+{
+ "slug": "qa",
+ "nombre": "Quality Assurance (QA) con IA",
+ "id": 10204,
+ "imagen": "29ea2106-f484-4aa3-8829-66d1c8d642d9.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "IA para actividades de Testing",
+   "descripcion": "Aprende a utilizar herramientas de inteligencia artificial para acelerar tareas habituales del trabajo de QA, como el análisis de requerimientos, la generación de escenarios y casos de prueba, la documentación de bugs y la construcción de pruebas de APIs con Postman AI. El objetivo es incorporar IA como asistente de trabajo para mejorar la productividad y la calidad de las actividades de testing.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Analizando requerimientos con ChatGPT",
+     "duracion": "0001-01-01T00:08:54Z",
+     "token": "HaNLJxfgg5WR4xmznkbfZSdgFy7hJ3bGsFUv9fNXx-m-gmpYIf14qbhYxtvXfQqJhLlud-zYosOBuq8Bxv_FnPs5fh0VckyKbW93-4pChTrctNIXSlaWTlLJ5n7Kdyc9k3YT",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Revisando requerimientos con ChatGPT",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "dqXMNLSq7ccgrKMQfqff12Ti3gc5uLG6vYpqELKyGyJqZIcPf-TeiNh1wW6DQ0ldfodqXtkPCgv9ro1A2MCQ9f_79xm4bH13mBPBWaqhXHXkiVJQtEH44ojmn4GiwDi2e0vf",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Escenarios y casos de prueba asistido por IA",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "ZwHVKUtS1_yvuzXlb2fjVyzxwUWWu9Fy4qqOkuEmKY4jv3Ye-KL6nYSmXK8LpaSNgAE-Z-ipuMQjmHXs5cux264lDeYI8h1tu3GQXIuGsrZolAIc463Xi2E2Ai50PYqcBI14",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Documentación QA creada con IA",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "Hf9YB7vuIp-s2ombM13ESPrfzPyBwdJRPuAmyp0ZYnF2w4x4Avm7PNzEpGOsgiR9ncDDyUVPbLtSdu2vgSQv5XSX1IMb8nJdmu0lTYwpPeZETKoqkrhw8fQlxn0HZA5JJyhs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Postman AI para Testing de APIs",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "zLvXmfMQIbfoWSvp-hqGIifqoAl1vGRNvjjPch287772SAgfGiq5u9iMDLYYsKDhqDOPUabAg5mMfPBrrXQX1bOwM5U-9BB7DLfiadd1HYLz_5h5AUSLI9xOqkcxqNSgNz9e",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Postman AI para Validación de APIs",
+     "duracion": "0001-01-01T00:04:03Z",
+     "token": "-vENq-LJANUhPvjjsY63vVZHZvxKYVDUqL7mYwkmwhC7sINuUPDNjze019lKJZrmZdjEYGq6CFv8zkuwwKYCGF-8JB1QLqyDDxnFY_N7oAIj0QGlr5l5ar34Yx4kl8CD7vF0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Ejecutando pruebas con Postman Runner",
+     "duracion": "0001-01-01T00:03:02Z",
+     "token": "LrFz5C27j9SqqPZlR3HZs-bPYboXDt18CCZp6ZvajuI8RjyJVh4TakRv4SCqciJzU_iZqsibYgQ7yWPPW7tmiNF3iTn9IvmejEfHmd61apZglvWp4-FQSTnyTHjdusbvfHl3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:03Z",
+     "token": "QQSc5XiPbtKVRbPRQb0DZ47iQmDOBFnmcC4EvkJ3MM6cMqM-ZIpg8g4qq1nQNgiG6GAAopzcpfo5UNrUpU01170btjBifoIjffWsicpGgj-5oBAFBMO6xuOfe0i6J08Z7Ilb",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Cursor para Automatización Moderna",
+   "descripcion": "Descubre cómo la inteligencia artificial puede ayudarte a generar, comprender, depurar y mantener automatizaciones de pruebas. Utilizando Cursor y Playwright MCP, aprenderás a crear pruebas automatizadas más rápidamente, analizar código generado por IA y aplicar herramientas modernas que potencian el trabajo diario de un QA Automation Engineer.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - De casos de prueba manuales a pruebas automatizadas",
+     "duracion": "0001-01-01T00:03:58Z",
+     "token": "8RzuYZDcioBTidxJwpFXvcLg8Q3MI9R7V84rMReNw69X7PmIFnc_ORg-cRXgPs1hMseOCPDs2rFBYO03qSWQ2IB_T4VwDPtAv-8kbOOmtWSXdg2B7mSDVBkT2e9OjzWs7QJE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Introducción a la automatización asistida por IA",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "4-_gt06YtzuaI2ZkYoXmhuGeLRVWBzl6wmN2BpM7sIpJxhcsL93AmbfkmZUCtkuWW7gQZQppTaiVOAwRHc86ZdPa-OuXSn-6QLBErfBWuX6RAAolma1T1r6YQD9uvnJsJtyj",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ejecución y comprensión de código",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "ullfZkQGU4B_pFpWGm9sMjwqMSmt59Yf72Kx5DZuyKkOpm7d-JBuFii-AMaFLNyuRpj4mlrSoQ6MN9PXZEEFzUsr12Cv_u-Gy2VXgGACUvdmUCMxElhG4RPQIfx9OVW2Nmrx",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Exploración asistida con Playwright MCP",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "K_u4aXq6rNDRyssGDMk1dl-FzSSkq_GtMXQp-Z6QnCUzXrFoePkjmzPBrENMPmpC5cLsSn3mmzeSSaJeLVjJ3_Nsdunspbdi2VeNXBsPMgt4p3OvuPzTlGkaHD5NYO2gAUUa",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Debugging y mantenimiento",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "NW0FnpqaxRfCollJMcsTRtHW-3oaEwsz_hVGAhiwZao59ef4jRgXVJEx9BaICOWr9yZOswXBw20HDD5clUyaEDbSTh8sBL6DYs-yZrTnBcB9O2gB7nAFkdJjCarfN9KLs08Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "MPaicsswgrcldCRtF44I9uf2zSvQ2GkEhA0_HcQ7mz9ksD5BM7258LbdW5KhTgRwyQDaXpgV1ZNaNO2cgt-EIRLKAlG-YfdqSWOJjV9vsmInKZ6EEDQuQO2CHZ3aOLxcmdST",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-06-16T19:54:58.205146Z"
+}

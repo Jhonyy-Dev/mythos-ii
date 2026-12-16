@@ -1,0 +1,44 @@
+MYTHOS — biblioteca de cursos
+=============================
+
+Qué es
+------
+Catálogo propio con 316 cursos, 3.500+ temas, duraciones reales y reproductor integrado.
+Interfaz editorial oscura: tipografía grande, índice con vista previa, sin frameworks.
+
+Cómo se arranca
+---------------
+Doble clic a arrancar.cmd
+Abre http://127.0.0.1:8099
+
+Estructura
+----------
+data/            catalogo.json, un json por curso, resumen.json
+web/             index.html, curso.html, css/estilo.css, js/app.js, img/ (portadas)
+servidor.py      FastAPI: índice, detalle, proxy de video, estáticos
+extraer.py       volcador original (316 cursos + portadas)
+
+Cómo se extrajo
+---------------
+1. GET /api/content/todos_cursos con cabecera Referer del origen -> 200 (sin ella 401).
+2. La respuesta viene en base64: se decodifica a JSON. 316 cursos con id, name, picture, slug.
+3. GET /api/content/url_cursos/<slug> por cada curso: clases y temas con título, duración y token de video.
+4. GET /api/media/stream/<token>: devuelve el reproductor de Vimeo con la m3u8 firmada.
+5. Portadas: https://edteam-media.s3.amazonaws.com/courses/big/<uuid>.png (bucket S3 público).
+
+El servidor local hace de proxy de /media/<token> para que el iframe no dependa del Referer del navegador.
+
+Datos
+-----
+316 cursos, 0 errores de extracción, 316 portadas descargadas.
+4 cursos son en vivo y todavía no tienen duración (el resto sí, con totales por curso y por tema).
+
+Límites conocidos
+-----------------
+- Los tokens de video caducan: se piden al vuelo con el proxy, no se guardan.
+- Si el sitio de origen cae, el catálogo queda pero los videos no cargan.
+- Para que sea 100% propio hay que descargar cada m3u8 a mp4 con ffmpeg y alojarlo.
+
+Requisitos
+----------
+Python con fastapi, uvicorn y httpx (ya instalados en esta máquina).

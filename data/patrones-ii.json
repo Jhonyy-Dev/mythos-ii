@@ -1,0 +1,143 @@
+{
+ "slug": "patrones-ii",
+ "nombre": "Patrones de diseño - Estructurales",
+ "id": 62,
+ "imagen": "a85c8943-81f4-4c6a-bda9-f49faa33c9c7.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Proxy y Facade",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "wkabYEZUzO00yiAl8aay08RYl1I2p1qohiWdZ7HCnNGdbc_kZiV3ttMlrxzIRzd8JBN4bsrqsg1jj5kKdLW3Ij77r9o1QNADeSBaZAqUArEilNUm2izIzZ8XMOuJpuuF_2vmBl2UDv-JF-4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Proxy teoría",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "SqN0OS8u-dOE6o_zpLJPZpvF8OC3WCQ1Do7J295DDnAFb-67tvELYmakqz9RwwsvRrNQSm0OXydXNAaWwpSQNFcZy11A8NfWKvmaURg_2lhcGn9vgK0lNwB98Gy89GkcUytlv4s_xHRVLw8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Ejemplo práctico: Proxy",
+     "duracion": "0001-01-01T00:16:46Z",
+     "token": "5lXUvvlnWYLwn4YwmO1yuyxE4LtyPwinOi7wOBMRN27SwsqDsjZaec6QTV26uIfjM57U0pa6zxg60pvwJckW4RtDLPY1rDJVCfMw8rYD_StXLiOP8bO3UI9vbHR0jpb-a0ORBNa6H71PztE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Facade teoría",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "yvRvWGi-S3gKrhvsnnWajUaBVHG5hFiscjpmYXZhr-9YQEJ1gyZ8RktWbI8_N9fzGw2Ilkv0TnMjGRlQQ9SV-Cbgygt-3HP0hA18iWroyez641DTz3UqWtXdRbctb7fQV6vgkc-Q-sHBb9c",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejemplo práctico: facade",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "qEu09ivyKpy0aBNpwjpr8wVeQSYBMC5X9_6Uv1rvCGazWLbq9x88HQLETzbWIWcWE_oNPgXWHRfooJ1f07Yz4_7Ags4n2OHjS4rAeEl5a3-PTLQB2r0agQXjDwU0FkI5b9kwzz0DURGgDhg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Adapter y Bridge",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Adapter teoría",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "xvBrLKZMrGfNk3ZmEg0jnhcLYuyb7EOvNowTe_cDp1-M7BRT4s_KblDG76GytWfAUwisUTG51iJVY5rmF6Toqotzv7kvs6GHMhPzZRq7cJeAEQpRVrsnNZR8astI4paRn0tx8FR--eh_PH8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ejemplo práctico adapter",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "W7G9oPOYo3mGjbhe178PATLWW2dqxqZb0K9vEgNtVO_tvXHPIiiAboEa65H8_elUfieeKRSIJK9OwxiouSt6m8_-LqQgEv2BcwY4e4wwvzNmksD50Y0ThKIFzI7GqNwH1yHBJcgZVu6iwX8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ejemplo práctico adapter II",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "9FgzCcOzpmUWN7q4zR2j4rQLxsryZC74XQ4df7aHCM2iltiSebPLDOAefO9JU_ILviCwv8uRGOZYi2bhdAKvCWo9PCcc2IPyjL6xsNPudEJ2BXyR9CtKiihiMWZMzadh5wzWvacaSkxswCc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Bridge teoría",
+     "duracion": "0001-01-01T00:03:06Z",
+     "token": "crM6-iyIIhrvR6CZjgWebZkHGhUejjMIVBQPy-PWXZaUmx3pUWYDq0GmmjlFP9W4l5s-WftLaIzOHbNAjRDuCsA6aqATZQzUQQw16iZGV2xbIT_Z6WQi2NzSH2bOV6VE3LOdvf_YzJVW3DA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Ejemplo práctico bridge",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "Vc-f0i-bxXUejCNe8lIvwRJX4qDaDeeuzb37EYC9mndTJw04GxojhzGpSzXabU4dc-jjE0AGMOkyNd2vrArVjjuwb0Gx8Civ1GxhKL-zr2pQ3hLGW6-Uf9083eGOMp75d4ZRkYzYpcSRxXY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejemplo práctico bridge II",
+     "duracion": "0001-01-01T00:15:10Z",
+     "token": "K6sy8NuPsViejUwSXfaUzhMhB4H3E0Zv-HyJxDVZ0zhW73ZiZL9JwaU-w70zM66L_JJ98W-cd1RGm1D9Tw0cBk2llhhlLShaCStSrPFNizVtBqmipz9-NIoen5ilcdhI5pcu1MZ5JNJ_RXI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Composite",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción composite y arbol binario",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "6Xwg-LpLlsELDSswCtUeBejU-tGcYb6Pr1wGTtFgF6iP77rAO3LF44lIzELlX5p3qL6EpMY6ZF9lXwlI-Ya3GJgUsl1FvcxAwIcyv-QVjbLoiYGLtKMGe36K2X1FbJiR9zthBDhLYRrtdSk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Ejemplo practico composite",
+     "duracion": "0001-01-01T00:12:44Z",
+     "token": "KgZzI5U2aVqnzUTYRb0Rijmpel76JRWRHeJfva0LBfr9j2bxcCeSzRhK7fz6JMvm6uFjc0894gWr8maHvy8dJzcXRpriN8OdazoINPKZi-NEjaRKvDirqFE5WHm1blBYvRFmn8o2uOawQwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ejemplo practico composite II",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "D8V2bcKIYiTWfgaMZkpEvgqyMCaImdMvRV0PDOzwVNy3dHjTFbmjdV3oYHjRqWXgPcg78HKOISSBbeLSwbBieRKd8vLKYIZA7eBqMRl9i84yzJVxEKlynL8udB9G9Y1OfSNymIgqqFEWoNE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Decorator",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - Teoría decorator",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "ZkinDfHnbHjPSYEUrPHSwWCoNr7sWfH_VjYe6ut3J1Ajq_qusZ0PlRz6Pl8Y5NF2_ocOZolu3uyXhZjYWiAAvOUn1imHdX73RIO7mlxJfNJYYBTp7-dax91RtJjs9Axh9IPI4-pVABnvIgc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Práctica decorator",
+     "duracion": "0001-01-01T00:13:23Z",
+     "token": "jxKAemZIST7FOLbNU8rBpLm5HPElHhbsaJoKoR6a8sBolxiPNf-5zeKjb1kK-q41Pj5dWfi8s2asBCsJjeH0Bq_GLCaRGaQcmkpg5oNnnkY_wgncCPCocW9gbelBB9WRqgmMJ-we0SOcAeU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Práctica decorator II",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "Z4IaTBwew2j7o98AOFHqmQl7kgoXvSGdePEoRJOlUYkP-YPYR59CVwEioxj__v9QEApoZhpYyt1WpPinlKxhgFZOXJcEs4V12FwUKSKYpGpjVuYxYKV77D6G6cKFTXA-foKog4LMgJuu4uI",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-08-03T10:46:06.646717Z"
+}

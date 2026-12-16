@@ -1,0 +1,161 @@
+{
+ "slug": "microservicios",
+ "nombre": "Introducción a la arquitectura de microservicios",
+ "id": 1825,
+ "imagen": "a828ca2b-c413-4cb9-9382-395a02197a4c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Microservicios",
+   "descripcion": "Aprende los conceptos generales de Microservicios ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación y requisitos",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "L3n2WNR7_VurHaoMmZYxF7vC4CtnBLbYPy_wzOLqpX8i2tslhQQZ2tiRVh0CNsFa7gPLnukKciaADOZWQwld8gEArMqTGLiDPFJfuHi_6j8Rqb5RJIgnk-UzzJ2kPsTI6IbRX_ByXHZ5QY46V0E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Arquitecturas monolíticas",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "nRTT-PPTB5tFnC__rXAyMWtGTT_iggKoB78HI-nRcZd0HBOgtAtfMQCFMCvVm5rh_-fcyV2HeguisvP_Kn_kH35PIS3TUP-3lpsk0QQ233WdEEDCBISNpEno04M4mbqsA0FuZAKZ4Kn1zjS5R_4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -  Desafíos de las arquitecturas monolíticas",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "rR3SQVK9UvisDf_sbLUWNFOM8H7Er0aidt61DPq-XTlE_ORee_LjHDBALecxOetiHJBoDBD-mF_WlhMalMclZO5KXR01VCkceqrtSxqCsTpm2yzOvhdRX5yR6WWDuVkn8SsBXleWIalyLO9UuaI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Arquitectura de software y SOA",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "-MYZnnXXeM2xwRKLB5FeApqFyWc5mL43tYGqN_pcRyfmD3rVHeGIhUYkzm8J-euF4njmfyJqaPPXoCsCH7bXHlGYUddbV4N3SHTZ9rhIaZ18jJHGbY6HR8qf9KU8spH2B9yuSFCydoK9o72KWrg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué son los Microservicios?",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "Gc7hlyNwNab0YWOH0jt7-P2TRXxbCJ8XODAg9R-eUHTk2C62BCP7PzM-Wx_KaVRw2T5xZY2vH3Ol2jgOQEMe_gbo4HZbFM7xI3RtxVsDAPDIwM8qiMN3LDvZKku2RQhBrSRcgNFfB99w8TnTbps",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Implementación de Microservicios",
+   "descripcion": "Aprenderás los requisitos y aspectos a tener en cuenta para crear una arquitectura de microservicios",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué resuelven los microservicios y quién los usa?",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "Uql_SQ33HV9jC0Ab2slyWE2lsnMLz4Xh3PXcEAXZpczmbD4DIZ7hzgmA1bVRXuVfYeefFXmIXBv7IHtNAXmTJUq4d5KAoaOkQhn1USGGnbDmGhMfCua6BReo1WFUw10o_0QRBgABi2U0eLA9Sf0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Reglas de arquitectura en Microservicios",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "54MdWRdb5a1fwhfYNmH5vjk0t4Jxz3lpeEOiiMt-UxLgwW3TLmAneTmdC6du-AgWlB-UcLduUZq8QNJkhTrJyuKigrI9Uk7aTpiJM57K-N1-qvZckcYCi6x-ekpbyqDpR86KSAIVAKqCPWNRh30",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ventajas de Microservicios",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "feDu11PHDxTD4jo0JWUVHVm4z__wIN-pN-pDulWrlj7sGNDX8-RW8OQ3qhH65ylVt1E7L9ArexNZ2ic8fTG5-rzr1bvowOOAR_j-pZGj9iZUgo6Hlk88rwsjw15xnhN2tA_gQAsfMQvjPp_YS6A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Desafíos en una arquitectura de Microservicios",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "-jtlg98B7svsbdkxdmtF9Vpot5JH8071MyLUk_guT4LQJp8JM7jQdy5haS0Lx1M12XXwjNVFJ3PavH4IJuOyZQvsD1WuQFGkawaXJKV62TuPE1obKTwy71I1bynGCQHLaA_EiPY8xIsFnoyqBXk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Microservicios y DevOps",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "dAe0z2SRO7FUXE049cQukZk3biMA5bgrhMsJVLe2JoUEtxGddvyievwhqFWMiAFR9_B2MxuCqgK1jgS4eTu97FuEor2td81ZAOUeVSKfFJnBMt3BzfDZgKsuJHHCTyFt3uU3S2bo7FhjW_86zEc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Aspectos avanzados de Microservicios",
+   "descripcion": "Conoce los patrones y escenarios avanzados que se pueden presentar al implementar microservicios",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Opciones y estrategias de despliegue ",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "BslbPiubeyjtHxmBkRCog__r9T4GIHBHLizqPdb6VjTzvPTxTmYnw1gFlXpxcJZmCQoIS2htfTluN6L2U4YRYlGPGGV96ltdoNA7i3GHo6VtbmgF_LtanbzcMI1h3IKw8aJr1e2VfCTiCLuVaI0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Estrategias de diseño",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "gP9nuio8GSDiSfUHyzZvh1DEGDEdfyZK1pd7GBARdT-LaXlT9jHDIpoK4_nTwcCnwNBaVZKGqOOE0stsF88n1LMaiG22lO8OunEd_gAxLXJrG360Y3ntOnB9cQm82HN5iPm8vgP-vOtYu1jIU0U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Patrones en Microservicios",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "wjClortiuIBS3Qd2UE4YvUDvXwexp7-OOYaJS18e2CxpZqr0O1DcKl4_6AkJpujf8MopaSyeFLcZXTa6u_97JM13x4zaOyOHEOLjc4C2RtzvGX1ERhFkJj3uHVp5c3_HSOL94QqlormLbJWlRLo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Patrón API Gateway",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "yvf5eHAifQ4UFs3EZ_1qGt1ohhtcnCusNKmq1WXI7W14a7IeEhsvz1LiJA8i8SjyGOdYCMZeMTRTeOoPHSOcPQFwqPFG14IZm1ND5wHiRNGJ4yLD9FUmwrsT9cARG64jdZJA7Ibui31gp8vvIq0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Integridad de datos y Patron SAGA",
+     "duracion": "0001-01-01T00:06:27Z",
+     "token": "9MtFAL6Pnd9EgjRAvqq-lwlumkUu_lrLTzWdNG6g20PdjJD5Ddku90Vily8ISZnpinBsVcU2-2Y3JRXoK0wfhHXAeIYoZOZrs_wC6CRcYuKPmv-BwZrBweHbh3DT--wKt5o_DF4KOdiCybRktnM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Microservicios ejemplo práctico",
+   "descripcion": "Analizaremos un procesador de números y palabras que nos permite calcular el número de letras y palabras de un texto, revertir un texto, convertir un número a letras, todo hecho con Microservicios y una aplicación web en react.js ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Análisis de requisitos ",
+     "duracion": "0001-01-01T00:04:19Z",
+     "token": "Ksto3hcbPoy7eReXttGyLksAfvLLWQtq88nzFG_m9oAUqKaicQpYYL1-vb52g7KOGM2cwp2nRrpD8W_FYBgsOOHInJdx2qXZsINxwn9AvudfRTMqEU38zqqHEAc1TAJk51DeYTk0rTKyD_Mw56Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Análisis de arquitectura propuesta",
+     "duracion": "0001-01-01T00:03:56Z",
+     "token": "UUM52BtGfUKXNDizbxdEywfcf2Sh1ZSibozE6pD4QtZOJzeeR3H0zpbPE_IYzEO7h7hcridVrCqpTNyB7RT-1GX6EU-6V2Rdac4AUFY9VNjlK498l8I1rFRYp9Df_YtRlZOCJE76PICZ9eCm40w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ejecución de ejemplo práctico",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "2YTaZFQe-jD50ZP1kcSqLE2YXKgH9ck4pDTz62rUneDAI6bOVYO8iHd6fYq474KrVT57V9MrtT46B9_Ik82366qekiDDN8EZAsR17K6kk5HJ0sMQ1EB7zJHNOCZf-jZr9J_ZL9GVa9hhevsXrGE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Escenarios avanzados",
+     "duracion": "0001-01-01T00:03:38Z",
+     "token": "UyufpM1ojJu_cGYFT80mEc6uJUCr8R947zAbJsgKaurLqymoUEETWCHhN4KA1WpsAx-riA64GzfYGaShilCE16zSMZV8wnCwBX5A1eCEv6mZA2VFfzHguR1d3G4vBxrH7OM1JUPHvm_fxAOC0nM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Cierre del curso",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "HAOww44qWDxWghA9H1_9f-DrSzV1G1A_yoEkzLxI8aZtz2JAhFOINzJ2FG_SMsH_GzsTAB5nfvV8uliWbuL_nzQp-hBuEMi62VFwLQuAVFapEYBI9zJOe8SJYDDedGByh8sojqx61lzKy8QNX0Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-09-28T22:41:14.821321Z"
+}

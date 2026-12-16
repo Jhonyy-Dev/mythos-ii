@@ -1,0 +1,167 @@
+{
+ "slug": "latex",
+ "nombre": "Latex desde cero",
+ "id": 394,
+ "imagen": "df5d119d-6485-4fe1-8457-4e51d78c795e.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": " Instalación de Latex e introducción al funcionamiento",
+   "descripcion": "¿Qué es Latex? ¿Por qué usarlo en lugar de MS Word? ¿Cómo instalarlo en mi PC?",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a Latex",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "KtF6jjdoW-vQH4848dMvlMwz1_1xeS8jGn3ikYCd6z8ryCIPB6pSD2FVlQKlCuQHOMHdfGE_BsLB85m8-0EGLRxPIgJZ5cel9tnuIbt16VUn_g4K7fT4Y3_0iZ0vAALLD5jNYrU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Descarga e instalación de Latex",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "3RGmCIpxW8-PmLwlXrMBXvRfXvlFUA-bgQSofw8d57M7gu3LYdakwFW5b7XzRVoIV0lXUckl29XCky_n1Bp5vMmpXvELnos4pEtSawCR8TJPWwQ3amT-deNdFhdkMKm-vPT-vhg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Primeros pasos en Latex",
+     "duracion": "0001-01-01T00:15:33Z",
+     "token": "mCMDwq0-a8AeRXesnK8Xfnw0wn_43nbjBV5yqdnwRZ1O5q2Yo1_fH1HxQf_qfWrafZk7fe2w5A_2yWqOKBhepQo1UBApdCtf6QqIEmTR0Hh1vhDQhCxVNFgAt24YaT5epjkVKWw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Latex colaborativo en la nube",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "wTsgbiDeWn10oA2nzskrOluR8jkQL8isUby1gN2GRyw9vCD8C_NDZfos522OULT64ExbbTsiaSHm6oohF9PNIHbGUvA9pDFxyrPkeGQ4-eY8nE6u8FuyNtZlVXq_TpEbx5yF2yM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Latex en editores de código",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "ohOkT_IHkRRllCSQBju58GfYUnIzdygE4JvCNTk0huFOejMGE8J8E60PmjRDUaiaYNpwqmqS3UrBeSLMx45d3c_LYHsEPtykYCxTL6SOK2iChOraSA9ezDMlcKQLkiflFv8c0hs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Manejo de entornos Latex",
+   "descripcion": "Conocerás las capacidades más importantes de LaTeX y cómo usarlas correctamente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Entorno de texto (Parte 1)",
+     "duracion": "0001-01-01T00:16:47Z",
+     "token": "A8_PYezBRAlJnvzhMsJ2dp1pwst-kwjtSP5_MuHaICNEim6VvUbJ7v5z4_93Ljeb2nLRWSwJNVxs6fRKCGFlTHGxL8ey1r3ES1Sat0KE_UqSl4DhH-3fc4TxEKzxTnqv1nNfZP4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Entorno de texto (Parte 2)",
+     "duracion": "0001-01-01T00:14:49Z",
+     "token": "4wLy3gZwE_ZL9Lrs6_HwXP40_K1nwoMU3Ccv3_3pakKnfJClbosJmbtexv7NX2N0ffF4G3mgoHWgtvPGQNhDStJS8Y_X9kAlaN10TtNkdhLUJ6G8hVvpE046mOkmwLTcfeCDnrI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Entorno matemático (Parte 1)",
+     "duracion": "0001-01-01T00:15:50Z",
+     "token": "8EzmkSYTmH6emZnHMAevK_d-7L2eW9UGHIxxqAMOCIqZAsJtwbZqosSaktjY1nQihgqZCNh4ipHZgWVHmFAobkwTqoxKLDMEF5nNl-7gk_5PWjEunQ0Eu3D3koDMvYjijDQZ3Rc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 -Entorno matemático (Parte 2)",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "iIoFsekR-fUGq8tuN19WgunIztfv1Rq9QyM3uVsh2xr2LXSaGrDT3RrjOnQumEEvMMwZ3gNrm5QMgI8fCQFqACdeoWh_zwcY0v1vQ3iQ1uhBzUtfDbgR7sU1Pd3S_NKTzA5cqhQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Uso de columnas",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "1zPnov2idW3FytAAygdmVrH5vx_DN1F-CUawJAeK5xKV3OWjGuYHnzVaNbxjZzXkc8RZYS_LJ5o6Kx8onb_Th0aW82EPzqnWh4NHgZ0EemXQj7HTtChlpr56jfNOqQkPeXct9Bw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Uso de imágenes",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "2OHqCdhDgP9Fk_FrDKz9A_HYZpwwtY68u716zZLdmLIaOAbAPry3TK6zBMhHdGF5Wnn4xQpT21dGoKGs8eu6YDEInI894baGbHi2u6Wsdx1X7WTbBmxoemmc5p3erAxD0XLLX1g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Manejo de la plantilla IEEE con Latex",
+   "descripcion": "Aprenderás a escribir una publicación científica para poder compartir tu conocimiento bajo las normas establecidas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Plantillas del formato IEEE",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "j8uWyXzDFko9FkNmet2hO4BpWfaudqdIxb9ymo7NJaD4k2pD_CREXlvwu2CpEuH8OBGSyG7DGP2cie0SZd7k09HFzSTpGu_Fk0bxrpbZwrBFJZQI-2Vd2_apdPXO7nexhniSSC4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Introducción al formato IEEE",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "c89xZnlOXTMRv2dVYm_eMLyO6eaEe_UZSm2-kdkjrZmbbUApAEDoASTKVK2_2a9pKaNsCal-ho4NoOc9mbcxfnilulGSdxoAQ0Kd4qG416D1XeqDpV0kiCht5iUtG5KPeLM0GNw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Texto en formato IEEE",
+     "duracion": "0001-01-01T00:18:53Z",
+     "token": "Tjsgb6H9Y18fGOcYoe4Ouv7SM8qpPouykufrmkSRffq6MX1zpm-6dLf-ZZMFPEqswaWNnR5ECSG0eVpuE6zxBrg-8WfFkQASfl3Y4K8gCQdBCF3ycj1lzwz2UXd4kIVlGW0v_s4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Elementos dentro del formato IEEE",
+     "duracion": "0001-01-01T00:18:11Z",
+     "token": "cpoarA-1ZOTe8FsOl9sYIuhUhbOOIEpNBn84q1ht9UTHhaq5ubTxA5hu1uS2F1nSJMZk7_XSCdmdOLuY4HXKM7dmV0pD6zR7Jvoq3XmCLfqTfdUFpi4bdcwuj390OaOft89JBkY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Referencias",
+     "duracion": "0001-01-01T00:06:07Z",
+     "token": "5N0sazR18IWrM1V4Kjk-uELw9N-nNCn-7ngniZTeN2omH1nGebGTUfCruS33fLUI3-KYDvVhK-iS3mFkuHzUKbgmIYNDCR8_m_H3IXirYnl0XDbrNqjpJA3HIneKJ0i2a_k_bEk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Edición de libros con Latex",
+   "descripcion": "¿Escribir un libro? ¿Existe una manera fácil de prepararlo? Inicia escribiendo tu primer libro hoy mismo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Márgenes y composición de espacios",
+     "duracion": "0001-01-01T00:21:26Z",
+     "token": "WZpzp5di7G2q7ioQGh1b1wSDhXMM8kA5q7YeDrULoPC8rh7bP33E8-LVeR0MxxAiTBat8NFP-JlQfr2yGiVITyxo3PXzpTx7aWj2-FWtBUIfajiLH0bml6BTqmCU9AM_m3_FmE0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Capítulos, secciones y subsecciones",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "xUSQ9yuoddxXuzQPxKDMsjetZ7Oh1g6Qzixaro23jAlae4KXltTpmTrxdNDuR9mbXEnJrdpIgI1EEED2oHp-YSoT5JVrWeB6D_U139j8ePDRtXq4GGKvio2UGkVr-jZd3Pd_7DE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Tabla de contenidos",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "mhJDUnlmj1VaPszj8DRW-MJHiitvB6mVuzNraYASW8J-o_SVveQpmZzawpvFphOmAi7t1cxCllI_3NJ1Bx6TawHA_XX4iMYCVqpdUeGW_RsTkjbKJQ9RQGgF2eLU9Z3y7-HflxY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Uso de tablas",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "EoLByaMnAcsjH889xPkvwVhNJchc3r2vDcD4-CSUTaX8gOr0UqrfBkC6vtHTJpQSGaMGPj-NkHXGw3k-pee3YMinE_zD_faNn2U3vpLVUu5zuO5zY22Dk_pc9StUhbyf_LHHxXE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Contenido en márgenes de página",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "D12j84QE2w34zaXCODT-sON7wz86_JWQavDYHBnBu1_cFuunPSXsdVoASocNwPFtkBmjj8BLhAU9DvO5EC3jUX3UDqQoR0RXgiX6rnhdJt-EjJK0QGk4CtHfE3kJxyk1U-KMc1g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-10-14T16:58:52.804059Z"
+}

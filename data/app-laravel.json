@@ -1,0 +1,233 @@
+{
+ "slug": "app-laravel",
+ "nombre": "Crea tu primera app con Laravel",
+ "id": 3143,
+ "imagen": "3bb833f6-d6f6-4aef-848d-922dcaa9402a.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Puesta en marcha del proyecto",
+   "descripcion": "En este módulo se cubrirá todo lo necesario para dejar el proyecto listo, para empezar a desarrollar las características medulares de la aplicación. Se cubrirá instalación del framework, instalación de paquetes/kits de inicio, análisis y modelado de base de datos, reglas de negocio y apariencia visual del sitio web. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Un vistazo a lo que estaremos desarrollando",
+     "duracion": "0001-01-01T00:00:51Z",
+     "token": "FP7CfBzppCExwV53MdbBRYg_OISSY9cMu51e0qxFeKIpZmU7bCmYndM5Klh_bPx1d-tAncmfO9eAo6_2Guj7MMQrXC7Ms0TgUR-qViKPJc0_iiCd2Deshf1nXh8ZHv-2O0y49yb1y_3AMIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Inicialización del proyecto",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "6_rNR_7lsl7ywbn6X4KMgkVnVXpC__0_ReF6-S_pPO-pddAZhWa2uwrq56SgX0ZDB8H_jQUzQctrpEOaQaK3Mkio5Shzys7nPHK5l9UscK-JWlbTamBE4u_j2sxoylwSZF-qch-q-nNf2n8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Aclaración sobre Vite y Laravel Mix",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "x9x5KJmkh-R0BsEA4lwzQvtNVgX1WWt4mCujDccFIjDy_Mt0HBQo7IG4Vm_qM5jbovxlmMlbZJ-yqv5PYU9zjfD4zUo_EVL7nMf7ka0Xz-V4vLc6LLEM48B4-Y9xEPs-pEqqf0ui2ejTg9E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4. Autenticación con Laravel Breeze",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "54MYSIIJ4z1nQbMjqVlB4HGKDFfE3bPn9C2DAgCCTuSiOegz_83Z6s7JjCbACIw8jf2__g4Cc6Y6uZ4tDi2225fQosqJkMG_h95Bs7k1qiQluLIhzzrlB1n0JfRYrZGC1M-Kli6iBy-odRM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Análisis de modelo y reglas del negocio",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "CBPa7IrGtnWIxe6_1JT4YFpNpKDDzDJHTkuqGe0LnMBv9-Ky7V5aCtUoYH8_UUuKL9CrwQ0F-EQqODjoGIxWV_SMDHdcwYGSkJqqIQZWBkOggCNJ321k4CPGu651uAlVEy8nMquMOeMVzvY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Modelado de la Base de datos",
+     "duracion": "0001-01-01T00:17:19Z",
+     "token": "5J3g8Kng_mbIr8n7NKQb2UauC1GzSprJSTI0ycP61392nnig0vm0hczeJ3nszoq6rVa-9H692QWW4F4u9yZGLs09IX1B0m20dUbX8cJOf9i-hIaTyGPqdKeeSk3hvfEiRRg8Y8EyKTovEI8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Datos de prueba usando Seeders",
+     "duracion": "0001-01-01T00:14:19Z",
+     "token": "ksTEo9QWz0F2c2DT-WCektrUM6PjRDEHi4UnD_dHvwC-OFFYISGT_Gct7pu1Umobzk01BRV4B5iDTk7RrUXHlbl4x3V1PJz9c4WjpZiWxgX89Wk-438ByYO7xhEw9lWdniGX8VLT-6ufcGA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Maquetación del sitio web (Parte I)",
+     "duracion": "0001-01-01T00:17:30Z",
+     "token": "RR6i6vyT089hjJn0s4uTx2gxpUPpitbi1nyuF4-Dwm_ydvNeGRS2i4em7nZDt6-uHFhALQhHkvbOntIBRJ0ArG8IE2C3ul1QcfyFEx8RcXA3CSOmrAiUOtNL-H4zYkflaJP-3j7dkT1Hez8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Maquetación del sitio web (Parte II)",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "pxIcQipAFbzEAaUAOhgY1F5ngBOe2992BAUfy1j4RkN2mFSYQu_UBUH8Mu_Z6bZAFwtE8CYVrVS0R0ZTanf7Gf9o9_qoC5x1VcKzRgkt0oePDFIhsHpXzxqi_MTLWyUd2wlIXLesvbPRCwk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Reserva de citas ",
+   "descripcion": "Desarrollo de toda la parte que tiene que ver con la interacción de los usuarios/clientes que reservaran sus citas y las acciones que estos podrán realizar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Visualización de calendario con horarios disponibles (Parte I)",
+     "duracion": "0001-01-01T00:15:42Z",
+     "token": "NTbN0a5B5pDCwMQB4xGqlCb5wdhy4McgQpNdzElCVGvb9XM9U5efc2t-7y7zZdWfcAX7CM8a3-_sJLKivrrOxwOAXl9hvaIyeAL6UB43TtjiUAmYlY8w69SDYlEWuAJbmhg33xKdlecK304",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Visualización de calendario con horarios disponibles (Parte II)",
+     "duracion": "0001-01-01T00:15:24Z",
+     "token": "I1BaZ3mgtDABO3aPGJAYmhWXJVVNfPSPiyZjO3IdS2O-mZlabCRs8Bs8hp12JHNH88VqTstwwrmnKPjKzECn7EDoNBEwtRBM2KUJeXmMRqW9Qx4jLSVSZ3UZQrr2r1SlEYHiYqe-rYolYQ0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creación de formulario de reservaciones",
+     "duracion": "0001-01-01T00:13:36Z",
+     "token": "fvkdZSCAP-P7v8mX_0fnIB2ITVOg087yOdFErWnDNCHgxhYuy2VA1EgNAzaUo5ESf5bRs4S7lWG1HlXD8UyfzbfUXwQippQeBbnlup0kySlkfyTyzIMwrrHAZ-wfWSA3H5hvEFq55_OCkkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Reservación de citas",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "yNKYvDY-hY8Hbsnq0XpdoGweVa3duPmFIna4zEHXP-1SS9aelay-mqWxpALK0PpZQCVypq4aNcAM_xeXSBhjVpTYTbggqO-QIOM3M7RdOnB3ZS4l8UyWZ9LOoNVIntI_NSK5KKc0aNgsof8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Validación de formulario de reservaciones (Parte I)",
+     "duracion": "0001-01-01T00:13:08Z",
+     "token": "05Zqie8qMvm_9acqxblYZWRNBdcRympiJ6ZUw7Ywqwpgmgz_LTtq4xa8cHApiwRaC_V5kn5R_fF3WSoqvIKszVQ8mSlATTmpE-apRCowlzML-pfz8KU_1wQMA5MyuVaKzRdW6z27EKvbqb0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Validación de formulario de reservaciones (Parte II)",
+     "duracion": "0001-01-01T00:12:56Z",
+     "token": "58fuVoAZRSpXbZjS_KXItLOfEokcuP98mztlXMOY8lFRN4608EU5yTe0kidyiPWA1SemG6aQLSHXyB1HugWUXZWhMZnc4P4h7Yanlf8h-vXr7_OcMdX2kVj-P9gkL_B7O_t62ITQMvIDzuU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Cancelación de reservaciones",
+     "duracion": "0001-01-01T00:14:22Z",
+     "token": "f6uOYSAuAs2E98lGuGDYBvxPKLbZeo33STp5xBItzCMy2wgzYeFKjCE7x757_fd36ZMOh4kkGaX0-jCfenzKY3IkLS5KNud6KTr4DD7af8n8yR6QBcrVztuMOoLGS7o1fcIgsQ2yrL8HUwU",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Formulario de reagendamiento de reservaciones",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "T_10ThoiHfIeeGoA32MLdEqkpEycJ5piCezDJMK3eKjncXJ3k3dM9FMWKvJdgmbJqsOOYC-iwjB32g5c0I1SD9R625_9yuWXuUsgWIOrzlGbgssKEDnYgzcCVrogfDd98TP5m7I0mES_41U",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Reagendamiento de reservaciones",
+     "duracion": "0001-01-01T00:14:24Z",
+     "token": "JmxUDlG3usS-0uwq5W0VJKZIj-cRTotw_I2mOJeLpTKnCpar43lxeu2dbYLVNhbj6QXjaFL5ZdApDV6Pdl2TELtNAMRSnLupzYunVOkOtfyyCHJ636NzcXXNS3w0GiXUVM00YPAgp-PVEA4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Notificaciones de eventos de la agenda",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "YvFAVWSkYEpeKutjk9a7MEcSTxeUpXz0eGNFptABWB3LDzPKiHl7gD0c4SrmqaQKtRpItNKyinsyIyGd02Ocj_5eAHqOosANqxVncPYuDL6f42qoS_QzhMGegGG375dv_udEbA652pyr42A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Backoffice ",
+   "descripcion": "En este módulo se desarrollará el backoffice o módulo de administración para que el staff/propietario del establecimiento pueda administrar las citas, horarios, personal, etc.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Visualización de calendario de reservaciones",
+     "duracion": "0001-01-01T00:13:46Z",
+     "token": "rJ8Ez57mX3bBYUdxZnVjX-JC-Luj5BLL9WZD5NzQS1IsRsPz21h1Guh-ZKEeRuIaAph2MqHLK3kpbXBhKK55XXtuZFPQHzIgFtdC_dcLGioND6PTbCGYiH9qJdmgjwOMSv-q7f9plqGjHRM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Automatización de recordatorios de citas",
+     "duracion": "0001-01-01T00:16:07Z",
+     "token": "RDUL_jJTMkDF2WZbWgz9BYhhuxN5J-aJQwWjf285_Zve5tOsqViGA58Cr1E1y3llB9oYiZN5ICqryIl5v0T6Wb5hVkVYp2MVY2Gl17y3ETGqv-xmLVQ2GYKGiXKmEtmGPeuKnppHgc9amKc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Listado de usuarios y  servicios/especialidades",
+     "duracion": "0001-01-01T00:15:32Z",
+     "token": "1PsDXW3Zp9KABTtWhHckMkt3LHGK-0aQ4tGYLCg0vb7LzQNmWtjP37SxS8PBHtAw95wyAYB3DBpKcmG8YW60ZRVxCOP9YhNgSDLOrlky5xPZL-LUjM4fDMtiY_ERgT_arQdtbZCGA53oImQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Asignación de servicios/especialidades",
+     "duracion": "0001-01-01T00:15:09Z",
+     "token": "FcP9-HZjfvCENAQHRjZcAEYXlpzKmYaqaKgoEfHm1NaeQOz7k8AS34lX5eh021cqdQTlRUUYBjZKucKzGWyjb9axWk3B2Axb3nEKk0Gg4Up4iVMDvroYsedelDC-uv21R_9q3OjdW1J-Vqg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Administración de usuarios ",
+     "duracion": "0001-01-01T00:17:12Z",
+     "token": "SEwuGtnp8Ws9rxCU4tGT7SWe2y4GTuiJYXlHrnJbEHg6x3nas6Rg2HSvOMM12pnllMrQvVaAknn4_bjrSraQbaFdN28nG1-WufgqwlGOFkx4sx9vibqEzdVLUHeMptY6_tV4uFz80rwYx6k",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Manejo de horarios disponibles para el público",
+     "duracion": "0001-01-01T00:13:26Z",
+     "token": "Dd0gBLBFTp6uqzDJl2Ti1bliG3lOj8RTeBRnYzw2gWxm_JSSRGTpCCdB6eXBnJXY1w6UgOET3O7XtN_qSyvQZc1p1syVHseY_JrZzdkNTb_M6SunsWA4o7VcEpLFtsYykbzXxUUSa-oYZ7E",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Cancelación de citas",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "zpfrdDl8kICObHlAwtViubx-XZ43rYqVAdrGXWAdsLuH2aDbJu1uuhvGW9kVfdOmdCwDR41amjw80U3By4C48yzPDxS91VXD-lshGkVlRKutSk1THLHu84BKtKK-7i7yQ8GsibevGgsejds",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Reagendamiento de citas",
+     "duracion": "0001-01-01T00:15:16Z",
+     "token": "icYf47FaTaUlppDc1xdZ6sMd80813d2uAmPCoNEJBLWytpHOJ5l-WjXsgUBnFKQ2zIoiiwJerVYri79o_2UQIVXvCrmpJclVrh2xrBESS8EUjzlIQi1atQzzWjeq1b5lAkLc60snmHS5ohU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Permisos de usuario",
+   "descripcion": "Finalmente se abordará el tema de limitar accesos a determinadas partes de la aplicación a ciertos usuarios, todo esto manejado por un usuario Superadministrador que tendrá todos los permisos habilitados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Crear usuario superadministrador",
+     "duracion": "0001-01-01T00:16:18Z",
+     "token": "TaVM8QcYvlMtbPWIIiSFWFej7pMckpz6OhvfmqxtnZFrBVvcL3G0rcXStorEeOuC2QmVcihkchiLaUwRmuVmmRgCYimg5MC0jfR0H0SMBSxX3C5yC_0oywk5Tvn_bFQz5DudcrP4fUuTdPc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Personificación de usuarios",
+     "duracion": "0001-01-01T00:12:39Z",
+     "token": "BhVSu0EBKN9NjzLvQJaW6lTUVNytuHE-MW65RFCidAdd1a1Yd6cqrZ0PDqtw-SeymrjU3ioC4EFIYxSoaNi0yysiyMMa9UK13bmz7dGGcoVnIq5HAp9vtAaHYuMav7PwH9TYG64Vq84opT0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Corrección de orden en Policies",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "kTmSJE2Vc3bmlSdTdO8SxSllagAjhTWSGiE-G2o-ovpY_GltuqNWJTjMyFdm7Q9XLae4O-2RX1uyazV5wnl3bLcMmRoKiXgY3jSWpqkWrKIquxIvIEfOYXNl4k2_G2ZnYXK_TsjTM0E2F6s",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Traducción de textos y mensajes de validación",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "evKS4ZIEnTzHsCu-UBQQ9-nlgmUQiiUcryb_vh84pQOpfxzrkTNfmXyKuUSgt3XL906VkmelIFcZepemh-Nj4QbCnv5CLAqxq3z6MwjDrW1OTwSCZrEXZg-ytTw2IrqwKxrEuAIlpQQPmpU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Revisiones finales antes de puesta en producción",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "-12-3AkwasPbNhM_EjPftyZ0pEfm2-nstUeSK5AnbCED4uQ6Ujrvmn6aIRqea61AAiEXgSjKNnNSh12SUDPRWbLP85jThDBCSW76ZZqa8eih-3U_bWC1M3ODUvxJ19knDRkQxgfnlRZBxWA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-07-04T16:45:54.549789Z"
+}

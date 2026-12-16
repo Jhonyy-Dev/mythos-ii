@@ -1,0 +1,147 @@
+{
+ "slug": "estado-react",
+ "nombre": "Control del estado y los datos en React",
+ "id": 9511,
+ "imagen": "448fc1f6-7e2c-47eb-933f-6e2f2e8ecf7f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Cómo se maneja el estado en React? ",
+   "descripcion": "Introducción al manejo de estado global usando Context API, entendiendo cuándo usarlo, cómo estructurarlo correctamente y cómo evitar los problemas más comunes de performance y diseño.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción ",
+     "duracion": "0001-01-01T00:02:07Z",
+     "token": "d07Nc0hWxNm2uYY0GtUho30jXNp_dSflQ1gSyeovQ_jRTNUKEEUTWOoRGiHjVwj3WoBZEGDn3UDnSQr1xyo3WNIoLeUjYeWtjvOKHdZpMKnEoU8dxj8SJTputFL610Pg2P-miyD2Q3Jm0DJUXA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Tipos de estado en React: local, global y server state",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "Cxipg8NqI25Tw_LxFCVUeJlxUIpmj17gjqvxyy8cZNW0aP5wsErmYpm9Pw-0yc8EBWf_vAZiOGiVmNGz-Q_c0d7P4z3y2xvSEG09gvl8CLFO4VB8RtrcLSs__gBvW34qCRFzObVXzgBJwCIZ2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Cuándo usar Context API y cuándo no",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "K-r-peogYVYzA_RgW95fV5ixDsWGufpa6_4b2ALthNu73PnTkmdchOzXHBGcTpKEXp8oJtkGiiRbv9HToY-aLC46nxVv7bT3P7OreeIzKQdqElBF0ALhzWvXUpp_hnfXtoQajgAwRMbduJsGWg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación y separación de contextos (Auth, Theme)",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "qYCZqdnKwFCjrUIsSPk3qtKAlSk_MtffzaOeR-BHQRyvWsMWn0PFLVZjyc0gXRA11NOEqXMvlE2KETsdQo6dyCxJnWgBpec25v0U3lTGmeAXlSuCsjmyijTI-GiaTjvNXRW8wOVtcLEKViFuRA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Custom hooks para consumir contexto",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "TGqeXrPTDwu30YmDbU3tN9hQhO0tKxjaQ1N7WP5z3caOffIcc-g-Vdt8QV9crm_mhorfPeEpNCnyJLbH9kkqpY5ep73q-3CdpQb25gUw3r2o_42YEETa-94jjjSShgYHWpAud9biw44EdoVrBw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Provider composition y buenas prácticas",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "ioifBb-P869zBPzdqapTItHG8KrQu1lOxbyCUWal93C9YYoj3kKC-uKmplizw3CgO3T4wDUVI9qh1L3yCpNEinpWtNtu-PwVew4SIZRYCH5IkHC-q0NDbtNCzQiEKFjEdfC9qUU4ytqfGeUPsA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 -  Usando localStorage con context",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "sSJ4jg17COng_e6v3KmrqVPerGgJwOOfXI0-su2squFiG2j8KVb9SdNSxwcE5futiBQDSoatFyCYz6fp7_PVN-dC7Uv67NjVTgP-ZoFOZ5vzYVPc3hXBnPEDMDQleM_wrH7BYdOo4HIxbOlaxw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Zustand: manejo de estado global moderno y escalable",
+   "descripcion": "Uso de Zustand como alternativa simple y efectiva para manejar estado global que crece, con menos complejidad y mejor escalabilidad que Context API.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Limitaciones de Context API y motivación de Zustand",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "NSb1KIeUleRJvwvxWgsnVhkLpgIyqs994ApFgeY_vEMHOkzxNLlt5oVDWDozkBS-qkugXpOAMYacNMKjpza26_WeOkTYarGw7Z0i15mluyUp8vI0Mg9CSRaiv1VTjbtWskJ8Pj3NZ5Xc-yZ1cQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Cómo modificar y verificar datos en el estado",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "JRt-AwPIM3YiWkD0JARlAcSWwyANOhsyphNB2v21GLFOvzDkxK4rn4IA00y3CN8HUKBKUTSvIMbtzMaYAe9zT_rhmYBxJu6x4d7hGx4UJ0I0rbu-kjpoZD-4Xv5-PtwAbRiJ7PkExpXvVEm3nQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Stores, actions y organización del estado",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "cNks0NRP3HULezfQJO3XPrYpV0_LC4D1eLhLKNsi50uhzCFeE6qy2OJlZyuNvgrVDOzMqhQYENSJHMUtGrraDfuknSrutWWlfxQVdIpa_H-bJ7oUWyNIPf2dn-RB0dQy1EyzgDceGof-Wd-H8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Slices y estado derivado",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "UnidJH0l62M4JQRC-puJlWXoj5ewAzzUF0FNVGwJxUe-LY5O_RHYGu5vL1VbHEIDe6QKwKB9_K4nVoOopamvgnRCP2MjJp0nm3-4p1ieGHbAAmJCoPlde9Dv1gMPQNkPlCLRaHWRub3TRbe1dQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Persistencia del estado ",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "9ljb3UzEBy8f352gazFn38xtMIocSsEZDoAtGmgXoe3sNXuzBu-OhEl3f90Yn_1zjV67if46vicx4kbuiGn4tSaNpAJ_fZqj8iuTqjTiR-P1kuTPWvZYb4lJRG0Qvad8WlcQPcDWy8ZscWtLKw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Data Fetching profesional con TanStack Query",
+   "descripcion": "Manejo del estado y datos en React mediante TanStack Query, separando datos del servidor del estado del cliente y gestionando cache y sincronización.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Server state vs client state",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "wgEDVrHrJcMf7ZY46wRrVcsWdisTeKJL4FRyvbQnHIT1Ux25XvAlcBKH50SFIzlG-o3FNj49AZZHubBFruIsKd-SqOn_-rQ-LzuaKjaZiDWy5IBN_tDrCQLNfZ89WMHlvXkafMy1a-QxNOpJyA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Escalabilidad en React con servicios",
+     "duracion": "0001-01-01T00:10:03Z",
+     "token": "1j99ebx61mXoUPeLqkdibEPkVEesdKoIg4a3nmqheC8LLE8HboLPjhiZYDzq3pIIRzdsIw1zruWFZvARa_ZvpHV_r9BlMVfNF0k1CIMR4p9lBj02ap9A6qCALycr1zHHs_Pd_U7s-yhBI08i3A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Queries, estados y cache",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "-qE1dXoEKlogKRg0eRmK-yfB5320OXFYT2AnXP1U4z17zEgoYoS5RB6qTJj1DWpYr22pIh_fknEHI6P_BM1yaPJDx3E4EE78OsCtQw7jFVjPTOazi87myyuSqm_hLrZalsYwaUgW23Tz3TB03A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 -  Mutations e invalidación de queries",
+     "duracion": "0001-01-01T00:08:57Z",
+     "token": "3Yl7PzkL3MbEo2Makh3ax8FL8Hk42lKAhKS-EbKaUuAuy_BRJy0RLJK6RZ1XzS-yInPm9BRL6A4wGpL2I_UBeLL15P2lmJ13Vg8LyMu1UQGymAEbzPOzXNp95pljuo60lK3RYNemtA2UYeUfFw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Optimistic updates básicos",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "6jEtdiL7-EFsB_xeWZ4WTc4F1r_AjrCKnwk3Wgxlx3jjOcjP8AU8mW_txytEyhMcL0hAZMwrMuhvE5nS1iuXDoIALawU9x5dW29GJ8Tn5ijR1Dqv9slVVqfNvmjqglntcJaZzngSI-q-b3HAtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 -  Prompts para automatizar arquitectura React",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "2X4DLl15cMfqCmJBO2NrTghM17fUJZq1wVxmfTu057WhtpQ50ltkUrw3w-Fmz-d2lWkQH5f6dE8mTygopd4TI_U7iJ83_d4WpeVZFzqOiPktpFa6OYHujPGU0Y7kfeYkKNLqGqSXfRQXFbp94A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Dominando el estado en aplicaciones modernas",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "r8BYZfp91Z_Ve4tSnmmiMtM_DOS6g2DwKjoJqhkbMDL8x-gd9u9nf8-PSIfoq5vNzVO6i-LJLG7xP25qeTugHQf93h4Z63b548uJUyYlUmTk0G564pJ3yf3BCnfkfY97FoCMh870iP8tU0wdOA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-02-10T11:59:04.530992Z"
+}

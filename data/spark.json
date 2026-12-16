@@ -1,0 +1,199 @@
+{
+ "slug": "spark",
+ "nombre": "Realidad aumentada con Spark AR Studio",
+ "id": 2350,
+ "imagen": "3023eb63-6396-48b9-969a-2c50a3819b24.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Aprenderás qué es Spark AR y a trabajar en su interfaz.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:53Z",
+     "token": "CLUDOYrI32rCkM1v90ulQudKHd7G6FiQcpNjfd73M3k1e2XdACY9qPccOEC27Rwbhx6KQxJ0kskOsLyvfGGSpTsaZ-zxDz0CIIjWkF5p1An46EwZZ_m0vvUFM-N2PM5D-7BP7cY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Spark AR?",
+     "duracion": "0001-01-01T00:15:09Z",
+     "token": "ACu97SCeLEq1U-6i90inthEYJcG6eokSBqrkJqNOk-JKD2mqDA6Eu8rSUIS2pYWVyllyLWPEmXA_KF0xkT_3R_FlilwyqTeIMTVemklwebmFAR_PchdqIv_wgpagggEqMkyoepI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Descarga e instalación",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "uXYNf8NLLFQY3GpiB1Tdo9x1DA7Rn7QZn3v7SKZB0ZuFuX8YtKZpZohNdTJwwXmF_vJqpXl0VOzBlNpCVa7sFt-5o5GtAFbV0ziWaL4ZilTc0gkhuQTVIvWRVLWk_qu7TOJhjbs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Interfaz Spark AR",
+     "duracion": "0001-01-01T00:20:54Z",
+     "token": "ZOQmrbISS_LyIU7Zbt-fz06ctL_YNRhyYGBWrvMaccZFaEfOqKrtCl5J3fo3UqsLFf2pDkciwYa6LKiItCP_T6RN79CAmpDXxDChMlqXLvIpCoYBk8qXF-1Mm7nJwQ343FCunMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Mi primer filtro",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "sFF_z7kF7mijL_EBaSI4vOAsMSiPrM5Tu4NYiONeOGzaMsaib1CodOmWFoo95_VrhAPWH14ugwPBU7MG3OMdfy6baei_2h-Be25IePpN_SIDeSQZ3Gk2ip2kjFlHSv5iLoB1fbo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Fundamentos para la creación de efectos ",
+   "descripcion": "Crearás tu primer filtro y aprenderás el uso de luces y recursos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de tu primer efecto AR",
+     "duracion": "0001-01-01T00:12:07Z",
+     "token": "DB2xJAVYekJ2vddh5SHqOqz6p7Y1e_wkJM3pb6tpYbbDoau7JIWYFud_BQkVM-ZNg9ZELqf0BMIY57kT441tk9g1URDSifO-MjK7NVzjoDYNA28oX0dIUJrSlodhk-NQ59H5j6o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Preparación e integración de recursos (Assets)",
+     "duracion": "0001-01-01T00:19:32Z",
+     "token": "TM8vjbikW6YxgSLshozz76oGHIqlMDH-20LcOOuSC-KSxKsRIDxhJWjSSZdFXgbOz97ojSLxamKZ1Q3UziwPWFLpSQuZjd8R76O3DpJpiENoEcZHU1itBInK9WjGO7J3XbfeZ0o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Uso de luces",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "iEFB0VpOd5LSgkEKK7i5_W9F_CSl-jcBDKa4SWnPAN1XFPqOeQgMe5kryaB2HCPNHOanHQkh9Sqs46hvwtFOLQ4sjynmwerY2NSPLIKEqbNyY6p8JeNtuJUjaAPN8hJ3a--LY-0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Efectos faciales",
+     "duracion": "0001-01-01T00:19:41Z",
+     "token": "HtYUn9sscMNf4oAItPLcHGZztT9JzvsEIl2Hu_PmPNbgIAXNXNkV8xG-eBL8nal8EQy9PwBrvzWuYKQtQa9qU_nsKN5ZQ0bQRjV6eXWmUmzF0UUlAK6ga_gNM53U0IZhkWCR9sc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Ciclo de vida de los efectos",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "taAOm6g3lPClw-5FYEzpPe6TytIpuSX3M-6IRA0E7q2rtY5pyD5h_FyQwQCC-6Skw6WKE3c32DFUmSSE7NsZjCWEs7EXPuE_ORgs6dOApc8hZDjKYKkQW7H0QZ11MJZJK1s1jns",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Configuración de cuentas",
+   "descripcion": "Realizarás la vinculación de cuentas para compartir filtros en redes sociales. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Políticas de Spark AR",
+     "duracion": "0001-01-01T00:15:59Z",
+     "token": "_jNUlhcPU2tCeqzHdvR0IXuKFW6OsbxvFtX6ZtvXhw-H8bJKpusLsvKkc4garhivZ2Yjglt3DmNWiPgAyXtmjFX1feTIw2jif8wgodwG91rTjLU2zTUplvjEYskFyCMVcXUY4go",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Verificación de recursos",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "D27cTDidWOdsWdLSNQVjgPmqHiQ7EkfWl6uUWmTC5OjILO4eOTuo0TRdJK11rMEInj1niDIePUkAEHjEUjJXrr8RwOTNjeKOsKQ7z00foklbRQwM-fKrOqiLIPJI7tEwvZvGG8U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Vinculación de cuentas",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "W74JsQI3LkKpdPZKfaF9BD9JMp3uvQQKHlMrVtwjyPek83BXulxWaAwsaZFTlRSDh9T-g-4_pnXydCzmellmJE_6I_jjqBWmC5QMgfGYGw_UzjAq1GX2i1Sci1687rYe_lXPiOo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Compartir el filtro en redes sociales",
+     "duracion": "0001-01-01T00:15:56Z",
+     "token": "QyOla3khTm_YXF4RSIgA7rqQZV5Ka-a5KIxHc2lZ5_zncCqjE2RcoOAB3xWyvQvFMoWCvzK9F9brzC0-smXk8u6yUCtbMqDSOsxO_vLQPN6VcFGrXRPm_A40Zl3prsp_1DuGjg4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creación de filtro",
+   "descripcion": "Aprenderás a crear filtros con seguimientos de rostros.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Seguimiento de rostro",
+     "duracion": "0001-01-01T00:19:27Z",
+     "token": "uoohn5AmoAu3vo3py9nXSezQUp1FgThA0RLlEa0HFuewBVCkF2eHMwM3oWocnqIc41XWAzBc1nvQ3yEzKSoruxMRwyT5JRtUkH2e3gQRAUSvk4Bo1SNwSxFpfnFyKnjFsLuuFC0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación de maquillaje",
+     "duracion": "0001-01-01T00:18:58Z",
+     "token": "y_J7eONiSz8f6oFR36nJMdUR90pTbYaXEb37jPqw0xdP0WogYbH5gxAGvOx7AySUc89UIZHBHSzf0Pf8yYHm2juOgIMf5E9k8t0xrm7olBy-T0WgLxmIxQqYoDVNyiRAYQqrZpc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creación de sprite sheet",
+     "duracion": "0001-01-01T00:20:25Z",
+     "token": "ThQ4gH07bDaXNZqdsEfVEp7gz-Zo_slIDbw_bWNaV6UK8VbA9N0XzWetm9ES6CKMD1r_N37h64MSlXJuQIePsDyDMBDkeHcS5JB1-YFOHaT5aQE8dYKzITb4Gg5nKVlbRtF3j9U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Uso de parches [Parte 1)",
+     "duracion": "0001-01-01T00:17:26Z",
+     "token": "iS_q5BqbNNc0SYiVLAAxgX554jYcamNdo9CI8VSybov1rTJDuNMnGqsCyByJIdY1edMpBwsmwUtcffdYTDjb4yOJtbnvo_R33NnR9Y4Ocwumd8TLAnbhq7o0SHWiMXBcU30kU5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5  -  Uso de parches [Parte 2)",
+     "duracion": "0001-01-01T00:09:43Z",
+     "token": "qxieUYB9bqsEcNVRVCr7lW5hdg3amYmtYQv_Vxm2YPfO3TANedZnVwAes-3zSD0Oa6sntDwX-4b2ElpfoCtQ2vCIijhpew_1knptNIa2bDZcMWmHZKjT9gFpSYFzBcFkqqfc1YU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Agregar fondo",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "vkOTItXQaB_kF-v4CICnJIoYC-yoAKYWTQ6114RvdZhMGrQi_edoG7sqoiREtuFU6_joHD5Lg8PdM9vKkVZ-PVoL-LIDjQ6bR8EIjw8T4QJS0Ild5GBaSBu1ea1PS7_-YecKOkE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Configuraciones finales y publicación",
+   "descripcion": "Realizarás la configuración de efectos y la publicación final en tu red social. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Configuración de fondo",
+     "duracion": "0001-01-01T00:14:20Z",
+     "token": "IvbK04aBEf5W883y5hVMFIhszk4jjt4CzG4kfbBrmjqT2AU2skEkPlqc_RmE_YSSxMkuSWgnGZQdUVLorHDF-JSiGtxlKEFBFzbX8_uxOOg5c-c5g3GcytjXoGFLvpr9sUXtPlI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Imágenes 2D",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "k8vPWnbNTqpYk0IsghSEpqX1tHevuLdEFa5fb4lvHO93JOKwyhfShG0AMCal_Hz-rlqoYeW0OGh3HnSZd6JiRDJuwFeBPCTedazzl1O0INAr84ft5wAC4KITIrMD-mYik-noPkA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Agregar sonido",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "L9VcnJqvriolQgQwq8zKZIC9kTTF6zEpOTcuADSqjbrGFolqDWb5vES6AWsbd1eZmwbxrE2LerOk3zZ61mUylHJgqt4uuzQ_3bjcpRrlSk2WKJGI6POq7faQ7ViGg1Yd_TO5AkM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creación de ícono",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "xcxQF6rHj2cXPkuxSBHO9S9QMAWu227fzN7iiIWaJNm1yPNz2Gl356K1prWOD9aeHTjFV1dcChgvyhZYzgxSa9cpmS5YlyJRJlmA-UAG_-GG2LCkgqC8bYcsGoGMR2GNhP1E8YU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Publicación final en Instagram",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "R3GJyiH6NDbCZGov2rQYjFs3sL8wfs-Rjo5YRMV5u48yo6RTYEUoc-d0EJy4lahn4xNRUfQ5M6Qx0IIitappO2jLkN3hR45y7TTT36CuUog_vyNMHQlVI3c1JuGkPbxJeFhLym4",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-01-18T20:47:59.947023Z"
+}

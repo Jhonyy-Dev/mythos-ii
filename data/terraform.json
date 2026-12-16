@@ -1,0 +1,247 @@
+{
+ "slug": "terraform",
+ "nombre": "Terraform desde cero",
+ "id": 7597,
+ "imagen": "fe14b8a1-a743-4243-85a8-36f3d8b98857.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Terraform ",
+   "descripcion": "Introducción a los conceptos fundamentales de Terraform, incluyendo su propósito, instalación, configuración inicial y las mejores prácticas para comenzar a trabajar con esta herramienta.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "RaVBXHpZBjW4MzF4GH5V1BeBEgPgjqB4PqJsPmgvglflmXtHrLcVxtWTeJrvgDp6M1Ec0fjIGe0rObA9VHPAyHFo6hVNLC3__Ja6GtzvGXQopATQnjwAb3_0aCiruCZ_QKcUNctMIl1v-g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Terraform?",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "ylo14364yKlLZ5Xtyv39qOcHx4EKhDI-0k5-3SulrMj8isJwYaoU4qunfiIHkEZeNHSaOin-AvWV7OJUC6QleNHZJ0GwvJmpdIhIVKdzx54KZINu-Bgs0ymAvofsU9aWsk5Kf77dxRtfOg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación y configuración",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "1S92fz17H2UqntSzP4iyIrACIA2zO-TZ02oNPoPDAu_jnAHBkWekkoIBAXVwvPg5_n84fWYFkN-Yfvs0094Ahf2HZJ9Z39IIhdyz1BABdWqYYTFDMRHyb9xPujFJ80WfqGcFgq7LLtcSxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conceptos básicos",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "2ZassCBP0zZsmQaU0EBuP12NsNpGE2WfiNMj6MSwON-qgfqyc_ya8hPZEp7KWp-3gZgabLhHAv9Ok64gscZofbai18QtaozJkjs1_WONkAQYUhcfpBQztna5sGHyQqChKyynQkbkHOL5Hg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Inicializar proyecto con Terraform",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "DIcFOftEvpsZGTORmSERXl0JJnXac6bJiMAdA-QSJqU_KRdpXIzF05Z43USsAhk7GMrQepDVS-3nVo00Vp9C5QbdSwKOmegWXfeCMFTm6ulHB5qlOu-UgfNlt0ygfv20txRc6_0IjzYPlQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Buenas prácticas y gestión de versiones",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "wYxqaQuvbamJLdLPTaNo5t9QGvaI9MiBAQ03pzcRmV6XDJJVZqQXDjb3XyD8cBiuAC-EZcJkpYovpnuUlUI7EAfFpaun4e4I8iKaZcPHu9knvdRYSBt2oARxcLlsXbwvepV_ait7VlyzaA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Mi primera infraestructura con Terraform",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "-3nNvWhG10-mxt5o3ZYEr8KKMXIFNNNH66Cgs5-EnSJ-xOCNNZmn4ZsgubWIPs80VTnV31gf2DOqWuGGd4UaF-vh3Qv6zuiFiruR4GTVi_HRBkivjxdpTShxlx9ZILA-3_Z9vXYx3CSbcQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "UBcif06w2QOLZEBh_k0VXd-NOOSf3nNbBvW6Kykm6RhRJx94Cuor_gy6Yqd7xYNKP0e5QhWa9Zu1jdl2-FrNFEjCdfuRAH0dXe7kwKMISZ8yibJcwyc_EWnBuUwaqSwgSczFKjfPpg4D-A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Proveedores y Recursos en Terraform ",
+   "descripcion": "Configuración y uso de proveedores, recursos, variables y dependencias en Terraform para gestionar infraestructura de manera eficiente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comprendiendo los proveedores",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "h4ZweZNRoTa_JlEIGSxHXAXaYUXZuHPkCStWJoGJzEs1IQSmFlb8TT_e-DxPdQl5iG-wd00K0MxmsovkxlJqCc3uY6xhSlVxfHClmTj82IMwn5CZgTznDP4WtcW1JisLNhy5Wy9ovXFzhw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Definición y gestión de recursos",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "J1fdFK5DzCMqaf7Id48NKYMsslA_DAV_p3DQyTw6vezDNWUt5BLciiXwv3IZz_0Al6Q-vHSNZ_FjxnrxadIzgTZ65zZ9ALtueakr_OFZIMbkrIVSbOnv6vR7VhvpX5f9JtzZBSRNU3EsVA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Variables y outputs avanzados",
+     "duracion": "0001-01-01T00:15:40Z",
+     "token": "10-bp_gCk4-wlkZTM0G0b7fDUcfdEdug4rLaoK_kaQ8MeP-xcYtTpFAhlXLMaZZcxjfJjB0B4ywLuGATNPuU1orB4y3_BcFVVR5bmz0wi09NEwd4ajc0YLsljIgzTjpMmyGatrqDPu2-ag",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Manejo de dependencias",
+     "duracion": "0001-01-01T00:16:45Z",
+     "token": "Gb1EYpYNXARQywUjmFOoAFbAcFs8LMiQ3AI1Th-yHxpPHYOptbRvHRu6JX0zMyHjEfYgzY7WhSNdd_BT2c6qkRoOZZN9AQzPPcaBP9CEP5KY_9FF5coo0sLUVi7rjoGnFSQ-TJX-cBGxxg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Data Sources en Terraform",
+     "duracion": "0001-01-01T00:15:28Z",
+     "token": "kCWCTqsQtQ7X60iL89HphhmjXM88-sv9QNcS1EPM2zT95h3XuElIWjtYnkbQ7UKujfGaIhSbpNw_hAPIZ9s5lmXt99pDeN9mPq1fSF8r-uCchxkBv2JA1wvuVZqwfH7R7e04iQME4KuBcw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "4IFruToVuVwFFsotVekVdkz9Ckw9f34KRBYAsy5ZkpAn6vDkIKgDVGo6njO1hhHyZqgKR1lJZK7npKIyFMKuAogz9k7fanbl6Y0ovO3_9zMRFpVH-JikS4fmNpniWmi60k0gk_9dXVcChg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Módulos y Reutilización de Código ",
+   "descripcion": "Uso de módulos en Terraform, proporcionando herramientas para estructurar proyectos, fomentar la reutilización de código y mantener configuraciones escalables.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a los módulos",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "DaWvGhrV8DRNNOTBzWPBjXB6iG1NwhjQI7LJMmYkFgUW6vRK2lNUPNMxvYtaQOuzsb-Fxu9s27YFaszeIHQW09vGU1QcvbKNyDSJfvchbx2ZchgITwMpmEQFSnDw7-yTUt3e4sK0SjjaHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de módulos personalizados",
+     "duracion": "0001-01-01T00:11:50Z",
+     "token": "X8c60g8zeuUEejEJLN5SNoxXLu7liHfL1AW87S4s1D51FRa5GXumC6Gy_gon-R8bJVz1r3sVGmoB73PXkAUcTq5M8_QYHZUTn0QQ7EzqTSmIckDkAODtNudRYBueLwJpMJW1p0_thydnKg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Uso de módulos públicos",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "Y0wsXj-y7vprfA6a3WqSkIK54kR2a6w-dr2a_WrqgkuCTpr3SBdAQlGQyixMqctRCf5wHqY1t0VIi7z0RA97WIfaJYJsbyK3Mke_6wUYVhzYYwua-41Odjkj-RAOd1z4OVmzITKUyvpp-A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Versionamiento y actualización de módulos",
+     "duracion": "0001-01-01T00:16:35Z",
+     "token": "m3x4AHkH_Wtdd2-3m2jVroMjk-gUvwHo1H1vZD4wGm1qPrd25AWq0XuARvqwBWekiqJVElfWWF-q_uEWBD-wVwqIjp1J8dZZ5_PL7SkJvbUCg_ujDo8GPFFvTrDIqZhabr11dz3ZJ6EskA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Mejores prácticas con módulos",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "IaPLc2B7B7zlBKqAQJNyVyOSheI4qOTZDO6jLhgMxoTFgm0C3fYdnh8WX2UI5H3ZBoLlsK7x7EVpopqY8Mk_XNDS4r-wlnr2wnAAPt7UdYTyXnSVSYVgVqIIrAIAvj-zXuBU3ixH-JM8Zg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "sdCvDOwQdTdyWkq-w10BRarx9lQ4u5fuRLRCFEs4XUKwZHG_UpgdpmmVVuzOLdpdHBYOBxrrjsF5rg9KP4gQVI6Tsr_pSm3x_QlHydGTLbmbCvi2DacL_hgIBEF6HE5LFHDgBHMRW9V50w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Gestión del Estado y Backend Remoto  ",
+   "descripcion": "Administración del estado de Terraform, explorando la configuración de backends locales y remotos, la migración de estados y la resolución de conflictos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - El archivo de estado de Terraform",
+     "duracion": "0001-01-01T00:07:49Z",
+     "token": "42--GEVYkd5oqjZTxEdYqyyKnuwV5GjR2ARIEfLPgI-Gej5bcbn_VdHPJvZr8pum8S8Bhva_l3iqWsL-qnoFDxFoKoCcGatbs3xFuynX-_r565g8r4cZt73_xxjL85C58p9BIIoI-55FGw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Backends en Terraform",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "AbnPvLyD-QKc3MtxUtFgr-bM_ndlNlg1yJ5l8mBmya1mHOiqCaNDlK8m1lY79lCHRGSE1eH2eWVF__o82zC1ILoVvG-3WNNRoEJHkPmJzV-OOhZD1lYUjTreL-JA6F_Nfb1idE-wPLZ13w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Backends remotos",
+     "duracion": "0001-01-01T00:13:44Z",
+     "token": "5VFIoiYKthrF-oeoA4MFK26G436RqLJ28bPSIHTDUUX7ISqMaoLhpRcjUrFrJKybnVd5MK3LiZ4kn-d12EroH_c5S4cqecQQbrPrODHZsjloW-FciKDpVFJNKNZtjpZIk6Jc2NuHFRhFag",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Migración de backends",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "bDTTLMnS9987Q6ZpUfj4n69NKyau54wLPe64Nlw36Lw8FmwUlAkjdXZvBoAqVRbwykmdXMf7ubR6nq6Jt7h-KveWWcxpPMdPwoMGrqM7Z9nWw-xejOXNS-alznTvH1pc51szrOr1h1wWWQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Resolución de conflictos en el estado",
+     "duracion": "0001-01-01T00:18:21Z",
+     "token": "T9Qu8Ix9_XiprwSSTp4MB4ltCW4vLM4SjyX3LB102sAFaxJ9U22hTmo5XDqhEbiDsWR0Vg-K8UKaS4Senz-PDHZcmWtM92XSNjzCJPlH02FOqCtJwITqlXObbCJQfP9F41QhXpznoCzJBA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "8xyfTH_hy2iS1bFPp7-VsMuOLWxouQK57nmf1QX-aMRnKw-xVmdcFVrQjyVnLxLdJpPYmBhVJWwNr8rKQIV1vKVM5Z90jJiP20vZmoLgtyTPO1WYhEfqiOQzW_msRVYVRefXpTeihecpqg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Integración Avanzada y Automatización con Terraform ",
+   "descripcion": "Herramientas avanzadas de automatización y monitoreo para optimizar el uso de Terraform, incluyendo CI/CD, políticas de IaC y testing de infraestructura.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Automatización con herramientas CI/CD",
+     "duracion": "0001-01-01T00:19:56Z",
+     "token": "GXFZ0YqRU08xqZBwPZIsWB0DDwmOUzxmCMPKGnQyCIY8JT6QeSpOohgECnzJ0KcBzO17DgZFslSl8uJqoGUPtVjsiuFFR9uyL_iOg_vYtpGKU3TIBOkdDeGelgnOoBHFjw_4H_eRbSeaRQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Terraform y la nube",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "68HhMvOnMNLZTLtwM6zLPBnhwx5a1wq0CcV2oz-O0vZRci18i_zpo-cj_hu78By_dJtlXX_xGnehQ0-8pkokDaPb4Xl2hyyw4iD1qxjKtJdy5c1rNu3A8WFJDJkaA1dqsfzIGAOxS34OZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Testing de infraestructura con Terraform",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "Pg6e-Y6PN1sCH3Wp9c7JzouW7IxMqMvXfudPDM1dXDgUIZdM9ApiR2uy5LVaZaUsMTM9CHA0rvah3JUJsplCtvZDA4vpHyzII4ND8VMIC7OpEJzu5coU9FkxaoVAYyBvDkYG5p3PdzDpwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Integración de Terraform con herramientas externas",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "LNZXA2qj7lUKZ24D025vcy-dFDHBmnw9vHj7sCHgSpG3Ci5Kh_jsORzuo_qsmJjyvCcJd9kyvK0RHClnmlQtUpKNHTAH_41mdoGNU1m6ao4ZoD6eP0pu7IuoctD2tsz62OF3g4PZnrxVIg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Monitoreo y mejora continua",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "GJ9jkZBWoOYQdLsSrNR-SLzsc6IOJkcjd1QKIibSAa2CfQiRoTeMp5AMxW3SEcyzcRVBADVIeV39d2vjKQHLaPpdJuGJM-ttajQqRCjjRctt-AQl3B5TLnD1BEmU6jbtSvy0ibw7vEPvsA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Recomendaciones, consejos y despedida",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "zsyXY55yFaHNIZvTaEwpoYu2B3RL5cf87zYlDLlK3dWIHv805TdhWTwOQvH3Uc2G2DxOnFRvWnmQn7TsFkYqefiKe47AsO90CIN5vl-b1_Qrz58f-Vjk6pzB_dO1u6ItS-Zuy7daWZXSeg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "NN8C0rh-VcrSE5L0J1zpcWfZgbJ_EOTvYDVV602IXiiz8ySYRo5fESdaIDvfovT3rpyy8onIugrAuanmZtEzvHkMfZ_EzZjHt3bzIgzGMRbKRiYh8eHJAxuxJGzIBUunU-qZjQFFMnhGIw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-02-18T20:34:43.797876Z"
+}

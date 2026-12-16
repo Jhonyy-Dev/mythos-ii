@@ -1,0 +1,169 @@
+{
+ "slug": "python-datos",
+ "nombre": "Análisis y presentación de datos con Python",
+ "id": 1360,
+ "imagen": "1ef9e79a-7f1b-40ab-b441-02d782b2a23d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Alojamiento de Datos",
+   "descripcion": "En este módulo aprenderás a crear Arreglos de datos desde cero y  además aprenderás a importar datos ya existentes preparándolos para su operación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al ambiente de trabajo de Python orientado al análisis de datos",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "0qC5HJXf53Zr3JAgF7cb2iJjbb0ItgIZeATFhE0AhMbFnKd-pZ2Njyd9FDOjVfDUzXu6oicbB8KCMko3IpjX98SF6tZM4GOmYqMoBjRT0ho0ZSdeMahNNTmGTOzpZQBDefwFNoTUo0CDqjGL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Exploración de datos y correcta ubicación",
+     "duracion": "0001-01-01T00:14:07Z",
+     "token": "trBpDtrZIoPVv3D_0YuQDlOqiSzHx6fUZvi6fC00FZ5K4rySR9jiOttx7i1RDRicbKJG_Kgzd78pb4tugCFTN-iPjmYE10FbB8VeQqA6lQs9E6MLq2Kv6dGrjmwmN_vlfGjvT_8DeEL_uL2w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Localización de arreglos de datos",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "5ehIWaVVSXhxCDD5TzG-rCtdeTzSs8mCFKm7edLXGhYAEEH_8W5RXzBdflCkBpInxcdls-vN3AqyY5RRsgE3-Q6X5ZeSVmJPa5rgJ5txKHjd2IjqY4pURlNX3NGLCCY9OE0tSCl4O3u_d_VG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Importación de datos disponibles",
+     "duracion": "0001-01-01T00:17:11Z",
+     "token": "Xv218mwPeY4drMyxvvjvZUQT_RNuuecng0OIEXrssL83lpEZerbTYrqqjro9BiU2SvPahJt-JcUmDq9HsICIiGvRytpXKneGRd_2fn9yif-kML5xnXLNZIee42XYavZsIybL3h7VLZXKrZ4d",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Inspección de Datos",
+   "descripcion": "En este módulo aprenderás a depurar los conjuntos de datos que previamente hemos preparado para su análisis, este paso es de vital importancia ya que la calidad de los resultados de nuestro análisis estará directamente relacionada a la calidad de Datos que logremos en este etapa del proceso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Características principales de Arreglos de Datos",
+     "duracion": "0001-01-01T00:13:26Z",
+     "token": "65z2E5HS1eLvGjtalSNT5Z7g1jh0WomG4yRcsgxSTb-EmcxPPDHBBZR22pY9nGdOwStWcMPiL8JYPF4DuPtFl5jHXLXlQdzDEjYnTZvA1Wbk07DSk9fbMr3AxBFTvW5dn5MuKdVp2rladQI4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ordenamiento y redimensionamiento de Arreglos de Datos",
+     "duracion": "0001-01-01T00:11:39Z",
+     "token": "TkOFN7KF36biEsSXvt4wC-FVrHAEzv2Z6JEH1uPygklaqXdtxT7mKChOGySMcLRUaTBydynR3klDHjo8CzsZy6Khqo8rmxwUT8AjugeSI62pqaP9Yj0HrQpFc1lQrDT5nlQIMYs4gECubF_k",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Inserción y eliminación de datos dentro de arreglos existentes",
+     "duracion": "0001-01-01T00:14:59Z",
+     "token": "9Bnh0TjyoDt-iGiJYy4FytGrAATzVGjWlEufq6Y3oSgVinuAXH6_8ODo87zO-UCVEG8PSaCC4S0wFj0-przOWP8LMN7ZI4G8mPFvT8eHB7DTW1LegzdrQkf3JXQ71n-Qg1-Ca4Jxq7imSF57",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Indexación en Arreglos de Datos",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "D4Zda8yduzUsO2yj0bNFoDfl3QWsVcVh0H3Bo2O1Uo4iUq-PiI2gOyyP2b1dRgyJFJgp6VbZez7DYkxaVVrQ7xZVjKzrs5C9NdkEgVfXGsyvVWE5vQ6u7AiSovX3m2ZAmMTvAz69AUpuqcw2",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Descripción estadística de Datos ",
+   "descripcion": "En este módulo aprenderás a ejecutar análisis significativos de Datos con Python, utilizando las herramientas de análisis estadístico que nos provee la paquetería NumPy y de la mano con Datos de importancia actual en nuestra región Latinoamericana.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Búsqueda y obtención de información relevante para el análisis de Datos",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "qrKOG6lrfNaK-7-en64wobMp3zJxMfnXlCFNI28s_fwgDje_ZbYIoHNHhG0GvT7QYdsumoWKP9mKL_VLMS2MA9Ykz6JEQvSGM5N2HBKbgjgZ85WSoaLN5GHL3O8yoASoXwtLYtb5u8gBho2V",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Media, valor máximo y mínimo de Arreglos de Datos",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "qPJmuPQyUvTfSJC5etFxCWIGLV5FZImRuGo6skvlljJbpdByqGDcW4lt2R51mHVzkfv7Zc0DTxQ0qmUiteN3zVK__03zwCOBL6MHgt5FxL8pCfusk6ecbvh3VByXdDZWNucRtcw0H1LwLNSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Varianza y desviación estándar de Arreglos de Datos",
+     "duracion": "0001-01-01T00:12:37Z",
+     "token": "pgc0vGddkzs2vTEMw8mn0c_F375A6FyF4mwm_uEIb4zow-4mfqGmdpN9DnygaozdEc0WfgkmkHYsBnSLJOqj4I8kFJ7vbQEZSDKf7NY5olRRWxD9_SyjUfsiOmjU2zspcnCt34SQwK79tBhk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Ejecución de operaciones matemáticas recurrentes",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "59LW6b7j67qDzc2fLlA_rtBmThfsBpRyWGukpnLGOWO9taP80l7rDUhdAPA9j7-JbbqYQcwoyrtRVwz-1lrn6utjpzSkB0iRFTq4SrWklIkaTedGt5nSbE8S-oxb2kb-pyyoGxEVbJVFUNTn",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Operaciones con Datasets",
+   "descripcion": "En este módulo aprenderás a operar con Datos previamente depurados, estas operaciones comprenderán dos alcances distintos, las operaciones escalares y las operaciones vectoriales, todo ello con las facilidad y conveniencia de la sintaxis de Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Adición y combinación de Arreglos de Datos",
+     "duracion": "0001-01-01T00:17:52Z",
+     "token": "EKYfQhVwff5x19fslPNsbv847oy6LHfJMH-DmFoK4K8a5Hh_B9LtjGEX2yKXgT6NuOkM25glIiexV99td9kWoYG1Nx8mHDqqAVsFjS8u8pu4BTCSKpk7QNC7FjX3Q_4F2CHxSREyB_WIVEvq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Agrupación de variables dentro del Dataset",
+     "duracion": "0001-01-01T00:11:37Z",
+     "token": "uOFMzGSQNWEHpqAIcBz3e6q7h6h6RRVgcPAFnumdCuWouCX5b6Dnrv9ocJH8zQuL6PDbwVWR3dfTRN2YWhFz3S_yiM0jreQ-NJQy4uXKhLGp8rCAFQJ6VkUFPo5tIxJ0d-GMTZ6j8RKwbW67",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Operaciones lógicas con Datos del Arreglo",
+     "duracion": "0001-01-01T00:20:12Z",
+     "token": "96PimHNik7S90MmWK5J-Syv-dlFnKiuGaqcC965M2vaVYf6OAVTXdzcV8Fge0U2af80lRoGtqrTR058_Z8YXYUxgsS6ONjDwPdlcZniBlp2uAXy7fvhst-cso4lP-xsVVhVC0OZK2i6Sy6ud",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Muestreo de Datos",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "jMDDIIi2F88GtQDQWcYIvnyx5xMLagVqlpRiBtzuHwiiGUec8KENTd8AzoQjdM8mKmO5qvoGUhv_LD6V56ZMT7yFWWEY8q1DkvWoLXLYaV4BuMC5dUEVJXRuGE_rxhVHf9pz11pVu1bzsEHC",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Visualización de Datos",
+   "descripcion": "En este módulo aprenderás a graficar de manera precisa los datos de mayor relevancia que resuman el estudio realizado previamente al conjunto de datos obtenido, creando así grafismos llamativos y útiles que den visibilidad a la importancia de los Datos estudiados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción al módulo Matplotlib de Python",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "GkCP6R7ikE8ue5NLN1jLRn7ziTN1LMZ31UAsGVhkINIFe6gJG2Vdq3OV4n2FBKDn9MB9x-xnpXHVofTcK6vyCylLHukMosxDwD938Zgc-pCaJmKpHwOFAZ5UiJNRz1IxygsiGZ87CxLAsqMN",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Preparación de variables a graficar",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "raWPfrBQdYFYx6crHK1Gciek9nkw0Q0RKLiN6G-ne9r-0c7qVi7tRNnTdPmoGD0ebxUAO6lu8Pqnm8rtHRoid4bXBekxRgHfC6LYyQH61Qa-uwkkCCPFAXaTJ9uM0AW38tpxak2FVpwmNfJM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Presentación de gráficas aisladas",
+     "duracion": "0001-01-01T00:23:34Z",
+     "token": "WM3xrQIPr_0mn7C2ywRLrP4eOywZSJ0L0IgLseA3oRtBCkZYMp059zHP3q3g1h-sHfkm5p6sGOzDAqUfVVCEKre1srtE3XTOU4xxod6IK2SC3cVW6oANRUl_I47FwcRdtUWVI9Q0F1tCxHtT",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creación de arreglos de gráficas interconectadas",
+     "duracion": "0001-01-01T00:16:48Z",
+     "token": "U_L76vn1_E09Awtt6SCS41vAjp0U50wD9Vdqedtjjhh47itbwp51Xep91mliXl4jaQkQW4x0YlhtyIqd3Fa_LUmWOFW_25GwlP7ujIPhwp4P2WWiQa1Rz2iuAF4CxwVqiEYJcD9WHmUJTLHg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-07-07T15:05:43.374734Z"
+}

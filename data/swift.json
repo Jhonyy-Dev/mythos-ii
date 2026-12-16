@@ -1,0 +1,247 @@
+{
+ "slug": "swift",
+ "nombre": "Swift desde cero",
+ "id": 5783,
+ "imagen": "9646c64a-c008-4f99-82f0-e7c263ef7561.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Swift con Xcode",
+   "descripcion": "En el siguiente módulo estaremos ingresando al mundo del desarrollo de aplicaciones iOS con Swift y Xcode. En este módulo tendrás las herramientas necesarias para poder potenciar tu carrera como iOS Developer.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción al curso",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "e5Lb8j2PlycbGPoCKgmG_bryosX7IxGOrI16aUX92m-qYtTirOA0gGx161ruOjfAzE8h5ph43AhNr8Mjomm0FLyju0TdWPUjR2AOhone14DN3qwDHCj_7XlPJIjaFPfBezOUSXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Xcode como IDE para nuestras aplicaciones\t",
+     "duracion": "0001-01-01T00:02:23Z",
+     "token": "cf0opyOJ9caRFGKFEJXC_eevDSXC4VUFo2wglI3XsZjQeTXAydFWniam67ktYtJrjvgxwHO3ZAA1l59SPyl4qHgZaabaBWny6cAqWLPkH5tu5QoZckP4YdKeKYM4YbEiqYqDIgo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Playground para practicar",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "og9Vfvd4thXGNc05vH278e-NvJhczoG73Dfg0vnrOntbiMA0I0lk33VNgnwIBrgjNiKkTzUxgZo17sjmgm1pr-Ucw7d998GGKYRijnGygSromKAU6zcGNKYiBzvnsnE2D9tQy8c",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Variables y constantes",
+     "duracion": "0001-01-01T00:02:23Z",
+     "token": "M9thEgsNbBcXHdDUsAE3n9wC-bx1rbNxYHJOCBl-X36LkQ67plJG5ErnkrG6OtffHo14xLE7JvbIfiPypElTsK3PI22UJmsSoKfh7JaadxyuQ7WmOizX8eS3oL7xAmzmBCyj4ao",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Tipos de datos",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "hpHWHNNMe0g6Bjp6IzUWRS6CgOEsmHR1oGOT9Tl5hj6jourTenL4BvKgKln6_g0xLHnVZvX2odVYqAOKGjUrxxdsIZIDiaqRM2eOdD6FtGGUem6mBjCmJVIssOTewCSaj__hyVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Opcionales",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "HTw-6gOgXZAlr9ghK9ZdiMpqnLzfdIVnRcdjxeB8E19JddKNy7pMzwfpxzvEceZxvQxGyqlWkHHMu_BTKURE7V1V-kfNxFVXiFl3beQtGxQb3I6FiWMLG5i9Qh_U9ToM_opge20",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Control de acceso",
+     "duracion": "0001-01-01T00:01:16Z",
+     "token": "B6k-px6-yWD1LaVYqHSxoGCM7Fk0lC91IX-RXXn3MY7SfTLUeQg6CsYEoIKWDm111Dfi2CMz-cacPYZOdBMn88qY_2hNs2W13n-ItMSa8zq6Ufhlq2fKuGQkiYHwHeK9AInHTVc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Cuando usaremos cada tipo de control de acceso",
+     "duracion": "0001-01-01T00:02:16Z",
+     "token": "ER_By7BsL6S05DccXwVzwMkeWphzR6OwYGMIiK0zqIeMtx_NhYMNwJO9nTQp4rN81HY0dPe6GJsA3GWt6-nNqQtorC-GBN0dNK8IALypHj3w8sbR7NYSZ-qQDDDQIrwE3kTKNJI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "k_MhsM_SnoxrsyOijNIXRujp90Q-j-RHJyA_EheaZLG-8_50EadIHxbSoFf3m3CauzBCXiKZnmjzlZgW33LPOSfIGTuSWFsegdG9cgFdAdl6BbBCP2hBh1d8ep7pBzdABeRx_qc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Juguemos con la lógica",
+   "descripcion": "En este módulo conocerás las sentencias y ciclos ya que esto es muy importante para algoritmia en tus aplicaciones móviles. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Sentencia IF",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "6J42rzIGcdUPoUOCj-8WIF8kFuGVW2Pe4BrSS9d5YBFfQ4uLITlgg5FsYu8A84udVRyaOPu33fIy6t0TjoRyeT9Hn1ASPtnPf5blE8CAjruVgBiRUOUWYbzIKYyOXKXl8zJ0Lec",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Sentencia SWITCH",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "lxtGIcJyLiH23_nLipxhPELfY5bg3rHwdPXwJ_NiPyJVsBYnRUMwZv_tCx3vgnX_uExxxhHHJw8yuzRItrRo8aw0a9dEJbpzQfpPKb6x97hWjwJbGZzdqqDhKhB6vIvwpseUyAg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ciclo FOR",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "5yXGQSbtgQbtbgvAodZAuZ4wsiv0MTx3QmKT3TrbFCRg2By40muXZsDOTSYvT4EbSQhTEbypeN9VJM6P2Xgjf4s56Gp0tNwpGnn3_xyjBZHxeZaEAre9dWJeExfXKWmV82TwWVA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Ciclo WHILE",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "gAXlbL9Mwy2u_ROTNIJ7sgh2-TjWVXlZi_JzjTRgE9B_QWevP8A3xFSt3m8vl2WaP2YQMh-__09JqDjCz-EMtK0stY33JjVUhawg3BngZRe2u34B4DUA7un2MetnBKoSJq8HWPE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Ciclo REPEAT",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "gac-7y6CqifjlwTomcKyOD1q-deqO8zrKWpaBNOLRmGmEKCTh5VyX0GhPrimOfi2kKpZO-6HmfcI20p_IKH3yUH606iqjr41StEbY4YN0fTF39vh_6fSOctfpVp_6f66zS5WHgw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:41Z",
+     "token": "Bbs71m77kiRwKlhrbJs6Udpjg-J-ZGvqfyoQ53oBx6Il7E6pScgsD6_O3wQOvKkkRM1u6z4ODdmxVUXSYv_kA3yTaxKVNqC4amMr3PdZ_Hb2WUI0Pf42W9AbkauSVd1XhtPBfN8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Colecciones en Swift",
+   "descripcion": "En este módulo entrarás en el increíble mundo de las colecciones y lo potentes que pueden ser para reducir código o datos al momento de desarrollar tu aplicación móvil.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Arreglos",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "njBwohcBUwgexJ5VXRRiAyrvwUHNcZ2ZrtglyZhyXU2nfQvBu2Ba8qUoo321iC2R91CmxAbc1bmEBnEKvys_MFjA291z8QE-U-EgRjTokEvq-7YFoYKcT8LEGHKILKPaVVIrdZo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Diccionarios",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "e4zpi07J0HK5_cVaHoX8PCry6KbpsEPET4RCkDMXg8C27_sFcWW-QZCiW63htiBnQNe9gTwkY7c1NOk5EH6vaTg9XUeJh65hsR5ldlhiHUUivJssfiLpUVPXrwvSiB0NZ-530zs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Sets",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "L5rTpQvm8c--hTAb8Cp7cn3CR-TFF3fcOljIQCZr0gfRl_mt14hLV3sJ4j8CRcIDIERHifT3Xl_vKkpo4Br7aqwCWUpRuOoCygl6QDvhOUFR0P_6v8DSvc5lRGT6IWTDt3jrL2Y",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Clases en Swift",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "CHOH8qCLcrqszpO2QiC4e1-GzU68HxaBcwx2eGETWBBJpSVr0gX_4SOBRiFqjF30qGb_jydoSLwulqrAkyEzMRWITh2WyBjufUSuVzo_TGFuRY_bw0zesMRkDQMvw6yn4fIPCYg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Estructuras en Swift",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "WuLAfWNsynNcus8aU5TLn3d1gMAktNPheXubRBt5axXSx7UPveZ54Fhrgg1vOic-JKirGiPKfn6J3-LhNMqFyHj4H5f8QHyBRHzI4fwdpwtvhZsP-rN6fpzZ9nEfryAAkUY06QQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:26Z",
+     "token": "zs9gWfChW_j6_FDWl9LSO5jWX1C40NLaeery-Tq7SjAIVDGDr4UoRXVvHtExTRjMPRRQp7PINN8cdN4IYupkfIrawNt8cL0kPeNUeH45TI8ZRI1tenIN8EcvP0HnP6ZWmxJw52M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Funciones",
+   "descripcion": "En este módulo aprenderás qué son y para qué sirven las funciones, además te enseñaré dónde usarlas para potenciar tu desarrollo y rendimiento de tu aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Funciones",
+     "duracion": "0001-01-01T00:05:29Z",
+     "token": "Loph3iZ6b64TvTREkK8hymcvssuspclEjGwT0v37LntaRfof52QqzBQi4aksA0NgqFQYLgqAY_OnVGQx0O1phzsNofZYQyowycc0pa9nCer7uCuggXcwiH1UyiOlekkuCuYCeLI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Tipos de funciones",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "S7pBExXrhInR_jSwAxHYtQ94uh5owBAijupJYluP5t10yhEjsQcc3rU765ZlDw1zRAzHSLVyF0QnQw0ZYPp-KXRGGV0Js0kPT-CcwufZLhvf-wmTJZs54OpZbkurTucE6enpEK8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Funciones anidadas",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "OOh65hnjXWKIYGc67o_PLfcKAI2QCXiiL32Jvb9a_BcaouH0RYEKTrRLRWeVRdfNAvS7V74zRBeWj8C8DbUf39yogOP-kxguLfADiWzjF_PYBBD-ecGGD2_qFnYjjd5cARhd_x4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Funciones con escaping",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "9cif4gMVpZ7pvkJoHBqEVc2pDJ36R7M-jUjk48O-879j6tuJm-8o_ddvoy_33mPMKpcHE89goKSl1uOq6UyKqlPbb-fxArwZxXCJJpMAT817dOGM-KecVN3GotQbZIVp8WImjIA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Closures",
+     "duracion": "0001-01-01T00:03:05Z",
+     "token": "_RkQJgEZ5WYo48qUw-McEkplhXNKh9xTelG7Tpd0SkGoLRgEOB6QIHdiMOJkZ4HjnK8-6552J98MIGgQboXjOmOVU9v87369WXv_2RH-E3C6TQmX4u8eHpd-nm4gXYoxguzj6GY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:26Z",
+     "token": "FfS2QKiVDDyThb2p3rqu-iIbCI8waCVtbaf27T8zWn4wsIBx32KLqKH2HTJbx28exzW1aXT8rkbtwA2cwYLxz8KWghtNCcajQZSN7WAtutkGTmWjoE8Bc5MT6cq5-GUHUspV8dQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Creemos una explicación iOS",
+   "descripcion": "En este último módulo podremos levantar el simulador y un dispositivo físico con nuestra primera app la cual indicará una etiqueta en la pantalla agregándole un texto como parámetro en una función. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Empezando con Xcode",
+     "duracion": "0001-01-01T00:06:07Z",
+     "token": "HqtjGnyj54DX9Pjfx_DDKUAeHYHedkfWub4nrgDkR11mG6rrR_xAdwZNnZ51mWvE7Vg9Ybxq9jQ1Z7b6WTMRLyF2m8uLGxtRzz9bpHZlD63SXuv-CcoGLiJmCW2iMpD9-PlBtkA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Estructura de un ViewController",
+     "duracion": "0001-01-01T00:03:15Z",
+     "token": "ihis1WWmSbWO3hh3v6N6kUnTTBEUj8lWIEieOkIrjB5XyT80mxC9kITpOMoG74O5eCpNH6w8sglyiwFdNmtRDvXYrdIA_AgHYqU_97lzdauAvikcWJ2rKts5eeJCIPC-5VaE_J0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Usemos Storyboards",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "TlAY77oFfQ1pqUJcbEurCNfliEERWfO7u1T8paV1oS_OMKjVyhARUZT6ic9ZT94XDw0sS9ItlAPqaedXJPSfTMHNFsmP-A7DJw-4q9x9oGarant3jKFSyWYH3Opdn-sPskutE5k",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Agregando un componente al Storyboard",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "pL2MVDy04CdoCUC7wP617rKPWqsn6Be3lEeDZkularh9k2Fy3oR9trPs3C9MzK4oUhxC6j-ueEaQKGmsk_-ItGbn9x-E12BqYdJjId6Yp7VdU7yVdl3ZGP9hxJ8W7lMrESad-xk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Nuestra app en nuestro celular",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "NczN7LxsPuvJBThHaMJp9YvJpi75DOBQaXntjv_kA2Ss7Vp8qYcIgBL0cSDuHufMnRdQR4_VJioQn4JM2-u3Yq6GaXmke_1LxtWGhd_mU5LxFX7uJbS5HCJVCHWy0kSoZtti948",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:52Z",
+     "token": "LRFIuBrU8_E1hiW4TMgqOGhEPGu2fDZBdF3UO1_is2WqRMcpwnrrofyaT9pRxPVppMNe8eAKx6cUy0uRmNNaK8xda1CpanF-O9QCrOvYmZ_RwFTkzUoh29sQX-RY0ixUpYsboGg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-03-08T01:14:31.623312Z"
+}

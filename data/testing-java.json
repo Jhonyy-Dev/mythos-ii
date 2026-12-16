@@ -1,0 +1,191 @@
+{
+ "slug": "testing-java",
+ "nombre": "Introducción al Testing E2E ",
+ "id": 6508,
+ "imagen": "ce567549-ae8f-4ceb-a0b0-860259a7f21a.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo se presentará una introducción acerca del curso, de qué temas van a ser cubiertos en el mismo como así también una breve explicación acerca de las tecnologías que van a estar siendo utilizadas durante el curso y el motivo de las mismas. Además se mostrará al estudiante el proyecto que estaremos utilizando y donde impactarán los cambios que veremos en este curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:13:21Z",
+     "token": "HaZ5Lv3cigjydsvulFr1kkAkwYUHKohJ-yighQ0v9SjSqsKHpBNTDtILtoOD59rXzKADD9U67bFjVTx7s6ZImuteRKukDcBQnHv5loHOSKEybnLLQsLSjSmOmsfcisjZL_K7BE8XXi2PHGxa",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es una prueba end-to-end (E2E)?",
+     "duracion": "0001-01-01T00:17:35Z",
+     "token": "V0j_yrA5kGGGaU3G-_503QUWxdJ19-BNc5SacEfGLdChQUsn3jbKfcN2AocECuYhjmlWjzzaoPKW3iUfFWewkHpsdROyoTY9yd4Iz8xjddCuD0hGF_uM77t0E2q5wZShSb4_Li0IYOVA7xqy",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué opciones existen para crear las pruebas E2E?",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "2bOiHU-UXdkBLPaiYH3n8wvcQ3ZS2zOBwbZejoOhUvdN7Oe1pHE_FTOMetVo1eQUjJz8MQcUvjEy_eUMU1Gheq5FyakXymYWV9Wj396GI8wduklFTZdsV9AZ53UGx-rQiK3Co4YgQCMPSIBw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es Behavior Driven Development (BDD)?",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "2zb9-YAKOZNuv3_HYRUv4BTLKVqrWuWxd7vy8Ujbe1pyxgNAgRpHcXKHSgPYDNYqqZHF0xM-Jkfye_hm9r9S8WuUdpag3o8TdpjizJURaTutf1uCgzuaMK2G9pb4W6_9xDyc5fuuyx8YrW-p",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Probando el manejo de reservas de una compañía aérea",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "iAxxY76mKs7xOofN67h-rvs75Lh38KIs0f5yFr0_JCfzUm1ynqw8meyorTlPo42vL6ZntLldNkdToyLXDHW7G9m91vsMDI-0ApMPfvJBFoGTySmooL91ShaFaES4kY8uNGXt6vnhZzA3i6bK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Mi primera prueba end-to-end",
+     "duracion": "0001-01-01T00:17:30Z",
+     "token": "2P2Y17A906uyrwojnOWtSBosioJ_v8PGZWhBryOXpnheWCj95wBEcxvXQ5_TlGDCQQ-XKD0WSBAYyIxc2clCcMKepl5j6RsTznQFmrDpZgYN7KlQXJsPdzSpHYRItmRF1Ezk1bwwJP4E6i1y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "5nZ2NpXWKbXssy5Ab1WOOHLqvQan3pgd12okpbJMRY7VuIwzeu2n4PbdWzVLskFvllMWznEWsyQIl1EKxmAZMFrkWxvC9BXZ1vxrl_tre1Dooz_DC2KPJoC7lOCt73Ij5GWVBFID3KxczWek",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos Básicos",
+   "descripcion": "En este módulo se presentará en detalle distintos aspectos básicos de la creación de las pruebas end-to-end, como poder organizarlas y realizar distinto tipo de operaciones y cómo crearlas de forma tal que sean fácilmente mantenibles.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comprobando las respuestas",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "4HOkzaRA9nCrUrrdGm9NFc3CHZoiK-zmaZ4ET7XbCFsoj9NBcUYY5iidldqPAbb8DeM19blSOG1HPSgLJKbwNHW27MamiyWgt0iVtaisCmoXc_Ktfpvj1QbTi18459yxKqlygh6FV1nLI5eO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Definición de variables y uso de funciones predefinidas",
+     "duracion": "0001-01-01T00:13:18Z",
+     "token": "Nc5zuN-3pR7xnnsXnAK3JFENzZz8DVr2b3TMMVuxwZNLFUaAEApGeMqFUYOKAbHzT7Si9cUe8xCE9_rKU2GrZT8S3RDrVEGfbRyUqpBlrHH8kF2JMqnvhIxRqty0vIrkAT6NoAry6whbjUuo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Estructura y nombre de las pruebas ",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "vu1wwHxrD3Yv08bcoajwI-Vye9Zhh9eEk2iVSMxj24TyqI2UxdFH5lDDt5solJI2exSKRkRs6MtHQjb4Uanry1UyTmhE0MUZMdU950s8yrAIMsdanDPM8zwW3TFBB_4562ngyu0-deeE8nIl",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ¿Qué sucede con un escenario con múltiples valores?",
+     "duracion": "0001-01-01T00:12:52Z",
+     "token": "JCs7fLy8xQJmREWIrNwi-WmyaojpW1Z6KUorDAKvPTCwU0u7p7ErKOALl_yuo5v1swG0XVLTErK0B0DfLy5jWQApflX3GgNwpV4SyQYlwTAFkoCgTW_TLs8uoacEJBNgekkN6ffRBiDiwDuK",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - ¿Cómo optimizar la ejecución de las pruebas?",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "IWt9K8yHKZ0ISVTF0bkNkNVZA3V-IUFXkSvbGytj7ACpJW-beY6QaDUV-NPVgyCXIp-AgJL5AmQv2kH2zZPspsjDPZ7jwePH8O4JKcLyrXOWB0zvTgrAh4_mLpLJZMN82CIYMkQrZZ38rIAn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "4t7uw6F-0iVJBST_9GaPNU61jQqzw5flyFxdaBduNE8SgeC_LJKvKtaJWkPNJlBRPzYxOKWzUYAwvFOL9I6b8hRnmn6Q0DmwfdptJvP1ckePiZbk8UvT3nz4JLd_CyFiRjsRl9-cylBC7O0N",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Conceptos Avanzados",
+   "descripcion": "En este módulo se presentará temas que están relacionados con conceptos avanzados del uso Karate como la creación de pruebas que tienen una relación entre sí, como invocar a otros archivos para popular la BBDD. También en este modulo se verán conceptos como la creación de pruebas contra una UI y la generación de reportes acerca de la ejecución de las pruebas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Creando pruebas encadenadas",
+     "duracion": "0001-01-01T00:18:42Z",
+     "token": "q8lE86EklzarK-oq3ehVyNqtoxUBY6E4dq8PSCDPQKsO7gm1KdHN5ETQGnaZEKGvfp7jK8T_DzX_drKhJZLigo_w_IbVK1wIwME2UP3vOPJd7B_D_27HqgU1cNc03yC8NCR1rVmb7ILSlZIH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Validando cambios contra una BBDD",
+     "duracion": "0001-01-01T00:17:38Z",
+     "token": "SlXNiXPzk74IDkUkUfAQWXLq_UvyNs0m0-cDCzHdbLW0N8_4m6Km-8LKunSLZLlyKlBvwd23bFMQ7MsipL4azFq7WsaG5p2bdC3A8GVc_-5KfwlOmdzNfilAo_80L9Y0dCmjM9MOya9Ec694",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creando pruebas contra la UI",
+     "duracion": "0001-01-01T00:12:29Z",
+     "token": "5keqqj2uSY18PAlpWH99fBgZAUbu6LboGDUugVS_9c5MyHzMKY6SAxg6wmPpJhxTOu5gN5JFxfunBE0oWhsOYiZhW50dTd7yuWJ_g_AC5ekPbBJJbYZ6tkfV1XqkDVSucfZ9cta9EZ15y5fp",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Como obtener y exportar reportes de las pruebas",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "3vdauXS6IaP4tQG5zCkhptg0a8aRbrwGVS3JcUxMl8Gwvq6R2mVMAoPBzEbUKq2YZSbiWzGcd8z6MnHH2p6zz1LvM6K-NXsWMvKYgCuExXiIESW2fyVV9ijqWH9PPliHUGbsYnMikG-9UZsk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Como crear pruebas para ejecutarlas en un container",
+     "duracion": "0001-01-01T00:16:12Z",
+     "token": "H2GY5c6brx8R2U0wFsJCAae8wUvmy7or1njH1yv94rSY4KKUHWiih81yCCtYUaGoj1XOEeLYRSexRmzmnBLD1shK9O8fs36D7d9fIA-3NJsLiEB9ziza5YJiNg3-WgK23GSezCy_d6qXtWC7",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "NcxbQtzTD2TmEfdfSwmjO6rCXlQuGINyEqC9A_kAkBWG0dV4JqMtkOnt4cTmfG246rjJ_5OXLUcWeRSSMld8cf9uCr_C-jNCevXQ2QQmnExNMorw_goHbwJWnCIWPr5YH52FoC-RctKgGsfJ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creando pruebas de performance",
+   "descripcion": "En este módulo se presentará temas relacionados con la realización de pruebas de performance reutilizando los escenarios definidos para las pruebas E2E para de esa manera mejorar la velocidad de la creación de las mismas. El estudiante aprenderá acerca de cuales son las métricas más relevantes a observar con este tipo de pruebas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es una prueba de performance?",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "VwM-nyQZ6q54LWIOAK1sq7caJ3CNVTGA90yIkIHtIG-JVv9HAzaKLCLNeMOOyY0oT6e0r9f2bjlxJvjlY0VwE4LkgYFrdTVmyDzjD_e41E_jtlyJ83hjBa7nArtACr2rV4gtXew0zAHKaoZh",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué métricas analizar?",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "2-pJ4mrsmNavyqOvUtkBMJ85QSqq3jKZWx629eIiUeZstUz9DTeTUGyz8MLexTFTwzI4RNMPXMxrXK_ryLxBXugKi5J39AXe-v9DnLuYnKAP_aEAy-CMcFfezcSDQkAqWY5yyYwS9AhXgaw3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creando mi primera prueba de performance",
+     "duracion": "0001-01-01T00:14:29Z",
+     "token": "tAhYqHcGDpWwBIdhlUSHNGkHMrCkEXXE9sxNwxqwvCkkJSrZN18dPXRBlysW66gt-YIu2GZGrJytyggiAnFMwrEE_yektNVj1FDSsTkfBTMg1lYsCsmdBgjwPqtD-UduH_nKfoY9nQEDoMB4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Modificando la configuración de mis pruebas",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "JU-fbYC6P1TbeIWCCCFoyyWc2IrtgC5v5jgqKv5Y1nZlYlee5MCyv-BA1tGMq0UA_Fz2O8PmLXBhiHYwzVFkXD5FiLLgSpTSNHfZDlcpO_VM_x_GpwO8kTEKtmmbl24AnLbDIrPqTHScMXde",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Aislando mis pruebas de performance",
+     "duracion": "0001-01-01T00:09:44Z",
+     "token": "M14ri5nw8YFrplSL250AyKvsuWHMPKpRRoUeFAzgyAHJYkZ7BewyAtDFLAxoNCUVh2eMClUyX3F_RlR0Y4rLPX164TRrK0Mfq9IJ1YquiiW_BFbIDTyNPAbq_Z-x0nH0yq7BwBKsbOakqfIw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "TyDiwC04jpcQBrKLBewn-QA1ERE-CvrsCpP1gY1kpd7fUjy26UZInJ-enFPYLArqliaM0qceyLjWiwFePk1BD0p-E-lZi9jxrjwK50YqmOq7MnaksjpmYM2e-OxhZLtbyTNZZj-7ibFpju-F",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-07-31T17:20:23.313036Z"
+}

@@ -1,0 +1,259 @@
+{
+ "slug": "typescript",
+ "nombre": "TypeScript desde cero",
+ "id": 3341,
+ "imagen": "d5a5ad33-b630-4edb-a098-167ccd5b7207.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": " Introducción ",
+   "descripcion": "En este módulo conoceremos las herramientas que utilizaremos para crear desde cero ejemplo sencillos hasta ejemplos complejos usando TypeScript.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:01:12Z",
+     "token": "QkIW1uucmDp3aO8BpAvkwym9M2idmYAPFlPZVkRcJfzoqjXIZyD-ueqYhzYwyuJIydbeXgX5qIatO8GflDL_y4bibN3qqekKyAyoMD7O09TtFPnDtBrDSr53XXmEX871XsWtlvSX2iTrnw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación de herramientas",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "PZlGn4WrC_0GQgBRDfww2No_6G9pDHilQfL-DSO1keMBtygk2JlJ_e1K7GPQuErW8a05HwpXGD1Uorer30SAP8hQJ_et5X29QpZh88wd3nmeyjSq6mdPqI4yAuCLk8mo0OBKf_W8OT5Ltw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Por qué aprender Typescript?",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "t8HKUOlNSEs-9qRBwxq4j9ExSAPihaXIkIcCODY_CpR7x47WUijDZVN5Y7TK9jHC_UgulDImuPygTqb9RVcizqEfKV4GhjXvYMnIGrRiDs4EWJjJjC1W9B4XoK4geYvuoEwXfbSVkcnmbw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Crear el espacio de trabajo",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "juClPcq3ZIaOC1SUY9jDRDMBtyawCsbxTD2D6wNUNUHr-d1DR5j2EhO6QJgGbiu3rfVFnUVreDH3K8uipH970ELtmifUS8n-pF_VZhogXJ2w35_vhBDCT-XBSkY6-3B18JMdA_0IRqtHtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejemplos con y sin typescript",
+     "duracion": "0001-01-01T00:13:33Z",
+     "token": "kRDOnQznOzMyN7C3oG3Lfn6o8uA5Bo-OAnpVGmb4gnOhO90Oo75DwYvBVxNPwnUQKwcKffbEN1t67bee0hV8xCbZJ2xjj7HT39jObGwFyuy0122E9OLoClyj7nlRLm4ecyu73ac2II4Msw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Frameworks y typescript",
+     "duracion": "0001-01-01T00:02:12Z",
+     "token": "Si9A8STsRv6iwxoTL5RJngjzGTRGbnYs3y5vDbY-5QCN9um2WBoyCTKwSCGbI4C5m6lgyquR0eyu8kT-LconE5TldNMJ739vsHulKKZsIKN2VU4xgPN_mmO1HH6gVX1P5L5B0BkgVbaomw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Tipos",
+   "descripcion": "En este módulo empezaremos a conocer los tipos mas utilizados en TypeScript.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Types",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "VkXnshjkyzo-ANSNK6E5G80i0EWVM38E6FflbKNSKn6u5yI27hK_9S3PdQxoo2AyHhQt1slaOoH-wk_SSDt0X5a3zgjSR-sN2P-Gj1QP1UGkcq9yYiXKIhTmuyqrsOMl5CiFFuKOptw2EA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Enums",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "tUUTvc3tYNDIlLOH3Vsia7G9Dzfqxc2maz8FlRQ2lSLHFLzmQUq_V07kXEWtzVmO3rBudUOE1RBcbPkyuEBWXbjChSZQbyHuGiixUmnzkx4jZTMHlGmsAH8DPR4WVrwvifVqsA4ERxsIyw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Tuplas",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "KmRpCHM_GMZdSaP1EA6pU2zYPnnarWAsISWQSVqbav2oWSe8TBmv6pNw2T4HQYSFM_trSTxfS7N0F4tCEXVlhxPteKSOSm6e1P0qaTRJKK8ytYOD_r4SUVXP37ApcIBEUB1cCGsvwTIh9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Unknown",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "qdVdk8yfIRua3_S0gCd3tS9XJuqw-DjeenbYAKAozW4MEZzWxLE_Q_bP9FBkqUJXHjPerWkErxxPz31o8618RJmId5pY_VEIeuhZOXY1UBDbw-ToaKP_3Cqd7yeQYnkLpeCL0V7PXq-Amw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Never",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "pnO0wb1jVlvf9eG2EY9d2Cad1lteUhDbLNolOyGHNSTCXyQwUfqiiS6NxXgW89aF_xQMIV_RD4SAdODsqX1TvssIalWzXnFdFtMdiQdgK9sn27hxpM8Z7fJxilhdJhVc_OGXqoZyUsR8Ng",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Void",
+     "duracion": "0001-01-01T00:02:01Z",
+     "token": "8EuKEq3GK9Y49MusjvU5bh614vaE8wyQzT7id7o23PKOMJm84wdflgW19yjxCYfRPASONdl-L17WUCeRpk6l6GH-WClzzXY1dc6FQ4entM1XKKjLRhz9WGYEKpMU1T4XUqtpaVaxTazTNw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Any",
+     "duracion": "0001-01-01T00:01:55Z",
+     "token": "GAQsLDWyota_bD67g6-n7Z4EyYlJVgQUQk1kUVjaMZOYoDS3ui8r0eDS9LtS-7JYszZFNcW5yO5nzSxbvQYSoomiQaVF_tEJzniJdifMkOm-DhUXe8QoLIon00nra3ton3R6C0D5KRhsRQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Funciones e Interfaces",
+   "descripcion": "En este módulo vamos a implementar TypeScript pero enfocados en las funciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Parámetros opcionales",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "MA9a96DJnLe2f0P6WRN2NhP3B_RrtZ3ope3ZPsfI5CWytJV9fB2h7t8RFnRw9do3ujw056qv0Cd4q_QeimoOpAMIIKhjfvPUTBbU_axmqBFTV4fXhuQTOLIDaOihyxdxRTL7GA6BfIK1vA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 -  Parámetros por defecto",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "ImomhMfBa1r1heoL752CQkZTmgAhVrHqK25gMzYKONg7aGlPrBqpS1rIVzQ4wnpjCSeL5bhk05VzZ70W55Vz3yS35i8Asfr7SNpupQc3VDBQBIOrQIXhIB3nPzqEO7EIqaLH711EI80cxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Parámetros rest",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "5gT1zw72G_4edJOBBzdczyBbxQcPh3_vadvsx_TZBbDVZE2zX5HJWx-O-2ieKEQZdS112CJUs3u6CUfX2yyaU-YuCIEDWgwvkC3cCfU_TzyMh1AMpjkpiHVvLKC9ydf7T_sSHKThmyq4oQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Sobrecarga",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "CjCYt1Qoj40LKCG18iIqeqJ4xwIIwgZWaGLcFbxoJDx0zfl5pstms5xdFMXBbD1NT0yp-ypMWdW_8ITMJSTxwpXHTJaEkVyLQSzR-kUmbWZWpxSha6lIj_NioCBXCFw3i5YkdTjRCK29Og",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Interface",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "O7yJim503SgEWoms5_MHkBkWcdba1xPtKx6c0JzkoFm-ToE-ipNhN-ZY4Uzb_dfINFESJMkOuq2N9bSQ0pceoYJB7Y5ftwqIAHVtdIMNCqhZvZa4ccibOkCy9dEDjRqzuYzWreU4jt3-2A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Extender interfaces",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "dimXe4D2H0SQ4ZheJduCFhNVDBG-Vv9ZZEcZC0Xp0TZRlcW3HUSZTTcThSuSst9TyAA0vRhfaPSiYoOflYX_8fufWp_MbyasDbKj2bWHMlm-0LTeG31Yh7It63WFeAcn-LWKYHGiRWrG-A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Tipos avanzados ",
+   "descripcion": "Vamos a conocer más funcionalidades avanzadas que esta tecnología nos ofrece.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - POO",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "hd18BzHaWmXBXcH21bkk8uEIuQijpbKxCTBYcdmsFZoO3dIci3Sej8sOthjHplStrcl9OeAvq3RRB3oNkJ5sV2oesJGwzCLy9WJNqwQ21sDX4iWTR24wuj71nBdBxoSmgbDlqUPxZ48QDg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Unions",
+     "duracion": "0001-01-01T00:02:40Z",
+     "token": "WJPoHBC8XvNIIK7zKy1-Y01cJzW_d5ofk-sZPdGrNbzoIPi3e_gi9HIqz3VfKt_bUw25TMiox6s7kS-SzHAbR0871k9GBU6TE_dCQBUzgXv37RFZv5QRVBX6pb9exYkV1pC9JM4ZbduFOg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Guards",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "JVILmYOp7L2MDklIvIjKpZLQYpX7lRo4lSnJ2x6Y-Cncbc_gDmQMmSQyPX91lK6zJPp-0US3BFMVrSrabvcldLwoVNYK37MVbkeNWZ3usSUIpqY2DkeP99u6fRrTnJ-3J9MQDxpd4wQ-Lg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Intersection",
+     "duracion": "0001-01-01T00:02:12Z",
+     "token": "omCAqoKyKGoGKYFFA3_piy7KYpcMHKIH8-gPZwyodigENHm1xTDBtKLZw1NbKugb-aV-AsbZzr8ne5gI1SM9zyfJxHS578XTTZRVzBHsBgCnPagLGL-9u0_B-fCNn277I_D6HZzZaq1WMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Cast",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "XV9TlXUlqKA0D9Pw56x9tMXDdxPqEhUkYoXMx2n-1nOw-2H-bbSyvk4HaD85g1iG-HzcsZcOpQsqXbXxn8oKcKVHeq9a2VsVt_scKmxVyrOqF3wz6xhVOJMPFmiYGska3_JrZ_vnDx7SUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Chaining",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "2jI4OppsCvlnwDlP11e7XJGH7_5GsIMejpf1f2CXqcfTzK7tyHmsd7PCOfb1U57X_kkuLes_PaC2oJTrmUYw0et4shw3b1pSv7rbtfvUrWgHbAaYoFTgIYmW2ghSWGsMFERSAi1TtX9wqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Decorators",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "YTUUrzKnQ-K3xMJsHK_Qi0GhHmb2_9asX1P4VYKFQqp_yY27SBl3V0qtWOS0DwkzJTFlypyD651neSSaChkJz5O8n3N6HY3uPg4IL_WwWeBqbQSwyeRUja-pQzi4dG6Z1jwwx4MaRVVoNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Formato de un decorador",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "eq9hs7RSUsmO1V_KX18Bvsdb_brr4i8xxu2dcU7fcDCk6DQDZDnmTUIjDAyR75WpI5mlpzgYInZlmfJS0V0NitKky6ZIRJstWVa7L96LXmtAxGhpOHU099A7ewrUn5pLYdY4Huukd3iMAA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Funciones genéricas",
+     "duracion": "0001-01-01T00:10:35Z",
+     "token": "T1qF02Lnr15eFxhadMaW8G0jibD6T0fzonqT3Nl-z3_JyAE4jQ3kHjuMIYUgXa3xGDlbf2VPoH1C9tQrGN9JC68B_CPDsXkQd3ovXIkaZCgDVRRGpXCQIu4OkMhKqcpdyN9WB1pe1FvJ_Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Proyecto final ",
+   "descripcion": "Vamos a crear una app sencilla con un framework muy popular llamado nestjs en la cual vamos a aplicar todo lo aprendido implementándo la lectura de datos, creación de registros, modificación de registros y la eliminación de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Implementación del proyecto",
+     "duracion": "0001-01-01T00:01:35Z",
+     "token": "EFRdTWP1L8Xxai1yZ-2lmLUHIwV9SjZhVlF0oa0m8DZWRxCCzsriVSNpF_OWBdWzc5t1gssf8sQLEyF5LXkYduiVWnoBwERTvCKEZCyNN74Na3NMLiLFLuLkmLsX2ldQxz_80iKAnSn3Wg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Estructura",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "NFR0VZzx7R_vT-wbNUsD2uhE3lQpP_xqdCizCvcqqJlHp1B0q-WY8T5xTNsdF8UFG0lXbUpCKY-A7-rg_ogd2xF5_EdlwYJcHnyzTVkedQ4GBwZGnF87qCYAdQpsFj7gzaes56QB1KRXPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Agregando funcionalidad",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "yLV7cmoKHXiR21yQ42PYANjTM9xr7kE8-M9UAqF5Z59JuXzcGFYd8yYlGYmL9ZVp2eSa9OE3AahAIjkVJKPs6ThlxEaFu0ZHt5kyAhr_NBtRfuS_WwwCTbfpTI7Qa_7I3eYrBWolxgn87Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Verificando funcionalidad",
+     "duracion": "0001-01-01T00:02:36Z",
+     "token": "wDAE5T8nTmoZrZgNcFUAs8bLs3byE2bPrT8mlpfBp85TriTVL9ryVgmXAO_mbGAlZMPRKI8_qkRmJKs4Qofo_kZ0N6fCW06n6K8yeWhnxXcvp-I7EBjKxogKwcnzKZ8jQHTsJEmvc7IHUA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Verbos finales",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "g9oSbGEi8JnNKb0gWsGeq9CBcTgIItVAX7_I976plI280eVopyPcTnh9h8K8b2xQ4e9Gzg8mm-W6xxuPFw15wbc6Vq8YGAGTSUtuTWJgf3mOJ1asfgi4xkitDO4OSi_5bwhhNuClUjfbXA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Recomendaciones",
+     "duracion": "0001-01-01T00:01:55Z",
+     "token": "WX2DH1m3OAfj-Ha8F_yKf8l15RIFyci2NF6CspZVJmn0LPHZgUz6bozL1PHx-2WDOCc6AVN9ebMizhUtfrUzusfTyVSaMGzCHm6YlUlsPDbpmR_oBpJYFbQZkfVoFSi2ihuPG1AJEew9rQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Despedida",
+     "duracion": "0001-01-01T00:00:34Z",
+     "token": "k2lqh4fHCsfZ9tB9Xx-KJdgUBYe-Q9_JeSfAsOrSBo2mO58ggeuLSCYAkhEFca5JSaYYPImv8B8-e8hNvdaxZHIZXu37l15IIa0kORhCz9rlH-hP_n2sjqrxweI128nAM8SxlYDWDbN-GQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-08-23T14:57:17.120654Z"
+}

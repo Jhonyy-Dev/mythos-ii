@@ -1,0 +1,357 @@
+{
+ "slug": "framer",
+ "nombre": "Tu primer sitio web sin código con Framer",
+ "id": 5848,
+ "imagen": "0850b7e7-765a-4ade-aa63-cb0a86df1e80.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Framer",
+   "descripcion": "Aprenderás qué son las herramientas No/Low Code y por qué Framer es próximo a ser el líder de esta industria. Conocerás sus beneficios, casos de uso e interfaz. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "Mw96fm5ozIq3hJr4JVhOHl6V0gVlgMqNmUN-JjLGjHDlXaH3uMAIAi1XZZS1hW6QollBYNsf6DKHmiOaBK8aQle4tgXqzK0fQIHSanmxrty3R2AdIHZxiDVsVffBDGGBX0XAP8c9",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Framer vs otras herramientas No/Low Code (Parte 1)",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "BqSo6pYk3vLiVSionNn_s1nmYypNMmAz7O-8gsO76SEEi31bOu12t_5Hfb05Y-ywioMhvQsBd5T5ZqZy6HHcGdMZF2kvUwEB8T5O0xUh8gaKwy5OukD4JFUga3nWMgDxU74PB9Px",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Framer vs otras herramientas No/Low Code (Parte 2)\t",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "96wB7zv8ih-e_Ci5wkQJlp7hoCLbv-Hu3cPtTcE8DE0UGwcEGM5juJsJS1RLPUGJUu213bX5mv6RHovhn7HFR_E-CuPWQHKpS0qvC7UJ7VkqmXejpnr3a12hjQtCGAgfCl4AndoP",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Interfaz de Framer",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "knpPrVc6hCZxQUS-KVqodzo0YksUaUOg1JFa2M6bcfUxVpImx2GiijydlohukvxvGTv-qf3xOL_mdAC4-uxeO_5-qEUzwxFZyur5PacPFCBpRJZC6EqQEmN4RACUJhy2eYJT4QmO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Responsive design & Breakpoints",
+     "duracion": "0001-01-01T00:09:03Z",
+     "token": "yJjTPx5Qq1pkSRor-SHALsdfgTAZrebC8oeacwYNuIUNVHPMkHGLLcbYyN6uUqjKnTRn74FONUHHAHRlgm2K6O9zCuUao5AWRvfhQLxrRliYt3Sa54gTbzkkTWBCwuPEpmYVipR-",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Tipografía (Parte 1)",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "8Cq871mX7NY7kLUYcrJG9dbeJvXY1Dtb2UX2q4INfwT-tB9eAM6UbthR2e0jQrITHwKnK0FtadVcUZhgc6h2zRBNXi7ryps2TW5Q3iagWZGO4g350kXXI2OgcK_GQoIYcDxDsTmB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Tipografía (Parte 2)",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "hqHwEamjDxsSLMGHQldEqOSfeJOhBwmS-X7m0Go89omJdEvplhxWLtK-N8Knbk-KgtQxK36zXJX_54Pj3N1pMZtYbvL8CRgnBfXNchNRueELyVWQ72QoYfOb708WnlyNhV_efXSq",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Color",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "WAV2VEgzl-EsydLMtpKxHxxFPwkaO8VLrxDiw80PPJHbvmFC38j9UMbkPxBolMGbrwvNGdyAmNUYWx5GIZCsPHtmCwNtWWecwIsN3mZLnYSzOZTZm1waBjkXtBMKVOKJl_8LkXix",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:31Z",
+     "token": "75Ry65pg-YesaeZIuM3T4Q4HxL5QHxpZtRUNc7l_Wjp6JWnrtKxOlsDSdnV3LMsUvhSwBfsXTLpNI8N_uvSVosgQkFvxowpwpddpssDChZCcwwOSwPxPsbGYm5XJ97TIcuYz5BVN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos básicos",
+   "descripcion": "Aprenderás las herramientas, conceptos básicos de Framer y tips para comenzar a crear tus primeros diseños.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Multimedia y vectores (SVG) (Parte 1)",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "yjsA5OuehGIyHl2meLun3AppdjiXK5oC6nAIgNPTQqhM4DcphjcXfdERIaHrpQ7q0kb1ne-rzptJO2UPsSDOnS00i_QLNQjIUWe96M_MoD7VHFqa2yu2j0A1kEEs2U7up0AiKGup",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Multimedia y vectores (SVG) (Parte 2)",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "Hm0VoEuJ27GUkixS79drBoVLeZ0yFzZifhe5D_JwXyHtWs2lTHq7bTmNy6tbY2XZzCH8xLVDck7cisrXeV-e3H0pbnyHWq475dMhOWSYNREMBvivefAVStG92NGuLLUQ-VuSnlF5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Layouts (Group, Stack)",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "575sK5MVhpBY4EVSyLPMu8xvTZ4jVwwg99-7ZlKeunZ4A2U3RP7xLrbRp2XxZxRPt209xopPeOpGlu_WVzT8HmxfvaNB9x0-N2qLdlmnIYjVFUBlslcV7kw75XX9Kz0txIKnCH6x",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Layouts (Grid) ",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "8gbiQNdAASCh-RQZcuaas8eT0QB2Fo20CfcVTo_4Y3SQBIAmBzKNShWzUvYDnVAPY-QWbCC_645lQnckZqskvzXeWefMl_oaR0kJPJ7SaCgCw2M8GUPfMXbszgFeBl7o0xflcU5y",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Posicionamiento (Absolute, relative, fixed)",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "RghgS_LJRE5TbxoF690WGV88Q9IJHSs92RHyK-onjc9rIaE-sC2kQCN_13wP-QynBOOw_9o0Cpjir2q4kFsvLdfQ4r_-N-d4_H7C1KMdfXSJxuJqqohRAUABTsmUXNn_tMBioYX7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Posicionamiento (sticky)",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "Yc2uReAsA7fsG3h7SS-GLmeBRSyev9IOGAisKDqQPQSM_VS67TY21N-fFxyUp3Glm4jBRA15NwMUoEY-K5_GatEMWcAKep51vQ88Xf_BBjw9wONAOQDHw-yITrP76SA74RzIqHo1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Manejo de tamaños en los elementos (Parte 1)",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "jSj3jvzLzblorg_Fws8NmwNpLLfma2mVcgRP2kb1F0rAVEUsB9n1r-PhQK_56O3BglJP7cYfpRFnHMt9sZnijYQQAgh6ltx1u9OsNS-gnKP8sohSFvYBonTIEv8wf1yOZM_3AVpO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Manejo de tamaños en los elementos (Parte 2)",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "YgyWivBr1AzPNbTkXBCWSz4KPb02IfkA2OauKcOhNO1Swoe3JTlY0rEe6WwIV1n3xXGmlMtIkhQEtKTdsY_wNz3aHyF3ltgRdddNf0Cj-aSHmeOQLYktekCrubPyiXsMXs8HMYUz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Figma to Framer, HTML to Framer & Framer IA",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "6QtiR6--UHkjbtZhRKeqIjUpfR10nihp_eMO_6kQif7_ChcB1kzHfuIHVV2kPNr0ODEuiv40X6DYbaNFKoE4DJg939rAAM1pRKquhwSjOBQ43Z-26tybq9DkQspCwsmedbg9NSWR",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "f1ngoD2Bio9_ws85WpoR6pknwmgqi-KWzvj1twnWiWRS3W363SL1Hbj27-ogty8IQU958qpridCG67zdg1PQoqeTjlKFcNCSiVOQ8GCYwa8nRSYpgDEJ1aqwIL14aVuDEmpdlCIa",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Componentes y estilos",
+   "descripcion": "Aprenderás qué son los componentes y estilos en Framer, cómo utilizarlos y cómo sacarle el máximo rendimiento para ser más eficiente con la herramienta.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a componentes",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "kLeU9wUhMhM6o1GmTf3zvsKmWbqjrLLvBJ0sOaw2cZyGNn2oQZJkalaQNDtOY3X1fpfp2RPiTCYUYYWWZEjx75weiQmeEt0RD_ftxBR2YJX8APbBaDe6IcvPC0y1cGY6U11ZT1hZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Variables ",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "y0XTYYkPm6xktc9XBSQy1yUQXbAbNeIXcJDA52slOqObHsw4ViWUe4HWIXT1rC_rBS3o1qVJ24wE3aixaY72xA8Vsp7ftqo5Xo8CAC8vT5m5KvODG2ChnGNG8a-T_KId_jlTqv4h",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 -  Variantes ",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "ldXAL_699-ZdTTxitKS2GX5FkidaOPTG2pSVaISKIh8b5k1zzB-rqKy7gi2fwisvsgucmLqaGZjE2Q2oErW1iA7V-fRUde1vkRA3aFRLspvpLFA1tv1KB-_Fg3bPoiccIJV_VHyU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Estados (Hover & Pressed)",
+     "duracion": "0001-01-01T00:02:44Z",
+     "token": "OEoMWdCOa-HkysDsery2hDaQbPZ4eVSM3xG00s8JIG9Td1muV5teSCrKjDKSErNUl4H0znA_XDy7gtYXMXLR1f5NvX1XY9zxoXyUSdui7M9m5ncLpKmJ32vgWHiXVHkP8nIYrNcK",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Plugins (Componentes prefabricados)",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "dQSzg1NXC_drbQhpi7VyhKxTfnc-P-vhdcucpyfrqGMEZH-qJcgiKM_0DoGVWtSnXLgJf-is1e-TUx_1TB4MIbi8MNbP5sSJNuBdW6oq3zZ--VwLtVrvvL2eAR56gU64KWx7TDAn",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Framer for developers (Componentes con código)",
+     "duracion": "0001-01-01T00:11:03Z",
+     "token": "Y6fg4v7KcHXTXKsZg0_9Tf053V1sLPrSkz1pXZPT4PxqZYvh3nSgiJQ47fq1bI2mJr7h8FzfaCOIcev1KSnSpG6ii9Ehw8ehmDboBX9Xll77DCD2jVc_kR8A3USd3v0yLUJPTcV2",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Estilos de tipografía",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "anl7IZl1jTGWhm2wMef0tDx3lMXNV1hcjpU9-Ml1IXy7KQtwdW18x5dTTa7HYBtJFQZFsgp7qxl76nGFNcgS6MXKRWjZbMFYJ7D7tnKJ5MXarHhvI9X9W-mRGR2qyqKizeSsm1zv",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Estilos de color",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "abmZTiG0OXsoSdHGA3J24EXN6X5Oj5g1A_jCLyQ5yQxeh7eLmRdbI_ZOIRPKGkMPSgwT59bjXvYE_gmaR-1nfKPpqDsh90xycSzxGOJpyOThPJit7pXNMVlVVwzcyzrUy26V7hM_",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "ObWY5C8vBRPcYEYgDVKREzCjVnxXkHWZfEvxEeEotIYDM3W334Ybp3BaUYJ5RXm0G7T924jsXkea4Yc-r_yNfKAGl0ZeoLJI4wtKT5wyLTyj3GcWtRpz4lc0kPf8i3k26vMirA00",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Efectos y transiciones",
+   "descripcion": "Aprenderás a dominar todos los tipos de animaciones que puedes realizar en Framer y detectar en qué escenarios usar ciertos tipos de efectos y transiciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Efectos básicos (Parte 1)",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "v3gHrw3qB9agDdk1_hr00Vi_T7rd3GsKiQCxItvTwEak6u2gAJjAdOStvIQlHM2em4s9t6EuCeNSrDLU1XrdDa-LqtpynsfeAhJw49WGWTBdi8JQpZz8avn_zRATnvZp9XN0nyQi",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Efectos básicos (Parte 2)",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "Rrp0W9NZLdqQGEdbwZ8r2TzFb3BnBp5xY3-eejfV8MjVGn4IywIWSkOuBX2F3m54hGtpwgwAMxsKZHjUog0MqPkmZ8Dd5fiYuukyf_Bn_AfHehgHPaNfK2W_t9uNAob2OOjlAM2P",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Scroll Animation y  Scroll Speed",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "AuDvh1qtO-x1vGFPjzLLHQByTcFSzsJCEvSDvkW-0Kv9VO6Q-7RJmKWJiUgAQ8vxFYloLsH6yiYBYpJuv4XKWM5X9edzlbTOzQIywONH_oAWC_kAqVFNWYNNH_wKeUMh-RiJpfLd",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Scroll Transform",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "w0fYPoQuxvADo0NGYP89PP9vlZMdznZUVgpCv0HOkjV2L4eDEXMpmvzTr7zCu2nJ-eYLM6f38hYH0HRJp6NT2a4f1B8Py54ASn5caSTue_Q7DYZO_dmg04fWwoQ4SZlz576gudOd",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Scroll Variant",
+     "duracion": "0001-01-01T00:05:58Z",
+     "token": "ME55jn9XzQVUv-f29YLe71IQ7oPjs_C-nVily4amwxlwbm3oasfc-wiBZ78qtzph5XbUD6w3w8dmL9XLn-YL0A1MDO_x1PU6SaZhJQ74E1yTDlycCcOQIqM_K-Y5PKJBYvDSzj-a",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Transiciones entre componentes",
+     "duracion": "0001-01-01T00:03:59Z",
+     "token": "LQjUziJgg0CngX5TbnNlaUqIa0jEyA6knN3nGXxU4ve08cYDd3PAt2OJfPv5labv3FHh6Vgmzzk-46Y8cjPPEIbYXI1wgOPEEvcHoxpRCuU4ddqwv6RsYwCNwo7K6Lm1LMWv0j8R",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Transiciones entre páginas",
+     "duracion": "0001-01-01T00:03:44Z",
+     "token": "Z6lIoR4uy9YSZFP795mTlu-kD_nwYIwNb_xs-aKTaU7gcfntYcHoGO4UXzB4Odj-hPHtp1dQGmXAXuGt9g8F_bbDd_-Bo9a7_Hrm5oxH6NcavJeSMm5_JEm1YkBwbTMvmJ9uPv4k",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:07Z",
+     "token": "ZEtgcnuazBSf3ufGzaddNpENp6-9kDSy1tAh8YHeDtQSKzV8qSE4WsxywsuMBPNVpBBOsAMaFJ6YkHrRGQYTXMhs_A4BxydtiBNA1tL8E90Np5y--nsL832Xc2M9U2Jiy2ncOf9q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "CMS (Páginas y contenido dinámico)",
+   "descripcion": "Aprenderás a gestionar contenido de manera dinámica como un blog, casos de estudio, etc. También aprenderás a dominar los filtros, ordenamiento y otros trucos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a CMS",
+     "duracion": "0001-01-01T00:04:06Z",
+     "token": "7F8fPy9YboJioaGF_6YetmX41Y6cjuV-g3nq1afogSYw7cpBfXg9zlicG_y4w84uTZXrgVpZt1LgoDnLLTC-AF-fXFZo-GM8bFtWGnovF-1SmGue3OmiaAU0ZU79pyJUXUcRBlfK",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Colecciones (Parte 1)",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "JK1w6usDWVO-NLCCcUmZqfQd9IX98b0_uneMz_auWHwT5WOPqpR1L_Uofrutog64BiADfmQSPwuSJzThJp7GKC7Xvu-YLHXbe3nKLrDNa26Hqb8bO-lmYElZwaln7bud6J1Iwely",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Colecciones (Parte 2)",
+     "duracion": "0001-01-01T00:02:01Z",
+     "token": "eS_iH5WVYfIs8cNatb5bixRMW2Xe8i6xTuegXsv41IoT4mtHHBORjL7-fL2u254I-C2IvK9EO6MmNDX8oi_Urz_np9QNDqfIQ2YgCzcV1nphlfNIZcvxllEKCM7PhnB0jKNijOP5",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Generación de páginas dinámicas",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "TovCGayNOxx1Vr_IORDtUPjWEKvqdUVC3Dd4UV3aNw74D1Jv_32X55YWbO4BHs7Xr3IQuyDEJ1PB_UfKXycgONX5N-fW68I0nqLgENMLuF_4l-qPp0LD4P0MpCyQ9pHDutCLvKCz",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Filtrado y orden de contenido",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "-NVn7CNd5KBcAnJhnwxxDSZSVLr_2kZB8hS-54dLCk9letKqmGLTtFFU-P42FNLB6AfRITEdUHmlYh4cPecssw6rGbfapay0xy-J32HPLUqN3FRNfFISaJAnQHSl3rzFTMEnuqSh",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Conditionals y transform",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "B5arNyEHQ3o7rjL963jLms4fmB6NocazH35mPyxLcGZobGbmCYww8l9Z9-5ZtIDove5sGg9ZKHbwdkZfJmeuO1puMAUFOZ1LvrqEtxxyhtL0NkH9PoMR91HJLiIyEtuqAgX7gceh",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "CPeFODFBmSdISXVRHPD8M3tzt7D8x5Rz4FbIE6CJGjeIWBKMEzQ4LspU1DZzTC-16YkNh51yvwRZLSLEn7s4vQYdoWXe57SKmCDiZgQO1cbJEXo9HK3ryOgq6kLue9RhgZge8ay4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Recomendaciones finales",
+   "descripcion": "Por último aprenderás herramientas finales, conocerás la comunidad de Framer, SEO, cómo publicar tu sitio web y mantenerse actualizado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Overlays",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "W9JC0zT4r4-_F2z9qFLpm7K8b8juaIoNfTMVVCq9hv2A25Wfv-Q_i7156CKckfrqBap_Wn_rDR3D3y1BLHn2QGTxw-EVHVGrSM1FGqA76LSXG_rIbxVSuTTLrfA5AEPsYnnbt-2_",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Internationalization (Soporte para múltiples idiomas)",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "X2dZb4MawMrtR9kH1QJGQ3dfpnpjbTWiUQGrCW1qTgmqIHXGLV26uL9FI__lFhWCl8svqGcBFmzYfS4OvCR0fVXSOud7g-aAgrJc73TKYus3MQx7htVEL7QGoTdhD1cw0vHCFrox",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Framer Community & Framer Remix",
+     "duracion": "0001-01-01T00:04:22Z",
+     "token": "4QpwQEfRAiB-1iw06lfZl4qtpfh7VxO-QSbEngjb2pCPE4zFM_gCZ2HfRnv2dTp1DRdfKn02zrNABCd1g6SRekC4mJqnGduohnsRp6cMawlf1vdDmyNWL6cpSpnP19tl3vJn3sU9",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - SEO",
+     "duracion": "0001-01-01T00:12:04Z",
+     "token": "DdVZIU83KTDfkVQ3894QgYRUKoZMDFfxSsNk4ClZ6ygGIlVPF9BwK3nys8TldMi0cg1i-17WjlLzCDXUEb2YJ1uwWiVlvuwnZ0Hh6bEYhq78YWJfxx8fJzJ46u2Xxos9xmEm8jVh",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Publicación de sitio web",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "3oVyGC_fjpQiR_7L_qAJR8FdDsw2tHZNJGyKkGTFxLSMfOVeg3WYcAZnGUjDIOo2tsWbdEE8otc_ySCahbQiEAuMq5UP7slphA-lS4mbJcAaRZEOSDuhw9T1VW0WxROcGD35djKv",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Mantenerse actualizado",
+     "duracion": "0001-01-01T00:02:37Z",
+     "token": "8IuGznSCf2Z9OW_uPLYAmRIvm-u_VbXzwRbYLs8nQtjzgeJFFrdgYr-UwvRVe_zVCxCTWsg1G7TKuo2o3S4BwA0ew6E-j4kI-hSfiHVQx98SNjHCV9iffYvXuRpN98zewKbtGlDg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "m0lM8KLiP5mQN0IJg_Vk319Sqj3W1xRP4QbkxejpYUuctmdfaIxH1ZHCb4Uq5ybZNtX7g9FnyHV1mUp3IGLMUHWifDGr2ss60p3CAMyDJUkVwNpJyi8IUNN9JAwXTGx6ZBY-EL4K",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-03-08T01:30:37.363752Z"
+}

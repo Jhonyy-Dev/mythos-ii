@@ -1,0 +1,197 @@
+{
+ "slug": "azure-ai",
+ "nombre": "Servicios de IA en Azure",
+ "id": 8851,
+ "imagen": "3505dbcd-846d-4315-9b46-4eaafc87b30d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Inteligencia Artificial aplicada ",
+   "descripcion": "En este módulo se realiza una introducción práctica a la IA y al abanico de aplicaciones que ofrece. Además, se presentan los servicios de Azure AI y la plataforma Azure AI Foundry.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y presentación del profesor",
+     "duracion": "0001-01-01T00:02:17Z",
+     "token": "3_jZOW9kfNBOz9sONjnVbJ3BI1Y6bmUuO7kx14RoFUzxwXAUTRVO9ftghttBJwphpJFw-S0AiL98jP7EUaqjIiGByrNDdZ0N1sHTIpBGKBFo-cwFHE3WTxAju7UqG52P2W277t8Jav05",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué aprenderás en este curso?",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "Jfm6EaLmJlAoPETbm7BquE4ksRg0qtru8uM7e-2edF3sUbX9bNGJdlTngmPXfOZoE2jNArkj22-YKTkIDUhj8rDH_Mtsgnr1D-z4Koh6vcxOBFJWm5LKHjBCiFHOisiVBIoWsElGAKHx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a Azure AI Services y Azure AI Foundry",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "Q7eatGbP7yRYUzW9touXi0vaSPIeVM7g2N1tuTDZyJlJqoTDhQ2Kc9LzD3eY2opT7BQjF9pkgwwD4ewtg6Vd2qfvPBYmeUC2QBuam5WwKNOZeMAHTv6DAcMn6ECzcQW-kYOdBIb063_R",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Taller: IA Generativa en Azure AI Foundry (Configuración)",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "YEIFfGgCLWDiH3bZsOJCOQ485lx4M18QMuQe9n3YdR1m50cN7Kt2tdeDRibs-N1GYpOt2OdIhnjyKCrsKvT2sR3HaBRaKKM7mclVgmvs2N_Y5Xdj18-ZeyoNArro4slBjHYZh3NTEdkf",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Taller: IA Generativa en Azure AI Foundry (Prueba del modelo)",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "KD3UeVVG3GD_iPq_dFhPsIkB9gRFzbXuUOE8u0IE7440G5M51LBF0FoDGCv5ZE9XRbFMFPGkWnqql4gF23j8NLB9lVRYnnXHKsiq1CDAeGRH4nLJj29vA0jtejnNe-5XDKtJq0Ot7hXT",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Taller: IA Generativa en Azure AI Foundry (Cierre del proyecto)",
+     "duracion": "0001-01-01T00:04:19Z",
+     "token": "kcSOd4s7qrBHVeSyuNSoS-_bXWUQCK5ISgHgcegXZRmjQC9zwG1l-wQZ0LEPp_EaCxPHF95YiIY8ALDYeZv4OvcL90o1WUAzX-8CJcOg01ItWQRwWQZz9E6mZsQA0hh25WAurcW1cO5F",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "8SNv0G-KudS0LX9GEmq_mJAp4qAySY-fFOrSyodgEavf_rgfsOhnsHPyeaqJjp53RVErFZHm2OIb6nwXhLPkjrHa7OR-edGa-k_PLtyntoGJqFC3s2fX33ReL9cAsYdX1ZO1iEqhImxP",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "IA para la comunicación (voz y texto) ",
+   "descripcion": "En este módulo se trabajan los servicios de voz y texto de Azure AI, explicando qué es el PLN y sus aplicaciones prácticas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - PLN con Language Studio",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "tADA4NY-luso05EUufboWmuZBgI0gVMOfCGU1wCS8VTAGLDsKRS2QuiMbuly4rlkdQfwXGJrBlj6toraaUdMJSalElDiPAv06UraR7Mx0DYyRkMeH0T7JjKcNFYHOuHo5bgsc5Px-TEI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Taller: Análisis de opiniones de clientes",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "7mKAP0igYAQm6x5-R0NDgHvqr5S5JA8cwxfnpvPF6okpCQHIgD6pKFr9g7JEhV5p2tMXx0e9V_ChJPx8AcdZWa0PBakW-neIr4XUOkQS3JXDu6ii_P0Ae3mu6rlvyk_pGgOfgQM3CfEa",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Servicios de voz",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "frjwIuVaQblKqW5oiLhiNmuucqz5YanMx_dxfdewGqyN41vdn0gkW9kyx7yjM70GncstXo1JFBaJ5uTI3Wn3DRFZV0e6J8un-14JOaWAAbP2keTmH6AD16u_W5k5Ylo5xbc881qkrRtV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Taller: Creación de un transcriptor de voz a texto en AI Foundry",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "6MQvLlh5wjkdrSXG_ARaTGTIuenbhAxDAi6OTZrlFw2S6tdU5OICk6vmby34SzeT48PTm7ZadwL2W68lOC6oPJl4k5qZQVYjbF98ZYvYbDiHkHF0-syqpLQkcVrQZfuMVnnjFS3l_7-y",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "rlcQXWtRY-bLid6KXxN6GkZcVQpmn8qvN3ybXH70tq4-5FRispJiAV0kgjx0OQSpx6qIKrSVO4S6htavIFALd2qU32nAC_7nrBuV9CAXD8M4DTWKE6QAbLJu-XOy0qDjzykfXePYLpIF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "IA para entender el mundo visual ",
+   "descripcion": "En este módulo se trabajan los servicios de Computer Vision y OCR de Azure AI, con aplicaciones prácticas de cada uno.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Servicios de Visión por Computador",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "wcYAJiuAs46gxoscGx-ZZHpvzZMuReIgAtDSj_wMoDaj75AYwGkePFjucgW-gxuOqGvHDzdZsOMIaN08QgkexJTSuiBGUieQTUV0H_ofYP_ITuxX4cTQwRTOPtONjwmCMHWF9Lip49l3",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Servicios de Azure AI para visión por computador: Análisis de imágenes",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "dUjiEJV1c7SNKoGfO2TmnItvKIEmbRt2XxXIHRCmkyPScQz2iEGeulWK9CM5bYtyGKDbxvpZJDChObFTgHN0r0T2IgoFYtNptprxfVMxbKCK2RsM02KFRUtXk0BPgvHfX-r1mIXyy5NU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Servicios de Azure AI para visión por computador: Detección de rostros y texto",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "e_VOAzSvPW0aTeycAcZirYuzDERe1I9lbd4aBnSzrPEbtKSKPMPtiIDr6xN5Xfv1kzNQy_4A0cAqW1MY1PMDxc5v1EXKoMi28AA3DxaQsGYYU7P7C9E_L6C0pCxjqtr_AtSVYEgSPn_t",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Taller: Analizando imágenes",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "Omse1yAKB9PzPidmdQy9vGv7E4EogB3NTb1f2oS4okZL5xsXqNawTwxwefCodXW5US58x5l1de45tfYAHZphc7yolQ-OVltc9WnfMcf5_2OkTI0mNmQSPpROD68uJlKp7Tt9Ck_xSBb8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Taller: Detección de rostros",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "f8bmnL_4YThKmZlfF84weNHQXZnKs__ymZ4KKPdcmJXZzvlbe-fMWLCF8xkfvQRIOLBbNNGNw3wNkAvjqiBeQUepXXnCPgHyxHGLnlwfEtdymPgFqPpdNhjerPjgH887QQLXWe_uelww",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "GcBhCGXQlDdbSHEN-aG1s-WfuZHP-1VRPfeGctMmDihbynnaN96UJUspBwcMxceScFlgpmYzycuN1WXnE1Z3W3pNMm5p2ZIIg7yGELAKYuLeMmpp0MjLgsP0aCAgKzMsYe2yQ97zVHuD",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Proyecto final - extracción inteligente de datos de facturas ",
+   "descripcion": "En este módulo se plantea un proyecto de IA que será resuelto utilizando los servicios de extracción de información con Azure AI.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Planteamiento del problema",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "h5jJICHwg7oB_j1DF6tcC5v8P9rbrQiSyPjjwizjji4DtPcZ2kb0TKv_HxhCa9nuLyO8w_Esy110jbr6rxXBxlB5RAb-ttzrvo3y94ND3FhAOIf5pOb3RXtk1-9Uv4cKXxqpdRLhfrS7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Inteligencia de Documentos en Azure",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "NNEUbJnyhj95NUHl6Tz-8NmvOdG9OT4sXtMtZto0JkukDECXKLNVr0KQSu1-yvrAxAH1Ka8UxVul5fGdJ-KdfpC7FCnUlitq7oq82MuH7w7znK0Z9OWBi7lWT1EY4Mti9JSuAFI-1Gy2",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Taller: Extracción de información clave de la factura",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "Ls5c5Y0umX5pBsbg6o6pfrF1yByKMh4NDsFGEgRGNQY6q6k3xQ54YR_ZtXGL-BBwVFpoIuwusNj6PfGXGv26NuInPGZPGB_ZezM-Dp5k9M2hxxGPRwq4tLLxg-gP-92w5EAnixpssiPS",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Taller: Carga de factura ",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "zgsL-bSXIFxxj4OxrUb8leofusV2thJbSMJny6yin75JIpSk8yBQHDPZnhIdaoTJVtFRTg9z4J9533XQLsE8g8WPRtnyXhHFNcLfcKjKJUbF1rsuy2GGHlY0cWXFdJeYBm0ojauOMQ15",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Taller: Conexión a Azure SQL y creación de tabla",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "roqiLWbOINwLNJKS-qfcjZsXvAvvygPJlILUY-0UbioCK_YrbbomXq86YNjjHWrSBcqWDUL_rT5n8UskwabfP_u9fNQfMfudp5UCJr_I5AdKR53eMYzLFcf7z5Dbw610h_7bj2z33fEA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Taller: Almacenando los datos en Azure SQL",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "e-0zz2nc3q3xhpU52MKEElyO5Qyj4WqQ8Tllz46lXMxNZqnqwirlmp6Fkm6DuNDfXZhV0CvxCtVSpj22qpsMa24xMGziLXOEML2tLBGMRLlVx0rSjjYZXXibQZH5ApsVAsMDXj16WHNE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Taller: Verificación de datos en Azure SQL",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "n35UmGO1k1hb8MwTcmvyi1a-X7wFsbNvNIPlFKYSEHOy3tQS173B6Lcc2-CA5O3kCBwu6HqOS1UD4-TQPvCyOn0SRgOencpJp297QHAQsG23OMDBIS_adoBaYSJkdqEqe_eUyms7KXrH",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "aeh1NuwAqQF7S4K4pPCdORGVjR0xehFY2y2ojcKpZuoilf13x7Ipt_vTpv_moaSi-j2WDJM7KrN7GUojnX3KKqCi0oZWB3GigulA6KvpW5UHF7fgXC9TJGZXMRz2ubfepBs_U9ru2tJI",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-09-19T10:49:26.910002Z"
+}

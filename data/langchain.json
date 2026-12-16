@@ -1,0 +1,203 @@
+{
+ "slug": "langchain",
+ "nombre": "Crea aplicaciones IA con Python y LangChain",
+ "id": 7630,
+ "imagen": "31091a83-3d82-4fb3-8fb6-010b9af4d857.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Primeros pasos con langchain ",
+   "descripcion": "En este módulo veremos las características principales de langchain para empezar a usar un LLM.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:01:54Z",
+     "token": "FGWltNLeTsuKzx9ZwEB5mg5ixJSnwhDnAjlQ2A5vOv2njM7k7h2PQ03R65QCOW9MApXHOAXBmXqdrMs-uWrp7_RuYQhKtOhB3BG0JE2oKSiRtDwge-YpvoKFnMbJcDWv0GTxL7hJsmcPcA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es langchain y cómo instalarlo?",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "5H9OiCY75gOKbT0_XupqRdhVo4UxhWGZcJ7ZNuq66paJIWcWNl4tKFvbJTiKQjd5cpnX2t4yOpwVR1vlhtozEdSqR8pp_yAS9VPxf9JN1pmthNTGwQm7Zq261Tx9qcADeloKRywz3dpZpA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Creación de primera aplicación con LLM",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "uQX9DcWG5lIiLS0XWgLmQL2MMzCkIBwta8gH4RHNFV2L9qJnXAzmOPlt8Iy64LA1Df4Gb7oukAeNlqfcdey924_SHMhGmVZMPq3My-HtwKiAEM9Ar3a39HMAU6T4LuvX9JoUFQ0SBSwRVA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Streaming de respuestas",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "addRdU5jj85MT3LyIMxE6HxtugiLZdA0k-4Vh8ls1t92cu2-tvk6-xYpNASxgVByNCdUf_KZJkkWkYNaSK0DBWkGc9ntcd3J46omXUdblbPlb7ivHxqdEocdftYBYtisCVu7KaUyVerlXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué son los Runnables?",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "TWLz3uLuSv-ozbwQBiShW-HNnos-pq0-NzrJTHli4DjcFmBnJ0_LHuEOkUitQQKzfqdYTR0y-qn989gNnACOIg1A7kydM1dkR7EfNuWNBPOsZjou_Xq2W8ChKLTPuL8Xubrm6sP3ux5GfA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Uso de prompt templates",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "nylJxLRrGL-Ge8AHlJkbCHtXnjBB-gCJjbopsN1971hLhS_9Ior86AR2T6rayX3XmSxfxJZlcf1q6OF-drYj3XvyvB6Ksr8y-_FOVJXvp9OfMmiYTbSY0_xXDQmhBnP-EppCnOQPNONohw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Respuestas con formato",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "1Fn0vIXFENeCvtBMM_OKzI3TijkrdE5cTTTUUFcz9bS4LWdjXDtnoCUFa_nqkdyXUjCikIt9D0oqLbucZDAIyu5OEymhQ_UyQnyqrUVsooJuNktLJe-Tl1trq8XvbIRVnDHp3skp-2FtSA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Creacion y uso de chains en Langchain",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "wTo81j0XGvlAXh6EcBxO4pToD3xTKdPngfnIREdMySdv_HCmSH60O4MZyD2rjUZ6R6i4Wl-a_kUtstVDuFW0rMoLaV5AHzzxHfJxDunCU8y9Mu_2cHq5FvBmlMatbv4gdWmm5qdy_ZYd3A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "tMjKta4WP0ASkXHxcrVBe7w0WiRozZG-x5Ls2FjOs28jVfCwsOgMHOGWInj3pJ7SCCtRmTnuaIBgwN9niLZT2okItSy6kdFdtLd7PI3UwE3VIue6R1aUXQ110JeHSXVwTXtrsWOr-w5Klg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Agentes con LangGraph ",
+   "descripcion": "En este módulo aprenderemos a usar una herramienta para construcción de agentes basados en nodos y estados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Definición de estados y nodos de un agente",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "aG-ywOjp12ucGNxjwf2kJdurMWpsafy5ZQxlxH6pDxKUMBzNj8VwFtaf-uup0cSvSyrMnCt4L8kAR4nBSZOoIDjlktxW0d35yajzwmdCvA5blWmgVp3BHpzrCoKbQxRu3-KAYEkhQfUnFQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación y uso de edges en LangGraph",
+     "duracion": "0001-01-01T00:03:54Z",
+     "token": "DsYC1XvFb3lLiFDlFWlkCsyNeLpqNZt12-spgAKHWpw9nP2hHJGArvNn5FfCg-iPuT5PKc9TxK_o3hItMwfPrbgHOT4ugdCBLIa5Vqjp1i2tct24Mree5wXurk2JSJYCM5NuQlkoPi--hQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ejecución y prueba de agentes en LangGraph",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "zYwvpHxJWMyQlBYjQUn_4OlyAiWbUDzwGpcy1BOBKq0HurG5LmRPH-YNGRlvBz_LbEj2qfnLf2W_EWgQfnS9BIwY7i3ZYNUB2ugQ-lNrH3dL5GamAsPCb6y-PG37IhtG4YxPrFp2zOTAiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Agregando LLM a los nodos",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "Y8BGmMq1ZLs9odf3ZpyneSm3vC0KbHhS-cM74gdtmsrVhjh1UubfCF8223pI9RuQ8pFfauqwxUmwPT9853NDKjOcI5Vli8jOt9ocsiqnGJ8EIeOaJVJCyG4kAQeRTFujwFIpR-dXh3MRPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Uso de edges condicionales en LangGraph",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "JbU6IBdXLutpI010AGSQNgyFD97X4v72vCZS1fvxwqBhfhnKMm7ZB_NYllBABMGb0w3IuyxXE_fLZDorgga9ZVp6HAjKyTUmvDWzIendM2Cz2MuS8dSwqbGkFIzIRrA_xakJKG0Shzp0vQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "Dekn6s9A7xp5PCac83J-0IGr-kNKb60VweKnPvuSt3csEg9TS8yUHjcyHMo3DfK8KurJMZUpp1GhunpiEKyYQt1Fl2fr-jE_01mLeqMO7s3JirirpkdWt-K-ZpSfi4QPiIZtXeajTAqkaA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Integración de RAG ",
+   "descripcion": "En este módulo aprenderemos a construir sistemas RAG con langchain, desde la configuración de una base de datos vectorial hasta la recuperación de información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Uso de Document Loaders",
+     "duracion": "0001-01-01T00:05:54Z",
+     "token": "LJFiM6ImaUBq3vqX043Md_kJ_z3wp5KL3lvWx0f5HhDjWBfolZujswX3Nr4g1hAqLmKkA8xo4VcD-4x5HzxZoyJZ69GzM1l7jPNXES2B79Z94wX5ggZHrrIeDRp8RdDSynv8-V3Y8qrs6A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Uso de Text Splitters y chunks en LangChain",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "ihNlmH-b1b3rzk7OzvyYDwBpnjA7OurozbDgWaDCxJCNMBUwSqgFGBcg7r58sSPdNSlwulnp9O2entiqHYkfdiZwXVdOIpGav17ET2IKoh2WAiDwVJOyqoY8fOa1E6A1MGVD2MiQnicLEg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Configuración de base de datos vectorial en memoria y usando ChromaDB",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "1XbxceeeS5p89rBF_ZtKmM499XAG-M04Miqs8yGF2v2pXrzB1C3hfAzdGfeo2xNo4vvHryrzHam1zRUL3aaejoWcQluZI1eQT6xyxj0X9RTiAGMEeYsnUeW_djabejpa9J8qS7faa8ya6A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de embeddings y almacenamiento en base de datos",
+     "duracion": "0001-01-01T00:06:25Z",
+     "token": "sG4vA450Y81iYcLBWE-bFJaJ2cSRIdI8o1xpu32xZ68zCRZ4TaBqpgPH7Tl1RwG8CmAYt9tZ1IXGW5K07BdsaDEvFFqpuKj9K3vU4cRplxr4ND6NwMnPn-mAmheTNZK5dxY5dCt7eCF01g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Uso de queries para búsquedas en base vectorial",
+     "duracion": "0001-01-01T00:08:17Z",
+     "token": "aBh9KZps4JbsRKHAPmeUQ24dfeDKpllYiVKNpW_ti7QGQuLdUg2dwdJ6rZmW_56pa8u1hMsuVujzdWxX8arGmg-_T32zCN_F_8VnSuq40G6cmFMaxK8YHdXsQrH2FMFNMYJ1ejT_e-O5mQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "aWmZInyNdh_vULxzJ59oI4Y51_I-X-TVN3Ch1bo3kru0Gq2OI1-Skk9lwuIJcAut4KI4-dR2JSo6mFhtEIiZP1hr2Kr5ZdL_AReAPKoZAVvTGkkOSh11uMJrO4kOIK1dPZJadwnM5vYDdQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creación de un agente para agendamiento de citas ",
+   "descripcion": "En este módulo construiremos un agente que se encargará de agendamiento de citas, usando Langchain con LangGraph y finalizando con la creación de una API para usar nuestro agente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Presentacion y estructura del proyecto a realizar",
+     "duracion": "0001-01-01T00:04:37Z",
+     "token": "y8hZGK9V5nYAGt5k2liiRLTyxW2P449hdSy2Aj-j6ffN49cP7bfbxHuexeE6X9M55P0EEullyFh8KHmHTJviZoSCNBCbtTSlyoY89z9Ny5iJJPcjBgdU0uOkDVqugM-gy41-y4WxVsb8Tw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Diseño y construcción de nodos y estados en el proyecto",
+     "duracion": "0001-01-01T00:13:55Z",
+     "token": "R8m9pdN-eiP34Iv9qatjHZ7nRZCQRD9IKZnwiUT4Ot_Uamnp03ydoQj2EvXHOxvyjqg3qWL7NChP5pxPatvI6i8UZlqu2EhLUR6fXV6isI-Ag_aBNsr3q5fbEidzssA99z9GBZ-GPEGjfw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creacion del agente y edges",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "0YZDPTfiBM1D_6k3ZYSaZyFG6y8Ie4NgN7EB9scE-JCQIujXBe72vSqPqpqVw6sHOoncWrVwYUHPlyPWWzFZl0nBv7Tcw_G1MUEYLM46Jintyn2sPOIkttHPLt3tb45SN7X1qMwtxW7-wg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Llamadas a funciones externas desde el agente",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "jqNxsmAtCbthNZKh8gFLoZWGMc3VOs2S9W8dbYmxcH3Z2Nn9mvRkxuL9BAp9lJDTuaMlXPitMk6E9mWJQ8O6iq8x7p06Cliuqnz6FWF2ccI9krysTkA9bFlpVrT3IUinN-3UXdgGIoHPvg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Creación de API para integracion y uso del Agente",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "nCi08QyKRZ1HJqOxU2QudZVcxtHthCJlE4_pjEo4H-_uBDh72IWuwVuj6dtMa9IJ2icr0Ir2iOQEAYz_BKbCAlNhO3J2OPk-cww4uXh_V1xiCjFQB2NmEgT6By1glgON3C4Rg1O3LXJUow",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:20Z",
+     "token": "awVS0qehPrO3P1R-KoqGwS0VCBmGE7l8lUPuR839T9gP5JQEXZOi5yVwzYAOu43fuebWwuuFKrJGudrwIBqsiDa2xe-b19K_38WtvZUOm8zZrJyqLJb11h_CvcE4Q4vEWJtCZ0BD847Kfg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-02-20T18:31:42.685173Z"
+}

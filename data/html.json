@@ -1,0 +1,373 @@
+{
+ "slug": "html",
+ "nombre": "HTML desde cero  (2024)",
+ "id": 5122,
+ "imagen": "c32aad4d-6dd6-4ae5-aa86-8254069988df.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a HTML",
+   "descripcion": "Qué es la web y qué lugar ocupa HTML.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "8jReRrzesOcibsoisUQhHZE42qCJr_h78LJaTEtF80WvR3ZEb9bmO-TD4U6yrYfkU0U_PRSKKjgGoT0xVzphj7yAL3IXynv-eZz5Af02hN5WKG0cS3MdP534T2_gZqPjIOaHlg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Historia de la web y que es HTML",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "3OwviEyDu7NjuuXetlsXwxznriF0aobQMuGIesa-cKDvoqkBFqwTC4cym2js-d00Ri_W8CdYPhK99jumza_Z7NoFFVCPVJXAxy-4XlSbcxhWlmJZ4dBf75T2Vq7ln_a6zfygGg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Herramientas que necesitas para el curso",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "FgXAQLm4jgP3JPl-QOf0YJrSnG4jsd4ztDzXAqDZDzoFjAlB1zJy9I-CQsE3tv3wXMrrReZf7Ukztc_fo1nJrQEbln1erPvTxw8ziBIN0JVR9BzEX1WQLPu1S2LeEjzVkPj2Gg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Sintaxis de HTML",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "K1AJNS0Z9-m1n7CWbAbr1sqrvjW6sFTH5aBuns9DLnVUkGbtD-PqLJT3GT_oR56rzqWO___ImMLuDGIRpeIxHfDBppnHbcVjMcr7XSZgpYH-_QxXa7WanccBJzNUcqT0DZAwMA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Crea tus primeras líneas de código parte 1",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "Q8H8seWlmwRLgm5ZTuPBNVlK0vP93ojRi4CHraj9x9SXLjRloe1rvHBqmX64w49Re7Vxs6WoEFCPFWNadP_LZbD2L_X9Z05en0Ru024nXeVEEHfppZG_jjU01A1FPZXVP0fnNA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Crea tus primeras líneas de código parte 2",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "3UoAu21GWVVHAt9O3xJ6YIanXNE_7mHCsx758MPLPdPG_1FcVySY4FA5M-vSj9r8lRO-oZJ8LI7rcWvNupPK3oSynau6V0_S04u915Gy6tgIn5i-Yfan9QXtXYlmMbOgg8apbA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Mi primera página web",
+   "descripcion": "Conoce las etiquetas que definen la estructura de una página web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Diferencias entre servidor y archivo",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "d6oUvYzzEKJbfnrm2-kKX2g2J0HUAVSNUbIz0Jl1ilLsJDnzyIa-5QSmX9VkXi7hJ-6bOeryo0tfmwyzEvNOiyqGFMPaFqXbmudi9Ay9YZRmV1Wuy5XYuCd_Jl1Wcf-MxDjdXw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Elementos del Head",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "HRfqP8i7jnklsABWDKCHd1Lr5ANxcIz-xRwFGF9l4_3Svz0Aleob1Q0y-xmX-TzkM8NfMEub4xZASNts3l81AAEzYjgtND8O_bDQvU4SPDsjiMG4FXU-DldihrEH1w1dhlW56A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Las 3 Tecnologias web",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "tEirz063RKHaQdpp0gDtR-lJwsjITvrntk79x3mpO0x6b8H7ICe4VMrffbAMvlOR6NDHSbK_dPoKRAUN2oqtlbTpzEfVIFj4K09D_rhXFfwN_HKTHLlqkgDnY2XlPuyVs6zZhg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Qué es el DOM",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "jGB2Hv0KsOHmj8RmpZMDkRpL4rxMMgq207lQE3TeT5Qajmbi_H9TGgTxaFOh7nFMuqcEoahRhKn1nLYsfAhua_rUE9aw-LuyRRDXZBU7uE1JDtZSUsIJ42XVwe23OA390sKFOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - La guerra por HTML",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "cjKnp1niFFY48SdqluORP-sVk1j52yQ8D-LpVY2v5b1mq9fp0alfhSGra3YJN2DUz6IxdMZwdxI4tKT9QtLt9AmAMbmboFBV3s4IgKwRijqhPgJgvDS2MY1c3WsDI6bwoKbZ2A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Tipos de elementos ",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "qY0CfPJcHxeKIBON1NzN1iItKMtMGUqNxfjK86bAllmbs22wMrdxB65l1LUFResE8T2-oexRisTB6JOGFTCPb2tEtxdKS-DVlAfNruTcnfbP8_Vl5OGBvuMgGWeZkrTJ37WigQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Entidades HTML",
+     "duracion": "0001-01-01T00:04:19Z",
+     "token": "42q3ioMNFQ7WeZQ0GcVD7vmSAn9U6I5Ha6jS-0kxhGQoIph3K_Vdp5Zpy-RFcAHoPVd9lzgEfZYElj1ugfDooly2WJUeG5xu8QbiuQCacoX5uKt-mAIFSQqrDq2Vp6C5irPuZg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Etiquetas de agrupación de contenido y de texto",
+   "descripcion": "Conoce todas las etiquetas html para texto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Encabezados",
+     "duracion": "0001-01-01T00:11:18Z",
+     "token": "8UXLd8hU94BUR8RM8hYheDer04EAH-vt4gwmfbpou7idy8YeFPP-EKMIXZhcrXe-eD_ssLGG6cLzpw3vwPwf6bjxRodMrD9EWCR5IrmOhdtJAs8fhV6eL4j5RgCk2cxj81Sznw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Etiquetas de sección parte 1",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "_KiEtRYJkVXmtj_f3WYIfNWkoXiNQlvETETpPnBJPNAIjYBAQ9UgQRpnzRstZanWsa5jk2NdvzA5cUN_KfhEqNUK2Auv_NeX-iAlxlpQo_LUUXxRx3U4Fj7JQlQmAhbMXnBdOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Etiquetas de sección parte 2",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "mYHH2xcoXh_s4E3sCMPwHpF2pG7vvnfLcm9lBxqVlP_R-NGa-dYE9TuMuqphAXl5ELzDr6LjTvrth8l2WgJBYGsk9GlP6MzKRZsAf4pQ44QYaVP-4XDQNaUrGsBzVwUmvoG9LA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Etiquetas de sección parte 3",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "Te0AVrGj92L5bZYXxmYdei13beNuo7WuThEOMSvpA22cJIvgU58eeRk14z6U9RCRqC-ZRS1fy7lI4w8bhJtVBCtUnsqvYLZcq1Lht2ih7E7jk6jx9YztsvYJ3SIKhZId3gvsjg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Elementos de bloque",
+     "duracion": "0001-01-01T00:12:05Z",
+     "token": "_aseOKuGQVLLnGbU4VaQg0CtQcD-9nfml2sICHDbvDCjmrXOFcGmGNPJQu7zoxaZFcvdwHrs8ojyhY3gqvmdBCM_q0e5-Eo7zjPUq3kd_gV2PY5Np4WGXruHKohd69RtO1hhBA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Semantica web ",
+     "duracion": "0001-01-01T00:15:05Z",
+     "token": "0Giq05oRHGketES7jKic3rvOINTILwvjtgLop5IZdIHCsJmxpEQvkwmXyBK7r9qrWENxkJXvX2cMjIppZzvGPMi9z-i698EQmlcJZIxm1kAjXK9gqiPU5uSW7mpL7R8xVl8P2Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Enlaces y listas",
+   "descripcion": "Aprende a enlazar páginas web y organizar información con listas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Como funcionan los enlaces parte 1",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "E4g1wzj0IoYjBXE4eWt_-mhHvMcM3y4R-DEYZsL9WViX8JmsXn_S2RQKnrAtaG46CEA45VC-lJF3u3Ioodrywaxt-ikCBFOjfgWVwdaDQ4e0DPIxaf264MhZRR-nAertPptLjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Como funcionan los enlaces parte 2",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "0pxclRa-zvz1zXUqF8uOxpOy-u0fvH-7y5JFH5DrcDzZz2d74DoKYMWky6K_Et8HwKvAWmbxGoWuDC4O1PXD4WEethL3NEgayBRpwY3kJyhKuxVqG8SNXFdTpxB8NTxqPC2EPw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Los atributos de los enlaces parte 1",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "fKdjxtHLCShVK2TrW9YFDn5dsmkB1eRFZHLamblxWFclvmaA94fI7vYKlu1K3aAJXGKBo08Zsknc2gfTZpPeuN2bbzHelBGIeB8HJUO1emy6EvFp92ETyl-uDLhgNQRrLu7Wcw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Los atributos de los enlaces parte 2",
+     "duracion": "0001-01-01T00:13:52Z",
+     "token": "z7ql_2vWiqLpC-vFeBPwE_Xzelk6AliNtuucAqFBxQcs7f0U4Z6Ud_5LhNKzXaxXd5peQowj3eTYm_bjrrVa2nP9w99xIuFe90i4fjHB0qJkGotq9il-O1XnYfxxvn813xHWNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Las rutas",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "2UZHS6agPg91bEwhtuGIRxt7pxjGpWFyPL5rHutJGh0m8qxsL7T4KxkY5Xlh0vcw5Piq2RUWtCsBTX-1dtbYNI5EYYVXj9K41rJaKkf30JfLb1iRXlI0BbNekt7bpumCAVWkOA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Enlaces internos o anclas",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "qNfaKkgPKksxbY0i0bVWYQs3lm4FKxCrrbkdIRaLZgANMfrYd2CSAL_P9AR3pfL9twI9TZP08kJrT3BpOo5eCqKg7NlZOcOAtKvPCPX6RVUvswJoMjH4GfnukiH5quSJRdZjdw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Listas",
+     "duracion": "0001-01-01T00:10:50Z",
+     "token": "8lvyg-kGoPn5YYEycLD82Gthq24pwSZ_5w6UC-iDjc8jNq3XYzGgen-QT2mavKcoY9aVjavVSWfCAPZQfQsm7nW4IFmLt6e5_549rt7ORYmpbaFjrh2L0zwPfTdoSqNeKK2AiA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Listas de definición",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "pco9_LljFzVC01rpjoaZM727_ixXstszsBHj_-Vexvou5O-5V44YqeLoKi8yQlxccdwCMbZ0Y2Z8YRDr5sm45DfjFsFms-7_0FC7qwv_dDK2WXbfYX8P9Zsjv0pk5649sZj11A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Contenido embebido",
+   "descripcion": "Agrega imágenes, audio, video y contenido externo a tu página web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Tipos de imágenes ",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "U07mOtg2cHNW0WQ8P3UICbNT-CAAHZA0x8mMDy6KvS-Kt-p1ZtsBHqAYxNM-5Gcj-FAzsNGRdDuvQD08wan4I8WDKj3BcX0xVDwwhXacQoRdqXzSArjLFoFOAPt1ZB2Jo23FCg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Tipos de imágenes",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "GkVp3xJ81h7VG6gPafHgznib6GcJIFXtstrLZRQJbsREO21gJUnrdmL-LiEpoPfohSEoxYMkDI_VPDoTzWN0pCTA1kMrkMY7rdOYVgSZ-_1mA2mf-H3AFpfwJSc47ueIkIYf3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Insertar imágenes en HTML",
+     "duracion": "0001-01-01T00:14:10Z",
+     "token": "qL3a1OmLQl6P2VPJ5CUEpNezYsBHTARd3VQJEfgf2Ju-4zvMb7BPXtx3DSxM9-O6tdCy82PMzBCTSl-9wYDgm_Dt7wZMver3zqXaMjObQ_6CGvw0HoKTTPLdPs5ljaEmj_v7kA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Picture",
+     "duracion": "0001-01-01T00:04:14Z",
+     "token": "Caw5xlL9z9rb5aM7kcuTHx-0925Th6s2awaSnwS9R-dwUFRGxY4JpF-6iF3Q9V5tNtR6Y4ezTqK9Qvxg5bu-zcLXClSiNcBNLbSKr0A1DUUyxz2FORnKluQSprXnzAcFy95OZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Figure",
+     "duracion": "0001-01-01T00:03:15Z",
+     "token": "9W3q1q9WSEf0p51OqvaG3EA4va7dN8aTxNwv7Ktx-32Y-p6WA_fShciaJN_BwBQPzvHarpeDOToZM4c5GSNNB1s7LNUDwRHtSEGsgEawFL3O3xqjT660vFJVAuK4KVaEh3GRgw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Audio y Video",
+     "duracion": "0001-01-01T00:05:48Z",
+     "token": "VFbaZ7524XWCffF3vN9lGKTn8O47wj9Tze0pXw_jMX4UX16VaPonAILmy9IdxMKpXbwnwJDekIhaCEu7QuUF3Fafuwddn_eZ4RQQXi25DkgiTyna5TfsryT1ij0_ZhyptKhJXg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Contenido embebido",
+     "duracion": "0001-01-01T00:07:33Z",
+     "token": "rWD1OhlEruoSrbss2HtaRC7umn4AxFCAonvLQXdpCSRuRqGq2lZhKVUKAhN33fFRZ9jdorBUBjDIgn73miuvzl11XuxsbHjjvzuyG_G2cDYlVJpFofH0tp7dPJ4QpXopQQu_xA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Tablas. ",
+   "descripcion": "Las tablas se usan para organizar datos en filas y columnas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Qué son las Tablas",
+     "duracion": "0001-01-01T00:05:53Z",
+     "token": "udv-iX0jWge69f18-E_ufdyJbOJ9gaL7sHQGd2vLQkrDSvJeBk2SxaOYPtMQS1EgdG4sr-G7WcVkQk_dMciScFWTscqNFdaqb-9Z9MIwA1KzrbcSp_hAlqJ5htTRCM1pRERvJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Estructura de las Tablas en HTML",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "pieyhTnLwYXfD8sllcMvJaWn6qVjVnU1JmtxhIjnp-upjm-polIAhpgQ5zNoHu6Ve4TjM5Z4A5m2zKvzZ04GtGZOKxJ6oPhwY1eWsWU5-7-SPuvf5vKRZ3jeY5RVtFjquMp1nQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Estructura completa de una Tabla",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "4lHvVZJdTfvDkrqw3DSOvLR-i3xPsh1LWZjrbVHVn_vLU2qtwQChg0d-PbeK0HIc7c04qSykDVlZYnKmWJ_lVu0_Fn4esDqnlk7xTn66FVIpq7NvdFCE_hDw5KHkz-x5Rh2T1w",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Como agrupar celdas",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "yPM48umi12JaUWS0fw-KDgzPOZXZeIxIlvsDE_HTMRz98r0Tl6q1KwbQ3hv5XYQCaAVqGQofptdl9_VcTckCwoXdWUfilAOOIwVGXWHH4ixAqgzfABfMqS-kFFMKtDcApziLEw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Colgroup",
+     "duracion": "0001-01-01T00:04:15Z",
+     "token": "ZJHZCXTYgVvWJzffdLT57YufMkaAo1_33nlyc_vAi2bG11zOfwGDIqsw-GuuFsnEybsn79qr4Cz0_QzcbJMVNYXmKW6s7fzx5i0_I6xT_quX8eTatQlBItm6WIJhTvR6JfMxAw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Formularios. ",
+   "descripcion": "Los formularios permiten a los visitantes de tu página web enviarte información.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Estructura básica de un formulario",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "8mSPkvWvxhqvZgu8doVuDLoqweHX4lrSJknzlreQVoH5uWHBr9HCxfdX-mhmnJ8FyYroeAvlKS4MMeoYB7LFaK_Q4yB3gOVFvuzjlWZ-fUnScq4oqCDy-CEVSQnTiPEH_wqYWw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Ampliar la estructura de un formulario",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "DylLn04unVxm8K7MgO2bfsffZblra2F7yGF2XKR-Ccf2DYN73UYSF5tyQuU0wGRfhefREYiQ3yLHm6mgb-Xgs53q-eFeMUtD1E90A1Drot2ZWAfiBaWyC0k8dL4Kk860mHkYpg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Tipos de inputs parte 1",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "4XzhMET0An3dVd10v8tB1BW5dLJ5pE2bGEd06FB2cvvMW-1kY_IMuUMNDm8u4BMmcD5yGuyEwJfNDWkHVlat1ZqE3fcoLz9zSd1PIm7wxZ3DOyOfKtYlevConKnerXcLC3sqWA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Tipos de inputs parte 2",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "-tsfUfVljZI3r6Xgbl0SSHfzSJhWtvxWR7f9Fx5qOwBdTC2iTFIsdpRVlCQTKTa-44LHnAA-HuS0oopqjt9gqJPD2cXsObw4jzdh7Oo8PzNe3opPtCYtqXrK_qWFlxEhuHb4hg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Atributos de formularios",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "Y9U81PqjhF84FDAVvjcFaph-MZUcp-0BFzKruwx8GNMIos_vL_fzkfuaX4A8OO0kUME14hdQYpCz68lezO2tFnJNMP2X036NnsdMkmnuP6uAkdwcPZ1m0lUHkitSeSKK_CSgfQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Proyecto del curso",
+   "descripcion": "En este módulo crearemos una pagina web desde cero",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Presentación del proyecto ",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "Kp8OoXwxDu4r35IZGE0xUR8FATpz-Fco_Z7abAZMP-zsq9ynQb0s5RAG6I8Qc8etFVhiSdAyXN_vLEzcAz3dpiJi6irx2pfSoPhMoGjRfGPNr3xQ7lm_wIPlP2_lWhb6bjajFA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Creación del proyecto ",
+     "duracion": "0001-01-01T00:12:13Z",
+     "token": "Bm_wSgid_vZWOtv2Dkbl-LAEwgriqSaF7xNRW9VPW8_S8tDoCJcf2WbG92HL8xiu7F5vlyKvLiSRGIWOxQZf_sxgDQ-SHvSstpnB5pPo1BkTbBmO1nX0u93o-8VhsC3uLha-IQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Creación del HTML para el proyecto ",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "4saIcG3A_BwyroGlRNZAsn65nVt-XJkRWHe0R94x5NAzorjNf_fBYyuNyJkTggtOgp1tJtP0DPX72z3DxpeWSMY0LlorK7TcXPb4SsOMGYcKmyjNJLy8wy1BACQbDWi5Wh36QQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Personalización del proyecto  con style.css",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "fbKATPaNatFs83Vq1RBiM4xwoQAcVfCCQIPCA1lEYys-IBGYOEnWNE6JQmBm4m3QMHaX8s6pxloXYME7NN7xJ8yDe3vRI64JZHrYpgWEKJQOcATowQn7ydrhJKnUvpOamZk_6w",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Organización de espacios del proyecto ",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "jnlmvJt5IJ4W3yD1gzqctGweKnG3WIhYi3jLc3-uMFkrc9Qtg4RUe9hCapjkkFt5vi5uTHMUAAoseBhHuyfXDbiSjnwcq5j-RefIiQ6eYtpTkboe1qmsd_b_uNXvvJz5z1DRNA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Culminación del proyecto final y cierre",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "jVqrCV5tg1JVbdOA0U2gad2gaNm9acRXFMA2VDmWUNA9g3zmBfJhriiTGzygf0ALTZV76pG2WKbu_KDCKday6RMUHcCT7EtPfjFD4__JOrOKJMcJHbsDKKYWWf6W6GYP3cMAiA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-10-16T18:13:50.517517Z"
+}

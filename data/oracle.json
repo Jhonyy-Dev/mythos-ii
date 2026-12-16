@@ -1,0 +1,181 @@
+{
+ "slug": "oracle",
+ "nombre": "Bases de datos SQL con Oracle Database",
+ "id": 2911,
+ "imagen": "f9fb04aa-f55d-41f3-ab10-cae1cd73344e.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Setting up environment ",
+   "descripcion": "En este módulo aprenderás a configurar un entorno de desarrollo de bases de datos ORACLE utilizando una máquina virtual que nos provee Oracle. Adicionalmente veremos cual será el proyecto que trabajaremos en el curso y finalmente para terminar el módulo crearemos un primer ejemplo usando vistas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Corriendo la máquina virtual(VM) LINUX, provista por Oracle para su base de datos. ",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "jiya-u544Ea5MrOxtKfVWbjGhGH5UsmBXiEqwk_OVRuPfaCQ-IXX5l1gTd0kxZzJTMUlCISNysaFHQgL41Yqlx60Q77_TvJVrqOHJ9Z7mAEcPmDj5NihOKZIHQ-aviY2tk9DBIhL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación de Oracle DB de manera nativa en WINDOWS",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "XQqz_d37Owc-jbounX0Z5YnWTi-tY_WFU_7KWF5KkJ4yRtncahAqbASaTH6rSBiOgxx2VoGGxCDBEZgkcodwK5LRU7STaWAZmHbvlqpab9g5LWt5KAEgoboQ3glOM0TBO6ZB96Hg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Descargando e instalando el cliente Oracle SQL developer",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "iryaYieMlnXWmlTbrdnN9-37-iRc-RSVW3VttOw6Bd1mZShWZy6Aw1zR_Vq5xI0T1Rv2Thnhggo2pasciHjV7E3Fs3ZbZyaAwOACe57PJjLqXbtd2Bh63lMi96PzyIuTt-JpLEa5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Descargando e instalando el cliente IDE Datagrip",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "I-QHIbjq2lAZlYoS3CLmBor3zg6L5QLEXm22zXTYjEwHDkBUBtuUD4xn_7-jvFqvQrfJ4irmMmjP_LvR4Ed2wSbb3ShQ0cZHmqVLKoOkHR8sNnocVbB1dmBk0A9vGDbHi-8KY08R",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación de un proyecto en Datagrip IDE y conexión a la Base de Datos",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "78-KvQGuSjy8svOUgZPZw51GoQFDsQnUqNfmAxJozn0F_l2y4YGx97BryXTmFgBMuU-_oVezU6mviPJYVCL555m2DS03KLueaMOPHvgg2yzkm_YOyEv_aeK2OUrsUXqoa-wPGznY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Presentación de la solución proyecto HOSPITAL",
+     "duracion": "0001-01-01T00:16:17Z",
+     "token": "q9sbfsBBdYdsg4GFS-pqvPZePQkMNoVrFA11oFIjh6hXOeAu8doLjgxGCXkYypixElteMGh_CJSABZxVlJMNyz0zFYiD3mQZDHx7jhCFzenl6AOhsKgmIH6tOthZAVeuCwYF1c6s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Funciones  PL/SQL",
+   "descripcion": "En este módulo dominarás el uso y creación de funciones, y su aplicación en una base de datos. Aprenderás a crear funciones de validación, funciones que validen datos antes de insertarse a las tablas. También podrás crear funciones que retornen tablas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Qué es una función (FUNCTION) y cuáles son los tipos de funciones que existe",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "C8ht_725D__7FFH2KX-MI0xo3875286SOa5lElTMPvPkmiIr7lWseUHetpKH0pTK6_Ca7RCP6lsutu4lezzpwvoCLWg3wQ5HtvtJNR5U3FZDA34hePiL6DQjZNNWJgQsTPWvnxim",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Single row functions (SQL functions, character functions, numeric functions, etc)",
+     "duracion": "0001-01-01T00:18:34Z",
+     "token": "MhRrYrbAfh2g6xzk8TpA7c30Kcp5soJ2GFgbQedxPiugW4XpyOzRUyCh_bfQkEPC76UHoZOPU3KgB4t8vu0p7fQdd2ZR3eyWalK-mrJBj6l2kYb5hKAu5a425CFLg5q93Ng3NUv1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Funciones de conversion (Data type conversion, Conversion functions, etc) ",
+     "duracion": "0001-01-01T00:24:44Z",
+     "token": "vnN7CNZtkuxBkzPbqTeGE1HqEVwSzpM1NhxEU6-i-0kSL1uPFAXE7Y9O2eelg8NTaUPHsJZxGPnmMHIblexyJQdGyKwasXJFTVBnRD1vR4A0WRs5bKqgl7UVNa4ya_DoMrMm8nkE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Funciones definidas por el usuario (UDF) ",
+     "duracion": "0001-01-01T00:23:28Z",
+     "token": "BmfoZQS25KtL6u_uTYN61C-OCpOPnQHzg8bzByXP8pCPQ6Ri6SLemCNfrp52xtAXHng2X3KUz7BHvnfk_tszndoRcd_LSErrwANK1awZAR5BlHJAp6uQCfejt_BHTPOk_M5cu5NE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Procedimientos almacenados PL/SQL",
+   "descripcion": "En este módulo dominarás el uso y creación de procedimientos almacenados (procedures), el por qué de su importancia, cuándo implementarlas, etc. Aprenderás cómo implementar y cómo aplicar a una Base de Datos real. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Qué es un procedimiento almacenado (PROCEDURES) y cuáles son los tipos de SP que existe",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "LsYyIv6JF9UnSp2iMpj2KDD7FbyHuarD_Tno0vfanRuVwBpbnNPcg9-5Isc8caYy-zIM2i6XAvhtXa1ur-QSAze0IrS4CXP0Awz8pJSrhv2rRRPntjO3J3qbtKOuJRZABRgnQQaw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Procedimientos almacenados sin parámetros de entrada (EMPTY)",
+     "duracion": "0001-01-01T00:22:45Z",
+     "token": "61j_SvhP3rmryBVaHySIjAEeQxZY4df2HBAaoYKFhqpLZ3iRYosjo7o_baToMNeCMuOxj06t_tZv4NWULp7XprFvieHu1R5MigZGLf7-0NlVtRN2mTPTC7Dsu0AwQvYNUlgeksYz",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Procedimientos almacenados con parámetros de entrada y salida (IN - IN OUT)",
+     "duracion": "0001-01-01T00:24:53Z",
+     "token": "iy5wszqz6CCn4rg4tmZWSCjFsyPmKDLBflJ4D5UuimqkEOUJQmfrZsrgafjbUNr-jKg5zqfJCW-bSnzfCnW2JpZ8DWl85EEu907Bzgy7ltqT1HuV5GAXQhyWm0PkWPcfyTvDoJi5",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Procedimientos almacenados y funciones (SQL plus - Oracle Forms)",
+     "duracion": "0001-01-01T00:21:51Z",
+     "token": "y5oGxM9cRSC5YhNN2MF2BKlZRi8EAaKh_kKXvoewTvag-xv6kWmx6bQgUGvutqbOQEPGHtnAlT5Ls6aXAKRwA8-btHx94IkdxQCSMiMdQJ-P5w5lplD64G6aM2xlTqJsnpSrekf1",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Triggers PL/SQL",
+   "descripcion": "En este módulo dominarás el uso y creación de triggers, entenderás el concepto de auditoria de base de datos usando Triggers. Podrás crear Triggers para distintos casos de uso y aplicables a Tablas y Vistas de la Base de Datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Qué es un desencadenador (TRIGGER) y qué tipos de trigger existe",
+     "duracion": "0001-01-01T00:12:13Z",
+     "token": "VUhR8GM702bEaT3_ApwhSIAJAFaWWFsjMVHpTUowjmQwnhh_8MIV9U0x970CeUbiZlfBexYJP-y8K-golc8Xe5nKID6Fh9ubJ222GbcY7DLZhDGKToGum-j1oPKetBLOZtzwWKaK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 -  Triggers scalar (Validación  de datos, cálculo de valores, etc.)",
+     "duracion": "0001-01-01T00:21:35Z",
+     "token": "Lz2WGtMGmsPWCJqj07RBzKphZ4LuOtmugcOZBQY0NV7bXRYdWNFO0lHoD-HAg9AkinnqQE9SPlh3M3tfEGPmrqRJ9tTsR9zsIfo5qP6Q5JM9tDam0WEqNLKFLup2AF-YuOz3nXZF",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  Triggers de auditoria para DML (Update, delete y Insert)",
+     "duracion": "0001-01-01T00:21:29Z",
+     "token": "g0E6s1NPY_HxOOWoJ8E7VRnBqBql8r0YDBBBVLJx98OIzW4NUdCcW5n3qKmg__jz7gioviFVs516H5o80pPupkCVMYE7tt6bxxJUG42YPvz3Wg9wh8AdeExvQp06Ev48VhMHUFtp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Triggers múltiples (Insert, update, delete)",
+     "duracion": "0001-01-01T00:21:17Z",
+     "token": "o2RVvL8SYDOxouCSUBFLgGvywgS5nA364Ui9_1VJwMcc6iaQQZueENx-ARilPqQ6dHwtd9r9JlLIDV-v8b2iziYvHNve4aX4yeQKiQJ8eHUbCZ88OVkL_Arm2qoqmrLVCQy2LRA4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Cursores PL/SQL ",
+   "descripcion": "En este módulo dominarás el uso y creación de cursores. Entenderás el porque utilizar un cursor y cuando aplicar en una base de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Qué son los cursores (CURSOR) y cuáles son los tipos de cursores que existe",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "mRBUefKthzpUrgWs8AVHmTZpwF1F6y3CTvuus0G_RKFLGISKqeoekp0Fdj415h24W9LITPiWBTyf_cM1xUGIXC24cg_U2wtY8cd3y0XH-UQXIPhmG1wc17Yzsak8JCCW_0y4jKR3",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Cursores sin parámetros de entrada (EMPTY)",
+     "duracion": "0001-01-01T00:24:46Z",
+     "token": "McWa3bgQmPrEySFcp-I2KHpWh1aImK2lumC0gSXAUslOIPdoHNExTFepF8PZT-2etNEfFdtgj4UF8pRBE8MXXQnxvci95Q8vMyGGN8OQylmn2aFWDtV1w_RP31em9-O4IXDV1vrm",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Cursores con parámetros de entrada (INPUT PARAMETERS)",
+     "duracion": "0001-01-01T00:19:57Z",
+     "token": "8gRkUt_1I3Ov_4o7n6n_S1s19X-uu1AwV341qrBIDzCx_WYKvSBKlyAdVPa9aFvRWbKtC8mYJgctHcJBBT7qnKqyUsJsozWHWlJ-XcIyNnISEpv8FrNoEaNBBZJWZBFlVqULIYLa",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Cursores con cláusula de retorno (RETURNS)",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "Y3ogrqtscExdZKlH0BR-beMf7pYbGU5xlYrgEvhAxbZytNwtP-jH1xpd0ZzxN36aMsfFTJm4JbJXLmpq5InZ0Y2t-KDUmE4MKp58GCSVxaq9Nbcp2j6Jda5B2AU3IEWelHxbRnXR",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-04-19T13:35:45.868979Z"
+}

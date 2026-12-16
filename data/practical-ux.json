@@ -1,0 +1,311 @@
+{
+ "slug": "practical-ux",
+ "nombre": "Diseña tu E-commerce con la metodología UX",
+ "id": 1525,
+ "imagen": "0ab79f0f-b1fc-4134-a043-3a4a2d03a3ed.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Habilitando la creatividad",
+   "descripcion": " La creatividad no es una cualidad exclusiva de los diseñadores y artistas, por lo que en este módulo ampliaremos el concepto y descubriremos cómo podemos estimularla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es la creatividad?",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "DNsFXZR7_bBL4WGsdwUPeJKiFovr3YGrgxaerbVifZFvAcdXGfvdtZG7wlaXK1p6rO2XIzbR9DboBEBS8-LJnRQVFP05Ozv3AqvcnYb7M9LBtLytpcGXimV32lvxjEg6-u-V36h4fNkw75FQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Cómo nace una idea?",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "WrVW0aXCBol3__p0w_0hkEbK_k6XGl2splHG1-cmQwgyMpzSuCaNlyiHSZWzRpitjrLUcA30OslKMspJ2ZlPtWF5jnElYpcAsFzX6VfZyv68JXik7asrY7I-AqnaLfKkZUfqEanpDdoPyPVN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Estimula la creatividad",
+     "duracion": "0001-01-01T00:24:43Z",
+     "token": "YeXjKgZK4fwvUbzNp0D_qZqew71KwzjdL7qT-2xOJMJON1DjlF1cnfwspUubyx7px-a21Iv-ZwBpiN6AGZRK4R4YHCGAiT0YdEkgIQaqVsgcPsLXGC2Y8Ru0U41XJgKa6MLfIBLRtVH-TOmi",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ejercicio de creatividad",
+     "duracion": "0001-01-01T00:34:53Z",
+     "token": "mY5BGky-E7Nop-qqL9AMXVMkWk9Ar_JJdRdjULrnif4ay9_HWuvEyf0Dh9hrycEJ03-1yRFAZ96jv7xcv2kxT8gGGqYk-EI5XOmH5uQmfWDTqHA0Rdry_s7gf0y8AiRjGvAHDdBIk7KskcIB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - La caja creativa",
+     "duracion": "0001-01-01T00:17:54Z",
+     "token": "FRJTPpxrIsoW1gZ9AegLaoov_2zJPkKVxh5uPqYYXJF8PJcvcEf0h_WtrXY-QFcqjl6-MyxVc_fiVpEuBpQseP96-LxHUqR2Ji6GqaOc01d0HwnDIfwf-3rVO6GxJDQXgX3B9D8qxM3J4i7w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Facilitar un taller",
+   "descripcion": "En este módulo aprenderás tips y estrategias para llevar un taller en UX de manera exitosa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - La importancia de los talleres en el UX",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "bHXljti_5HXJAV4bR6qCTeI_Cgt2BtYoNg_MnLzdZhUafO7JQDxP52uZS64Cei7V1dwzVYSVe1kV_vvfV_P3WpjXhKpjrJ2suIoRAHymh_Tj14j9eKSqFJILUebP6G9ba9-siw2LttCmN_Mp",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Los principios de un taller",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "GLEJZi5Es6dZb6-p2dKdA3YUvMaEqlH5R39Tuh1yoSRzYw6g0zCSm13EeoVgnHOk92LkE0o2EjqBfAG_vdbb0yDWlAj0ELtFphd4mcOifBc1n8ekgppZHnVEw9DIz4fQog0k0vnzu5opd_rV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ser un facilitador",
+     "duracion": "0001-01-01T00:22:13Z",
+     "token": "AmYIEzCMEuB8R9eq9ghZse4qkF36JKL1lrU5EzUp9rdFtiyHlh478yXGCfbJa3Ua71OMBQShqHLuBkskJCWwko5ssBRk2Cu8asWw9Tnh4rt-_Jnln8FlPip32bARp-aaO06Yrhx3gjs_GutH",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Caja de herramientas",
+     "duracion": "0001-01-01T00:14:21Z",
+     "token": "MhG_ug8Wctvc4YihsTHaqXes6YSxOJUwstiKvlQJpmKrqNkxk5j3B7HF09SywRMIDa0Q18XK2PdfuEiHjZCcNx7IJ-OL32qV7KLl89YMGTZJWDqwq9r5SgHEl19ytswW1W5uvW2BQG7Xp5Qr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Conocimiento y experiencia",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "adxmT1FwSuLgARfqPWmSZFGIn2zyxfohNudc_B7H7697fxcYzwj-4C9PWMEcj203dMzkSPO1HKm3nMkZrS9wsDpX6taMOfkjLLYZtFkFUnznSSKz6PdnZCAKcacGdJBPFNe0HTRKRXB4bsLx",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - ¿Cómo facilitar un taller?",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "vrhdTgk_oaSTSufwSPX02kcCHlPvy6KWKfH1PXlYMUQDvuNSjIB9pcuDMG2wOXvMT-GB8YG5Zpo8WDMCdNaLUaY7rbtlON4tSQwngP_NDOM8nJ_tYqrE4ALHdstnZ1MNECRx1n2OicapDemB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Checklist de un taller",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "gZdphWcp7zCChUYAmbiE9XhunhLz4TTfpvKQKabMhjgEWRPD9iSZfKEu53npj_WsK413FUFTZp78MWmgl06bwfWoxkqYmairUSf2mB8qI6Ya0tW_0ftm7bjCSGo-5JDgaTue318ghjWxhycw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Entendiendo el proyecto",
+   "descripcion": "En este módulo ejecutaremos la fase de Entendimiento y simularemos la construcción de una herramienta de e-commerce usando los pasos del Design Thinking, construiremos diferentes artefactos y definiremos los entregables de cada etapa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Design Thinking",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "t5r35czAncvOZnzfNsuVfp5weEDtm_dqVHhOQV_OkDPikOVHmW-joTSJ4WAawm3TVmpjdbYlOnNnQT8VD-VgwlVzBkCbTSHbxTSUe_oqWf9N8lUl4V3MyqvIBEvV4RWHmqxpExgmEWc72fLO",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Entendiendo al Negocio",
+     "duracion": "0001-01-01T00:22:29Z",
+     "token": "vxTxDDgV66KgdWlOkxqW6hdU7lKsaod0sOSPO-PzxLMJJ8AuH5AD3W4o_DB8h_IDKc2Y1ItHnx9HuJmTg_vI575Mj3RmUjlHQnM05u8QCqKtfOVNx196lKUHz2RlZmGj_Sg1KtMx6xCuaAHt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Inception Deck (Parte 1)",
+     "duracion": "0001-01-01T00:22:41Z",
+     "token": "CVQWgB8WimVyS4Z5vVBn_Vx6veuc9Rz8uzv1i2tQWS7Az4HF79xjk2afAIC6FzQfDnQ2kxOCIm00kGnSpO5eKfVp5WtHZoQ_jwYXgMJ7k_VZwCvdH3z1V9F_NN0krdEG4JrXCx2CXAwNiv9W",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Inception Deck (Parte 2)",
+     "duracion": "0001-01-01T00:27:34Z",
+     "token": "nyDvq7lcMMdWzZ1OFsSicl3lTqv4lMvPxg4MhlcFA3cH8svOQB5fDd07mzkOyZkeqIUD3lHy5WhS76HaA7z_BtQfJ52XFy9hxw7jLys5a8nmDB_KAX-5SFxZbac_gGNgIZ8mb4R3s_MH-wLB",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Taller de Protopersonas",
+     "duracion": "0001-01-01T00:16:59Z",
+     "token": "4voo9mRmbKn1TJq7h5H8yQE9kjenGla2bWsc5Tm_N8iW53W17TUjiNnt7O4fVN-qyewb6eqmDTLvFLaq51vbYp6FvlEgZFKy39mHVxn0g9XFpigvlRWd-b7XL1An59P7IpZiUMZNPLl3amM8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Entendiendo al Usuario",
+     "duracion": "0001-01-01T00:13:49Z",
+     "token": "kgvAkuewK2s60kItclvMBY_3crjAyMoA6cbHiGHsHc-HcaPlLLvTlJNHQ3nMy66HMuXTDyzgIJSmwG30LsPP8sLJeGx1c0_HZCXvKcdlgUaTFGkSom8p97mFvzfOPNgdMahDO0k8FwSJ7BQs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Entregables de la fase",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "M6eICSUMfDGBfRKx3sUPT6p9v6uLY8SGdYEZM-Avb67Ms1qjloRkHcD6-fXf-NcHi-5Hc6qgwY4fq5ItFJAcdFmdAui8sapSr_N0fTMeOvluyvRdKDMFgEFUz2_FYLuvEd9-pRog8KxyjdPc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Mapeando experiencias",
+   "descripcion": "En este módulo nos adentraremos en la fase de definición y aprenderás ejercicios para aterrizar la información obtenida y plasmarla en distintos artefactos de análisis.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Seleccionando los artefactos adecuados",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "LP5jDmq5trDy3xXeaP8NhsRgw5LrwQSbCNDjPStIQw0oaa-KD0MOMYLUMVgPN_vQOVkHBL-I7wj351T6y97dpoWbuvW2RWjU_Rfv3vMNHG_aDbnZmOOuNdxGLgGvzzDbWkRyU3gi6-lHfHtb",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Business Model Canvas",
+     "duracion": "0001-01-01T00:33:18Z",
+     "token": "CbQMc6WwNTkojWiOxMpwh71ZCaX98tFIXSGvsgOKYK0eM1rYYTXYpEBb1bbTIgueS6kT6O4_6VxVH9ERIt0m6xlptY6lCyP-eJu4KLxfkzZtiRzSRM0PcXrAESiIc3OuOt90M8iNAbrcS8ZS",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Journey Map",
+     "duracion": "0001-01-01T00:24:39Z",
+     "token": "ihiWVYTwxb6QlyvC1U_iDGaZCKsBYlF87yHjVMvPhlmJK_GnGvWgySVh2-VJIWygFUrZqSvNAsAUQwS8kQVgQy308UwsInYEERFGvPnuS4xBmBJrGAHnsreAB_Th2Vg9swZR6dgteMW9eB4d",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - El mapa de las emociones",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "tlDiIxmjHa7HZk-HioFwrn4_tQagYVHO87U7fQSFV2gA4ws5QC-fRWwj_Aq3cG093jpOdtwNSAZENXvc33tHyJXOnYappWSkhhO2AF0x8hrBk2NJDxDA-ARNHhtwUUVTH20THXfZc5ZGDWtr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Service Blue Print",
+     "duracion": "0001-01-01T00:17:20Z",
+     "token": "X5VLlFmiGbk9xi1JNTVdX4u4POMoERs9PTplndEET5vVp5x5pH38S7tw3e6gYb1-vgGsazuMO4xsMsh202OC7OCoHOqOO2M2RhaQqFd8u7qjxhUcBav2KalmZ1GJNjfC-vQvPQGCC-EzBhfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Interacción entre sistemas",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "2rm2sUkuu_o69gA7hnDyaUFmK4munPAvvA9wTcrwBcOfUo-z4eQAaB8Oo-_RsnH7uY58hEiw8IQq_uGbxZ0otbX9ji0FZHNEjhLJ0rYGssIVQ0z5JxAoQ8D6mtMmMuvXEPFTqDa3nEN2mocI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Entregables de la fase",
+     "duracion": "0001-01-01T00:03:39Z",
+     "token": "T_BDx1hIAVGrWAnMDPepHRHrptGPwd7Ati8sxbwZ9bK0EffxVMCl2N8rA0l85CcOb1YlSX3NJhtPVi1a3odrIz6fJdKjT0s6uok2gONshO6gs3oTSeVSG7zZW3wYLzckSzsxXabS3x3jx8s-",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Materializando una idea",
+   "descripcion": "En este módulo trabajaremos en la fase de Exploración, donde generaremos ideas de forma masiva y luego las reduciremos en las que queremos construir.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Un problema para resolver",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "d75bI3nJ5SX0Nx1-W-1iD3JRpSodASeLhKCKY4034t467bRFDwziwUOuRp3a9QeQsDbckCdjpRDVpTz_HgiTJpNeQxwwRQTWGjku0X6J_B2WN_-wgc9bcg4J2E4WP6kOqljHvknAyQAdGTEi",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Inspiring Services",
+     "duracion": "0001-01-01T00:17:56Z",
+     "token": "Smuy9NdsubsnPQTBwNz2xarKWeIczqG1hulf_KGF5uoi4YbLriCtC2opIQ_JmHipBm7X8DYyuCLzuIsq4CX5io0AHEZEx1Yl129V_NDQjLNQmlK_k_2I0n9G7MY8Qg1fg2vvWuZVdjl9eniH",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - How Might We",
+     "duracion": "0001-01-01T00:17:48Z",
+     "token": "XMhP8v1fs1JIro2rVP-a-GUz17UirUSeSKj-amqTooaNwK4rp0eT5y6KZZrUbvH4IKKhXKPX4r8JWFta8IpR_mn7CKjVwTm17bKmlahsepMJJO54Q6yh3l-nq2tpOtV6Ei4pRWlBOGQMhJUc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Refinamiento de ideas",
+     "duracion": "0001-01-01T00:19:34Z",
+     "token": "-Gtx8gcFyyKJph7n2yAamg7EG7uHFJluIW3uUMnwk99TMPKnXh_Fji3QtOCr1n2ls9tukPnTW-FhEySGrhENUq13e9AUBcnGvIYAxasUAWEGpLlo8Rcvoh_OeniW4WqnshM6eiDfxl4Ab6Xb",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Entregables de la fase",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "K8v3sTaevLI11CR5g26YLeEv-Taq-xi1OStXBaZVtonj8IURJelbUGBn7S9P2nQX63_xXJjvuJgP_fp9XB7WcI1nVzavg1zfaipbZMRgOQH_oz2WsCN-znj_SnrWVtJLxLR4likeVr36CwLa",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Construir y validar un prototipo",
+   "descripcion": "En este módulo trabajaremos desde el bocetaje hasta la definición de un prototipo funcional, complementándonos con los equipos de UI y diferentes herramientas de diseño.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Construir un boceto",
+     "duracion": "0001-01-01T00:22:48Z",
+     "token": "VYKHb2iH_WsZzg4QLCj9US5tmqa5EqE1xkMPg8Qtx2Sq1zrlhHPs4wz5SJU2sxDMB-uQCUQs7AAT6fZb-aEXJBuK5l182lNsNWSJ3AexWRtZO7tzbKnVaVARQjFeksnrz17yO68dgc3ZPQD5",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Una historia, una solución",
+     "duracion": "0001-01-01T00:13:27Z",
+     "token": "uiKCW1FIPzpQE6XOZlJqELPTjJ_VdZKVuRIYmDMzLtfRfCx7rKZT2Vog9-3U1HkEEwZFJpP4TETtbJTym9cPZksLiLyZn-eJUrPQSaOb3-UqZra1FNG6Tpt9XCrPRHRxx3q7I19KHOd-8bj2",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Prototipo",
+     "duracion": "0001-01-01T00:22:53Z",
+     "token": "rlnJ0rQoJGm0HOm0i7Tpiq0y0oPflW33irtBkkHKHB9yiTAwB7MJpTrL01g2MNftZKUxoZHv8FOKVZjGmXKtKam6d9jfEKATRs3V3lQZ4MPwpjGYDwCLp0JU_VZe-tBAA244WOaXaHl8iOVe",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Creatividad y prototipado",
+     "duracion": "0001-01-01T00:14:59Z",
+     "token": "19CKjNuvjsDqEdbihHeSInT00QV_taYF8iE3rwIM1QM5OVKmsxpXQcNoOgAWTcp80eR8vPV2-oLdUu9SBrjYWBctd184hEICaj_KC9bl1rxbBeWE2_SApN26OJMgDG4-RIFOzuxkKePHO4Gb",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Validando con prototipos",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "9CZezc_BLmDjHyV7Kyg8hHhs844irIFm1RP4I7S_xKj-wlwITkP0EqKNIdXaW803A5XfqqPHUOrIMfT595Q-0f0pK3t5tkZu8iPMaSTd0eie8rSaiCOeirdDWA6rMb2SF1qlhtVqeHI6XLPS",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Prototipos y UI",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "0LFcVtAbZInHddInqqPKyvpRffp1ciuFVEpA5SRAAC-YHDN5j0oN6OuVY75C0EHA5j1n4kHy4yMFKIdCcL9z3SOMPJn_wDp9vLchuRLHigxVbZZa5dmyRDL1KS8neUSPoW5yvTeVFbQiDSHT",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Entregables de la fase",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "36WZYP6gl_G56-udMP9VPoa98k8rleWZafTQoV6yqdLTOnfqOgG4M7VhEJi1MYZ1QXNpZGCrMxdhB2UcjlTQ3O_XkZQW22Z9_6Bnfc67CMP8qqKjyurp2BqG6QKALJKZ0duV4L1-qCZfDflj",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Entregables y cierre",
+   "descripcion": "Ahora es momento de liberar el prototipo, por lo que en este módulo aprenderás cómo hacer el cierre del proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Recapitulación de artefactos",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "WKh-SYMgdEueYL1MVyfp8JYQKtq1-B6SfU6YV7EI7SbTLBDmi1bp3ssS0nT1pyTbWr1CjMLQsGOPae1B-Cw5ihwIPGVYM4dVKFypQUK4EvXk7Vgr3CzvsTXnDGunVhxaDDZ3fu7zN5rRs1Gp",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - ¿Y esto cuánto cuesta?",
+     "duracion": "0001-01-01T00:23:40Z",
+     "token": "EUylzuhDYQv5Jz3BS2Bpl2DRGcE3tD2jK6IV8T2ZJp11AirPYt5XQyzp-cR0f9hn-Ukq7nGEILZ9P5-bYbAau2Sx4HkmdD-jqpKnkGx0OgW6fytHAxNOA80wdYlh8BielBL4YeiFs_SE8k4g",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Conclusiones del taller",
+     "duracion": "0001-01-01T00:11:37Z",
+     "token": "29K7vsbDnv5E6HsKrWbB0VaX7PEnPOrNFzwPbrwifXDZF-gq5WHAMN_iT3sYEiBpFrb-NdIKw_ehgD-1u8yXvO7T1pW3HJ8u7K0oogkNev0zJr-szOnLwFAnYGaGlN4Odg_f1Px-9Aj_-u2o",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-08-03T13:22:01.222382Z"
+}

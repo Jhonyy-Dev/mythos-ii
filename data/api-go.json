@@ -1,0 +1,391 @@
+{
+ "slug": "api-go",
+ "nombre": "Creando APIs  con Go",
+ "id": 276,
+ "imagen": "69017329-98f5-4975-9bd7-91165a45822b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos Básicos",
+   "descripcion": "Aprenderemos los conceptos básicos de una API.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:01:57Z",
+     "token": "Mh9BTVzf2uElByo2WWEostcpu2mSFo73JnbfKDttaB1bhfMsPHk55G1DISgrOV7V2EGmQ6QwvLqyRfWjYzXvvZXae_K28Jsz1bn6bYaOPcaFB7zci9APAGc3frrnJOUgoy66HiHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Protocolo HTTP",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "v5T_7sw10UBjTnemoCoxxmmOcz9GtFqqeaUgcnhe3yra4M8PBoD6oszs66akCsrGs6lbunSPxnh4dL96VWtDmbLGM4E-R_ja4SBId37WW1T-5quTJxtmGlKXO6VRlVy3y13dheyu",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Arquitectura REST",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "BAqKVmX5JznAvUJA0Sogy-DmRzwcb9C-NoRIYWwUBArgLMVEuqwFJuFJh3o4E-BBB22XGSKmQ6WsF4Xc9Scl65gG8G9uXz1rDlQZxdVRdHFCplT0mlWhAtyaUKLDH6msPd3ro09u",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Stateless",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "5YTjfmvsBBJR2eo11g-_RIvRFqj2_FXILxlKyvh6M7akjKiHyUrIQ_a7J8xno1wb49vHqhDhxjBTwgXxIDzcKOWp7C3hiFTOsm8EoRen4LFHpWuV3CEf_v9zTIgV5sfZe_TmJ3vy",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Formatos XML, JSON, texto plano",
+     "duracion": "0001-01-01T00:03:28Z",
+     "token": "yd0WyA-3vbsQ_XXFfj3Un78IOoV9urJvBfj91MI981XF_kvPDwBWExs14S7p54nRAYX3VSKL7V_hdchg6WzvLEGWfj5HROn8XnqJGf4yH7S0JtvuhQOpnX-L27Aq0AwG5ICxEi8Y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Métodos (Verbos) HTTP",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "0nAfrZJ_1O9Hup0EgqcZOhG6uORUMnuGV6O_O5j86Utrw8RkLLtIPCA8Df5bdJHFL-ttljYaDBxvGrIKT315tmjraLCEDSi6sSf6Xl5PucQyWOPcp152T2BUd7iensV_v67Crwi8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Códigos de Respuesta",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "YUPIqLfCudBedAu2NqyudUWhYcC-NDDhiOLJSHufZHeEN3Xro-uDvgy1e68tNy27vZUD3ZmBeMSHWHg6MncfXl2WjtvXss71U_df2plFThtoCtWDZwVHd_yrjaRt5q2ES5FhbS3H",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "El paquete HTTP",
+   "descripcion": "Aprenderemos los conceptos necesarios para el uso del paquete HTTP en Go.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Paquete Net/HTTP",
+     "duracion": "0001-01-01T00:01:29Z",
+     "token": "pQYyNc6DxnlAM2GNL_stiZnqm-c_08Gx9OSx_56neUUYwYNpn1J-mX76hMGyDLtnggzc9Wg_dcN3gb_vstqW7h1VdtOtT-ezHizl0OpVk6RQfv4jMwzYkb3HzYhgeTnrIA_57AXP",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Servidores y Clientes",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "fP6L6un7C3RjJFjaX_w-pcUrJkNXzrFoS6Flkm8mcHz4cT1WLRKDNdv3qsiGXuWIhX2gXraKkG6XbvY5Hv4uuDBgcdJiZlbL5jSPc8cenRvYZ9xvRZ5AJDnelJ5ACyi_jYwYqi6S",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando un servidor web de páginas estáticas",
+     "duracion": "0001-01-01T00:04:36Z",
+     "token": "9mBI0n3zlw667L8shXjDllSgO9W6LALMisMIVEFAq3G8jhDpViiDGqgT9kqo6E17DZ_VaPUvy-7h2Dkqu94um0eufRoPd2_SgFHsRX2QIdmjOyf7Em-M7a5Fst55euAAmkMOqHt7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Nuestro primer Handler: Hola Mundo",
+     "duracion": "0001-01-01T00:07:56Z",
+     "token": "YMHJGdY_11lAGIDIDjsH2khgXkhmCh5KajdrIOsSSJQ49psuoGuzIhQbXKzTASDr8LUom_J8zi2_ZlGhq0nEeIdaoZiMcl8aaBooycD_V4Pc8UOdAWKenpliAiL40-do50XcIZWB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - La estructura Request",
+     "duracion": "0001-01-01T00:03:47Z",
+     "token": "zpZ2Yj9yLaBiZU6n-Pc7_oTSbKc3ZCfQTSWOTbZx7Ji3MPP_mrolhDmIDIW7jk6MwzHHnqUlIBgdqqIRAtJ51_eJYJlGqaFrEJMUqanDx6qQEoE7reSsnBgqK_vr3R6VPji1xIHi",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - La estructura Response y ResponseWriter",
+     "duracion": "0001-01-01T00:02:10Z",
+     "token": "WSljaxobzL3XLtbrUBY_FoLac0ojZv1pVYTc2a4jsuZaNFJ33KFYzgu9rasE3pNuZ7mLzJ6-5kbmfcrou5QswNOiDwzPm1WdbiyJyMji7xkQNi_kGZWhh9mKt5EGVYAEQYle68CI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - La estructura Server",
+     "duracion": "0001-01-01T00:04:02Z",
+     "token": "mXXD0LWMgMbeVtDPblXYewfZvnfG0q4hx_EcwWXn-OQLWtiUtsk1ft8lK6qqDdnBuq_oyUTycemp5ec4OwqbYrhO0cqyB3eMSGJH22hzN5qzaHP-3fF4qFtTuWsp3bQx8B4rZ0Sg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "CRUD de una estructura",
+   "descripcion": "Haremos un flujo completo de una API: Creación, Lectura, Actualización, Eliminación (CRUD por sus siglas en inglés).",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conceptos Básicos ",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "90RaB8qw7McQDcbJYATyJV1KTCeIga_ysCPGIueg4WHfUfYoBc0Rroc_H-hVvC4yzgZ4xQarRNbiEUQqKIVEschw3X2YVxF_se15ZUOEQWBm8rYmTvzmnucGoRdKVDLhHiO978bP",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Storage Create",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "PGey4HenqX_c-Fopw8HZ6E39fpRM-y_lQndvc4xA5HqryLCMYOIpRhLJykgH9bx_5ZRnKYjT1gTJx4gKztWnDekxM79wSn-VVcnoY_XhHGm3yj7B5Z4o_1Sj40gcKSN2D1E5oKvj",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Storage update and delete",
+     "duracion": "0001-01-01T00:04:38Z",
+     "token": "fVg8Y0C5wsF37AgBYL6oidRkEO2G1mTAcPV11k_FtIumeIy9s5CSgtYiyt8J6GOuWPbjI0TRcrlenEzL1bXo8BS2wJ4I0_dejZgAHIb2NqXX9o82JVfyBA79Do7PBqzHXwS6xsfE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Storage getbyid and getall",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "ikuIBTkTITpzVbM7DktcL88_j3PkWUGsfHdDc_qcJgTa4Ga1y4SC4yAFZOzotMBoQ4hujdr1vpUNad6tIbiVQ-Vs-RmxIkF50Req-85-gb1ZVI7WHNgdgqhUOCwv6P5CrOay2KUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Handler Create",
+     "duracion": "0001-01-01T00:20:58Z",
+     "token": "KuZ9ezQI4qffO4Mx0Z-WfEKt6wiEFdwTDq3XRJ63ELZQpCa4nCexK4xjaAXrl0Cp9MLaiFUr_We_Wl2-eIQGiYZXDRY3TV_ssSzhdV1zZq94kKGPByys1wqbUUF2fkrBmFbkYRYf",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Route and server",
+     "duracion": "0001-01-01T00:13:21Z",
+     "token": "rzVT3x7fasviyYa63YI1Cg520rnAedFW8VfcnCL0QdDSPMNg6m8eMeXXwq5janAGIHm85OYr6-5EcUbZ2Gg9EtI4KqCgLOOqzi-bMhcvdRMKkvdZkKdwxEg0hYL9kZB-ctPuEIDs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Creando persona vía Postman",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "7_4gXVNWrg1VabPEIqbfwYgIQQfHb0C4xRKa-NQLvYko2gB4koEXi8JuwlpbXFuyNa5ldzjYJB0eoN04xSV78S_ox3sVvDr-P1QE1cyhHlMrXsdcL1oH11LGr2bNg3flJtoKv0fz",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Handler get all",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "Hcih2dGnyuySt1pMLbEo16Lnv55f-nryd9eAo0HKQYyo4iaQkOdfCA2KKcP1pBbcfQxK376jNzY2wTmWKAyg5hA3D0l74hcZ7lG8BXD9grWn7pU7gC07X4R1yDgYPCjzE0eO2aJT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Handler update",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "qzTvqBUnxvUTr59UkLsh1AtmnpD59-lota0bxfea4D1-W1ZMUnEzT-n1rEB6J8SIwa7BRRRMMC2YJqyoS9M9unU3mB2jT3WvEHZhToq1kWc3UYEwAboKquzy_o4foCPhZv8idaHD",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Refactorizando las respuestas",
+     "duracion": "0001-01-01T00:13:44Z",
+     "token": "CwqySlmquiT-5Rqt6nMSwZEFjlhjgJZ35C-DAZGHc8lRao6fhVEveYDd7xqWLvjAh77DyZ_lIk4vOrm6o2WrNYYPp7wKPSeMYBHRzhvS9387Uuy_y0v-zKLY2fIisudymLarTpas",
+     "vivo": true
+    },
+    {
+     "titulo": "3.11 - Handler Delete",
+     "duracion": "0001-01-01T00:07:27Z",
+     "token": "dsYMgaa9isZv2reSxmUKfYleBQHZ7Ev9YyKN2Wrwr5dOC6JhcdYbZVN13hGpSNSNdiUXcXO6DvD67I0T-dKfqw3aBBYFptl9wBI1T9FjyHRyOTNhol84ePLIdyhMYaSu3lCybTu5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Middlewares",
+   "descripcion": "Cuando necesitamos controlar algunos procesos antes o después de cada petición es necesario utilizar middlewares.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Entendiendo el problema",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": "8SX33qGHhZ31LzB3yecfSvC8fRNP3ipyduDNCBOkvrgDQxZQecoRtxDND9l8lDtW3TwytnDQbq6WLJfH2XbHS05JmQxiqs7onHICh1m8ItDWtifY0DX6S2qj3EphicrWUBjMbV0o",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Patrón de diseño Decorador",
+     "duracion": "0001-01-01T00:03:25Z",
+     "token": "0hALaL4prgfrVXmDGednazy_-Hm1xOZEKrsOS2QMk8O-aR0wN-UcXyyzLeTziJ61j2EWAnE1aiUHdxJK2kS6M9zzHMHqmb8xpYtG29Mrf61nOmd9MaVEibtYIbPm11MM0ngIVnrR",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Funciones de primer orden",
+     "duracion": "0001-01-01T00:14:03Z",
+     "token": "VvJ4LJ-lqdsQQFzzIAP_gKal1y-QQC2VYuBv4q496qpb_l7WRe6ng1FwT2gtnyrITTP7drd_gX9cueZBT3LaUbRJ4e0_hEONnx7B2JXqsQW776x2jRINMR_SwGnNTfMH8XnQIOuu",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creando un middleware para registrar los log de la petición",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "UOjs8MnFh7VMKvPujhRQbLfTcLHCe7nOKDjrOIs4e9svsVGVyqcA6674YlNMeFAb4gtTK9us8R-iSC2yvSl2gh4LsVSJF-jtb-SNCyM9sBtY2GIeXRews80r5Zf4s7npvSu4_-iR",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Creando un middleware para validar el token de una petición",
+     "duracion": "0001-01-01T00:14:46Z",
+     "token": "y-15S2ZAO-vKv1ZZgHfQT87enCb0FzIEsi8ASVPcWKitiA-I1Z-MEBI0b_feDnLmmKt-XBK00wyetkqPK6ADmpter43iclcsWysu5KJQjZlvUCMSDvzbius8mHdITWBhUQUEvWhB",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "JWT autenticación",
+   "descripcion": "El sistema de autenticación más usado en APIs es el Json Web Token (JWT). Aprenderemos a crear tokens y a validarlos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Conceptos JWT",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "nNm755Ut9i1BnxkOdjut5AtZqRduqJvoeelU3J_WCDj7cTJcQfS47__uvivNW-Q48uZAoNBJrt0ONJnJ3QFkQdqkI6YaS2B1A8S8Wrs36xvk8I7XTG953cIJ3rKbVwfBP3gqnma9",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Generar los certificados publico y privado",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "fGuM2BrqZbJaEw9_LKgkH-W-joeqhrV2SA-0aS9EYaO8QaJ_P7vX6VU6Zx2QUXU6BvU1TwLGk1qRGCBCCVq5D4yi-Aly8NNLaPKnP-4EqhS6VkGJbGudT-2UbfH4nT1-cw9Av3kV",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Lógica para cargar los certificados",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "4H_GfmEU5vcu6NSCCZuDDUsn-NXE9iM5SoxFmbj3UXnrkSbI5rW6BgknYRRW-iWUm1ObJpkjzS7-qgA1qhW3FPzFAguf1hdUrMSwjuxxUw4xacmZsO1Po3QgzObu8n3pb5F74jyt",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Lógica para generar el JWT",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "jjAXGR26RhQNXXN7RJ_CMuTNSEUfY4BrElrT1KoNr2ZuSfpLNfWPqy-_nIjhZ2VfKUSgUQOphKxcciPkwTrojW21_zGhoHzRyokcAkz07ltTk2qWi0h0rbuo0vCEyDc-Gou480gP",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Validación de tokens",
+     "duracion": "0001-01-01T00:06:13Z",
+     "token": "0wc8sZ1KtchGCwbZtUZt4-H8lT_CNbVQ5kTepmG2jmDU5vY5ApMKfqjS3dcglEJ_2vEv7YcSl6WXt14_ltdWIWVV6o_e_5Z6BfRrpvYZsrI_yep1KfGYnqVkYFgvmuVOI5dglSex",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Uso de middleware para validar tokens",
+     "duracion": "0001-01-01T00:04:18Z",
+     "token": "afuS-FbBsQlMDlML1tbVQQKVd6GuRTfh4hm45jQCbf5pNKkycKMTpV0236R2RarTRBcFzQfcP55PfhcRX2Uh6WY0BRwRE3IeUkrdpbr6GjHFdukgEtYi0fpONYpK5cy37fD4fda-",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Handler Login",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "wm6WAHJ_YsWWcOe8J4FeoMirVIYQj-h7nWoIUlPF3G2X4nF4otBt0alrgbSpxkOJYMh7OyhgsIIYMiX06ZPUfxg1TtZDFb4IAdtHzRTCw1eS9ggYoGP0rPq775sfMF8bTqxMhi-m",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Pruebas del token en postman",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "Z-vkFcaEzedMGgAk1sj0ePz5g9cEPtanipff2x6txB_2Qs_z4fTTj-jiOS-hkBQvC9raXcnjKb6OyaWkMVROBRXTbE5lGyE-clJr3-zo6Uzc1RtoIoXounXV92BT8WuiE1AfuLDu",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "El framework ECHO",
+   "descripcion": "Para el curso utilizaremos el framework ECHO que es uno de los más aceptados por la industria y su comunidad está en constante mejora.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Instalación de Echo",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "rzICVEtgVKJ2dHZ26skMOgxFUvpAXh5a1s0v09cYsFxww3ztFuYdTO6ckx-7mlj0Pi8zueIErT4mOZiRLTlKbn_CsvByp7pVwwAvyYxP6RCX64bzxsegjFe7olIRi5DC-3DH1Ui6",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Creando un servidor con Echo",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "iMy8xELG7GNeCj4vKcHExQ-I92atljzHCZoQAJ21awa2pRnaVo26GS0vCXbJLw3nAtkyH5G15s_sgUGbsqcinHqwhGYJTXga8XdDC9XklMducw39fJtKr9bp1EJndDEw_Pks3New",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Grupos de rutas con Echo",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "nHpYnZ7RhQPuecKG33qoQmHTZD3H2u5F91j-KEVKRxm5mGXX_dut9OAqZLB3R_djP9HgUeqDfKvmlMsHcLurf3uE_6AqlNuBgQk6egUrbv1AbADO3CCDPm2vvkAa8xqsM-YlukUL",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Middlewares con Echo",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "snGIInp7ZzYwFi729IWsdjRM2CNvGZlEu8bxo8JqnL9Jpu_kR17eBELyltDCU5PtuVsYRArkULaAtThaCQcYFCF_6fksUrM9kOcuW7kR4pbV4M24RQBNodzaVqa3IeLoMpqjUqRP",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Usando un framework para nuestra API",
+   "descripcion": "Migraremos a Echo el proyecto que realizamos en la clase 3.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Requerimientos para la migración",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "nN6afRT_JnrqoBUHDMCo1T-iiBaAKX5fGMSqpWLTRDp7F3_QqU_OrRS-xmiE-xiQFlG4DSIphZkvQsFwDrjygmiv_lRLJ0OK3rPtCCiSFbkwHAxaEqAQU9aKcvQzs4Urlvc9YVI6",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Migrando el Login",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "rlTnlw5ou32wx_rY2BVMyRJ6wXP_tMlyEnA3ZzGHCbsTTUb4IcbM7mQZ5Mm1BQ95idyqRWO346-tjTsZKRN5isLigXKxY4Qsk6ubffFNkJcNGEb8ri4uNzfhzOllpwdxW-dnIXM2",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Migrando el handler de crear persona",
+     "duracion": "0001-01-01T00:13:40Z",
+     "token": "v-Hcd5jfHCV_SdxjyeqZjaCsjScV5G_wO0y-GSo-n1u63DF6XhQd1hLmbyJ2-4K-KiFk6NybsER0MaBO-VTpN-38GWgNHtn4yqMsG_I3ncDmMyu40GQA1l59AXk5kw4TSZ02ytxS",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Migrando el handler de actualizar persona",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "UdjcYKwZWjGK6_gVmajPhUN66v0MAh1Ari6C_OuaWukRe-2OZV2mUByKzmaJcdnd20uoUTh8nxYIKgBlSzM_Vsv15BHALHwb-dY5mySz8RgCOJR_m5ttBRhNt3dD0ewMjZR_JK1P",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Migrando Delete y GetByID",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "3CXd3utbn4EoTdZOfwSKHMZu12F-C_UEyTblIsltpe7EqhOW4zPanj7GnYRXZG6UYxViVyWjoyj43PYD9mi4oOsezyZ642pC01_LpGmCm-C2bfdZW8LCmiYYBzG3U1SGEA7vUD_N",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Registrando los logs",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "Qcu9sQ8ddIqYzaKctdymVCV7aJTqXtUUTEeu9dJL9k-nWVgaLeo0sJssfEFef4ffJ2s3V7WXiYYvb5cb_qUNCpKyieV-Ojv6ZE9VQBi1YqZwIN7TTOSSSJZrLeM0qdz9pQcJTCIx",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Cliente HTTP",
+   "descripcion": "Crearemos un cliente en Go para consumir la API creada en las anteriores clases.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Conceptos del cliente HTTP",
+     "duracion": "0001-01-01T00:02:11Z",
+     "token": "HYkIXTty9dMufldSG0d08K6tzHCqkrbQ6Nb0fQlmAPrM53aOQWtzAjkViYnp9cKyCsYMSsFIXyArtWcHTBN7JfJeSIBUgAZFFhh7DuyJapSu2-FhY5VJteo7oM0w5sYjU5v3nBZx",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Helper cliente",
+     "duracion": "0001-01-01T00:05:20Z",
+     "token": "e5COLsN8sRm26p9E37UHarTQUGcwZ_8ViY41ueeg6QkxSKKOvBQxOaMngo4poyhfM4lIUBUorntiYqtG3nbxnuOEzJ5l89j9Rp33r44NwI4DXpmgI6WfVFXuKVB2digOKsaRcTh6",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Consumiendo el Login",
+     "duracion": "0001-01-01T00:15:34Z",
+     "token": "1ePK6_NilkbrWV41LqnbRfv2tUJLBD2ee7ZeoSeXcx4usm9P7lJZe7SQIBiNamJkOyOIj0RW6hnrokEaPfiuET7IVNI_WEwQ2lRPmQ0DFjCyjribaa5qUVL-d0-KVYVNlKxnXytz",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Creando la estructura response",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "z8_PDodUMjWTvpzi9kh9k4QZHdth_FnPA2GSpWfvAc5ywVYVjIO2HiCx3F6-1CqbatCUWqF_A-2S_ktEOe7ehvq26v2DzyrgMLh-vjnbgKz40WzJik4cK0y5qIeQ6IA-aGwaAO0O",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Consumiendo CREATE de persona y despedida",
+     "duracion": "0001-01-01T00:13:16Z",
+     "token": "wv0UBVTs__oFud6s_YZBe_zbWRjkLE_V5AMbd508cTy1ldtNfNP_ogEVwVO7bedhdH86pkR07UABCG8saDSUUisBFvR4jvoKsGSUZr_Z5KTukXiEdPbPBtzw1x0W_x2zdsAPWzXr",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-07-01T17:17:00.121889Z"
+}

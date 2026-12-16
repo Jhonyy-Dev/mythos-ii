@@ -1,0 +1,325 @@
+{
+ "slug": "wordpress",
+ "nombre": "WordPress desde Cero",
+ "id": 306,
+ "imagen": "82dfe34a-4e3b-4904-bdb5-03f45112fcd2.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Aprenderás qué es WordPress, sus versiones y porque es el CMS más usado del mundo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación",
+     "duracion": "0001-01-01T00:03:42Z",
+     "token": "exC7GNG3_PIppYWZs4E_4Gff6BLhHzFNpMQwFrKKcZO033jRWCJ9nz2JuNVqBnlDVzcmD12WHY7_Bi6GOZyEllTfv3aLS15cPPt53_UlQoLcfG7mWBErIZ_6okrW0H4QyZDGfpb-noC_",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es, para qué sirve y por qué preferir WordPress? ",
+     "duracion": "0001-01-01T00:11:20Z",
+     "token": "lzFOKmNiVjwEVLMU98CG7fpbjTRcOo9QEZTIEp8sZbekr639kLS5XopiBT1KBjXu2TFsFlKJeicliDTvl0ywt4xLggfK22GVHTDbCoYEkcUQVGd1394F8qMzRbfxuj_hGzKQWjlGjAom",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Diferencias entre WordPress.org y WordPress.com ¿Cuál elegir?",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "sYgEsUmO0kb5VJGo3eXwITKCE_UXY0UYtlyK0q7T47fpc7gq5X5bDlhl5MDoHlbWWzabtoGy9Uc-QaB-ecXtYm2vjbUmaEtBqNMH2zTlYJT8YS6ODO4kjqySdQNvexEnVP1V9fLGhPoM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Dónde buscar información? (documentación oficial, canales, ayuda)",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "6ijIAwI-6Bh3zekXGvhDgvL-kCEzQMIZBAoU99gwJhehdmS-FeCByzAr35f2ZGCkxgxJDjEOnSBg0oiKqcVr6Kxq7LJ7L4X_941c9Sj03XHV9Mktu4ivIYLbxovlwsJYIHZYWqex5pkG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ejemplos y casos de éxito de sitios web hechos con WordPress",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "zMPt4ZMt8ql83JhSZxZlj1tt0C88jREFBBIaA_vJV81J1U5qwBb8j3ho-fFFl__MUWTn2wqbBuheTNiG-P6EEqkV50m-XjtE5SnY9pnshUZKO8fZQJEM5ZSE1CWw2Co8B_dkWXqGGh9s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Instalación de WordPress",
+   "descripcion": "Aprenderás cómo instalar WordPress de forma automática y manual",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Software necesario para mi proyecto web",
+     "duracion": "0001-01-01T00:05:42Z",
+     "token": "vwLQlwsxK3Meh5hplg8bq9R_AxcaqrJU0ltv_6AcJy3gRWEKeSAwZKtIFHBFun3P9_ro9wLtDa_tyz5j1eyzNAbGu1yudpNqRBGMV70bbWHn5uumBl45Un8n19kWdZlGMimm8kIh2pzs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Proveedores de Hosting y Dominio",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "EPENjd8X9Z2-hoDFPygO69OlINW2csT9CAT7mEmpsH7LA1J8LPSCUZJotM3oFV9DXzKqbMsCDV4ucCWAsy_ZMszYGljKP_C4lMjKLdGH2kWha4kPcWyfQ-cpbiyv9W8hAjj2qJvABqpW",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Selección, compra y configuración de hosting",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "AcRf2Khah0lw0Z8YVjad91Wp2uLGGb9DoZ0eR-rF5tFRLQqgTy_YT6NU_jQKhb5RgJ2sUj6E3SgOIBQqkTo2KJd74V9ezMjOsFZLi7iawRl8hm1t_LfBbCXQSug4J_Y-E8vakK0yC4Az",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Instalación Automática con auto-instalador",
+     "duracion": "0001-01-01T00:01:55Z",
+     "token": "IoH4hSsbigIximSKwyvmNjj3BcCOOJbK3qjpPn50cJNjOMnyiuEwu5fNOCgzVKM5TxcIK9LVvq1anARo1CbbuauDqfD-kZxPeu9WCKRyQ_KIGAXpNtzODOaynBQOZ5IodwlsG_J4ttBm",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Instalación Manual a través de Cpanel",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "_LlkXz9Gp4oS5rObDxBFZKTEAK22ADbsGiYW2wdtruspDBIP8efOYURf-v5GEDQFbLKRImAJyv4c3zsgnclRdw3IxXd31AgrxaC0vuMPnQsu2E21nnv7rLTRLIT_NsExo5wizauT7mF0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Configuración y ajustes básicos",
+   "descripcion": "Conocerás el panel de control de WordPress y cómo dejarlo listo para empezar",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Conoce el panel de administración de WordPress y salud del sitio web",
+     "duracion": "0001-01-01T00:13:21Z",
+     "token": "C3ontN0ujjQTWV_c9PaLCucwZIlWK8bvwiQ5s4TV9A09wwUMFBFGAJU9Oest3lb2kmBg5GXEZif7Foe-rK7aoIo4mtJK7VqBN3NOaxaJ2BG9AF6ZFOuJmp18V7XKWudMeLw61zSA3e4Z",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Ajustes Generales, Lectura, Escritura y limpieza de basura",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "AcN6Cc1_I_U1GsoIoE1Ts5o7zkafJYaBiKycSgbTIOdFO239cLLgo87iLdKdmsoLcusCpktQ2o9Sev7cJSMXQZgOC-g9geM0y1kxLN_9AaChjmjkrch5BJKmJIU3NwiaUsbvjaBJv-UI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Configuración de Comentarios y Biblioteca de Medios",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "R1SXd_F0MhScVE3CijnsLBomHvx6tI_7b_k8S31nXK8Qe8V2-zZZ-xRiRr5FdJaBi1AvLKB1GFk3L8AckHjkwD914vnqxerDdimnL9oCebiyAB02o-uEfs_maTo248ICs63N8RUKOOwJ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Enlaces Permanentes o URLs amigables",
+     "duracion": "0001-01-01T00:04:44Z",
+     "token": "NQhxJiMDEcaXyHhqrWFnu6kEojPSiVWRWbFrS-8HqcfVxE6BS_wYw5lPCxMBi_1xkeoZo700sm_r59FAH1kVNXArHBryXIfrxUMR2kXpxHb7GJNomsQxps-u1NCvkVFL4s_rB5fZqqZd",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Gestión de usuarios y diferentes roles",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "hGD2JgUg7GHeOW3l_fbLQHb7_MYoRgqaQmrtcFK2LH5aGuPxZc9XUD5iPzLcUr6zmKNtNrURRtutRvXYu1ZFSS3WBOpTf__oqJ7oEVjZINK1szHwP2Z_dvCiZ5i3wx4Rm-e7ySt2bcUt",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Temas y Plugins",
+   "descripcion": "Personaliza el diseño con temas y agrega nueva funcionalidad con plugins",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Temas/plantillas: búsqueda, instalación y consejos",
+     "duracion": "0001-01-01T00:08:59Z",
+     "token": "JB7ZuvAh_bjMdyW_k45p2LrZ21jvRv4FmaTvAoRDEmokLYp1_6FvDecWiVEkA9CTJU4gWSzlfkRxrvgPZpsW8AumxhDR9HF1MN7s0Z_3rIzo7EWUAeSS3I5_BqKRRsrTT0k75uavKuM6",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Personalizar el aspecto gráfico de tu plantilla",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "R_inu9my37eGTnixJC7a1StaNiWj_xJ6BIxsIHjSzr0u1GJ0wPt2-QcX7gmuRWCbqQW5fyVjWRpLhN1Qiu8DQX1cDIo638kr9uYgppuFjV4juShwyBZqVJZHqYhSPIUqneAviwzrpXNp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Características de una buena plantilla premium (themeforest)",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "PDZzD-s6l3i4ehSBcx_gw0ghX7hCPUdm5SRCcgFwuFyBMGlj2oMt77nKF5HnGgXGqYjsh-ek-3BMnvDdpPQM89NIq6kbA4J8QUnefTLD234h2vO-o01-VStPA0ByNsZYIupxDVPQNsp9",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Añadiendo plugins y ampliando funcionalidades",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "zz2HHOvznF5ZNZIywiyct2G3BjB3Ty_lIrWU7vz88lEprSYtbbVIctAkKDRWBQPH6xowEI-4Bs5ldVfIXEIhsYrIKsusFOBgqE25VJwLkDh60FZnlrVwWi9zVj7fAQxxpo82LbSZVnjO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Gestión del Contenido y Widgets",
+   "descripcion": "Organiza la información de tu sitio web y utiliza widgets para mostrarla en zonas específicas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Creando las páginas que componen mis sitio web",
+     "duracion": "0001-01-01T00:16:28Z",
+     "token": "7f3lQXKFrLVTPA_3ESg3tZLlwlmlI6fx_nbXSQ-2zNInjL5yQwd3KVzvr4JwROlwEyGbwG9C_eKGT4cSXRqfRqa7Swp5cPq7De05QYQ4-XVv7yHdTUNZLy-5j1zxdHWMrp52iTsttRzP",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Entradas, categorías y etiquetas y su importancia",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "0ncLYMDWH78cdhlgixuOtEEWbdh0Qw29Rogny2x2Ax3nPECfj5tI4ML4Ta6qUeqk168QVZjkcOpCAHKMeBGNCbU88-dsWJwlDMIWRjtg73VwrOn1q6ePiAUlXqwvAnuI5OvzgTAX6gpe",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Conoce la Biblioteca de Medios y funcionalidades",
+     "duracion": "0001-01-01T00:12:43Z",
+     "token": "Sin4FWXwHgg7s3Xe3MEPkNVxewNb9spuaMTgTINa2Ad4a5zr5dONWEccNNAtNA89KdFJ6As3eP_uFksYSRSbhIIou7Gd-Hlcqfg3klMA09098v5XF82ETH93Q_WjJNILcUroXDjIUpW5",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Diseña el menú principal y los submenús de tu plataforma",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "pyp_QZ-6ogwiYCgA_a7nbujIiRsNueTdQCRZLByRFTCcZ9sqZeojiE6IKII7b2zwt3VS-CfzZIyaYRFs-VjAPgRC-NveszWE3RBgqOcPdddXxYTy4MtP_I05eDA7LiST0qmSbGmRyob5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Maquetación Visual en bloques",
+   "descripcion": "Maquetación Visual en bloques",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - ¿Qué es un constructor visual y para qué sirve?",
+     "duracion": "0001-01-01T00:03:55Z",
+     "token": "06mUixnHay301LFu6pllxJVmO0qegbyEBCI0ZL7arptmrkcjKJfd0zAHj8C52Y4rwO5UVd7EB3I2JpSzqDDWFjM9adMSYy6aoztWzdin_0GMLaSuDfWw0GqtMTgll8k1_w8s2rFnMTet",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Oferta de maquetadores que ofrece el mercado",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "LpkoWaMLXFBhu98I9dbPmbec3zCmWolPejpPZazNFwT0cOHdqojsgedrmZXbNdJ4uo5xW--7hTnAo4IJSgHvP3JFW-1mB6jpCp4SXc70WA0NHwO43maL7_6ctTL5apN02TuZo4Wp5JZR",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Instalación de Elementor y Addons necesarios",
+     "duracion": "0001-01-01T00:14:30Z",
+     "token": "m0R_C_51_KvWuoXcAyLxrspkb8n-qr8yARYX7vy_EHbYFRPupJYAQm0t3izpZFEb49oS683E_dcYZrcMoX3bmtFMGBzC9vrxeTqZ0oBwRjrX1UN4eav1KUyRtdl8V2SkCX2ZFuxwO26-",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Maquetación de contenido desde cero con Elementor",
+     "duracion": "0001-01-01T00:18:23Z",
+     "token": "AwwIX8ev429MNDCW16tikjpPXx-kdHyoOrs9gCPy_oYfhVqaWMJNBGgF_sRQe1ntyv2pRvYpEbRCj7iRk3JIEJm4Ay0rpcrYq8BTTdJrj_BrzZULugdso2dQHE-sDX3XWK7JcPc1rsCb",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Utilizando Bloques, Páginas y Plantillas ya diseñadas",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "ZLuyEwB5wVtu3auqLXZN_YM6isi05P7qv1wuEoCgYqtBgCzp5jbhABWSXPQAES_Ry6ot5cMGGm9wfNqT76PdGwzN3IzgGO9Is5UkbTnGFBIKE8V0pxZJieUcI1o27w_nSGOdHamxZhvi",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Diseño y Widgets",
+   "descripcion": "Antes de comenzar tu primer sitio web debes planificar y definir tus objetivos e identidad¡Con los bloques puedes maquetar tu sitio web sin saber CSS!",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Limpieza y eliminación de contenido basura",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "I2-enHbI2C7vButKsB1W0lDChYIPQawHitUW55ct1CZVJ5ck3xFJ63SpPiAVGmquAwxNQz1bCV7xvtMDyvf8HeK4IDBqzz8HzWLcvbJ00faafGYgXxXJ0kJJ1PYgfNgi3fzuZOGj8raO",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Instalación de Plugin y plantilla Astra DEMO seleccionada ",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "gi1fh34F6ZPHK8ZNov8xwOMx0aQuiKwHj-7NRD3TlYw31i_tUUetLDH70_y18z5lCNlgixuHM8U6bjRzFCuj1aOZ4ej00WXqjNUnLe3Y3wWaBlQoyW2mYmSPnSR4mm2kgpIbxan9_Whx",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Seleccionando mi diseño: Logotipo + Carta de Color + Tipografías",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "gZddytPSYLjwjJ-5NhPAZGzicj3J19oc6IADYTILjzeDIgtEYmqRl2Ks1jJJd2mSwmfm6gMsUkC4ziyYCpjYWX5vk_kiyqENvDifMQrAMbh0-Meplm5g0XtYaAw1j-VTKaIJGv5mCkKZ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Boceto rápido, estructura de navegación y activación de blog",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "PLmSh2fFXMb7b7EJHtKi_Bgll9EoUhsT-h1AH-6OsxLwngQex4DPYIEvbpKEhQUSY-ZHufi7bxKblvBg-FWxb4567bsTddHre3y7jBP1IhOnByNaXYSLr3UxkANlR2sUCVVPQ7fF0cRq",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Editando mi plantilla seleccionada",
+     "duracion": "0001-01-01T00:18:51Z",
+     "token": "SjCp4116DwKF4ZjAyxLa9ZcTkJERuV9hH46JaVi_PusI3JcSOzsfgk4A0oPs19LBVArD24tgdNRAmZV0y1ZplSeEeeMWshNEReIhSpqCRBrYtfAv-x_ZmNUVT9BwwrypxaQtII5gEcLa",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Agregando personalidad con Widgets (Sidebar y Footer)",
+     "duracion": "0001-01-01T00:13:08Z",
+     "token": "TNCeRGR2ma41S_0FJZelHdc8HDcwFzXXVkJBcSLz2jjmWPKgcr9qZZqLVIslxX58rpROE2Gv0qicPnK_0RvbT0SmGQ_nsZGz4Fe0JhUQvK4comtV0MDX-VNdtr6OcBfCR0N9Z_umXgRF",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Afinando detalles y ajustes finales",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "7KnSGkcfRnZgBcr8hszYH2vCskajlvlYi69b3lJ-VB9yVNQxw4Lf8J7gwRtD2Mrf47My0WqYBZzpCx0dkM4oRPiTUB4PDnX2ytM-TFti2O2VhFYRhmhmxMj8zKkV6Mn2LuwSxoShEULX",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Optimización y Seguridad",
+   "descripcion": "Aplica buenas prácticas para tener un sitio seguro y optimizado. ¡Y publica tu sitio en internet!",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Instalación de Plugins de Optimización y Seguridad",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "_wJMqAS_JOmDAKqx0VzdvpoErQj7nSDvTMHsV6TfOqkCMOwFFqzm5y9-x3VF0xO2W85X73p2ISq2D9yNpH63rSy5SFgFyCO4VzWvmSwQo8nOixhrZZxgCPz_3_S8FkFDRRPm1ut3dIlu",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Optimización de imágenes",
+     "duracion": "0001-01-01T00:04:14Z",
+     "token": "qFeLEWE2wMduX5BdcHg9L4LXWDF7NGtJie_eHzYWvwGFfsFx3i_SGbHY8O-gv7FyyKcsIIMyHQeCuAAuErdFCWAAPJctdkinGP-GAwrLFnLwgqhobHOrbXPmoL6hRZb29LMKS1WT_zMM",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Sistema de Caché Interna",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "HjxJ4HLAiMKlFzyVNh_DTO6ql36NH6fjFF9gOU26DylHDxM6ISOA66lLG7J3j1vO31Fp454N0dWHGS7OSGWNJ_ld7VbJ_JeGw_rrZSZD18iUyU6A7IHEYCgEjdqVNcEbKj6NwOUudFqc",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Minificación de archivos CSS, HTML y JS",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "HGVPgzzdAVyNE4elu-h7RJ3rXTXDBP4TM8bL_m4zC12ROvYigEonirLFbnPa7dfHScOYXm1bys0j6Gm1TC7ysOFi04fLL2iqoIrTfUlDVzD-gd9nFyzvhil9bIX3Daoc0_IPt_BqYNmz",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Seguridad y Protección básica",
+     "duracion": "0001-01-01T00:19:47Z",
+     "token": "242o5EvALrtomR2zUFfvfKjZV0pR740-1eg_3PC7YfbrvT6DZ0b8MswSBa13qetb1eUQFNuKQGPeCANtlJ399u64n3Eeu416jNxRH--ymXts4i7rbTAqmeVCqTRQ0jOhUcujemQD0AnA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Activación del Sitio Web (No modo mantenimiento)",
+     "duracion": "0001-01-01T00:03:59Z",
+     "token": "81SrXyN9IE2M_u175bSyhvJaUtr7W6YkLThk4VXqQRUNAvGPoWp37Jhi4JeQ3_TdAD4BpP_fmZnh6qlgZ-gUZnaq3rI61nJHtqJOqiwJBj3vlzTd1LWycWQquIxxTcPxEUreAQR_KxxP",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Despedida",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "XLh0H0BuqRPlW4o1op9Ihxu8C_8w7pF1C-YR1m61mCedzkz2Go04yjSaAgWvmPxKD_a1VpnBtlRh7pjy3xsws2R6tmnbN0iYhot95YpP9uvqNjyarSXmEXfyWLH4-H8A_wAklZyLd9uM",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-07-09T14:22:28.972271Z"
+}

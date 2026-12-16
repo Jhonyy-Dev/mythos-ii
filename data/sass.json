@@ -1,0 +1,261 @@
+{
+ "slug": "sass",
+ "nombre": "Sass desde cero",
+ "id": 73,
+ "imagen": "c0aff6b9-9197-4c28-a20f-7934f916da99.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Sintaxis",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Desventajas de CSS",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "-FhR2Mm2rYAc81H0MHx_XsY69HwAG-qLU5ECYQvtUXB7k5EXfiMNlMTN_LSlHIuWyue5y1Bn7oRbZKWehZhNvvQ7yyMpWDa04ybnY2jG6HKTwuD5nC2XsJGA_Nvu4cl7N0sAnA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Sass?",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "xUdzlxGONBl74YIBR7Y5m-fV_3a9CBJ_jp3o_LvjbMNqwRksG7oK6UxIOwqnJ48gVp3pgR_8hUYKunWH2kB2w_MFbtFzdIvaqv7XZNTvsYOFapI5wqY7UgVd0IIdXvhQpq3ofA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Compilar Sass. (Parte 1)",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "ync7brlGvakVhqRYd-ZuFRFKele0heFhesL720pbqkGaipMyEnIsE6jZrH2fYHYPvriG2WTFcpWoWroErgKWh4-h074AB5uNf0ci8abpvo9HM6MTfyhFvNvzvttAGYz0NZ5nuQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Compilar Sass. (Parte 2)",
+     "duracion": "0001-01-01T00:02:20Z",
+     "token": "gSStyq5K2zIj7_MWw6j8c9x4PhEcqXmD9bRnqNtTKtRhpVW5DhekRpmWGlcIuZflu73iXt42TfITRxhSCQ4HOfhb8Rk5rjsTYydZT9ofWZKCPa5yIkVtpVe9Gtg_Ne-oAjY0xw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Variables",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "idDnO9DWRhgrVQh_0KHAbVmeDdTpnZtcct_hbqrmd4UgvOoMf8_j3urbTS1h3-Y403o85HiydP5HzfOnThHV8A9Czuj5YWRYbVukwieWnrEv1zeI-_ydz8ADLeOTa2TLZPZ5uw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Anidamiento",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "DaqKB-jaKufiu9jr8CTtul6nCpu8143iEw2trKyMdyMUjhUrsmzwEfRvcATpvxscCmGcXp6c_2zVjOYeT4RfHDQrokrmUmbvL24PJT7d6mlQlGS-rNznKw8MnQ_7s7P600-tlg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Tipos de datos",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "3fhQhHtUyy1NY2RL7D6WahTUM7r9A_qhix8pem7XJqS4ueBIV8TArQvFbbt8luG4yGaDKfRTvnC8wyX9QE9PcaNArK8iHBT-th3kC38XLbMcME_lRtuyQQxO1NkU2_yWF6zBiw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - @import",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "h2PGtWKz0t3AgJOYaT0bFVJzx0RcEBeM_Ir_O1dHntNmlZL-1lLT9oofBU50BiJZrTrLfwT5cm87AanEGtdQbQaII691gKqWbJZcI0qo8qC8b0eKYXEBRWsI3Ua93wOKJ46uTw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Ciclos y condicionales",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estructura de un proyecto Sass",
+     "duracion": "0001-01-01T00:05:30Z",
+     "token": "wPR2eGezBREH_ofW88Y29-kHfIZFKbZvQSvgOaJ8gHpyeSNfyeX3OeLGJvqPhV8CJ1F49YNuMm-06gDkff0hHkDmQYTR5DNcMPYlVe4mP9rDpRgwiYQujvzagMX0Qu0JZbZwNw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - @extend",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "9mswdvNj8nytdOtP1gFBwp-zVy0uByHr7UFfatLGK3XPCZLtsRHATQR5c8y83533biW04YzTeo7wKJV46AfHiQ9vH4qxjM0T_4nmlirG6-9NwX8ZENJ-gJRryDUiBDez-kvPKg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Condicionales",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "0CuaMpX1YIheFSfdwG6IsUkfA-6MDVkQHuOw_IJ9P5SBvQQ9guqAIgVvNG4gVY33hTAH-IQKpYuCaOBajMXWiu9eoOLpDKnhg2Krin1yzNW4p8hJ9XWltr7_5dovBGdifF-odQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Ciclo @for ",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "ueOqGy9BO8WBcIOOkx9Q6ty4qsm10eELGcmSbk3yee8kr1afdZKM7aR-Qx5J-_j3lQwXwh4chaTp3DMlGMEtwjMTwjGvNLohUBenE3P-xEGQ5EWIrok5gwpSY-21HAYptoHZ2w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Ciclo @each",
+     "duracion": "0001-01-01T00:05:27Z",
+     "token": "IB2XR-nuWzMEpO1EORLhK6QKUsx8H97DibLD0JgmiQIkiP9wIEtRNrAwa_mB1Mb0n2jsv7Qt6hxU8dM7Zi55pjp1HUt7qOxH2rH5-Y8BGULMG3h6cmH6CsdAHMaPtGFqRtXyuw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejercicios con ciclos",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "OxTf-ZV6Rk7ZAtJwlbxxfJsq7xmyepDaPCJGRJNBMvL01gIBDJCfysIpMokmPB1iE_WigX4hu4vRM6vuL_Hqb-Qq7e7Gnie04MLHxFuXmVh3ZK6eu5oZJGEDhUc8GYKHMYvZ-g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Mixins",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Definición de mixins",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "XQxJEXmH9AwOxaXtyU5RkP1P9F3vCgDk57sUl5iU9ufmfJPBBFgnFDD1q4Y0Z41Ze61TcVn5pb51o9B8ZfFga8dzcP31o_bBLE1WDpfRYBE96dG74bsdbm2YytiCBM7Sgc6Lwg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Parámetros y argumentos",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "Aa-29WXYIq6S4YTDWTx-4u7_fhrtTVBXvpKri8G-Ye9YthyoD9dx4QPUfrtY0P9hw7ky5hJHxjhzu0EBkHmAhh8ofiim_KxaH1_wMSZjdBIqjrou-YMobcY-YLkfD4ocfkgBBA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Parámetros múltiples",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "nQ549l_Yj9KIVHZ7t1xI80yJPVfw_XBETPafCJzHlG5SpsXX50J5PHqBdaIwsZsZKYetkHHj8gWZ6IbcjMMW1ZmUHdVEFlZK8IgCilWQKnwZw84Z0BVGQzmtXjlXpFRZUYyElQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Directiva content",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "60QvIh2K7gtbD4ARuwEQ2Gevpq4395xn64GX2Sf3PZuE_9QuQqwDICG4PjNMt7Qf8Gdt1T5-6TYAx9cULIBxyMezKJggdEiTb0FlgSYUjOEWe6mj9daB4OQ6v2wZUPveR9u1fw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Mixin para responsive web design",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "v6fvBU19PBhp6eCJ9oc5Wy4_5-kMzELBRF15y_6-KkttOFNuTeUWDhkRD403nGb5sIzH32Ildv7S8FHpeeKGAAJHGuIucNEC66C-sLhG1_UNQkQHqcJo_oFqn2X3Bi94dR3Qlw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Funciones",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "4.1 - Definición de funciones",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "E-7JARn8F6yPj7YJ8NEQUYuleDwwLUoyGEPMgS-4aIKltx_Fs7CpvBHacx3ahUdSmbauMrgUIV21cyuXKtZWFBd3A7NtObqhauied_O79SGER-f9FYDs4ons1WzISGl3jyVJiA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Funciones para em y para imagenes",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "61yUEw_62VbCK1iAIRL8fWImEXPQxT70cPGWEo011WzABQwQH2oT1uAa44oqPYxfU3VX6506ZqrjYkDfQsyqL-JbhVzbJYcSTcQYGHZayzoGCIx0mbSzcwNjwaoR4l16YwxBZA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Funciones de strings",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "lEqFZWgHW1BYkxgNUgjUCrUUh6GVsrv-A1UZtDfAgTmqQvSxsZEkS7UTdvI16zFpcb733LsIS_TeElqJcG7bNf4rbYqcNRLj5mw1JERYitKhBl6Vsc7xDaty34ckQmPvdE3CVw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Funciones de números",
+     "duracion": "0001-01-01T00:06:36Z",
+     "token": "wcZKe0LlMjGyDfC4m4pCODAPaoxy7ZA6wbXNgI-P4x2RXFVP5wtI_j1yybpp7nGmlAIE3PVj-sSw7q07T8zc6B4D17FLJcJu_r_Xm5xFPLBWnjbTepOyGkj8pJCxezXoKhoBIw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Funciones de listas y mapas",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "tJ8cmnvxZBP1PKijpMGU3gM4SBFZVJGxt2c5Ciam6dgOBX6CdPkTVk0V6aeKxZe3uJCMl4znVMa9u8vK1Len_0qm0McH7oserABSJ4sgtrEWdlQocFKIrmYCMObYBRRbGqHZ7w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Funciones de introspeccion",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "btUzxhDx7n-VJFuMJIkgcc8seF78l0Wq97LU8w2ERWOY2cSyLC42FQ-c8mStKmyAKeEyhxwaEWDGUxer-gjzEetiFuP93Uf9Ay1cI46DgH1GzAyFIGQSj8wiE9E-N2qzqg-RCw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Ejercicio long shadow",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "Eik7sfOXcUcUbXSUfj1nfchmhnMAKX5doeJ1JSa2XhoHRqweY5ltUoLeCGtv5TleAjTf5kutQ8fZQQSiRRyrKY4E1oymOLz2uGQBup_jgcvFJoM4--cYGJETOzma1x74KXIVIg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Color ",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "5.1 - Modos de color cmyk y rgb",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "va3IXwzVCLPXHALB8E0a4fmrv2FVUfXi8sAJMZcBpwHP6dJteP0oCeyI4SPgLz7ultNFhp82fVjw1troFiGwZAd9o1uk_3sw7aGEOUJH3ZN83YTIcOy4kRhbt3o60W6BntWbKA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Color hsl",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "ZLoS5SvrT-zRNhgZR3g6SNjlVH_i9-ABvS07fANAXeNPbgAmuo9s6gJ69yssfFxGn2vo4eq4PVmVFHGSqa1eey4ZbL8u5VGjkYoFTEpH6bj3rtubCBzi0zGo_nsyKYtgJyuHJA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Notación hexadecimal y circulo cromatico",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "9leBnAAWPMM3j7w0zXLDg4cdP11u9-L2MDqUYEE4Vf-1SLTj1oC8mAXXF_XnyuHv_udR7gihftA3NaCt0PgQgps8x2P7VU1_hiG23SLy1k0WCXJfmXT1SjLbdGEGjDnlGQjm9A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Funciones de color sass",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "RHNcmB4elIwEiG_HUkC0gFwtKTXSWN3Py-u1XksJCQeRHU1TVxiJuZD-K4RmLfweLA0BVpS1m6YCnpu6_lyoDKaXTkO5gpl7kDDh1cC3mK8y_Z1o7M_jNO9Pb6MOx4j6vHeMqg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Debugging",
+   "descripcion": "",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "6.1 - Opciones de compilación",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "YKCxFVmG4AmIxJl57n7Al00iO-_i_adselo-TEKQ0vQxEhoOpi8CGwn3qwi7GuA12L76p79fZ30--AGmtgP1oMKYbysLkNqieiOkbDA212qcB4WdVYIG2uG5htFOIIYu8YfwMg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Sourcemaps",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "6k6EaWI3mQHUBHyz5hE3_sPpq2Bgj8XAzNmRfVIjzBVPHVMUCxQH7u_LViMIq5OhzIgfsDUKiDt1G_mLteGJncZUQkkOpUitm-3X_jLTuix8i6Q3xGTBhnGcuWBiQb42Ne-jog",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Debug warn error",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "8u4pb3MULMcMR_VdSnVBnly-GjUCFGBshDDLE1OdSC1bJIV8RLCgiUAPBjr1cLUaLmIGj-6-SVN4OgeM3oyi_zPgAstltfYgC9WXnvdR1vs0dP3Q0yhLm6LfZeuN9dxEgeoXEg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Estructura de proyecto sass",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "m-tsTRtZbnqWM5XSHQnl3LQAkPKltsbpBX5LBt9OCOK4O-MVg33qTsPgWg3qolQ8UCe467u45PRp6PbfKbLUwlPqdQtLnDAtRX2GaClcLKGaf5GdzN21m8cpph-3EGSpnlJB_g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-07-09T15:52:01.371796Z"
+}

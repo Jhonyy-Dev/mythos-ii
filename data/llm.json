@@ -1,0 +1,209 @@
+{
+ "slug": "llm",
+ "nombre": "Cómo crear tu propio LLM",
+ "id": 8653,
+ "imagen": "3f81b8b6-d13e-4e38-83d1-3adbff73cad6.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al curso y Fundamentos",
+   "descripcion": "Este módulo introduce los conceptos básicos necesarios para comprender el funcionamiento de los modelos de lenguaje. Se explica qué es un LLM, en qué se diferencia de otros enfoques de procesamiento de lenguaje natural y cómo se representa el lenguaje a través de tokens, subpalabras y vectores semánticos. También se abordan los fundamentos del preentrenamiento y los objetivos que guían la creación de estos modelos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "WDlUrbZv0IIdvGnTOsFtbmO4fCDbMSwD6cJ46Nja0QH3wkiw6LoomyU9siieTZBaHcRn4EVZuae-czubc1j7_H3X0RzyFCAZTvZAgiH4Xu6PYad3dwPtHtqP4-ZZ_W5_dSmjew",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Fundamentos y aplicaciones de los LLMs",
+     "duracion": "0001-01-01T00:08:50Z",
+     "token": "X3hXG-kEy1CYNgR1aP3SiG6V7rQL8AsImCu8c4JY0fPGcSBA0aB-jO3Vbg7QzSnc7eRZYg91cQBF8Q_1hjbTQvcR9bEuftJy9Y7Ic9Ppr_5XWt6G7NWNVOQjZJUkHmOp1o-fZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Tokenización del lenguaje",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "CV2xH6dZS0tTXXZYYlKx3k6L5HRdj97B3MWvffbfhhp730pcwBZ2WB2HnstBk5jdeZNnobXmKixzsF9QbuNgPlARQsytMZL0e7lqX4aMIfCc72PpW0aRPLG6gkG7wS3gPQZRew",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Codificación del lenguaje",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "78-cmYkeLAoctq-aHU3y6hvYAvZok_Y14GYi2QeHKwaW5G4I8NYVCroZdP4SpjzFazRVGO1XxYzdbmYfN6x64FRI9Fk9k3WkYItZ3pXbmcFOp96mUFUw8pOeKfz1M31gvhDBOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Embeddings",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "ebxaBV-xPWlCkk40PLk9AbCXwbMBunZ9UIfMo88z3eEWzd-XizhEktmjwuVGWf1jfUaOGz1QKe9pf2ymrxzdX7xJTQW25YM_DXDbn_tMX4e6Mr284wVPo_lkhEp917bErYirYQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Ejemplo Tokenización, códificación y Embeddings ",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "WvKAv-6BWoa-XDwkg0473Vdvi_1ybN48KeyrqBnDW1I2cM9tz5L4XUwZot0JNEGqxc3ZkulxN6n06zIGhogUF2yiLR6wK6zWvx8goK3SYE7dCwT4K97jx4TcMDxM9ZrM3AKZCA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "1_k96yhvylt9Qkhxx1qtD2Ou3qSLLzGYiEyZpegyH3SbNlCsJZEUOcBoYQA08V3n02gs6Y_TRQXJCbR5EgRoMYP5CVCqJvEsDKQX0Mit_d8psGXZ80tRPgwa9_zgQ7DEzvlX5Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Arquitectura Transformer ",
+   "descripcion": "En este módulo se analiza en profundidad la arquitectura Transformer. Se estudian sus principales componentes: mecanismos de atención, atención múltiple, codificación posicional y funciones de activación. Además, se presentan variantes como BERT, GPT y LLaMA, junto con sus diferencias estructurales y objetivos de entrenamiento.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Porqué la Arquitectura Transformer?",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "gW_AhkbcvQ9V6s5N69U-GDqliu43HuuLbECpXIc9F1cdhgksyYAMlx0oJRrGMN8JHcwU3OiAMW4blmpLhue40Hpye48ZbDhP-daWCl5tKuUEmck8-4-y-U64l4rMYLg08M4o4A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Embeddings posicionales",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "mXRfqCoOpLjvvW7mIOYX6voYuDT_fa-0yv1GUxA0UcdD-RUxAI3sdJp50xiYzJBf0nH2Pexu74zvY-i_X78F54wrVH9TJKhlhAssBq2FWCZ7CbexzZD9KsO2zumyWZK0Lu8Yjg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Bloque codificador: Cómo funciona la atención",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "AH7tmuvf_wPbur1-HDIZ9ImUsWHRXE8J4zP4yBwJxJ52Te8gIpghQ38vuafath6dgOcNBtbmfptuOIJ_rzN5wgvEBjSbClNTzFF8W3nsuMg2DrTK16XsTOheO39F19DKZ-RMVw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Bloque codificador: Después de la atención",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "8DF5nKn093ATqxWxhB3c0ohoBV5z9gIOIRv7mDAxjdFO8PpMH5NmKOZVz7oHwUK5UCMPTVjcN5qof7ZFUDfc5rENGp-gyrIgvwzdXwvG_D7Kd4OrnjdSMssiY_f8dQ6QeVCV3g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Bloque decodificador",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "Eyc16egP2LwcQFnrlQ1exMvev3oFjTK_y6sqanKxdGNfl_bqNrLGP9hZOfhSbPeU_UpYiX3eYI4dfOA72hw5eykdBBsAf7vwZFsdnTUu29o_aIPrnkmajnQHjyBUU-5nkLEOXA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejemplo en código",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "aXrWmpmj-0xkrSFLphkV3wIrr8yk8HHGdAx7A5PB7DyAyvHkfeViF6Xalh7nQTvMVKYDuao0SNAZvmAPx1oOlw6-E75vIEGlU7xnqAbRvTPTf9MVkTaPYpOX1K327GWK-06aoA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:16Z",
+     "token": "tdfbuqxBzPF20GTRrLtblnvlQ1TfwY1WvgD1Aj99v-940FoFpH7pbN922m0Mq5fHCV18bvDObDNT55hTc67RQznE7mBjmb7mbdWB0FsxphNeTR5IlqeIqARF1_fNQmfolaS3wA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Uso práctico de LLMs con código y Hugging Face  ",
+   "descripcion": "Este módulo está orientado a aplicar modelos de lenguaje en la práctica. El estudiante aprenderá a utilizar herramientas como Hugging Face para cargar modelos, aplicar tareas comunes (generación de texto, resumen, clasificación), procesar datos de entrada y salida, y estructurar flujos básicos de inferencia con modelos preentrenados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Uso de LLMs: APIs, modelos locales y Hugging Face",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "biTfu2-hr1VafvoB3RfawNgiXahSKxf3BkiGYK_Xha05TWK7rW6b3-ejoeAWs45QyXSNEUVO9VP5l6BEYYyk98szmC-VHspGgGhdXsVIrvodFwlH4ALuDVFoctyddp-fmGjOKg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuración del entorno en Hugging Face ",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "PrlhU3l7MEl9aMSAWRpoAqZvvywgKK3JwdBapFY0O-PTVgdtUGLhz9dphYYaJgaknELIYrW7ZmTY-ogK_pQOtMqYfY3p5Aq3YA4PiofMWA4yJQXXKNvJZkldLEhowwnl0GwKdw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Uso básico de transformers y pipelines",
+     "duracion": "0001-01-01T00:07:28Z",
+     "token": "Iv92k48ZZwuPOR3AjTzZxzPbZPzDMd4ZhsQnX2E-9F2hfQ1M5qpmZj-IyJGZqyk9VJAeSRS2GbJjigpccPNsJhKGACshenvV_j9RQDVuLM2Z114qYtAwge3aTqcau02G20_ylA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Qué es el fine-tuning y cómo se diferencia de otros enfoques",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "RLydE2G__tfMhlIRo3EKfXYG57JmR9K-isist-Eg6xAMU0VwXSD7Omxo2mcPZbuNq_BVRnMfIzsNa_In-MMDNvhJLtPaLNSLvQkAXyiMnn01P8cZj7ky4vN0HGmxjWMlcTGmYA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 -Uso de LoRA",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "pm6ycU0TlSqSYQnycB5En0AfYH-Et8RS_EH3xF4ML81E_wFpxcuEqCbLuXzjCH_kiyo1ox10JmklXeH3j8shqKqT2D6fL3hT-3OrvtfwilYSMIM1rPnfx-pnOXCgVAXyDiWxjw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "I2Q8f3xF2VFgkYCKOK1_GfDxQyUQ42vOfQMybTYbKiPAU_uyVu-_8ZT6gCuIioVl0qbXcrl7ZGJTdU7m3JAkiQpNy1zAd_5qCsYYH-DSaS7qXj1VK7-LaJVleeecb6L0s3w_Nw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Proyecto: Fine-tuning supervisado ",
+   "descripcion": "Este módulo aborda el fine-tuning de modelos de lenguaje, sus aplicaciones y técnicas de optimización como LoRA y QLoRA. Incluye el desarrollo de un proyecto completo: preparación de datos, entrenamiento, evaluación y publicación del modelo. También se presentan buenas prácticas y métodos avanzados como RAG, RLHF y MCP.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Definición del proyecto de fine-tuning",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "U8exA04S0E9Ib6rF9R12_LUf9eKfILov_oCRgienIt8YOiK6kQ5JlJjT3ZQHuaxheVPxdwMgplid9XEvkggSDoKPLrjNySxtKEoFt46ShcIstFsFje7Et8FX-02M5KfDWWemTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Obtención del dataset: Preparación y configuración",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "7MZCqNzdLqXfhs5Bwqum0HPSqMu5uYFG0wqNHkrCUJPOG1AHmP1FK6K_loeuilNNkf72Jm_yXnQbjUcm_k29C1Hz2OFkSFVrOVZ-67peTVc00wR5CWi47F4VyppXIqW8VeSQ-w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Obtención del dataset: Generación práctica",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "5Jsl-hlfyFEMmkgDvUFYBf4JstqWs7IpKmKSN__IVwm9fxviJa2Dr6xLev86Pa3WXBQE91MC2pnUQ_KgEiZDpzYVFLf8bxi1vIMzxz7xxIhQbWfGUeSuX8wEMqzjLYeLWhd_fg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Configuración inicial del fine-tuning",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "_ZIv7yIcAVhhUliljOD_w9g-U_LyGIKzD4JDeTnNY9i2jVNcFQwaewC51jFFzrc59aAgeljcNJ8wVqjGtm3u1RKafMtd3K6_8ZfiV3Jyjj8xkLXG0kPyePu4PKIj45aDXoreRg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Implementación del fine-tuning",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "vTLjMMny3Zyd71PQk7oXu4R_yjrs6SrPQ17BjxrzJipo0e0D0-RxTK6X-s0tB6YAHQG7huiYZsUNS8qNtEojWWTYoowgzjxIPuahCX0A67js4Fh7l1V9U9MOM34CywRm8uiuqA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Entrenando el modelo con fine-tuning",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "JGb5uJX3t4wLWQ0qruFX2CBe5vFb_GKRpySV3zcHesralzaD3eoEzYRwW-cMIbddsIiqNznSh-dLeMlx-eMHgORpTgM_ctndxOwtEjSw55DyqFcqfLRdc1zHLNh0MozQa7Mocw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Despliegue e inferencia del modelo ajustado",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "d0bM51Jef6w87OlkcMsgrjhBYCiap78y00ijr2aDA6r59wQz6z3xZ0I5gPZQLhO9Fqw3oPnJU9nKcrjQwNEghOdx8V_gOFNeue0iE_5pY_LnfUQ-KHshQBM5n1BR0s8FygsipA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "Ci33h_dkiLFYBUquG9NBetj25i2JMcp74Tenr-WK6LIqDHKI2CLQkYAM6ay3V4YFqnFmDZCkMntI0iNWprrfDW4mY679R6sDyjynv5G5UTRhFyxGUctWMKP_S6buOOW4e93MBQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-08-05T12:47:55.642055Z"
+}

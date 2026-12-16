@@ -1,0 +1,203 @@
+{
+ "slug": "apis-rest-android",
+ "nombre": "Desarrollo de apps Android con APIs REST ",
+ "id": 6739,
+ "imagen": "4754fbff-50b4-414f-8237-5ce2bc5227b1.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de APIs REST en Aplicaciones Móviles ",
+   "descripcion": "Este módulo proporciona una introducción sólida a las APIs REST y su importancia en el desarrollo de aplicaciones móviles. Los participantes aprenderán desde la creación del proyecto hasta consumir su primera API.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Bienvenida",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "T-8sLv5bT61xJTvqXsL99P7bV5HBcNbctngwYBEY6-SpO7Zg8aQwoAl-DJpq2LDKjkwRVR6Svb0nSmLdhNAEj_82_uOUfB4zb3MjCi9ISoKHlnc_-4xxj0ZiIetBgz8wnEzok3STpWlBeDg-NMpxlYiG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2  - Creación y estructura del proyecto ",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "9oaS5N759flY2K1CzueufJ_GJNIqkKHbv9NCACAyq4EsKCanE3k307QDqGtyaWhPr4vVZvrAX2UDuigWrs7HcOqU91bxxBgiEsBg8HPlX1HuKL4jNRov4O9QOEvKFkxZC4YbJjEWvrKmiUu3l1EFtNh4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Manejo de dependencias",
+     "duracion": "0001-01-01T00:12:53Z",
+     "token": "oAE9UA5ev2OIcgXf9u2aAnbVMvO4BpVWdmv5MJ__ROo8axHbYnrho1BGfww3sO4apZ708dxkLeLa4I1G7kJB5FzpFOaSAgCXvfs2KBNYXoTkpoCqaSjOQoU1Z2PMlAJDWd2T-EnhonzIWVVoYPR_2gbj",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Consumo de mi primera Api (Parte 1)",
+     "duracion": "0001-01-01T00:14:56Z",
+     "token": "LVu-SDHQZ3pyguxTRUKsiA7BpYXKhJRvZDC3uNV5poK3LOGoBu7czVcRN5QAh8XMd79hPayCbQbs9MoLD6OkAGJl99JfaDEh6N8v09YlRU9j9Aisnlu0wamzoqdS1rCn0K1piA5ku_FpC2wD7pKViYuw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Consumo de mi primera Api (Parte 2)",
+     "duracion": "0001-01-01T00:16:24Z",
+     "token": "b1BSxcV1U6GuaLahqWc-5BQNXxA2rhgQmySJlfT3_dLotizZVtQa4hAvr-QrOFmqYLWyil9VT2CmScFPST5HPjwt-X3TNUZ5VV3JVK5KIP06DVIxZ_cj3lAfTZkaWIhpzow_Q8mDmuPsF8K2ypbk9Y62",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "qgZt_4WGAxo0i5MO67qWt8EVMZxyxTHd4_J0ZRntsDj4R6AXnSbxDSWeDgDrvMNq-5u3xhmBAarUn7Zlnor8lSRrf4lshr8gHMA2RSOnb_xYrFERZaPbPQrSvnUQc-zBpykR36Of2XV6D5E8RdtqwBH9",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Aplicación “DevDirectory”: Consumo de APIs  (Parte I) ",
+   "descripcion": "En este módulo se creará el proyecto “DevDirectory”  donde se definirá la navegación y se configura Retrofit para manejar solicitudes GET. Se implementa la lógica para obtener el directorio de desarrolladores y su respectivo detalle.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Configuración del backend local",
+     "duracion": "0001-01-01T00:13:54Z",
+     "token": "Kne3E-uJoR-xN5Lwom_iTR6E0Jh7mUiHHDJY_T3xBJM4iLviWwgB4oW9jLrGoGwGQQTkx2f2XssOOhmJcxJlPJ-VP6xSrrPwP1KYm3JoVsr_-_q_wQ84qWc4xy4QCAp-D3wN1qV_QSTfsO9BkLyRx9Uf",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Patrón MVVM",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "G4DEht4L9B4LKJSbOY1DqC1jZfjeBBr6SN54fP_eki8bc5b8mPyck0CUlsW5asF2q2oj6vuBD7NDfSPdOWNnX8sM3sIvHnDAWengVE2OJW3bvjy3aeLaerqB5Ms3SzKd6BxUOD7lyZZpgyHvQEj3K78x",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Definición de la navegación del proyecto",
+     "duracion": "0001-01-01T00:16:41Z",
+     "token": "HPPT9r48Rr6kgIoKfdL-ub2foI3s0BzolaWp00fwgCB5-wfHqMUNS-urJup_XR7UWSUNk-AgQJ4AQ_qAvhkhDQDJGYs_X6lmDBKDit87IeOkGPPLb3GakcE5WuI9Bnd_nkhSHGR3roc3na_jl63yDcaX",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Implementación de Solicitudes GET con Retrofit",
+     "duracion": "0001-01-01T00:24:40Z",
+     "token": "F8A6OQDNfH84cXNebidPhH4sr7MUXKId4iHwAkUZko5qD9johYhe8CNH9fDlvPWUvT2wwcbP8D7TaOBjBvFonShP2jW-r5VIc2ZWOy06TVp6kiLOdKQAHnCVLXyGi311Jo8KzUVjTsXmYJbZz2Xs_0SF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creación de la pantalla de listado de directorio",
+     "duracion": "0001-01-01T00:24:49Z",
+     "token": "wJNeSqW4FUVb8b2LOTPRtigGR38piZEKrZNSCSLkmMdPpvLcokccehjdbgv_ag-8dZSq6yivgD-2Ak6rFQDiSJOLcDOYwbDGszMBDnjnMSS6NpOQYUD7os07DQIzqxk5fLHlOFK4VOwLP86DWgP8cLA2",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Implementación de Solicitudes DELETE con Retrofit",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "US7zynf5CwT4baauzBEH8wYTHcS4EGwGTyNemjq0wLOGiGucBUWxSd_vRqLL1gy32QCqooZ4IsJKX-ISNlq_CNCgE7F1H5x6W1ZeQdA4t0AnFBuZf9BDgZxeUxqfNinQ6g5pMloCX482TiT81KNV_FGC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Creación de la pantalla de eliminación de un desarrollador",
+     "duracion": "0001-01-01T00:19:12Z",
+     "token": "gWzz4R5IocRrzBmca3EU3YGZ1dR2E5MMTG5yJ8oV9oFm_eO3Kvt2Hycem1zfM39JtKVcSdg_gyJO39xmVdApnps6au4oUQcQnr14Slls1wLTRuq-vLH3DLd_C4h6XWcQBuGCQEIiaTCasImY8Kei9i-I",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "rb_Gb6UXHf_ZyyQxolfCheZWs2Pjq-SuM0b6cIJTEpu_avxGehHys_MUGXIDVFaT7wneNMP8uzLUh1rp1d0oQU4xjoh2sLNvyL5HKu4OXssjAuHoJk25q8Q5_peL1gH_j6Z-UderYYv5dOYzpP-yJGv7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Aplicación “DevDirectory”: Consumo de APIs  (Parte  II) ",
+   "descripcion": "En este módulo se continuará con el proyecto y se manejará las solicitudes POST, PUT Y DELETE para la creación, actualización y eliminación de los desarrolladores de nuestro directorio. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Implementación de Solicitudes POST con Retrofit",
+     "duracion": "0001-01-01T00:17:40Z",
+     "token": "9o493PiSfxlvzFq1hi6zaZiK3uCeKwoNbrHJCh1jH0PPQn4isNsZvgXs052FW4vEB5eSNXnkQxy9XLEV1UGvkN4uxZBtWWmdN0-OZXWMCFDzWXgnV-_M8jI9EYai6HQFRNRY_kU0eOLETDx__EWioAjG",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de la pantalla de registro de un nuevo desarrollador (Parte 1)",
+     "duracion": "0001-01-01T00:23:15Z",
+     "token": "KzjNlaAkEzqnL4YTV7ydq5ei6ygB8G9dNJCSHnCDTCRmK5S9nM0FjTyTIPRYjXn8hPH5QG11qGSEDoAKRGU6QiiiTzuQwEnVYXhQk0eJvTag6LgWAHIOAy-HQwpUxqL_Yy_URlreNLDlWew4GgvN1lgi",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación de la pantalla de registro de un nuevo desarrollador (Parte 2)",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "Ut523kbWcugH2KuViiciEYpjE5zZKEmDUybGlpVmgAlZXQmEW1hIQ0VDzY8Cj7dsyTNzQRQfsFdTLll-osBt_1iaTpT6UStc-0zCAEGfc7NhgbsEURgbpe1HeEqwhDrC_ZIKbP1D0UAc9Bh8zyh1zngk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Implementación de Solicitudes GET con parámetros con Retrofit",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "n9WUSVCH5boJsxD2HV8DG-fExNumKy8KKO-NPZhbPCVM47CblF8em1pdJQpbPc28G22jxwaZHFU_nbjuH7RzybakZVm6biS-Cu1fi2bSl1Z6TuHtNiB_L4j0OnYHBkDWchWm7t1lgU1JnX7wskRFeS1a",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de la pantalla de detalle de un desarrollador",
+     "duracion": "0001-01-01T00:17:56Z",
+     "token": "mPoe2DrVYhDsMJ-kf7pDQlKWJYBxEnjYkG07f2hpts70bm3MCrLgWB2HQDLW_xWjAiF7D6CrP3DWDLnlLAuEdtMOLoyqm0W8QEF9mg9z10goegHMd0QqltjNmE3YjLKWSRldUwovmCMACDs5Ww43v0Q0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Implementación de Solicitudes PUT con Retrofit",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "5I4heeMzV6-1sVG9hiarMalYAQfKNEYeQWBfM-C6dsIqzv801CyX3EkLqA6Tegc-vhSc77GnvxQ4YyuhLcRu9qkRKazgibzuLX7X-qJJg9DCbsiZEjhZzVNyeYTeK5XNDexBxRHIDy3Lmc58-Hg1sHeR",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Creación de la pantalla de actualización de un desarrollador",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "kiy0fKbRJ3gsGH2q9ST3oV7MbDnEGthDbrgDDht2AxuqBx1HHeM7af1jJe_zB13ZyN95TzNcMjMCWRqgkQnDGnqYmzgnDd34PWpJd_OGjJ8n_ZHlG5R1RYiXR8awDSkS-F9qTsQg2fqJTQpNQlkaIxTL",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "hNGYzEE-_nQ7dqHGogvjACgJOhTjb5fjGEzQp4koLjZNzIIy_1ze6pjDlcOWtRG9M95A5C5odO6MKrkzZBKNdykeoVoZraf9ZtrNXCeh7o219TnVDYJrGap46j_jcEAcvBURe2-fGm-FkcDh9SyjYscu",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Configuraciones avanzadas y uso de JWT Tokens con Retrofit ",
+   "descripcion": "Este módulo aborda la optimización y seguridad en la comunicación móvil con Retrofit. Aprenderás a gestionar errores de API, usar interceptores para controlar solicitudes HTTP, configurar buildTypes según entornos, e integrar JWT para autenticación y autorización.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Estrategias para manejar errores en la API",
+     "duracion": "0001-01-01T00:25:32Z",
+     "token": "y7KWnF6u2cfbPPsn6q1_D_b8NNuiI4LL_7r5WJg7Aqi9qzfJ1g3pkw5utkMiEw5w1CAW_6sWzOqZnsYTE4SlxVZU5fSPwA1qiFw2JG6pnD8U7LVXAEKWj-A7WGQNs_zHXlJqSdMn0vAUf50MFXK3Ln1b",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Uso de librerías de depuración",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "vMMODUmZSwdXZIhJSiPz2r2iAnigx5XgthOYrcqWboKzVSGXmjQMOS4pf6eo5ycDfB1y9xma8EpCuIYOYaogqwJsDdQXVmL1xPiIBBDiJkckrEp8p6hy6H9-lJLSnInDEYT9b42aCth_vMsDabLKi4pw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Manejo de entornos de desarrollo usando buildTypes",
+     "duracion": "0001-01-01T00:23:26Z",
+     "token": "t2SrZo1aheLdsxXSD2UcIzdAuBHeWVKwcTyrKkZtjcH4Amu-_t_9qkPHvBjp5cV6zNVPwh9kqv1m2WU49mKDUIUi38P_RI_UAmFuwdA6kISjBkrP0fbeTW6H61dW14urgjdaC4wQr8-ijFGX3l11rGBU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Manejo de JWT Tokens con retrofit",
+     "duracion": "0001-01-01T00:18:12Z",
+     "token": "RfbpxDNtGgjPbunmvTa_n-LZbWcx5PYCHugTIkCzKa25qK787dVCEvwPd23oSsP-rFHtCCcdN6bLigYVrWWrMZoIWl0pMxjiX5fKOv1T4865UyBYiUJ-D_U6Nl1tD9N6IEpHBC5fW9R2TGDDq5xySEZv",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "4pd9EENBrB3HdjcO7Gk7dQKbbzZejnsB1NJWu7Rcj8kGNG7Kzc7hVUraqn2OauF1YC8hTq-P6TFToECQduKcyb_KwQtZkTMYnJohB6FNalOemKvXXm3X4eNfMTpqe84pUC4lwfZpvpz0yPfvkZnHK_jw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-09-10T19:30:46.196573Z"
+}

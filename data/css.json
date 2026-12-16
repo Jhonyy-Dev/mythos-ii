@@ -1,0 +1,435 @@
+{
+ "slug": "css",
+ "nombre": "CSS desde cero (2024)",
+ "id": 5321,
+ "imagen": "656d4405-191d-40c1-a168-2723dfeacc45.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a CSS",
+   "descripcion": "Aprenderemos qué es CSS y escribiremos nuestras primeras líneas de código.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción ",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "AOBM26_2rgJOJooL4jAzohnl5-aL1hJmHg9phuO55okTk6jVXwxHOA0I3OZmttqiQsBMTrUPbFC-3BWa-t2Yk8g9bazDZYT3JiBJib-rW86bSWRxdk8tIgi0i5uNQpRwYMTw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Historia de CSS",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "1IqQdztSwXnFUd-ENSOReRFJgqAQ_vitPicGUexQDlxC6UAcmqCXT5WxjtlChzCMwKK0R01hfe9maNf75sDU4FuIp3ZYQaEH9d2oCnZFICXwcyD-IpbGisqoWyd0HttAbtDG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conectar HTML y CSS",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "Li10mc8PK7we9-kqE63MFvCnjQ096M_egaEFoWV401Kh8_BcOYw0RPw3xAQZWTI7DNcfCK5sxFb2RSZ6UFz5zTz4g_B6s9ekRoUhc94PrCx8fAqPaU-BzaEfJFyNDngCslQq",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Sintaxis de CSS",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "-uG5xZ33vKIXK1JY-fQgF9yA4XSr4nH9kF1_DmEe-DH8zUGVeGWAUNIZwqUW8CBRpV1Efi4VYUbNtEsXQBNe1zvJukEYqCCcghl-rADom2ZyqqVekyKkdhh6-SswhO7XNyD7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Variables CSS",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "kJhdGemqdnsqrkrN0kh3UtCbD719jNJBCLhCR3GcJgveFiETGGBv4PQHWbkdXUDRqrOi3OcMtPYg3zoPVoQoZddrtB6EdN0fCQJNpGEf6BBhF4MSMJWLBnSrV_xi7Ak68qAj",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Selectores",
+   "descripcion": "Con los selectores le decimos al navegador a qué elementos aplicar nuestros estilos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estilos del navegador",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "LGvLay6FJSLBYk3P8vHUaHEu5tHgXGr8mJRDKbNV_MCfsR4JqtYoia5iCKWnu2dKkvEOPmkA9moTMmb54DedqNn37CZKl1p063b7O13P6WsFqDucUQ30xp-enFjmVkqpeV9V",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Selectores",
+     "duracion": "0001-01-01T00:03:35Z",
+     "token": "adcaZ3zO7Jhcb-imXB2SNdrcTVZpmBkHwfLLuehr82sM9POZv7wNSr0rEuQU1b2sS-oN-1TPqDtl4CGDWHfbSPSDSA1DH2O9kpv_gfgBEXvEost_YyeIy2yOZD15SpoVbX9k",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Selectores simples: etiqueta",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "K2hQqmaTJGDYXLD4c1-Ash4a7_TZHTAPGSpg1fnkfCvh065eqqTPqKmEOWIrem6qS28-WxjIPgUZZEts5AxnDxInVFmNN9REcd1FgwXrMzSfbgc6H-beAU6Runu5o2enbZQI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Selectores simples: clases",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "GOpPVYurtG82ikktTAYXiEdgkNgiO78zSaz2sDAyJNYR6pFTE9yt4_577tKTisDy2bBYLVT6lwvrLi4XtlnJfJ1-SekKNqyRJ1qnGcvSy_0116Klx9HMNL24nXtcs5FqczWe",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Selectores simples: Id",
+     "duracion": "0001-01-01T00:01:34Z",
+     "token": "OwNodH-C1OoPvM-979Hv0BjELAqE6MUNZXP7qlnBaBGxWd6PL8eu-WaFeMTawOcnq4MhYXIOqmiQgKRrTnW_hXqO4oLRtLX6kSYrs16p_rRnIv1p55wvfKuiRmB_xNwRGYyo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Selectores compuestos: agrupados",
+     "duracion": "0001-01-01T00:02:21Z",
+     "token": "nwRO6qC4yNvA1uNr5og0HeHsXhonToEIPitc02bdiDMo1DFjKPFIYRGXpuJVAN9MXhck0J0ols9AOkfPj1DaBym8kB3QJXkNM5JGUIptHYGVsJk3Sn3EI8rMZQS_dAOqz_Md",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Selectores compuestos: combinados",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "Q0Ajz3CmQpECkV-Vn64HDiurfccZSqYrjIwLS8OiOFQz6Ci7H6UJLza7I4DPIQUwKhEomOLOU5d-mJeYuo9aU-mASHLzpxuxEJnMBy9JLGFREC5PNmvDOqdpayzBz16k2Lo8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Selectores compuestos: descendientes",
+     "duracion": "0001-01-01T00:03:07Z",
+     "token": "qJCCXF_NnciTnLZlEXJ5KyQvpPrau8Il-0bEq7duWHb3rt_UQnXmeLmyIZTWX5Z2VC6JXmEZXVWorMRHKoNKWXL3wEXsjBwAW2-blIUM2zQ03he6215_DMXgMFPoFOzGfOmH",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Selectores de atributos",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "K-qIjYBR2-u1Mtl9bEjqvToOwATLN1n2N1YWdLX72ca3DcEnYCjYnvyfKcmsu_mscO7ytZPaANLWCjMvxqeGR26W5--jjzaGYqSJ9KV_Zj5pcabqJP4io625Gpt_aBbuPYCc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Selectores con operadores + > ~ *",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "393icEMYJn2q4YZnKBkWnKSzR0rcFKq8IsQVB4ffxTI1y0j1cQcEPNJ2GWuxLPjwUdH3PsGeklRHh1ReBMk7ZwIdk3VQgtLAJ5bhmnRh5v1YVSLBQGQsE4ZQj4HlpvBRLhni",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Los pilares de CSS",
+   "descripcion": "Si comprendes estos tres conceptos nunca tendrás problemas con CSS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Cómo funciona CSS?",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "mLWcXHWy68-kM-vDVwXVxTAFolj7ZZXyb-gHcSSWr4yac9DVJoiBZd4RnB13knDfFNFMwFT33B9xG7YPrb7p8SW2SYOnGMmMT0N9s34lZLBmbkSpfKfETAjFv3EYPiF3vHl7",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Especificidad",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "fJ-7mOR1UuBFXXsGAJy_zHgF5ALlFR-rLEDuopXjjphpfGX5cHF6pVRoH-GWGm-Pu1a7of4O6UvO2_j311adRhNpMJpxB5RY1KPNsea_5b8eQQPdKxWs0Bf6hFai3Z0DVqJ-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cascada",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "Ge5TaZXcvOgpfyIMn-FhFEj3pDWLtzSMSLA6ERllk768TK7u9UxV-B4-IPfyBxPISwzwP2VnTrtCHCdLpdcdPUZr3cFe6LeuCMx2cf3QmimvSFXLQI6M8uydyd1eztCz2431",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Estilos computados",
+     "duracion": "0001-01-01T00:02:40Z",
+     "token": "h6OrUyg3DrL6IouCWZNGUDu70vbUMHNmYZ-TkLSQk4DYvapoqUdX25NC1nqQF8yDgez8PB8-L6Ta_ZdX4l-TP1gV4IjqXsjLpb0aOa37lEJBReKruvP2CnDz3UTbV8xZPWop",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Herencia",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "kbq1S7hb-Izmd5snWP0_EpLzB_YAX1rmEjlYVOB2aW3Nd20DQC1CsKlkTz14bwnmji_jsPlLtG8zk8mWFa-YtDN40t8je6vvW4mKBtXP9GmiCVJUzKARje1YZMknWuhRHZIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Layers CSS",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "R9KslSQ-pBjHdGz0EnBiF7h1792G8JhsWS0a0V1seXKQix6vLJPZBit1-f20t6dnWvtL686VvINjnOKR4UfHjB569ppCCdq_-uTBcCuW3RmQk5oUJMfGHGuTYu3j06ITnYve",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Box model",
+   "descripcion": "El box model es la base para entender cómo se dibujan los elementos en la pantalla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Layout model",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "5UQYwzP-zRlltVID6qGJke6O6nP6EaYafdnpqvbHiJzpjUAq3y21jxrDR6jSToYznYhW_peNzFfkU1wPXNrGL63rMmU1L2_gKg1_62vxen83q8cTw7eAgL0bq1R0e3gsrj98",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Elementos de línea y de bloque",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "Ep0hO0Sw2ojn-udl6jGeqhtXvBV6rA0PLEe-Ila2dUfd9E_YALwbx-Jx3T3MDhW8d3ZxGiBJmyGT0Y3U_hN_MJSdT5vH4wu-GHFykjlrx3NpM5WyG7tDA2_fh7Vxk6sAG0_P",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Propiedad display",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "YzuzjClW0AAZEntlkBXNh2rN_D5Y6RDtJAYUmA1vbF3cTeIufLCiRBwJ-NbxvH4L4phtewEmNLlksC6W2-KLZGZz0LdRbrvMNPQpwghElyh57yKuRVGQNg26mYwy7gDKajqU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Ejercicio: Galería de imágenes",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "yDA7eJXh8NwMo8IT8Ry339kPV46_brwWXw8_L3Joxu3Rr35N69-VRWXCd8GGBLBdIyeso3DRUkMg9_9tTTpiqp4gzrZqZ3s8UFu9VCCxCmIe-pMV4DBCcT9I7kkZvbx-1EQG",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Propiedad margin",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "pYM0E_jx_hL5NoEVBJslD3nU_82BtHDIKFNzJRhw1oE3Ks4vIfVPHZxwBzo6CdYoZZPjwisVqolcwhnCElE_XecLmg-ai7uv7BUGFiP83X2ltwALBkpnFiKqZcBng-YUgcK-",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - ¿Cómo centrar un div?",
+     "duracion": "0001-01-01T00:05:15Z",
+     "token": "gXsFMwOCECCq1uWqo810ulNPZUc12fy4zun9r4PAghKLT-SQI2CtXhRGrCLt4AWjVO6iyOY_q9vzTv52t2L3WbGHrGdGYT-4CTazez3vQziJSjCI5HOoazZFwmTy8lADgxVC",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Propiedad padding",
+     "duracion": "0001-01-01T00:01:48Z",
+     "token": "Ej2wpg_T72YjJzouexPtVnIkbMCVkMDxMT_7SP0NYZ5s7zkr3pNOFoPaBPi_DMvtDMxXzIh9xGZuBaePoUOg9uJdTLsWm8rDjlVA1tq3Q3-3ObDHn0DUu2gS4bjsnSSWNq2J",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Propiedad box-sizing",
+     "duracion": "0001-01-01T00:04:38Z",
+     "token": "5pMjdkcUyAVXe5xpyNksXAdmbWn8NLZgngNnWMdwKlVa1q5sDNNpth35esHwY3cE8Vkklz0tFB6_8lhM1B1xvR-Sxlv3D3WHRfEuiOVlusCi24hQDx3aNU_oc6pxCAx_qNFK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Propiedades lógicas",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "3Bdgl442unwJcf_eXSOyoSILxQoFK1sFsgM54NeWsBjzrdDcc2PQz2u9rUOPlyciEcqzMRBSMoX1U_zhgh4q5rdGTf2j0NEk5qSBwfqU5XR5-ZEaa8Ma2AdIQmhB8q69AgYW",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Bordes y sombras",
+   "descripcion": "Como usar bordes y sombras a las cajas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - El border",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "FiVC__fyO9jRCC5Z7cl8D_E499yNEcWwRGw2Iqz0YGk71ZCBCq5oAFJgLtiptNgdTZws0zV79BP_uaeu9BZF_mzDWuxN9l5xky5jYF504ttp2h1SmCOIg6X1iKtyCz1Ka3-K",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Border radius",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "PcTh6CyxwzUmIuuBThPO-e9wYSIeS8kDROmFKcIN6wWFEiIM5zZoRs6w1l0E5vhRI0QiGVQsFagPb7M1pH8tmQS0ioElaPp21PWE_uf6eWabyGGfAGxtW2hAhtJubq6x5NsI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Outline",
+     "duracion": "0001-01-01T00:02:29Z",
+     "token": "8xT1JE9HYtE5-xIeQYFkJFZM1AY-h_AxLntnfn37ySQpUuDXByLBPMld9lyeU9u1KUg83QWmLNL7PhwUSMOoAp07obuI3oHqjq1qnxmIT1w_lFsaGGJqT4NrKi83jRt_X9AU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Box shadow",
+     "duracion": "0001-01-01T00:13:54Z",
+     "token": "3Fev7p6fL5d4g6MW8fWD3THMt-MT-zFJMpfgEP3-9MqEMqxgvLwyrLs3r5V8AMGemdNaJZLQh7QRqzDNfVqaKckqBAf3Vt5y1dmvCjtYLWitbnH0GMRhgzxcUHGusVm3qKMf",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Pseudoclases",
+   "descripcion": "Aplica lógica avanzada a tus selecciones detectando estados de los elementos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - ¿Qué son las pseudoclases?",
+     "duracion": "0001-01-01T00:04:46Z",
+     "token": "Az9Y8kBuhNoHkvIfP35Tw0XVGEpATuWwLiDRPv1wI_VPXKDxjS4JXC3JS8D4U8rqddnKFmjgLd1EJKWiSxdQ6k62x563MVRyX9iNXhOQUefJvcu5AUXqvAaHwsAqpQkuvkpF",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - :hover :active :visited",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "UxzZQOVactSYEBNOHHSMJ-MzxhLdA32jD5kksEnjGmgztUXOn86kdQKh3NkxmnNi7ZW_AVvn4lyrRuuWdariLbPRra03fhwY2FwQ2BA_v_hZzRjf9rFrASEOF7h_hYDtGPn8",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - :target :not :empty",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "ntdNuy55NRS77F7mrD59YyoWcDqABEOt55B7DlxLl-nZLvGW8kUgWowDmqyt9D820XHHPeS3MGKUCnLpcsAmhWLKYBPwn4ESbtTIw3kWo4J-kBx-2q-8bhZPvCDOx7g1EpVD",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - :first-child :last-child :first-of-type :last-of-type",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "3EYedujRLD5D9tx9arYY-gkuGmHlw31tjEMZXvh7Pc7Kfn_oBi_C-PhlOZl4ttQflojS2I2aVhLM77WaEZYHpl5c2VeESmdi7gc8xPZfSUW5rJcsqQg8J5G5rocJFxw-Da4D",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - :nth-child :nth-of-type",
+     "duracion": "0001-01-01T00:13:11Z",
+     "token": "1kNslxTI4b7jVCdg3aPnpDcIUydiMluZm-Mn79A402m0D8XlPnfNmpwZdJFVyKAhovNnexw5ChUrh9l5jJZCrNBosLZ8ujUL1WANYmHFMhb0lPbZakA9GcqvoRBqm37ofT6a",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Fondos ",
+   "descripcion": "¿Cómo aplicar fondos a los elementos y cómo manipularlos?",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Background color",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "uG1pmUSwEBIrF2FTRjrKMpV36r7NUZ_VBmXirUBOEEJhPKarOD3j6eNmlzp1U4R0WcKRUhg97D-mrXDvKNF6usJJRWBEWMHPAlnFLiR35bAX_mtwco1sloSPYKiMkPKQ1H3h",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Background size",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "ICL5qzB64w0PvKirxT9kRWFAmYyN70Iq3GEiAgxVxZQ3dY8e7H4pQhXTDpsdGVYtYnHh-zEjtcoEfaO0rmGZnVDe5yHKfFmUAzepZ_t4bIauGSs1y3KZ6BUwQPf1U7YrHGxR",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Background position",
+     "duracion": "0001-01-01T00:04:23Z",
+     "token": "UDgrFjoW3YwcCGqvlpNxLWmk0YImmvcv6NH_cPdGHWf7cJSPudvrFxZBOMbO1vl_bq7g7m-kKWwq6EiTaqArUrnutKWkCGcBuDPGqHAv588EiiomQaKYbCM8REkaqoZXjSw6",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Background clip y Background origin",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "sYpm_zxQPQtC_wj_uKqxEI1p_PptK9D8ItEDImAZP_QOYcLmdzK6kDMxOgJ9jfJlwb_6JGDT2Jqr45gCNMQ3VgQWz7cjiNlIbX4B9nawDPDefF_v2y5H6c0OvszeqCuIZmfN",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Background attachment",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "yyog-RyCKsJHWfvs3PLHPIzu3OOkli2_Ps5dKFchGCNmxB3JRX61tWaysPXcRsnC8wdYpG4IZmiYGDe9SBViHvDnTZ-ENf_sQ5YC0WJDq1-nUhnX2flV_DxHSY3jTkkpM1vU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6. - Background múltiples",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "Rt5EScst-HvRtNF6UIlWV390G9UWgJbaSr8awFxmpGLfiYlR1S5XlBxGjXs1CgpLUq0j8kO0AJT5xf3W0lTHsDmC9k7hhP92128e5M7jKzrMZ0v-VYr5o2G6cCSODjrrxPnq",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Shortand background",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "WaJNw-2E7aG598IRrFoweByalTplRC7w-WkbUwW1Mp3NWl-RR1GSLYmS-fZ-SIanU0_BHsANvRlruZyIZP58gdyfOUZcNvtTY5_rag_9sVjRT7h3n2SGQ7XxIvpX4jbxwvvl",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Color",
+   "descripcion": "Aprende los diferentes modos de color y cómo aplicarlos con CSS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Color Background",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "iFBK7ma6hKDRYMy3f59hksnlg0ibAq_i31PuN3sEzaRQAITgLgqvTWwK0pbHWUdoRNnxOcWfUZLR5j1p0hpg7q0hKHu3RN-s7uEhRIEM9kIa89w8xM9qMnS4q89POECa5dNf",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Color keywords",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "olAiZoYJ3yOC8fjpB_xlI-gUGilaLtmpj9YLE9OacReNUVDhPeoRFJ6ovFGXs8LsO-Nx_h5MvFFrOPnWcth2g9DKh4dKnGyO7OtONt3N5kaHwXZhPkaTVqVW1PLwKmzwUV5s",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Modo RGB",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "0tZOm5EsNHnF0bhW4VGXhVKcLLMdo4WWwqvf3PvZ7kfghXcBJajz3xoHtNpZwbDfQunyuEyHWOeUWCfhE7IB9lCFP1owSr27BWtQGNi0Ht1OnNEGsApJn_il9HN8rfiqgdd_",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Notación Hexadecimal",
+     "duracion": "0001-01-01T00:05:08Z",
+     "token": "KwHmK0a_LO_y4y-OtZEIEqILCb_mOzXa-ynyWntLWaEsd-6xw-OEnPwDPoN3c368kKnoMoVw0kOJ7fsjM9rj453qARZlM5r6xt1raxcfdseRHwQPwQ18PjZsxH-nr4MIBilY",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Modo HSL",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "sKN1s7pBiotcxMenXnLNqpEyFJAZ0TmuiMpUaVyh2GppeB2CllbqAz4DMODlxoPKOm1CcHqXpvnVxw-jaUldJm4RBREAX3TmqNQh9vzQwmims_QRgwfdCn_ScLcpCOXq8X-w",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Degradados lineales",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "q3Qj6Ev30UQgGzPG6kgY_oXmej3Vbyoe0O5uxJfdjtktrsSyLgsbWaV_vQZtjIcpgeel9sPFC-skgFoadFEZPtOhd2xcnGlg0y2pWKNUzXKdqUBAQCvYiW4cWHmxwukNGOlA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Degradados radiales",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "Gl8GTiTmWZBD2YlFCeOjhxNcbn8gaiCfEibivd-LBM1h9RaGnJzap_Ic2kqgi23F9G7x5j19AtI-Rc-ZbKX02rVrbrln2JlprC98C9nj0g1_JsfMwTJoC4FtN2lzksrKDyX7",
+     "vivo": true
+    },
+    {
+     "titulo": "8.8 - Degradados repetidos",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "4mnl2uvwyAT_7G7MupoNjmdAMnwSMWhtBROepOarzMDb3O07nnDcP0QRWVlaZevpCYewpb1tYYrzsiPvNC65c8c8Km2AjCUfZ1z56J1GNasOaOE9dydbtCzoWzfktoJvLG3h",
+     "vivo": true
+    },
+    {
+     "titulo": "8.9 - Ejercicio Ying-Yang",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "u3DUBuKnb5lbzoQ0yM9EojApatytZpAgJvAuNYG20aalHnan1GdkpDADerYXzi3dpHAfs6A1pHQ9NyR7IDeBIr8cpOvvV1dPUv25IZKD3LQTrKwZthcAPCV2UQ1vbdK4gRsR",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 90,
+   "titulo": "Texto ",
+   "descripcion": "Con CSS puedes darle estilos a tus textos como en un programa de diseño.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "9.1 - Conceptos básicos de tipografía",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "Go2lhlqT4cwVGWgnkyAUNzuFnrQtsWEDzVKI7m0PqmzevyBImp7NafD0eM52SkymugehxiXZuwxdJIRHkhtBnoJ7Y9Tffo3cf8A1hFZpbqgU1L69NUHpqnbebj_MgOP-aumr",
+     "vivo": true
+    },
+    {
+     "titulo": "9.2 - Google fonts y font family",
+     "duracion": "0001-01-01T00:12:32Z",
+     "token": "q0cXHTdhRVzbUcMYUzYtj8vlEP38gwpiPartlnKf-wypAI7dFDmV2K4ScgCN6rAgVISuFqaYi1b8Ikr9wny-czSW1J8yjvBSaGQx470_gcdWaXtm-r3ytqQ5Dd4woaJSlBYv",
+     "vivo": true
+    },
+    {
+     "titulo": "9.3 - Unidades de medida em y rem",
+     "duracion": "0001-01-01T00:11:49Z",
+     "token": "kNgoiolh9Vf2rLOnDA0ffKRh1EyOSdvJyySAihKFj5ZjJR0mhKh5vxLuQxV5y40StbX0HrtFrh1IGeHbf0Xo08nwiq2d7QUpAsBACtLQq49VadndWwgteZM0yU8f7aZ4lmJe",
+     "vivo": true
+    },
+    {
+     "titulo": "9.4 - Estilos básicos de texto",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "2daNU-wLvzQXRcMEzGXb89swUzd5niqT8joQtZFI_wie4keHtUQrfOccWXRlPR4jXUXStdW09JB57kQF3mGMBj3HHVzmYCgKMNFSxiPir44eu-qgrKy7q9Yedkuy5bBJXgs0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-11-20T18:52:23.914592Z"
+}

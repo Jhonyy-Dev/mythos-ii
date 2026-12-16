@@ -1,0 +1,259 @@
+{
+ "slug": "testing-laravel",
+ "nombre": "Testing en PHP con Laravel",
+ "id": 5023,
+ "imagen": "b2e8af66-34f9-4c7d-b57c-5c002b7a81fd.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al testing y TDD en Laravel (Parte 1)",
+   "descripcion": "En este módulo inicial, los estudiantes del curso serán introducidos al concepto de testing y al enfoque de desarrollo guiado por pruebas (Test-Driven Development o TDD) en el contexto de Laravel.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción (Parte 1)",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "Zeh9yBTVD15FGyCpR3CXJRYhHr9IWqcAJWkz92fa4Q2OuwnGZUuqCc034lWZP3tvLt3P9tjagrlut16rUc7S7co-yABj228JZaWnZDfrW4J_u25ScdhqxK3YEnecSCY2ot5ZU_QoKuz9hUlMa3vo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción (Parte 2)",
+     "duracion": "0001-01-01T00:08:57Z",
+     "token": "ruojxeWjZqbMsbH3X_seQWbpVdNwtAr01fL4KDONFflCC0bJk5OMb7AV3BR9tclCxwVLFCkw0lPkAR0jYDgFGXPO5DdSYD0QtQnEHH8oOaHdhu9hLkZeFRFAyl1iWTpxHeXgZaZJHu8ArHAjv_Fr",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Escribiendo nuestro primer test funcional (Parte 1)",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "nvxbhHfBMfTwZFkkA_f_CN4qmHixijt_lR4hqeDjnCHZGJeiKA6yV2cm7jnOkD4fIem7eaT5Ttx9PRjbbG6asFtLiL16T9A6DhPjSjs97WWTmMclgLE5inLE7R4YMbYsj6zKyAnotxJ8J-6JLF_I",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Escribiendo nuestro primer test funcional (Parte 2)",
+     "duracion": "0001-01-01T00:04:32Z",
+     "token": "9RIdpF_CnolpQjFu3il317nV8-lfLpf2FCASh8MVTherqCpscbtdC0awVo2j6sY9TpNEuvLfCzULKcXE7O02kN1UejXrmPSvzu5gfmZinI4qNvo6BqN96EHIySCzt7kjw7lhx3v7Lo3RVVV8_UEk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Test funcional de envío de información por método POST (Parte 1)",
+     "duracion": "0001-01-01T00:09:47Z",
+     "token": "aRFgksUeyY50IkszUMStL_teD-yoX2TkxhQEdq09ql1E51bhVnA4gZC_142Ja0X6VbUdwXOYjQS08DfTQw8h09SVOYbMfYYsWIEbK_lb3zhwGs2EmJk2dS14fudVeJorq93UBKZrs8WvOQOOgdEZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Test funcional de envío de información por método POST (Parte 2)",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "8QEWHjxYiXKCXV5ekEjIPmSucOLoe2qoKvNeVVxNwfv2SHBH1tqez04H72bNgfoaffDfsFUkK1pKp63itQfwj0KDAsf9At6blI1jJoT7XHX7jULpf2sGqJcKj2pp8YHdeTehjt4n4U29C3fMP3xb",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Test funcional de validación de campos (Parte 1)",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "mQ0S8eMcMCCbXQ3wIrLc4KRCNqBshu9L3cXEW54Yr-YV0NQNMKuXw5rOcQ00hHM2AcPMLpU7bgrVZZAg9MOfrjRzyuJ1mvflX7SBDJcw4LldgH1ymZWeRnYAIA4llECMUOD6V9s34m_rmDS_Ev7J",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Test funcional de validación de campos (Parte 2)",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "tIT9Tf-mRp1BmvsK6g7sqAomr4BPRJic9V0m3gnLm_i516dDudpwbeE-yzxione1B8HO9wFpxWMcYno9bJUU3H8jj60EYewuYOvO2TvTKtK3BqBJQjvaa_YhgPrDzNsB8qX4C2qpZP3HMlfsGf-R",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Introducción al testing y TDD en Laravel (Parte 2)",
+   "descripcion": " En este módulo continuaremos  el enfoque de desarrollo guiado por pruebas (Test-Driven Development o TDD) en el contexto de Laravel.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Escribiendo nuestro primer test de unitario (Parte 1)",
+     "duracion": "0001-01-01T00:11:18Z",
+     "token": "BbkcZAoI3S4pDo9EfRHBI14HUv-mricFs732PyW4XdZi5Mb-z2PE67vCEnZI4V0Slfxot-RIdK_Fo9Byj76hC_RzeBLVPAJ1OIUX0gYQ1E2wAKyA7PHGPMekPmYA4Eu6HUtIMdvzUsIi3Eal5bvJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Escribiendo nuestro primer test de unitario (Parte 2)",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "wWgnh_8ctrU6ukvmioCsUigSihsaMm5sw98CDROWUWRTHTK_D-0gdgaPSJ_3pRDmcECU0etIvbHJ5cZYEaQcyDFLWZqDWOyWsfLk4wuLxRXqukMFFLoY4Y62eQ40JsiYTcUr1aVwrSIpgbFw03hq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Escribiendo nuestro primer test de aceptación (Parte 1)",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "BbRWRNaWY89olZnUQ4ow55Nxqecpu126R3HDeR_smEbSryEvLVbpkxiopUlyst4Mp0x1DgvheTY3Lzd__gg9dies6j0zJvM7AdtwUNBBtLOa5XwDPxH3w1dG093006gx982kPNy3EGdYZvXk3LEw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Escribiendo nuestro primer test de aceptación (Parte 2)",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "RPj9ilikwTPGwF3_zkS0j0iu6m_L8yqIeyWcEG_NDB6P0c-nRe5EJTO21NQd4kR_swNup9zvVb-8JDBEEtiBXht0jAr6uKc9IgPrync1I0i2hjDl-UiAVywKpWi5iup8ORLQhARYSGt85axnA9YE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Herramientas para mejorar el flujo de trabajo (Parte 1)",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "YhpVmyPPYpLuikzdr4t-mhagjvmpgpU22oKLP228eROVz3-prBDyK-lePqvXCcMcwSmRWm8XgAl3DfKjdeKo_wVjT5-IogqXIyiHSbAmXIy4utwJqvahqMs1MMUlyXVx3QluhxBCTlk603UUQoXk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Herramientas para mejorar el flujo de trabajo (Parte 2)",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "rPYWYYTn3ROl3l564vofC1FwLjoosqR9u9IRALMsQuA-JlIBYoVmoBDJ3Gk_P6MPh_2ii6ooRt96GKL7kPn-tmhBdRTEXol2FAl_u-LgF87Ar9_NylAj2cVMespezUueLaSH56JBV8_Ym4GxUVnG",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Flujo de trabajo al desarrollar una app",
+   "descripcion": "Este módulo se enfoca en el flujo de trabajo al desarrollar una aplicación en Laravel. Los estudiantes aprenderán cómo aplicar los conceptos de testing y TDD en el desarrollo de el demo de una app similar a WeTransfer. Se cubrirá el análisis de la aplicación de demostración y se crearán pruebas para diferentes aspectos del sistema.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Análisis del demo que desarrollaremos",
+     "duracion": "0001-01-01T00:02:47Z",
+     "token": "NhQkcKBw-JFR7IvwOoSOXU3txUN35Md_AuZWYqeVOiUIpTt4Ak6p4-k3sWMuneW3Pyk4NulZ42sUmnpjJ7bgSaGNJEJsaxDkVPhad_bj4-XhKQGg8_JmiesWN5vMuKy-PIfdtDVA9eAQwrSy3sRh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Test de controlador (handler) para subida de información (Parte 1)",
+     "duracion": "0001-01-01T00:05:34Z",
+     "token": "S6gEj_z6Z20n_Rr5_-_gCx-cMseSmgaQecd8BGJ4l7nfiV-Lr9dv09cSYyzxCHO6grDzF8WhPsYknQg31MOKC0U5TCCaJe7MNZ4KKW6aKQIWzhsYSIu9wB5MZGwIPGSWsC7kXB12DkL71exm_3_3",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 -  Test de controlador (handler) para subida de información (Parte 2)",
+     "duracion": "0001-01-01T00:11:52Z",
+     "token": "DdhTqJuYLtanGE0iPMwLIiOgS-4EvAzKOgDc4r415PbiSJZl7p7heHf9MCJqhSgybeVdeg6bbRW5dHVJ2xtoU4W2s9St_cryqKvwfnSdmNO7FP6sNGUzmkMi-UBpKA0iHCnJ-p9xv9PM4Suhe8O0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Test de FormRequest para validación de campos (Parte1)",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "qnC_G13Yp-4eYEguEy5XLHGYylyYlq5Fl5it5pkBJILRCo8Dq70qFKkbBrKjzw8eHX1TFJMF7UjT1O4sbFaddPu3szblqfddRHhxFGtbRDEM0oXjLXjvZ3txu5VQofpLzuuBu5_Lq-4WUdqp6meu",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Test de FormRequest para validación de campos (Parte2)",
+     "duracion": "0001-01-01T00:07:53Z",
+     "token": "BDQUSb2HRaZnsc_Sg0LFIeswJYXi9iDiA69scEFc52GtgY355Q_x0q_NMLiEL3cZEqoFs6mamxRq33nhf9263McBMwB6Tc7tfHktt7bRPYtzRLRSJdduHdasuCo2RTAyLVUirScdPwvoUkKNjcvo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Test de subida de archivos (Parte 1)",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "zNFwoIhdnDEd6DTwhNV9136V5HyqJXF74reqQCg_btynTl5-3AyDIS7nqfdy3-mw9mdulFfUWc1Ec9RIItHcZcGEVJJS1763mJHEJFjIqBLdulMEj8wtmLJDQBBuMkqj6kNoq0VetY8UxZ5HrUPC",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Test de subida de archivos (Parte 2)",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "8YfO3Q4JPLDgu5_nmU-qP9yCy8l35tEwoMWxrjT_-XIzW_4NBEAlbubaQHXSyNSeBWTaxaQkAUaATZ5HohvpyTKLcD13nJUE3an5EyWyaochfDK96J4YqRtl8Tp3c7ihS78j5vmOt-nfNEJ6kHh_",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Mocks",
+   "descripcion": "En este módulo, los estudiantes aprenderán sobre los Mocks y cómo utilizarlos en Laravel para simular dependencias externas y facilitar las pruebas. Se explorarán diferentes casos de uso para el uso de Mocks en las pruebas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué son los Mocks y cómo se usan en Laravel?",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "wjTIddXyOoS5Ckj_CNyMOo08hFDH63_YhzUdyI9qJF68PVIwzKoO8zYDg3lVefIoctXthJCNVNPTyZSRjksPymy5RBxwa-L-ChKULUuNCK30kuCtoYLlNJ7VApCVQLqJw1ZHTuc4e8LEI4DmcuVp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Mock del sistema de archivos parte 1",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "MBJyFi6NbZ8WrnHEs6vJDkU_UAE3ppg6Czqc49RvCNzsl8tZmsT4dKtQfIBmqgLO21-ABPDEZjruRq0gojv6UVOQM6Z7l009fEWKyDaIZ6ZA9hfPymNg3uacoSlgOtd9L4nIjkcB7gPD-h1CTmrl",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Mock del sistema de archivos parte 2",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "O_MoOPeYxWA5cs88xmAfzgS7ifNG0tiANwMPTJOmFPbQqd_Sl93xjx10oeulKhUIwDAwDnsur64R2PfnKHdYPbXs4PtAjTh5n6brOtsi7NNOGLrCmpQK1UeMwonQMxXWayO7t7Sf5STjUlrDPSCK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Test de generación de hash único parte 1",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "9nROhITBI7xvnEk1K_KcQXQNRbGV_DtsnFrzcKs2AFExOBsQdiVZ3W1fiSF5LGGQ8yMecZx5Kex_Svz41l9KeSF8Hp2oJslL9iSnSQr8Dx_pKZhuI3TUhTLibud2N74GJCLXYQor_RSyU_j1cxDK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Test de generación de hash único parte 2",
+     "duracion": "0001-01-01T00:05:54Z",
+     "token": "CYkFb3hQqXP8fODJzHr1Nc3BGm3SpaNhAWjQNUR373TLAWL8FfNmT3UGQ5VVw0kd0dQcjNtZQTjrP2_NcgKSP_tL7mkuU47bc0u7c-5FDxeH18v_5IVaYgqwAeXVoTT2L-LQ89fhywbCEvXN3-SW",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Test de envío de emails parte 1",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "GayRw4yncmTay20tZxFfl_tSUJgbGMpZWyeLuQj_W837wxBrFdSB95SAueDXUTjXFyXeqXOowx5NjXFl1OET5S8XGOBZs2lcz8r6THZFoBUxOZGL3FzIJ_6Su3viP_uS213qV3w-cYGhY__H4jV7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Test de envío de emails parte 2",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "bVZ4HOpwu3BjaGw21QTInfUsX27kdKQdA7Rdyl-bMKA0yTU1aUcBpCEYJ8SXPxIgMtuFBdhU0ew-tzSE4w6t2yYzzF4E4w2Y6IPQxWaBjcUgOxlsOfXcleKUAdxQoERDFf0YafJzoj52I5CvwFf3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Mock de peticiones a API Rest de terceros parte 1",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "K7jXVSvxm2-XO2f2jZMeqKn_-A7mwrBm10_HJh5hdpvP_S0xZo1XLsZH0-T_HEQJg0e69ZLnHljS7HC8_j06Dg6ebSm4J2p6qp86HBxWONZznf1lQkWes_1jcPyBieFnbMfaVfNs0_p7eg5JOc2F",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Mock de peticiones a API Rest de terceros parte 2",
+     "duracion": "0001-01-01T00:02:03Z",
+     "token": "TXod4FD7ntqEukmIbpPPPrtvjUQPEgOOtv0Ig6AxLRPWrmn2In4k1itXjno7OeNn87SwE1GnFF_GoKBK99V97OPed8ol3KIcm-9nqc6PcsQB_QK72LsHVLPh_LMaUBr2Guslsx8hkp09utoYgzh9",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Test de comandos de consola, test coverage y browser tests",
+   "descripcion": "En este módulo final, los estudiantes aprenderán sobre pruebas avanzadas en Laravel, incluyendo el testing de comandos de consola, la aplicación de Test Coverage y las pruebas de navegadores mediante Laravel Dusk.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Escribiendo tests para console commands",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "JOGDPJpMo8063Cos3smlS0NZmcpOHPxAUXHPWslTv9vNX9GMOas12JDpiPQalAZOYVdFFvCUMvaTtTUKbYKzp2JsgWORjZkTFHjmGjAh7GzOtulmlOdQgRrLUOtXiCwosZZI1GR3DfC_i-dB6CFH",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Aplicando correciones al código",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "ogXdjE7f4TD36pPg1ulCHD90Yfb5--wObswSGzw7bMyXOXfrwa7svt_CdEH3uCvx6l5oWF75r4aCelLbSRcSoejmG2ULMM-D--9k7cKEyhxvT18OaJ1fIAfDPE2zy3XvCZ4iUqlhLk2lQik5ZXu8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Test coverage en Laravel",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "LwQ2Vp_KbcAoayaGphuswFLblQoYuZwSJ7LHsgMQCRCUzw0W2S_7gu5CIBqWYc5ydy1i14YnaOuz2DROyN1XO_Ydh-wBll9STSy8T8KzYsbKSVSAB2-AgNx6vByyLagT_Ksarx93KEIr28tumtee",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Escribiendo Browser tests en Laravel",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "4IdBjR_fFNu8oiddh0_eKFVlfbxdPMHAFgOKFkR1mECMqHXjpwZQp10MS1Gs7fInOhTNDHuBd3XKi3MdC8BlgjViefzvRhSkzsgdXqefw6PeeB-amq-OFgDNExBZJkhePJht_V3Gyyp40J_8FC8K",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Ejercicio final de testing",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "TNRB1DRkjbA9mhICKiyBAbOTZbFBrj5UcfcNu_fAyIGuK9l_v4KeL9xcYjAZvDrwC6XL4XAxG99kzz3rchoYhhCZyWJgZJowu7ijZ-NR3ifMgp2AJGriHs47Vd1ZaeGInotAPlxwVI8iTdGc5kZl",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-09-22T11:26:28.968781Z"
+}

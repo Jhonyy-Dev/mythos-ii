@@ -1,0 +1,115 @@
+{
+ "slug": "opencode",
+ "nombre": "OpenCode: comandos, agentes y MCP",
+ "id": 9874,
+ "imagen": "6e948be2-1ef6-48ab-9a7c-72be561c245a.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "OpenCode setup + Creacion de proyecto ",
+   "descripcion": "Desde la instalación hasta tu primer proyecto real con OpenCode",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e instalacion de OpenCode en MacOS (Windows o Linux)",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "PB8dJCdSCHWo10XYIju4pLeGT-DEm34fvmFiePC1JxkUMLxXZp_fASbSN1UItNemG3ecgua6SrG56QQOsWmJMR_3Ugo0586QNTZEE4_wNvPUvBTgnRyWH-eFZtdSLG13VPq2UhFhLl1z",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Configuración de proveedor (Zen, Antropic, OpenAI, MiniMax, etc)",
+     "duracion": "0001-01-01T00:07:31Z",
+     "token": "tukmksmmDtENM4n21DledhfUpnga7er-YWZ0eKNvkOGgbDrU-v8MBvyTsaLYLdz4tTuhMMz7_kT3nmiQHd18vZs2xpF-f6Eu2t2_AGQHkDQfT4giczuMEFcv2ygI-B7qWymcuAMR6Y_h",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Comandos esenciales, modelos y AGENTS.md ",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "xZjGdvL48ErIUQVuFCVM-kurmHOOkG-9Hk59sgnfviyz4eS2q0DidN6ZjOaK7lfxBMMttPSkGgybF5vaYy8Rl4FgzLmYtFISYK14JG3GaULWZ5p_wRBdK9pRtvKoxcvrrEemVf_gdYR3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Plan mode vs Build mode en acción",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "hKRNxl6SZJXbY8vXkvsHZUh-k5PEnxG2kexm87jaZvX915YD_m6SsOjDzmBqnrLDLvwWbfvrJhgt9EGgNahh46rnySdCPgmKQzfsxUk1_AF8EPG1hzJuoAaVAjDKKZJk3EhvdJ8t8zxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - OpenCode + OpenAI/MiniMax + Creacion de proyecto",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "UbA8vROYs_HICGmep-oprglM3koe-Ps4faMTI9WlB0ZeuPLlUiPbOTkXEUDGtzMBWPMbKioPEg9fkah4k-fPCK9tgb3IxX0QBNoQL4GWAgi_2_uP-oXApzKQQtaBhqCchlzvKDrXL6c-",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Crea tests unitarios guiando a la IA",
+     "duracion": "0001-01-01T00:03:12Z",
+     "token": "RutfW2BaLioEOkcPG4or-bQ0Xl8CvgFqcIbQmcOfhx1M0oF80CL2daOf6j38SSCOkoVyME7LZH8MfED75RTE267kaG0aEYn7ado9L9Fs3u35FKaUGLxkDOEILPTJ4UCcdhvj4VxJWvHu",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "OZSlRSWf5InjkgH2GvcY8NFje9qPJy9RQBGA4uOi9RPLLyejTSMZrplHduquHWa6I1NA3u2hBqRZWUhYOtdZlOCQGzOJrER8TRIzKmp5xepoy8CZNyl8P6Ci_iVNfsGkTzi5LwLaKEAL",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Commands, Agents, Skills & MCPs",
+   "descripcion": "Personaliza OpenCode para que trabaje exactamente como tu equipo necesita.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Commands & Custom Commands",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "ZIFw-RAUyeyz9e5axTr_DdQzT5npM_F5u3eqHEUqi635W8GB6Tg_xfsUahPVcZW1zqQoPN-trgNC9R4KrdjaQMFeSKd0SrMHUFTwu5RcbM4zsw76tj6yweE5DdMydmdmsiyLqwwnVukF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Ejecutar y probar comandos personalizados",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "VUTtiN4pbb11ydoJT1yq_VWWUvc_bWT6Y2IYcZJq5KA-yzR0GmGcLOgsULcwA41C7W9AykM-g4oVbi06pUiR3xVsKNjBxYHvAU1sf1PZyS5_SZmHaQdqL23ST0_j6pCaqhOVKMz4Gs0S",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Agents: tu equipo de IA especializado",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": "JyTv70JckOt61I-fQjS1-6Dl5QcVUU2FuBRXWPE3XmFxKdGFPcjXJuhYXgLx5xk1lwpJSLcK5-fL1OCmuVdd1fSpX-bJJMl-7CVEsdSipzcSbRI1o3Lm_qaBoRIN9QDZxuBTJHt5IMV-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Skills: Instrucciones reutilizables",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "L_A_k1TJXO_XfzkepbfUmNpe6mpAQhTosMVDGfX6TV-ion3MyO9-sqKpMydFl5wFdmg55BwhP0gzY2Szn8UkcNAxa11sCXIPUS93ML89Zy9hlo_GeEVtryVSk47iBABFOKIc4Sw2ks0N",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Configuración de opencode.json y permisos (allow/deny)",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "nL80sjMpmSvl976dNaziuZeiQ-BEnVz9_KtGs_rSJpOVzIZ9lsYvy-QKsWwMMzkL8ObRzhsMDVqzdhBU4pFK5Sx4YTZHHLnjW9HDQY1pJZVhhTRjyjC_CnFqEKHdsqw1_igVNpXToQWq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - MCP: conecta OpenCode con servicios externos",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "haZZnBVWgVTd7omSVOBpFFXHktqtFl86MAtgF9U4mBb3A1oB2GBOgUfM8DTGazjcQxrRj-LpwQxv3-BrUc-LLICmYhduHZ2jg7pmFRtfrd35t_Tz8khvdrXo8m4ImTgc8xLEQ6QI3VHy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Review Workflow completo: Agentes + Skills + MCP",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "ihzjM-4CZojSItuZ6IcknwO80LAubTLTkDVwwciA-ugbcfu12f288yyUflBBjsuJiimLMTB8vAFxjAnHUGEHSjyrumdT3wC8PiIYRfff1SclMn_O_XcG941ebQWBGDJ9K7dNOBM5Cndz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:37Z",
+     "token": "jfkWVQXe8ClLmnzViDoZXLB0v0U9dI-pfTQFP2oCtECXaMznA_vx2ZGr3biw_Eyw9K1dgWROMLcjqbhZnrUsU3D_EOz9yDTFRuJKtIOBMreziVQhSLYfdbf_emhmPQSnZu2h1U6MSmAo",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-05-06T14:02:49.546005Z"
+}

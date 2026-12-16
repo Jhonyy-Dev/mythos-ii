@@ -1,0 +1,171 @@
+{
+ "slug": "seguridad-windows",
+ "nombre": "Explotación de sistemas Windows",
+ "id": 9544,
+ "imagen": "bfe09e90-4327-45f2-9578-4199bb398869.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la elevación de privilegios ",
+   "descripcion": "Este módulo introduce los fundamentos conceptuales de la elevación de privilegios en sistemas Windows. Se explicará cómo funciona la arquitectura del sistema, qué tipos de privilegios existen, y cómo identificar posibles rutas de explotación. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso y presentación del Profesor ",
+     "duracion": "0001-01-01T00:00:55Z",
+     "token": "nezHNLPCgDW_CbQJyi_HpvF4WezkUJMkoVb5mfbT2i8m7cb54g0t0bbubsmGdJonGu6XA0llRcQcH480UFfXHvgY2tZXB8PViCGFM4Q4VhBRhZregSdEjqD5iy1LTFGfk1jVLt0t-41ZVpzPcTjokIpB",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué aprenderás en el curso?",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "RKYejPol7N02LaFoepmNEp0T1NwDNthVQCEggs9rQnA8VyRTK9KoxR7K6ohmABHVf2cK8T6hS7NGN3qCxr50xzUwo_vV6p4LYs2QDEJD_Gn4hF64Mg2m35o6dsERrWxrS39gzdinCNeG74LRnJsFeuTv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Arquitectura de windows y la Elevación de privilegios",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "jT4rV-xOnqkMgpmGef0lfYnU9RgqFMg0b7SAJ7X5oa38M4GEwbouwP58EFKe9hG0FxJX4XiJVErIXGpnCs2Vewx72R4Vg4Sc9lruUDDBy5KBOhQzBZTXffZo2tV_ZWTeBim85FFQLS4fyWEThY3mKwyt",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Descubriendo el Sistema: Reconocimiento en Windows",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "eUSCQPcaiiqOqSIvO_FNxpfld329Kv30dGsYRzLU3o91soooF74kjHdG4QYX78r0CLJz0EbwOF2wdZjDxhR992yqIP_xn2pNHARtRKD06zBK1YTWj3oinEkQUwPxdXvwzlSx5ZyDq5UDY6-oXP1vDeHF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Usuarios, permisos y tipos de elevación de privilegios",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "E90u_wWEbk5MdnamqNfzs1eummS_Lx3QuKw17ZuV7rW9Fg-9h2uIrHg7wvVvTld6fSfkCPi43aMtyg91xCzQ1CI9x1GXXF28KVt5Xq44wlMALpHpkQe-eY8cuLGmU17_edBie4CvcM9hv_hRlju_xzon",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Herramientas básicas para el reconocimiento (winpeas)",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "ge9IvtWnz2bub5LlbNZycX5YHN6C6I4elaFBDsD1FFfJcK0unbexlYnFIidfFOwxN7eWG4mghDADt60WorIU419gMfJShIPDFRVTzIWU8ajMB1fZw06csOltemmFr0gzvvZJuelteJjniHVbsHajpzxh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Análisis de Vulnerabilidades con WinPEAS y ChatGPT",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "bf6v9xfBeOVga4ctB-eQ8ogFFYaOm66w1tNhdsvUQAEPtX_zRmBXvOuZXnGN8nDmfAJ6Ul7aD7AuSa1N_VvZO61dB5IP8vs8ndUkcKyBxf9tKjgfNPQDVlx9xCY7fyQsByL_aVnC4OTjWg4eunXepBoM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 -  Configuración del entorno de trabajo",
+     "duracion": "0001-01-01T00:03:47Z",
+     "token": "qpzTVIzasMQs_hpBy3e7UgTD9mz8T0CWbW8-ULS4tBY4jN6jOqdwWFLewHokZ6Mct_zrMS51A0ueXyPBJ93qvzw9EfpLb7FDOTkUR7b3jr5W7ncdNaBV8JQT4Vb7_EDISWM-wEDMXI70pEer8MmpEJa5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "J0j8e8svnCSguqZQNWQ8OMj91Xr7TXtM9h7_L42z7aOPEmO5e8X-VWNn9Dwg8W1vcdwyT0isvKeyaU6da3IMzpR3084WGF5YQEAfinU-8-kZGsaqUqt37rp8TnI0we8wYnkjKax3YUu8wCvOjnNI9scD",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Reconocimiento y recoleccion de informacion ",
+   "descripcion": "En este módulo se profundiza en la fase de reconocimiento interno del sistema Windows después de obtener acceso inicial. Se revisarán técnicas para enumerar usuarios, servicios, configuraciones y archivos importantes que puedan servir para escalar privilegios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Búsqueda de archivos y carpetas importantes",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "ZWrRWAAWI_9P8sDhlkMjQQpC1DKRScdjqmvAznL516OTjzSoUgulSzmvn8AVWmvZVAQ5QLwMWKK9mC463fUrHVvb5DfFB4kh2y5F9IMe_C2dV6cYsEinuRMQx4Ds_6ki8P1QztzAEpTVoVx7otGKkvnY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Reconocimiento en Windows con Comandos de Búsqueda",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "_bNhjbiw8n1TIBcDLnKW4j6jUbtV0rqXf64w3b-05z3gzRMkCHuPkKMkNw9Y3659MK-We8fXjGNmBpS7SNpY-ITZcnHjB-keD5mVGLPLLQboo4X0PiTU0IDd19IvMiY2SdjhV9qkegJpL8aKgPjVSiHS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - PowerShell para Encontrar Datos Sensibles en Sistemas",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "Lt01m3h7Xfinq3jfcsN1qy2JY8CFs2act40KfYfR_CTtNinBp4pI_odmV0Fd17xKJ9SL8EjszD22GJHNcWtVVDJjFBTq4AooBbs-PbPVv7lvVIHTVeBdto0GkN_kuwA_sd75cOGQfx8qmHDyL7etgb5Z",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Enumeración de usuarios y grupos",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "5FkVbZilw1CuX7vXWCa5oavgsAhRXqzs-T4CIWOp8nheEG6terpM7cwRgITBbc9IeYKL4lbQyU2bfN3ULxkna8JnoXYG9dgd1e0-ZCiMGytdUCO2eIzDoyJyClr7RbFWIs2BbqNLRoG4HyXwpcc1Fnxc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Configuraciones inseguras",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "FNdvDpcrFCVzN3pBDRT0XLRKbH8TXzv_9UXQpkU3waIkT4IDX-_8yVybpcM3AW0A5B65gcETKUu1hDQbnd21RCgeViK8QCIuEJfDaEHku2dVDLEKGUu9dWCx5uhiS5lF8IMjspnze9q64KMDSToOZsCm",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Enumeración de servicios",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "qYo4opX-YRE64oIahVcKbcvv1T6PcIsDkzAgXvsDBfObgh4d7PyeOcQoS41RkgkyS0IYFFcvoaD4btARepNPFHbe6eDMZT1AaycnRw0K5jcaBYMkRDclJdHIzufgDiGfywm55PmUXX3wGCPuXy0uq4B7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Análisis de procesos",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "fcTpIe1cxN4zG4xoXqeTFmj4jTiOk_sAAHeQolrguXr8ymJ_JCtqHXnflRLr-Yh99hN9Dhk0a098YOIQ_3eZX-0a4dAopn35w3x6lNVJKnOWpbL6DxAnS7qE7CVDtMFmi6GKNr_IsPLQjb2JluYwsCEi",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Identificación de Procesos Maliciosos en Sistemas",
+     "duracion": "0001-01-01T00:02:58Z",
+     "token": "CTDlLpw2rVcWNOQ9rVMzx-y8qTIWDXyDy5-mRKspSFSa33OBZgWK7ZwqnKLVN383bAtycSNH4mwrz51OAXem4ds9OE2UameZXzLltdgIRyQ6exfjBfjq4CqjAw8p0DkD5ZO7clr1yfWZxSN3cF5mMGSy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:15Z",
+     "token": "2QVqwkw2A65xsQ9jVqFI1_RgZe0TqlefuRpDxi-jXnBEbd5l5sz0hIZ793lGo0Pbd8vKDSe1AvBxw9n6tXdBkY2l_3lqARzDeiHaGzhI9xQp9Zo5aFi_-ScgpEejVI8y4IzJZc0613qqxAMlOUeUuDBF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Técnicas y vulnerabilidades comunes",
+   "descripcion": "Este módulo aborda las técnicas más utilizadas para lograr elevación de privilegios en Windows, desde el abuso de configuraciones inseguras hasta la explotación de vulnerabilidades conocidas (CVE). Se presentarán casos reales y se realizarán prácticas controladas en laboratorio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Abuso de credenciales almacenadas. ",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "2H7H3D9zI8t_ehbnhYERoH22rjb2ws09li8zyd1txu9t1nBt1OjTwBM6KbDk4zazNor2xV_iHQyFYhWKvkHa92puK1P-mziZFpomaWyn14PLzGQZlCjsxLD2v5LZ3ay2cy7S1phCLwyoMTWbQKt021Df",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Archivos de configuracion: Identificación de servicios vulnerables",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "arAHGsCHJTa2cTdMhO0Las6yUnGUCYijrgcRSeAErpJOQLGxE2hOOEOeX6wjX-ACk1gj1Bl5UznoT2XV6gHYwdKG0JYVraLv1Wl8LAtNeapuKHO0KuiHTzPOW4h00HUVZWDRhtdc-zRnNG6eBbcGN0cn",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Archivos de configuracion: Explotación de servicios vulnerables",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "nUZpUAKnrYoS93HvNuGzhbLYcnGHv5qx8YTGreq8kd9HYEkrfKnH2o7_ACRzRP48iE_lgFqhlwzc48XGEzbG5-5mteekH4vPNBIrRTFoH5nH3EEI5tZE1FVHCFKab-iiETyK9ZMqFfznj1RZ_kfkGsZx",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Explotación a través de CVEs",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "TBJRI4pBgud2uzlWQ8GiLOzsf2Aj7P4cMrpqto6GuBUg-S8aSLBE2zAhyNtBU6AOTMCwl-on89D3vyuk_HY4nhh6nZa2aaf31cFSaNiPhPKTd9bgbORXzfSYXtlDy-xgp6Szs0iopbETQ2cHZehFlO5F",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Elevación de privilegios por UAC",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "KTovkwcBQ45WGDTilD_yVBHThzUA64VWw9YNsd4pxlyaB-ynekiQM3xEpuVXc2T5ih2Q7qIoiHM1hNLf39TZx8ThY4-KvQPXR-dEy74k_jEaGjvn5uA_gsMDswD2d21jnio6F5S6g3QNmFR_q_PTVGZ2",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-03-02T13:26:09.446397Z"
+}

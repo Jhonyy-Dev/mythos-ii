@@ -1,0 +1,227 @@
+{
+ "slug": "react-typescript",
+ "nombre": "Creando una app de películas con React y TypeScript",
+ "id": 2317,
+ "imagen": "7ba3833d-90eb-4846-9960-680f12b78114.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Creación del proyecto",
+   "descripcion": "Crearemos las bases del proyecto y configuraremos dependencias.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al proyecto",
+     "duracion": "0001-01-01T00:03:20Z",
+     "token": "zTFRxE29pMAbXlfYDhT-oIJIr54a1CyzxbuJbhf9NFP__AZuw2ck0b-RDP9KdZ6hs2OknTynCCx84k-xgXtDL3_QqtBnlJcxw9wX8lXovY_RCSrZ2kHJ_AAcJ1DfureliB_WjQ-G_uq0WhE-7MWUeQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 -  N vs NVM vs Volta",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "bqnfvTO2LEpYAvVydRc4QoA8kFfVjlDGbmPejMXWCDBJE7QafrdF_P8Cedk_YJviC3LdRjV_Ql5kjNTedTmIl1vjy5cjAvkBNMUhoD9S1JWYvg979usZJrzL2OlZtXw_en9jwuIUuunmxUZyjahp-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Vitejs",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "33lrgrM3k5XfAG_9rs7Xv3uqyMsazNoRfDC7Gcq_bfM3eas86Vc07rCSxCPTqVKz6AyEvm4UrO-5J8eR9hA1bL3cgYfV6e406k4wcFFjMB5IT8-0PNpwoudp2rAQHv08XMAhCyOA6Ee_VNftxcoiJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - TypeScript",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "jCHiuzXSPZQtfrbZioF5VxQhuQgLjf5-xQxmspz5YLyDegHhqKXutT9qfxeshLeQluaaDTAAv-Upt4p3PIR6dXoQbMQlnH1oARUVH-vOb13-MOkWnkhGrlq8G66mSb7DuagPmTvyoWQuhcFS7u2cMA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación del proyecto inicial con Vite",
+     "duracion": "0001-01-01T00:02:27Z",
+     "token": "pf52RaaShZupGPQxUxgbFQsNqoNduQ7074nay0XoJKSEMDn5R001ai4LHKOLMQmzK_i210MVJNmVE3FKCstJKyoCbY5HC3sK1Z-yltfdnn9ZXkY7EV2ERifulRqJEfnr68Owz1lV8MS21O2-YjHA1w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Analizando la estructura inicial",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "kzLt3Zun2QvhntrxyZLX9C3bscL-pDQC8ZGYH9NzjLRB7D_4p8XzEO3zKBVipSIi_Gnmfney8S4YZb-Ngt271opyD03J8u1G_SoqsgPBWpxBNA9f-dAi1FpuaFBJN6-lYiwfanzM6RNSAlaqJxbZOw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Styled components",
+     "duracion": "0001-01-01T00:01:08Z",
+     "token": "XEvRtgMmzyoZjDzqCZDIkVOFVxVR07Ym7pmqRcGwif5zX3useANAWk7sEiBXFlaPxL3ECV78wp4--ZO5CGtt_xWJwqzKWaIYy_WBCWGFflSatLc3moTDtwHgwZyY9W24uQn3_K3vD6S5nuHSS4wKdQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Servicios, Rutas y creación de componentes con Styled Components",
+   "descripcion": "Vamos a iniciar con la creación de los componentes, también agregaremos la ultima versión de react-router-dom para manejar el ruteo y finalmente conoceremos la api que nos ofrece MARVEL.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Servicios API",
+     "duracion": "0001-01-01T00:02:54Z",
+     "token": "rOlvVp6AXBcxQwntfJjGQ68Y2EglxEpyAyNzEsybOtqJ4M6u-wCsDkaRes2bQaJSLrwNCeCdzv-_cfxiWmMz_W7kd8DlqzXtsBVPC2x88jYDHcmpKTUkob6Wu7dQwzj8hPEqB9sUP-zmAxtYtKxuRA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Import Meta",
+     "duracion": "0001-01-01T00:15:06Z",
+     "token": "EY_pTt9aIaLtDjTQR8zAglflLPYOl_zwkPasDGHMp8bpa8ZCumsdL8mMqs-nRHJXKQDni9UVZJ-D3fBaXE9Zd7mx6C_0_rbr3uya2c7hM2lTCV7q8ZlgQw8hdnCVGnQJNuNyQ29SbrPXCH2XMdsYtg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - React Router Dom v6",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "DyiLUKcROyj5HnKvuWPGE81dAZLMqQiIjkuiXM78aW-2ZjQRXFchF8jiHvQhw7ZaV2D4LKBfQFmReGBUtrPmrGSfePeRiNQKS9Ht7nSHKA7Fyc5ym1VCMljuyJX7e9RglojjpIM4Y_Kd78MrIjPLjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Styled Components",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "cHAJmh_wBBxG7t73Qt5yMZFgR_If4R9C65i739Mofj0lafC2Fv9Tj6IKhQyYYNSXFtcKhyevEQXyN7-eifYRG864Jaw9lgR3c43db1eh5LRHVc_BYgLXIb4GSCxlD2G1nEyyG8NH6E71NBUJVRS_YA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Distribución de componentes",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "nUs04zSrxo1icFDUsWbGzZ_bBxf67d4uPg13-cqAsq8kSEm7sYwVkeVDAoVT24YxEBiRJIBXsTkDLE9QPOrttg32Mi_D9TvDzzmwXPUPY8n9aKBwnlHW6QhfVPan7TNwPUcjrfhnBQNf6-E_KKiUwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Obteniendo data",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "Si8Ib8o6Uhb0t6d-kccwdX98Wsx8zOLL8BiSQnXDxgq0KAuenOHOlBhfcGb20RBMKGHOtdgEj-fCOnWkG7aVWyzEsrIwbz67wqlg1IY7Kb8fhiTawro31JIOZaPu36wtBUmXTRP2GvpMyGvr9P2Rmw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Props",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "mdS6WWckLNUAvyr022KO9EEyUCM7X2WZ4uULfwT-XK-3YTn8ML8-YqpRSn_29rXXU5hvKtBhnGsuayj7ora3N0J7RmNO9sl3beK6PiEIQTJJz4dTqiApWbfMukNlTaOUjRjxeqBJrWlmTpuhbBAXsg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Desarrollo de la vista principal",
+   "descripcion": "Vamos a afinar los componentes con estilos y usaremos los hooks para el manejo de datos y para la navegación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1- Posición de componentes",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "4VjuNxJramurlKJY67BpVVnIG6gL5mzVzCCdt7FEIQgRDi5idYZ7opHXU2ADLhzBDylNBTqkri7CukI2jOHEFeSRNmhSbM_kVHd09UXPUr_zgcSO9Sg9O_m_zzhuolyMfd6pupTdiW-GcQDqAcBiPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Iconos y Fuentes",
+     "duracion": "0001-01-01T00:02:12Z",
+     "token": "waZzdBjOdea0FeonpvVkvJCV2TquVlC5E8gsGbSvxdzfbmLrqjRM80VsLnH8rJ5IKBypLmYRUsIg2uDUXv1C43kVJph7ipqSIB3TuqjBGA9IZKwVBAhdmlBVWYjC8qN2pSirhD3DgxsG-m5XuWy3_g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 -.Iniciando con el componente Info",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "dwTIuNMUGYLvvHzF47WNUxg-NE33s57OQKfedB3mjTCy9XfUu2a9vCAv581JatVqU-9N-SCd6MZboSTuUd3tfmuKnm4g8o9-NORl7U0TEQC9vt_W80nudLwJodjz9jzLW4uyhmKULEOOgSWT3W7yVw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Detalle con el componente info",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "BInbdMP6XamYgl0YTEmut4w7zPqv-PbzALu5WmbJhTZEJuWGvNNP31I36dYcfWFPbVjeiSRDSaygmIvtoSJ8Z5TSl2Z8tHKK3JUqDnD0JKn7SklpNV8_82kk-jNXz9hxlMxfd_G2ELNFcs9yjMEupA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Ajustes al componente info",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "goqKEEO6M5rNI2O2XHkAtJlYi5oC-2WVoJylaPs38LzxVO3Qc3PyjfnfeF2mAbxtKUy5xL9Jflm2IRemmQsEAWZj1dmhjwlTSoUCUV8dvakLddGDebdnWJy6DJk0wnmsTYGxtBfOQJeU12qnzz8vFg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - UseNavigate",
+     "duracion": "0001-01-01T00:02:37Z",
+     "token": "Unyk1w3dn8PSJTODV_ZO9oI6snuBGd2CB76JfiyFdxOdR943HIHcs7qkBNqhV7d0BuOih1aG6HvgoLM8FEhzYqXiKWiGhgV668rpUsTzObBwg_e3CKf_pegTKiAdJGK_Lf1_pic86LXuucVWAobfpw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - CreateContext",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "th_z5hzjAAkGjJSz7d0u_D64zTOdO4Q6tR7sSXbzuBRKx2H4mUg2n5HP55l2FIs9RcoxmirPzxF3E24gAlbnZFVNBhZs7cjbEUekyCnTk3uz9vLQssVMozO2JClLmzfvHRPz7Wt5XQkl4dVhOsdv9w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - DProvider",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "jaDxINkFDmGa_mVFt4fUYviIx4LCPuol6JmbrIN_6ib8sMHym3eYvazGEnlMc2cPKq5BUFtHsErLU-uwPsnpe5c9eIiQRNpn4UFib4sj6-YzlFqFrnIOrpY7tR58rtp0LIJEnXvBGnedrA-VNLi1JQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - InitialState",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "b4VPL8L4_Qbd6qSwjvqGDq70kohWK42GT31JcNn1morPUv_kcJH7Pysr7fkqwLGhKs0Lw-SkqVYGeuZo4kNHOjBblDdayO963Kk7uALazWdpf6UAKNxKemx-bgwP6HLzVpTqhfwnMr9Fq0PNnne8jg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Tipando al Context",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "hczxISIAZjcBgk8vknucgdEe99rgFw2gT_eHmNucg9nvp4vPQ8cFsafFq1LKHuL2DejOIC0_owwo30QJgwVvKmo4LtV7QK2O_xPISXAGQvElLmO6d-2NUYBnrGWQLXMwCGMcx36qpyF3yy_GZBK6Fw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.11 - UseContext",
+     "duracion": "0001-01-01T00:02:16Z",
+     "token": "Zjt2AvIhsQ_uuayNW-vk1bKQF1bJup66UeSWNCpVPJC4H1dvUzULgSK3n3sCcaU40BDejOMDYbn9DFlqD2af22oL7mZGQW1ps6POOTNOjgiA55PW1GBAQPA8nIqBh9xWbecWASYTHe-zmkLIhI91QQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Terminando con las secciones de la app y despliegue",
+   "descripcion": "En esta sección estaremos afinando los últimos detalles para terminar con nuestra aplicación para su posterior deploy en github pages.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Conectando con github",
+     "duracion": "0001-01-01T00:06:21Z",
+     "token": "YZpJrevMYvw4qlnKdMdS5y9n9F2t5nwhF8-SdXVL8IWp96B7I9Vr5M0y7NRbboSwJDTgRm3OOmc1rd0u1jfM_DeEvh0V_1VqHiX8zQiH96hI3mZop-STqNyB-Pn1AvEK-oinLzkqI8iNEn_vxUApbg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Husky",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "egHbCpfebPhtvJyrGLkJ6FNLGzi83MfFDlXTRYtnSvSu4tyGW59lNW5VfksY4T8So_IqtGvA8SA24U2vN5zc6JomqlKzNAt1QwegQpgtGLwAm3EWWux7K3462SRFl8J1GurR75rHuht_K_TYj5IkCA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Deployando en github pages",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "K4gBTaxqVmtr34oasRwag9uDQzYgvQtRy-shhbBGWSx5svz6-mX7C8xKv0TEk1VMpedaxMg2l4_lMgal8bgihQE_Vte66ja5svz-YLz6jARimqHKOscST_n4EjzR6rzjMjQvZbwWY20on_a09l7DhQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Vercel",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "5ilcrKMGFbDXcUTIxXHuavnbeoIyZs4wI7OZYPBhnoNZPOzLLVhcHmgK4TbI8l_dEV80f2LygBKYFG9oParSO-1VONDXVsJHad0N0fpXOYOGExmpin-OzPNzA8Xxoj4BvlsXY1r5gT8jGvQ6txYrwg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Deploy final",
+     "duracion": "0001-01-01T00:00:56Z",
+     "token": "pC06uJgPj2SnBRwBXQtown5diw2XSgkW1Dj5k_7jkyuCFBcZhojV8T41GbPwsjFIIU7nuuC3kloeYgLldRRf7XC40aXA3EEh1zxPqR0MM5rNgpN6kmoqcAHH84Z0_AD05DrVyfIzCclRevmrUGZdaw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Despedida",
+     "duracion": "0001-01-01T00:00:41Z",
+     "token": "uVBWvwfvNEI_a0Lqqkf-BPj-Pm1UAXHHSFWXc9qryqvgwfzyD6PEpzSyfH5dDHFo2v28vsG9sq4d46EF7GqTAHSFTyxHHelqtI3RILxaVn4yt8ozDlz1fltOZp7Xs5WbP_v22MudYAsl6QbfBtfIDw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-02-08T14:08:09.407651Z"
+}

@@ -1,0 +1,275 @@
+{
+ "slug": "n8n",
+ "nombre": "Automatizalo TODO con n8n",
+ "id": 8719,
+ "imagen": "d268bccc-a88a-4f39-9809-b94de94f134c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Instalación n8n + Primeros pasos en la automatización ",
+   "descripcion": "En este modulo daremos el puntapie inicial al mundo de las automatizaciones con n8n. Instalaremos n8n en un servidor que contrataremos y terminaremos con un Asistente personal con inteligencia artificial hecho en Telegram!",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "Nr-aFO-pGa-PG3Yp92F3_afIUDOTLxYUZtMMeE0FPLFPKZgdMolKPpxjihZnNO7f0gk65wzNb_pVUYNFD7O4O3s3rNETxLdHt5wQDSFM8eTZc9GVdaLTnp7HaDEm65uWm4W1xQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalando n8n en nuestro propio servidor",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "h10m31c5RZMbstU1RigeBtn6jISkXqOl53ej7sZW1vGj6DftU8MpIoMY_bVht7UhiOJAmOLSIH33NswnTW4qPUTC0XBqk_ccK-yG-MR3gHWYHpRRFI5EI36UFLcpF6w_J7e0Bw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Verificación de instalación y configuración inicial",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "du3Jll8RRD_VbgitqgtClPlkxWvgcSpp7W3lAlT2QMzlyM49l00QKMXRDyzoiEtafPkdHpM5ICb-UKSjZ9VH0HdioW3BiW66VYjXXai3rWBHnqACPccJl8d4ydnl-BPTvR9lpw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conocimientos previos para automatizar con éxito",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "FRwBwNxkn5AKOxp4riZz3BqI8EzW6gFlwE9LwCKZclFp0hinmqC9r1FHvHlERb3z3TOIlDzeDl6TZXoVINKmAxb-kEo6sqeux4XZvV3M4OcymvWh3fWFkI9i0uuBNGpX0NbzOg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Webhooks: la base de la automatización",
+     "duracion": "0001-01-01T00:04:18Z",
+     "token": "2xP_8IWh1L2J5HJhJz1zf_VEeZcGFhi8L9XFVor-KynzxPbmeYzWD2ODx6RTt1K0qDdvBki-xNOc96jPN2H3FtCXg5GUeKFd2xmIjLlYX1Y75O1n6NU1R1DIONfelfIBsRbKKA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Explorando el entorno de trabajo en n8n",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "QmFE-hy077Qy0en5BhNbeYnBZJparw26pk4SGbfJ9-8HgMjwIOsd2WYMqdyBiQj0QJ-0CHn76e6cFmsOlKVKOUdtqhOrnE0vCrwTDhFxOu7frCDypeNiJX63J3oZ6lVoy0HGSA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Organización de workflows y carpetas en n8n",
+     "duracion": "0001-01-01T00:02:08Z",
+     "token": "pxNU6PvTvcSN4lkh1jNydwrS2tVCm2NYd6BKQyneRcf-jnRy0kquGIf2SXrCGDN_8TFwgQomFZ4zR8jxU9JPMvIj76vOvFQ-CZciaTJOEPt6l6to3NI4mSsM7ecR_SxyZr4XPw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - ¡Construimos un Bot de Telegram!",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "hItze1QftxXbsG52zfwH3FlzhbvUL_gO91Pj1zbJG_IcJKQ4gqW9Kn7p9ugR1PpF8deNcv46jq8M7X3HkZA_TrAep5TYKncCboizXxAvpe3B3SHV8jIEcgPC2auz-5mBK4aSHA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Conectando el bot de Telegram con la automatización",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "U7kZC7LiLvKOEgdpDp_YTqDEjbOGjG3H_YsMv-vsmj6upTed_aYbuFcQR1ukz40DkFwvPIPTF23W8hZaIM0LFMWPkPzJgQ03Z0O_GI5cplBu9YPifs334gY5e6-arVjqvflHTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:28Z",
+     "token": "_Wu6I11BcYN9nm_K3EMgHwfWlM4p5S21behKp79pQ-IFZZeOm9D5XQdyva2u-w5dtyAbhaXyjl9pKtHDuGsJ9rOpj4CKHEt2rrxQBSktrL-TTd2KqFwhFCSwM5qADLctYLEGUQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Automatizaciones con Aplicaciones externas ",
+   "descripcion": "Integrar las herramientas de Google para profundizar en automatizaciones de n8n y dar soluciones reales para clientes o para nosotros mismos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Google Cloud - Credenciales para n8n",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "cGYKpDQ3OdFTPRJ3YMWStNWzg0OgRHczFsAdyGjF7b7BEFy53j-_3nnfHqX26eidDYUo49yBS-3GMTgtVldpk1u500uZtJCK2-KXxnuA2u8MtIzppMGPs3lTPbKby6i0FforGQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Configuración de credenciales de Google en n8n",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "FaPjui78XQW74rxAfxxk3XovfLlsbRfw99F2yGxbGsXXtahDnspD8T4polNWfqRAezh7fQl2htsAqKPga0W9VGQHySC5qCSyY7THYg6ZqQTPYHz0sVcinvuHn1J0PYssBTh-XQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Controlando Docs y Sheets",
+     "duracion": "0001-01-01T00:08:02Z",
+     "token": "pk6RJIoc3uat1Y3-CgQ4wpHb8OJ4avsCum_kmQPiHB1NHKqKez6-4BFkJ9bhOFlV5VCQFPRg7psbgbn4c2Yq-z_D6_63dRA2Antuw121AtHUvyHT5TIa6VXnqelAIWK_vLBPoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Validaciones y configuraciones en Docs y Sheets",
+     "duracion": "0001-01-01T00:03:47Z",
+     "token": "ZZb-ns4lHFAIlsNQiI_azCVHyYFGcWPrl8MIDuaGTfH82EkckhHIbQ54Z5jFGTWUXmULzbDmNzf2Fl18xHubYI2_7_XfKT4zE369uVd2U8Rv4gMjnGQbV-Lz7gx265A-qjq7yg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Descarga y uso de archivos desde Google Drive",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "CkW0qBa1TQpy4Ty-Ij8h8EphbH7IxdbJm7jw2OIzVF_BgJajO0FoC1e2Sj_G70cBmlWUW7nhEn9PNIo8JRe6PBk5PKTrVJ78IqD9TejOcfq9baGVlxSdcexF8Eve8O20yCFZYg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Integrando IA al uso de archivos de Google Drive",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "7eHxOg-b8YmjcVE_v0dBSlL_aHupX43RU_vTRAaKfG8J-Sxi_yEUKc5ftulydalaWHPagBR3VXB0fPMNYIXskv9y2FVb92wUYKOSt1R7v9RXWRHiHkMb2JHaRGlZR7bAq4JHxg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Nodo Code, Expresiones y datos dinámicos aplicado en n8n",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "sZ30GYJFZTXCQ5byDTmjFCpUZioA1hiYeI8fT3HLWfCickgA5tXmaLJbfYoRuiGNzt8AX2hEEMkCdyzyOcw56xy5JbpJooXoj61-slQMpJLg289lNwN6IzpN586S-ytNof_fvQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Uso de expresiones y datos dinámicos en n8n",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "K0cBjbpgh0G4tT1IQnle7UHJSgVCeW11117sXt-JKWLGW9QqGURLv6c3pAG8UyqeUXgCpIlYGXYoTjF0w5g_XyGssPAMaRC4lqJYuE0JLKkr76UNWtcKbN7H1AO38_O7LDr5Xw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Automatización de recordatorios con Google Sheets y Gmail",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "X1muDXTe7XLRZ7BvtEpR9VhkgMFJ9hXoNc3gAbRraYnyfoLKPiLTOuwsEJVpeZ6-GPtxzDYQbLTqzTVXSHv445uYkmzGk8fPc_u3bQg6gwYeIFEmVrnYMPfnnkAOwuLBg-bJ0g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "QKLyMVED-u57XebOK2ejSipcGPAGD0H6fLE2_W-84ncP3VTSqj_8FhPeLsR-AUEioylkIzUMhg-vuiaKmr50Shch-nm6-LXe6skMdPSfj55H6nV0LpeB2iGcKXqWjG33Cnuz6g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Workflows avanzados y manejo de errores ",
+   "descripcion": "Repasamos las herramientas mas importantes y potentes para comunicarnos con otras plataformas y para configurar correctamente nuestro n8n y saber que hacer cuando suceden errores.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Configuraciones y ejecución de workflows en n8n",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "nS6oTdbeLWoPUz6ByXRYwlIyMsV3jY7-YJdZNWTskvFhb49szPD05E4S1brXh1VBrPeOdJnWrm1bD00jvexnHMzWUtJNaCKGgaB2RmOalZCZDfuF1x9vyEdcyNvXQo9jJPKEsw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Gestión de ejecuciones y uso de tags",
+     "duracion": "0001-01-01T00:09:03Z",
+     "token": "DUk_cISkNETrBM0ltP1PQLM9Y5nF4x0zHC8wX8vj9TChnAxLFuuoBLaloBdyDTsxExBu4V1XS_OU3iYZdZ_9Ee5tVEP4k1b3CRj0Rmrdrhb8q5NVCPmZHj2fCoiwTQEzsu3zaw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Subworkflow y tools de un Agente de IA",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "-tGVDSa_EnL7C13JHpZM6GMyVx3fvCr-whmRUpR1zOy0klo6p8Ak83yDVBDWHNAT4_i_eZcepCvsmgBgCkD4MiMmk7Z_J-8Ok8Cp9XLsJ7eEGupF85JddPOgbcymqpE3fTkJcA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 -Implementación de un agente de IA en n8n",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "tPehAeHmPtLuthGxSGUJTELktGHMzAfSGizf0qlgluLxVmnRhGiu-OT4d7LcRxAGDED17bOUntQCO-zD6DczdmpCn9GFtOxbFbdUV9tzDV3EpXgumRsvfGbUy4ZiuiC91PYkvA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Explicación detallada del Webhook y Respond to Webhook",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "XqxBZ90gPX7foRTs25tqBImNBUFdTCc7qVaSle9nyZiv7JaNAdVRzjIrRnL2NCP16Vs8QiUhwDnkGieVr_WfRqUq_9mo6P89bOk9k9a7nVj7-TmQUi8m_4KQnWLOCQYGn2c5VA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Hacemos un Scraping con HTTP Request",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "W9F-ZdOdYBxEc6dEhL7crLuDh3fxBe87z2RajY4oSR4Q2N1U7DZzXPEQChUeXFbFoeHIK4d0nTmoKKFf6kjt4Cuv4qZS2Ma09KB466QpQckfFCn16zL3YroyBrpduS1E2m36dg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Ejemplo práctico de Scraping con HTTP Request",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "7aYG5LogvbtuI12G82-bbWMTub3Vt9ARgyFmV3OnQC7PNaF-zZFsGA5pX9YzTDxOEq67Q-xLYXCiI6HGQdcJZHOYsktbne5p7gAwvGuj8mj2NSTqSqnt5pO0uw66ViwK1ntcrw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Manejo y solución de errores en n8n",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "BkaZKt7eWWpmeDX6A1X2e9d_RjNvasfbKOGoC3ZLq3kD6yHnOmdstDIRjEGw8pVXZL05DG3U5cPENYjLxdBgd_lpMZVuP9M1BrHQ_CHdSoMAZm76H-_tXmiH2mv2jCsRhP54zQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Configuración de nodos para manejo de errores",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "c1kDsGNa1SiQQzO0qijtAKEDaKBCIiftDs86coOUxb0ALG1WkOPM1Tm_djKXMl1l2ovRldjKFBZlLLRtVpHNHIPqMi8dAl3omMlLKcCug5NuspqFf-ZsXYyVvhCurEtMy-dyBA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "cAUk0mYBUeddnRCiykVxfZO6CaN31wOPlyrcAPsDvd1cxxNb9k7BkZWMYdYe4C1l5v3W-LNjDUEczkTCulxnZzCfLBIyc-vD-jLk7jXOmpxMylLEzEiGVSMHS9-v9YkEuf_zvQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Conversaciones automatizadas con IA y mensajería ",
+   "descripcion": "Aprenderás a configurar todo el circuito de atención con Chatwoot: instalación con Easypanel, creación de inbox en WhatsApp o Telegram y conexión con n8n para respuestas automáticas con IA. Veremos uso de tags, panel de conversaciones, configuración opcional de WhatsApp por Meta y cómo pasar del bot a un agente humano cuando sea necesario.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Chatwoot: Panel de Conversaciones para revisar los chats",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "7IfIok5G9obr9mQlHUATJc7G8I4ky75NtUv9zQwYLo_vGxScxXq2oaQdYhtGkXeI6k0je6GbpVA_zDg70VJNVNG6Vw5GnttgqiQEF0qYo4oquBBUo0MVxHNaUIcZiJvOfB-jNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Introducción a WhatsApp Business en Meta",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "i9MjTOl_MHL0kN64LaxRgjTIHYns5OJFcS8pDdNmLpJSiFuWai2p2NJiKtYNScN5BDi2OFzDXqaJM88T04iv2DEkxdOadEmF_cOSPs1fPCVyAXpRTo-nb-CvktkQB659MiD4dg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Gestión de usuarios y administración en WhatsApp Business",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "cwu65Xup19O-4GIUPgMu918MqL84fgtXYOCP5Sg9mAlv1TuONqgZxpXxVSkGOVTEZ3r7mCj2hBXrcPwUoH1ueS9Z1intiWVgbTuCHI5l7WCcrdLfxfJdumAHg7PPMoeIbc5UUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Configuración de Business Account ID en WhatsApp",
+     "duracion": "0001-01-01T00:08:46Z",
+     "token": "gdYpwyMyiGAmoww_OrBWAot7aHQtXr05gBu6RY7Cjph3AUZx6k7yl0xWeMLRVquh736IpIca6EjVrvLM3rqWRWu9ROU4FtpPUt4UuJFd6w48jcNk_o4T7N0NuQmmceNOgLutYg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Dar de alta el inbox de Telegram o WhatsApp en Chatwoot",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "qdFBbX2m7qliV2_rg7J4LXifHnP9iRltvpsEeBIx5mXIQmE2-8xV-0lGbi6sJTFyApa3gLJcqKYO1jHKbJAhIqPpY6DxDJr0HF8GoiiNw9mm4IBg0zD0aJRDsCkft0aHhKnmGg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Creamos un Agente de IA conectado a Chatwoot",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "lcE8lFoYrsELCgpPx_8CmVZIw08V9TZxU1Ht7ly50T04OILc7an0rkVKwIT4bAR5lAScwo_hD0LoO0CMQ149V7Hm8wslUy5jA-xfyNnIlt3Bz4zKaA_Wtp3N3etDsgaIwSoQuA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Configuración paso a paso del Agente de IA",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "-T7QRNaBtKQxsPFK4koESX_L6AbSiUCndrOI9jKb1ScwCbM6Kl5h68Ai6UtDw0wPLiIGD-BvIV1XUo_SPtu3JUVt2akuWA51gwUpSHnB_8--xmozS9vyYKq5MtTBeqVaoJy6pA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - ¿Cómo derivar la conversación con un humano?",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "omua1daTnzn3Xb84Zs2hpnxYnCv6pNiM8lNw1Xo1twHp1e9QBYcOelPAjT41D-qiNAhV3RrSCidbQygULq8VJbkITX_wcUlLcFaNYU5j-2kKwkY_Ousny1INay7nljBV3U8Ckg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "zythdkn-UWR7esdOxaP057sVVE84Gy07xsIwoipy4OmATMP1syaGkxg2qGWhbox5Kc2lxBCqNWV8O1uknmo75xD5ZzbjV8NWChc2FWjN1excEesS80hJaO7VWwmn4al27k3N3A",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-08-13T19:28:39.324664Z"
+}

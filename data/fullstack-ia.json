@@ -1,0 +1,243 @@
+{
+ "slug": "fullstack-ia",
+ "nombre": "Desarrollo full stack con IA",
+ "id": 8785,
+ "imagen": "f57dc235-48f3-4c9a-a128-b16d2d61e50d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Usando IA para ir de una idea a un plan ",
+   "descripcion": "Se definen el objetivo del taller y el alcance del MVP. Se emplea IA como copiloto para documentar requerimientos, arquitectura y un plan de ejecución paso a paso que guíe el desarrollo acelerado del proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación y demostración del objetivo del taller",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "Sxs09j-9oF4NbqwGibpb683iDeJCxSJ6c24xTEq1WQbMfPHbZE7a68De_0MZZpyNL1Zf4OTp71q-zltYzoyydpqEVIrHRPmnR52VLT96ePQZXi-IPrFy-kwhOJu5nrdhQ-aCkJBPYLour2ZabQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Las 5 etapas del desarrollo",
+     "duracion": "0001-01-01T00:09:06Z",
+     "token": "q3DoUfxeX5j-8SEIaRVBKsyz-7jKXrHa8fpHCYoP-cAF90iMrDApdQZhntv_P__Hg63wFtahh_lLZNEeVXzbg82y9dvJ9dE_jaNvoIkCy4JbTJ5xcFsmCNc1vuizeppCaYaLGO6h9MVosH79lQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Cómo definir un MVP",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "B5pUkCHE6rgUWDcl87sWYo8bXoKdYlGYs0pjSIZX1Zq71V16xEgtaG36445BgjTZQ7smcXkjZSlecrQyulQ_3kFK-eG2Boyn-tkX5DQXYJU079FgsenxMQseYrVuiakqJrrzjo152onL4jknPA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Requerimientos y reglas del MVP",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "pdjgD-NP97gh6RMHmR66y0eWx67BJTuyaiwHNV5-AWVGKoZteZJ4PAcC5FJbLzHh1BdbfTCvNnkJg-olRLFEV9XO8_sCcDtdcm9NAZggscCQ12cP1hMNGg_tSgEIuK3lC6ZcwMs5myf5C8zV5g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 -  Uso de IA para documentar requerimientos y arquitectura",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "Poelr0pkAzP99-z_i5YjuK8-9N5p-BUMiNqyC1A0sz4teOUUZ4vXzDaYQRWTd01SjBuGy-KsdRyS0N0ymPmOWqTuupIahMB8FzMj5sz8_XRgBdTmyZXxjcS3kGPfeUsGgbkx3NYh46w1UPj_-g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Diseñando la base de datos ",
+   "descripcion": "Se modelan tablas, relaciones y políticas de seguridad en Supabase. Se revisa la autenticación y se establecen las bases de datos para usuarios y reservas con reglas RLS apropiadas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Primera versión",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "50m6Xndv0PpGMmI-RYso_azhXq-o0L973sniYzXqpPFhjjZM3dCr3-Q33ScGXZhi3fZ0gpq6HOV6Dq15JHhTel7E1Vc00JooxZdgK4EZdhGMKcQduw74XPJ7fH1UHQrWUfOjXTxpK4ZBsk2xtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Redactando el resumen técnico de la planificación",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "kThB8HafumCzsr1Vx2Y0GE9Z_xqquA0x0y-3fllkWo4ql-Uin99dlXboLS-T2jmcbHdgDO3L_m4U3GRU1R_09FrphSAl5ZPLY0ePjXxWxpDRhSVekGFT7LrRdCUFsyqgPMPKDjkJ9WtOoB6yow",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Especificaciones de tablas SaaS",
+     "duracion": "0001-01-01T00:04:33Z",
+     "token": "wpFykJgfLA1-GW8vuPoR6isEnBoYEpjAqeu5UkCqQ_VWG7ovhJ6tu86yO17BwVtTlzcVrkLsJmfdTW4mUQT0pVNGY64s0qe6KzLWoZ_GDv16b9zIq27-qRxGE1ioPZRFMcc8jCTgHhJkdqdu4w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Organizando el diseño en Notion",
+     "duracion": "0001-01-01T00:05:09Z",
+     "token": "5nBTG4kl_hQN9pfAND-HXvq8BGxyYTiH9ARmmnMSTgKotSC9PavFK5-MXHMeFqyDKNMgl44N2OYkmsYnJ82gbwez9NN3gL7O68LMS5HD8EypL3_RhtbxJoouJVEEH0gCmHvvcf1UYbJSkv6MQw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Diagrama de flujo de la aplicación",
+     "duracion": "0001-01-01T00:04:45Z",
+     "token": "tx6URjWzn2HgYlduc_040DWtmlWbr3Ng8ZK6MZ4Mao77ByEjiTHE9SbzAxsn9-OgLJe6hFo_1s0ebNHZF4ejUr2V85pz1Zn6D-s9KpweQkdSD3aLtBmNIM2g3yZlDZ_jfP7jNAhqr3Z_YYDUkA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Diagrama de flujo de navegación",
+     "duracion": "0001-01-01T00:01:45Z",
+     "token": "uq1t_sVpuXObsH6fCcc3fztb83dnUjoMX9KmGUm6D1pj3AnA_ts-Q0sqQbNMI3jG65Yw89_MBL-JJJHi2s5YOfVRg8hcAOzFiUIt2Y3IMc3iaN4yS0Dhfg4ZIU8x09eznBhRNqB8Y7tCUOMZnQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Estructura de carpetas",
+     "duracion": "0001-01-01T00:03:10Z",
+     "token": "Qq08K4_G9GzJG0Iqc8Qs5f66mX4p0-9JyK6xZS8m-Gtlo2xnXTQVJe_KwwNOM2b3zgydnGd-96QMjL5Pc7Ux0L7TcuUttbldRGJRJRjgmu55f4BBNFF1YOE_ikV0RAXFzd8JItp8_wTn2S4k8w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Backend con Edge Functions ",
+   "descripcion": "Se implementan endpoints serverless en el edge y se integra un LLM para transformar lenguaje natural en datos estructurados para reservas. Se practica TDD ligero apoyado en herramientas externas e IA.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Los 7 hitos necesarios para empezar",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "8svtU3KwVQjNzxUZa-lzpr3nnYFKxs3cR-5k5a3xYi-ypG6FH_EN7X5e0DgNrP7c3JGCOzYiKh-b8_lPT7x6b_-uCp1xp0dHXdVO1ATzMtvDVJzMVZDTtpBzYgxwU3-XKiVps_L4IxCCJydKNA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Nuestro proyecto en Cursor",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "ltezzlYNssdqanJW1P0Xetq5P5hQYw4IB-cGKqwAeMQ9ORNjm_Fn19UuMvAIu-VQl4yBZXhEytVFdAKBYfPGDG5V1iR-NUoQiAjVEdEx_xGRnC0shx6w3ZwbqwL9_LBkwzN3kfEV7ho3jaQ_tQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Pruebas rápidas de endpoints con herramientas externas",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "blZYYrCon2R6UxRGCRXXdEin6oyGYiLD2F9RzrnYhrTeCtH_NQOH9Kb7VREuXTgeA3V7GpaQeY244JHU98AOBFH0uVXH5KXIBSQXCOi1eU_TSC3ReoASsPxmFN_5rcc9bmb74SXnBuvMl8r8oQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Pruebas constantes con Inteligencia Artificial",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "QnBMTiGQyOPmN5oK8g41r7kwR8rdpvzgLUgVpebrWKuy08OgQpIBessklRhH0_q5jQrWEzubHC_GMrSBiBi2vyO1zH2Nblwj5wccZ3ksh77fZTR5M8qhzk_EnDhLIEx2_bn-BTbgyUsWVdiQDw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Primera fase de construcción del frontend",
+   "descripcion": "Se levanta un proyecto con Next.js y Tailwind, configurando un entorno de desarrollo asistido por IA. Se crean pantallas clave del flujo de reservas y se validan con pruebas ligeras de UI.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Las bases para la aplicacion",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "bQFqnb-ey02G7nMS81xjLxPyxnavrgTHKgyeGh0zMufxoCYkLNdgVKxBDbJOcczEyzQ6BTOJnhTikus87GR-4XhbwKjbN5XTx25aVSyHo_hQSNcIqp_XwW_Ft3ulAEba9vrRSEs3oF5XabfJvg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Conectar con Supabase",
+     "duracion": "0001-01-01T00:07:21Z",
+     "token": "kyb3zukyXVi4326XHwcCppat6rqX0r5NwvNQqVo-pdm9h9-TkgCJj6CTGFYRVLjl6uTjOtHXafJB5YWHGfmGRSteBl_XOck6M1Y3QDXBmalaMWz8DyQ5XIpfZqBU596LFOIvWseN2p1SWjaCIw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Primer bosquejo de la aplicacion",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "Urs24Sb2yTAl3mpiiaYfBik7FpmO03AJiMjJjj1NKjpjJ7cjPxOzwC8dtj4OzJ07XOQNJYWwfLF_WfAhs_iaWwQN_GVF4EsYMhRFazePExfmi-UFhetaOVFOrm4FC2SXZYBheT90Sdts37dq6A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Cómo está estructurada la aplicación",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "GHSqRl636xyb_k890Z4N_K2GaqfQdq6hOxlaVOrouXFUFqw-3WGUyeElqreiSSJ5hqbmrpQbg3-oz4jbBnf5R_6UefnAD1C1GDwb2w4GurBvArGXvkepR00U42B6GY1nCGvXfNZ5WNxHbPpa3w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Implementación del Sistema de Citas",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "EWZB_uA-nk2c-z-_dSEgV3eQUETNnNl-GUqccZh_YWoFY3-G-Sqf2tpnoWAsZVn7_e0zXcnHexKaNMl45BtpN0YRA2HgSwJc8_O8gSCWmBkXWlZ9imRH7LH6dhrTUR4jlbORyvQkPo5HoP6yHg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Segunda fase de construcción del frontend",
+   "descripcion": " Se amplía el uso de IA dentro del proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Integracion de OpenIA",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "6KKrtmI1nh7hyLYEuRh14a311D2B04RGMeV1HcYNxj2Dl4spNEVUoX05UPsaM1LZOnRWtSU4qAAqHiLciOExFLDqdBpUHcLmIzbxsGFG--3KtC3qz-Z3ceGSBAhPvcFdkOsZC-s8JQAA0g1IXw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Correcciones del codigo",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "t0I65O5vb-CoSKfcrX_c39jhe6iAEBcj6PqtRjpk00DQGqiOkAf21k9UFAFHz3HSeAM1pLmSGNTl3oS3B3KK7gO_lCUDE2cQ5oZxK0hgmGqMC8iNsn0OVyvwTtS__3bMM5yerNTESB9P_BmPGQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - La importacia de la documentación",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "CDb2XWrdW2hIpSASDmidrY8Se1AE2BvY5MV-FbvQFX7-hmhY68laZFQAYG5Lyt-NHKdPA-4145u4PaZ7a_AMTwd1LsG9P70MdA_JtGHhrUBCPvKrfBmuPt-3wjncSOzdVoHx6SCUKQl0cvmoIg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Pasos finales para el codigo de la aplicación",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "yRbGmoSPCYpTa2HlVpLKPBmKzbsQvHVSXFghPyth-G10A7lgT4XRmXL9CwS_tHZ_Y4JbxEJrhoxtvuaSe-HY-FCkNYGxSC6Ax49qjgDEjPWhB5kVPWqR60MSq-WRKuVP0bjrvI08mxc0jrmDKw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Del MVP a producción: integración y monetización",
+   "descripcion": "Se integran rutas públicas y privadas, se acelera el CRUD con Inteligencia Artificial, se valida la monetización con PayPal y se despliega la aplicación en Vercel con pruebas y activos iniciales de marketing.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Refactorizacion UI",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "z8uaxfcZ_fwHMNpiuH8RJ3HqlgacUCes43uiyr4vMFI35KckOnUzpOArOO8Ebxx2sWrl7DFa40YbrsKsXRKzDr2Zg3YKCIx3dFHh-4ecebEJ4cGENUquOyLyH-N0TClYkftiPO_Od6gBClecJw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Mejoras y Adiciones de UI: Refactor visual ",
+     "duracion": "0001-01-01T00:08:31Z",
+     "token": "yUV4qbMwUdHjbGkl6vQZAOv2JPGTczX4KBJyKhkmzAhJ7BqjEjAOt_edyqPUoz0leIXeGGS21r65GEADnatlN_sAJLQ_VtPxsXjgvFcVprYUvw6qqNfWtBVm5A1JBhFl1fnOvX3qyeA2OnmGGw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Mejoras y Adiciones de UI: Refactor visual",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "QTNqLTOqS48d0IqXwDBAROO6UtLPvZMPOLSeMi5fbKy9xztzn-CivS6kUFL57ISFXVy34Dvq_8m4mOmQhp0OKtHqyLUkqMqEQrQCLbNY4JEEXzsx1LK9MJTbzcSFGGstv3ZZm0NBZoG0cdbbyg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Deployment",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "GDpiRcX9d8jTEgmMvI0IQoe1czNlEW8Q_UnHhFdwvipmUhxy0Nf-mgmZKSOCmYfoC_tlFb1tB1LlG8KOPExEX7JRE9RQF8D6dw7YcoKEU-U3Dk5A9q3eNJ2fSLNLt_PYtRh18hgx7GU-gRt65Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Integra una pasarela de pago",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "Q78otoAHst4QvUyO2Fmfw1lSHkWz8nbTMFq0K124f3nd5_LoF4UYdqh2qy-t-H8DaVlH7sCm04EaAaxHDzE8hFRymWZkt7-L0-S8VIK9NnP9dOyjBtz7z3Q39c15Eoh4VfzeqEBN8CRewz2meg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Monetizando nuestro proyecto",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "WSvBQnfXTd0nYOuIcIiOkLOflKZNrAEhPbxvCEoVjLzjDPn7DLzp9PWSpfbYPMaXrGfDJdomanBjLmHD3V5UD0-FWRPxRDYoAEq2o39aSGJVEgUgM9ncOTyyjDUg93E0dqX4FT1yHZ_A9avumQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-12-10T10:14:48.442955Z"
+}

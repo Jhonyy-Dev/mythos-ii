@@ -1,0 +1,65 @@
+{
+ "slug": "tdd",
+ "nombre": "Test Driven Development (TDD)",
+ "id": 90,
+ "imagen": "a7e195d6-4d6d-4563-bcd6-1bddb6d69a48.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Metodologías TDD",
+   "descripcion": " ",
+   "semana": 0,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción TDD",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "5B7ZTIqlDV3HaVnsSgEw0z89w73_Aw8xC9u4BiDx-pyrWi4FPyxpy4_-mRIrOFX06qi3zx1K-N8FrQ5yYiTZ18cW1-y699myXtaAvrUhv5D1FXr4PYeYdsUiwmu0sWYE_xk4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Ventajas",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "CIsGkYmbpKLHqjA8vCARDcwvIkoxRcNFMFsTeXWC9iuY9Clv3aj0t_uJrAG6zR9IyjVhJCCnNDtg6DRmP4lqawayjhx5JAeU3sQcdO3tzTtfU1JjvCF5-cOSoX3osKc-vW24",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Tipos de testing",
+     "duracion": "0001-01-01T00:03:32Z",
+     "token": "yEU2TyELkL2c4_-GUokB5C_tIYrh6VJ47kJkBfHIFKR9hjRihNW9_HdIu3_ZUr0bUli4y1F6R_is2gCTGn71nGtTy8Fi2tLTAfJeZkuburTACRdJN1udxdRaNDWLxYCIHbPS",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Ciclo de vida TDD",
+     "duracion": "0001-01-01T00:04:00Z",
+     "token": "ujG-uU6Q-2c3UVmXsRpqKgWTCAX1lYCm5wTKIDxgJDoGpjKoWvyfNxSrJct9o6QJu-cEy2OXDVlZ_HXI9pS8eEsGX1gL5yYbshLdAoVUJKFkQUM-rl1JwsUVDvP2I3dGMIgR",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Ciclo RGR",
+     "duracion": "0001-01-01T00:03:00Z",
+     "token": "1aEQyVbCyL-gZXXZewHK4lJt9RrmQFunVPbwzmP19Ah2rEJ0pEKL5H14GHIrU_iC9l_z-WKwxPdTzD3N2RATqQ2RnrGO9K_jqDASb8b5Do3YlqJlKBjiUmR9gY_qnC-kTKcC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Testing con Go",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "aGXhlq8ZtHodJXWaVTpiwBO5uzFvgWPa5m_bhQIN6fBn3gmIlqPrW0oHOg3kI6nZ_bA_co0AQw46HRNMFp3BTXTB96tCdC3JZCbW-DdXDRV1A4GYUhq9brBPbZiu-Orf8TwO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Demo con Go",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "BR2ErtV81FZpMLjCwW31ufSMiJr4oAnXTHIhmlnPZJxGt3pwFbkZx19JFiEnhTpFPchf5D1NrfB6Scl1x0EgNZpDrDGBpXNXJF2TvyBI5dpUGqK_0VsCQ38MPdZ40SLQ68JG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Demo con Javascript",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "O9iqa8WRYviRP9J5dk-cbvhGvwTq7N1WXEwCNFvcPJg7S10o7hyOvY2exFCrWJN063GypuUyqjwurrAyATpiRwPuLKAbOZlWSh41e_IbORFeQKCua6745zNl3SNI3NlVCqOT",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-09-01T12:50:26.525157Z"
+}

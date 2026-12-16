@@ -1,0 +1,141 @@
+{
+ "slug": "figma-componentes",
+ "nombre": "Componentes de Figma",
+ "id": 3836,
+ "imagen": "c7279366-3a9a-439a-9ad9-af036b62178a.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Variantes y propiedades del componente",
+   "descripcion": " Entenderemos el comportamiento de las variantes así como las características de las propiedades del componente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "RSmY2gOkXB5zpyY23_kig_frjjyAenGOgM9HtnJjWFg4tTah66_oxlywEo1DFHB_MiF7wGRUQBgKHov35swtlhp4B0BIAKX0Pre9gtK1kcfB8FKyc8FtdbSuqJsmFeasHKUVmfo7ynbxqaE4n49g7U8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué son los componentes y las instancias?",
+     "duracion": "0001-01-01T00:13:36Z",
+     "token": "csDRGhAi1SAokmk97JsFYHgBAVuXqn0RY6Xqz7YecQ1ofjJu-qt_Gu3kwEIWBXBqk5CaTaO-FFRLNtWxZELDAPgA4xruPcNkvezfdfGjuAgMAL0ZU_KvroFRDLxq5iHCiyuLdSdojTBpi4SSrkHT33U",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué son las propiedades del componente?",
+     "duracion": "0001-01-01T00:02:50Z",
+     "token": "kQjmYpI-WJZliJG-sfa9TcsJFHGcF2-u-uNSrzSIn22LT8tJo8HFtAm2g5dvZcz1riKRW2PdGR1bK77AngYpjIJ_dCGwWIEYDHVx_yeTruVaVijhaYBbEr3TAV4Hj0GKq_4ipBJCRreU3TDbZ0kePyg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Propiedades del componente: Boolean",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "5PLuJ61vJpMLP-3H0VNHmHt0O6oQwDA-T40Ug10SFVRgK3HjMKwJ5e2PsnQ3hhlQlPj5tWfe8p9uroXG9ljxk4-XapVJT4IVueT1dMsu8_2WIe9AmfN3hEfplOAuvn-QcMYZdl-SqmoUwLIrunfSBQ0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Propiedades del componente: Instance Swap",
+     "duracion": "0001-01-01T00:15:29Z",
+     "token": "4yBTP7R8yaTuKgxFtzgS0A47BI5RWYMP-W_7gX6LeU6eFVg4VkbsQhw6SYAhoLakzjsHfhANMFlIKrOLK9Fxv1SjJT4bme9TXn6SOdMtRHwY99cHzxi89BO0knxKpVF6McEP06jPy0ihyrbTavvxqLw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Propiedades del componente: Texto",
+     "duracion": "0001-01-01T00:17:37Z",
+     "token": "Uk_n9gn6IU1cLHB80WIlgcqFASuU_7jQ-3VJVa3DuPKWJ94jNinWt4H9k5cwmwVQtso_Suv4mIRhD8IUIEWxB4heSth-NZqSbHdtAmOn_nPPgJ9wBMaBdgxJQTfIA5lZxKD8rh0twOSgafzIfA77Syw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Propiedades del componente: Variantes 1",
+     "duracion": "0001-01-01T00:17:02Z",
+     "token": "JOIJVPZHapbF2-fyMRyTdWYvetBMvuQ0_vuAJVjxWeOZilbzWB82fFK7pg1k6N8vsgnli6T5rjCxeUujinM5RhyfjhvcB-2EQyUKKI6-BQnwrwTGDfCQEXB7yjCJ-2t7Sep5uVyYaHEnt3dZpgk7xs8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Propiedades del componente: Variantes 2",
+     "duracion": "0001-01-01T00:22:05Z",
+     "token": "o05T1hb7BTEYQReAb31H2AwuSpxPSvxuFm434Pa7eY4wvKUUpsmPXWr_ppeWOOxH9Dvu45CvcwlFIKaR-_GgGX4GUa2dEJjXHXj3lBuwsA8zr4tAbs1GQGxoJgS4QZZZ6Vr_g3OwOWB_kpSnA6-2UYU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Trabajando con las propiedades de los componentes (Nuevas funcionalidades)",
+   "descripcion": "Aprenderemos cómo simplificar el uso de nuestras variantes aunque sean componentes complejos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Variantes dentro de variantes",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "xWQEAdtbebbZ31iCp1APl9vEM96ncdkGORZTYcTS9WeEZZYeJACYY8eEqmqVtpUMphklZoBwduqT0sVvFBMhN39IEVaP3DOJy1wHQj_bOvUHTU7-ibi9oq2DDCaLAwJISBZdMEw-oWSaCttsI_qqhuY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Componentes base",
+     "duracion": "0001-01-01T00:12:39Z",
+     "token": "0PCAtJFQ6-NG7GnWSbYZA4bc5S4b3P4hrJr-kOJZ0VmpWhWdUz9OAEkocCZhe5TrEHbxnoOsWUW0DhMmdYZ6r9rB-NjccSxL8cvArfZjtHnGQD7FO1pHNxa-6QOtEKuOIDNcsQCqnUOWXzRmqk-fwlg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 -  Instancias anidadas (Nested instances)",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "esyPak5GVZnXPd-3PuLUxK7G8mkujWltBuYqSudlnbbMqKaO2WXOAbMtPYLnXhjRyg4CpdkqEF3-yxnXZQnui7HHop0V_NIt0B61dTDkFs3vPVG8G6L4KTmBJWsfPgrgnGex9z7hdalx4TsbanbJKNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Valores preferidos (Preferred values)",
+     "duracion": "0001-01-01T00:17:02Z",
+     "token": "PUccovKfkMBAO05UUvFSvjhIznqcW3Aojn4_vM3e4yrVmBWwBFkm8yeOfGrmuWLeIQA5-Z-ZecDQz2KiqwUYE5lMYy_mQJz0FZPLRoo_Dk4NBOT4zML61ajt9r6Rpojh-KggqmLNy-AHmulWYMWY7Pk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Simplica instancias (Simplified instaces)",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "KVco78IK1goXiUUHmWATLP2ue2w7JdPmZZ7VX_XzWMdIkNSErlYaX4-hvINU1kcKcgpBuXwFE-Zl2QUClAOyi77kVki9dmdRQSbXgpl5Jl_U_-FL-jLikNG4mfHF9koK7kgkYyi6sxl41KiOWFPE9Z4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Buenas prácticas ",
+   "descripcion": "El objetivo es enseñar las buenas prácticas a la hora de crear variantes y usar las propiedades de los componentes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Cuando usar componentes",
+     "duracion": "0001-01-01T00:21:12Z",
+     "token": "0obAAPIq6Df1c8p3ajubU5ZMVl_Sfq8h_aA67Y2c1qV6j1bGzlpqgd-IJofXhBDWwX7Bb4GtC8BR460im5GQXT53C-B_-mF5CxEkhGxWrFz587lUsLVvvqjXgVzW_1wHPcCGL8L0v2sgXU5nxNNVegQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cuando usar propiedades de componentes",
+     "duracion": "0001-01-01T00:26:59Z",
+     "token": "kit2gv59t_qR2d3ecQgwMrLVNJ0ZiOcPJ84pPDUL9UtOXvvr9a_d8OLkmRtY7j7gpW0YSZtvHh-w5F85akJ2hB-Fpbj_nw5dwB-FaDquqUF58_h4myGtLvFnsHPRP4tJvbIEStYAD46M_0sp4gb_T_g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Optimiza tu panel de diseño",
+     "duracion": "0001-01-01T00:16:49Z",
+     "token": "-4eY4khrQW6TphdmmaVK-nZazJILfnNV0erk4BC-8vm9cERtuaeTXt0D5Ku8R5Cs189xsseB9zS9xrloWBtZbQ2N56hTmV4bD5bWSvpdKqdNCJyVojiYb5nRKE9tunk6kVdQLkSCuU1QbHo4ZNeoSt4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Preservar las sobreescrituras en tus variantes",
+     "duracion": "0001-01-01T00:14:58Z",
+     "token": "KmE1TSOzd73SVG_bU63coQfU7h9UKVX-zt4aWnhk2gXBZm35_Vu0DhFt5NLYslokr2evExVDbsWcC8opA4SnzefMCfOzLFvBMSrhTf7VXX3KiauJeh-F6P-pXO3afTPZN4DldwjdmVrgLXxNBxVAg1g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Librerías: organiza tus componentes",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "_qvJFlt3rBiHzrcv7tmSqBXkO-X1pgAstS7-jFB_mBvmqeNj1NvMTvGBOOWnEkDVPGWTzaUV4kVqpoPQWeUUPFodA__CshcWw8g2xvC5jwrUi-nz_Y5bWG9iyJwerJ7WNr7olz4JPySwlqn23v8basA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-12-13T13:53:00.087472Z"
+}

@@ -1,0 +1,221 @@
+{
+ "slug": "next",
+ "nombre": "Next.js desde cero  con IA (2026)",
+ "id": 9677,
+ "imagen": "321a482e-d4e5-4b83-b4a0-44f65b343c30.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Mentalidad y arquitectura de Next",
+   "descripcion": "Cambiar el chip de React SPA a aplicaciones renderizadas del lado del servidor con Next.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es next.js?",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "1HMru4GNPw0MJ0CCSc8E7LUcrrhaAYguZagMQQDnogWdPrSuPie1BQA0kJC6q1U270AMqr7KUIGLd4XqnUJVqRH9pMqyM98zN5Jcdi5SGu0N8XQ6Rf_eBY3V9fFl8TTKDRePHgo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Renderizado en Next.js: SSR, SSG, ISR, CSR",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "KHWBCJteqK1I7wOgf8G8-9jiM6CK1OVBjRYfhMQikkoMRREK0t_Hok58IrqvMjsYZIf0LMuS4hhKsgSK4rdzAOF4cGSLPBfj_dusMKEORpHVuES6ycqRa5zk2Ito49jYc0vcU3g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Tipos de página e instalación: Renderizado",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "jLVCjVVRyyOt61ENwy9I_7jaKqLwwmW8hSFYYidFTMhjXMfYaP6bd03BUuzmJhoPu_aZ2cZ2P_Mig4S734y6PfZ_7C0KVPlvmORHPn3eh4sYwyb_zb1nVwrAsqD_Dt6khNeGqHU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Tipos de página e instalación: Proyecto Next",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "F5Cmo73siT1Oy57h4r2x45l3og2AQwDij6-m8JzDUPsQy710lWIWMtU1lsd_p31RprMb0drjs0wetT5etiCUeHD7_wlSdyN_oi9n9-IWmiS42Wm_Pray7ala49dOt8RyfsqIc38",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura de archivos y app router",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "gSj4M4qI7mYbPCZoZtCTFfincmTId-DKmPOP7xHHvyQ_jfVgbCZKTrJapd9BzL5uaLbjnp9KeAZwx8XiBvXvx6IXrl10l3gwHJYpQKcsVWlyG1DSbH393k9dLQ3MOPNIQlc_3QY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Tipos de renderizado de páginas: Estático vs dinámico",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "Vwvf0wZWmBbRpwNdp_wlgA_YsWiFEIOXKOeTBJrBdBPCkYS0ru6oxb7w2jXnory6lTvO4OWuYP6E0AtIJ0zT6bhyc_gG6C_TPNWjWia-gza7isUhLYbtu2tbl5DJj8WYTb4hxsk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Tipos de renderizado de páginas: Componentes cliente",
+     "duracion": "0001-01-01T00:05:39Z",
+     "token": "E19_MmaPJWFdb6LiT-o7LSPJem4L4GUiabgJ_0Gv6A7ioI-jkYExGYoAvCqhaVX3--rtj9BshmPkvgfeeAyz5anQcHuMJLG_uKXMOv116b4c0-IyYfPylNoJfrECPI_Hg3D_RmE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Navegación en Next (Link, router, params)",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "j2DTXb62SI9IMrR40omX44YyquN5OgF89_RA-oMCzndkWJW9Y6B01e-cNnUjsRp3h-MeIGM78fFK6IiZ1prhYr_YPaAd1xIUeP1uJxZdBuNSq79iOcZ4jSLw8w4cwEgsEl7K2Sk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Server-first y manejo de datos",
+   "descripcion": "Entender cómo se manejan los datos en una aplicación del lado del servidor. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creando la base de datos de eventos: Integración",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "g7JqXXdy6phUegqhAYL-Xox4Z5JOKvUUrcw_1caYbqw5k1fGvoAGFYRV0bX24zdRWAzcNErtF1SXrIlpymJzCRxZkaGGOxrYQh38NBXdB2KYRrmlZzKzfmhLJcqUoWxdBxr5a-4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 -  Creando la base de datos de eventos: Configuración en Supabase",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "5ASC0TRbGXig-4q6iN-C-PVNcYknLgaA7R6cr1H9h8W5RbnbDcy4ZVDPWq2F0q6EgJ9sVMPsZokrhdONG1tOG6uLz-Dihmm_8FiSExbHhgd0kizHUc0TP7sm6zHZMLqqElyJhtM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando servicios y fetching de datos",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "BQG_amPGei2dFnqnzMGupPbNL3b7JLDimmAWs-BxPQO8ndf8MOWfMUjVxZtYZX_S9h-ej6sT4DaHSbcPjsr8ll7l5wHSKaLlpsnfm5L5RuOWPFGhIikxSA2kc-BK1_kXFMCvVzg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Fetching y Revalidación ",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "a1WLkZR1At7kWZZcaI35lV5-GEfcmro0oYzUJbnAMhKc8Pc9rCZzPwfTNqPXAcknRdbCPOIa7G3GeOngKAsw-6BbAOO4ctjRGaZ5eJb9GwOp5YM12f-yLO3h_pWGy33Gdownj6I",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Renderizado con use client: Página de eventos",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": "W0sxbl6C0n_T42F9JcN_94G8ZJiM6eM9YjdXTgBI1apQy7EAwe5KFkjGTa5wycmIybw__Kn8ipOIpH26qMlJfcBgePF2PXQa3qjEatGTJZtG_njwCBh6fIsTq-eU4nx8TdO7dss",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6- Renderizado con use client: Filtro",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "k9d-n3wrldz6-RDjD6Gtoi_MoBz6Ka1Lh8u_5s3ewM7IBm0t5TSYnng5tFBGSoUSvXe_TqG-i48_OJQ63ycjZw86cT906e7EsZgBv9e5I92Zr3eR6VV1T4eGlg7ptRmfWHOQYME",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Renderizado con use client: Props vs cliente",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "G9uGkDtqKKNsQs6hq1vhscn0V9fxhrsU32YZ8_svhwT3Bzje5BhRIHfR1kxn7WPIAIk78k1-TDw6v77ciO-mYdAdEhlR4lHT3WPcUZ7ieckKtaZgRvZTxOHIVwOAx-DF3T6jHrI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Backend integrado en Next",
+   "descripcion": "Next no es solo Frontend, también es backend. Aquí veremos cómo se comporta como backend y qué puede hacer. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Formulario de Login",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "Uy5t4psMYmRDvVtQlszHJ4r4aenbrZGSvP1HT1LwfISrJol8YeMd2I_OxOLS-NQcO-eyCKkWmS-ROtxPqB5XdouizAm-WTCwWC2NxFa6lE6gSPtWqn0R4ADq9KPkWpK28l7spy0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Acciones del lado del servidor: LoginAction y FormData",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "4Iy_IvD-ua45w1qMs8cNK-kF52hflnVImMSUxAuMPTmwo8ZXRwuNGWdzzhqAwZD9nQNAQ_OQ0Lo43Uof1OGQ4m1F9VefkUEx4p87SXFQm4QZtpS-SscFuptXebQEtIgZlIuNS9U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Acciones del lado del servidor: Login con Supabase",
+     "duracion": "0001-01-01T00:08:23Z",
+     "token": "LvbP-XO5oSOws6gAhCGm-vWVr21RdbB-vOvYr41OBdpuVS3Ez-g787oBsHEHjWSaA7ndApC3gYk81tRou5dgr1EJNRfqI2vob10pjXEpQBmKv9d-fLHD0MqFJQi3RRI_o8IAaOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Hook use action state",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "mJ62Vd2u_Wry8eFUoo3epZtSsoxAoqPXfOBqv6zBeOejbfNz0ciiYLky6hGxwIfrBkj5-ieaSpkTIrEMQo-rNTqSXRyikvKKWHGcmik5tiC6iAHeRL1MfeAy1KFrh2jmoKyrwL0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Interceptando peticiones con Proxy",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "-mo2SBzJ4RjGaUetmFY-MTNAB1sxj-oIDztmnZW0pcpG-Htzapz_cZHpKeVRiRGDF3jvt7xv_fc9D0a1v9VfxcUq8gKrv_8hTRVBWOvYPXSCUnunAh69U8O3bLkGpGO3yl9DssI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creando API routes",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "YRYrm9x-P19HZ2KoLVMlQ-ddlSO68IuNaHQathkM5FcZds6KYFqy5IOJJpCtOpZksvUegKsFRqTQHV7YU1sAuSOo7sT1tDCRgXvRRc-SuaJiwRioJybaNfyD-SFj_YQrzh6UXuo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Apps reales y producción",
+   "descripcion": "Aprenderás buenas prácticas para proyectos Next.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Rutas dinámicas por slug: Obtener evento",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "4RdbmqdScny5tyfNEloqrUQuNESEa6wr_AeTev9PSTlTL8dnScMWvCG9-Q1zk8cRMWTJ2z8LzQUJDMroai2--tV85X140kpsqu8GSzNFk_CGaZfE7utNzDSxetfw8IvB8hf6zlo",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Rutas dinámicas por slug: Detalle del evento",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "-fZd_zllzMKplqrfFIbGio8mCi4PvtNLOda9i-opXqaccoQL9x9nXx2OU3_s7Uu731Yf0VUFVuwBC2PK0sGItzelzvXqQo7V8j1t6aQfrRbPbEjRrX3NhjccwNXVAXwcKmJWkyI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Renderizado parcial anticipado PPR: Sesión usuario",
+     "duracion": "0001-01-01T00:08:56Z",
+     "token": "hSgp476mD4JTmeyLgbJBY6secD9oM0EVfEugAN9qy8Lbfr6VhCne7jnqNwAUAjnE9MRdtvK-emWs-kJnT2yqAu1IIGTfzV5QZMvCArMxvEYWvG1HIp7PWbwp9rDJqZ1bpEOwdN0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Renderizado parcial anticipado PPR: Partial rendering",
+     "duracion": "0001-01-01T00:05:25Z",
+     "token": "S4ptrWtcLUN_jRKxz8fIEnR4B33cJZGc-TL_yEHNJFl1vzXpPB4SfWkJW5wMxIoI3IBCUOaXlv-HruNS9EcRLrbIGwYt6e67WB9QmHlFt4s-T4yMVszuFbK01FjsbcYv9KRsFyA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Uso de layouts: Global",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "KyNjd1Arrdw0-TrNNLtwudIedid-qrHaDuh6XCZR_1f-ZaPC8ihf1tU7l1Qi3uf1K-TVDMC2QwGXfkzm97vrfBLyJ3vL7aykIsQNkJyKUyyVwxMtxmoZaLjdPtehDJEilHpt_R0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Uso de layouts: Por grupo",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "0PGOwrfSC-Orh3Gu4ANaYx_DLoeEwCAlh4KajRRdtfdTqfg826jCCGGFlXPLPwcr6wpcXZT6GDRWLRq00ZVe8g0OVi5v45Cua7sqHcGBcpGTt0RAVjV6m7ONCE-jV0SYwSWvOjA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Uso de fuentes y metadata: Fuentes en layout",
+     "duracion": "0001-01-01T00:05:27Z",
+     "token": "yZ_YCLrHymWNbKyJtM_tjyy_qqbq393l6TDUGIAPSeQOoojUIfAnLVypuu2DKVQxWJLCTNHxzWgmBTXN6PBXQdd68vC6oRTuXAR41kEfBTS8Bc8sjdOlKa4VbZOO9Oez8Lwdvbs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Uso de fuentes y metadata: Metadata dinámica",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "1mHhMB5LuKVlEtSKz-y82-WdHfkL1tTeqQqStpk_lz0h95L9JUgrKpS9SlY20qMPUuo4TMXFlNzKn8rqA_PvwpahNMM8YKFsOxvfmMM3OGOjQKCA5G_DQ04Qpl6ddqfJ6CZhIfk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Venta de entradas y despliegue",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "sZb5GhAv8ZaauYLJNjpt2dq25xZCi74A2AthUORrTCdQx9p4TeULhfe4M1x7nomIKn72izcNHnNQAZqoQeXpY--xCqxlB1XyiZz14K6YrByOuY5a7cViZYwRqgnv_9kUcckgbcw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-03-30T12:48:01.876335Z"
+}

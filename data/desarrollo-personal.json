@@ -1,0 +1,385 @@
+{
+ "slug": "desarrollo-personal",
+ "nombre": "Desarrollo personal",
+ "id": 218,
+ "imagen": "04e65652-1e8c-4c22-8ecd-3d455c9c0981.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Todo depende de ti",
+   "descripcion": "Tu vida no depende de tu familia, trabajo o gobierno. Solo depende de ti.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "OYJeUWS6NQNKVGNAodPH1AyYHJxFLGArEIfIqf9Js_C1fhvTWqJsOcNeCmdbTHk1pMGaXa1hJmBZ2wJXxSoH9MiT3fyYH-F-Gihl1erDw6H-Wj_cdn6ZLJVIqbL0K3RACNwbQIQoguZSzXASX9LsNzHuEg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Todo depende de ti ",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "3QGtwF3cG2MaM5S7SFGj48So-MWkHF7DqOcYm7y8iqWQdO3DHC3zyjsoFnNqGdyY3OgqntJrbbc9srbmhxKjWEl-gTLuVPoKQwQsWjtTF97leGfuXYSPxVlg3sLRu33Y9xRwAqL04A6ZqrmL_MLsvQj7zA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Tu peor enemigo",
+     "duracion": "0001-01-01T00:01:14Z",
+     "token": "vYEc0JkT_5UAG_3NNlrjdbHEiv25_LBajWH9Cam68o5xjd7TSBvxQRPpbqVKIJKZfD2Oc-g7FmItwVV-ST6aIUNd3_ift6i7SnNPGZLZhsG4W70PEwbRgsp8UK0MwyPsYYCpvswIzQgm0xSkfXmu5v8RfA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Aprende a tomar decisiones",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "YDMT-nIoQbrI27dIE3RLnNNagUlsrdLQe-4Wkxmixj4PxHuGISfyHdbDzbDPpOiqX-Pc_1Co_MFGw0vUOqArpxIsYr9j2NsUjQGRCVsuIbhgSINmyCymlHPulXwKsneSVTQx0PfB_bG7IRmddtdHXfEv6g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Vence tus miedos",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "rO0lHPEkr4XE8qiQk5rmFK6hA86UFhpC77xs9IfJTlCkLxjjB4cVh0H1RsAu3ntST-5cGoQ7e-mzZi5f9a3zck0uPqZO1SRMHi0EQ8v71u_dKMTuSxJ-mZCe9A9d-KWa1Uc3fVuUDJRDeMFkHruBUGnZXw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Tu no eres especial",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "LbYhjcp7Hdl5j5iO13FX8pW65yPZVex8TdMSWQcGyJAYYjHQz8c8298WDqYC9uAf8eVw9zEPIOPG__Nj9OYnHUHPdgqXwmIUzwSze7LC891V_j3_LL7XgSBNJRALLZWNIrfLJG8MoIaqR6wXGVFABQVbXg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Taller",
+     "duracion": "0001-01-01T00:03:51Z",
+     "token": "ASTPTiMXRjbOrXy6yZPG1COEyAwYm9-mla0xoixuPt5outRNtdMcWJpIEfOtPHldqlosZw4lvK1AsUd3dL0nG2KEUNMlT46nwKrnXtVUc2-uBZYsKR89OHPyzQtfNXVaaogFbjmfiaQVLhpGOpKQ9ELPXg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "¿Qué te define?",
+   "descripcion": "Todos tenemos creencias que determinan nuestras acciones.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Relatos que te han formado",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "2JwUzCt0kkDU5zE1y4NefuUOiGIv-0jlfP8OYN7MXUEk5CJE-qVK_KZRhnjtGDlJ4hYNazaipNWuYKLztaTXE-Lnuyl1iuZRZD-jLFV77YHzqHfNkqeIO1AB62bIJIM0t7AHfqbeSqZ-2cn9jFPsbAi7Tw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Paradigmas ",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "GV7_aRCp0SiDDM4DEnRaSbohkdKI7Q8YzhHEwj4avGUQXRq8Z_Hkdvb6a2nJmOBOq9H_MHV58Ae5SH5UzGIk4KKH6lMkMeyb7eHrEcjbyRna7-jWaMMo6RznLgF2cVc4bbXHGzmlsYwFs-m0I8-z13zgIA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Sé feliz con lo que tienes",
+     "duracion": "0001-01-01T00:01:42Z",
+     "token": "JjtmP6AfLXYnQkGFwq1du-CEBhDTZI0JX_Q3YJXBvSYAmFEZn1ounQcHOIRe2OExOxLwYDWfOewhEZXahFQje_Dyy6Ggrk9vhgfql6OyIP55iDyOJc6J18r6SlmLohMfG6Jr9kxPJi2y9lX-2Ex3IHTuHw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Tu misión",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "Aty0oBB896JmZXPBCo55HfKJYvMP6LG67iAbRaHKjW219TbjpSvghmsGboI-HWEMmzylD9MBeXuYCVUyQhpmYk68CgEu7QWrqnBn2BYaJ7qremoOd2zslWPmSG7THv55gZqvTWAiaTvrrEJgx8g-Z8LgqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - ¿Contra quién compites?",
+     "duracion": "0001-01-01T00:04:36Z",
+     "token": "XW_dJajo9jyHthmzwZaO6E2C3Q4q8eBy-GgPkhhqDCUnufmHuGLFtLZuuCuCYlP35HY60J6v3gr0bHrLQ40Jd7BKDZ_B2PNzVVLROTN8ofo4lG23i9uWK2tPqiMW-iNgbEKAYAVpbbrAZW4Cd9QqS2fODw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Taller",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "OeBoADsLkvJ-fcJQyXsV-Acm5Za4RW3_ugJ4340rWnN4XhTkTbCD-HDH5Q6w6wgGHqnIQCMhLUxAOsR_KyvGTdI4Y3NxNHfBh87ox8Y6FKRyxQSuRLsZDOCFjLrZam6Gf5_en2_Rg7BhQdtEi5kGtVI9VA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Enfócate",
+   "descripcion": "Saca la basura de tu cerebro y piensa solo en lo importante.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Enfocate tu eres quien decide ",
+     "duracion": "0001-01-01T00:03:52Z",
+     "token": "1BL-ouesHbxBx6-SkLydAwXEHZYGfj9Bgx79L026R7rF8Y3-Cnv1PemAf4AkedooH1vBsCbWMSjNQpgbLocMEzxpTFJoIERNBzQBi770OV_rBkKBlaf9KS1GRq4vy4K7AYtOaPnvKWrx7Jk_pIAMGPyfMA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tu escala de valores",
+     "duracion": "0001-01-01T00:02:38Z",
+     "token": "e9pwc657IFDKIoUxnolzP-PP4AmPdnoY69lBYfJclrt8h0xepbna1ZfzW-PyNmFLcuzntVHtauvcyewY4yQEbO_GoPsCp60JMW49NKkxeUUAX9h87nGx226ANPfOYOsfMtI_p98t9eVqzr_W60WhMXEf9A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ley de Pareto",
+     "duracion": "0001-01-01T00:09:36Z",
+     "token": "QnQxE3i0o3Fci09S4g5RDj4Layyv2H5b5swgGE5tUw3dhobTWQIdca77JO8fBic6woBmRCnuk26an7yQJN7YBFhkEsEooyWWRCzGXzxjdw6gblLqmFwxsuo5C-5BYoOprPNCIwrVt49xZFtZz194Nvpr8w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Garbage In, Garbage Out",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "xD0ljpxZlcrDNtyHzSXfIfDh-9UoQW-1UTaKjsEsy9Q-4cU611BePhiRu4j6bs2_ScOWTlvXHBXW7snQjuII6GCTSpFkUShuq0Y2mwo16zwPczAwDKowxYbC7IYZaI2-zFxrupvh3uqgUXxsblW2cOwmVg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Círculo de influencia y círculo de preocupación",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "V2AKeo7bwxtVxxfUk6cydxjGYMXfGsuiOzR08ACe22xM-TNOf9S7gz8j-XwadTACzIAm8Uv1u8htaGbmsU6Cpw4m_v0FwuquCOcZAhST_mmFVo_xmTVKyc7Fl-I2M1dTt1omT7yJC1U7tBA1NiJTHG_WrA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Taller",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "QGYgpCrX3DG5rTh7qOEsnt466OBAgSNiHcTLtdUecvSNtreYfhSFJgzEUTrWwjqVwzgML_AG9_VyYJBMWZuCbR0U1MhwgWbtaxnchtLRz2yCa597Gyi4L-Ixn2B22yErh-GleRC-SjosP9KqKystl9UipQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "No puedes hacerlo solo",
+   "descripcion": "¿Cómo comunicar tus ideas, comprender e influir en las personas?",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - No puedes hacerlo solo",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "ZJs5bgzTccri1eq2znCINb9ExPOlPiRwow1r7VjvvQZX7eu6WL9n5m6xlzvAf5zunNVKT_n0x6yI39MkQ5A7bSSNgpuXopIiDez3vIX9Fi0lMSLu5-pjd4CZMuvITspM5M2T6qyuv8NIbEh6j_pssmoVDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Problemas de comunicación",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "DVLPe6hyCtYr_0ZEW15K3LPvk8lRSGGVDvFY6kLW4NR1RWUoj-KL2FDuwHzIt1Q27rU8iXLlWT4ftjZUqkGuAoPXm7hxZhuLyti7NIOsGwhWBLYphQuRrG2u9U4waYO7e-Dgkl6yupCxEov3AXq8VLAn_w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Como comunicar efectivamente",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "swtauxkdyiS6HL4lXCisqkjLOinKmgWT5LvM6-v0EdCp_h675k3jRXdRo0LqzyokSRTdyq5bwyQiRgKFZnDEdEkvHmXj-GhVQZSCaySODAY0M_O6cawZrb0qHk3Du8jFRi8i_i1xZT_mvKoSsG2DyjD9yA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Crear relaciones ",
+     "duracion": "0001-01-01T00:03:26Z",
+     "token": "HCNT5zF1zoTxCW93CzuP_iLxHMmzo7_JuseulhtNIBUZjydBjGYS1TWbEJmL5NHQYXsSu2UI4bxQKqP19ucddaepAvOd9Ubzwaq8ibMOnntZrfApsCKAwkjlvGfMTN4vLAVt4xp1QZ7GXoZNL0Dlcysv4A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Estas equivocado",
+     "duracion": "0001-01-01T00:01:58Z",
+     "token": "jX8epyWTPOlx3vgtyZj10xbDk8Hbk0IQOqLNjVQ6laSoqd9S3fjrVQ0ZGPVChw4DW4qrfUtcBlHFFM5ua8xn3og1C_DnMAlIiVzpQzJr_FNNHwJSa5Lhok9G7sJ8EOF-TRhslDfdNtZzhAuD2VOJ0KhxNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Construir equipos",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "c6Q5WJm83RgpK0bwVTq-q4zKr7XGQjJlEr8qLLYLZojNRei6uPL86xt7ybzTNMrbiHFZ4UAIOw2OLuLDHYl5TU6Xvbam7TuFj_DwUydxhgUNrpLbICNZORdPk4GPKIeG96NzB6g9se1O2u0FCv2R5PKqjA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Taller",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "dVXHnkUsOSu6GxHpTjYLaFROMAEAt3uxUHMeifwVttYh3xeED969rT1-5oVArQEEgjSMGth9HX3YxdE3LgcJXrNDvr-Ml6NRPaglZgZf7_Nur76VqS0y8ar1LJlxCevHNSeCaS9hNu6p7PwjEq-sgGz80g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "No seas esclavo del dinero",
+   "descripcion": "¿Cómo controlar tus finanzas y dejar de sufrir por dinero?",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - No seas esclavo del dinero",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "iYXURPe-1AhLBxZEGET4vBIRY7FYD9o1OOqcW2lBWD-xQ4_yZLEtJo1X9AxXwU7U8Kph-wlnTNP9y--oD-8Svvk02YBa2zP21Avt0jW4YvRH8EzBEfol5ceyVuEFayDEPWFQW6adOGc-WLnd0DDD6-9N4w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - ¿Qué es el dinero y como funciona?",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "A9hTI9XfiGuGq8pzD4tdeaL11CLruk1mZuiYjtF2JfT08L0vggmqzi1oo9EDO7W7as10FEoONewG4JrRAT24WRcObnFbEE4HqHqeoE6kyAIPFB1gp35lbm4ixuo2ZLY0HNqCX6P4OHJnJ9YM8lvJB0rXEA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - No se trata de dinero",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "h4qVC8kGd1SW05oRSDF26rtiluZ_8XbrKxgtRVv9xgIhBNo6JYXf82wMHSuT6iUcRpmzUFfwkTpTSfMQRsNuMZcSeUrLurKOCzt6FEamIv2qXyo7k02rUlZ4YYkGhnAqEYjbcpDQgYnc6bzhAPn5a7vi8w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - La casa siempre gana",
+     "duracion": "0001-01-01T00:12:50Z",
+     "token": "1oH8O4W5mObOFiG1PtMROra_FOraePbgtks77TAwysXcp9Ednx0wSsUUquHVZbsSwQVaGey6T3_-mdnfNtAx-Ni9eIVugJH8JeTFsceFSAedGLSAwjZqgInlJyTF-aIRvTu3Znnz51AJ3YU7qm0BVthllA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Como tener más dinero",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "Vk_YuwVIVEplY_ho7h_Uxl3OxeK_iO1MnB0nG1r-jiHio7o0C43Lskg74stbp2aCqzE9VYHADD6TQnwd9tZcsVmlEbyNPmYBX0K3-q-6S3886vNdpRS8coUJgM6OSas20XGLSLOk5-A9fG2HTsdgQ18wRg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Precio vs Valor",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "vqS-nFUeSJmriS8XcoIuZgeTIr1cckrjNb-tjPYpBeAhtdXJXZat-wBMouSPdt4oSg9U9mcbs-i5TbQ_8c0Y3jisr4QwVSeJVkCfh-ohRDR5GTOTIWJll0oPniM9oGqo4_9N73TlOon5OLMftVLdPzaAKA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Alternativas al dinero ",
+     "duracion": "0001-01-01T00:04:38Z",
+     "token": "NxU88JoBCjzB9ewfocAYGL4HQ3QcYjPePs4qPPuU0c1DhWRixXikcasPdI5qqH9_5BfMShxQluQwAfbMI2A66b1q5M6ZROdoKNwKvOfP7qdh3P7os8EUaprMBL8mY89-_xB6nqhjfl-sEeH_G4_A8aaHZg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Taller",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": "WWh05matfKfreSYOcc2NfjCqf45F33AWgWwWsaMLiK1Od1RqyzSTtUNy3NHliErnqKysyL-DfnmgCFeP6X6vKDsMWRkHg6Z0DIA1euNcsOBqCNBdT1jwFOQKo4DC2SlGB43OhjKecw4o-f0Ui01iMNclwQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "¿Cómo tener más de 24 horas al día?",
+   "descripcion": "Los pobres se enfocan en ganar dinero, los ricos en ganar tiempo.",
+   "semana": 6,
+   "temas": [
+    {
+     "titulo": "6.1 - ¿Cómo tener más de 24 horas al día?",
+     "duracion": "0001-01-01T00:15:55Z",
+     "token": "J19magQJ0gHXQ5NvdoZnUqvSDjfd_MmVSuB6uRUoaeusD1LlKOv0dgrslnveuLAB1jfGJJ83WRGUavY9lCbtch6C9Lu5JtcBnLbHeXlL7umEwPRSdJB3E5-BC7_p-E_FKzncwQAyNKLj9LNPzum9bx5pEA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Cuadrante de importante y Urgente",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "E8vGCqGw4lviUolyq2uhDsFcjsR71HBY0Lhx92cUfnhwTYKaIwTnZbLT7_6-1g3dTSZprt6ln95AT5vBxSaZu-zaASC9DnnsPyDqyL3RpE1jHscmnpGkT9n2tvFmkCXVvRrPIWGaa_6aOOr-qAM7enna2A",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Planifica tu día",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "lxxYoW1K8QSZ0E8-UCAyvwVxKH0TNVcfSdDq5gh5H2Oa8ZwU5yHuMi--WEt_ZrUMIjnStqUdN_vpqvhI5wWPznPp29AlIF9y9kv_JfpeVQwMoc0OVq-iC9DlROU7g3j5b92kqnMzFbI4GFLCjdvD_TcTzA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Coste de oportunidad ",
+     "duracion": "0001-01-01T00:04:32Z",
+     "token": "ctFu2doA_EDeVFd-SkmHPyIg2MvxfTExFb35AeT92fPm84Fyu9VuW73mx1NXc7nSdXkGpuGFxzljdTRXF_IahtgUYGn2Cim-_7hhVj7ZDtGRNAUELl_oVSxI2K-TLEPw6boqyI1jKzKRW_sQalRJGCTDaA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Taller ",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "tP369lZwyjJxxz2Iw81z43pGyHkk6T8nDDN1R-bNaZZ-tfbBlufoxvEzUKyD2UHUh1us8uZmtI9TtQKY4_rhYouZ4DnF5H-XxcjrAi4W-got0mNFUDTIK2KDSXXdonYmJDad1-qHUrC_qqgNYVK24VvL-A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 7,
+   "titulo": "Las mejores inversiones de tu vida",
+   "descripcion": "Si tu maquinaria falla, todo lo demás fallará.",
+   "semana": 7,
+   "temas": [
+    {
+     "titulo": "7.1 - Las mejores inversiones de tu vida",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "DQI4o2JNIhPjUmaTnN3gD2eusX9c02griFWsXIIsNblJh0kufz3v9_1IQHC0uwqgG0S-VAH5DOnHWs9KFYvacec_x-oTTMzEtwri1y4unEEcxX81tADdxdwhTeSZaOGZMMiY6Bp5hxTh4wG6b_ll0CLAQw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - La educación",
+     "duracion": "0001-01-01T00:06:38Z",
+     "token": "InUzgI2nnkVb5JgTA376i8pXP5wLml8udN1I8CJmtt63qSbmz-BFSXKhevHwVe6NhkiOG1Ztv3KBKqzg1LDg4OQdLWEaZ8ef_Fj1CB-PfB5oLFDkmGDbyA0oRZMMu4agwL06dels2r_VIXxEeYO8yK3nnQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Deporte y Nutrición",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "u5YBUlGCwtv-ny-Z00Ey-fscLUIZ3SGxNsvSpI9ywICaX7G7MK5kRcSQWcyv6LU2rG3QIVYtyJXxabwjU7ybHacK_Dqbl73Ng5U43gNkbci-b6KJOZPN8obFA_TkXOdcUSkAoeebAKRWXPspxrNPtiwjww",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Experiencias",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "uuWZjsx-utje9PrSEWYYh5H4UdyUDpnIKrPA7pq0XfW-WbOylGAEpnktcfkhj1cKwgRoBfOyUlY6OaBfEueOpmh0JivbryN59JT6AENqzJzV3UoxEkygOqmq4plcYRfaBOkBd3-BzJN1LRegSDWiCoJkPQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Conectar",
+     "duracion": "0001-01-01T00:01:18Z",
+     "token": "xXDPDAHyVSEgoIgQSUdmpT-TyVyp_Z-_C0CV4UTcV9_UOVIHqSQeV5NNN2PZ2eEQe8wlqjs8yh1cTFoJ9LNEm0fk6Dh-29N2WvXdHRVvhMKB3ZkH9KQqk1liGhBrLPFws9lBE7UN-qg6Y3oIxI0dxvGoTg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Taller",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "pbFaTQRrJcf4RANpmVlQ0hdRp1m0oMC1xaIAZRtaz8DGqBZQXPqr9Mny2dXwRBLxG4OsXJ8b4yomMYOPn3BoIdEaiwV8NPEZ91iOdc3Q_QveTzStnai1H9CHnGv7GQc6ASqLI1Y-yjc__148HULMvFzP0w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 8,
+   "titulo": "Haz que las cosas sucedan",
+   "descripcion": "Cualquiera puede escribir objetivos. El reto es que se cumplan.",
+   "semana": 8,
+   "temas": [
+    {
+     "titulo": "8.1 - Haz que las cosas sucedan",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "dAUfY8BrJd9JPAyuHRXMwd_bAcivloF82Go7EQrEOhDb9nQZVW0jrZmNGhbpBk6LL8-aj5WijsUP8T7sC01T4qyvB-4mv8c5FEmfmB12o5NcpWKkYx1TgqKqKIjVYe_nkp6BnQ9P7ZHqOaw06HQSC2s-5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Método GTD",
+     "duracion": "0001-01-01T00:17:20Z",
+     "token": "T-uU1SA7tH-gMkTa2ukgSNFTAGT459j498FzBYZObvW92okgPzFAXNteVehq7WkRjoOCFMArTwN_XlAUfmK9MmjOIENOemTi5KVEcMBsS9_eA07bb1retPAz5JxLBLOWLeSoRtjbLyPKqsZJNeGRxtBtzg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - No te va a salir a la primera ",
+     "duracion": "0001-01-01T00:02:25Z",
+     "token": "G7osfsFjNp_wc2UMO2_4RJtL7m85SuClUnYy0BCcWT4TrxApd5H2C_NkB8v-bjnInPYNXfU5O2e4dhpUkI7k1YdJGdUmzlwi40kL_dcnncJG4vnZMw7ul2uQLWccKJgDbSGwLf1XW0G7J9PoTA2yW8bBvg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - ¿Cómo planificar?",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "KHC_CyKmFYxPQd1MyOaqAlXe1XgICzBzY2y1tzk5nA7uazKOZxfvEUoSNcs5TXAQbZFsbcj7BYuhjGLnlWRAbN2rXT-y-yZSGGhFNaY3nodftbB4u78yL4w86NMtRyXBb7yoYiK0KsLk9RVcGPtpgoNW1A",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Mejora continua",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "lQB7YTcH3b3EfIpL1xPfJah-gf6EuQWMpEwmDH_rbDyi8GjC_i4NzA-uEzLVO7sSvMUniZhUpUKsI97bYvM0CQSfu1rxG9ConKsIXh1hCbf58q_b8kLpGNm6eHLT5QFWflHuPwVNqnnxwsXd-5cYcHwQvQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Trabajo vs Resultados",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "7D-iFsN9slSK93omf_foZOnE0LwuRb0kkrHxncigRRqvdQjwkf7Mhcc4uGjrbheFQz3RU2JqBJ_Fo6nlwqseiOqWnVC8AnBD9Va9kR72W4jmVL5L6lJrLdFrajDK1kfc4wyFrJi30U6nN_lkwLKjXN0urg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Libros recomendados",
+     "duracion": "0001-01-01T00:01:45Z",
+     "token": "FGMMWbEfQZCXksNnkH6BGYS_azoUtM902tSRust9Kdi7b_613JZwCyI6i7rohK933qr_8tk74yidETaiPfx20EXMIGFi8ocHJg0wql5XoDGLfBJSSYQd_9FmoRFs3kgwaetaghcv5YAQKY6Svbmun-U7RQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-01-28T08:19:14.523054Z"
+}

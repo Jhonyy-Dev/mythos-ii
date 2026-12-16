@@ -1,0 +1,243 @@
+{
+ "slug": "ecommerce-go",
+ "nombre": "Tu primer ecommerce con Go",
+ "id": 3473,
+ "imagen": "dad40280-02d8-4cd3-b665-6491a3f40acd.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Arquitectura del proyecto",
+   "descripcion": "Entenderemos cómo implementar una arquitectura hexagonal en un proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y revisión de los requerimientos",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "Vrf8KoMsQE5K2P3EVHyFk5CNe_gRamuIDTS0Mij5zbJHcoHZHriEcRDekTmjGkPuPuc_NjJi21cVEn5rO6qdBhjGC0Z_6ogPj41NY3LR43wOc8YHsfn-XFXXMlpGu4lKZ7Nh_bT8qMM4yNeY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Arquitectura Hexagonal",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "x2kcgNsW3s4BSARKutsFIEovW-zjWovJEC8jZBUDurGg4zEhir952RiKyRkvjwyo-LpTLVdpa5i0DUHg5PO6_jFUAiQeHkgVEj1xr0ySDnbrI1B-oZYkQl60cvGZ3udmnlXaEQbazPUPtOos",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Estructura",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "y8GGJPBbx2n1ATOwtbBx2hoBeuDxQ7Y-mg5vFo0KNcI9Eh90rlzrqTbA0MLRk3QhoViWVGZpuqHGuAVP5XMRsA4yNto8UjlybBp5umLyebFfGjJBles3ghnEFvq5hFzIRnR49kYsS_ry5luv",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Implementando el paquete User (Parte 1)",
+     "duracion": "0001-01-01T00:20:30Z",
+     "token": "_ZmCo84p2kimw4lAM9JtS1GtcEXMJcY2n6RcFB3TktoBvbIi_moMJ8YTeERr0E0K6DD6it5565YpGC6WwnhvzLNR8Z0KqHLN3MkDkxDpdG-WvZxvj8mCkZTB4lP5uZ6ZmjibOCEopSvZrIvs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 -  Implementando el paquete User (Parte 2)",
+     "duracion": "0001-01-01T00:11:41Z",
+     "token": "J-tUTCWXWVlww_ghthqMs1YXwrsNB83TNd7ShCptzCU724XqcZ3stCB8q8wKoNSAIl7asiw-tM2bplH49u-x2Wn7_oJlOlT-gLMi_GE-T5foDD_6yVwwPFYrG_YXd8gZHy36fDT0RlEgUiAu",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Configuración inicial del proyecto ",
+   "descripcion": " Implementaremos todas los códigos necesarios para configurar nuestro proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Git y editorconfig",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "gKSHggcvJqq7LI7jwMz0_0GnPW_z1gbPK3sXG5hbxJgJYHy06fZEbA0gPpULVZQuFK8jsAWWJC7cma2cqB_lformSKaYZ5I0ZyyVFeeXZFMlurkyDb995KOGCAtdHccGYR296DjRvbqvW0NC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Environment",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "jfwxRo80yMIbOeYdIRIFfWB3u5mItCNzcf73EvJ8t_MHDD2aDRKeDpoI660VZdUEZiIz5rZWWIKrx-yx4Ty0rnaNSj_V0LHJMutODkryK4xokF9aJMrjjSTKbSBswvDr6OgYJFuIz8T-DPbI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Base de datos",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "uIGacisJwZIiXmyGutHjKVKMWvK6etsv3xib0HtHyEheproF2YEiVsCe3mpBlN8emLYWQ5dh8QM3DoEEndzG-PQKIFojff1Ezf17Wm8P2gYv-f1tA_kwrgYQ_V7M9vYFByLl8aPmQIdewpjO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Error personalizado",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "Y0r3_dEs4cLPO99WgUYd8diAxqGKv-9fS0uMqoj9zt7dnDtsyo6LBq-UT5qSdVpFwdXpC1B5QRFBykf10msrsUprfi5PiggsTVVoqYzJN3nbZP1L8SwEmln3LwnWSuLjjUHPTEyx3hVBDNej",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Response",
+     "duracion": "0001-01-01T00:11:58Z",
+     "token": "jPX-xNNDILQ0DoB2Ab5j096G6EBl9VULi6HBXwAYLk-OdNh2CoOT_66hof-UwQl1pFemhCnK8gW_LBAd3y2n6fPZj9DflRD1FwCTCBeyQTNeYdP7UQyQmpbaXnrhSP2Zf9hdrOMtevp6_agN",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Echo",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "IgEXkjt9a1zITpXTPJXAfiO_187MayhK7EoPEWWj4qGSQmDhUi8-YHlye1FXLqKkaxCPH5HbUeN1bFv2BVS5EVbvUNQ28q_NnzmEYwQngO9zCXNn6BSjaeuXuUpbp4Ax7Pna2NKN3eKeCHEC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Main.go",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "s2OqAdteVYmzTiWMyXYeVN3-R6KD_wSRI9x_WtdLMQrGr3BPbDB0nAqRhkeHhcmsRMZEFkjpzhe0J74z5SqVRyPY-I478HGtim35g6H7EjD5uh3pbvlc4bbKw-JdMQW_bJ9PHxcoO2Wt7XQk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Paquetes básicos del e-commerce ",
+   "descripcion": "Configuraremos todos los paquetes necesarios para nuestro e-commerce",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 . Paquete Users",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "472KYkOoMEc4ezwXnj3LtVkpgXLbETNOKFuy6DsiHhrSjhknupmuIfyQ2_aP6wDcEPkhUIE6hhSqKzJYbyQta2HKRCq5j2ETbk5FQpPV2W3l4mI0nsCEK5xTqyC3RGnNEVlAlP827SeUWoYu",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Implementación de Rutas",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "5Bop8Rljj2bUfVcuiq4p8sT5lYUPmi8d8zlWjDqemaKVdkYK65fx7fa5obghQGwfqV6bNIYlgwWQ7HjF-NQKMyAZSO9bCD5zCVzQFBeJ-Twx2DiUaqFLKXomk-8Z3f_PL-IxImUylOb3BX4S",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - SQL Builder",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "n-sFt6h-zcLSxja3MOLDhMFj05ltoLpgbaQ9o-xbv3GSvcN-fKh3uRwwdykQEyzl8GPe7PjCYFak4TwyGQUd9NEtdZZs6AvbZm9vCNObPHl5oJ8W_ys1kKsBBWXHQQ5KfIZLiglSCQBqYwS9",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Paquete Products",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "sVjjorCuvhARIvhdVNsqAgk5X00i7NmzaRhwDnEyLLPjsF1S0K2s6vUY38YvzfKE_B4bnP4qZ3GM-UR2w6NO8U2BJ5I-9O7PZuoLy-B104F3sQbFWSaFJuo9zXRJAn3P7IxGCxr1dB9ehxMT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Paquete Purchase Orders",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "rSBNOBvZZ6pHfGYRJGPBXRfBFmMqU1Do9hbXn85CRXZ2eFS_Wndh-7laANsMuTmrDR61BDv2H6WK8sHxdaDs5an4pxEGHuv2bTuK-G5F_uBElU-o4iAn1vvbz-ZSHFZlwMsAD98FHtwmUWrC",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Paquete Invoices",
+     "duracion": "0001-01-01T00:15:24Z",
+     "token": "W72YV1E4ZWvOi-MAG7rYzrVFtPXGLwmE20hphBjd_VwJFweMIrBpZWwInMZ_oEWnAYh8Gs5H3er53Vwwmv79xCNPAx84f2yf81YlfgpdpV7lW3dASFLZb_GOji3L-yEa4wz15XUDjdPBkopS",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Autenticación y Autorización",
+   "descripcion": " Implementaremos la autenticación y autorización.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Rutas",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "MQvtvt9DUqjSYX7-UhJfRFl4nJTgze_5N3yuuJbBK245gtkuP28JjsrpFaODaJq9bpQCCfMQkRzm4GSIJ_XY2y1BDgK4hxawVctp5ZNfBHbXVU8i8zHvh-IWbTkFGQPYu078ynY98SV_6NTM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Migrations",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "LXZci80MrSu1J9eY-BheZ9mokAIUGQ-UxwXoF_7tUJSQFEJEjGLxlpk7NPO_FkxDdk-vpOvi2mWDH_EmPlUYmGSnlXmLm7ItDRjckFqN0EZiIY0MXpgYwydfeo6TiEOxpKV2DJqK131XgGn5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Pruebas Postman",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "K_zWhs2Z5bFuyHxQL7wwIsIc40IDtlym6oLefmhdIR0Jn21QhxpWoC-4yG3sr5Q5j6eEJxyAN_2DaPAWyXtbrXU0DdLgv3CN8Ks2n4QhoTfzHIg0dLTn6gdgWIuFmQDtECleS3R1HQmc2pqw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Login y JWT",
+     "duracion": "0001-01-01T00:17:49Z",
+     "token": "1B2xO7uVqUqE24Y3EdvEILmV-r282rc4Bd7ZhdIVlrIxaUwtCi98GK1DTyc_qrh-MDi0t9LB8g3ZgI_whBb9QoqqgcY4mXM525OjwUOIUtg33KWijA5Li85EgLdpRvcoz7Cc0UWf9n6ulCNk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Autenticación y Autorización",
+     "duracion": "0001-01-01T00:17:19Z",
+     "token": "6I717wxFyeC6OL44DEGaYb1plaA9Efav6ZfW7Et4Ix50Dp-rDHoOveGH3VC-Qa-4Xf6Q31I16Dl44_LLInBXgDENz-R32G8kh1QvXe_Y9cbSnqbl6BqcA02cQQgczcbgLF2egky62LHRJoSF",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Método de Pago PayPal ",
+   "descripcion": "Implementaremos el método de pago PayPal",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Configuración PayPal",
+     "duracion": "0001-01-01T00:13:58Z",
+     "token": "aQtM_RpulDsO2NYdFPxNgNIUsP6S6b2M7xdl1rjfc0LRLUYvUvS8t1g--l3vi2cykQB9P0t71f1fq0cSQZo7CJ6t3JfPmhu_HmO5QpiS8ec7umryCXBfyzXVEJ2875Wf17pPulY71FhwvsHv",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Webhook",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "x9ece3x58i3o9arno8S-I_48UzqRHolcIAW_vYvq3vIajgfJfDgMMGl06b9h2TcyWG67p7NQ6ntcYKjvyktVGMPuoDzALz2aqlfNBKXz0LhFiRlJ-yZ-Eu-TX5PkJS4NZHf1zAGKJOtDXhXj",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Paquete PayPal",
+     "duracion": "0001-01-01T00:15:02Z",
+     "token": "kC2_t6Hsx-KM1BinZzAsKThnz_jx7Tt0Q_1b8MIs52wO24-BztmoHKieMyuC7K06k-dM89a6T4iKel5EpKNLh9BHufUUE9RBF61sE-EPGW6-qWZ4njGmSn8rvmDwlUJkdrTC_oyXrpARh2Nh",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Pruebas PayPal",
+     "duracion": "0001-01-01T00:17:02Z",
+     "token": "32ZUFjhnv3Arz5x5V-7qsFZascle7opn3OIbNkdJWbZKQesUX_gj5YhCCZw_ZIQO26aOv-lTb2e728IRiP1nBEFa81v5amijhxIHNjcQg9QtfBkRE560h2nkkXWKGx7Qu2HhPRl2gLXLnJ2h",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Informe de Ventas",
+     "duracion": "0001-01-01T00:12:12Z",
+     "token": "Bx6CpYmfQkLEZF6NYziuLXmJ2c8lH7ot_h2M1ceBwf3qvMmOOaZJ-eIriR5fPtVWpG1giF0dB-MJRspuQL1Sko7TePkIRIHsyRLxS6EEZj0We5igxPiKFwj0QD5IAkQXOSfhzmq1_n1toaT_",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": " Salida a producción ",
+   "descripcion": "Veremos cómo subir nuestra API en un servidor en Digital Ocean.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Configuración Digital Ocean",
+     "duracion": "0001-01-01T00:13:15Z",
+     "token": "u4K4qXqWkqKxTW5CdNNUn4PpAH4p0F4YpY2Ihx9AfXT3U2AobGsvLtrcO32Ov4755mSfzzPqlkud9KfBK9jcJ9KFSuLjOH6Lrx5-qIg08mHR9o7_IBbgNR6RPPNYwRaak-4g4s31EBMVVAfU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Add configuration",
+     "duracion": "0001-01-01T00:13:32Z",
+     "token": "WQxhJi7_W8UvNoMFMz7kEWtGE4bg5wEIUKnYdAZRnlLLXOLqbdwQ8q5oQy19xp4q3sjdOua-OmQFqQZQ30qkRkmxADNQG1vlL-NbhDiDvfAxcMAsvLG5YAFHg36xrknU30vQ-dsahvF5msjh",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Subir app",
+     "duracion": "0001-01-01T00:18:50Z",
+     "token": "3cO3vNxU58zxfDPjXswxTJS8rbxF3n21Q73d6OV7_LrG--2jSJfacEdbt-M-3Ep-QUaXlgAppdago_jD6Y-Q6y9tGzoW8bA1JgOL5wNJzyVXcGoCXpQL6L9iFPV9nnxX3qLd57q0B9ki1b_4",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-09-14T16:08:57.146955Z"
+}

@@ -1,0 +1,249 @@
+{
+ "slug": "postgresql",
+ "nombre": "Base de datos con PostgreSQL ",
+ "id": 4363,
+ "imagen": "0158e333-f232-426f-8923-b351ac0fd49f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Setting up environment ",
+   "descripcion": "Bienvenida al curso, demo del proyecto y creación de la base de datos \"ventas\".",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e Introducción",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "SMgxi-AH9o91xvqgUqqTL4vtbaFzv2rhTnEWp8-kCrKJH9EfkVRJArwz5VSvMwtDJrpbgNwyuhPUAJyeGKt0fxlQL7ZH8GuwOCTek8-97_suDdMgNKO0bTzyjrkvSaEUheONTsc6_hZiBg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Descargando e instalando el cliente IDE Datagrip",
+     "duracion": "0001-01-01T00:05:27Z",
+     "token": "dcpVE9SLkXPByaf2aoQYp8lFdWkc7jp1sWsd9Ym1UZQgsBJcGKuxJoUOK0ZDYAcEhCoSU_6DNzPdueOgiaPiIHg1A2nvdZCZo9QJjLiDtKFBnBUyRRNVFqRhrln8aX1I5EHpV_x0ThYeUw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Lenguaje de programación PL/pgSQL",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "4ZBaXN7IyuJj57t2GfbClchqT5mlw_lXSG3ZYCrTiyoMJJeuw9Tyx_zbP46hRNx0xcnLwjSZSwD_2ebAvjn2E8NNMlFzq9T-KB4obKlVGDc1gr-Ohew6GyMozKaR-0kEfntNyD11GAVuiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de la base de datos del proyecto - App ventas",
+     "duracion": "0001-01-01T00:11:32Z",
+     "token": "aX3P_aOInTgcexSX1hmXPQTRnwvo3mCZZioxX7tNJenEjOsE7OBGmJjaVpq6YQNlbqDiKvvDkbxqHLCE9PhhP7ofXigMwU6bv001jLucSYjzP0t6KCLccEV6yNHYsvPw0bVnbS7nTsz8ZA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Demo del proyecto final - APP VENTAS",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "J8oWMoni9fJmt4iUB7UzgbHU-MDcwEZTW-S2f0bXynR-wYa6BPJVOyeNSeLXQ6F8pyxGhs7EaElhgrqy7GVW5tNB8eQtQwcd7OWkoZ1mdxT5Yq_uvaZvXywdvvJG9cw-mO3hpVYZy2cQMA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "JSON en PostgreSQL - JSONB ",
+   "descripcion": "Manejo del Data type JSON en PostgreSQL.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Insert, Update y Delete de Objetos JSON",
+     "duracion": "0001-01-01T00:15:50Z",
+     "token": "xYNPu6vB6bShbyPubddpJ4HxEHjNWWdxOTOHwo-C0ktgJy2sOlwJPTLvxFqWjunKTXUYQT6-YlMEyD3dv5WnF3-OwHz1VRmsQOtNDAFXWi7hoEt9mDTqMgu20gQHstW30lsHsjz1TfIhlw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Insertar, Actualizar y Eliminar Objetos JSON parte- 2",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "pRAV1psrqC1cIlEBjOWHTgVDZoLi5BzK0pd2wszOaZdYRh8r2B3A-y7YsUMc_fLd9aiHmkxopmvnSUeUV4LYpUKG5iT9NDhXxiVQ0ndSZn6bL3_iyPD3rPVkdhs66C71_uAAgzxM0wFwbA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Uso del operador JSON en la clausula select",
+     "duracion": "0001-01-01T00:21:20Z",
+     "token": "Ww0jEKj981acIXnIx97HnmY_CMGIV6lJfvUQoU4IuFMtXocA750GzZmrQk-Sbn1pGwh-mAeLThR81q_C4Fgu0IPwo446yzZ8LADzJU-fm7OhAmbBlfx6qLmvgS9hE_VID_y6Qlns-YTpXg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Funciones de agregación en objetos JSON",
+     "duracion": "0001-01-01T00:13:08Z",
+     "token": "AhNdYkQHiNC_dTE_m85kLT0IwJS-QwP4igPblxInLVzAPXnvNx0a4ASt2IxXQctMivz2OB6m7C0_BwukcG-yxQb_6GHoyb2ujoVGcp802g7udZbBtK_QLjCEFdwH6TNEbkT8zVTsSdGsZw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 -  Multiples objetos JSON",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "ZQ6D6oZoy2o_3cnTKoPGmlbLI2URMUxwD5uSe70ir9lBvGWReFb5-E1V826EuQJbu_-c7-2M-WnG--EPiO6SU44DB7DZzeVuS_cZezicAedOYVb_W6dmj6rcAymfTol53szVav_0f4JHDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Funciones y operadores JSON",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "q8rhBY5BDEsz4ksvvN3ihXVUCat8_0u91O-3myQ9QeSG6wzrDta2nIQnA2CO6wMoiL1ezBOswOFkSuO4wTXoDb5LyoazS1AG9g2yB-BinTt7XrV54dWmLDuaB_Xz7D0IPXlbvSwwdP-DAQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Vistas - PL/pgSQL",
+   "descripcion": "Manejo de vistas comunes y vistas materializadas.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Vistas comunes",
+     "duracion": "0001-01-01T00:19:14Z",
+     "token": "aUjEyw1ctRemtjHwNxaLD0DMNKr58L88zIFUsTdq6Jb80PC_bWpmEj9zVB-sTpmU43YO_QdX-F_Dk-qCZto8k9ztn_NT1_n7v_Bgm7RSPnVl0AeuY3m0VwEWdosGUYfIRlitXG5m_-37Hw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Vistas materializadas",
+     "duracion": "0001-01-01T00:13:26Z",
+     "token": "hrQ_bsYGs-tw0Oq55Prdya_er7KStVgipG_6It2m2PVTR5EsZwqkGoMP35v1S90NBqfmyhI5x_oRnnDHhlOXHXPjOWZTaBCIgV9-VUa2W10c23RWPM9LosBxcsMsEhmYGA_5P-9SL85q_w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Vistas comunes VS Vistas materializadas",
+     "duracion": "0001-01-01T00:31:13Z",
+     "token": "qG6vfwM4SOX8IGFzLOrkwGnzZdGKL461gz1yUgE8fqe9tOxUCEBsR_5aE2-S4EwIT8Oij5nO4P0x3-Jzv-6s1cIsEBtq2vGgkk_EcpyzR4TZYwNaRx43NApk1cQncP7s4m03lEpzHOeVEQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Como utilizar una Vista materializada",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "Ddkx1ZyWpMBVnIy4ZBo4uzW6SBKpFyvgFGAL2zGhFPbtqem_0MwXYnRwr5kjv3dUm_P9lmnYSRqq5dOg5SiI77wdBKKid5nqRlZ29oqZ04UYt1-myjW9OeWON2xwRyaymVbUFOMQYaatzw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Diferencia entre tablas virtuales y tablas reales",
+     "duracion": "0001-01-01T00:05:54Z",
+     "token": "NRGpf-FMEfyOzwfzjwqMiLQpya1YFdd3PIVjmA4MVbIAtP6EPB2cu5qS9mnbMZfIg963TrdIYh84_6Y5_x4ri553vU8koBiymZfaGqe3b_kOH8M9UJ0eHf_DnJmBjF_uft4d8sDADc6qmA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Funciones - PL/pgSQL",
+   "descripcion": "Programación de funciones en PostgreSQL.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Single row functions y funciones de conversion(Cast function)",
+     "duracion": "0001-01-01T00:18:21Z",
+     "token": "Pcl-nf16DTB27W7rd_l0SovVN5sNtUEzUgn-N9gFDEli63eQCo69X2LwAQ2LCZ_jqJp55Bv3p2hmHobzysU2yV7IbFuEeUaDHGtSUboZ-b2YbBYxBqFtDisuo3G-XWF6bkdyEKMag3YHCw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Funciones condicionales (If - then - case)",
+     "duracion": "0001-01-01T00:20:28Z",
+     "token": "uOxlYHgdij67ncsZGCv4hlYqZ61pRygPOXl0pdSLDztEiy3iyU11IcHjFF7CqGHznMK8d44BYgXQwcNcTGl6fRsm6zG20qdBcQXfrlCbMMnedjgHC2r9GIcAFne8Yr0ZmfIjj04vwsb5TA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Manejo de errores I Raise errors (Debug, log, info/notice)",
+     "duracion": "0001-01-01T00:13:38Z",
+     "token": "f6jnAFlsAifHJZ19nSfTU4qrudzaB4yRBTSoEQnDdebpXQvW1mLlgQWliOqPOMv41jTjc6mgdWI56mpc_kF8kIyrETb9z3ihpokLGR_WxvbuTnwhfo8DFsKCuO7wuT0tok7mHHW30VKwZg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Manejo de errores II Raise errors (Warning, exception)",
+     "duracion": "0001-01-01T00:15:55Z",
+     "token": "w6X9P8b_l8NtgItcnfxVHK1-hc2Im4vyrsX3JMqk1NPPjpx7kud2asU25LRgFwVssD3TnFuhpxN1i90YISdXXvgkiv93YRRwe67T3b-v7EOw9UWK-huO6GJd_f2BFvvJjjZ9I35thbpd3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Composite type y funciones (Custom types)",
+     "duracion": "0001-01-01T00:13:56Z",
+     "token": "adz0XOS-JAZ-GQgpdRFHzxS2XwxUrkqGDOZ1_WoP4rdCXECxDF_DD_1fLvkYmf0cH4ACicoXzUHKu4Ncpw5CaGs9LnU1HjE86JjArOYgho3pMQWlzmwzsaWfD5DMuXEHLmLWZ11MxCzaig",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Procedimientos Almacenados - PL/pgSQL ",
+   "descripcion": "Programación de procedimientos almacenados(SP) en PostgreSQL.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - Procedimientos de adición, eliminación y eliminación de filas (Rows)",
+     "duracion": "0001-01-01T00:20:43Z",
+     "token": "dwfYvf5pTlR1DvG1CWJe1sMQmQ-Z8-wVktS6lHbP2JeyHbWiOCNUuSgMtWZeEIQqtTY1zHjDoTgc0l-mT4jlbyaznIhpQK8iWk_dHe3_JK3uwPFNIgUDGF56Powgw04U8AVsJo6qOSI-LA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Procedimientos que retornan tablas (Setof tabla/Composite type)",
+     "duracion": "0001-01-01T00:15:22Z",
+     "token": "N3BZrq8MWZ-PpIDjiwwP0rwM4QuRFHRqgVBdKNV62ZBiCVfrt0-5Rl92Kac0joag3wBQUE8XUshPOCGzVIvYayfVMkcpLs4g7vmclSvry1O23nGnkr7tyucYST5ckwm3yuQDsA1_dOpIzA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Procedimientos que retornan tablas (Setof record)",
+     "duracion": "0001-01-01T00:13:59Z",
+     "token": "RHW0H-ROjzc-jPxTAN4dwCEhwTJi7dXP6oTebzK0Id9KOIx01nGFOuHr06QeQbUmneIpBbQFA1t0RoCGSjQG45UXHdiG5ThjsZ17jCK87eXeR0BlLMHxTo3pPCpLlg7G-RSPaZ7V_V5-vA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Tipos de parámetros de entrada y salida(In, out, inout, s)",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "CHlUMpddK6ODpXcPJCNvaqlTFpo0ycWmz8k_he0K0UoHAdhMBtUVBBIcFf_iTYfxg0_9CjZkgj1zE-DBfHs9vluUNNh4q6FlDzS4zYkbFI1ckCHYkrjPq7ByhtQLf_ujYHeLPOR1zb0ROQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Loop y Alias en procedimientos almacenados. (Loop - Alias for S1)",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "LxX96wXGHxXzppgc1Er02OyB5uKTbeTY3LLLwl1Ty0Q1-x4lrv_XnSAedSwiufQ3YaYQ-3ipl0vAJr03LeDKo3KokZEaRZmD6LWdMgj6zdq61FvKG757ySEdCYD9NC0N7T28SABm12Kk9A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Triggers - PL/pgSQL",
+   "descripcion": "Programación de Triggers con PL/pgSQL, auditoría de base de datos y proyecto final del curso.",
+   "semana": 6,
+   "temas": [
+    {
+     "titulo": "6.1 - Función que retorna un tipo trigger",
+     "duracion": "0001-01-01T00:17:10Z",
+     "token": "9DOF0AN07wAQuU9n_9cd2rNHY4QaXFz8XhDK4-pheVGWpmqb1m_hfmGldixrPshHquni6TdxdDNv2JIxNujljulTte17qhJRQANXemB4R6GbOlnfeSXP90gnNhDEzlQb9qH100-AJoZj2g",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Triggers escalares Before or after",
+     "duracion": "0001-01-01T00:14:18Z",
+     "token": "zfzkIbUSqvnk8FuTIel0PlYSpcX2Uk3_2DoHKLZ85liqCe23BJZ-NAMzx6Q6tdbT54yJ668A4sMb09-EV9Jco-05y23kHK3XtmoL-bcx4-JMe_HMHkzgSZ1UksGzUbt4pOPwYAJ9YNGlvA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Triggers de auditoría de Base de Datos",
+     "duracion": "0001-01-01T00:22:34Z",
+     "token": "R0cwexUy2BLMX73mPZC0O7-O7Bq-67QpzQAcVPw8leb0C4YslKwZ7wPa6LJeqj_sd_eGeuS7oOIYxbHKgeHD8u1CFIOXna-6PO-qUc86jhJsqAsAQAVfSYnhdSzH6hhBl0AYkYOl0bWDyg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Manejo de errores desde triggers (Exceptions)",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "xZyhJb3B3Ssny_xyP6FKRscsvctVXxhYGqyaYons-Ek_GVdEbFMxGc7beJHoe2wD3uKC6oOYs7bfxhqvMIO5SeuqT_Lf-00pps-yfQ5nxJJx3-DcOgIHgylZeKYikcZjQyRxcLhQ-x6eCw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Proyecto final App ventas, generando un reporte de ventas con PL/pgSQL parte - 1",
+     "duracion": "0001-01-01T00:15:58Z",
+     "token": "QGh9Urf6e_PDaxoM2agOFxL1WO41nvzF2Qsu3EouAd_UAfiXjyj3QaGm1WN-JrQgXgyjzvBm-4737F-so6NtjkCxslaCg9b0hEcEMt26R7bPEV5CDLd0MPV8tuZa1D7h-RJvtmFSacLlZw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Proyecto final App ventas, generando un reporte de ventas con PL/pgSQL parte - 2",
+     "duracion": "0001-01-01T00:18:48Z",
+     "token": "XDcbbPqYH7GThLA9CoB04DaYDuPpbko7KMQIbdz5kQ_TC5_HCRvsrlVlhAC51eL-0Hyrl2rDHduUxVPVVRcu4r1dJOUVfOddyY3hJcZl0Tycf2WYiLQ1wazp9_Qc4uhi04WTLJ1QiIW_Tw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-04-05T11:13:30.317569Z"
+}

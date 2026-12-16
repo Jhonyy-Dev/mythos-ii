@@ -1,0 +1,395 @@
+{
+ "slug": "javascript",
+ "nombre": "JavaScript desde cero",
+ "id": 377,
+ "imagen": "1fc49db5-2454-43e5-b94b-bed0d98719f2.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es JavaScript?",
+   "descripcion": "Este lenguaje pasó varias etapas hasta poder convertirse en lo que hoy es y tener un estándar global.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenidos al curso",
+     "duracion": "0001-01-01T00:04:44Z",
+     "token": "LMg5BF0kGK3q0LOCKZfVSXFxSBFMdan_eSv1JaitwbKE-ZiND5oi9w5ErNcLkJUPOsPHbtwtk79KQHjASFzPRKx2ykgyDjnogITTQ4m-7ERpOD4DkaerNtm1gGhQY0jcj_tuVoKBA1JR4g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Origen de JavaScript ",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "tF6pacq7amSpQfGDsbm_2T8wJ46WV8B1y8yT4Vcz9YTIzPUiZSvfu5m7iQmX-1K6R4JmwxJgbpKl2D7QgYPRfOdI5RjIitRUFCe3cRIPAihz74vn973BazKiHkeuzFDfc8ngStPZyIWl2A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3  - ECMA",
+     "duracion": "0001-01-01T00:13:27Z",
+     "token": "1nsuGM3w0_Bjma6RbhSu4xr01z54JAgPzVk0rPV46MJcULHIHlNSsiPHYGJdl6tbIaVbulYEM2nEJ6HXOr-_8MHxyXYAt0amCFPfzrQpOwFGxrLqkn_GIbXZradTgn_I0GJH7ZkvkD592A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4  - Motor V8",
+     "duracion": "0001-01-01T00:05:56Z",
+     "token": "V8RdxxN0TMunsmPT5PkMfKk1MK-SblzswGEi_0P3sjGtAN7mm7fs57-KGbb7f-TGvZF35ctWafR-e5w2sB9e_cWdBJspjfkGA_qZa9QCLLoQrHMQreAYJSbDIZSg74OfxII0ZhYe2RxFPw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Requerimientos",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "zPDjq6D2lxyXhBnT0tjNzFIvXkUq8YcwML_99D0cTZSNNDbN-Jz5QCOeYVZsaxgIqI3HPYE_XC_3RGBhwAW0BRHC6QkLdIanvNu9518dgQdkeMBJKiVVYw2mhqfw7dAF_g52oihivWoH8A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Escribamos nuestra primera línea de código",
+     "duracion": "0001-01-01T00:13:53Z",
+     "token": "smsS-gKg7PDlClf73-PFVADbt_3eSS15zDNk6TM9HJyUWQbX3ae12WLmA_JHYMG3D2hdtnSeHfuR5FevxsDFiuJpbfxtKY7F3KqLhupTjKqBl0Xnd1wN8_xoD6y_mKF_wbjsGfpjCFnlLg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Sintaxis",
+   "descripcion": "Las particularidades en la sintaxis de JavaScript resaltan a la hora de escribir código y por eso debes dominarlas.  ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comentarios",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "dWvchqwxuMcguUPkPRQ-TPsr2qU8Z_1HQ5fokXnr0SgGELUngXpjIReZQcHhEjAl3LNr_bFydfpLH_EBWaMJ6_C-b_jr26LTf5l2dBMOqZTQ_-ZWvzIJ1H4tDdx5cEbp3HPTK0thjVJhig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Tipos de datos",
+     "duracion": "0001-01-01T00:10:39Z",
+     "token": "1QCyc2ZPU48rSUa4iy2yy6iRKcc8BmMKFcXd8L4VhzDS1l8xfWIvTeM-sdbNTSKPRJMIEb-ZuNsHKuC2JjiSPn9T2RkHVf0nN2Bx2i5P1PsSBh2JGo0fvjoafk4GgBeCiTuwsL_yrVvEVg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Tipos de dato objeto",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "_HgSgmbK4KqaDiQHo7DmHW1aGIadFSigr76TaGZEJphbA5QpwlTfWdsEJdPuD47scYe0TBL6XIWNcs8cyNwwoIiy2fX8S4LtfnBE_OmIbiEHh5uIelU3ooYslIWmTs0hAX4Ktuu88JHvOA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Declaración y Asignación",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "VDaKt1nJjDZReV19qUiz9i9S-RlMoz3-KWP3g8wFzAd__O8kngLU1EcZ43F6Sz51atLW43rXMq3QyXzjVDnoa6NchlI1swssqCDZUm8b35pv-TsSCWzC7V3cDd5vXkdbMQ5K_8HH6QwMkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Asignación por referencia",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "u4pV5yrVTBZKjVszPaID2FWnrQErp9epppA0ZZQ-5UcIl6a8NQplCSBh30KcD_zklDYVJuzFwUS3_GbOwLs_EZbsOpvwXkfOM7neOiBP_IORuC6Ev19UM9d-0WRmXFZ0fgcRfXA7D_ueZw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Constantes",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "gFPX1AxqjCA5qHIanrN4g4bmtw8g1ldDOfooa1sjijZksgovcNub3ScS9AQDoK8sPGD5q6MDl7xzj7o8lmGfQqkvVNSXONnx7h7OZeuH6IRk90sUioNtMCMs0v0hlxPsCAgRb6S_P_U1ag",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Operadores",
+   "descripcion": "Agrega lógica al software que estás escribiendo. Esto te ayudará a optimizar tu código.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Operadores aritméticos ",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "iTs39iz0G2HuKlyPSM233R4hgo-Ye1q_AG334k87GU_O_T1ru1lKsvNj6akDW5Jb_6OvpfQ5YVvSLVso55ar0dLolnD9KSfqO8jzdBmKpolYcaUXqH-06u4ideUjkWMCT6Z11TbHIehJIg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Operadores de asignación ",
+     "duracion": "0001-01-01T00:05:02Z",
+     "token": "eqi6w8Hrvo-wekBKlmRwD9_oir_NbgTIrgcb46vs_hUcXIt3hJx9OA9zYMmYwJuYtCg2rKFTRvuUSVc5rVk9rPCWC9VbzWWf-G0_5GLR34Z2ThXUMuUXsaRu1DRu0ByzbSYKuR-J4T202A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Operadores de concatenación ",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "qX2x_8jfUs9my-NAVPaZWwCzbepiZt_g9jnFBw30WsKW16V_YeV2wv87L3iUXqiAd5sbrDJQzAek3nW5wiSVYr9onj8G0yrEwTWRSzbTKEdli6cOiL6faeqibdEoMdiPr2YcLJcdH_8Cnw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Operadores de comparación l",
+     "duracion": "0001-01-01T00:09:34Z",
+     "token": "Od11rzAdp_v7wpRWuGgfi14h15GuY0Nm0KAtpZgAzNG5G1DOCW06uz-clXvZtvBgjxYQo5BN_qM8D-EtrDC1WZUiiHM9VWr93CYA-iKcU5s_QUhcU1YfezUjM8dG20TiwfFh_4-EVQKr4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Operadores de comparación ll",
+     "duracion": "0001-01-01T00:02:31Z",
+     "token": "9ohWRuBdYBj3Ch-14zBTU6LE_QvoZgWRlL9AeJ2BEDIiG27MveaN314EP6wMEew52zxw3gSuHqM2QRq8KKc2nhfAFffFmzm_NLn3n-CVGWhczOJmdM6wAQRhbyhhYD1mQW91XEfqP-6yjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Operadores Lógicos ",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "hrDTJbYt4z5Zm3s_XRq1PzFiZrSEw7Uh6gIu3qnuHbri_69Gd9gbBtb0YNkQ4-qt7t7V5YBzRHZ2k9IiR1NJ3BZaoMsFPqG1xpcVykfR_u_4vhMiYuk-thSrMm8Gy48VpdZYf8yJndXb9g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Operadores unarios y ternarios",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "4pZkmRQkdUBoslgYGbri8DK2LG2wg3EVMZEXLf78FqA6w1Mpi58M9hfOdbTvP_jl_7GOdGeFNvgyQwRJtjltR4CILGF3bsQCh3J3nKx7c0PMgjYPToIYRqZnsWJa_V2fjGo9yAnFBnwTjA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Type coercion ",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "U0u4uw-WRwSUQJim3ng2lf9BypdgLxFvP5yldgUPQjntdRkVKxFGr6569zZz1fgpp2zOqfXhw0vjixnDH0GlHrmq4PIrnCylvFzS5JgO0jjX8yZ5tylwt954AUXXcVCEkkgO3cgb934s_Q",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Condicionales y ciclos",
+   "descripcion": "La lógica que escribes puede y debe ser reutilizada gracias a las funciones. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Las condicionales",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "Ime-38P9khYJkQjJzeBlIml-JOlIwHRsIrEIJN4unc3bXld-LUUpQpn-XLQWLFsLB-bw38BA6vokWPODZ82v192QSym6hgjEWVK5vpFlGaC0WqGQJ0SVNZZdQ3Nm3uo6q7e9CjBsx0o3_w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - If Else",
+     "duracion": "0001-01-01T00:04:06Z",
+     "token": "xG3B5HIWZVKzfoyrECxupiIzzURu8-fqYZzihNueO3kvy2aJIrd3LkuS0LGTMJzNv-wdR1qu5G1xoiZ372Mhmyw94R9cgfwXoyq69lszG-6BhZrVZ0zvGDuASiY3Arwgl7nPanftPmQLEA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - If Else If",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "Vpq4xbW47kSy8Avq0d8GLH7j-euJLqSCZgtqlel5PhQAIQeAZeH-nnaF2an56Kk0svfsKCNGbvqYH0fgKBJPDmjygGnZDAVXIsCQPEEzkH5zjuW_Fnu7_1gG1VTnKYFr1Emm4vaKcgSGKA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Switch",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "QmlFuw-6S4mFaeLLosyPyz0ET8VaLxCTAHYVkSFXPjZtcgMVbdMSIrO3Y7wxBi-2d-UP3EQrFHpMrFFfgX7ygmre03CEW-xmsOreP8o-MfGhvsU1J3mA3yiybiAXEYZoYaeWMDxpXiYn5A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Ciclo for",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "7Xkj2cZAGoiU0YUpthMCkakjzkzisHHLDdr6twFdeDChIfKy_b3zP_o_PEKiOE4wyYoS5aHyWNyP_H6u7QH_8pYwX7as0xWYTD4I0w_zQGH0LPioCGCNiSQ_TRAjvqAgb_WbVPTODHR_Mw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ciclo con for",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "dOhE5E84ZTxGTiY6RJi3S0r4mCYjW9ZcRCoxGA1iIejbDTDAna8Ds-nSJsU90jUh43aQUQMLsFgAV_th0_1yCbRw0ENVUh_PkHJdyrrn9kAupLaD1i9ZVOtlNFvtRUG8nkL-TX8sjDNcJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Ciclo While",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "pIvocIC83x8-c8FmjrBzKzK0pUctseqW5H5yJi_FM_adBxjtH0O0um01GmeYPLtyikEo882Dx24IeQiNMRY5di0nKsfjYphWDMl1GBrxgP4z0b7uhMBR7wfvFn3pmQ4LSWqoAHJfAjFLfw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Funciones",
+   "descripcion": "La lógica que escribes puede y debe ser reutilizada gracias a las funciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Sintaxis básica ",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "xTmn5h4mmcvLauejE2IAaaclext_KYYuhcUIDTWB2Vtgdjv1wAKOS4GhBl3FYzMOmdRTYOR7XQhkpORsKBBPqGj6zJepoHfw5hrEr5g43fd0569uyY7hFhIerCKOr2iBscYmLFSBsI481w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Parametro",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "9iRkVhIy6yprCliz2QLm15CbPuNtIkFB764zhzImcszXyztklZKN5CQv5EO56oFNZwFTVzHCe4YrmHW3EEekV9ZZjAcEBcSmy4WfeuFapAcLdN7a6jZIoES0yGcjyi2-S8D0Vy7llF9XpA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Valores de retorno",
+     "duracion": "0001-01-01T00:08:06Z",
+     "token": "FWDj5Euad_DtMO1TeHtRR3cHzLBsOkJlBm-uHbugI6Zwezw71bYsQEljsp2dIC9xNT7hV_NFgF8f126zF04rKixQpj0gCjHQDsoN909ff97tN01V86rzQOels73H9hULMtjFKfXwh52mZA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Funciones de primera clase",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "AS7jvKmKQB0P0Cpu-kaY9vs3UmQK7-T5kGjr0E180s_RiZ3zn-6RflAstqKmvxTZ71PxUMZTnukiO1tAFsbdFi70COV64KvlOe4FIu9VaDzuCYmpP6rOzLtVYZ6TgwHdLB8Xp672w50CFw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Funciones anónimas ",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "veCGxlpsJVPXcYrv1kwenZD2VXLOdaIDEgvZyHrwSwUnAYK4EM6xi6dlDUwwVSdDhRa-zjJBnPkLOCPVig9Rl5hmaKjH4g01sKxynwJX1oW1R4NL2MC9ufOIekbinTq0YrS4qI_R0DMs2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Funciones como constantes",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "s2bqgyoCd0J379RN4-A67qBL9eVF3WoNAPB2wNldMvafWFC8wztxGFDX-a0OXw15iB77pxNkMytnrY3sEJbxKnka04-TC2VFr8aNFAk5UW9YGa1Cpfojq1AJyTpWdXYqNxEK8meUL752Sg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Scope",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "Mjxet8jVEpJQfrbLmzVCW2zEzZTQkJLj9JtYeMpKsP3IYIl0SPytOpZ5KF05E51vqFcbu1OcDxp481AuYhjv_QAM69uc4JwFBehLjOPe0uGGbdDFqhuliFUSUnw4APCbIJGMstrSfrtTRQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Funciones flecha",
+     "duracion": "0001-01-01T00:16:19Z",
+     "token": "Kse0SIig8BZrTkMqiUvxGdDLLYkCiK7lB9oZGMm-Wlic1aAs1NEAIUyz-jUARLz1oXZJxYGLfZZUC0aaHbjy6ZRn_NzNwmvOgqR3mzSIdPlXiYGdBwNGlSvRCWbUlHw3iLkVKguJgvuyLg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Colecciones de datos",
+   "descripcion": "Manipula arreglos, strings objetos y otros valores.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Métodos de Array",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "H2zXFz86EG1nfpEeJ6Aaq6TLI851fsRy49-1bp1ulEDJv6Tj22O40R9xpTCe-mcqNgAAa12g8CVe-2BLQfvuEELyUleJ1YDpkQNvoofIdg7Am6ZmUNGxW1fm3Aco17MCr2Su89YmkRIcHA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Métodos que no modifican el array",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "yVsY5vUgfRnQJ29IGF66_ahgAQ0zUbn0Xve34FJ0Kw6Noyt3A5XwMjJ8EKw6vLo_kBwlwZWKpfZ_op3hJTMS1N3Zr58HfjYLoiCxgFH9Tjk_c8bvo0PMgQZrCgrzZMMpV5ZQxvHgH7tZqw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - ForEach",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "8XXI0IKnVyqErJ7xtJEGzdzHJpJCKPJXMW7kv7zvg3y7kQfpZT9AChrJcxLG_Lc-RGVvPt2LzBsoAKwZNAgasRg85GtpXQ5V90cSQwIuZ-jPY0DUeBbh9O-G23ytQJXj8baVMwI8oMGSMg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - ForEach vs Map",
+     "duracion": "0001-01-01T00:04:42Z",
+     "token": "R1dvgqpCbbzVBVM2ebpU8MkiyNgwssiQ6RmBw4BkeXVmr-AV2YzIwOJrB-Flpo1OfAlh2E6bBmqwhZHtrmMqUuZrmRkE-yWZ9VtKhUJDmy-uGfJn7hmgToeHD0S3SPWUbUJTmdry5eF_xg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Filter",
+     "duracion": "0001-01-01T00:06:16Z",
+     "token": "uHI9FMmwC_fdNG_iVilZQaDmOBJ8Ya9HSoYSaWRlF1In5hSDur07BM7CiXbsZTLyNpTxFSc7zGb4IED2FZ45OG05gVPSQqpU7E_BvWyPbgYp-m-Zq6HlCJKlL1K_b_6w54YYiTsrJM1cpA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Find includes some every",
+     "duracion": "0001-01-01T00:07:21Z",
+     "token": "1Xqf4VBMT73B67OEqec8hsC9S_9w3PLTUcys0NwwroLx3sgK96OHdFfsKXGvtat9pzniY7VrQI9BE7PNBDDYFaNcBhksSPcwmoJBfxgqsO4RSy2YPwnCVSGhE6wK3Ewt2hppwINdsvHs_w",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Manipulando strings",
+     "duracion": "0001-01-01T00:12:37Z",
+     "token": "SD93r0GSaqgbtryGWGgAmPxM_-AkTbkuSRRyZTIMT0_kTVp79a9-aGzZpg_fR9FvMNXIa3wDn5Huf7mNJBQ9Zkm9mHancKCuL3GgHfz2JxiAyjnG3rNjfYhrFwh3vM2-Yivv0Tyq4uZbbA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - Valores y atributos de los objetos",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "zut8BRYS2DC27sthzdltPoxa1aOGWw5b1q6SA28NwQqfqdvLVn9HIZeK28bKBESVhj9a6Nt8XzzDZHj_E6l09CFBakgH6Voc31J00PMlKApRj7S-7lBDZCaTjOZGlUzFgOxX49uAHbIA5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.9 - Math y date",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "FcfDV6aE_RTtJ29D4NXzKHJDz7Q72dYHTFGJHKPX3ReZiNrr3RL1tH976ROtWGWBL_bMDLIUhN8hzu6YD9pbFjDpIsU_nxBl3S4fO9-gfujqJXb5MnVPcbFkn2ogDkMUA7io-ZXFvSUemg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Proyecto final: Sistema de atención al cliente para un restaurante",
+   "descripcion": "Crearemos desde la consola un sistema de atención al cliente para un restaurante, se mostrará el menú, toma de pedidos y cobro del pedido.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Requerimientos",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "Ho1woecQSWyScH4cfGIGPqxTWdRcYDysQlQ0p9qUD9KQ1AgUB5s1caJWEBopZKVjIl4atUpuxB_cPNadXzpa-nx3YcHxhLVsEOTvT6M5w38OD35rbhUrZBodZ2gg9l483vp3-X3bGriY-A",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Ejecución en consola",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "UFfZaazWDkaJI0alzU-Ou8aUVxbewfTT02GQNCuxUbKVqOcSk0UXpCd6bs-nFXQty6HgrgPm-gMPSW_InUbB2doCLlPcGiUkmrpnQ54tFxkG34vaVkkbxCfH0qdf9paYxQ4j2SYbMosuGQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Listado de productos",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "PukW0oxjy_9-otb6iENXbcyslSqpQ6FnGCg_k-9Y7tggxPHO7lV7ke0vRQNyeoqGDDyVVuVTacQQuwDSJSkzKKykiKKwRRzJYktDJXlx2kZxORicCdjKkyNlpmNpBfyLjZ7Fs5GuMvjWQQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Mostrar productos",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "b6sv9YdowKFSwuNFTIB2UjwxUuUt3pwFGzisvi8wu0_OMzDxe6QwNzUjjzMwr9vJwUHecqn5GN2m0RczP1Gjm5COjDMaiY2himpMn6cfvRoqwgxB7zWy8ijTB6r1Ki_9Vmfv4RaM6Sp7-w",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Multiples archivos JavaScript",
+     "duracion": "0001-01-01T00:08:20Z",
+     "token": "1UQryLoHRWE1-TC3T0-E3bg3PNWNq6R7ggYfeBctdwbIsiDmnjIRzcYhW0xPA8QZVFCkf-nSyKrBahosXjUcWgVjTj4uCWbEeMdT3L4TjeM8WnGvkBxNyr-Bjb6DMCCUZTdu0gjK4onSEw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Pedir producto",
+     "duracion": "0001-01-01T00:12:19Z",
+     "token": "1Md0IIMOmT9fq96yHcFIwTzVxw2wmiY_Xpc3rqFKjEnCJoEmp5V3oHGmSwPgtzlGHYAb9sDhTb2bK07UpOIE3YjtZ9bJ-erneNB9X9fWE62l1Mw4KhtmCqSyBK27yHstzNpffDY49A37bg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Ver pedido",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "38FcCzinS7DhN-RRMG2yuIYgyLBpfLsRRJ8_eh_fszw42AQhMpGonNkR-0GcLdFvq-WJBoVdJTZwWF_zazbnuhDcp8lmp2WuGSEzpfLbo-qQAwRNu7txKGaIRBPAckFKqyVqp_V4rpOWOg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.8 - Calcular costo",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "sEnXxB61iLYEbh46zXsWSJAKXCkssHwm39Ussy4hFEoypK4DU2QDPUVRXP5vFz7gUfNFwtJljGeGTCifJYyVmGIk_SLvMf-0h19UYa3Oj5_sOgmOp3JtK4uH27boRCedIcPJS_AEk9ohhg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.9 - Finalizar pedido",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "FTuEYyFjQgwNU5_ZvUJ0kyOZKJwh394Zcb1XaymJs7iECy7-QlIDCHn6ouhMxWSDA2rniQJUhj_LPBL0M2UCuX5IK7y2JYR1hKeftiwS1YUMLqidhegEYRYqnqVwEnquHMnRBqOtLru3Ig",
+     "vivo": true
+    },
+    {
+     "titulo": "7.10 - Cobrar pedido",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "Ht1-nPS6bn9soBLK7O0-jSAEfT1NN3l06sGkGcwbuDwICwghRQ42_GfcxZM0ozyDjUs_UGpkpv5tel10MvYy421PSQ8-oybMXqzwmuucEcyQBQq6r3m1OHvPYFXS-aH65RGQQEWTacj1ww",
+     "vivo": true
+    },
+    {
+     "titulo": "7.11 - Consejos finales",
+     "duracion": "0001-01-01T00:14:43Z",
+     "token": "HCxzOJKfXlvBG_SVHdt4CbQ3pJcvH7PRvt1SEIiJqK-M8hWvpAfAkNRA3EvDAo9NLuVKMSlqKGof-zqOGGsKizTx97slf-SzvfeOmRsO_vI5Of-cgEteB0E4ld0kAoAfmHiNpYNB2yAusw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-08-25T21:20:22.012224Z"
+}

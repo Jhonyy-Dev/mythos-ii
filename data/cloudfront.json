@@ -1,0 +1,235 @@
+{
+ "slug": "cloudfront",
+ "nombre": "AWS Cloudfront, Route 53 y Certificate Manager",
+ "id": 767,
+ "imagen": "63cb9032-661f-4b23-8729-4baf1d6a5e10.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "AWS Certificate Manager",
+   "descripcion": "Aprenderás como generar certificados SSL, ya sea que importes uno propio, o permitas que AWS te brinde uno firmado por ellos. Esto para colocar el famoso candado verde a tu sitio web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:04:23Z",
+     "token": "jy5rVeprtSXSlR81-pqcLrhNPU53KYmDe6Pkzi_Oc3AwP_i3cCGgfGjk-ElMVm6e3Uza8FStZPebJzALkJoV4Mi2_vDACmQGvHj8eTdOqT0As7uF6_vD6d7oQELd61ShVpBeoZfy4gr8LQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción a SSL/TLS (Parte 1)",
+     "duracion": "0001-01-01T00:15:44Z",
+     "token": "GUW8jVGPXCSqtwCwP34fByCK1eVcjLY4glsZaKWRu_Ixfg8q6E5GkaW3fXl5sllMjO7DI4lIn_wsNbKExpbRqenQigB-_4h1RzOWYGxABsfSKKFP7_ApVMoxg6ZWusqgyEyS6v11UPFhbA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a SSL/TLS (Parte 2)",
+     "duracion": "0001-01-01T00:22:23Z",
+     "token": "qNS6dxxhoOyPFr5Lx-HxkIYpt_rB0mKMEkmYm66As71hlkupesFM0KSWK63hlkwhvHQKw_u-FhIT-Xazi85fi8-frMjXirV2FQHzbQDxgYt8WuXN0nhSo-fXVeVGcPQ4lrchSAhKa5lpIg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Introducción a Certificate Manager",
+     "duracion": "0001-01-01T00:22:16Z",
+     "token": "PlSsAsSeI3BFFcSxjs-xsUZUKEwevGwnSX3Hfr8xGpxc3Nzgt6_2U8cdOnNEI0i6Udw-zxmbTriZO0Uzd1QvuOALjDeqxdfBjgv83efB8H2H_yuGQgzmZjTmisSyUuyo-CV7nu7yFrmvSA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Introducción a Private Certificate Authority",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "pe2jL117MaRuotz93Z6jUuG6oCtG3XdpatmEtAXsv5ORos4ulqH2_celi1PvgKv65MspBvi3aEjwLBQma__udhkLbA6EHBLUmfeEH8mz1moeIs6mcWiFI4byJnj71jkXcgurlP-AdfvhFg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Introducción a Public Certificate",
+     "duracion": "0001-01-01T00:03:39Z",
+     "token": "0ipWx4VB8-7lmxImUaDOSxVcM5ZeUpeXL06mL-szpiR17URkBPjeRp58bP3M5RanPvs5bQ0pbnM7xcdF3vBsFDs4rMsj1VcVQOMPKpKdU11pb0Bnzcm37brO2-Jc1VP-AXzNMuQuASJMIg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Amazon Route 53",
+   "descripcion": "Aprenderás acerca del servicio DNS que usamos en AWS. Conocerás los diferentes tipos de política de enrutamiento de tráfico que podrás aplicar en escenarios reales.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es DNS?",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "Ww-BKGbPZow_sk0OIJHMPEr_mD4z0UReethTI2pZcHMFyvEYKfrPYyA1clS5KKt5wGtDztWu7FhlWfGQIWGJChQCJry-3OWtA9GrFtlouGWucBQXP--JJS-zU27G_sEABMKGgu5dQIgAtw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Tipos de DNS (Parte 1)",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "ciI6Jc12gH4rgg9qVqc4bDJWXe9kYwFMBNn0KGhkLd2Vn3TiMwSyoBO-QaN4zYyYHvaEOnLU9MMFD8VGz-eIzvHb6Xh3-92mqFTW1C05VLRawYIftthpm0oF3VOvscGDY2aea3muW-Kgnw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 -  Tipos de DNS (Parte 2)",
+     "duracion": "0001-01-01T00:29:49Z",
+     "token": "0HEuCI_hZGWf69IQ-MgzyQLDG8A2rc8PrKL4O_QIgbSdhOT8yZMFxul96lbh3NkTrf5i2dNOOalxCVri2YaE4eLChFQn_zuct7tgadQ7F1mYmr4u_vq3nfQ_zI3ZqWSqOncUfkH5dPvagA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Introducción a route53: Hosted Zones Public Vs Private",
+     "duracion": "0001-01-01T00:07:21Z",
+     "token": "xe2zyDxDOfe2AL6f7HNa3Ju3z9rLgYawKyortM8s7nRenJxbcaDLjRzHFEN1Nv2UqFo-jZr2QXXEoj87hce5oGsbxvv0JhTOOqHHkphy6IZqk4eeAwCgSFfqUVBlkEId_XmCHIqp4UxbSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Políticas de enrutamiento en route53",
+     "duracion": "0001-01-01T00:31:08Z",
+     "token": "_nDi0vl4R2slKvgd3brdbF_wXY75pfPTuoFuXSjh1PAZxWpSfowUvywCGmiakmbcFJIuQz9xvAdY9aIp1jTBbUYfbKMZVVu3TImJH-Cu679bkkEtbGworxvlKUPJ3ZFKxjLEauLHCb1eCA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Health Checks en route53",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "9QYr67Kp4YM3xLqIT2Cla2NgGc-ZFECFMBO70dd8tMfo463GRLhUb8CP4Ynsli-yWRhk8IBUTtwGRf1COxWIyk3fKYWJVda0XxFm4-YW66vGXTubXEZywTksw04kQB-lcL59dqzRdGDMsA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Amazon Cloudfront",
+   "descripcion": "Aprenderás acerca del uso y propósito de las EdgeLocations que se encuentran en la red global de AWS, pero eso no es todo, ¿Sabías que también existen las Regional Edge Caches? ",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a Cloudfront",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "4_tmQN4jORAcwQSOQcPRYQHyOB4NL3yjXrDsP1OqlA0J9xkwNAlPq6aSSNWjgFBLn7puppRWTn02VMw-f-UamZc8nEq2sTkPS16-9S_ff503KZrdJi8OiknoPEsvIo3FdDYqsOdhxcmEog",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tipos de Behaviours en Cloudfront",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "4np9loEuj2X0lO4pSGOT9RbK46jNe4oq5eZ0Qq4S4W1apMFAk1Wf0hrObEQX4UuO2DACJ1xylRSz6D8Y0GoOgqgTPHwR653-ZuraPdRq37EZwkThTZvAOlKXvRW-nZ7Da76qAS-cLxeL_w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tipos de TTL e invalidaciones de cdn",
+     "duracion": "0001-01-01T00:10:41Z",
+     "token": "zU52UvfjK41Vu4Dmfhoq9Gmquab7S4niQ3nNwuYVWkH4dK6WoNDXKwlXnTy4oTq6dZGeDt04ASyB_arYBvVsb2PuhZ--Gh2xTeS0EWa3ti6-_lEFAJXgB71jYkSS0Glx3ptZ1Gi0ItMKXA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Introducción a Lambda@Edge",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "q3e5xJxzaIc2DgdbqxdQnLdwv0SAeSqAzJ2OR7IB6NvGYWbxUO0kCMKKx5DqWKghWVWfX7PgH41R-XHUEx3AmFQcIt0Wgr3NRdI31PdwLi0CSLTs51Zdr5sRC1w6_Fa9EzOz50wDgAKiTg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Seguridad en Amazon Cloudfront",
+   "descripcion": "No podemos dejar de lado las best practices recomendadas por AWS al momento de crear nuestras distribuciones cdn. Aprende que deberás conocer para asegurar tu contenido.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - OAI y Custom Origins en Cloudfront",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "_g33NsTQtSnYuWSYLkrxcvpyME74dFnMJtmmqlnDK2n8-G2TN9imd4jTvezkSnLZwn4HKQIKe8uKBxIpS6MUIqahSnM-hJK_FZIQH89xu3xULmxrZYyRA3jgOSMUa40xG6ZPvpESGFdPRQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Private Distributions en Cloudfront (Parte 1)",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "hCaQ8C8Du_dVII_nou82Rs1PG_OCDhFJP0Zms_YaioG92MyXDJ-en0X7gXJoWPjXxg6wkE_ixIS5G2_d2YKFwJa3rzfHt3HB-Z1iPcaBYJxP_Dev31hmPuiP9hUQRd-SGPzU52UYfOtrQA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Private Distributions en Cloudfront (Parte 2)",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "yBG6RxIn45SiAOskvRDEXl4unV8k0A22Omw34zK-JzytFFf5D5v3EPqYTddoYSlNqyHLXMCFx6G-u37q1sUAF7IkEOA0LmzEC4CjOp9nAM3RARW4FtXtexFyNNOCN92pQaXqn0Z-d73pQw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Geo-Restriction en Cloudfront",
+     "duracion": "0001-01-01T00:03:12Z",
+     "token": "JYx2Gjf7yBxzeoAnisVBeDCR568_ygk6NpvjYBuR0tqvG_VnkMSIeuq7665FDLLvWqb0U0wcWLZuXt3ez0bTugQK2mt3-903PVizUBxVXvEaQx74DCneyjUe0jQMdNylubjLNc4DSTIDOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Field-Level-Encryption en Cloudfront",
+     "duracion": "0001-01-01T00:19:20Z",
+     "token": "q5lSrlAikuklQ8mqQdhkJ2e801iCIO4PIzDqXOBeK-VJ250I45F0UjvP0drxg2my7q4C9gVlv2kZmjBpcNxSLwvX2IOWc3mE0WsJhkTwZLdtGRGNGp5cd1Tw1zHba8zWIEPRtyLA2K3uig",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Laboratorio de como Acelerar tu sitio web",
+   "descripcion": "Este módulo será 100% práctico y aplicaremos parte de las lecciones aprendidas para simular el aceleramiento de nuestra web un escenario real.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - Overview del laboratorio (Parte 1)",
+     "duracion": "0001-01-01T00:17:18Z",
+     "token": "fxToTjUz3JuPajMw1hAidF44eqkL1UHs31D6w0qFKzLgH5Hyv5elqdUYU6-pqbkDUy0Z2-E6yvclrrpKxn9iewEA0DMLVul9C2HME6rFhRgqa3NfL22s4XvdppvinxWMIWWOXgCryQWRJw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Overview del laboratorio (Parte 2)",
+     "duracion": "0001-01-01T00:14:42Z",
+     "token": "DwTAdQ-HxmbEss_kdK6uiIwXLS_QBUlKAoS53lQSLvRlbAConktHA_5yzQjIwHHJYPlqSPkGABfOYj9AnrhlKCxRXXxbkpU-dgFcw7WLu2aLZrbTc1DKcB5m9GoKkkHa85NoEYhJcGt8yw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Overview del laboratorio (Parte 3)",
+     "duracion": "0001-01-01T00:19:36Z",
+     "token": "hLlKgFHrh14tsTAfrPu5HwfPSrXe01biaL8KieZRxuWnLjA1K_uLrCCAJopCdd3xO9mg01rj1KolwyhNbmV4g-ZWE9N0ERSxJMKNFygQLej53AWmqKHN2wQVdDs8iVR8lClUnR7ov_DIiw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Generar un certificado en ACM",
+     "duracion": "0001-01-01T00:13:01Z",
+     "token": "cIYPlWGc2NTb3LbXl5SzwceY6yUVfeAlQSr74usM74iH09lVW1OY67Bi20wJU6VeLL1Oww0LQcYtSdHEx04FjTVfsnBWcL3ovEGSfezeKQXqodo3sKVeBt8QLJQ48tyBokg-_bVf8MFG0w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Desplegar un sitio web estático en S3",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "YoLNQJHpvruFxBSkpcHzN5Miy1WJUeefRAHHO-7ceajN-NqBjou-nUpE5L_DiAhCwivamstWWjASKeucovJ-SJ5Hon9-qfElRsuLPGPJNcFRUcqurZvu0nW7OhJUKN_TKYAe9DKCczxevg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Crear una distribución web en Cloudfront (Parte 1)",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "6g8bpvR61m6u6V9Ba7WsMBI3sZ6Ta46yz-cUva4_6cSLEbUm5mki7plsniDAVfyGb4RQaRQQ5w3ihut4ZofnmGESetbtoYYX9-ovWAZW4OSU4Qt8QOo1Wv5wn8FHXve0K_2NNoBdbRtJIA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Crear una distribución web en Cloudfront (Parte 2)",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "-_gdbUOkKuHkx8BSAm4PBz38fXIP1HECkzc1S7OK4YXIonHVtHkWdLUYfNL3CyxbA5ucdUHj-BxmE-qLj-nexHQC11HU7osiNoQK4_GJ3XQPtW1_Z9A3LTfsxr34AwSlaQZxvj7Hwhcteg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Configurar OAI a nuestro cdn",
+     "duracion": "0001-01-01T00:12:56Z",
+     "token": "-OZLYd6S08p5wkrutb6SA-s80lVlYq7HnedqCcOahehcPPiA8wMn50e_gvFRYlYIGwti180WUUrwAfGXwsOXHzHjMi9KH7GCJe3sBfM7tZ_PhnpxwWuFqsLPu5v_dNae5tEJX42uPifRSw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Configurar un registro CNAME y SSL a nuestro cdn",
+     "duracion": "0001-01-01T00:13:55Z",
+     "token": "5LgLGj0c6GxtTJ7qqfSeREY2zv_-VI_rNkGy-6KhMoGHVXjgSXi1JB-MyJcf6daVRN-00nGDN4I0zX-pl7TFkoubFBHFIGXMMjBzzLlGlb865Y7ceOfMl57p4Mdssdg3KfaR5VvcKJoSUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.10 - Configurar TTL e invalidar la caché de nuestra cdn",
+     "duracion": "0001-01-01T00:23:56Z",
+     "token": "0G7WG0E4LGeEennoby5Jh2jz-uQ0DOYSPtV3bH7KTDSNZbwv22M7M1lP5v1VQ2h7rdzNoyQSJCM03wL0Fc-tXXXtEjcZjubzJ6dAj0XuU0A91kNgEPciT5Mlj75YuC2_LIa1_b2_x2aFPA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-04-14T14:53:12.987664Z"
+}

@@ -1,0 +1,249 @@
+{
+ "slug": "multiagente-adk",
+ "nombre": "Arquitectura Multiagente con ADK",
+ "id": 10435,
+ "imagen": "a4f9013b-0a91-4af6-8efb-a387147f8e12.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Tu primer agente y cómo piensa ADK",
+   "descripcion": "Del entorno vacío a un agente conversando en tu terminal y en el navegador, entendiendo el modelo mental que gobierna todo lo demás.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1- Qué construimos hoy: demo de EDoperations terminado",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.2 - Preparación del entorno y del repositorio",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.3 - Cómo avanzar sin quedarte atrás: hitos y retos",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.4 - El modelo mental de ADK: agente, runner, sesión y eventos",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.5 - Crear el agente: nombre, descripción, instrucción y modelo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.6 - El runner y el flujo de eventos",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.7 - Consola e interfaz web con el mismo programa",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Herramientas: que el agente actúe",
+   "descripcion": "El agente deja de conversar y empieza a operar sobre datos reales, con herramientas propias y de terceros.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - De texto a acción: cómo el modelo decide usar una herramienta",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.2 - Exponer una función como herramienta del agente",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.3 - El nombre y la descripción son el contrato",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.4 - Acciones irreversibles: pedir confirmación humana",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.5 - MCP en la práctica: conecta tu agente a un servidor existente",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Skills y extensibilidad en caliente",
+   "descripcion": "Empaquetar conocimiento en skills y hacer que el agente cargue skills y servidores MCP sin reiniciar el proceso.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Skill, herramienta o MCP: cuándo usar cada una",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.2 - Anatomía de una skill y cómo la descubre el agente",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.3 - Skills del sistema y skills del usuario",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.4 - Recarga de skills en caliente: el toolset se consulta en cada petición",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.5 - Una herramienta para que el agente escriba skills nuevas",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.6 -  Servidores MCP declarados en un archivo de configuración",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.7 - Manejo de errores: servidor caído, archivo inválido y capacidades desactivadas",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Multiagente: todos los flujos",
+   "descripcion": "El abanico completo de orquestación que ofrece ADK, del más simple al más elaborado.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Los patrones de orquestación y cuándo usar cada uno",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.2 - Delegación automática: el coordinador reparte el trabajo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.3 - Los tres modos de sub-agente",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.4 - Flujo serial: pasos que dependen del anterior",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.5 - Flujo paralelo: tareas independientes a la vez",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.6 - Poner límites a la delegación",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "El agente crítico y los grafos",
+   "descripcion": "Un agente que revisa el trabajo de otro, y el mecanismo general para cuando los atajos no alcanzan.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - El revisor: un agente aprueba o rechaza a otro",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.2 - Rutas condicionales, reintentos y tiempos límite en el grafo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.3 - Nodos, conexiones y ejecución en abanico",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.4 - Aprobación humana en mitad del proceso",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Empaquetado y cierre",
+   "descripcion": "Llevas el proyecto a un contenedor conservando su extensibilidad, y te llevas el mapa de lo que sigue.",
+   "semana": 6,
+   "temas": [
+    {
+     "titulo": "6.1 - Contenedor y montaje de skills y configuración como volúmenes",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.2 - Añadir una capacidad al contenedor en marcha",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.3 - Mapa de lo construido y qué explorar después",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  }
+ ],
+ "creado": "2026-08-24T09:48:08.586282Z"
+}

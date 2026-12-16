@@ -1,0 +1,173 @@
+{
+ "slug": "estrategia",
+ "nombre": "¿Cómo planificar la estrategia de tu negocio?",
+ "id": 2680,
+ "imagen": "c9fd410c-feb2-40c5-8e25-092323e0e966.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Análisis y diagnóstico estratégico: ¿Dónde estamos hoy?",
+   "descripcion": "Todo plan tiene como punto de partida el analizar lo que sucede dentro y fuera de tu organización, no podemos identificar con claridad el futuro que queremos alcanzar si primero no analizamos nuestro hoy. A través de casos prácticos te enseñaremos cómo  establecer “el escenario” en el que opera tu empresa o emprendimiento así como también “los actores” o partes interesadas involucradas que te afectan o a quienes tu puedes afectar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Por qué, cómo y cuándo planificar estratégicamente",
+     "duracion": "0001-01-01T00:17:23Z",
+     "token": "ybi_Bl88rMbHmTUMaojagh1HfvbDO0nnJxmL7LycbXoFWxVMrIGnRwnhffrwOCZNk8XcLPxDPiTLVZh_Ht4LZ0UybXxuGGryKfNCn84EU-XbPfDjYO277XEiqj2D_ZyRBryRxrsO4UlX1w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - El modelo de gestión estratégica y operativa bajo la metodología Balanced Scorecard: ¿qué etapas y componentes debemos recorrer?",
+     "duracion": "0001-01-01T00:22:52Z",
+     "token": "TaGTWvKCcWCao2SGtd0jjjZ9ocssAPn4Mi-coMYJVy8ZhM5x3g_gpARchoerzGrDZsdkEWejubU3ceYiqiySYws1F8tQubqlV0anFyfDJUzM-RQ4qjTNHeCLVYjPoMOn1aUyudPmdFHMoA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Diagnóstico interno y externo de la organización, ¿cuál es nuestro punto de partida? ",
+     "duracion": "0001-01-01T00:22:16Z",
+     "token": "XDhFldBtVgVBltPn8ru582HKkP3Z5QJGt9AAykOyqxUZ2-Ew7y8gRcMbvJaIy-eUMVTF_-oDa1iS4rfHhxlzK3sbNvTjQzXKQDdpnki1hYDLfF6SH14ojmWMiZxvIcVyvC_GZLI3PsHb-A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Identificación de factores críticos de éxito derivados del diagnóstico",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "1BvAGiqdYNLyWySTESnZLbllx45KVR8rGiIQcGWO7_tHmktD8mhyUArRmP9cMfBLS82uAu47NV_AmymDaZ6kNctb9srU2dJgXxRVxNfHMp57jv8mYKKmMb_vMEWT6fA8pU3wja5v6gwrVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Análisis de actores o partes interesadas, ¿qué grupos de interés son relevantes a nuestra gestión estratégica?",
+     "duracion": "0001-01-01T00:14:31Z",
+     "token": "HW6TwDuWm9CqBIGDilckd9SVeyc-5w7sNZpzzi9OZuMobbAeuOC6RIrvtkKHYq4GLrDiz7q-eO4RVX8_DmLkUIQqz58DKgELBfh34OQSP1E6nxbhIJsLcb5qrHrMBamvbsmJ6OupjN5tkA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "El marco estratégico: ¿Cuál es la identidad estratégica de mi organización?",
+   "descripcion": "Cada organización es única en propósito y meta, cada organización posee un \"ADN\" único. En este módulo  a través de casos prácticos aprenderás cómo determinar de manera clara y puntual el propósito y razón de ser de tu organización, el gran sueño o visión que quieres alcanzar y los no negociables que guiarán tu desarrollo y crecimiento. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es la identidad estratégica y cómo se diferencia una organización de otra?",
+     "duracion": "0001-01-01T00:12:39Z",
+     "token": "4-HzLk2ZwXE0KmUxQ4DXl94N0x1-XB1D3IeFgAVV1mEp2Gvv5Gizn1u6DsU-3X8_xDhBLc0gVLN-1iXHbf2hFrv3aGpMatoU37PYR5ox1DRaM8Ix2MxioP0gjbkoBnB12oM0wfA7Q8529Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Cuál es la razón de ser de la empresa? Definiendo y construyendo la misión estratégica.",
+     "duracion": "0001-01-01T00:13:11Z",
+     "token": "jfwRvqCfv5pMVoDHrhfFnS_b9KycKmasSH1RFtV2BlHHOug-mpDgBWHtpJARGDDev6KbmzrXG4wX7MCZIVCdmYu3xevXSrBbYCsQbim1WXnjLdJFQyyVwMuAtGCAge6DWihmNPZzZ8EdCg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ¿Cuál es el futuro deseado que se busca alcanzar próximamente? Definiendo y construyendo la visión institucional",
+     "duracion": "0001-01-01T00:15:30Z",
+     "token": "5ewIneXUYeeLKubQmcP6ClSE10mhdMlK44PVpWubJbsQ_jrhUic7IDARjIg3UB-v2CRVagL97zdmA7lJf74-T-FvFpgnjQgNdQWM0lv4FFmuY30jjOs8ut7jE8VqMfi5l6qDb0s_NRwX3g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Tipos de estrategias para alcanzar mi visión",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "k4U3hW9pHufGYKaF0zXITooRe8EauM3YIlveGZVAbOkS2L3SvLQ8_NBNJKip9hYvNOMio9xIvz2MYzYYDGMLK-2438n1nZP1-KZTl6vqCNUiksr_8qAmN812sEY7euoOzVd1zPf_SnohvA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - ¿Qué valores o códigos organizacionales son \"no negociables\" en la empresa?",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "3kcSG2ORp6BtObcrKCvXjGOUIvFp40Hr4NkytqHRQwJMjj4iwSypD3TChRayZrJubSuyc9u6gTEiO4Wv4bNN7l_AF3phNPwYryIBovQ4ZKOg136HkU2mnEses4ksZoFbcv7GkwIwpwQNDg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - ¿Qué otros lineamientos hacen parte de tu identidad estratégica?",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "5m7JYf8vBFnp3cnIvSFbnO7hYBTIphA8YSTZAGKZGllWR8qPdVcN1Hd4jmcKSYvLiV1uqljFEnTi0HtDPnGWm1wiV5ep3fJbjFH6c_8KohYQet4f0AhUE6VTMnX88TCefBiyJ296P2NpkQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": " Construcción del Mapa Estratégico y el Cuadro de mando integral ",
+   "descripcion": "En este módulo aprenderás de manera práctica como plasmar tu estrategia o plan de juego que te permitirán alcanzar ese futuro deseado. La estrategia queda claramente establecida cuando esta puede ser representada en un mapa de objetivos estratégicos y a su vez construir un tablero de comando que me permitan medir el avance y desempeño de estos objetivos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Cómo construir el mapa estratégico y cómo operan las perspectivas causa y efecto",
+     "duracion": "0001-01-01T00:19:52Z",
+     "token": "bfBRkztafchw4c_Drqc8Wav-1665-_zzGPNtPNVfF3jGLS_RiuQb9zENIkFZM9lf8q0F2iT_Kxv6yIS2DQyHFiZdRZVgCNMi4bKJxW7iUGWfA5T4VFSmujuOVQVdd0qQ8PO8-cByAurbvw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo definir y establecer los objetivos estratégicos",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "0pHmR31_GxpqOYdXmeLMDj2BwEd8mwTxc7CNocq670MfTZ7BeBbjspEsijNcXtM-Md3QWLRIG-DHovwloMbPOogThjWT9WKjjYbrqx64ahz9UoPmDxPES1AT2YcEewwOgss99FP_BHsPdA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Articulando las relaciones causa efecto del mapa estratégico",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "BYi80hGkIIp4Ncc8brQD0ZAEgtqQdST9BM5iQzk07koQKeT5pL4iUqBrjS8nVTg3fts5tDiCg06d7mKKt0yNzDqvPEETgeNzxJaGi0PsuHURrH4At3BxSvnxMs-1p857AHXMTCgqCH6MHw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Tablero de comando: haciendo que los objetivos sean medibles",
+     "duracion": "0001-01-01T00:16:23Z",
+     "token": "0cpeefz8nwtq-4KcR_tTTHDUwGjdqPCXqG5pN8YieLV0UOQU9moLXfCfikorzP3LGjqX_b_T6Te7o93V_ayC4zH7pjEOL6qbaGbSZh96J16w7v_a-lVwtPmorxzI27trEAL0R04PcGuDbg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - ¡Mapa y tablero en acción! ¿Cómo funciona el Plan Estratégico?",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "IaY3IeJ-q6RsPo3ZapflPMxOL2752-LFIR2TqUTdcpkNn_mcSE_M-C9qG4o1gQkrILu-VXxdih8Bhjh2p1ObN47hMtXYuL-6QZta47d5uOD_P1p1EM0BEbO7nHqcjMMouTICssYup7j_GA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Otras herramientas y aplicaciones para elaborar planes estratégicos",
+     "duracion": "0001-01-01T00:11:41Z",
+     "token": "xJuL5TkYnu0pov6euVOMgLYUMgqZA2F_xSuiJmZWY4uQ2whytxjZtVHMowD2PoLUESsO9Q95RBfnrY1d50Z4JbSZ1PoIYb7dkePRD1Nvp95yP35G0IQFQEpMmzoljbOW3WkoJBNNxPwycQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": " Estrategia en operación, cómo elaborar y controlar los planes operativos",
+   "descripcion": "A partir del plan estratégico definido, es momento de articular los planes operativos. En este módulo aprenderás cómo elaborarlo, cómo hacer seguimiento a los logros alcanzados y cómo hacer ajustes de mejora continua de manera de asegurar su permanente vigencia y utilidad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - De la estrategia a la operativa",
+     "duracion": "0001-01-01T00:11:06Z",
+     "token": "BQr9qkOdPAUcHik98mMU5X5roXGsvRebBwChVpDH0W75YlkTd-3GGkbzCuYXSy9qtrI1RshLPo6oQ5oudU43-pUp64c3DHwbeK3cRm847boRVvLoovceHDv4cSG9QzV2Pjxio0qI1XxNWw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Cómo elaborar un plan operativo anual?",
+     "duracion": "0001-01-01T00:22:05Z",
+     "token": "1YtkQFEbBkXy2wg1VicA5w6_3MjkrCd_qkz8wQRKd64fJg-Q2tX4bHIlagArqa4l4ZsNqLdzqF5v5sn0NauZqKbfXrd2uzZVOTG622W0y7QTURwpx6PsxDA8lTfr1qscsS0O3LmoyTqBLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - ¿Cómo establecer un mecanismo de seguimiento?",
+     "duracion": "0001-01-01T00:05:54Z",
+     "token": "W1oc4hoNSNsuDgGJ2PgCL8FbHWilzsbH3fkjRHW3IIsXDAvt9EYuzdM8UyWI0fPdxd6Viq8EcIu4MVAzQm2tTamj6vOfMFsgtsbVSFmIA3xTWohjRuKLv3bEAjZodN8aWMgc-tDwREuIYw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Articulando lo estratégico con lo operativo: Socialización, monitoreo e implementación",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "pyuYYyk6Vb6MAjJzKptESXHrXd61dEAoTreJcxKEzo_cgVSGCUsVMAZ7se-ackgXM6-k8GwdPpQCVh0BOdKOuFDVH4DGGj0r7Uy7W8mXeZyOd5VBBGsUQw4rG7VhuY6TU7cEaFq0NjVI2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - ¿Cuándo y cómo ajustar los planes operativos y estratégicos?",
+     "duracion": "0001-01-01T00:15:59Z",
+     "token": "782cXT6fB_UdSifkYgZoVrBDVgHXPAwMJ4jYqPeTEyE8B_q7UgqdkPmm5vGF1p-qUKYoLd-H4Lry-Qus_hHrbZ23TcVapa1vsuk5_BHRai8EJCxFmbOvqnDClI47UJlp5Yt3vyBW5H2yeQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-03-10T21:12:42.681219Z"
+}

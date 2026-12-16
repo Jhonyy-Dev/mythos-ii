@@ -1,0 +1,199 @@
+{
+ "slug": "excel",
+ "nombre": "Excel desde cero",
+ "id": 2218,
+ "imagen": "506ead68-9257-44c7-8ff8-2d0c320b99dd.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Familiarizándonos con Excel",
+   "descripcion": "En este módulo conoceremos el entorno de Excel y aprenderemos a manipular y dar formato a los datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Qué es una hoja de cálculo. Entorno de Excel",
+     "duracion": "0001-01-01T00:12:47Z",
+     "token": "0zVs0wSURbHsxMQVQvnRP4hmBPB9mau5wClCfCqBIZiOYiFi0hr676Q-RvLyS4CPJM-Oty0It9EMdHMm4O9l99aPZIyyoaOH94V6rz6lmhRpxojbKO5b6d7-iOa66OwN82_FOz8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Tipos de datos",
+     "duracion": "0001-01-01T00:14:49Z",
+     "token": "OJmcfokVywHNndDf6qBTKX-CcYBbR68aORqs-sUXak1D5N5g5AoLTULtEFNChTb4s7MdUjl4LwKAaOYUPKFBNErGqPagszUn2dX4dAA_rxWrphTQ_fv3Q_iiqQ5O1hmWf6X-RRE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Manipulación de datos",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "l5N171-guSjK2aFww-qdinL12iiVzoWLhd2yCBlqP8KXU4E-BZcWSabWSXIkfkWsdVNdf9HuEf6Xtw9lYrwFZoKFBP5a5dNS_tqdmPwvxRD-hiHMFcn2T62usszNxj01qvDKIFA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Dando formato a los datos",
+     "duracion": "0001-01-01T00:16:18Z",
+     "token": "3UssFcPWr7Zx1VX-beHs3UqWgHKGHvZIxXGZs6IJbX4eKiou7-r_dCUjCOgXtVMQO3x_IpDzy3tZJ32yIo8cpgE6UMwZqjUKo9qz4pV3xTYodpvYX18FwwnSFbu8re7llvG0CrE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Qué aprenderás en este curso",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "7a0hLBjt84Oa1rW49ZuZZbB-8YoEcVTOtxvXZG59BWpXji3AqJig2sXct1uAGtlmh7IBSSOE3G5_TND-bJJHfkd_8Nj4yzApjHDw7pXojOGfhrg3ihLVuxjv5w4J-q5dqt3L71E",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Haciendo cálculos con Excel",
+   "descripcion": "El aprendizaje de funciones básicas de agregación se aborda en este módulo, así como el manejo del formato condicional.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 -  Trabajando con funciones de agregación",
+     "duracion": "0001-01-01T00:13:54Z",
+     "token": "eFP5lA-tPubpEJHbBwfeAIldfk6weec-TPBjNTG1naAX5laB3WR3GU5kS_EfgoMfvXnGYkybVgaYS8B0y2MZrUGySisWrNOynIGD-1M1vCwbqeISvXQvBITY_Fh7TpcGfiMtUdg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Qué son los rangos de datos",
+     "duracion": "0001-01-01T00:12:51Z",
+     "token": "Nup5KJ_3BRh8FwCTZKg69QaorZcswSpfXtRlHOjJlC2tiRoRCK9-orXcYId6pL_IzS869fEgAc0ZZRQ04HzYFGbTZdZJrZ6hQe91T-5lBPVCYORAPIAcNk5vvnXZbrJLgxlC4MA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Cómo utilizar el formato condicional",
+     "duracion": "0001-01-01T00:14:35Z",
+     "token": "dTQXSBCxv2qJ5DIxSNQYTM9p1yndRRj1KEAAigwarYADR2DsYXG9g8bPWUQTu76YQjPDjF_rVrVUqZF4BgAT3_gLxTQsZvOP-lNK7TER9ouN_nsccKyFU7Nkf0pX_cl4BtKy_J4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Aprendiendo a referenciar celdas con referencia absoluta",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "JSX4FR-CgNu2AXrxbITvCUP_S-XqjZWEdIKXNa-oEt2U6Bd4JUmTNUy0cj7028Kn0Tt-s3f3M9G-lqWkFFCZ1dZNmsU2-2QkF6UytLNRaBXe6JGFkfKIq_4HdUi7GL2EvD9Uwok",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Manipulando filas, columnas y celdas: ocultar, agregar, eliminar",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "50AA_0vkLfDa9hC6fzpzIyxVOHamjWCp492CqjvMdsTboaxFhzQ2UXld67PpvU7EE-BoSHJSqevCzTqNIn7M7eF3Rq4g7GavMDQgKRiaME1K8_E0WRTVenGwihXVUs51VekrZq8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Aprendiendo a trabajar con datos ",
+   "descripcion": "En este módulo se aprenderá a trabajar con funciones lógicas y de texto. De igual manera se explica la importancia de mantener la calidad de datos y la forma como se puede ejecutar esta tarea en Excel.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Empleando funciones lógicas",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "HB-3J3vDOL-hTs9xYJG0EDw3jMECh1mpXzJtrCYQozvbyMmxZdLnOV7uqw8oSEQyTd9UjAQu2sZvfSk3Mz3qgs_Y1M4XUnu6a9mLHid2EdZ8kPVcw8u560uAcIMUqOXdHs7e80k",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Trabajando con texto",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "xidisV5LFqNxLge9HlS7_NmhK1TlVwGhgUie4WlM8fN0hAdfdzeHKgByc1CqamETu4XTWc3frZxaDbNBoLF0CN1ClGmWh4Yjv_e1nf8Mj_I_3HTmosgXXEsrEKg4z7CBmQt3szk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Importancia de validar datos",
+     "duracion": "0001-01-01T00:14:13Z",
+     "token": "vZVZ_R4YNpqW7huJ5ObCfTShHGo0uhJr9VSpmpioNcZlVfJVxnRkVn06C-HAxPRXTB5-BBnzUAcsu0jYcCTWizf9tyxwFxUmBRccjvNbxcQd-E6dot1WWPOBTWPIWXNgAXD7j-8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Insertando imágenes e iconos",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "oPcXNUF5_aYPgTtRzg5hOLb6nalQLT8g8pNZqQONIMMte_xIKnqivWoivnAOnC3Pur95KIoFDXydlQKwmBoXAjpyfuRTeZu5l_qGwY0rCiwEvgE4xER8xNAhn-dxRdn097QyWSs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Buscando información ágilmente",
+     "duracion": "0001-01-01T00:15:25Z",
+     "token": "8BWMMqhYvBqvWLJWp66zNiWjXhtWBF4AqaCkl3Ok4Wl_vwPTvNjjWQMMs1h7QrEn75ktqD-EMQuZSDwPZL5Ithet6pAp9NNnioFAbi8twVQkXc86I0H63GtDB0bFLczk5uR42iE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Gestión y análisis de datos",
+   "descripcion": "Una de los usos de Excel consiste en permitir gestionar datos para facilitar su análisis. Utilidades de búsqueda, filtrado y ordenamiento de información son trabajadas en este módulo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - La versatilidad de las referencias mixtas",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "my-vJkDr8RF7VV1Qyg_zOHcUvUuT1CU9UtZaCcpvFVLHS7oZqttfdqElECRoY-6aca0QtSbzrlvPoouE-j_94-VDgcR_Xyw1fE0BGbb7IW24-QcTBLZOZlXrbvJxn-bC4u52Bq0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Cómo filtrar y ordenar información",
+     "duracion": "0001-01-01T00:15:31Z",
+     "token": "vNdSbke4zAUCLABOwWx4dGwO9dTpblkYe7Cngie_zAd_tNpytROugCqy-41a_rXHpeHsY9vXGGsxdI_tX-RTH3t2BXSQSw-JcDxW50YSdyGJDP1lUlvOjZRXej9EqEcL4kKUajQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Dar formato como Tabla",
+     "duracion": "0001-01-01T00:14:11Z",
+     "token": "nbyrHnsBz-N0eOClrC6CfbatvQQGIa8ubYGYPfP0AFxmstPERj3jjgLWQooY9g4H9L6CVbjfZrzUl_xHg7_AQ1mUxDtPdr6RTAE1dLLMG43SG3UZKY4VpeD_kR538tkhgSQwp5E",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Herramientas de análisis de Excel",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "a4UMa5JtFGONOtGjrcqOcYt_xCUw0k9W-Bpl7VPfX6gZVmXztM7_SgcwkpweSNJIcx_spG5P58CZhpbMnIAtfOHALAx1ojqwsCHl7N9CR4QyIR9qqR2ufWcHJX3ftllYMsINMIU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Facilitando la visualización de información",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "D_nMDSJrIbfZ1LiZmkr7-RyAob37AvciB4K3hyOGibR_I1RSsyJAVhRqChqirvlemfAw_YI_l7b2kCRRLSwDg7Thah2RuZCSGaUTNypvKVcpPH2MNpG3kQans7nWlpBVXWnCBeE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Graficar, automatizar, guardar e imprimir",
+   "descripcion": "En este módulo se trabajará en el desarrollo de visualizaciones que faciliten el análisis de información, así como la preparación de reportes para impresión. Adicionalmente se mostrará el uso de las macros en la automatización de tareas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Porque visualizar datos",
+     "duracion": "0001-01-01T00:14:14Z",
+     "token": "h0XGafIkJAgEBWn5lA0dZu67W7Ra-dL87OskUQpzubQv2JKTbKZkWPRd5lXs-KEIY1C6cVsJ7OU-X4eSS_Rj65d3PnSZOikbooKqoTIbMe98YqOeemIWVh3a-uB7u1D6FM_15-I",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Generando y personalizando gráficos",
+     "duracion": "0001-01-01T00:14:48Z",
+     "token": "g0WSrg6L8XNXWPWY81p02OuDInzM9KwueirFV_b6V61g0nUNavxNJxTwwEaausmLn5OJXJEcT3goUvgSrUwjNksga8Tfl4sEdsgPL7gYO5bc205o9Y-n5Cbj-LT3uhbrhtw_z5k",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Introducción a las tablas y gráficos dinámicos",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "jQ4JrM61iVlYYnEgdoOrlTJjhm9IQJjtalI9LdmLR3VhVL8yU5ZHEmj7rcpBdNBGAYmylLTg2Q-Ru_hhVvEsc7qQkWxg1BXGEDmAJXV1whdeaIEkJIyEEQgZ5tSm5rDS5bamIZM",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Preparándonos para imprimir",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "zwqyccE6IMz4EFB_bGe1sXun2DssAPAJtuAapO7jAX09Lv2tYfDxONuns5DrxgRmEAa_z_EHRwyYy_EizopxGpxAyfnoGatP0uK_Hc2LOj3L2LtKa8brbpyBkEimeEstBOUCRcE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Características adicionales",
+     "duracion": "0001-01-01T00:11:34Z",
+     "token": "b3lTRNcuxyj-DU09nwDtrp3N2bl0q8bP3UUaI89w1bEUOoM6cRFQ2PnGTS52ThoM2XNPZwpQJy00c_wGIqvUknyPr-RuR4BHlydUibqY3djZRBXpsyER9nEjWrtFE8O_0FtIA9o",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-12-14T20:24:38.517281Z"
+}

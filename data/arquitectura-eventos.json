@@ -1,0 +1,381 @@
+{
+ "slug": "arquitectura-eventos",
+ "nombre": "Introducción a la Arquitectura de Eventos",
+ "id": 6178,
+ "imagen": "7524b475-7e2d-47e5-af91-d82b76b36589.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo se presentará una introducción al curso, los temas a cubrir, una breve explicación de las tecnologías a utilizar y sus motivos. Además, se mostrará el proyecto a utilizar y el impacto de los cambios vistos en el curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "WK0_PDUbRRrSvJ1bgHCNVgSCFFDCZjV_UkRty6Zp3nDTYyd2x_j5MTsKGdPrjaLBTT6-MDYbkq0tXTxMGHIts2ClempikMtHD3YPjyOmtCetmW3yI4m8IhxQNh8ZxI8UKlX8DwKGoptfYyw3fpKr9UL8BX4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Sistema para el manejo de reservas de una compañía aérea",
+     "duracion": "0001-01-01T00:11:03Z",
+     "token": "zwIoTzmqENB5Vy_3zOylQwHF5QjEXmGfQGCcTnlgMkW5KSqeKRAD9Izj38Kt2N8GeFIBbh3ecWN931UKP30pEYBDcw9UaRvZexARvaWCi-gu-nGbelDlxHlX6zdgsiiLf-UtIERRYau4Azavsp7wDHt2w9M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Introducción a la mensajería y eventos (Parte 1)",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "-q2YRgAy5euVPfgj1NcLhvzCk5d8lRIOHWir_XAn-RhWtCqdUvGQMfXYTF4uVgdJ6JFQyiPJr_KHV2SHaQxg3PfzVXTMykLd0oqWlcXajAMSKe2kuvuy1UdxeTpCBqRAGEk6N2JB6h1rp-22mW9CxwYTBrI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Introducción a la mensajería y eventos (Parte 2)",
+     "duracion": "0001-01-01T00:06:29Z",
+     "token": "UVb1OFbvG7ydX3x3Zr6eovVi800uKCTvDkcGUHIXqfzL86CKhRE5aHqNnzIPvDQIyNYDu7kYqcm6N1VhKZh0701Z4VDMFm7Uv6PN4DJtAG1v9Wi9XslYteqGsZl2QG4npMfBpJoIUQ6h1y7FHL5IJqrRriQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Opciones de mensajería (Parte 1)",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "UTKgmA5SFvkV4F7XslSz6R72eQOhy5loukfkIP8BvFGlBP2mYqRN8fBdOleE1GtCrrpYqjU2tf78frpa7NIDJusH_bEAT1DMsY6zIIbCBrY5F2dBEZmzc7z72nOJO0cugmMwQBLL6QFQMnhy65u4r_UByZE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Opciones de mensajería (Parte 2)",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "u4pHj7dQFC4nghlQWZTHF14UOya76t_9dSuzHBg1LILCgnjJUKqhYZHcBoVh3PLlAWy_91TypCSR1Aw6Tjgwiqu6i6g1yA-UhoMj5nN1fe4GjKPT6rO2uPcu4V8Fku0UN8Pd4K9WilfVfdo-uXtIoi58Yuc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 -  Casos de usos de la arquitectura de eventos",
+     "duracion": "0001-01-01T00:08:15Z",
+     "token": "tN9bA5nr6VdX9dXkJvo824Co5XowvBspax2jB5f8b4F2MK9d8DEzWdMESykbO0kAvsp8G3ZXBLdMi7uNlROgqXldqliKAB7JLtrrfmN71Ti7HcWJOIQNEho43jVS00QWVmjPEAcf28n47dmZyKmYKj9Z88M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Configuración del entorno de desarrollo (Parte 1)",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "R8YiKS8v7UWKoXhS-8RVPrfEFnYvK9yd7x5C3V955iIfTkXBEdyg-bVA0ftVZXI8XkY8DUKnopa_ZForFwuMWxFacp5OW9OKxGrEST8w_G0vmuwdIsg9M-8CYG0toOBymBhgoRqnxjHful0SITMfc1n2Jvg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Configuración del entorno de desarrollo (Parte 2)",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "Ath1Jr51EKipnpiyoOhKuZrLpVnEXM6hAsjKDxiwfzoUSjGDlWcOL-Bt3fg-mX0B2exmzT8aKD0FMr3zOvha8397uuLOrLrM910vT8YsS6JAMZzQrIHFFPWj27yrjCQeu7B3L_DMufFcNQfkXPzAO8pj7jc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - Procesando el primer evento (Parte 1)",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "Iu0gpvX_KesuEM9YBji0a3d0uuEo-hwWy0ZCYGYC-SqP51eNW1m8yWQjdmeZryHsC2ICWslmTAIpo4tkWiIp83RJmq9cO_tzEYr5j-gZZPGJUj5UcSWDcQi4CyODbu6E4aXA8FTb6h30Et0tBVIEpKO3dZc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11 - Procesando el primer evento (Parte 2)",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "7d8_Jt2u5F3v2u19K3r7wuDdAwNwnAh2Cg0jSIAtiT5pq9RrgdwxOQaI5IgjhFMPnsTEwxzLzSDLNI-MP9YDyA_fkrbd8DbtzFL-Z3Qb7a6ovDQF1kjpoKHpaGfi39RJ2oi2oix69hb2B9quPgdgfpUH690",
+     "vivo": true
+    },
+    {
+     "titulo": "1.12 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "8v6OrmM1M9bUirxEJtSYpxsBBsc8bPawPj45q6UDvcLHKy4kvyvZ3FfAID1KP93BaEGUoRVMbrfJYaX0zH-qDMuOD2WsWyK7CDCcG4ce6WCVzSDdBbwz9OlrEGSzg0nxvwvWk8bDO9hKoMco5fsPlD2DJJw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos básicos ",
+   "descripcion": "En este módulo se presentarán conceptos básicos sobre consumidores y productores de eventos, y cómo manejar los errores generados en el procesamiento de eventos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Descubriendo los tópicos (Parte 1)",
+     "duracion": "0001-01-01T00:11:11Z",
+     "token": "nCds3MdmmiohRnYWqutL7rSNF14EqO5QjyvzmnEwd6DB2ilLqSQpfOuiXcz81_tXHDrEzIzBQdFYb-zTnfch4Y5SXlz18Vcrv1EnPzk_Yz8OVNRFI794OR6p7pwlEgUgy_88cMc3GmZLlY7KBLaBFdvBUmg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Descubriendo los tópicos (Parte 2)",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "D1F0XPCNwScG28ustSYAkw2lY-pQzRHvY16LpqaHF7xBTl3O95ehILcHiMaCGVohdg-T5-7ko9PZByn_zCE_--Ns2f-9xCYHyWMZ98k90f2DjR6EKKptQUHaMb5jrOFlHkJ7y8RhgHj_vrplSTDDNtAoxoc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Productor de eventos (Parte 1)",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "NH7-9xhGWj3b67nqlykdMLgG0EKKIROP-sBrNqSVhmuw_HLOtHhthVcv0Ee3nvIuguyvP8uhQ2NPdxxLSloOEXWuXHl32iwn_Us1YfzdVeRmA-XFvUjLbp0qiX0OM9Ey5_aHt3CJrCJxc3HA77YOPTe26HI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Productor de eventos (Parte 2)",
+     "duracion": "0001-01-01T00:12:15Z",
+     "token": "hKbiqnqJAVZGPI9GCcYNcYpv6oCfZX4czyHUl2BC3TTHjcb--gkc_AfQLdzY9XWpSZAgkkA-MrXPPTXbjg1lxxTAund5rTuTUDGpMdEg5Xgf1CuvjMwLnp_4LkW4IS2fprJoMvsQ0YgIhE6PmdynKBfeMzg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Consumidor de eventos (Parte 1)",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "zlU8ldmU-0yQAm7UZd6aCWfyYMQAhoLOb507diRdZZ9DB9x4xfHgT355uQEfrTk_SZHx3VGLr1GVBRaG6W1fWmQaNGysqPN-OaV0oDB0Q8bWBZAkImhSkbJVEO0-jf9-Sak3rPl3b4lMBP5rIBmlNVEHOlQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Consumidor de eventos (Parte 2)",
+     "duracion": "0001-01-01T00:13:01Z",
+     "token": "sisavsZbs0AQpDz5zrgjxaQEAyefu5UQry20B0scTltdD4d5PVlvAp7pyqOa9V8eL_9HI0X2cDKKl04IezH6Mzs7kWr2QtdvUgvY5sV3q5zeOLcpxpY6t-zSrsNOat1OXxhDmuqchpVZ56ukL-N-njaG7-c",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Gestión de errores y reintentos (Parte 1)",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "HwCYQQdD5Bvbpb7-Q-_3lGfFUm0nrwhJbdSdEhdwL4Nd8AeGD8uOQWQg3NvWgEmIvKbhKbDfKz9dUycnrpCRaFYijMk8k8wWUGK9zGdv7_wJNkshZ8JjgHlf7hLNW3-yLDT_4sZJtdRr0BvsKp8LM-qcdP0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Gestión de errores y reintentos (Parte 2)",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "zCMk7oBhlRPSCkuZK1ebZ0NXAk9V15tJI5cs9QJIrb7rC36ctcFgWq040xx9Sl2nHmLUTFI_48u_7nzDZoE7s5HSCy9eaxPpiGerb6CvP6qtS7xvPyoFHK4wZ79iHDpIDDFRXB-RMCHYu0HxNJacU-lETw0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - ¿Qué hacer si se supera la cantidad de reintentos?",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "ynOGIyt_4_w-X2Q2TlwQPb3AQarJApBjyeTqkUnQDG7q9_1HXyNsfkTiGkeReqvZw8YQdA6DqEyuaUzdzgiCjho3BZW0Kj8G5PwH0twMmXTYa1QuVIFrHc08mQ03_rTkKRJ_V25WEaKCAj6Z7hzRdMsDDqo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "YyAyg_Pi3GfLYWC_useOP3pzrIhHGh7Hc6BuFaa_VS2xORCcVP4sIHUJKBBlRldFYJTUr78zxx-m0yqzs073ylR0rOGxz--7jwl2rR612Ir5swxFrJjRAWIMtPhPBXdbHTB1QKxcAbc5uhUj-VFFt5WnY2k",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Conceptos avanzados",
+   "descripcion": "Este módulo mostrará patrones de arquitectura orientada a eventos, incluyendo buenas prácticas para minimizar riesgos y el patrón SAGA, que define la responsabilidad de orquestar los eventos del sistema.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Patrón SAGA: Coreografía vs orquestación (Parte 1)",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "-FTDqNwS8iBU0F1NHzn4Os1guNJN2-rQe2V8enCs_3o6JiUT39kgb6boKuUc3mSTAbVVaQHvfVSRkHyZRtjbN-fWAZaSlOAUcqHH_8zXtknpIRr3BEUh-nm2eyqTtezHQuVYDWoZjRFvPSB_gVMHiVen8T4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Patrón SAGA: Coreografía vs orquestación (Parte 2)",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "2J0hZ_VBJm_rQ71aExr9a_-AT3o9DhAOK2XG8tZePpD1MNAhx_AbCmJlGpLOmGc-jNyY1cTrbMZcESuqiFodIsaOQHU3wqYQr5bx-DIYT0NmJW1hILOPCxSHB0BuDjsdCRv_xPxGq950S0wYXcWin7EZfMI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Patrón CDC: Eventos asociados a la persistencia (Parte 1)",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "_CZXU_OvpeJK4ocgSamCEGmTJWMe5lMHiawt-k2PWt1y7pZAYKHHp-DlT10vNmTYxk3ebsRsHtTRR8Ap-CF3swUbRJCU_L6F-CAn1nWQKDZPZ9kgFGNzltf_Ik3Wqi7geNlIrZ60b4Vg0pMDAt3zJWWf-yY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Patrón CDC: Eventos asociados a la persistencia (Parte 2)",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "WxqItQbI8ChrpFkwccWwNDeEOUnv0ADmk8XCwizQVOmzlYsppcGSAKbXfeX2-tKtNGo47xun4j4x1Wyis9pqhmYE9HHIRdVAGw-d1v4-VWNdYUjPQRQsGh9MQ_MWRbruz0Ca-1X5K_k77blE3xvbB9C3u0o",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Patrón CQRS: Desacoplando la lectura de la escritura",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "qmufWrhtRoo1dB0e9adfqrtCPWhSLIJaQgeSJ4WK8LAR45K2jGTxAK38yoaOIOC-RaIk7d7YbkWZ6JRutxZMg0AurKCkmTSBqTraL46f4BAcbJyTXfrUTJzLU7uMV4LsDdz_Z-o0NlQgWoHJnVRADMLxLDw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Patrón Event Sourcing: Escuchando múltiples eventos",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "2nwB9x44S2Nrjtr8ZVPuffM44ELlMoLlY5yXyMT1QbMkB0awfizOZzmB65s-VnjvXkOxOlThH1p8cDxwRsMHvWKXXlsBGKjHx1SYxF3BE9iJhSVg9vf3nlKhNsQUNQu4SOeUdqyWlPlDoLN3FDuPjcg0mJw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo ",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "_7fyg1xwhfVxcOlcg28179jEqMUMb6LQs8KAgLfZ1kffz_znn4Lqi90ARtGZI5KN3i6KExYAFB77Erh4BxYyXSrOZwm8HFlgTAGFogYOqGiblSYzzVWCUlW3dgSQedxYVCknbliWSOIHXNArzZjC5-UnhJ0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Registro y versionado de los eventos",
+   "descripcion": "Este módulo enseñará la importancia de versionar y registrar el formato de los eventos para asegurar que todos los consumidores y productores estén alineados con el mismo contrato.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es el versionado? (Parte 1)",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "vJxjOsZ3xHoLKPOOx553vx3w8wUylL4ElSXIC0_aW3fJ6t0EgBu2MIvbJ275HOwhoUS2Oc2HkfJkIZb9VxkkxdjffiGcM6zLT2G3QPUKRMqV9PTTQ8EZNmSiwEEuvXasVukDiqv1lBjOTZJFUHmbWNXL18U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué es el versionado? (Parte 2)",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "uB3LiOBd38EffdMv12AtosBYUInHyU2fiVwWLXCU0UnfJkwHRTnkrGIdEHrUcpYVk61sIYh8RJfljO3nDL9DQmQPasBzCayCcmTGShL1mCiy1DWbweYl8ctjb46GUE4CC48Nmq6jwgaNS0g3P8Qr1I_0Pjw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  ¿Qué es el registro de los eventos? (Parte 1)",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "q0mviW5qs6ptJk2JuVMywdR8eHEbD4CJ-Oqagwm60uIarTPKE6EuQh6LpMBvPepudHbljP3Md4STrV7ACMoW86U8lkH6e6sXdqDE-KLH7dN8_mfdlpwAFKXIWCgnbntaNR510v3dxcljBnAcLWdPulr2hC0",
+     "vivo": true
+    },
+    {
+     "titulo": " 4.4 - ¿Qué es el registro de los eventos? (Parte 2)",
+     "duracion": "0001-01-01T00:04:18Z",
+     "token": "g2qTo7Rut195bY9-VfB4QBLklygUcDqhvSVe2gVCc2z5jvAigeTJH7LHCRjtQjXsH69QwiUVdsVMaFHfoPw3f4bizGy4JCp5KEaeKNGSOtYkNfVFyfaERZN-ZJs8yTmY5wnq0gBudaa0encnatPsx9uyI_g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Configurando el registro de eventos (Parte 1)",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "ohmM911Sa9tPPtPCsZdWJCSOMHLqcrPYBmQo9BckA_Qkvm4rvIc7exRkhplZgmGLT9ph-xvu7lZbJA46Or-VI3spL_lNwwMQ_FtHkammAlWtEgGsM4rqKpfWdW6etxO92GrOTwqPjDSBa866U6KHpM6qzrw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Configurando el registro de eventos (Parte 2)",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "FHX9RW62vXl0JJqW3MSpzY4tCNBVVpxof5j0QcKd4VyY1RH_1xvs1xqkMSZ139ilahOztw07YEIEo0xSOOYLvIjvC_Nj4Hcz9N3D7WyTdNM4XqbzaYaMPINZbOpneW2MCgXLpqCuv8Uq_BIsrVd8dw94Ly0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Soportando el registro de eventos (Parte 1)",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "lgEB2mSrb7QVC_qCyh8N_ifU6xTJk0vnTUBPxlmzuFF6c2ZozgajWmK15JsXnOCSoVvYq8S_isUZMsbhBZjD4JD3gvZrcu_IkYGEpQH6CnLG_1uw52ozlPvaBji0wWljSuM701tOwzgpkFyn1FRPCmx2MO4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Soportando el registro de eventos (Parte 2)",
+     "duracion": "0001-01-01T00:12:04Z",
+     "token": "BQGSyTtXPpSKAPzeWFutHoqKOOQeU-atIHQOSXsVUo0wco7XweGdJgcVa62H7SiWYKvSxxwT9fcMh_wZu3Y0NjPsmpxCTF08-3XbdRife1r81HS6qzGnGuQ7aK0eEFL270903WaS62BW4bZaWwlagLiTA9o",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "jLZcMaQjC4OhfK0YtTrzeAH2xlPmSGdMcgej0A_MIqVN-625ZMnvNbksejs6m3M5gbLBHqYxy-JVsy-j6Faq-qqubVk8VCQhFT1sptgJzpRSIdUOFfW1iIa6FisaKyQxuA9WcXH0Fp5drgYUyyb4e2pVijE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Probando mis eventos",
+   "descripcion": "Este módulo enseñará conceptos sobre cómo probar una arquitectura de eventos, desde pruebas unitarias hasta pruebas de integración, usando Docker para crear la infraestructura necesaria.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Creando mi primera prueba (Parte 1)",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "wO615-KRJR-W00EZO9XbHLmNBinnA6dFPolbhoxFCss0NB-EmE_GZj0HEDixp22-8sn3mcjI7oZLiZ01qOPfMyc-zLjMpciTbuio5nqbMkbUUsc2u5nIAUKR1SFo5IHhKfPGMHvwb9daKMdF6mNWUtwpIR8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Creando mi primera prueba (Parte 2)",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "zad5klS1-ejM-hoMhg0LkGJ_bKRWli_uGoMTuLtgtKnsO5xk9Xe48zaxn0jrDFwCBLui8Ky9Hjkg59qT2UfN7ZdkXTRDKsP0q-tV4oTEMgOBFdNMBTWKcw0jBp9qyzi-iOjuS29Wts7znGMMZ16FcqcVKnI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando una prueba de integración (Parte 1)",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "Y_YMiUhdnt-Qj17-mBeMT-mozvPEvb4oyvxDTZUFqY2SFIOoC6fb1ElBCWJFJiahMrO4U0HA2ATKzugcUNuEuqvDJGCs_T54T5TqSdVAbNM7Q9tfZwVIOljvzObt8LWvYPIe2kEcIpr2sq3lo7hG0xfgNu8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creando una prueba de integración (Parte 2)",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "HMii1Glm_u-CrujH9ZLY81uaWb6xniUDqe_nQcKLw1GhcLdVNO9sp0ZWTyM6SNWB5fWRxqZkBasfwGSXff2cDt0xrGBI_zDbbcDXLwEd_Fg-y4ZDgbWVuZ_-Ar7Iiq2Gi8ToEhN8-maKfn5aiq31qaBapwo",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Comprobando modificaciones en las BBDD",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "4q131sQsC4fNLzHyF0WHIiFpWEgeKNNqfcjMHKIdTHZTuRlHM6LIa8ijJpbzNcr-VI1ER506FJ2vGqZpnkVXd-QY3VH7AcQe34NhP_zeh9MJYOlUMBVDDGX3hcMtvWJMtw3s-tUjfU8h2WhMEZPZzg9rVSY",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Buenas prácticas (Parte 1)",
+     "duracion": "0001-01-01T00:04:39Z",
+     "token": "MdtmlIHlgi_XzAotGQDbAkisf8XXlFDuantgzMwfeRnZMd_Ay8vSODKppJLizZFdwk1fL9_y1pKZmVa62Hup61Ff6D_FOO48ce3gnEQFAVrJp6l1Z8yCkdpE43mfROtROxzlbE9dPRrPuOUc1xMjH6BRUcA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Buenas prácticas (Parte 2)",
+     "duracion": "0001-01-01T00:10:25Z",
+     "token": "sUG8QvOt22El936iuDBiiWXMIPohBlru0PVSRYb26j4CAaBZDWWUT-gcgrHOsswd7-H1kWygiPwDcsLaaA_LDwk03_cF2hnj98o4LFdVD3xIFJNMZ11v9FhYBawdCuOA7-jGNl70w46AOY-Lgw4pu-900Xk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "9XxqeS2Bf8Y9UgzLPqofSQItBPi89zIBaCqCLWV8dEgbQZE9tlu2ps4lXeDTR17x_JK-ZnfSVO2iD3crqmYi9b8_PQKl6-Io0_9a4i0GpxTxgw_v385P-Uy8xvYW5EHi6LPe8UxvIPdA5Z658js_CVXnLcE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Buenas prácticas",
+   "descripcion": "Este módulo enseñará buenas prácticas para el uso de eventos, incluyendo la documentación de eventos producidos o consumidos por un microservicio y estrategias para nombrar tópicos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Documentando los eventos de un microservicio (Parte 1)",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "EBu0hD1Vn2Y4xRJcdXXLGNlKerzGSEjLiIGA23_J7VepSWwhVQuvEwBKW8zhk2crkKa1zPJpMuw1tzpVE458RG2ATvWrzPshk0QJ1YYEi5VNQGL162sW1_53tlS97PHSE_GZmrKGSEtaG_ymnZQPEk2ih9E",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Documentando los eventos de un microservicio (Parte 2)\t",
+     "duracion": "0001-01-01T00:12:57Z",
+     "token": "nh_7X6hUl9tyKBnbgvrcOcKVtUUJ8N7_AUNCFWZ8g2JbFLXlrK51BcoOqWWTd7UjKSRj2Vy7UeYZ9bIGtKAQCrR9cvTe9jrCc-R0GgUt8QWLAbrrLdWJveBHUVMTzENx0dOnQYTI-8eB1FQPY_4i-nmZOL8",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - ¿Cómo documentar todo un sistema de eventos? (Parte 1)",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "D0gsK3crsLoYFCV5zNtcq8vIBf9YrA7WojMpDXQDbpJFnk-9QkIHwkTXAm_Aqaq4ZGHp_2gH31JcO14pe5VM_9gT58ESf6egtwBn5UA8Nz8cF0-RZpBZbFq8KkoHsBT_Jk9r_qL8vNYhD8jCJpoxqfgsbmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - ¿Cómo documentar todo un sistema de eventos? (Parte 2)",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "f7U6jydKO66tMph2Fnzm804xvW5oe4LEBPTfPGvdJcDsnJiIWWQu3fdzo3R3hT2J7YW6wrdDL9dt_MU4RvVTw1LfY0A7tdMNf1wvWyAUIgIrP6Q0iRqVbOxZAnIr6dTGxhD-HtKm7JUpUgug72aK-eHsLWI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Estrategias de nombres de los tópicos",
+     "duracion": "0001-01-01T00:14:01Z",
+     "token": "bsH6JLXQwIQ7R1MBFIQW4-tVwrdpB2sD1dDhCVcsfmx2aJIdDhP2JiHv3XRzYGEc_C0U1e3fv1PCDmZonQ0oyBehydJ3SGZX4-ps9BCf5Fm2rJ_zbhWPfmeOs-QqN2a8x3Qaw5tpAuLFUg9gmufwcWLma3w",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - ¿Cómo hacer una migración a una arquitectura de eventos? (Parte 1)\t",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "-nHw8sNiDGzHwZdcutGwIZXfmpsK_ABvx2vFr_DA3rGAG5OvFLCcI0NtHY4Bfgw89a2r75_7o9DiV7nI0nnCQneXBMgHcz_z5DGb4hi_1hp-1gNGo03E_wxIG_Kcf_sMAWMWTibf0gUzBWJuJ8CEj8F9UfI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - ¿Cómo hacer una migración a una arquitectura de eventos? (Parte 2)",
+     "duracion": "0001-01-01T00:07:04Z",
+     "token": "ZF7OEudTFWb6MQxVbmL0zlsUTLMdtkgl4SWWipFeMH9GKB-QJvoQjEwl7mube1aM1KcKVlugScqykGa7Q8TgLnLSavFpsgR88GVhSEGPRaHLei03ZJgElB0P2Y6GlFSPlUfwdT21xNVUOvbOcTSRMsV8zkU",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "QJK1mmtpYz7VZnpdTyHLYgSOSSFQH-lp7Wcqn1i3iNvzlo0Kr3-L0FjW2HZZXOrCZ5h8iHoZZxWD-ji-zgFryViuwVS7uS4z8iXqExxqPV91-nzT4kMI01jVkgqH-DlT25m45QLTW0cHosvuPZ7JBhDrkBU",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-05-22T18:52:52.88644Z"
+}

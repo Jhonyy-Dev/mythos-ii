@@ -1,0 +1,309 @@
+{
+ "slug": "canva-ia",
+ "nombre": "Diseño con IA en Canva",
+ "id": 7696,
+ "imagen": "db346896-1833-4829-9bd1-2c3ba7078080.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Inteligencia Artificial en Imágenes con Canva ",
+   "descripcion": "Vamos a ver la Inteligencia Artificial dentro de las imágenes en Canva tanto para crear fotos con IA, como también editar fotografías con muchas funciones del estudio Mágico de Canva.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e introducción",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "3MOKiiedwofwq4BkUIyKYqp1CydLILLmLaPIc3hPws3pBWiMEAaD4Womk3yITsULbx7hoieeo4nGRGRCsurGtYoq6JLW_OsKwqOjoDPeGwaNFMbB_DkuJrrOwmbi4a-EYkvBqSXrRtDP",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Imágenes con IA en Dream Lab de Canva",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "51VKEyn7XpsZmani1rAkv1mwmwU2fUfG9u5mf8K-0DPm26p_nPrFBtCzSpoGLoSPFjynilmg3ZWXm5xsKF60yBwIqe6oXa_yKyztebip8CeFy0JTpmQR8P7_LEAmZHzqgJqZBuCzyqA8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Probando imágenes con IA en Dream Lab de Canva",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "92sdl_3JNhV_gGWXWUJTX6DxValId4vZCoTQep7Doz--AlUWDuqPf7ceWxw1tDeJ670IlgJJ6VDpHzMfZVXPiB8GYDPia9Kx-1Dp4TfE6-udgem4Z_lNmZcTxyuQTiuiPwfavenEJhsk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Imágenes con IA en Multimedia Mágico",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "GEi6xALq3pd4t_srecP1RbnJ0s-AMnZPD6ZuaDtUKC-_c-MxY3VFQiu_XC4FI8GEE9q8GgjgyZ-Yc4vVqCje7b-blDUZf3H8HXaMk9buPciVbSrifWXyWE9vP3AN2BJSBpqBq4_dKFjR",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Elementos gráficos en Multimedia Mágico",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "BcVNQvuJC-A5xA0xRMpv9bKVjYRnW6lxB1zN7dr8-zALDti68Q-EgGwyGaJTyKYvTPnv7jnCAHeNNm5fO3X9hRt-YaDKGXmPQlpgey_xR-Av3cskNhO9gdK9ePhdnhgArEg0UOCqEo-4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Editor de Imágenes con IA",
+     "duracion": "0001-01-01T00:15:49Z",
+     "token": "o-xZ8eUQ4TULJurvumcsdg675HzU4qES7ZtY85qoJ4HFO7B5qBm8mckFcHIsUH9T-yEVoG7RAcTYdeGRmNTWudXz6H_js_5LYe6umMP0SQ169mt4G71dZt-ca7T-ZR1XMBLJj6ZHHT05",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Explora más Herramientas de IA en Canva",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "uKTFVFFat25X56tUIzhKa5cwFNzI0p5F5Kapp8e5U_SKbJT1KdabhWJZVGtHZQWzDXF8fclACG3P8hMy6--b-3uvB_eBT6_snNiBWbjCE968Ty_iNzL3vKzATSjS5Ij4w7iSo_i6Ub2B",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "tWDySpS_tRSuU4XCraoLHUqPjb1kEUK0-oTksFSMP7A7-MvwMDZs9BEfbysmNkl0v4neckn9H5PV0J03kNRSUVxMLV1jKaqdtw9qdKeecaK7B8wz21Sn8R5M65rADNZzFW2Pc_Ud3c71",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Escritura Mágica (Textos con IA en Canva) ",
+   "descripcion": "Cómo utilizar la Inteligencia Artificial de Textos de Canva (Escritura Mágica). Cómo personalizarlo con nuestro tono de voz para respuestas perfectas y ejemplos prácticos para explotar la función de forma práctica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Dónde está la escritura Mágica? (Diseño común y Canva Docs)",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "nCbPwRPYS_CD3UCJvlW3OU2XfpwIfv-Zto-C0TggGvwSBMnZFrdAM_xM6jpiEbnhUfDXo6498jgcwd9We4_HL2dSNVGEx7O7CG7HGTk1py6OZp30ItMTtasuQ-0QufpK-I3qhl6-oPl5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Funciones de Escritura Mágica",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "62KeLFxFkIa-e_JJkf7gTTtZ5L-fv1QFVa2b-onDxtCGLocY6DD_xlSUXoi5muq_q_zPW0Rhso6TFqADV2lM5DQuShNFvwbay-2lWvmYCl2dPmkb3oFdRENTC4AhQ9rBpSk3EtIdN1jz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Cómo crear una voz personalizada",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "69NfsbmMvcTaKy-6hlnqYNdYbiVBM4ERPZ1AktKWK-COrQdtD-IKOLH6DRqJ3oX7mwYYm_KGJ22w7iLDhl895NzknnV30yrqKMkoGhXdGO90D4ac8N0BmRqa4I2ppOK5bZr-jPqlqxcS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Escritura Mágica para Redes Sociales",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "HDIQ52c4MaXS7FxVNNpmggefOlRxri1psXR2ib50O2VBJ__oeUSs1BFO2LAOyZIY-1osLOPtND82wE-xfhyjerUF8Gv0HPDkfqjLoh4Kv1toI2BnizZFOhXIlrxuAR7fzbJHrv_Jxlgk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Optimizar perfiles en Instagram",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "cDgoUSxH4QcxtdorKEk_6yFM8-qooDXq6IxLCILapl-yJIRXymbkzXPqjDMAmmJDaaMCPH_lYsJ9GjSojd1ySwKZeWKCeRG6VeX1sGQQ23OxK9wkgrScJUfEO7vO9KzKwLOzy4M5fHSZ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Escritura Mágica para Correos Electrónicos",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "rz9IlW_RIkXDSFTj5PWmu_RNl186kd6z2DZQP4VXII8Vfq4nOec6h7au943fL7CEt5qx5yiVzu25xCrP9h5DLpSm3eBQvCOeHOZGQRwa4i3bNmUtAXfyO26ZnkNYNU0EDz8g9cR-vI1h",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "wDEge-RcyhpiOJoh5Pp0YKZ4ojWavrKDAloecLMO_aPmCefrijp-t3wsqxucv6sipQrxsTVfKL2LnUmUSmMOnmeKGKoyhlvdnlc8yNWwt1Bu0S-D1CrfnLLVj2SChOYwnhegKPPk0f4k",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Inteligencia Artificial en Vídeos y presentaciones en Canva ",
+   "descripcion": "Cómo podrás crear vídeos con 3 clics totalmente editados, además de las funciones de edición de vídeos con IA y creación de presentaciones con Inteligencia Artificial en Canva.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Inteligencia Artificial con el Editor de vídeos de Canva",
+     "duracion": "0001-01-01T00:12:09Z",
+     "token": "fQm_B0AIBsJs4_votJ-QWFPpmOTq6UDD1G6V1EOE-qSWNTOEOoTxjrsrD1XMN1MhyV8N9dTr50ePg3lOzKjACuAJKNNKMrc8IpBfm1jOakwCe8gcDvdMspWrHniZZqH4gAhpUxx8Raxw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Otras herramientas  del Editor de vídeos de Canva",
+     "duracion": "0001-01-01T00:13:19Z",
+     "token": "couUK7udpRnf3-BVSBcXXHzCLKFj5if4AOYhwYbq1AfiBfEie-3-Fpw2jqRzc8bJ7YJpd8RzlYX7wcZfVOKR5hllVFbxH1Ju1mkefkL3-m9KZwajDJ_Muq5WkslG9acGD0RAJwyg32w2",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación Automática de Vídeos con IA",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "wq9dzgrdR6CHZCaURLgbE0gHtpRv_X2D6Gn3tO5tP_cXUVSNsXe-uk8gOpdLUn17Sm4MN0rXai-C2GSNeVsGSvX3Tf2XTUCKX-LFcWN8cW8PxEYirhqCWRcK5ytMGiOzKR4yCyinkbP4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Animación de vídeos con IA",
+     "duracion": "0001-01-01T00:07:46Z",
+     "token": "H9Bui09W8u4eULJsNW0LwRTC1qcZ-jHMvo_HH1qyYqn7rcoGyL496Qg0imG7Hfa-seUtPvA27ljqegIh4Fx7AIwPZnoTPv-3ilBNiZ_e9lhoEI1KZyXw5jJYCNqz5GXs2r3oEzpUF5X_",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Diseña Presentaciones automáticas y personalizadas con IA",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "0qRq1BeRE1CF8LJROryhYPE_hNMO6ehp4UPj7tI_l0dC9vyaOv72CTniTW3KHHwqT4vDii_6_s0A5brDYYvgmiMO5qSxA83UZK1HooXTq20DDzstx5itdMlPhR_aVzNOym38yiqCrbeb",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:15Z",
+     "token": "qgdqLZdu5aOlDtlfDeSMMyXRP5tMPZUvM8jHZ9WhCSJllsKTVI33X3pFXVTbmB-7dk1SityJ9GqX1FvlRHe4DLuiCyfMrKIIi6kJd6mPGr0m0cdy_w9mo_F84HHt-IBVPx5MB204WnaG",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "APPS con Inteligencia Artificial para tus diseños ",
+   "descripcion": "Descubre las mejores APPS con IA para tus diseños.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Mejora la calidad de tus fotos con Image Upscaler",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "IOKlW2495Wx_sq1RuZRExb1mSwcTfwymSYrheF-nso_zoXKghT-fkzOfOohvbQqZ2r2HUDK78zCW-rkl-Lcgf-lUvRwYaDy07-3TJt5e_vy8cPcQ-6397O0Wwtvq0KhEu-vJdMOWwRoK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Eliminar Fondos sin Canva PRO y con IA",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "_HN9rzPH8k6-CL615XgvfSUZhWnVik7xfOZ_fEXu48xyShqj-HV5fMxXMRt_GcD7Ff8M4u2yO_nk-n0tIzShp88JrCPaOE829XR95dKCviia2Nti1-l_pZZwat23mN7RlxtOi22BJYap",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Crea tu propio Avatar con IA",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "tC0XxLI009gs8OuTBzP9aK83CI56QXjllpm5jO5Gf65cKaekqcgJtCsq7Hk6VKSDIBqBzCTkt-pNTbZpymGokysmnQ7HnsfrvxXhm_rMDM1arHbyfkrry-PYvfLLFFhoZdcZ8MabC4hq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - App para crear voz en OFF con IA",
+     "duracion": "0001-01-01T00:08:12Z",
+     "token": "sBwatyqiSdXyth6v-C0Ix-6M6eK_2iOVsAf9Ud9I-vY2yeaFoDowQ3kzIG5Bae-4HIPqAeN6p8U7dGOiZE0EcUpu7A2NuP-zemVdhYHiVdWcVWd1s3Ucr1x3BO2MBxBn1DQxRUyz6ZSd",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Diseño de carruseles automáticos",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": "ew7X6NAuFMALbJwJTx-HbfnPhCcjrj8tPaexB3u4wo4SV7M_aqOsS-r8r6jm8btPzt7e_iuG9gEUamrqIb_eLvkLpc_Zmdb_v_lu8IlmiV_R_7ouKC0eX_N8vy4wgazXtwkXyEBg4u0J",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:19Z",
+     "token": "lKhgTtBXc7Hg2P8mOor_HUWNXJQaMZM1MonPU9NdZ8fQl-yPeL6ZC0VMcCQcNNqYD8QSxeCCjAr3H1Owm-bRwG7y2wsSj7_aMdkWEQ_iwbfS0_MRooBixsIXnil0vbDvrvlfoebNetTX",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Lo nuevo de Canva Create",
+   "descripcion": "Conoce las novedades de Canva Create 2025: nueva interfaz, generación de fondos, subtítulos inteligentes, diseño con IA, Canva Code y hojas de cálculo con IA.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1  - Novedad: Interfaz Canva",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "ciZk3FV4nv-xS6bDSO-cm0OuNIa71N5e85NVjL-DVLV5_8HaR7RTNCkjVbkmgFPo6O5UukfF_YUmWJAXOSZXhTzTS2KvleOKdmNsHgGkDCnFsSU7pIdG1xnkUeHHww95gccw8xlquz3J",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Canva  AI",
+     "duracion": "0001-01-01T00:12:37Z",
+     "token": "C1_6JeQzGgtJj9zxbHWAL5bfYh-wEHq0HifQYo3fIvm00qnZsrhAB8-IgoGtDhQ49l0ih4-vxs8JPVBQsQv2839vnHw5I0jSq0w369uxgRWRPpF1F78jUPMCm_KsvJ-X1f5RFq5XKIZ8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Canva Code",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "UPO7UReSDUPLJgLAgsyO3Fu1Abv9FX6prueMFC-Y2sRLEkuwpF386wHNpbPdxjU4r7pLZ9ZvU4QHEjCNp8otKR38-RpwtObzXbo5uNbp5LTvQAmpoDOZ5-02w4aEb6sa8v77ANhuDsNp",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Diseñando la página web con herramientas de Canva AI",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "3SYIcY7LMeBzVC7KjhazDVz8juJDb4EeUw6hryo0Qr_2YW5n55X0dLvKvgO9_ylDqLpEHw31rRvSms61EjYm3ilc-Rd-vFIwG0UvjcV8SF-0_q_5BZBTsZxJAwuQgTK8PVbQDeNf1PX-",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Hojas de cálculo",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": "MFZG_EC9sOy08XBtspesVM9fzDPeAPisShXthDX4--ahK8aYRfoWuKpoJH67AFkcM-c-3o5ym4xG4psMI5aqvGe-CqpMhI1XY3FsgXOXSDEIrChrhCbuDnwiYIpfjnOaFRysPjoVkCnH",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "vlUzf-OQ-nMSK4JzbQ80G_Z5x_W2lmAw_hMblfh5Pv9iz34q6jwNEH8Gmepm6KSt5qC5e0vgL3-ve6hPvu4pAmgC1tIE07eNP5pO5nQj4m2_QaiQ_Gk3BX3DaWKc7SQdvxhdRQu7iYJ9",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Clase bonus",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "1UphBKgLp9iAjxygyvfmRP6_Et3gPc-F4fFi9cXsW6S8EUtS14d1QMoG_jVhNul8oqKfnGoASh-3PYaLGFf26M3ndm9j4y-AvLvm9DqWlGxbJ4oFbyeIBN_6E5uVG6VulmXKocc7LPQW",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Nuevas funciones de Canva AI 2.0",
+   "descripcion": "Aprende las nuevas funciones de IA de Canva incorporadas en 2026, incluyendo diseño, video, edición de fotos y créditos.",
+   "semana": 6,
+   "temas": [
+    {
+     "titulo": "6.1 - Nueva interfaz de Canva AI 2.0: funciones",
+     "duracion": "0001-01-01T00:04:39Z",
+     "token": "FWUcIWNf3pWgi47FveLSgmdKJ-7bWoZ0k351786CyTeKb34E1EfjkDoyd5arzpfJLnxPPJaD0336iGtXkAMxI683A6I9pixeelQMEqz7OkJgJuNHO-QPdSPrJ9Tgg__-ZQDSwlL5-hiw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Nueva interfaz de Canva AI 2.0: diseños e imágenes",
+     "duracion": "0001-01-01T00:07:28Z",
+     "token": "eF-PMsN_81CyE6nXlp_GtcfFPCAWk14XQ2wq8exDbOkFQeY4K3qN-uqu7Im43EVmX6bAtJLd_zhr8mhFwgpFQmUvf6mY54PvZ4RUmv-_TPMV_HhJdnMwGcVmrhYm8ujiy1US5oLnSk2H",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Nueva interfaz de Canva AI 2.0: documentos, código y video",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "Cxoe7bHcQkU7c-ZVM_DaWDMNsb3MOayR_hTlH0ADve5XtjubJ2sXepedNhVgcxQD8GJLBRWoHIL6_kmtFloDfeLuL6w9A_h8lwaCDUucOhN4Acc5zHHg81Fce-Dv8Q9tAxCDZDGnrK_V",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Botón Generar: cómo usarlo para crear diseños con IA",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "wfAoawL_EIytxvyT5pVJwP96lpVg_54bgxuASQFFiUdghEx48jDqefipf39M7k-7UtQXY1p0SDn34KpkHeJGruMc3Ua9UVYTxwRmF76bVr3AjW786M1bwcNVkjHyh2TJUBSDQREuTy0a",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Plantillas de vídeo con IA: listas de tendencia",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "scor1K1Cvvp-_h6k2zsfy0xWlxuc2ljecQRD1sWays3d897vqTAFeno-zO6biYvfvpD45g5aV9ZkIk_PZ6Uq5va30Iy3E-7-aKQzwDD01x5zN97nDUt_nWe3KYlWzeLz31OKqUByBD-c",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Las nuevas funciones de IA en el editor de fotos",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "TWlamSITxBB-n7z-sOkjii2Spc8-7scR0fVgLV1hZhhr0rJuS61huAxJG0i8F2suLLE4BFnPvRAWWq5TdtCcDfuj4VrM0QoLwRNkf-WmYosx8_U2Jq0RygkbVMLoaixLtbwB4Q9O7Z8G",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Cómo funcionan los créditos de IA en Canva - Guia completa",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "c7m5dPxTAMBOP3GRHN4OMjJbuC3RY-wensXdPRYvHgeKofK9OrEBYEO-iurfK9pEtXgZimITN65czqrtntP2khfgRdSD2sV8cR4YGRC00J2mzMTxp1WfTd-g9aOc_C3i0xSgsPiNSg6I",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:55Z",
+     "token": "Mkd6GB19y9NzHaZ743N3IpXgAavbvKOO-5xnqFjLmIk7TXfl_yM_nT72JMyzb9KoeatI_OfVn4-TOr8bjKT-8CU93vFPuJ8MNUCq759p5GGnbMbZ86vfB3KjEoi7irC2kXhzZbZBwd51",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-07-23T13:23:34.117068Z"
+}

@@ -1,0 +1,209 @@
+{
+ "slug": "vue-typescript",
+ "nombre": "Desarrollo de apps con Vue 3 y TypeScript ",
+ "id": 3934,
+ "imagen": "7f85dd19-d72e-4e25-98fb-97856147c89f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Introducción a Vue y el desarrollo utilizando Typescript.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "C5ltx8EzfIfgEk3qhOvlbiA_URK12EUfgw2Rk5W4w28kwjiC5rhdjphVmVQsil1XXy4DiDdmlvjEl5HLOvVepI-E2aaNenK6B6Mrvr5Gj4-KIr82mBUAI6ZI047cpFKRqeQpP06k2RpVbLNalBE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Framework Vue.js",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "V2Ng3UCzsAaHSbuxtPc71RPJI1jLQtX1p1XhhzIQHR0p1RwWFOOh-OcIKv8NTimbPGXsAiFI2Sa6ZvnQZIVbOer-R02-QAKVjPBgrdp5JK_-N7aQmJ4uww4AcOqjMyZFuqyeZUJCcsC9JVahb2w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Por que Typescript?",
+     "duracion": "0001-01-01T00:10:20Z",
+     "token": "WMelzalnR_yAltwIxwSOQ5KtxB9APg9D1Ic1TXaAkwXrwEk5UCi4RBa9fiyrc02kz8QdxThQGDzOyB1goJ8QSFhCHi1mrksuDUPne1cUXbEMMnCk5bNxZFX4vj-l5jw94v_uasZBdgfF-GiXyfA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalar Vue.js + TS",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "M-qA9I2KkuN31T-avHrUWlRki8XbvcDRKagpUmRnnG_M6YCdoywlqzyPHCG8qEVvvb5z6SSMZ3eXtiUHuITwaZqwmr0iN9ZwArzg52ReVUhdtvjRRJzQe0zm4soDHjwprZPWPl0C31L29rIJgsY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura del Proyecto",
+     "duracion": "0001-01-01T00:14:07Z",
+     "token": "R5wNdS1Q-Wn5HlWC94fGD0SVGwLjySjdGGPfECvKc6tvt0_yPXRY7Ms6AqgX5KMcNnOTuDcRRiEolCuansTqoKDXT_MlYCJxcpQ0U7N31wG07t522r0lQg5IiaAfBDO4BQDkc1eR9oPQp6EhzLc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Proyecto Terminado",
+     "duracion": "0001-01-01T00:01:59Z",
+     "token": "uSPN41zA7kmup654wjw0raN1GTUZYUyLmKsiSXJOHL574RZWevFjL7CcA_LqeGZdkBlhzMF71ng3NcmkuR-2jbq82XK0sIDesy3snje7xOxYF57I682PwTj4lIoc5mqr6mGDrmMn8dv4cY2VGc4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Fundamentos ",
+   "descripcion": "En este módulo se agregaran los fundamentos para integrar typescript con los componentes de Vue.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creando componentes con Typescript",
+     "duracion": "0001-01-01T00:13:35Z",
+     "token": "BFe6zffJ91_jV6Jnbaul-GDLl61_NKjkPFgmD2YJA2Z-2VtUSISGJi0q0QbCi04tZhOw8m48Eih7PbxERKwK2a77lmVFbuRgPG1Wj9g-PnseWj9oAcA_LBqYW7EcyHZRKqbZ6xNKahqPf0NiSy4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Definir propiedades en Vue",
+     "duracion": "0001-01-01T00:17:23Z",
+     "token": "gKyMHQ2wi91l4C0__bN3_bUQRVaAF6n_6gLovirFKj2STr6RKT-4Etxk4lr_5tYILsGkawfjYH85TFPMwg3fPcp3SU4sJ__ib9TXaBNhJltI3fbfK2KNaLqhQrQJX-T3GKJh-VdGXDKeE-cDq9s",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Modificar componentes para usar typescript",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "GbSM_TK36E9q0JEN1hHHm6lOPy9WpCKo9h6VyQeAgZMgSy8F6Cj52OZjq4kPw5P2cOM9qlQRNhcIaxWO4d3B1SuVXA63HPityK_csFFUqB_GYrzPqML1QhfMsuNYtDfFc8tQvGVKfzK0tmZw55E",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Crear nuestros propios tipos de datos",
+     "duracion": "0001-01-01T00:12:12Z",
+     "token": "qRd_DRUKn2HNsWavzhW70PXi8L6SmJVwrXvRYlgD83tZYGn0t0gCXyooyBoqtLuRZDYHGm1bRib9AeZb51_uYy2TScREnrEpZOtSBgniqkVUXwkOR4dUhaVi47YoiNGJAC83ymLeagKg1_7VTxvF",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Tipado en ref y reactive",
+     "duracion": "0001-01-01T00:23:28Z",
+     "token": "qF6CoNAoE6So8-cBmeZ8lFeNqK7rQXSQx5R-2W-x9a8L-S1krWvMAjfDR87lMUDLx6riW3DwPzn2_gzjU-WXGqxOXM98nqQWNAvwfJ80EQxAER1boZLL0XKJ8YAQuUHbTqx59x_kVKxFTGCvHTs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Tipado en computed properties y methods",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "nP_SkZj2Wyl70j4LAoUH8gQemKhGI1dLdsI0pNiBQNKSaJMX9V0K3QegUtG7p7VYxTNywnELlesSWqYbtlVkeZJqAPmRPuDf5T0b50Scn_zIKC2kTZIJhH1x-ua2KGC4OJYtNiwHFtkhi-DfFBQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Tipado de eventos",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "2RowfLgTyDL_XBBQISom-UKUjxvVao9TELXQ7p8OUw8kFZ4PvghaNox6TwUTemRsc926PGWQ4jcurVPAnJitfV7dJ25TALdPEIhQCCDfjQzlvqj0_AL9ds2TAAG8LTj3mfCa3sCS1IV0dYZvv1E",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "API de Películas ",
+   "descripcion": "Se agregará un API externo que podremos consumirlo agregando la estructura necesaria dentro de nuestro proyecto de Vue.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - API de Películas",
+     "duracion": "0001-01-01T00:12:03Z",
+     "token": "K-XnA1AoIgFJZRaZ-ZAU8ubksCD5SxD3bG3VPAO20Z5shwYjdve78KujEzzOuHV9CaD1_2HA-it0jgHG7pDXiNfJzpsWgBoG2agzhvbRIJVuRylhVpiXHYhDOxCZDWCVRGXG7VnwWWtDMJzOT30",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Crear servicios con typescript",
+     "duracion": "0001-01-01T00:16:34Z",
+     "token": "GrVPbdDnqMZp5ScBdR7RRl7ELGokt_12YqiKNavcYyM8tT_SxSOq99GY3Lllh014UDGceZCKy_x2QfvySz7fEzQbhNQigtLFgCEGult8bZj8W06O_Scj1R_xsyC8azH0hJGuPtKcIbSiJvycHoY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Inferencia de tipos",
+     "duracion": "0001-01-01T00:15:18Z",
+     "token": "1wgbssffe0xvn-Js2nAVbKK-BSfMI5Yo9K863QHCKGD3ODvT7NHyqDU9I5oRaaGko2zmEFUeZAvs8nK0bT0cpdDV9fPzbERP3E7ycAUm8-FZmkeKgbaN9Z3EakIUHjPp5ZZxUgv1b3JByHEcI-E",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Crear componentes, listar Películas",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "cQh_ba0LCzBtzvG2VtUTUvTpb1X-ZOsdTU6u_JtScVOIDrxTT8AotDvrgP6tYzRngjjS6qX6Wy8dcMdoGCcSXyNRpuptWQRuj4CcyfJj7bJTNvkxVnG7PPTzBKlqUW4N_E_XJ6wMZNYAHrpzvfc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Scoped styles env Vue",
+     "duracion": "0001-01-01T00:14:33Z",
+     "token": "hm8eoevo_VNIP5852OIiq_YRFN_5LGvpjF-zaRjGUtmUZK7U4-X882MQqI6Ay2E_s_E7WdjbiInNlbtri9WJVirxNx3sPX3XWqA1ZsYRDarxy6JMtRt8tN567YN6wt9IdOfWulzeh_H2r8ySWyg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Crear componentes adicionales (Parte 1)",
+     "duracion": "0001-01-01T00:19:51Z",
+     "token": "ZJ_YJk2dAYNiljg3HZJh5tEr2xkkFw5uxbiiuT4eTI7IFCQbxm39zMSC7AvJK5cRc1LY513Vp3URRi1aMXzfTHU0SNFh2ChHSSUBSdDkWjLZADL7M-dfg6vPKhCmEmMQL66d1aoJts8LrvRwJiA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Crear componentes adicionales (Parte 2)",
+     "duracion": "0001-01-01T00:14:50Z",
+     "token": "fKABDkhDoynHNMDrJSNBRr2h4-jc_xJJeM9hAkmhODqdyr2CsBZRvfE3cWMYSQ9tsdRIh1yFdpgju9l8nNAcuxL5yWojrWaAkkLWZZn6CWtjgjQ-Nu1LB-oBybPQjTW23-QzkTvaLxxA-oy90_w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Agregar rutas internas",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "lM90gqgtBZ1_c4o7PQWJ4PnilEjIr7WUnIlEaHHpgasCwZsKgrQYAi_1JZ7aA_YQSt_fize4EpZSwX8tLETTAaYqcFna3r67dXK5Irn2PdugYqh7fN61UOs6rLucMTWZgKlbleEaVW7mf9ra-d8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Pinia ",
+   "descripcion": "Integraremos Pinia dentro de nuestra aplicación de Películas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Agregar Pinia",
+     "duracion": "0001-01-01T00:02:38Z",
+     "token": "wbcOJfFoXiH-bhIepoVyEiJhfGcHRzmomZrILoPY6ymUYry4SDCpscBmkuvdopfLK4IA6GVnolluGSGidSO7C3ODqKSc6QMXjBC2Q-7E9W3a27Ow4xqcvfoBPLj9dGswdL8aBYlB2tBTtORPzWc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Diferencia entre Pinia y Vuex",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "d_TPI4aU2NjNa9e1-O0N9vpiAPHxcbL6tL6H91FskHdtoxuxzMXfMIAWBxhi5z0fhajHNGWnqyUUjcPtnHK1rAXZpVAAX-WQEs5ZwMVKIywCLwxWj6wMCvQfaMaUzVDz-VJ9tc2fgIBF-07_MTc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Definiendo un Store con typescript",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "9lAyF7ECInrlp8sWnHbOQ2Kd1YSbvYXsX4fjTHMGdWRkQC4VQsWzYM41cOSwPY92euM1nYYkKzh87T33fe1suXMETMKoWtfKddAeVvy4fhmzs9SMWvoDQn1609p1N4Yy-qIFEy7a4Go8EpP_xRc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Actions + ts",
+     "duracion": "0001-01-01T00:15:36Z",
+     "token": "nV88J12BInpwwe8ieCwNlEl3yIBCg3WKLdpdrATWZAnEKNDG6VgGkLhq8GUlNZfKHPXc6hXFgPxdPLbtAse6-DtlIpjuDj5HLJxTL9gjP_Ty4bRe53YZZ6rLYO0PYD2JH5akYMHy2SWjdV8Og6Y",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Getters + ts",
+     "duracion": "0001-01-01T00:18:30Z",
+     "token": "rPDxn-kmKBDUevOpbPERh2E7fQjp2PM1bxmVVJ2DbUUbpQimamtEF1OQE9PJGDdDI9Zrpotb6paSlhgq2QbCVW81d_b2xglOr-EMa-78AvigJFoYRlfd5kulV2kWUt4ORVOM2qm2q6x2WGwsQdM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Refactorización de componentes",
+     "duracion": "0001-01-01T00:16:24Z",
+     "token": "tUvT06-8snwmc3K2lcWlhmGr1ah62JTE4w5qNu0tXrCG0t7kpgB2j52nQKQQJCucsm7zqstSc5H28AusXeiL5kgIUXRFOPBROQ1CcNOoQNb6VquNID4Cj8Y5eyu0mEGQZG9BH_byCkbRo9XBrPY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Build y Deploy",
+     "duracion": "0001-01-01T00:16:57Z",
+     "token": "C1S5-TONIabvT8pI5unTlKev0McosOYF1J4K_b5AFEBIkeOUTMuGRyDDz4yfvLbSrIKmPoH1o9lk1bsJE3i-1JXHIF6ehN-6yH28cFPnB8j2WmddKGFeQTlL4raea1TWHfS6oc445BQXpIZII8Y",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-12-22T18:22:07.155322Z"
+}

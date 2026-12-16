@@ -1,0 +1,183 @@
+{
+ "slug": "apis-laravel",
+ "nombre": "Creación de APIs en PHP con Laravel",
+ "id": 3903,
+ "imagen": "8f0b773e-25ea-49d7-9a98-b68ad43eb16f.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Preparación del proyecto",
+   "descripcion": "En este módulo se centra la atención en instalar todas las herramientas necesarias para crear APIS (webservices) con Laravel. Además se da una rápida explicación del API de ejemplo (API para un servicio de delivery) que se desarrollará en este curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Previa del proyecto final",
+     "duracion": "0001-01-01T00:01:35Z",
+     "token": "H3OjUkP0EETWCA2MAlwOgCKF8uNejDe0DccsXlMOrZfk-4PHc5MPbR1OmngKGJvU4CfO9UvKlMdkSoWXw593DJPRxfPwgxUPxoH8WDBFvwYsAkg6ex8i3IApYgXbntXQ_a-fcwfSLTUqsXHs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción y explicación del proyecto a realizar",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "cK-PG2IkSYafAJxjdAXM8sSyLoh9gcr8TDsxxQkmfc5iM9_Klld51Dcu4roAplxleSMe3JGIpXpNkzxJvY1B10uYYBSLTULRFLSUFy4cNcgVXt0pSBo6cavK12RT_KK52AkS3BzV0Lh7H-nP",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación de herramientas para el entorno de desarrollo",
+     "duracion": "0001-01-01T00:02:09Z",
+     "token": "XAb9px47dJ7prO0sOMx7LwLnxyDm_7UekwmkrDCuaJB_PXkW85v_ajhB2d0_Qh9ci5UA7CLaWOY9lof7QsHJEMv2RckVpuI7KejZEi0lAxOsvh1sHS8sQisQ9DKHGh-axnAPZg7TlkcrbKxN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de nuevo proyecto con Laravel",
+     "duracion": "0001-01-01T00:13:44Z",
+     "token": "pdPu3tkaPL2ZslMtKKEgrXUD0lkjssAxQyuiCbb1oP5dJC9GEilD-8t7VGzkIm4djXXHn_hhRGOeqUR3Lyh1AcJ_avY0OndqTbTNs6z9vIJbVrLqecLzI1CcrMcnxfdrhxe3tGmIrv_QdUMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Introducción a Laravel Sanctum",
+     "duracion": "0001-01-01T00:12:43Z",
+     "token": "8kZTA2VG_KLfd96FXuE9zQK2DIiLCBlM26Nie9O5LBS0O-Gi_fX0EVLhcg9z0pN18czfec9YRJ3Mid8qurbzkO-zcDiKCHyxgOTOCWkDNCwW_6k-Ip_087DsUade2sLV1jczstc60Ji3J5F9",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Primer end point del API",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "Aik0b8tl4hcsTyZDIureRiyQPEYi-cHKtuGmNAFKTAQP5W3jNcC_16JjksGUzDn-SkhJ7vVUllHCUPF9M96lLIK7QqIyj1fqv1VOiA4CmmejoDeGoAdpGuCtI7_j7hY_0SncwfDtJhkd6sws",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Autenticación con Laravel Sanctum",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "DUhEOFwMgkBuPrQ6S1jT2alT3Vhx1mWksFvyhbNvVWghIs6T_1P87-keDCsfeRoKP_OGPDbFz2fN4v8lVTUs1bU-anpCCvmI4EZcJPTwTHJzcVj42SUSpzA9lpR1Beg-HJ8KvslsYy_2mgOr",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Manejo de roles y abilities de usuario I",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "D50sKAokfcLZ-FTim_YkbyGQ-ZMuYMCxdRDsZOgkmPS93rhecEY4USRQ0f1iav5h69vr-gwpqXL2O1KR5tGoTETM5fVJBXl8C6z6Qc50gyfhNd1ZXUjBIm5Uufy4K6B2OXP9pmIXNdwmKf3L",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Manejo de roles y abilities II",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "b9aGpE0YVKmxGSJwinWdZURDChiScY-vZ3hxAxANzVtcJqTD8XyYh8ZzLnS_NxXLKM4Lsqk6E3JTuZ9qlqlli9QN2S0lgt41xaJQXznPEZrb5WVs85FeKXvyivaAmBEGTJ2S69gd2pDZceAV",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Endpoints para cliente ",
+   "descripcion": "Este módulo contiene el desarrollo de los endpoints del API que se utilizaría para construir la interfaz del cliente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Listado de restaurantes",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "yL0Q4kSDawE4iQKNg95jsXaHq1VhNoRb7uDDb_8FTCUaJomCqGJR4PnuXLOWgy-b_8IeuWusM1tJnet5ZtwIItA2wT0-2pjC1hXx0Ns_E-AifZS4M-rz-PsebBRnEpzm6u7ZN-Pm0hrzLKEZ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Agrupar rutas y variables de entorno en Insomnia",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "dPiAV1IOsALPhsj_Ox-Jak7Gc5kyxPL8YgCcv8SUAXoKYc4vl9MwAAieiqbZeqdJgBVl1BvObJP7nIQxhBzA9FNDHCLAvWEXPDQ5iRaBAMS1uKVNvhQJq7LzK-5MBaKamkUgXPFgGnBbomIT",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Filtro de restaurantes por: categoría y populares",
+     "duracion": "0001-01-01T00:13:42Z",
+     "token": "F4o4wLwop-laLcrGzFN7EM7N61g0jmcxWtTzH8iT3N6J75MAtn_YCsF1-x74fLw4w-VDJBubMWPIx76dCUKZzqAZz11jV2vg5Aem2gg_Bdr_v-2YpnFGLZivFV-HuYVq868Q_UKegZp0iLMv",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Detalle de restaurante I",
+     "duracion": "0001-01-01T00:13:39Z",
+     "token": "0ogcYkB0bbgJMw6fqcwBAaTTEE-lyTypbQm5ew7lNDeQjVqInO5HQSeBzDRxotv0qBAAbCCO7rk6MckcmWi8zAreauWlZzDReaUELrWBk-P2kU9A-EqchZykzWaW2GUiHbAaJlrE6wgQ6ilQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Detalle de restaurante II",
+     "duracion": "0001-01-01T00:14:15Z",
+     "token": "F-6KZ5u0Z9r3An88Bv1CKYc7gTN3LDLS3NQiPFyZOObKuQd7qnPAqpDPMmj-gqNRByd5zcELtJPTAMcvc7Np2vo5SzkJI58eECwMTJyiNj4dRoOCUoKnS6hZOoGz3FrvDyE65bxGcjgOjm_I",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Detalle de un plato específico",
+     "duracion": "0001-01-01T00:09:29Z",
+     "token": "ldUorL0E7LL3b4yT8aN7DLpQJvBtER5uqvOTQAtk_CNrohxOpt5XaXXfSZusWZXGdAcjKGc19B3mjevFJVW9pDHhiE7diLheK5hpb-3CwwZzsvL5VRHE3DfuFijSckm-3AYInLDvvqICXLMt",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Carrito de compras I: Añadir items",
+     "duracion": "0001-01-01T00:14:23Z",
+     "token": "Gkh6Wl5QHsOp8PHhda311MXqf4ZXMCGtSZ7mDQLUKRqtiAVN94XkgXCyRv44lHDIESBZnx5G2Htkjj0I6T3aAy7U3lEZlvxpaW6nE9batWZdM9aCb02tcB9jxmOJwdu65gys8WGwfKhN_3WO",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Carrito de compras II: editar y quitar items",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "9xbUVLkA0hBYUOClESpRWcPaMsdFuWqlfqXUfv8PsZmCkeIHAptgcuakwTZsgJnZcLjDGYUo9XCrEPnRL4HrOiESe_bezSgewZ7pAqnsUrwEtPleHbItgUEB131jqB-OQCOLbw7ayuMu7TWi",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Validación de requests",
+     "duracion": "0001-01-01T00:06:55Z",
+     "token": "f6P3rHIG7i4uxg7LY_ytbwKtyZK1gDU0w4l4eElmZrgRBjHaQndI5hKLZAP2mXoesC3R5AVZ2k0IaLOn9P7St2CNyMziuMxwiLSG_baXKLJwF_7mzjHd0OWNlaIqkefDzgklJvzFrpF-k59f",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Creación de pedidos",
+     "duracion": "0001-01-01T00:16:46Z",
+     "token": "VoWT3V4y-mu-C6krGsgRAEFHgftwdmdz2VKoU2xwvECtdSdngwNgw8WimbQ28-ekJSsE-ESJbUhNru6VCWF_PszpValuVWKu4f7WoGrdXCzFsbYbbH0LcpR8M2CQGvkLIoLiZnImJBsIcgkn",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Endpoints para repartidor ",
+   "descripcion": "Este módulo contiene el desarrollo de los endpoints del API que se utilizaría para construir la interfaz del repartidor.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Estado del repartidor",
+     "duracion": "0001-01-01T00:17:22Z",
+     "token": "5-uDCeS6m9LFQdVYtRyC7Dqak6eY5_BEyOcuXGPU-kx09YlHZBIpr6yOPcDJTocIoeT1yuOnpIgJ0I3vMeI_U2tSKAyssHv6UqvPaZAm5uEF9jtVgKOGMDcpZXQpdPOGgyt7tLYAJjYjRaMi",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Ubicación del delivery",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "Sq9zcOsuNNn4aJ7Q_8awrxROkaEoPkIYnTEhgE4Aw7WX8gZ1xqWE9aVosAzOdk2T0EFAeOysbjA6y_PYeU-Sbl1zbdg8Vu1RMrR0M2Jy8xbiGZFGaRNvVeRCp041YXWN0_W1wDCcronT6dH1",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Pedidos disponibles",
+     "duracion": "0001-01-01T00:15:19Z",
+     "token": "-3U2j-XQc2FGRfRD25xWh5R2q3F31Go6ASKhv4zGPt9N6gYFMcz-hDdBMs4OJHC5HL0q40BPF-Cga2x4pvwCpduO0Jhvk8zGLW12feEjPQ_bNL8_2zMSfpx-lMNOGffg8gkypBUiU9P4Q5yx",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Aceptación y detalle del pedido",
+     "duracion": "0001-01-01T00:14:55Z",
+     "token": "5rA6mBngLW9Fo5uNipq_1Xad1xilWd2BKwcRSQdlSpl8wHigMXVv6BYU4zZT06NSrnsJwG4Eww3HyOVZRxYWGPhtddz_isUKVsL2K0iduArIsQb68TsKvXOpHIabE1x4nzxMYKYPcc0fQn1F",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Cambio de estado del pedido",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "nMxcq8nRq87FCmwGdaWCi5-FWHlYJiofWnIUq7i-wEx1tSpUBhwQbZYUQbbrbzg0AMsiokzw-BgzkP6sr_qivuvQLn8Kr_r03GR49WlDm0CoXtbOsOc7CLz9JTMXL6T5pEEz1PGY7ZPPpaEN",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Resumen y recomendaciones finales",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "dnCIzIcAGlEOVDpIOU-4YeEJ5AqXHdo2eUzYSKGoxPIFEsQwmi2YvvuuS7Ic2e-dfk2UiSittss62eeVfhX77qXH1Sx8OgvvGYuMET24nHcRXBuip82xva2FEelrCZsVGW4PeAwWrRgfc0zy",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-12-21T10:34:44.051226Z"
+}

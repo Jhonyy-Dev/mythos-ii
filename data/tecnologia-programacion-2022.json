@@ -1,0 +1,85 @@
+{
+ "slug": "tecnologia-programacion-2022",
+ "nombre": "¿Cómo funciona la tecnología? El software y la programación (Gratis)",
+ "id": 1954,
+ "imagen": "cdd6d2b5-2d50-49f5-8cbd-9e17f29e9ed8.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "El software y la programación",
+   "descripcion": "Aprenderemos el rol del software en la tecnología y el papel de la programación en el desarrollo del software.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:01:52Z",
+     "token": "nZwXEZKQc2vi_S8WZBcV3nM8KJNbkCJNjaUw-2_Nqu7Kb06eeD5KfJFVERUe6aswdw7oklLTzWyyyrFRtzLzieFCO3k1tnv57MAunbtROphPUILueEM7suGU_9Qe-i9PRZtMPOHPDI-TT48hbKXQhdpSiO7Msf_3ONlPcg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Hardware y Software",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "MtsGcVLzi7C6XOSGDI_FuY1EUdDRlxWT-A6vl1btBu212iUqfXmw4TXRONKiAtFgis-1bo-4MAQ1EvGl39R_5Z7a-fK7Z8AvU7FBKoGuuM2ZKldSZINcDSsWqTlQcqKaIYLfxt7TOusWOwJmR0pSc1nH9-HMXm-5zOYwzw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Software de sistema, de aplicación y de desarrollo",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "w7QY8N1GK10-fVMMBcPJT2EnemVt_7jnzBNTht3euUesd1Z-nY9Ng4dKnTrcuWvkzo9IoBl71WiMlSbOANPPaaY9dcXHIc5RpIUZ9JnLLH0m-7kCj3THglGmocyVjvFRPA-0fguJ7z7erFjb5VT4cBoYm5sSjWHK-9Je-g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es la programación?",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "KOAASb1vDNE2P5chnCrWMNDTyPtQhLlAsIYmN8mDWZHT8AdVBpazmDFvPeAGCYxCtUOSn8GbFc_XxWKHOu0ombfCf7tBLkCXdLXKUT3GH_mc0Zvmkx_AhKcn_mep7axs2XlOFGBkNNa0sxvfQdHGv1N_euefEcNiwHzYgg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Los inicios de la programación",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "n0RL5UMWyZA-UFSEg41ZxuQFFwghaFBC5sDRkRjsfp-I_xqIeaDIHpMZ0A1rhexIw3a_UNUumP7W0AsW97iv2ppDdgzneTEiOvcEh0-VE8BFfFoibxxSEyLqTKx8avsUfh2p4x2cx4M0othj4RhB6MxbjUUtmpMTJUtg2g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Breve historia de la programación",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "XhuqvQwVUgTJUVnNuIpycwYctWZT8tCZgXww_rfMbj_HM7e6bTkXBbNOlZjwdLF6sNuulealSR7OsAgzIqCzT26Fjz_v5t4oYUARi1HQg_C3U5ejUQUThwgpah_3mkw_BXBbaxBQHWsgMpgXE7FcLOrRoVwA6pPD9gA2kg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Áreas de trabajo en la programación",
+   "descripcion": "Aprenderás las áreas de trabajo en la programación y por qué nunca te quedarás sin trabajo si eres programador.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Software propietario, software libre y Open Source",
+     "duracion": "0001-01-01T00:14:05Z",
+     "token": "93U7MB3J_VqZ1ZL0fyNkTEfSQo5pEc9x9J2f_3hhWtnTDONg7RDEelFZjGdSqHXUARzXOxcRRjm7tvTvIVcIlpDXW1-bY6mp9jq1nMQHSQJq33Bf7pA2WrUhYAMvPRhqDiU4IfmpJIgzMDZtCabyCwIJI5KVaWd5qooHaw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Tipos de lenguajes de programación",
+     "duracion": "0001-01-01T00:04:22Z",
+     "token": "8GVcwVMSnh7ssIC13Bs_3H8GEFSmHn78D2oPFlAiPs1snZ7yT_Y7bXKPFDgBaxfRiwld9aS6AU4cPQp2QhrQxJ7XKddhju-nCQjGFRNL8YoLCvzAukiXno53F8WouwzpUYGtQU3jSzLG4EgnA9LhCpdliXfQInkupGGEfA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Términos comunes de la programación",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "ZOS9yN0TdiKS1jJ4TkmjMcc2wD60pOvE12B9Ps8NbA8PQOL7EfROSSladm84HYh5raFUmEM8-7c2CpLbtB45HpjD-0faV2hJeWoyfR4dP5TO591omZkt69YPipYN-v1uBPdUf1luPsyrQ-lepaN10KueMypKqhpxPiiA3g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Áreas de la programación",
+     "duracion": "0001-01-01T00:13:20Z",
+     "token": "NJdHGcwkz-PLcOV0ibrX8Vpy8K9jXNV3sGS3YytmdsxO05N7Qq9fm763c_d1UcRu0MM0VtNeTuAwpitAI4M86aqjmDtB09JJ5Uw7A3sIfXS5mAT3jsq_R3Z9CNkDW9dqO6Mdw0fdm0h4p9i_tL_jzf9QfPZ9PQEEBNhQrQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-12-13T22:08:29.296686Z"
+}

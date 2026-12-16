@@ -1,0 +1,181 @@
+{
+ "slug": "logica",
+ "nombre": "Ejercicios de lógica de programación",
+ "id": 1757,
+ "imagen": "4f22b6c4-8cbf-43fb-a6b2-0fb6dd2924b4.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Cómo entrega dinero un cajero automático?",
+   "descripcion": "Puede que hayas ido varias veces a un cajero, y a pesar de que le pides la misma cantidad de dinero puede ser que te entregue el monto en diferentes combinaciones de billetes, a veces te entrega todos del mismo valor, a veces diferentes. ¿Cómo sabe el cajero cuál es la combinación de billetes adecuada? Crearemos un algoritmo que responda esa pregunta.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del ejercicio",
+     "duracion": "0001-01-01T00:11:44Z",
+     "token": "yGaW_qVOJaRxhxj5VCQHEFNn6hS6yblHwICet73JJ8TH9ZFjP9g5duA8dpBFmnx5ID4BUmbx-wYKV-gOWbiJhJp8S0nk_e4K3-g83aEGu0X0XE_VCNmDxYM9ssqk2QTriisSlhA5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Solución en JS",
+     "duracion": "0001-01-01T00:17:05Z",
+     "token": "wGDX8p7YzwfRKYViIaBeVbCj3S0aVNkXVnNTpl64zot1t_h_kGnOZQfta8PPfZbK_DgY8xpzKz13tsI4f5G2IMy33ly6GfXu70xj_-F7qLRLpmJnTQpfZNCxzWrHqLdy1y1KglRm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Solución en Go",
+     "duracion": "0001-01-01T00:22:16Z",
+     "token": "oStFvPH3k3pxThd3UHxbuAWReJuwrXHuCYRPA5qvIwW1YiK6sKMQt_gRpVhs3d4T4tF9lM0gYDywDlopE7-QrHQUyGWvqibVIUVuVDF0PwOeZQxTz0Y5TfouQA6VAM9njcaD2PcD",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 -  Solución en Python",
+     "duracion": "0001-01-01T00:14:06Z",
+     "token": "WKpmQtCU8nUGmTtiTonSqcnK1l99Yo3DrdjrNKnkTYH-njWAu9SQ-AP_Lt177iEzCa8EK6C2b2d-QTGAVC5zJCyk7LW0wQE4EBFeizrqzYKY4GusmmMFiSVLJF2cXcDud97uAA7C",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Campeonato todos contra todos",
+   "descripcion": "Dada una lista de por lo menos 3 participantes se deberá retornar un cronograma de enfrentamientos de tal manera que todos los equipos se enfrenten contra cada uno de ellos de manera aleatoria y sin repetición para poder tener el calendario de partidos de un campeonato.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Presentación del ejercicio",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "yOL2TEpn3l_x_MHfG1vGIF_i2-U5qBkrNOfV0A45TCZTZ9AiM8IC81BSoMyT4frvNXHEM7L8GVwHIZhPhK8BjE301ibeICMliyRSnZXtWitZ9wiz6PiE_YId9lRXQ1L6As6e8jac",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Solución en JS",
+     "duracion": "0001-01-01T00:21:29Z",
+     "token": "J9Ro9dStK5kqOk5qC2yQ5CQFyJvoEbKKpdrbRU2RYFuMjEoi6UtWfdkMRbB6eBgnB929vphi14PSj5F4TqS0drf9MhYOUD3d3XjYChK94f2TBYvN6SPmKxvZ9aWoEhnfKYAziVA-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Solución en Go",
+     "duracion": "0001-01-01T00:17:42Z",
+     "token": "hjQn8vVwZMAtWsh_KA_OamIBtGWNXFqINb6rCfshTOTHb-hYLKGVXn8YEiuzrVwOp1ZUKPLebG0p1HagFdmONba-euvvhLgGkmRrEcYyfJnOT6_AR2LIs86bC1rSavBLX0s0Wpsa",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Solución en Python",
+     "duracion": "0001-01-01T00:17:48Z",
+     "token": "xznXI0AJ8xJNCnge23ifr-jtENbpV7DZ74LhOrO4byd9Eex1ZYitrK-iUzEcaDbvXlQDQOfC51z79-2lV5-xxMIbN2WIzR8PEkIuKVqS8waHFDsxOyfaLBfGtNafbFTN0jCLHd2c",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Escribir un mensaje de texto con el teléfono Nokia 1100",
+   "descripcion": "En los años 2000 los teléfonos no tenían teclado en pantalla. Traían números del 0 al 9 con los que se debía escribir presionando una o más veces cada tecla según la letra que necesitabas. Escribiremos un programa que nos ayudará a saber cuáles son las teclas necesarias para escribir la frase que le indiquemos al sistema. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Presentación del ejercicio",
+     "duracion": "0001-01-01T00:08:12Z",
+     "token": "rEuDGUToMbEkukmfMBjEJGlB-odlCj5X7yE1XVSVjlK-k6eZ_XGpyQIvMMF5uhoCCbr33ehCoTN2FvqYKz1q_56AQB3pNsH_jtigRDR77zCtEd9r9C-I-cr3QoxBrDPHBF1T5sX-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 -  Solución en JS",
+     "duracion": "0001-01-01T00:17:32Z",
+     "token": "OYyyr-MgZvtC1zegkC5Yx3c99oeR93DW1PQpSnsgl1J5btKboQnkyg3QHYcpApOrhGD6DvDnZgcq0mS-70qV1eqC_EK3v91FxEzzgWwPglPMvv-jGcmRI85uwhSi_fWAZ6Hi9Shh",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 -  Solución en Go",
+     "duracion": "0001-01-01T00:17:19Z",
+     "token": "qJuW01FOovbdmM65fa-6hOIb5OtBGlKHC4Em_i4uH6WEtSrZRrEIwzKULoPOVJSX--SnSyyfEa1VYaJUBQQVVv7tkMktiWby5qxoX4UvEONzlLwQu8tInA42yRI5fziQolWEfyQ9",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Solución en  Python",
+     "duracion": "0001-01-01T00:19:43Z",
+     "token": "CvHmBsVX7c9giVhAg5SdI4L99QWKQV5AO3xTSkAVgvKrRBJODmTAfnRsoy4Sucz8kdxMyowSaEoEXSXyWZ3Ac36L8gwzs1FxA-5UyVxSW94NyrWlp7riwFuO7sKxtZ9O1pDNkjjM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Generador de contraseñas con salida por consola",
+   "descripcion": "Cada vez es más difícil cumplir con los requerimientos de los formularios que nos piden contraseñas seguras que incluyan números, caracteres especiales, minúsculas, mayúsculas, etc. Escribiremos la lógica necesaria para obtener contraseñas aleatorias seguras que podremos usar en cualquier cuenta que tengamos en internet. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Presentación del ejercicio",
+     "duracion": "0001-01-01T00:03:17Z",
+     "token": "Q1SQRth7a-faON4Q2m8RdD5jc-JogFZEW6ftwoXxUcCMn0snI59jG-MUkJbrPoIJqaYYdq1_ZM2zXWzXz689k73BY8U0AP7jOFVzxcarwR5U_SGa_zxzVEaqSmP1HN4BHObTC5pi",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Algoritmo",
+     "duracion": "0001-01-01T00:02:43Z",
+     "token": "DL4m7XcVGX86maB6gURgMUIAwXGjhDe3lRf1HNCC32pLGkudbXRLXf6UJcbgqWZhdhXiV6DX-qjPCEqSnlB1159aa6YTeaRn0R8ew987XDpp28eG82vAyESAsJmEF_PLQ3kZPxiH",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  Solución en JS",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "iWTNujfuT4a5v6aDzgYjrYSOgwTaO8lmkp8uioXUbMY9WoWXfWkM_B49Fr8BArSyqEKOcocs4jitl9jYWTfDkEHRHSKaAi9mpnDPNEkCAI96l6kQeHvBA0zVju6K8xl_WVs90d8P",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Solución en Go",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "EvMGAZ6019saQ4XTI5sX6iZfHEGClsAOwcEUwc_UcDIFyV7MtNPwap8Khzbizrv0PiDHevlqYU9OWuHfeF0W5vc5PYJ2G9Bpb7Y4_mnramvc4inYKgbyzf8FvCivPN4O_8ymGD4y",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Solución en Python",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "zXGb3MFcw8hHDAVzouNIrCjARa6FoOx0uCEYH_YAw3frwqC6QZLjayf-CFC3INrsCjKMUnToQc9HSKMBnB1K2w-IPS564P62Nce7PUqrN1oEX8gQF-eie5TtJvupHJfqjlqHZlIZ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Hacer el algoritmo de cifrado Cesar y/o ROT13.",
+   "descripcion": "En la antigüedad no existía la encriptación ni el cifrado de mensajes como los conocemos en la actualidad. Una de las primeras ideas que tuvieron para ocultar mensajes fue reemplazar las letras de cada palabra por otras letras, entonces sólo el receptor del mensaje sabía qué letra iba en lugar de cada otra y de esa manera entendía el mensaje que le fue enviado. Hagamos esto mismo pero con código.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Presentación del ejercicio",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "4zPbd85_zhrlmgvuiQuqCT6whvJR1nzuvbCEBi5VJDJ6WGgkIQA84cj2IfaFSfbA0BqdCdMJjtHGY27RX4m3Tt7lhV1rjA1i9GIwD53BkB8tIw_YFly1KVvCTu5Xjyi1PU1LpbkR",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Algoritmo",
+     "duracion": "0001-01-01T00:03:54Z",
+     "token": "SBc0cZxwSPqoS1yFbsdRIS0-tNB68Czj9WCmvMMrweiYX2ZeRfsRzn4XImUQy-OsPGosMdX-dCp2-F5houBtGEfpes4sgEXmGy1R1BDUVLs6obkctNBk8v0p04mlW94_H95UtReJ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Solución en JS",
+     "duracion": "0001-01-01T00:13:52Z",
+     "token": "TQLbSNjvzkxOSBUO7783n7YR4xHRTjVp_-acna55EN6olZszXhtjppWCRSiFG9Wdp1jMRa7XlYnTJWgRNhMnqqVZgn_BwtKz32e_YTS_UkplZ8_3f7kmJs_9r4dduqVaOnj3zUec",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Solución en Go",
+     "duracion": "0001-01-01T00:19:26Z",
+     "token": "t1W-IoNgA8ssNoszW9bsq8RJSsvSeMZKxlF37wgvQ8b8dsBasC8HXO7UEpAY4hpKxpw4tkdnaoB-NFPoGVzObz6xpTL_Ys8BqS5K4Uz9P7IW5-TjyyO-naiV8jy_aG5tFmVdEGPy",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Solución en Python",
+     "duracion": "0001-01-01T00:19:23Z",
+     "token": "npy8-w4zCegouKXfbNLGkd_K-ZShiwFtaFXOh5wpTPJCOaaLrxlgeOejhAKjYhhlw0ol89qnTJ-XjNU4H9OSyLD2BWLcyfgD5qmn5sQIU2zg2C3beOSyRCnJFMdRKV7d8bkBcT3V",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-09-30T17:57:48.603244Z"
+}

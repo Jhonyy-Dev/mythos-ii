@@ -1,0 +1,147 @@
+{
+ "slug": "skills-rules",
+ "nombre": "Skills y rules de IA para programadores",
+ "id": 9775,
+ "imagen": "e0252632-b696-46d2-8ac0-e8b728bbe8af.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Las Skills y sus características",
+   "descripcion": "En este módulo entenderás las limitaciones de los agentes de IA y cómo las skills surgen como solución. Aprenderás qué son, cómo funcionan, su estructura básica y dónde se ubican en un proyecto, además de diferenciar conceptos clave como subagentes, hooks y MCP.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - El problema con los agentes de IA",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "BRyLaXxbA8rSkEy-EQwicdYneK6krMXNDWhRsmuDX97qhftN4EGTDNDeNj9sB-jCrGBxJ-4c4qNND1HkbF02q1G5i9MKtMIcupuSlGZkJs4PrGOYnHpSXY1fkAc1NIvAGg6BZnjfWlE_HJ3dKQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué son las skill y qué solucionan?",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "ElTFD1Rd9Z10jHc8iiV6HUw9K74n7r0J0vEv3AKrGhxusVHRIKSQkKwtAkBRBidXTbMnJi5eNEKOfD0a1iwDGcsvxRnb2Qut9zhx6vaLv1qf4xM6nq7WjfH2VeTLTFyzjcZt9nGIDjDeh2v0oA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Cómo funcionan las skill?",
+     "duracion": "0001-01-01T00:04:04Z",
+     "token": "RFmjOOONCdTxVcuk5J3pZsFiIJKqbA8n6oMBorogFBI4woyxmk-4kg4Xn0lSItrnYqY_qmzMACO3oaykfBOsMfCOOf0oYLrPiuOY-89Hqz4GB3pJxu9AqqUm8UHjEG_YlGEScD1mHNqocrDloQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Estructura de una Skill Básica",
+     "duracion": "0001-01-01T00:08:11Z",
+     "token": "-jwmS9KKYRONtdjvtLKHBH5FAbDSVmpX7jRSkokzx7AwEXy4Cb4mTOMllAtUCwfySJyEuRBbkdV2AvL5Fea2pSsn5eO-imAhM61XwAIKR4769soY0WtqQ58aBhgutIHJhORYY3lRmiyEG5QBoA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Dónde están las skill?",
+     "duracion": "0001-01-01T00:09:15Z",
+     "token": "cmxbcc-vHZh0fiEWmEshO_wrWslxrt34P2qceU5crhxxHYks4QMXdAu7C-h-7J15Yhc_wyqLcVba9pddfYKcgTxyQgy3YrpXkVGzSxMyu25X14u2dUGr9QvVUHhc3YMDhkTtDR5p5gI_FGkS3g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Diferencia con agents.md, subagentes, hooks y mcp",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "0M-cyAVOpvx9YTCwnyaoL-8DA85_shqjwpGibnBpiogKODJRncQGbXycq1o0rWnsm3pPCmzR9fLwASw46zvCvkIKe9mHANX5S8a0eCar-D3MhhkpcD3dg96pa-mg2vsI9fPp6mPbWIfxVea6Aw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:46Z",
+     "token": "Wn9bLaXND4f-ODZ_JEQnfTpRA3CVPQr1aWkS4GlDYvjYwgizph4HqyVjj1zw9rfuyANGdDQL2ksVmWLyqMLRFTxmGWa9FRSem1UAi28fqUx5in1_HM5hlScynypq5i7JhdfZ0YSgniScnQbwYA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Características avanzadas I",
+   "descripcion": "En este módulo aprenderás a trabajar con skills en escenarios reales: desde su configuración y organización en múltiples archivos hasta cómo compartirlas y resolver problemas comunes. Además, explorarás distintos casos de uso y su implementación práctica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Configuración y estructura",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "KbfEjPrRHJBlgNNCKRn1PnXjRZ0NDpOELOnsjciSapPLHrmpZqWDmLsPiRSqf04g9rerldvauf5LJlmBGWjGec0X7Xz_-_tSIq7Vti8qh-Jl2j6BCDgd-kS6JszhiWtQL5ffXTi5YVGyeN2V_A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creando Skill con asistente",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "rhLPx4NKc_DmdfXikOPtF2xXQMy0I9sjZWtO0JUwkjNDmHU43p0eagSVeNkai9iOyR6t48f7eXjXcgy-baGE6PFDWlPY3_X2nIEcO_rISvwlKgmMFupF1RkbMlDt4icB-tXZteAVDHOLs3Wk9A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando Skills a mano: estructura y setup del proyecto",
+     "duracion": "0001-01-01T00:08:52Z",
+     "token": "9dmH06HhFgiL4sgXpmj95rOgIWY95NC6X7Up2x9L7PCHCToUS6SxFtqCYwtavs3O2GIOpwIvRmlkRTW1h7xV-4NcqH4VWUoMbE2Jt9HU5hk2rfK19fmtDbuADnT4EO6HNZ3CXzPV0cLocSWxtg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creando Skills a mano: Referencias y permisos",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "LgmvVLq0Rg6jNEza0rnNL7-1eGTnHp3FafA0FKJhH08nLQywSQiuKrIoU1Ax6AN3hzf1zIDaHD9_ZD_zJSCeilF7fae1hcmgS5NL932qe6p4WEP0R0ZAvo169t5KtwWYS7m_l64UISxH5E8Rjg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creando Skills a mano: casos de uso",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "yrEKao4REoNAf2Za67ENilYFaC7Fuk1OPxCje878505qLn_eYsCp5H5319zchjZSSgQVFqyQbK8vo5evfaRvuhVJ0w01uSmqfBpyhctk1U9S--KLDvEWlSBic5LFlb5WQNvaV_7xc_ovWTFWMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Cómo resolver problemas",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "ZaQ8BIiC9ss9yCLrf74EOrPM07F29D28limyiceWsdvEg2un9IZwuAcUQbT7xuQAP050rdkEHJ1e4G8b2FWpJ8cDInQwk6JPnMiImwxP0b2flBD_VrGmeNYRz5hqdNqWI1-cI65V1uIqYmmN9g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Cracteristicas Avanzadas II",
+   "descripcion": " En este módulo aprenderás a compartir skills y trabajar con herramientas como Claude Code SDK y el SDK de OpenAI. Además, aplicarás buenas prácticas para reutilizar skills y mantener una estructura más clara y consistente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Compartiendo Skills",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "LPZQ_y_D94BsKijYSYywzd22linRfjuLd2ClDmtCbzLgrIBCLs2pPoZNo70FAqHbU494LWmWO3iwzk07YwRjl8vWJEKRwN1BOi55DX8jmSDCDwOmEOvI7H9w8Gw_TXxNPierioaiVQfijH85iQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Compartiendo Skills: plugin y skills.sh ",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "L6H6FkcMvVwVXjk0iUCYpxJ9vleiyAw-P9IZQR1pnhPbwusiR7D-6lVf3rbUF5N4ORIL4rHmIDZKMTELG3_pSUsTuh-XLml0gNmKgXAI1G2h-q5Qgl2gbYVxWNhJFlmqbmyo7gW4Rbooa5deHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Usando SDK Claude y OpenAI: skills y PDF",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "ebQdN81G2gN1yUJbNDmWr2otyXTEzn8V1B6F6vCAjaZ9OvSm8qX1PM8apsQSHF7kkon_jrf9TaOr4HeXRwa0GURVVy1ijPL_uKEU5lG7wxH_RpRnzttEbzARi4y_jGtW7j7qszCPWHr-zdm56A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Usando SDK Claude y OpenAI: PDF consistente",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "G4324-k1m4pSMGajYV3S-FQQmwWQujgafwcnfPm1HWoBQ5WeAEWaByv8MgCInkgUC8JRFQV_uRu35KVa9FIum5N1V1D5TPADCb54EKj3wNKngKcKDGoTOOQnpPkRoBtBLRGGqAF6uBus0qlqOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Agents.md y buenas prácticas: qué va y qué no",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "YoKsm8Mfvb9lQd-XXR8HWOeeckQ2Z8aT5z1Afa2AtzLdM0GVfSFVsD0RhkpM3DRpOCC7iLy9MNnsNQTN27gKyt0_UilYDhVfFB9wRubKxOZTrLaKH_cQFb26elhAJUUggXZgyxb5yRhJJg3JSg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Agents.md y buenas prácticas: beneficios de skills",
+     "duracion": "0001-01-01T00:04:46Z",
+     "token": "RER2EXrrJZkmu191css4fRBfBXfBobjBSqJdG1KFcqBDf5pRbK5d2qTi3-3ee0PTPtvTRKLVmgtq1y1k5A0zFpAAkkAljJyfOz82pVA-A5YS6xKgBnQZd7nUKl6bcndJxemYE928AVujN1jVOg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-05-08T13:36:36.258447Z"
+}

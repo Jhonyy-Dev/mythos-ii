@@ -1,0 +1,247 @@
+{
+ "slug": "swift-datos",
+ "nombre": "Manejo de datos con Swift",
+ "id": 6277,
+ "imagen": "dbb7a392-d3cd-4622-a896-582f2cac90d4.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de Swift y manejo de datos",
+   "descripcion": "Este módulo proporciona una revisión rápida de los conceptos básicos de Swift y se enfoca en cómo manejar datos en el lenguaje Swift.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:05:04Z",
+     "token": "-UnCbg9uFczx8wh21UBxl_eCua3sPbJ9wUXPBX-N5gNAg4NiX2Cc3lI9FahS2dgIag6WPwXw2p4Py18d7v2pWcakkypq5M8KjpgBlfRh5LHOtlUedRueC_c6Kf1zSpkOJX9Scdd2M7mN0nI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Strings como dato principal (Parte 1)",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "hQR-KPCsJHJgCZgyRS0jZq0d7XPQYvKahos40cjMlyqhMwIFN7Rh4GenQmQ5Nw7b0YTeXx4E6xaADzUJBine2FtH1ZqCq-Tio7CajgTqKvlKrwKHMsZcSRDrtGSNqVLIBQbCiQxOAk8jq-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Strings como dato principal (Parte 2)",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "K06BOoZzDyX1ju7OxW5QJUD-o8I-_3lVqg1vzdIPdFZNLsfeXFMrQ7DcVpW8TwltgVoSSjrrr6nIMQ8Xh4ONqOBlYxzzbKxBINYlZuffWwnM7xsawEIfc0G8CTvhAg13TO-Ey-dJE5R7KGI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Explorando la conversión y formateo tipos de datos",
+     "duracion": "0001-01-01T00:12:27Z",
+     "token": "6lwDmSYH8Kt1gre9TAJbb50DPNP0eEuZ47-AZNNPTPkBaitCxWm9U9Bx4EImeKJEx4IDt1dYzUunIl3IIbZMO-oKDC8B-UVgQAw0jN9AUJw0oJKXtZYGHbDG5YYMhbVhWxMw-PmLVcmIwdA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Explorando las funciones de orden superior",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "prIsejDlVj69wZtmEA6vOL1BFzfWqbwqRVqZYu_2zAvDKZltpPpWhzP4rHaxCFPFimrm9Mx7_6iSNgeFomNgajXMw_3zogzE4kuCDS_1nT8-A_WQvJh8gMCn-SQst2JUESxjOsXYMJls8mw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "FvzWbobhK_W-ve7hagHJqs3bVPcZW6-PvoL1dMJy2JtxV4wsDheOjsywldWfzX8VNIr1MMIj2bdgNFt47ue-qphwLMmmH5CQ-dYmOHnEBVjfSRx5y_nbRpwWekKP5X7FIuJPj-6kX9FnPXc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Funciones y métodos para manejo de datos",
+   "descripcion": "Este módulo se centra en el uso de funciones y métodos en Swift para el manejo eficiente de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Funciones de orden superior con mayor utilidad (Parte 1)",
+     "duracion": "0001-01-01T00:07:45Z",
+     "token": "QY53y0yPGO190j6SOY9LkPgDX5sc-sr3pQ-pquWUrYHHds2zucunTB-6hic63h5NRM94Pq4zFRBCAue1Z23PC_dobl8xbaWjkSxoSFeVd51FAtDenXsJSHJdJv8ORYbS96noCjqs5jxt4pE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Funciones de orden superior con mayor utilidad (Parte 2)",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "UUYvOJxEUNweyJEon8icZP2-jfyoAt6E_8PRYVhHL9WdVJEeIIzUJLvVgm96LWC7e1lRoS-hwqs2LFsgBPBYEfqZ938aiKwxQNvk-FuYJq4zXayOxFT-wrZ0vW46M2qQYfi2uEmXshl9fnc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Agregando potencia a nuestros proyectos con Closures",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "sCn8WthuWxKLHiJwM1AQeEj_UNrEWq8bXYQ_pCZulYKzRQ308rLB69AcIaY9WM2gwPhMhMiMicsnZcgzBU3eEkzJwIvG_GlhxeHSAAfB8kqDPYNOmJ0BqH9VsQeEVgk1rC3jx2eo0JfPmJk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Explorando la consola y el debbuger (Parte 1)",
+     "duracion": "0001-01-01T00:12:50Z",
+     "token": "E4IHFvGiaR--OtM37WQoQxwTK0RZUHdck6laF1ZPSUWcn8Xe0r3exm0CYMAr4pvKKEP76dp7AxkFEBlhChcXYpQl5ZDopoWHy9YFNo0uLGvICh7kgxzyXqndJq2JdNAFmN7Q6zeO7Efq6hM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Explorando la consola y el debbuger (Parte 2)",
+     "duracion": "0001-01-01T00:06:13Z",
+     "token": "KtdMvu5GSMVqks6H6D8lxLWI8lV8Tb4d7u5X90Oq3cHCPcwuypMFRPc-vSTeqPYBiJXr3hFWlx6qAyxM2BfWOvYfU3pJrnxxNU0uj8NnHQKPlzlyXxIxSh1Wdpsz2Ak5FP7EIsglKNgvdaY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "yMaCYAD4ivGtfgdlaYUga9CyYYr2wMe0RPFw6oA5Nlq5okNjP69lEPiMgRFZx59rJY7o6L-5Il4E71aWbJSi5MbckUDZUK2TaoZFPg0_9r9aFqaDCK2COVdX6XimaDNDGKoPsU0yAytH1Pc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Lectura y escritura de archivos",
+   "descripcion": "Este módulo enseña a los estudiantes cómo leer y escribir datos desde y hacia archivos en Swift.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción a datos locales (Parte 1)",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "myQ7IF3buiK8ykjNwfT6IkCAGhOZYB_3CPRuemanxKz-f6F5LIX76BwtachOvHuO-UepPLnWCf2xYtuyt5771C0bYs3FfK0xCNUj8yRne-hODHvUg6G3_WGz4TPRJlK_khWFEivbY1zsa04",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Introducción a datos locales (Parte 2)",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "C3bw0dO-jVX8Vfr1bVYHLhk823UEBKjiwMHGVFAoCfx189VOy0JZ7CfN3GhQg6zxgsu_vBG_gV3P2Gv4yi0jzl6sFWLqIBUHv6yTvRyzeNJWy7__mMh5RJ08JOLHES1DlK5b3Mknf-ML9ZI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Agregando potencia a nuestros proyectos con FileManager",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "flCuJXHijqtep5J3S7N23eFS4dPU0cc5_Lb6zh16hX99qlf6KYJVtY8LvDewzh2B8VsJIePSKQEhxlyOcxkBHA44BCIJGA0Pk0P8Gqhss6GcTDhu2N52KCPySLAymDdqZJPeoSH3m8XNA4s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Datos binarios en el código Swift",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "SFUx8ejX5n5F_s4lv_NKQI88vL2C3um-5LIKBDhcm4w-nlEly_2aJq0f4WPkAvrgo7XWCvFYIDzuEobI2RiU6Byv7RQmQVS86zBt0BsVOwJX_5ip-ilb4kqEg4UivC6n1Fy60dE7sElXA_8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - JSON con datos en el código",
+     "duracion": "0001-01-01T00:13:42Z",
+     "token": "VNXSy4h6GjdbapUKCzo6cR8Ev8v0JIaflGBvQEfkfQyxqzobqq4YSQCcDmS2UpK_xGY2GkNjQlNGox50ru9YkWESeKC2GY9NNxdqgTGxvj8bZnKoRfkhfAeIDe9CES4nTSioWh2FmDFOflQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Core Data como base de datos para nuestros proyectos (Parte 1)",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "6Ckkpp4tQs4zra6z8FJx1oCv2uhiT_f7LU5Yf2i4wChz4E1bAXJaoA0BrLkj_Ij2NreRbDIYhuOEk47gEc0HLlmZjlqKpEg6YmNciDUn-C30yh74Ad1oA_m8Y0KXm1bVOWPbiNqNzEaWjkw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Core Data como base de datos para nuestros proyectos (Parte 2)",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "MmOX0rHHPo_b5psdAwUdIx3uWq8m-XkIkI_N1ZokWft3icB-HLPX33taCEv9vFk_bA0vXox9uKRMmowr4wNgEHT0MeLXHo00qxRjRYHhmJMUp3bOroVGk4NEY6NHDrqpUw-gO5CBtoDaw3s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "3gBN7C0baw9ZDu9ja099gYKOX_E6aAFl5LVHAuw_PABW-gRLtzxlKWWPSO3VH1IaZV2Epo9LiA2ynEswCbZzbrjF0Z6J12q6w4BfbUvQdB9ilMNCExP1LqwUoWQ-z2kiPBKyo35qU1ginGs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integración de Firebase para el manejo de datos en la nube",
+   "descripcion": "Este módulo se enfoca en la integración de Firebase para el manejo de datos en la nube en aplicaciones iOS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Firebase y sus servicios (Parte 1)",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "3cGKzqy6AuvhM1Xqf5SEpPJ4Qa91ZJAPW7JchMX5GtUcP7pO8WOFrFjeze6aX72PmgRb_Z4wfVzFVbaZEDBg2HNcxi5ntfPRn66_6SOiRWzDGf8ZFGGP3FN7nuLplJBqPUlht7_vHcT0MdE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Firebase y sus servicios (Parte 2)",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "lw1HLUaY0e21ZkJiAzGmbRAGmfbR72x9j-51Vuz83h0qmv9MPIfN6lYwYQ17_3pljgS_jkego-cRD_uAUX4SSVDdatLntBpPnKwimEv1P1c5eRW_9d_f7fpIZsKkIzVVqundEBRRrfVcgwI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creando un CRUD con Firebase",
+     "duracion": "0001-01-01T00:10:43Z",
+     "token": "0kkhwoYhHkAjDc7D7zL77j1CbHVUWxrZKd97YkUSdULjrrActmsyc-F7E4MJoclMTcN7QiltSuGg5pLVmtJiyFB9cALtK1Fky17sbhq8-atSHp1k1dI1-I68yaZTHzVCnYUoYwinZsls2Q0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - El servicio de guardar datos en la nube de Firebase",
+     "duracion": "0001-01-01T00:11:48Z",
+     "token": "ZS7IFEjWzmzWJtdbA5MgOp9KVwZ-wtrmlXiiA2kx0qGufO6-Sl1WciAJHCd5-T5lXvqZir11_wjg0ppL2ECnu2bZ0QZI-kTahW4w8_x_LxwwIGAy8JPgnYPTZFAcNCfCjm3WZ3RMZneBnrs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Autenticación con datos con Firebase",
+     "duracion": "0001-01-01T00:12:31Z",
+     "token": "II9SqNXZU6JH6ZIUvP1X3nZsrkrWSkwuaPGGhsBjfCmuKXCLajK8T-Z_MxM-2iQwPzVMvPZo_ZaNUhZf_gNANwPlvn3uUb2PVI6pAMU-28tkdJPRYEgz4Lezg3DCP_WnbPit_ySRWf2v_Q8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Funciones en la nube con Firebase",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "2njJJOlUDi_uo4kAcxEWp9dk6KhZ9aaEAqb6s9qsas4ORYyeI0K5m0e_lLEMAHciWq8QFYAp43MBwnBtVDSKz8N1ZqB7YqwDZaEkSYUHdWj29SUN6oxJsB1aYDqXfbShJDaYtpGR7m3A_gw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:35Z",
+     "token": "e1KlHvZGJPF4tmZFEWhUXrQlhW-mm804bZz3VoNZIILYw8LgSnl0y0OGCDYfyAClWlgLG2UNorTyUB2dM8ccQOlviAoUVRHOZds8PSAq1Mavf14CrF3P_dVuGnH6EviEYSWOvmssvdWTe1Y",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Integración de datos en iCloud",
+   "descripcion": "Este módulo se centra en la integración de iCloud en aplicaciones Swift para almacenar y sincronizar datos en la nube.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - iCloud y su potencial para nuestros proyectos",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "v49xg2YFS4mtvRnkkUXC-LukRJ_Zcwa3DgomHEQ37_uRThwRyL-uyhOpU-bIw72ibtbFGpW30w2ia_Lq75wZtgABNs2gInLULxeWewl5jQA7Zt7LKcrH7CP5zuMwNZH9Rc0OD3vEyVcrNNg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Introducción a CloudKit",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "pYWJOvG83bd6gHPjVxwUkX5ERqjSLrqQMTkMftu2Iz6hm9OSgI0CZSJlJ_hSbkB_SXM_m8F95DgN6W_q3cZXp8cQiNZ03lJpkQHhNBhxKLH4yuxzcqUQs6CAWvUhhvcZDcK3LKDcEXdx7aQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Usando el framework CloudKit",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "mzGPJSZ7hHV8bV6RrvuBdiiSuBfK032DGYHAhorhV3zLIRr_0Rcwzw_cgza2I-jj7xK5PCoeQVDtQQZxTxRUtyYhEk0iH9ACXdHdXBI2k71JGlBMb-lTwFiL9HWISTvekomLocKM-qCIXG4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Reglas de CloudKit",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "PvFYjOrk_VQQShv_VhXix2uksPxS8YbZRrYUScZEXEzX6OJRF2U1FtoZgWRyfgqih62nT7n6kVkV6peD22aYfeBbHuGrzqGxwVwL23u8FeYK7oA8wHKek4S88k_MvqzsL8D38Amcg7Svq7g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Aprendiendo del rendimiento de iCloud",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "U0Y_uIgHS-IWKy-KnTqC6qsRPahpbCCwP3MUI6DeV37Wz12iuWupkwoEivLYHNBMFFok1aHIgQO86m5y23ZpSv5aiKekdYxOdJUl_2p00y5XiKPaeDtBzR5IpPuEzT--4eV6m6XHl0kRy8g",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "EYmA9wVxWrk7E-DWLXdO0h8uLLhgkobgzUvcqt1hBpzF4HDW0xSC2R2gyeGHjjW1FTkGJCG6z6d8YjDwnZkrVmpHN6NyQryJlta4g3ZvHnfTh122bVymU6PkLSEP37ubZB45kMmtma9DceM",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-06-18T16:08:26.029258Z"
+}

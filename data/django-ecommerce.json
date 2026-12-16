@@ -1,0 +1,249 @@
+{
+ "slug": "django-ecommerce",
+ "nombre": "Crea un ecommerce con Django",
+ "id": 4000,
+ "imagen": "7cff4aee-8de9-4fc6-b1df-af45de7b0df7.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Configuración Inicial del Proyecto ",
+   "descripcion": "En este módulo veremos la configuración Inicial del proyecto, teniendo en cuenta las buenas prácticas, asimismo crearemos las primeras tablas del Ecommerce y configuraremos un panel de administración para realizar el mantenimiento de estas tablas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y revisión de requisitos",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "NeRdLPJNYai5bK21jIdJKF1KjAEedQ-g1z2xyudmASHV1MrYwOrY9_F0P3RO9Uf3UUXuX_UP_lxjUpbYJ_XBLGMxNYAUtbCxxXlYBWtLGc2zs54mNSoeTNkOihPeVDczLTw4iIV4sptQWYCJn3f9-g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Configuración del proyecto Base",
+     "duracion": "0001-01-01T00:17:10Z",
+     "token": "t1WFDNd9SEACoNaPZdddfu0hCbZFM_DNaWupMoO-m2xhxPJ_IPQfjPQXuh_Op7JPxKgHw_WzhsiJof6zjBOWZUC4_UtsXJRl_zzMXnnDz19f5bav2mt5v87dfG25oXO8Lkc6tpCGAdV1XPYTJMzZlA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Configuración de la base de datos",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "om64AvDYe-mn4v-Nv4t_ds1AjpND7DzXUR-9PzwbnmPakc0WgO6Xwn6ycd0EKQPak8H9jyxm19mJKC7ut0sWpC7qH0HrYPGYw70z_zvn5UyWANWLU5OfeOqoY0s8PbbiRG3H9wGiz3TCFmUxhSI4kQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación de tablas para categoría y productos",
+     "duracion": "0001-01-01T00:14:43Z",
+     "token": "ePprose6yTE2lxUqdr4fxjIA21KvzK5fi_3VlnbJRt9lM41u3S-0LzEXyAkOd1Amy1ag9cdEUNkv9s-SxJu7Ry4jdLtcmROeQ0UfBoAkeIQRAej2FBsi72HokFZ5zXX-KwnAUgtQnvPvHMze-kZKPg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creación de panel de administración",
+     "duracion": "0001-01-01T00:16:35Z",
+     "token": "k3tPs7cgSzHu3lrWWZkApUxF0d4XhBIPGbgYwa5IYlP8DYh4EcLNHh4hNoog01E8euoZ5YCL_2vZW8PxoY5SpADZBDA-ABoUNdvO8dgNmPrTJiHbzQCS3xUcIYIFo8X_RzVBt7YWbr3bD_VP0xEHCQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creación de catalogo de productos ",
+   "descripcion": "En este módulo crearemos toda la funcionalidad del catálogo de productos, para esto usaremos el patrón MTV que nos permitirá usar el motor de plantillas de django para mostrar el catalogo con sus distintas funcionalidades.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Configuración de plantillas para el desarrollo del proyecto",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "utjb-tOwMkK3jZMYfYyud38vjxKX0YCGB4HpGEo0U1xLLf6xjpXzKbRrtPA_pfsT8raAygBFrMSeJkqYefbFJRiwuljX-2Vm08tsSq6zqltc9SVao460vWCsjIj2naQ_R0Lqqfk6sGMwNlEtO5mHOw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación de vista-controlador para el catálogo de productos",
+     "duracion": "0001-01-01T00:14:39Z",
+     "token": "cxB5-o17ZL3JLu-ej0QaNz16A22Ag8vEX1rFj-KLeB_dwX6v2TsY1s8zr_ywudLIdQ1Vsn9-YFya8lGJr03i-l48dVlSL17E6bLts4IiycyMW37cFIYS6-whj06JtY0ECMd3pjN5YZhL1mrSoZSl9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creación de vista para filtrado de productos por categoría",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "rtIt4stwxEXqbldg8-MaP5f3hyeFXup7ozHyZasepK8YHblx01blBuUq9I2kLFL6mhLdS927Pqv9u-cw2dod0_Z3S-klug_PJ9A2VgRpYlZMTSbFWM5G1vRfE-Owy7mnMQGgGitCMCh-KVOAs8KPNw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de vista para busqueda de productos",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "CH259e6DjxXj3tgAxxm0AIm2G5ao0BZrrCxgCtb8P3pc-OPgwVtaig8fDTqzztCN3gNBpBZtQ2HZrYmlfKZWud5eF7-nH12D-SG_FGq0w0E_9gF1L1reRXdsNZFJRtGk51lHVNA4AltZJPya4-soew",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creación de vista para el detalle de producto",
+     "duracion": "0001-01-01T00:14:59Z",
+     "token": "cXjdNx_LqhPwv6gWmm5HtGRxnVb4fBT55nXmajc9AUGqZc8S1ScNTDAh3gq9tPSGWICGNVjBCPW9fCuCWsObR76E2IX5KYiunKI09KaKb3HWhEYpRK7-ukXJ4MQGCPQOZBQjVabzUqz-2ekMmHgKVQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Creación del Carrito de Compras",
+   "descripcion": "En este módulo crearemos el carrito de compras del proyecto, el cual es fundamental para la selección de los productos que se van a comprar, veremos como implementar estos a través del uso de sesiones de django.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación de clase para manejo del Carrito de compras, usando sesiones de Django",
+     "duracion": "0001-01-01T00:12:19Z",
+     "token": "DK0PfwYAJ9MTUlqb7QTFOm8pDNBgI5k_dDFFf-eSw2FUd4lzfeKlpv8d0YQl0drcl_tBEZgjLRCbiDDP11tm6bRwffCoYEaplCC2IKlH1Pw3hv3oO6nOAykGBhNezER_PFfst0judnT_0CCyGgY0xg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de vista para insertar productos al carrito",
+     "duracion": "0001-01-01T00:17:57Z",
+     "token": "U9nYoZAwP2kZYVxlx0Bd6PCsejCMpSMAqRdACfDwGF0vlH87sYOt6KIgJsT64kweUNNiozmeDxVm5R3ZBX2kCdXqdCzexR0_K5MF7JrGTPcnskW5MHVJ_-kWFN8-ciKJbxE5nye09-fbdFVLMnFkQQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación de vista para actualizar productos del carrito de compras",
+     "duracion": "0001-01-01T00:13:00Z",
+     "token": "mR2j2o1h2O8AAL6IhnkdokEdPq7Yf5J3EqlnC-nXfrFlTcT3wxXOoYTwh-_n_UR6_8uXU5Fw3rlZAxCisTY_Gxvxqh_MsLAdYeuulP9R-zoNAmPjJQtUHwtTa688jolx9wIdtdPCKx3J8iZd4uzzHA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de vista para eliminar productos y limpiar el carrito de compras",
+     "duracion": "0001-01-01T00:10:30Z",
+     "token": "vC9FL6LY5mAh6kBNQ6UWtcDyMs-GuIxAdb0Wz25CBFqQeo9xj-wmIUbFMv2AnSK_KcL7gG4cQ4NxKhmcw8HizfzCsetrwyM6VxkG-BzBYLV_W43_VQ4MpeygQOxrVl4cSVtP9AuYIu4RBXFhMi-Xjg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Integración del carrito de compras con el catálogo de productos",
+     "duracion": "0001-01-01T00:16:15Z",
+     "token": "DhC65eT_LUwDlSkhVdkghKYrWjWFSd4qE9FmIcegIAsg5yva85bGcP4IJT3UAN_K2D6N1gQppdILBWV5OKC8yyBmeuGUhpSPZks6qiEFHuRGCTU6dh5L_WTjqvAn7VngtJG2X4Xfz2boDcap_zYLrw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Módulo de Clientes y Pedidos ",
+   "descripcion": "En este módulo veremos cómo gestionar los clientes y pedidos del proyecto, utilizaremos para esto la aplicación de User a la cual le incorporaremos los datos de clientes para su respectivo registro y login. Controlaremos que una vez el cliente se haya logueado pueda realizar el pedido de los productos que ya están en el carrito de compras.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creación de tablas para registro de Clientes y Pedidos",
+     "duracion": "0001-01-01T00:23:03Z",
+     "token": "i417YJusdhDkXJf5ymPpH-Jo6WweEbTJcYTeperW8SVJxfs3MGQj9EVW1hlOANT4liw350CZoL4GC1tQdMBITLg9cq1n8oMNpanbK6il6TV83pqXySpWqxZsVQnlVdH8lA9euVC6ZqFW7dguUwPUOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Uso de django Forms para registro y login de clientes",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "MlCjzuKsDz7zo4gf3lCMP5maJmzEu2YG63iETGX87ZECpyPHqrELmKWTtS4oeI1bv_xa68EgfYaC4Nf5KHv9k9z8iFXng67rqrFss-Ws0ytnhexP2vq8VFsHiYi91V515k0Kr_i6hg5l31m9PKX1jA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creación de vista para el registro y login de clientes parte 1",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "WzYJtWh03H0Wle9cRyJrj9Smu06gZoReQOY8V6vwLY3AkNaO3jB7wFISp7Y4ksEUpkvmrLDUvLPSlfyfbSI57XYBLUKPbQ7P18Pml9ku7B3dTcO4YYrbDqJF11aclSv_fXlrirbEVyzdMXC0jBf3xQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creación de vista para el registro y login de clientes parte 2",
+     "duracion": "0001-01-01T00:16:54Z",
+     "token": "YxtUJSJsD9LZEBXuWwHhLlkeuI4uycmMHaapmsNi6Qy1C1vizwGmpEXVpB4q7g1EuC9m7QSvSEoq2FWVdB0xMs1I14zEfelucJ6c0Re1LYvkdfj_Z2nCMYynPahQPoidDedQRzK6fnaHS4o6v5iX-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Uso de django forms para registro de Pedidos",
+     "duracion": "0001-01-01T00:16:47Z",
+     "token": "4CI-1M6lwpvaZR44iKE03Kj_LC-daRBg0TX1JGb0AoVot3TaOV4qX-ElJaDnn4HD5l6a3_R4ejg5yobt_2ruSH5u6cc72yg4iCuHtbdZlr4tUUV9f_KSibNgESXiWXu_HeRyT_E0lFRbcG6PPaZDEA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Creación de vista para registro de Pedidos",
+     "duracion": "0001-01-01T00:22:23Z",
+     "token": "1eodIx-5YCZH1m4Gv3y8RIDCEFqt8_ddo5Oix5HJ0kvD8aZnvqsSEVx066tyP2wR9Pki05AL8Nr30yd-CaX2zgDcWXLN1jBHXnx6nIIo6fNT8ixvOADs-3-o-q3uwL5h93tdGC78NBSLnR3R_xf7Zg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Pasarelas de Pago ",
+   "descripcion": "En este módulo veremos la implementación de una pasarela de pago con paypal la cual permitirá hacer pagos online del pedido realizado, veremos desde el uso de la cuenta developer de paypal hasta la actualización del estado del pedido de registrado a pagado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Configuración de cuenta paypal sandbox",
+     "duracion": "0001-01-01T00:14:37Z",
+     "token": "-XxUovLVkZLACKpZKiPrNhiNa9vViv-x3HodEFKfSt4SsRQnyJnWuCL_8FStO3haY96flwhcib7QPEXclJZlgeucw3wDBBKthPgwZq4FATqVihOTSlrM4X_v9WOYC2n21XnRsFiQh0uDFB_lRsKCsg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Integración de Django con Paypal",
+     "duracion": "0001-01-01T00:13:08Z",
+     "token": "0Eg2taEm2OzyywkSNj8Od51rfT5jnMT51cBnTbuvnB0y-7TdIPxDhMUTG145RDJ6qEKq1V_amBoC5DV6HISZFFJRat579PjSM4rbyoujSP-d38W-qI4bRhkj1gO3c0nPmIRjRsQmZl9R-rMGu1EYxw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creación de vista para el pago de pedidos con paypal",
+     "duracion": "0001-01-01T00:14:24Z",
+     "token": "VCSvDYhE3nwwmdcCXKMW66XXK7r1acVrcnHQJFv0guO9OtZIWzfbI0xGTt0n8PbFqYadAiEC0yIbH57fedix8OMOKMqBHKQH5f8KgCTYPJv8qWsmESGyXXJrIMkT1QvPFDtV_GjKZihjJzDtnF7U5w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Creación de vista para confirmación de pedido después del pago",
+     "duracion": "0001-01-01T00:15:33Z",
+     "token": "PNvuNwSDrIPNFrx_kirLMUdz_BRzJ92skNsWJ29iZv7D4mpjUV_B-P9tHuy-HPa3Qrqhic7VhlWqH9t2DQu19FDFuFN6vH50Si1QkMdkG9NM45dXi3RxDvTRcIDZQF8lN0_x5k94yQU7SMkQKMpWuw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Creación de vista para envío de correo de confirmación del pago",
+     "duracion": "0001-01-01T00:18:39Z",
+     "token": "u8Xn3SC7aOIq2OnOddcWPTwwvixLLt6pU4Q1tXqorezcpqv9MRY0qgmhDH0AM7DUkz6WqPGTdchvsG8w8r2_ovA-ym62AUvsxOTWsdr6ha-2PHyS4yEHhAEMiaUT6xXZvfTr_hGYZnSE1VBDbfo9_A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Pase a Producción",
+   "descripcion": "Finalmente en este módulo veremos cómo realizar un correcto pase a producción de nuestro proyecto utilizando herramientas como docker y servicios cloud como digital ocean.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Configuración de entorno local y de producción",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "0VLyrC8fqNMfMN4f3QvRlfsU1KGaK9UaybA_Y1pYxs29MVi8tEZopX2_jkZmo3GItIR1nI8M5yJAGkjsN6fyGHuiGm9x6JiarVmiiGA9HsXALpwQVRMB-iQwhsg6INR7-L2ArSDJ42Nu1ZLZmoiEzQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Creación de variables de entorno",
+     "duracion": "0001-01-01T00:15:02Z",
+     "token": "1GENnT_gyuTMVV_AqOE2ums5fh5GEdmZDel1pMfbDUUtf0P5a9477aW6sd0fkUiLNeF1FfW96EoNRgwQx3pcyi0j3Nj6OCqj_FUzeDFW2KGPUJ9Hi6DfePoPMUTkMmeDP61BgzNWC_bPMQ1hFUyZ1w",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Uso de Docker para despliegue del proyecto (Dockerfile)",
+     "duracion": "0001-01-01T00:19:27Z",
+     "token": "Sh2Mn-w1m2LLTqQ9Xy5LrDlTmovspctwEtzUNsj37WnMmQpI0p8YnxxVlj4LyaApiwHQKkZBylkRqyBPtPcW90UzwKKAQpvFAfEFVt1dC8W7v37RanplF3VxTVfjwYwgB_2TK0Cj1I9qM1IOKQAbaQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Uso de docker compose para despliegue de base de datos y proyecto",
+     "duracion": "0001-01-01T00:21:43Z",
+     "token": "eH8thW0M3DR9faogBbrbI8JgHYJlFoIwCZKoyH4rW3BE06fQD67x3FkrPebrP4vxQuQsrRDA_cc3Eh5-crgYO2D0QaC7XciPJw7JsqFXW-OzUdCJWE35MZYwQwiqkwkrw12NJ6NQmgy0gVYrlTVaYg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Despliegue del proyecto en digital ocean parte 1",
+     "duracion": "0001-01-01T00:15:31Z",
+     "token": "SbaqM7YZ0UsBsC2hl1guueQ44P1GXPEuB06uWNH9E_6Z-OBTjhqiq6ITAmzOBnQGnG631jZSFGFwLLswSW8p4cYJvvw51zJyiOMt0FfCELVV4RiJM0NnZy2-F6J7xwECggid8KpaLUDYhsj2EsLBUg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Despliegue del proyecto en digital ocean parte 2",
+     "duracion": "0001-01-01T00:15:11Z",
+     "token": "knlFCdlRlpCPYBMgIDftFDMs9pOrB9Nojnzp0PnrnB3fKZVikKLqxgWBiDPELqOoSf9vGlMGFjIulJbXynAzo72lR0HEMPJuxw39fGcLlVAwtfmDoOYqLZxESmAbV1COdUhNWLkiNc8QlKw1mkJFAw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-01-31T12:44:10.986618Z"
+}

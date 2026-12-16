@@ -1,0 +1,159 @@
+{
+ "slug": "big-data",
+ "nombre": "Fundamentos de Big Data",
+ "id": 2251,
+ "imagen": "31314027-11e6-4d45-b87e-34311cc04b4c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Definición de Big Data y otros conceptos relacionados",
+   "descripcion": "En este módulo se habla sobre los retos que implica un gran volumen de datos, explica el concepto de big data y su relación con otras áreas. Se explican algunos ejemplos y el ciclo típico de un solución big data.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:01:55Z",
+     "token": "I30MwK-dRmZHHDvjyflmSjornZ5SnpZHXJ8DiOPhrdaFp-drG2nZRuNq98gIhFZEedwfESMdsoM_OiZA9FbmTf7an_EbS2M4Hdo8NTUN_pTZZTXVkR0M3pnVrnDnW7tlge4L3Vk_-OQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Antecedentes de big data y generadores de datos",
+     "duracion": "0001-01-01T00:12:29Z",
+     "token": "CSZs5E0ZJskZLDgUFwZIrHpCSlEBMsadXJiFx0JgSvZsLx7uQl-gE0CBBGqUQY13U3H03j5WiIRgE5ObOU6dqKmegGXFiaGxxSvg-Y4riJyFKYXEsWIjt6Jt9iu_9tZNN6FxDsfzV94",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Las tres Vs de Big Data",
+     "duracion": "0001-01-01T00:03:57Z",
+     "token": "SGZqYgC6Qgq6cHVrFqaAUDQxIQKiFTFqz2aGd66KK0B0YIUrzCXrLE5dzwoXZpiOznRRMH4je0Olru_3osYhhAyj0P-nutpu4laSm9X7tiOozAlW0ffGLZUD3U79Cjkl5V895EuBTc0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Retos que enfrenta Big Data",
+     "duracion": "0001-01-01T00:02:56Z",
+     "token": "YA_jbA-XxODOq2Eau4FhFyj8800Il_1HpYAGsDcHLKwiRs2Vzh4rX--ito_IAiLhkB0yMEFZGlsgqwF3B3iv8gXsxOHkuIakDnpB0oxWaxh2oZLJVLhl765XNlMfy-TaMzfVRknUh2E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Facilitadores big data para su adopción en la empresa",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "24L8Wj0TpjWOThQNHeB4-UNkSTYdJUX_gPCBeriUNOT9HVY9Tx5V-TC-8SIQfcai-O9I61FIKYv3MfHQ7Q_f1YSZUUl0MMIfHq-bhko56NvcxchIPE5FJKLkecRNI9AZMFX_0boAHWY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Inteligencia de Negocios, Analítica y Big Data",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "zg3EUBvrNS0LFbI0NOaV3k4WFRAg3AmJ2uMGvjky0vijdfGFkAhygnLu4WJlaCURaWNr0yp15ie1Mlm-sFhphvGs7eFmEG3LBuJNRfNJHE4guLc67rq_vs_WwsjmE_66_V7ssdFu10g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Casos de uso de Big Data",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "8gs2xUngucPPHel1e0F98kes4XPkp7p1JueeB05Jy5iHc2RzEuhVaGMoTc1n4blwZA3O8XcFIzfI9tfXu2gKQrG6Fd0wYwgMjbKhImbY7inOxuGoPdb58eLhgVcXEVYlWwb4YOxx60Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Ciclo de vida de una solución Big Data",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "1aEInquAtR3vgO9hjdLzoEDbMyJoEY1GZ5ea3CZMbpH_s5QL9_q-pgrlgWvTCjW9udeZnxlH8EXMnLLkA9s9uFcmS63XlDacINpFeKUfmYh2Cdb_aAD1cin5PbV5fp0m_eHXTvVP2OI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos de Almacenamiento y Procesamiento de Big Data",
+   "descripcion": "En este módulo se hablará de diferentes conceptos relacionados con la forma de almacenar y procesar los datos, como por ejemplos los sistemas de archivos distribuidos, las bases de datos NoSQL y el procesamiento en paralelo. Finalmente se mencionan algunas de las tecnologías más importantes para cubrir las necesidades de big data.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Escalamiento vertical y horizontal",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "UI5lzKgdhbsR5Z106P9aSJ7zzANYU3CAEuXWSFdTBhsu-gIR9CZtCoWHTpoHa2AGUg4XwPMNALbF9ST3otUj-qu8IvIw_thZNsQszmKObQhLdqFKWj_tg3JMmkqFV36pRig2_A29XUw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Conceptos de almacenamiento",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "82Reosgd9xOk5vk_OfTO0Em3vjD4rBDi21oEkDVyaAN0z4D1glaIWM73MIL51wd7Fs6kKMqswd21nnnmT6VjUIl5AyXskF5-lN1USzQ9qfOzYuAhY9KZC3FPP5MVpCuGRqqy-2pjhQE",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Bases de datos NoSQL ",
+     "duracion": "0001-01-01T00:14:29Z",
+     "token": "N0sTYOZTQDGjMBk2V_f5lAWx_o-CR7nlf2XmkKIrQ2fyfGOYWNkVCGyTZxPJeuBHvCZZKkBOwkFclH6GWLowZQjaZFeMdXWaQ4gp5IddQOgiGPf_RXnv4TniaepIPJdMeevPeiJLs7s",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Data lake houses",
+     "duracion": "0001-01-01T00:14:24Z",
+     "token": "wSM-rniUjxXBu7SdmZa6fM4rrPxcVg3VfoPv7ixUO4Qyz46QiITB-9KR1FSdQ-dwt7SAR4qeYGnscx8d-9i5OSSRcUPzR2YxGh8RsInZwnQq6uBJgQzB_at0afSQAG_OwZVNPeangKw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Conceptos de procesamiento",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": "urGCkdt2xFwTJT8wSvOj_uD8qW8jYZ0Qv4JqFRo6u0_kFYDgie_PwOO7wDUNajwmzE7X3M9sMEWC23lDxPHwTruonvRCIqaiFtvPCz4nWnVLxJ1NcX0iGrYtJJbm_h9MJkKbtU9472Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Analítica y Big data",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "_s0u69I5SBdJqYElohlBBvcOde7_MRulG3y5qHlDrGz9EAmlhNwxHgF6w7B3yD7r3dy_7kf4_1Rrv0DDoIyalW3o_sx0nQIQkcWZi5wpmM_n40vTllkiaEHBSkOPBUUqf6qxVCiXKQk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Conociendo una herramienta Big Data",
+   "descripcion": "En este módulo conocerás una herramienta big data en la práctica y se verán los conceptos anteriores aplicados en la herramienta.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Ecosistema de Tecnologías Big data",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "939gmwHZW3LUHlF-axar1s6ZMSB9IR3EmygnVxvEQl0ifve96jvcYr10Ej1ZBm7NOS82GFaqO-ZWA7JFZcnBebzeyZ3G32ozLgJ_RRENizE5cDJlUFyvEidcgh4KnddsXNe4pdL0_Qo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Introducción a Apache Spark y Databricks",
+     "duracion": "0001-01-01T00:09:49Z",
+     "token": "_n94qVWIi6_nLWdmAW3Y6CjL5zOCesYm7cmgEUDnCMwtjw1O-k8nPo27ocNYhxYzzh1lUO9FRligzxqPBue-esaw0BP15ZFpwql_CCw93TC_t_Epqcg4K6ce6AL6hTrkew_4mLI8ZqI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Demo de trabajo con el sistema de archivos de Databricks",
+     "duracion": "0001-01-01T00:11:40Z",
+     "token": "2arjhcwTtT-U1OWvXuJOTvvrWF5hopwcMqP4aObBrngrOGsCezFwScRmpQxBIuD9jenCj5AH2ikxL9PCv9OTV0BWnCOTx2ovMbZOowYn2bBfSxdospH3x1cuC66wbqb97XJdSW1fs_4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Demo de procesamiento de datos estructurados",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "IYw2Yw7yU61g95Gb0oGsDvTO1XYJvRvDfvQ1QrCXSfdHxInXrMXLR_r5zBvLfeVG6Hxl-oDHcF191LD_3xwE2I4NOQpbdwqmBeXrj_7F7LLeO7uSm9Ve3wZjNy9ucM3pfTtzpIEKf1c",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Demo de procesamiento de un flujo de machine learning",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "FXHV8GV-EzgSN3yVPzdTkBq-s7f4KHY0VUk76tZoVZfSRJln-po80yYPUZFHEIGt8W9trYeBas0riVfes-Wrut3rl4C5hPbUP_8t74VJFpIxAXxRU9dqqIKO4GJk3E_RtMzWIjbkfYg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Demo de procesamiento de datos en streaming",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "28_waABmZALxbRe6BiT4PLHS9ZYZFcQKoqvorqvtqWUIN1iw8C3eWrR8YXFIJVPnzrmp3r5w1Ph5pMYp8H3sDC_kOzdAwMjsmirpFqv5PLVNUJyo65a8qgVCCv3Tr7oRzkXLqejxofQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Resumen del curso y de los contenidos",
+     "duracion": "0001-01-01T00:04:17Z",
+     "token": "QNbd29bapnqHhfqeA2fab7aT4qqlRact1sYNgc3RG1v6tKgpZG2t7HBDYtlzZrIC_RLg8A5-brfdI1M2fhKV8OrFPpNSXZjMk_Gh-Dil_MwATmZJ-iHm5WTeGyInQ_smIr_CBECSsaA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-01-04T14:58:49.525189Z"
+}

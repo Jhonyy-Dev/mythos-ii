@@ -1,0 +1,71 @@
+{
+ "slug": "poo",
+ "nombre": "Introducción a la Programación Orientada a Objetos (Gratis)",
+ "id": 4660,
+ "imagen": "90315420-a800-492c-8a82-a72f49d6588f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de la programación orientada a objetos con ejemplos prácticos.",
+   "descripcion": "Exploraremos detalladamente cada concepto sin enfocarnos en un lenguaje de programación específico, a través de ejemplos y simulaciones entenderás cómo aplicar estos conceptos en situaciones prácticas y en tus propios proyectos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:02:00Z",
+     "token": "rSjx7nlCL2phYXGkZ3UmY9Du9GQdgzE8U107Z87izEEzAco3KIrV2HzmPMc3pWuYiRWHJi-s2Ij-WavtiyG5VngATGF_iyHpD7x2I7pgasQhT_awbuanhrP5-0zcffKgZgm5",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2- ¿Qué es la programación orientada a objetos?",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "ijM0bFbKI6PGWYO3wR52XZCQD9xBADx6noHd31hBQTXmuu4vVaPdioAnGosULHqmiW0P5vzVQRoHID8p9zU_ZaQB6wOQQFISWBJauhBdaD792lap49GePMieemsApSXKafpx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3- Clases. Parte 1",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "BbMuw_m4TRpha6ZJk0nP5oKcsR-S1yJyDt8hptUurL0XgHOsYYJXXi4W_6IAbX5dJJtxUNA1YaKqo0qy5KVhEEyhETNj2mwSUhyox4YJXYzEUVhG5VIzRuOCb4FRRfAYZVVz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4- Clases. Parte 2",
+     "duracion": "0001-01-01T00:08:27Z",
+     "token": "qIHUWKuI1vAZFOYaHdAXPdIYJSl8kpepBtvXQAdhGuezD7fS8m2x8FKmW2u2RpACPxACZEiRoh1dpChbvY7DFre2o78L1kkG55-BHdGj7F4gsEqqzKlBWKAcCxUwhy-7qDPX",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5- Objetos",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "ONUX4IgMCyOjB03Mv8in3aWwqKSKE9yU0s_PxfIsLOEsI6XONwXAI8DUbFKouA6UXaPvQ7pbRkVeCKx8R2CR6m7Xc2rqQ4NWhNhczODRKAkCmqm-tJUi1hOZDOWcHQgaFEBM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6- Abstracción",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "NTPVVjjNekGPf6aD4G83eYWN27Z5PiPwTY5NwMYnm78vDPJo3XAJX9iqY15c43zSDqgdKz1h6aV8YXwy-Cw4VSm3I_d9yDymhZmiC-iAvScNeCqebvoSTwkdv71k7yFuo-Jd",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7- Herencia",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "CD-zEOalRfIAhqX0KxgKPPxbTkR7hj_BNPU2SEE1jRgXxzInaFpKC4X-Ut7WUuuCQf7SMk_47nTHNRQ8OyBv15w8GRf3l3X8dNa83xV3z9QvgX1kn1eK5GEHLrPUQVgDpcoq",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8- Polimorfismo",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "02v7n0a-5iDMKKLBsmaQiODFcXLRhGmq5Ico6_EYhZhK1hSwiTFv4Ab9yZjgbW80kS7ouajx8poLW2md3K9V469FDM4MEEyQg4_HQb6l5b0PhcP3torpo2rHsq6LfWQj8nAL",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9- Encapsulación",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "yhhxmbtBovsnepuppmBkEnqIavHQw2rRoOgquC5XpaCBNkDhFKitOGgXBbO6ZKWEfCbJHFefII1g80GUjtYuEJFtSb3MxaAY-hUv2zsYoIbGbeLyvUaz39H88cPbr0dx8igE",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-06-06T18:17:47.99185Z"
+}

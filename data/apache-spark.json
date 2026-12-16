@@ -1,0 +1,147 @@
+{
+ "slug": "apache-spark",
+ "nombre": "Big Data con Apache Spark ",
+ "id": 8554,
+ "imagen": "bdb2e22c-eba6-4c45-850d-6ac1f878d933.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción Practica a Apache Spark ",
+   "descripcion": "En este módulo conocerás qué es Apache Spark, cómo funciona internamente y por qué es una de las tecnologías más utilizadas para el procesamiento distribuido de datos. Aprenderás sobre su arquitectura, componentes principales y ecosistema.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "I_FMpcxTSfNPzqG2ZVVEo7UNccg-M_woyW4DSaf0MIz4JWbDe_kkLcgBAOcE35LwMJaASuU4l755yodNHN61XhHemANhcxOr7733DWY-JfoBHEL-gGU7nUV4FORXcGAJMb__yFO_MMRhhGscTg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Arquitectura de Apache Spark",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "6aRUOUAD1gk0qUlVc9Db6L68lzYoe1APRnhmjSnMzDzwkBwFFL9mxcRKbFXB-X1l2jcPCwPCqSxawKzgzPtqzufM_nsz9LFQV2YI_vagpoGwMCN1AkHNnnzrBISXF9yIZ5eFRi-J7Lpt7pS_mg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación de Spark y dependencias iniciales",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "pZxQ9O9ufq-xQnoxo8pXd6TCgk_ft876UFzwWqbN5oJhj_TuOzlDsW4i-DzaSkf2kiP678IhER8QREAOQcHZnWMp6plrtinIvys0lH_LHnFtKl2wVYWnjTFLIkKUtzrOCA2DEV1V0uTK92LaSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Configuración inicial del entorno con Spark",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": "36wMEekDmCdqJM-eDimK2MVnMmlihcG8BZkWrD0FLHwW6etIsOLhlx6I7nf-2u2IEKtCHZl3u_nfMBoizeNv7ibZCG-EBNTuiiABZ4dFNj0yZ9pQd-IS_rzFrzu7xK38ZnDm_tdFR4wzsDfo7A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando tu primer Script con PySpark",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "E2UIyDn2EEEFSjsgKo-xgnihPpWSZ9PRNKjAkRCxwpK0tQ4qyB72pH1bTatKLaDljI7LoJ7Xu4Z7fisu4nAh55gqc9BiYYBGcbiPxYdxVXRzyumxney35Gj2OAaSEk5OUPsFm-ULBs7bbGIf9g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Proyecto Final “ETL para analisis de la Bolsa de Valores”",
+     "duracion": "0001-01-01T00:04:12Z",
+     "token": "IwQmrduVPSpJshWYOfleKVIrglnFn-X78cZzPAlx0VtoLrvo93k3q70jNZ9pJFSx8q-yQtXTJX75LLalKnCZjfOOpsBj-bclBBm7f98hYX5OVsRPJ5b2JTse76BA_WcYb5pf6f7xcVKKiPHE7w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:53Z",
+     "token": "ZbNDvdNvEFEbbN32x__IFkWBMWAqfCQIpAuxxjxBPjBeMC8L5IoXwWqAh13PghxfLJQbqD6I9Juo1Q9tkNZq-N23DiA_edalarSYfehlDZry9DPhNps6id0DfAE18Rc994QRGqpMaH_Sw0LGqg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Sintaxis de PySpark ",
+   "descripcion": "En este módulo aprenderás la sintaxis de PySpark para transformar, limpiar y analizar grandes volúmenes de datos. Trabajarás con DataFrames, SQL, funciones agregadas, tipos de datos y técnicas de optimización para mejorar el rendimiento. Este módulo te dará una base sólida para construir flujos de trabajo complejos en Spark usando Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creando y entendiendo RDD y DataFrames",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "T_r6yjJ15sDl1Nra5TxKUgAHxpVWA2KR0PhqPgBOCir7fXjJSO1J_drYMLCmrkJ45C_jpqv7iDIdMTGCrGrs4unQMg7noopYcM2LBpc45wu-fkE9lsm3PftprIvHhUXp7ne6AUEuGwgrYSl9hQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Funciones para Transformaciones",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "nkcsRs1OCbocGvF-T9aoP4fw55kP5UmCYxy4FhQUo96_vNWP38JSKtIGDxSm1HVEz1CgUrfbMMf6Ph3KbW5hmOxNtl6pH9f2CYMWTyTKKBWrN3vsmeAq5W3qKZYlaj_-U-7jvjiNY1lxWgZXdw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Tratamiento de nulos y duplicados",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "2VOtrIvBfP1mQ9qYpT48jWg2Hbvql89A2gNwgg6Bfegl_GGLGjdUf0-D2qZ6l0FDmEINFhlXpeIklf2Gf7uudPvS2LqckW4fwygVdqHxU22u5L-n1HotK41CEDY0BF9zHiHyDbsy8XzztnnPwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Consultas SQL con PySpark: agregaciones , joins y mas",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "2l59m_xjksOZD2yxDPNYaQcY5FjUUzXRAds6AkcvRWKXc2MEvGukEQ_sHdmsJ1RPqlmnx8dlhqKiC7bBTXm_ISZmu-EqeJoWcmnQFoRbxGaRRexUjg3U-eBchwuvQqSt0tlcuyON0FAdUFJ4QA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Funciones definidas por el usuario (UDF)",
+     "duracion": "0001-01-01T00:03:41Z",
+     "token": "_soF7VPKhm8qmwzbWFttZ0NS8PlrSuSpwf_MmInc9xjCZa-AWaFxOzchmFqqJKeLGIzTaEc6t2OW6p2Eve6e2hrJbb-27rTptkkNgKPU_hrXqBJ41_SOo6UOnB92rzt29XxYSMOXgMlHvl9Nvg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "yZxlA_SDYyzHeNjT-2uUG0Gynfilq2U8zuWCuZS0tXS-r3Kg6xjFo1rAe3UZlvuXPa6VRFabLvUaDkmThvNColrpwWfGSHPLjUr96UwZNJ3gUj1TFlZV1pxMzW6ZO060XWBvP4HTLOACYd6KYw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Creación de  ETL con Pyspark ",
+   "descripcion": "En este módulo aplicarás todo lo aprendido creando un proyecto completo de ETL que extrae datos financieros reales con yahoo finace, transformandolos con PySpark y los cargandolos en una base de datos para su analisis de las principales acciones de la bolsa de valores.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Diseño del pipeline ETL con Spark",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "vPEIqyk0Qj2iK8A5CnXQhdzsEDKf34Q-j_JdojkV3veCIi39ehiV5Gjw_ggILTrJjb_VWTcxe3PbsNXP1Jzu2lLFoIOJrUMFflMhXdmFDzDPL7C13_mhByPBDFwiXdtvq7-UTKjZdrcrultG0w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Extracción y Transformación de datos con IA",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "udgbZhvLqW9S3JLHqH06ZZwzt1UNIel9YmGc8du_vwtxKg4RM_vxGPg16JlsTe-xSCyaZ0wle0RYhWfmPR3s07Zrbbdc_Ch1hP6zCPW2kDBJP6FI0js1ia5XjrO4jiqDAATEMv6b5uQPD3g3Aw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Carga de Datos con IA y validación final",
+     "duracion": "0001-01-01T00:10:47Z",
+     "token": "30tRR9hcUwfMer1z7sHS3YvetVx4QLUkl6Ahr52KPuPXx_73rBSqop4HW1GLcateC5Jnh6DRnc2wpY6biFnc4OmLnQhfBcrqsn1CXGmyeAE1ahhuiwrKfhD5-WAqQg59k-iyVYMNtetOMdAG7A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Despliegue de ETL en Local",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "qn86xRfUX2-SwXvG-WES2_KyQN6FJcjqLKZwaZ0YlHdp7J7X3KjemR6e1UndQf64yzh_CiE01Y6uw7I8WoFAE2PyQr8y84FGv1Sm2Io7m6N-YElcdNq4HGov4oHOR4fBuM7y68crm9juls0Lag",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Monitoreo de ETL con Airflow",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "bneLPTEvhgwGuBacEPnjlgpp6wYAc7a8cHTNNB5PPeW2lWrADz9cZTCSa_6sLRJy3HP2OgAcZ2lFruN25IaerumJk76IOM9Xn48AevBkfebPBJOh2oPwOg9jLzx4D6axlio-pFW9jXhKPpgfEw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:43Z",
+     "token": "rpTXmnfNwCxtSVmYwX0og7jG39Db9bXuHtytg-wSn3Kgilvdx2LniR3r9EbFalu0XtDdZ1TUQk1sndBFaOm7pUTEmgf39fPRoWx0yYMn-LGFgCCVOl5DoHI1uUtOqWoBcAlp28oBhfKIbUtnrg",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-07-17T16:07:13.336293Z"
+}

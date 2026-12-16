@@ -1,0 +1,129 @@
+{
+ "slug": "eve",
+ "nombre": "Creacion de agentes IA con EVE y Vercel",
+ "id": 10402,
+ "imagen": "40c8669a-fa66-4392-aef7-a9e9b24e7069.jpeg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Crea tu primer agente Eve y conéctalo a datos reales del mercado",
+   "descripcion": "En este módulo conocerás a Eve, la crearás en tu computadora y le enseñarás a consultar precios reales del mercado. Al terminar tendrás un agente que responde por el Top 3, 5 o 10, rechaza empresas que no están en su lista y arma su primer reporte hablado del mercado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Qué es Eve y demo de ejemplo",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "h-Y1DhkJYa2YDIfu6ORmPb9yEhK1KKVoNPbgalcYqF5Cb0Pt0-szx4LL95NBOqZYeekXaUUNU4WFotg_zwXoWbLpYCJ0J1ovAlLAkJLa45MjMBH8tSWM3ziAmKKZkhFY06zkXw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Mi primer agente con Eve: Estructura base",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "NQ-mNZ8C8dpUDHtG8fz5w9ji8Ou4nL6VcwQRc7i7ea9U8kCDEyAtzzu6u1rY9m_LA7pgBY2uas7hsFqQOdV9Jv0gtlsBL3R7Dzh5wCmIyPvrFipImBnRZhQsTsVBmK3SUKWNjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Mi primer agente con Eve: Instrucciones y prueba",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "ItL6_i2ckqh31_xT84qO1WiPhWomV8Z00JwiCDF4k9Mrnhs3yz2jQB1pCORItPxk4WFvpkyG315fZWPBaKqKqjVTPjrjNGrKPhH8fevfXbIOigQCqLAV8KmY42PKN7wCOeRDUg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Tools integradas con Eve",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "c9Gjc0qlmC6sTQNHC1yxI8cVnxIhOP3a6Umv4c6K2QeEF-Nl6T2ap7PURgW3NP7RBzeegt7S1WEGCqvbYF_yYiakGwCt4SyxvGG7sK6CUEuvX8XKje6XgSLeCIfk2HqtCTB6aA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura del agente: canales y tools",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "9brYWfXjZYR_lS06PY08HvuY6huGvUoiGvLFqlSSmQz9FDQtjeefgX5uymB9kHNcJTFXYtfMIIaqVViMQdbURrpOOgg917dGkI2yyxzdKzKCwwG9TCv8N436GB0a7R-qAHASlA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Estructura del agente: subagentes y skills",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "1ugkSQAQ2Rx6FEyH3dGTvI0sAZUC-qs8dj8c1ldZt3wsjpP7FHGk80DvpVSVoRZWRld23w82q0JDW-w1zZmNoACSievWxIUaeK4TppK4YgZ_-Y__7KZjpvkVCD-dkCC9kRom-w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Dale inteligencia a Eve: habilidades, límites y ayudantes",
+   "descripcion": "En este módulo Eve dejará de dar respuestas planas: aprenderá a hablar con naturalidad, a mantenerse dentro de su tema, a sumar noticias para dar contexto y a delegar investigaciones a sus propios ayudantes. Al terminar tendrás un agente que conversa como una persona experta y sabe cuándo dar un resumen rápido y cuándo investigar a fondo.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Instrucciones generales",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "fHMdu_KWrZxVYTAMzwtO_5MxFQAxTugi-P4s1EF9E4iSDi5RbZ1kXZ4fwp49YT5N6ZSJu_iHc7wGs43U3MTO9qs1f7iw5I541W7phSwmbYYFNboERBNYbFEKifXhNselKaWTsg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Herramientas (Tools) del agente: Creación",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "9rXIbN9QFIuSAzo_UtyQO6yjdr8DUurCEmUKrkrTBtucxJPHRf0VjYLs8L08omkW8VHXNmuUGJt70vWK0kxItEp7qy6jk2AvfQQUDtKNmA1e3Echu0xqUcc0pMATKocubdnVxQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Herramientas (Tools) del agente: Ejecución",
+     "duracion": "0001-01-01T00:03:10Z",
+     "token": "54pSHyO3w4qY2BDCzX2lpTcwEq76qt3jr8bVbVQvPOms6Z4rnUhZCM7DnX-KVn0v8abjBmmcvMPxfMkKL6zxSscgzmFoX0f7OiZEmo40rG566s8WEcxhjSPibW_6N57aNnAHWQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Libreria de conexion a APIs externas",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "Ht20m_rgrh1VJcLYggDX7sdnHyPsEevfiSFTLTIqw4fkgY1wW8gO4mIW4GFx9TJte5Kck5fIsXXyJjHdLGnLibno7LPye9xg0QEETWvbOppN5UVtImApELwdKxZuQOO0LnUn-g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Subagentes independientes",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "_ZhNWfVzgdqVczOKEI-GIFUrzDO_z91YhZ6eGZ1bGsCUygqFY5rP01yIK5_DZGhj-oHpe5Mln7yPy61b8qebyK_iOYpGz_q4-dUt8w88c0aMDiFrB5rg6BZVkdhcEhE1HmzmrA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Lleva a Eve a Slack y Telegram con alertas automáticas",
+   "descripcion": "En este módulo sacarás a Eve de tu computadora y la llevarás a Slack y Telegram, donde vivirá el día a día. Además la dejarás trabajando sola: enviará un reporte automático cada día a ambos canales. Al terminar sabrás cómo vigilarla y qué revisar antes de dejarla lista para usarse.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Despliegue a producción",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "E2peHvdzLntlwwjJcORaq8NQ9-EXRAAsv5AAPJFGhQSimybm011vhmE4v8x55lhCBhTlQCXtJ_Km82CPLtdCNqWPM5RUkrwGmsQvKx6AGW1hp3ek7VkbOxx8dn4ovOFuKOfr2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Conexión con Slack: Configuración inicial",
+     "duracion": "0001-01-01T00:08:12Z",
+     "token": "r9vYYtqkKYTAxASw7PLt-lYAQNaIMalY3bxbklySVU-B6NYdVkqGsU3HjsWJ_aLoI7rJqy6Dx3NbOYluOKooYwKxLC5nl1moXgg1qiTyimBWAuyqvy1Xb3SsRWCGCsBQJXuLJw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Conexión a Slack: Despliegue y prueba",
+     "duracion": "0001-01-01T00:03:21Z",
+     "token": "mrWqtSf9awl6h41uWUm_cXYAuHflB5M7nVTNvHQmga4SyfrQsl6Szd8s8mcwxBye1OeMC8n1rscT4VvrqGAw7yBLPQX91YQoNQELJd6idzjRRiraZMtMSsTS4skbJAgA7K5SHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Conexión con Telegram",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "u9ejrWlGrBmAP3hgo-WHhD29hQgdEUCqK1OgjTxv1JXVyw7xOcH18lREyBW4oE82Envg_rg4i637h5shyhG9UCggUjxK1a7hVbkgJjoM7oQPckAsENd_qVw4GKfPJwj2J488NQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Configurando schedules en eve",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "ZX0llPuRcwc-rYp74kay9rIP0sQkpKOvkhdZu8O7Wqe9g5-JhZ7eueRJ3AkzueyF2cyFnI3C3YJ0MP4YMEIkaJ8NG7lkFBapXZZvmdtwS-DL3Lqxdwp_JOfLAKEoIJ49J8SMUA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-07-27T12:44:33.323492Z"
+}

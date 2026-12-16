@@ -1,0 +1,451 @@
+{
+ "slug": "angular",
+ "nombre": "Angular desde cero (2024)",
+ "id": 6212,
+ "imagen": "6789cdfc-a48d-46ce-878e-02b2c3939dba.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos de Angular",
+   "descripcion": "Aprender qué es Angular, cuáles son sus beneficios y saber qué requisitos técnicos debemos tener en cuenta antes de comenzar. Así como crear componentes y establecer Data Binding.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "3uBwLT_k-_q4b4iyhe2PMw5RXhyg_WbgaC2M5dR9IdAOt3P2ZIe4ZhgX2hav624jKEojIOuBP5QgPfg3yX0jiGcvQUDPAdRA_o0Ae93bkB7e2nh6P5dCq09AUUyIiJxzwj08clktOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Angular?",
+     "duracion": "0001-01-01T00:11:11Z",
+     "token": "oKiAoF4TjTKAjaUkt5Cqr51WC19NiEQlXklIygZ4JALsgLJmIjBQ1HBWJ2GgayMdYNQvK-FZd1ChAaID2OlN1m-MEdXMpZpWT0vKQjs642BRF4zlbk8oZIj87Xo96SISb71zcc6BsQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalación y configuración de entorno de trabajo (Parte 1)",
+     "duracion": "0001-01-01T00:03:14Z",
+     "token": "gKmMiviJVzqe5N07feAwFy1jaB6QIfRvmNxCKxz9LU6MQRSvACd-VGVIGCHdX7iKAWyPxPWQNLeRURporhj5vVFnagjlI8dQKCbZeq89Gs_OwkKvAWHqil9PxbK9dBgzwxoibtHz_A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación y configuración de entorno de trabajo (Parte 2)",
+     "duracion": "0001-01-01T00:13:24Z",
+     "token": "pLUXJsbWZqK0-n_uq_LnPVTPZ-0ZquzEqOSkyLh_27tFrrVwwC-2pJqp6L4C2GV50twoKl4-5jdtw5xUHj8TsxqW5XMTub9xba-gO444yP4igdQctpVHXJOvzCB_kUXlKgdXfv-bdQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando proyecto y explicando estructura de carpetas (Parte 1)",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "Y2SZnXLD_gCP9hZfznAYS1kZ3Hc3D-Ca2s5OfhSk8lM96JNIoNo5_80LXdQPzyG0DijxcCLNFewqFeIeOA8z_h9ms2-kdN3M3cP3x1Z_gq3ZnM3qOA4o0I6P8A4roS8C7vjvttvZ2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 -  Creando proyecto y explicando estructura de carpetas (Parte 2)",
+     "duracion": "0001-01-01T00:12:18Z",
+     "token": "I6IgpQTWBcatqksw1bXKf8jkzonsb8lVYxb7Ld-olpomGI0UGJ5Tabg5Y0v_QS5RXFwaFfKIoy-bUJkUBosBHPKGnP6ywEamKFlpNJd30FKg5o9HufhZR4WmkR4ULTR2wvoOLC9wgQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Componente (Parte 1)",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "qhq7Ex3fJUo5Z9mQll93d0uYuAT6mO0Zj8LqGEXOK_PFNFEI4dsz4kHLD0lQk9eBy6rqYCVtjSRnEONfBWFQEduBcjrFvhn3ItNpFAAgirno7LnJzthCINaVW8HOldM6H87mOw35YA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Componente (Parte 2)",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "beaShlQ3wxE-fBxHQi5txaPHnkDCb9qOuK2NqVv0XBVey6amPi2SzYDyWGFRz_o5VH-MPTYNJBPUqheMPBU1Sywz8ABPAhS1ek1sbe2_Mo0w_Hru9tVkHLogXcJHs7BRQKhN4pioHA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - DataBinding (Parte 1)",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "3FBjUPjCpn7nnS2vwrVfoa1EjQYC1OI2Wsd3aEQQQjg-2tw3j_JVloY3bjg9EQnTdnUFHP0Xl3oofClB7oQeI3Ve539YfLJoLywiAh6-eIfSHsH4R92fBWJfaKn115wleHhSVHt-ew",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - DataBinding (Parte 2)",
+     "duracion": "0001-01-01T00:13:51Z",
+     "token": "gYtsNKGMfNMiJ3dK8mk_WRoMBrngmbjjEp3WGEo-5ln0c_IWEdwc8F0zYL5kCVsGAWhP9mKJWA87zVPdGL3o9CXhF3ukqIwSrehRz_xB_aD9fqLePeVjgTYnE_8adU7jvCQe8DYYMQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "BARZB6T1LejUdlUDcRMIu9n1uivkyXf0uadalgv6qvBcllNuhHzF1gpFJjzvqiYi9PgkQALsVRcQAGMACmoNZya0Jv7Z4n2z7CX04LIXPS_AvGzV2DvzI4qIqPA3RsY_R_K5uKhztQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Comunicación entre componentes, Rutas, Módulos y LazyLoading",
+   "descripcion": "Aprender a comunicar componentes,  organizar tu proyecto en módulos, como navegar entre diferentes rutas de la aplicación y entender lo que significa la carga perezosa y como puede ayudarnos en el performance.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Comunicación entre componentes (Parte 1)",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "03Y0L_-hzu9Lx0yA0xxocY6HfoThBYOoAkacFrGNFrx3_VC6YK-U0PXDyQfq3nqfzHbe8cCszkymblQwYE23VCHKbMKDeT4An-Vi4-VLdoZ9WSEptwo_FyU1q153LTg90_4QdOHbig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Comunicación entre componentes (Parte 2)\t",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "mOhW74368mGrXOt5uA69A1i4EJVNq5lWQ9HPuPyoC6kW_Vz9ch_JqFP9eQOhRaRX4fuGN3OdDQURm_zA2ax2HHso0i5TQZO57wZQtGLemVyQhHrNDztIHA4-VlZTRnBp8m5yNerY9w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Rutas (Parte 1)",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "u37TV7nZxA4PBJ05lVRlCbVK2A_RsaS068OyHy9hHh0Sg4oUIIosFebTTS7UAQAfPsoln_kuNs4VaUlZZCn3NFwcGFBHO99W50KZvKBMUzFkzXeOkNmd6O3q3r1fI6DAD0VLrQEPyw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Rutas (Parte 2)",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "uQuoGBAvCw4Ul7z6uUGWegUqavj_66-zF34WDA55ho-la0hpOFd9E0fr3eXt8eaoUJCnOn6p1JDKqzI2qqATBPlKRL821B2JE9Hi6PIpFvSiBigftTFhb7F3EL4RyawMa1C8jELuHA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Módulos",
+     "duracion": "0001-01-01T00:13:14Z",
+     "token": "xFBfIQUgpA5gyGFWFikB2pNLDuSeAr-pghU3tVbGacuc-QLDWBIk5pXWlozyMw8i_JL6Whay1uB7ARbHB0P-yH7rFfSXyXEKCerPfRSW63Du2_3mdkfe14rp7mf0lf7_SNXh04_ZuA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - LazyLoading",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "F-aZlY_RMyqVLF0EjvBQcx7YJ7R6WJ8XwXToEFVWBc85quvNGvSLJC4XSQTxiED8uTzJy6tfS3QgDblHCaj_ke5q3CZH7PywJdyiIGBMOHoMtc9kRkiZxqSoV5IPpEfkRTHJ99RolQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:40Z",
+     "token": "9vedAsoD4RbT9SzmGoVVwIR9UgqiiXfbuuKrnKDUqDDt4kJ-WcI1h87HNvkfo3x8wQFWOUWZnpV6VBWx8RFMt9998NBEs10ZP-5bfrjCmjiBsS8s-0kJh3WPKDwcdP5nqIGi_SerAg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Formularios Reactivos",
+   "descripcion": "Aprender a crear formularios reactivos, manipular los datos, obtener el estado actual, revisar la validación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Formularios Reactivos (Parte 1)",
+     "duracion": "0001-01-01T00:03:30Z",
+     "token": "SNAZkyQAJo2isvpnYn-0r_ACNFHmowjBGU59orK1fDSa1BIMOZ7m9IVdxZHJr997ds1SWhOy0zC1JUN3WGuBD3nj7ge8-9_JSrz_R4hjfdAje_0dWQFmTDg2SZDSiUFzX2PrNYYjRw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Formularios Reactivos (Parte 2)",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "iSzvRm19_TamT83yhxMBpetDYziUuueehMcbZUWvMC5jrNxQoQgB3VJH5usH97DHAjJ6xLsT5moo7QiYn2SMj0KO8Odi_ucBvdSYLtQLQqBJBsipdtvc9d4DLFdHOooIQwfpnD0dhA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Formularios Reactivos - Angular Material",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "7bW6e9NrrlB26SqE6OIrWDgEAP1sePP8lYuQnmMrb9KC2eKgkfH0Q6gWbce2jnzT7Tf9KPE1E3UgST9kAU24DklEeuEaYgWdF3oTkxKAcfuUhIxjzu-4WjnflR97w53veW-OOSCG8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - FormBuilder",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "5Y4SV3H8JHkVHV1RViT1TRhdx54FR3q45PfRbpf6Mci5MtxU_t-1riBxaSfTeN9IFfXxok3x9rL0vb6auZOvMddRXALDovdobP3FnteaaFUKJgcnMV8DlDvSz1ymkfo5TvwIZa5HXQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Validaciones de datos en formularios reactivos (Parte 1)",
+     "duracion": "0001-01-01T00:15:09Z",
+     "token": "Ow0GLqw2zuRlWNkI0VYSnY5DvjOD-C1cBnWcgjl5V8DLBFR7ZuXKTfWAG5VDEll4QO4qon1bHSf19lg5K4cu2qQSXNS6pLK9O7x15c56aYlehTDEUqgjsfU80pzv0JlLcgfVa8v6cw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Validaciones de datos en formularios reactivos\t(Parte 2)",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "qbfRuEIOBbI4DA__Jkkj5T74zH3fwQRvQJEGhMmBqIm9GiUOXlmr0C-50igDrncQI3uR47vVLypxroRF7EC58SHZfqCyzNorPCRMu3jpcnFgWwn6SnTJHUrr0uTNPL5cXAXtoc3gcw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - FormArray (Parte 1)",
+     "duracion": "0001-01-01T00:13:10Z",
+     "token": "wJ9lccjtCwr6XRRh1HfIAmyH9ZIEpa56VM7siMzYMdNb0AoQKNYvpwr_hU_NC-WhhCTnFjUVpP4xsXRRiH0ban0GEppu_BYDjOtbgMGZjwaZhdjXsnisUbZ047xhXs-VU3laJRNqXA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - FormArray (Parte 2)",
+     "duracion": "0001-01-01T00:05:19Z",
+     "token": "s1h7ybDiC4IIhZTBgrMAwaW8z7_8aLr40e9Sd5UFezyejXb9x2NCySweCpukoMcJcjD7htn2ZU1qeF1ZcEHrt1Krv1_Rc8woMkLzwIU_n6wHAEfuza5RoaFMcNXP8-owqe9YeD4TEA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "3gQPABQC-vOctFyzzJ61Zdx_NA2YdZeyHmznFPHLX6FasbN4yBToOxre3tTXRWu_gTXGM9kQYGxyE40-gEtPrxaEnvIylSO5eSRLFHXew1FHTfTlDlG62oHReAx_thRubwAQQ_8MYQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Directivas y Pipes",
+   "descripcion": "Aprender sobre las directivas comunes y pipes de angular",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción a Directivas (Parte 1)",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "hi4JYnArBCqFJFXALb6ZL-GEiT7zczex63A0Y6pJDcNX8RJ0MLa4UELGhgloyOMmrV_nxgXHKK5r-Pzy7a0tEH7uEEQk_Sx0mDc7axiXREUOwSifge-DdmnTc9423ZZohdjzgrTYpw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Introducción a Directivas (Parte 2)\t",
+     "duracion": "0001-01-01T00:10:17Z",
+     "token": "CFfYznIqBVszb2mWZFNvOmQ9njhlVbXeyQ8wmyYp-sC6V0v0v5u3t6hDwRo4vPUuTulF7Mf-jr1nRLzE7tC_SGiDW9Sx_hGOzchb-ye9aR_eqSq0Q_YPmlPgf_bu1I0PEEbs7Gvg_g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Directiva de Atributo",
+     "duracion": "0001-01-01T00:07:36Z",
+     "token": "DmCbosTzUEeypbMyWhtmboQUs85VYqxfnXJnLt4O-Ab35ZjS1gshUo7TI_SPcJapNuRggfk3dE3CnYtkyeJvfYkgkD0BmYopB9PgLXJYs8TUgBoyztDbW_9Cmz-fn4xvVtuIE1iG6g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Directiva Personalizada",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "673Pnfe-36PiKVQdDR1n5tMvZ21osHgDl_Z4YzhVtuHGATMScByK4olI6RMHYMfX_gH6NnBqfY2gOQi0MjOurrUu6V9X0qenH81bYojHz_l6RpQOd8ZHLgJ0uuzij0Aa2XqPxyxqdw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Pipes",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "1acwlMNNma-tWZFpsGH91a_A1kWmSVQwQGXLhc9bJxmQ-wbJuvhGkWKKpkrUk1YL822uaDoeLSDmmP5HWHZjCEDHaQkV-CNA_bwGOFObkXEp5Q4-tT9dXy-jOqIcEOKKYKjxYcDhrw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "QjPJTbXZK0Lps2JbFBYKTkimT5k9nAGUuzBjZ_beeeOABzODtb0v_GQPGfKO2aia-WThMRpkSJVBSDtwmpuHXc3zMyJsKUCn2H6qjAf4t51CCn0XABcm_rGijdxLiYjeUXw5kiS0tA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Ciclo de vida de Componentes",
+   "descripcion": "Aprender sobre los ciclos de vida de angular.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Ciclos de vida",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "3gBUZYinhyEUjcvO5UztonVX4P5aXpqhrGE893MG22XYUZ4_9Uj0rLGB71M2YXmzZ0AMgNCFz0CwYfam2Kb4_pb6V-N_Xk4ni9u6EFS-vLvNmKCSLBtBMBphrtk4BT1RuamODNxsAg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - OnInit y OnDestroy",
+     "duracion": "0001-01-01T00:09:39Z",
+     "token": "YnajmoEaEjtinqidUmuSrGgHKTfwvrtU2MRkZdwUnz7FinnxviSd9Hms0LKh9p_A-u8ZKfE1jHYVlzKXFsuBmplQOy2_2Jpc_ihF__y3UIpVr4MKVjsGQNl-OFM-Ek0zPPnIiYAUlg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - AfterViewInit y AfterViewCheked",
+     "duracion": "0001-01-01T00:14:17Z",
+     "token": "FXh-GSn8iUEyMJZ0hl5eR4G-kej50JoI-7LMCZu5whL8cXihIhvBNptTvaHTt4LKFApBplj7S0rxKo2dC9PwjClPssXLzigI56IPcAAjKb76QR5Gqht4vFJm_gLuAl4gkUBwYTMZqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - OnChanges y OnDoCheck",
+     "duracion": "0001-01-01T00:12:37Z",
+     "token": "A3fzklnq_gizRal6Mv6gAZhyW108XXZlHavdu6f-9f8llX-xmgPXKSon6ppuTey-Aw4GeXcKNwMyRgsxILvK565zXT7IVCBShj2j2EBTgKVwwMDYs_j1xoXkvMq58vHR1TdfjQdGNA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "azzTmy-m8s9GivPcVEnYxL0zN3SABgJ2H1g63-elx1iIjNSqTHomL7Sz6VPG1BzUxg0bK84Y-E5ByeuatG7lFicyRlqddfYxGLcyH18ekDqXdfmznSVohoY6W08okiKoBeuNCtqBqg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Comunicación con API REST mediante HTTP",
+   "descripcion": "Aprender a conectar con una API REST Mediante HTTP, aprender a generar servicios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Servicio",
+     "duracion": "0001-01-01T00:06:04Z",
+     "token": "Y5cSmgN-UsatHBqeJDnS_sTO7L_qAZvQlnHWFxQlR4GIz6HuDGK6IGqrAIn3NEzPHlEbDjy2Rm8lQ4vNM43eg5E9b4xZOTu5HzXqnM91V9GeLUuGLqtoVT6oCF0HAfkU78tLLhhRmg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - HttpClient (Parte 1)",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "6qnUM5xFVjXlSx-Y0y55SA0wEvRhwkt7iwIxKOX0NTNnsDob_E_HncNVueEGWpHhqKL32yPnA_n7HDwhkc-8O40_dSBM4kOS3hhFGHWLzY0GpUK-hqjq1XAl_QO1J4LsNwtZ245P4Q",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - HttpClient (Parte 2)",
+     "duracion": "0001-01-01T00:11:04Z",
+     "token": "v1bSMwc6lbfe-u-ViFk5-XzPAKnOC8RGDV09jcTGnQPdbjWtrKGiTPnpfbwBahcUGWoBjLluVjYsi0fzTMc9cBFMG---aHDAZ8FdN4fIxH4XBSjp7QtHcAGaBYqLWoLSdmXY-MLPug",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - HttpClient (Parte 3)",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "FScR_MpVeb1sYUbPUsyHpRYym6nqXRrm-vqeVPEHRME1nvxFnFNgMnK3mxtC0wpNEdj92CSLSvuXBLoDEwhorANdbYuBG0SaDB2qqvFyMm0ruIpiJP_kpmlznc1cNzG6SQKe97ddhw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Interceptor (Parte 1)",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "MC1UeKCT5owByh5PZqIgzXlgsW52bQFVA9Y7_SlWTPDn6xhVjFBCt3UgVKk54n9MqTG5l9lqz9qGMUa64UekPIK2KuXtg4_iONXPJaojcPw2jHw8Hr-k1986AsujVQUJ-u4jy0pVVg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Interceptor (Parte 2)",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "fYtN0AWZStQlm-uXIgw1WAPks0ruhLeKsqJ7YxrT50bysLLun27lezjBbgoEAEdk_uHQtC9QlqyTXvOrKsOY2dLYPbMduW62F72lKTlTqY0ehBnHWgDH75nDx-yL55tH0GcxOxDB0A",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Interceptor Error",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "mZDnHJ6RoNNbhTfgrBJR-OcEcPeet6M28syFnqPKCylbfA44morbFJTIJfri2a-dnOo9PbOMaZAptY7f_ujmcHOeO7sFVVOqyb4X-MY_9sNjGB86-7WtZuMhY_Z9bM2phrKh8n4yWw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "26zP5036fweypUWr5Afukd0azUFq9E-U3AeRYMdKQtpx7WiaELEvA2jMMZbrJsEvt1gmHhMcUkmYV-TQ_hdhrVOFYsJjnIg8PPztlY0Y0eQIMYtmd-GAgU1ec7uaR3EsTgIdVSVzlw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Nuevas Características de Angular",
+   "descripcion": "Aprender sobre Standalone Components, Deferrable Views, la nueva sintaxis de control flow y Signals. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Standalone Component  (Parte 1)",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "3PWcSBjXTzsAQKm3AazVl6XKu8lmcGUNgE15gDRtVn4cuv78fFUNT6XJiGl224m3hxcePT1FODrWbfbyr2BiV2xEB0wzzOq9UiNadrFrmb89L6BxGSxsb82QPYQauFhvGePOzD_0lA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Standalone Component (Parte 2)",
+     "duracion": "0001-01-01T00:09:57Z",
+     "token": "Jj3K2bEX792nDyleva1L3ZzhDulTn83v8169MZ-AV5fu1UeFvq3LiXxvcjmExVqJam8gqQeWmQ_GJ5oJN7ms6P447tysXGlYKyoaV136dhvs6eMvO5vlb9d3y7yS9hX0LEWVexYWEg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Standalone (Parte 3)",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": "99IwXjSuxO4v2PtzuxOiHDJbpZSMf6dJNnKPXWnBV8REs9lfG1GT80VT_iQdl4aEM8zjkTp7_r4bcClI9jFrrlnqggTweA80jcYg5M1P-DWJm8XhVzV_vj15FnMc3uMRLe4aUIsdUg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Deferrable Views",
+     "duracion": "0001-01-01T00:14:02Z",
+     "token": "vB4CpbCKeElB2oMPpIQG_o03nkfoAEbp-vFG2Ssn56cpdrmvk_YwUMOEO7W9USr3-QSDKHo8vjp7szIJMO19kFpaZzwsl-zqR6YOT2xXpjb9tq56OaA0ziNWLFxoOkUziNT45EIgpQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Control Flow Sintax",
+     "duracion": "0001-01-01T00:11:51Z",
+     "token": "7KQtbJvs_mQxSv1eVs3dMwENbuQT-QoRjrMPLZrsrItQ1nr4BqIiAeaBNCsDt7whclamnt9rCKegg7u9eQCAb_eM1LhrQbscPc4LTp5yhtJkgLNIpfQOIimFcN6PU6wBYCJ3NGuuhw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Signals (Parte 1)",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "srlTSphB-Qjn2-Uu0iXmEDiBTTCDQBvuo9jaeW0JIS76mYTfHsdqTsREs962q85FwVAapXeoBQQjVgeLbX3P0PJD-XZ6aFumtJcGSQIaEcvaLkxL4i1ypLvVpTlv0JjXLR1zYRVx2g",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Signals (Parte 2)",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "mSPPATht1gMifLpiAU4UDwnvOixvcbANLWsaSLrg7WU-0J8UACkp1EYUDyq7XuuiyDyDZluvZl_kx_KGbdEL3xWcdDBNR4G46iZVlPh9dUtzMXgzBFY74cZbjHL3yCzz4pIhKEg8gA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.8 - Signals (Parte 3)",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "bwjluoLUjxb9lvJEse6D5BKWU1SR4CoOtrRat1QueVToK9-zxIWNGbD9T9quqfih611mun3IvFBp68uKdPQ0SjOu0uenLt3vICcm0Kzws5er8NGkuBB70bT3NrqsSZKJzT3oO7hNjw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "F-tF_1mUGT_Y9hfbV_uKF9Qf1vj01OUjNLcTaobZRY6DyHtlN0JK9QA8RQr89jlPSmfIljsWRlzdLvD2prSvuB9dvFfoCJJ7gUj5FXNlwPivSe9tS23pHaozzrovZUBN7v42oFqAmQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Proyecto final: aplicación web EDteam Store",
+   "descripcion": "El curso culmina con un proyecto en Angular donde los estudiantes aplican sus conocimientos. La aplicación web EDTeam permitirá inicio de sesión, registro de usuario, agregar productos al carrito y filtrar el catálogo por categoría. Finalmente, se desplegará en Netlify.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Explicación del  proyecto y creación del proyecto (Parte 1)",
+     "duracion": "0001-01-01T00:12:01Z",
+     "token": "Wodb2WtqzlOKoOPYxeIdrWOza7uQF-HFVmHoDBx10dEjhgYcxJ19eRd-becen_Fw07DJS8PMcZ1kueRTcN4uFsHNg_Zs772YS3gx9N8hn0DJ0qev6wjSchN_FAYYODMglEuLinT_ig",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2  - Explicación del proyecto y creación del proyecto (Parte 2)",
+     "duracion": "0001-01-01T00:10:13Z",
+     "token": "1r_lhHsP-eHFrfHqNzDTXOv-lkIMwFQHF8vYoBLkQGcLCHmtACr65ltyVAAUbdNd_yqJJnf5nmN6_n8zI51zibisPfirEx9sk6uk55-O1uTmpLXi9MG15CFVyYOOidLY6uTfm2ud4g",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Feature: Inicio sesión y registro de usuario (Parte 1)",
+     "duracion": "0001-01-01T00:08:14Z",
+     "token": "8JI75zX0QQqKiJqkLeB0nuz_p_NU2p0zJUho9VtnvFDy87n4UnMUl97xpGaDXZM-VnmmHG22WlxR2Bw_zxcj9S62z--eIoxu1SapLn6lAx7HLQosUVD4BXMwwkd-D7BWTVVvBTu7EQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Feature: Inicio sesión y registro de usuario (Parte 2)",
+     "duracion": "0001-01-01T00:12:02Z",
+     "token": "gRFEWe_b_S6tB5mM7E6fFpS4BDvW51DWWqFl8IsAn8fFRz93p5Q8AotoidZ3Fn9k_wS96xK_0fzd2334ciyej1xDV8n-26yd1IDWvf6veKg_JT6Si9jrIIl9Q5GCmBXgFBqfG5GajA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Feature: Catálogo de productos",
+     "duracion": "0001-01-01T00:08:53Z",
+     "token": "cKNImsCq8LTGmmKgy7JFVvGud4AHtbyM_vnDH3w735fwA1rOAisDkmoK6Aj_XSrH-E75U38zbn_6uKykLve_RdMpB0GnnCh7wTm1FdJUPUFtbDlICU9Um5TKrYWX-1A7UlbiBp9yog",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Feature: Generación de pedido de productos",
+     "duracion": "0001-01-01T00:12:52Z",
+     "token": "b-v--br4l-QtoMM2qRK2ZhlRWDokHONd7zRl0u6jiVI3Su86FrLhlEq4cr4J-mjqhu7nB_91_MdE6oKMhlMfnZIAjVaHcAY7huWEnnd9saUG4PKlIh3_zvN_WdnXMUf_f3q92L6ZIg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Build y despliegue a producción",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "AmphcWvRCszNZPrZq_HEOH9rnzPGxmc6Otsps5BZttigtUefRlQytm3m1o8KvVPdAofSDdXAsmqs7RvnvktBdIqk0m9gHxkLu0qyuyEKFEtB6nFcWCwyVUg605ycr7lp_8-9ByY8qw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.8 - Despedida",
+     "duracion": "0001-01-01T00:11:47Z",
+     "token": "8AsUinY2gp-m6Z7m310Oj8dKyCSAGaVvXTR_lIGz48QDVIxacmFUGdgZ83SrpTn7RGSq_sk4uJmimNuKRrOabEpxPUep5H58iPlNk-HmTHpk9WV1zxaVlweI6Tclfp40BIeiMDY7xQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-05-24T15:02:29.476404Z"
+}

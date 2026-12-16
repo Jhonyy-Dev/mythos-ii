@@ -1,0 +1,397 @@
+{
+ "slug": "figma",
+ "nombre": "Figma desde cero ",
+ "id": 3441,
+ "imagen": "2552912c-f922-4ec5-b221-3ab9dd5eca9b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conociendo Figma",
+   "descripcion": "Aprenderás qué es Figma, a interactuar en su interfaz y a crear tus primeras formas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:00:59Z",
+     "token": "43HvFwefvGDaAI1m9LCqJ4p93NBn4WcBo7ALebbxX1k4ThihrVo32NNQcrrShVKiapNGnfyIRN22KyBjhwSYaz2cbzZiWSukTUYAFVscOMuhgRkSAuZehXu9K0HLrJRbOc1PyCg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Figma?",
+     "duracion": "0001-01-01T00:12:07Z",
+     "token": "khoMCwW0GvilWIgehgnsjtr0b7NW6dWg25Y-2zj_G_0XWEtm8jR3nANcYI5kTifTLunhMXL2IMbLADFJk6mzG8-sKR9ARpa1Ygano9hCYkf7ht39E_d_1AvXDwfZgB7Wo78R5qk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Interfaz de Figma",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "Pnu7iRJ6jhdP3RUGqcHghErwa77J8iDcG3sQN-scwVgTgnSCS-roJ8fgqBOf5z9e7agQqeIThdrfFK2LLxLFewQtJVhQUjg3qihpGgZSLQM57yFJb2GTY_JHHWf8wgQtOTUFt94",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Formas",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "Db-pkmCcX1dCuQVRnpcjnWQAzAenvKVMkfj5yB-ftLZdm0I36u570M9HDJ6oLkKrt6AAmV7KCZo6h21Fu-4l04uShQCcwh2pykKXkkIM4A3daCFNvPKzVxt-92fJFqlhyJ1N7H4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Trazado y relleno",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "NdGPctBlZRhjgA0LfkJ9s7MiAGwyEZU1JyWLcQ6V8_xii738RWH26m22GEE5q7C43H0Jhi49p4YnYWKpv6-EQ_uKk5G6VnksxzTnUIXHYKcIBLS8-sDHTQBY2Y1eKRFeZGl2IAk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Operaciones con formas ",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "qOUBWfS7cXmtVMDG5ZMDcFfi9qoBGbktLITIWfqJ8M_57h_bgdfjyNIv4y-dbxoKncyt7QtsegMbZCdbdWjMWRh4VL2reAPL4qK8IqIBQ2_EPuVky29pR8XfT-s19Cumt4IcJvE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Atajos de teclado",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "bRUTlQwrmawb8pz01gBc_jS__nR5qADs4XCr0DIdDNyrrOWan9EbcYttolzs5CJzWfcnWAyMDZRUg6dDQWwjFGHlesulgORwGOmHPBslCTGSO2XFsBo0CaN9U3yJyA6oXvy_rqc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Frames y grids",
+     "duracion": "0001-01-01T00:11:53Z",
+     "token": "8czIhTSkxDNU_aAniZ4kqM-vDBKboy7drlxVgv1PaamqJSaUsLJAIDcHdvjqW5hhq8yEyyNUS0v7uufThx8qoB2T-IecoMSu9dzRg_YPjZKu12K9nGtnN0OuWokLlEYShLLzn-k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Organización de documentos",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "ABAk3dfreXL0WDe7QUJ2lICZWJp9K6l1X13zco1D317hEwD-XZ0p8039XUk-Eb12841Qsi6fHU5t_Z0bpP5hGx8GagXYfwIhVew-GVkzObPOhpCiXRNXDpn_qBn8zIB-66kJjlM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Herramientas de diseño ",
+   "descripcion": "Aprenderás a utilizar las herramientas de diseño en Figma.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Moverse por el lienzo",
+     "duracion": "0001-01-01T00:14:55Z",
+     "token": "DdVuO5ktHF3rp-Q6VkUA2lqFJBW9VE2XEFXssmIGNkxuPFOqrBXQeCZL2RQmxLiUMIp85NYAcfyOUajLui1XaoH7cmXWIzhr-_ZBAm-mUGGNwMKUQg0JyDBlQDgZs_l3TdCfFFs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Editar propiedades de objetos",
+     "duracion": "0001-01-01T00:13:28Z",
+     "token": "UPcLIa4zvNy36yRRRtIw0dVxa0WE1bVfIpmhL4fNqg3OtIYpl8qb_D9tQajl0F87blodAWTnvrQdZZQVlLGSJuyc-uzo63GwKKqEkuybd7GxZl6bEDU17fOsOzQEoeddnPpTDBI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Textos en Figma",
+     "duracion": "0001-01-01T00:13:48Z",
+     "token": "09GkGVXVyBIgf-yXksmetLV5rNCLNx-kaMkNgGgIQ7E6X2IwJUex_QMN_8QnQieOd6lu4IR_oxgstycVEookcgr8lwHSGmaQKW42BmbOYhSvhpnX9bTyuyIbQh63NilwtTTvfs4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Fuentes en Figma",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "vsfidJdvKsw1jrsaTdcFcWfMMRRbYr1SQ3S5JOWouhhXFsGk1CcWqKSUY2nahK06sLh5EhTLSm0Svg70yTZjg-Tx0wiwRzRSfMJypNG1djIKogdodewpt1hSvKhGYvzPxzAEM3o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Agrupación y apilación de elementos",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "i9pEqaaGSSigfiZ6hk3RdrV15Uj9NXSx7kHnDdugDYXVm1ezMiAZjJmF7VxmThNWUp48uUcjN5MFqIlpZKJf7OpIqZaFsaD1RHE1en-gBoweHkICHUQnoa2_WnxINMfLNmmtc7s",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Alineación y distribución ",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "zpFdOXXnpR91NhWZC5cSzl4dxLO4mSD0ScdYmMsGKEAHQKBL-R02MtQ6PAiRbC_Fneu_KeFUYSDh7DgaFJnHryMNUNPRYN44xC24NxC8pdgIv0Zvu3qa9JDd8k3k5izKtI2l1LQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Imágenes",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "_L7AZkhqFiyO6Z19EkAF30966uIQI26-OH3KaWgAmCtDxyiH5_BcNQt7uLcYWWPLk6KBG4XxzjvO4u07A0kfC6MXLsQ71NyyCeudcomHDKKP7WCwxWqg_q8yLnwuWYAREiB3SkM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Herramientas de diseño 2 ",
+   "descripcion": "Aprende a crear diseños con formas personalizadas",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Pluma y vector network",
+     "duracion": "0001-01-01T00:15:07Z",
+     "token": "bRJn7JTK4GS0UghK-HjLZij6S3jE6LKppu_sdwabnSFcy-peXRKzfV-0BfQfgElLyuLvBxzS8d87JKRwFezca75wAbSAwCML0NT91MUVTOJUvJ0HAQhNbMMfn8Jxl5p1WBoUFZ8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Curvas bezier",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": "dv_e5-tbksJhfl9v_6t9Gh0jrki2PG4WAHQDjOrQim1I72T1pZHeS_LJsuIHcUsNHK-6ya3F8Y2uxMZEG0y9yz15NmbtGCKvbgeJBG7-x2Im9ptzWWWu1t3d_pRpB9JNnC3Fl6I",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Máscaras",
+     "duracion": "0001-01-01T00:12:52Z",
+     "token": "Sppx_ReskJYBUhszEZzTnJArQ9_6pylMqV3PDxRq5IXF8SNeVTyAPHpoK61NhUrXrDaaCyHKgxcSAjHV3k_51dxLG709WN_xCQ_6WhdFjIvDEir2_mDOiGxkxghPqXQUyaDuNmY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Efectos",
+     "duracion": "0001-01-01T00:03:56Z",
+     "token": "giBKPtcYKEGwoDuD04EgZ0Om87muY7QzYg8xqQK27Plrfco1VpkV6Kh1kipsVStuk5vJ4zMzifywpDQyP3qgVS0JcPk6ObLtte9NylN66DHMbsoyi3sDdOJUObWh548Gt2Pr4fc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Modos de fusión",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "hK8AkpwT9wHrREIEUcQnrTgju7i5MCOoVLdK6fUvHeYlTMcu5bQ_YbTlF33DMqZA0zSmYggBX3uhiLoAbisCb7eFag_u5MH2Y7tUWKcikUcmVObB9tyCJh_MdnhK2OwTUZUqjPE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Herramientas de diseño UI  ",
+   "descripcion": "Aprender a reutilizar trabajo con los estilos y dominar los constraints.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Smart selection",
+     "duracion": "0001-01-01T00:15:11Z",
+     "token": "bKmEJ5JYNBuBTAueAx1j9fJgsKZPirXfXVwvlbP0gafGiduF_4eFJHDicXScTj4z1vn4Dzk1Q_5WKZNGLfrgtzhpFfx9LnPvBU10jQJImvhxtV3q3ITsZkjOOfet_9y039R_das",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Styles",
+     "duracion": "0001-01-01T00:13:44Z",
+     "token": "WG9tE54yco3F8DErQS8sljjapKotVm-QLIR_wozsJlml257B8tKEqINngVGASfp9Ll77L5fzQPB7ms_hhk29tjjg03Zb2n1GUpEhdxOuVuezTsKe6X5iUKlB9q39r64ZD9klKIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Tipos de estilos (Parte 1)",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "4N0aPzai3l3-2xoSpl1auPKIf_GJIYg5hKPFj13LIOhmyJMvGC9wuzR1_DNG6P_veUdfImVmbdFLTc_OVMplRphhls-q3Vhqy-_YisxpY2IXtYhylVLLBV0PMmjXZ3J7jnV7C2w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Tipos de estilos (Parte 2)",
+     "duracion": "0001-01-01T00:16:34Z",
+     "token": "TvT6Ywfgj9_21RsycD7rLAKqax5veZKwUCTdEpcaFLscO3tTLWHyYXIeIVjBOgsnSAZFH3Lk-nU4VsnH7ihhrn3QsJl_3mYe5rsQD7tZRCiiba4CCHkFROIa9MXRL6w4EwpVC7Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Constrains ",
+     "duracion": "0001-01-01T00:19:02Z",
+     "token": "aJ2H0Be7kqubyR7nEb6whMXpg82gnEe6uJcJuMtQQLnX7YrYZ7srsbHriGCLSrpLXkfoLjgTZ4-dmi17sQw1m2Wncb9i3fKu5MUEite5uGXHacx_avCz9cV9y3PvBnm4N3UAWAA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Usa constrains con layout grid ",
+     "duracion": "0001-01-01T00:14:04Z",
+     "token": "DYWW_SnWCxf4xPBFQF64cYrNsInxGaoordL9Undiqzvc-8eFq-uEdFMKjDnBYAP9RH-eL_w_jg6TXqfC9JS10L8NYQXZH_1qI_oXaBHaadLtB6K7Xz8pFjwKSF7RppVimI2l9Ts",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Crea un card usando constrains",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "99ZCNYSFT7NNaz01dhmfFYVg7lm6iCQVaYt8YQy6nAdxUr9CBli0X2ui_W9Qz1neah6ZoqMqRToXhEzxBCPTCJOnZ-FbVZBlInKdRo_KzXFKWzynQg071IdQaTxnhqD5PGF_2UY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Herramientas de diseño UI: Auto layout ",
+   "descripcion": "Crea frames mucho más flexibles y dinámicos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a Auto layout",
+     "duracion": "0001-01-01T00:01:01Z",
+     "token": "_MjXvIhjM9hvYmqUGW5D8drUNj6E1CZGlopYEkTm69thFv_pDxOUCXL1ndQdKBEjF7QbtZlwWGIBfk2CQZo6tdaRchY8fET5Y-_XfFHrBxdpUQKv49VnkgO-Z_aHYsJ6XNGrIq8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Auto layout, paddings y espaciado entre elementos",
+     "duracion": "0001-01-01T00:16:59Z",
+     "token": "r4zOLU3xc4uBPLwnS4OHh0pqRRIfJqqDAOKcAnfIUtHWK7u0tOdYe_hjGdmK6wyFrIp6CEoQuUwKVNcc6pzhRTbcNo24OMG4_Pq-5xHw1pwn7-T2WHTQXZm_Z7DWPXf2tjJ0sDA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Redimensionamiento y alineamiento en auto layout (Parte 1)",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "MPbgLqKUxQVlLcb-_5yBp2E1MhxcaoRabQase2E_lMakFg8eYp9aahcmufvB0jhyiuwA5TRTbIJwFswBdRrNtEyEFUJlAk8rikpqN4--Q1_Pu5FDrzqotHz2ZcqbmIn7VXKrFu0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 -  Redimensionamiento y alineamiento en auto layout (Parte 2)",
+     "duracion": "0001-01-01T00:19:51Z",
+     "token": "OYPssb3O1Gx4DyJRi2oO3dbEvY-acOtij2Tta9Sg-yrW0KGBEh1DW4rstCgEsmkhozxoTu-5PT4aCPsQ78dltuXpqQqMTMMWFC9TaKIIhezit8GdXOxIxP4HNq4uf2CQMT6m-c4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Funciones avanzadas de auto layout",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "UvX_PnB4Mymkf0QybRCmD-pJkXMpLzkCSRRjUZ7a7stMKroWlMbYxQvBHJLshiwRE-tZoV6a-L3IFBB71-CYdYH-FydtjtdO6eAERTl_UB1lynqSPVilxpAHkY_uiFgV8zV4xVM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Componentes ",
+   "descripcion": "Acelera y reutiliza tu trabajo con los componentes y aprende a compartir componentes y estilos con tu equipo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 -  ¿Qué es un componente?",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "hwPOzJeU9y--1Dd35YTyqhkkE87VEMdd4Qak1vuh_hEjcy2LC3IuOYpspre5810WMqbXTI1r2qdoxkTjnAaLCnEYVrXIjzLbWZv6lDYw3RsV7RBVfL2BPN424zYZmLA86QefQ8E",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Componentes e instancias",
+     "duracion": "0001-01-01T00:15:23Z",
+     "token": "vpEZYrk1dqOUuwLr-X377uleq2IKVGb48v39J6Kz7_01xcJ9ecqdnSZaSIEqFCC4O-C01THnpnW9pV1gouVInX-zu--2yIHpyAKx63Ttv3t3Ehwo2X13JBm4F-lg42AkBVDbmPg",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Intercambiar instancias",
+     "duracion": "0001-01-01T00:13:13Z",
+     "token": "qXln98EEBOmYsx0EcPyckxpqyYkqXIRUmrqEp4b-485KbQkq37vATt2ZdvgDlZ23nEyt2xhBxLNEvHsUbEjMvJQRt1naWaXxT9yQ1Ls5LAE9HvThjl7yn-sly_1k8vKTqLa8bcE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Componentes dentro de componentes",
+     "duracion": "0001-01-01T00:16:45Z",
+     "token": "Uc378f-e96hQLJkQ3OwyYz13RoIFfEdRKPTMjFwHw_2SfCbo1RgY81edP_LtrHmIjQEIieefqYuMlFPDKuzxFSjf2bInTEXQ5Mn1sZ3FLeBNF8_P4Wajai6e-FE3Ods9wZZb258",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Organización y nombrado de componentes",
+     "duracion": "0001-01-01T00:12:09Z",
+     "token": "GiRB3Yvs-tYBXoJdGKAeubwI5ucUYYI25HlwPHwuucK4K7wEeYavTQW5x5Ox1OScLx4hjfIAB7KjTooO55N5Y9q01GO7d-0aAGc0q08IhZ1IAmqgUk7tzSlHNPZvdqI_8Y8J-s4",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Variantes",
+     "duracion": "0001-01-01T00:19:18Z",
+     "token": "vR-c57oviVPMuNR5RCkYNCv7thi1PSMAZDe2y_LdOsQIvm3K7DWNrtf3ZDZhlaYFzrHUxfqNgf6Cw1NvDNlrg5LFOHgxKKe7w1bE3ErPcqWGtiIxIg53qGTX07w94LP5F9l59Lc",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 - Librerías",
+     "duracion": "0001-01-01T00:10:37Z",
+     "token": "J6I5ZXJxFKtoglgQehTZxb2kbKR9Rycr7G_8tkEoal-bKupTX-ZDcK3KQJqOULY_dQp9VV9s4ESFjO5TpZsu-wFTxwtMmQ4Kz3Et70TG_lJ6d4Sh-f1nVN1hqUSNSiiuTbaUjAI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Prototipado",
+   "descripcion": "Dale vida a tus diseños estáticos y replica la experiencia de usuario de tu app. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Crear prototipos",
+     "duracion": "0001-01-01T00:22:18Z",
+     "token": "lM3nxC-i6TBvbBMLcAaTLUHhadR6NOiX6jXUfxKe-5HeJT0FeWUUKwCGIHuUhtdB5I84qB72K7LGJ9r2T85m-kRnA5yb45gQNiQH_wRnamWc65jql9gfPu1HIGckrzPy7mYRebo",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Triggers ",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "LhaQmCNVjbPkait1PW6iJXezPIWC53U5621BdpY_6AUnd8ShKJPx6EGXEa2AWX6C0onfn9cN3wTcKQwWst8ORkLEs1cKqNklNzTTC0snhHCG1P3nuQqnsX01dqGFmzn5q3hmmRU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Actions",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "fgyj0SnI9B2ISxWgTrHypUy1Ygudij9xWVjNqWjEuDxDhyAb5w7665Mx5058TPgONTG24xwmHLc5yIDP0IgcFsUFlA7X14lwLO2eWFmmPMmrTlQfGCwfeD1XmuavrLgSJ2Wetrg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Animaciones y Smart animate",
+     "duracion": "0001-01-01T00:18:45Z",
+     "token": "QV_eZsowQOgQpIw3AenYPHbnFJrVpNwhB29UZZu9FFr8WtWjVnnHwwb6e1Gm449E6G9RSFtSGfIp54uNxvT231aGAbrFP_mzHxq_ANxWTBiPwpWPNbvpuI_busxk8PKheCA6DfU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Animaciones ease y spring",
+     "duracion": "0001-01-01T00:18:47Z",
+     "token": "ISb7OddAOmzJPjkIauYKOx-3MYsQMHBAVBsICHWnUTVdx26LDWaMnl8qiDydAofgvSCu8F_4rj4Yq0wV7AbYmtXdNsNyMqeQupHqFAzdgOrRpQnCQ4DJbUEI5u89Nd_CLeqF7AY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Scrolling",
+     "duracion": "0001-01-01T00:19:55Z",
+     "token": "rJTtnFXw3pPr2J3mYOzhtoag4gQ9mFJ0rBkCbRWk8a6cDuTmGoxRRu75F5Dtde4uN6m86fkvbsi3LSCjlL7hcr5_m5NWdX8kUpjNnO6dNzqN0_mD4OutGrNo9DLcChPxDWUSDnY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Trabajo colaborativo y buenas prácticas ",
+   "descripcion": "Aprende las buenas prácticas del trabajo colaborativo y explora el mundo de los plugins.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Plugins",
+     "duracion": "0001-01-01T00:15:42Z",
+     "token": "uIP048aIN-WWnW5RIUgJITyBzuiZYUYOjaT0nDwu5ICq4_PtFGEuwtdeSnzI3pw_TzPX0yeO1bI6hMCa_A-UQPBnSIWb0Qz-78Qjr-vUzwfPflF2Yf-7ldpJFdKSKswZYD9u6BY",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Widgets",
+     "duracion": "0001-01-01T00:09:09Z",
+     "token": "_shUmmiyNPugWu9tnL_dhFN0X-fiIe2YkGobisrnxOHOxZF1g2xYh-Ha_vvUhyqEm6qATgjl5JTuclMMZ9nW-gB9tmgzVAlti36u5bQCfXZZU4INr8SF04VGmjMksRf6iqrhhqU",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Trabajo colaborativo: comentarios y llamadas",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "vLrdBXHSimgRy9QnTwWlTAyN3Zg6CoNJNfjksr8MKRfcT8_HhZOU4jUfuILwc_XZkfoflw1LFonTE59GmnpK4C0gnOV-bVQ30tUX695JsSqwwirMEaCz_kPlzMfBBsy9TCOhiNE",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Trabajo colaborativo: Compartir enlaces",
+     "duracion": "0001-01-01T00:15:56Z",
+     "token": "q64bizRk6CxN_jhuX0iOADn_GC1gOQjbnWPhAxLXYPtHtodWqfG1HeSx0ETzugZoxIN3PSityPuO8j7bRaySVQCisGFMBCLpuCD6FZVuO4ORPuunrgP1lFlwmlFDvIuv8GVj0Ec",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - La aplicación de Figma",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "RqRGHV2m2S29xRJ8kKJEnp52OhT1EraYx-6pnby3FLNL7XJ2P8cOZQ0-KiD9T4qsdfLvKMrEZ1xxdjtZ0EGZwRI3-5V4w0E994iOLrR9-EryGolxYh1z6v4I672mDGdClS72Ftw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Historial de trabajo",
+     "duracion": "0001-01-01T00:09:40Z",
+     "token": "rpFzgUAtBJU2TjYR9x7441DlymVqtxuLasq-lU2-7H7-boq6tTxSUP_wuHk0RHxyJ_1s4Hobz_ep2-A7J6moVxIcG8nAGUQUfLsGexivIRFxfKGM3ssfGcWO1o5MiwabZcGDg4I",
+     "vivo": true
+    },
+    {
+     "titulo": "8.7 - Importación y exportación",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "NqHeAd-YGRvjd10IOBYR16Ra9sBz-z7h9s6ZqW9xtttcQRZUKCxQJm_LSNOY3iDpUNfVudQGkoiriDOUX9QF4-HT5f6GcpzqIqPqU4PJ5fTwwS2VTnhxv0rjucdi1QrgW50O9EU",
+     "vivo": true
+    },
+    {
+     "titulo": "8.8 - La comunidad de Figma",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "Ext4BA5kNsE26k17WknneUucz4a2mBVlnu1TkDPtZV4s9CO5NnVRRwmSY4T1Z1aVF1-uw4gvq_pQ0FLWwOBwDSffI4XqdmT_nF0J1b_yeQqSt-zzTR_T_PV322gxPpWb5ykDJMQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-09-30T11:24:20.646879Z"
+}

@@ -1,0 +1,203 @@
+{
+ "slug": "mcp",
+ "nombre": "MCP: Conecta la IA con todo",
+ "id": 7828,
+ "imagen": "f18b3237-9a34-4b2f-a113-1b45995664eb.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Qué es MCP y ejemplos de funcionamiento ",
+   "descripcion": "En este módulo explicaremos qué es MCP, cuáles son sus usos y ventajas. También mostraremos algunos ejemplos de uso y presentaremos el proyecto final.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:01:28Z",
+     "token": "dyjcXPkvw5-Ftp8gsMRzLhRAFQNznQNL5bXfz34M-x4EMg8Ny_V_qfu3FpEVzDejGDiLifsoGsfD-b2QwGtrxlzgaRGzX5EIdZsmSeqSe95StHKrE6K_H8WwQd3h30lE3vxdfg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es MCP?",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "FMjzg_R1V0i35W8W1cPYnrxsfzZKo6mQcUtOHOqoICKlHMXVSlqpJHridrfMEWxj5eVwSwyrUtamqCRUoJ-C2STHaWkbQ6olw5x1GJMrlxcRC8Iwnm2yDedLMvkvI8pjUL4pDw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Ejemplos de MCP servers",
+     "duracion": "0001-01-01T00:05:42Z",
+     "token": "5GgAaZqnDWdRAv54bkdJxHqPe_7pZ23PDXrshc5jXMEeL6cklMQ2bXTqo32TBla3Bhlaifr6hCAGpsyyvkYkC_v3Nd0wNJk6djwShqV1I_48Nga8JbGWnVcEH8WlAT8Tlj-0-g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Prueba del MCP de EDteam",
+     "duracion": "0001-01-01T00:01:48Z",
+     "token": "aedu_i_mU3G6LwBxOzh31d8vOJYG17C9FGxNPVYb4L6Uu0vBmhfoVJ3UXrsBQZJ4k9LfXIv4A1CrbWSmCPAj259I20-iefOXcPz_8F1qclEmubEQME5UCevia2tVx1iTQBsj_w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:01:28Z",
+     "token": "IWsTls51lfFZmOwy1EAyMOVVVozt6_AfovRmuZZT_cH_UkuCFoOT1f7tmBoIGpC_q9z3VcTTCJGkx-OH01AamyLyc8b3GjjovG4r_JYynUnT-EZ9HXVtLNCzoCssKdzQIISyZA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Especificación del protocolo MCP ",
+   "descripcion": "En este módulo veremos toda la teoría necesaria para entender todo el protocolo MCP.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Arquitectura",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "ccH6D7IKFjBTOTZRJFSVCWrcYC7aALa4kmbN5Q-BHHsbNmqnDVT0ewf6S6CnF1MSx-004t8Rg8-QUByqLLE3mWLxUzfvZb6gTxx20mJufC4IrvwmhKVOqHbwuVYt4ZrYmCP4ZQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - JSON-RPC 2.0",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "vbzHf2l92nFd8n1PD25uBtVyxX15w_gy8q9PlEAzq8qD05_jqP1AsFLvZJMXZPJMRUcdp70GdMykjLHH9RggX5znMdFJYNGH-jcv7vpIW3bqm3z1dzW05bjVWj1ZjJ-vH_miqw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Transports (stdio y HTTP)",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "9Ne4OpjcqO8sYVxKO59cG3y13_PmO59oekZwO3eO_82hUn4zIaYqTy62tlIuylQX4ITyeKgAwBORhQr4iiIdS0ZDu8CtVedG7mVNh_xB2Fer7Se6GrDCLPDn9GwCl9t0zG5wlg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Ciclo de Vida",
+     "duracion": "0001-01-01T00:03:53Z",
+     "token": "L1inHK9Lcie683PsjrKgTjd4_jrOmFKW1CKFNRBrTdW6EqQ2FJMjQTTtNDvRc85h2IsqOTHYUQIY0tB62xmo5L9nIA1bSRTb0kYkJbaSzS_kiCL9bJLQPdoVJ1CLJXg-EZUr4g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Características del servidor",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "2Q9xNthOB-L0zDdOkZKwHR5mtrTUo4qaRPDNXrV-8rR4HQIwfl3wFA2HhtdBz4P_8gQ_eWt9X2sDwdvuKdBD0xiNhgqGXXL-FxaDlKBfqPZUcDN7_-ojVu9ddsnQmorl4HlEhg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Características del cliente",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "5EMM-nR-czgjnJAhWftUMG5XtH6Sh0hz_dm_5BnXdZN8S-KqaUvDL7nAGX-1kp1btG_RTbh1nE8HJZ-KAPoGG3P1zX0fndMSxs9uEhlZWzmPeHzuFojdSpG-q02L0-ufKOC89A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:01:09Z",
+     "token": "PQM5kvAFNVGnEFbBnwbvL3RAQd8zJmdceQIGHC-JCxK0RKQZYB5xlYS2zUDSP1Xp4gAr4efbsqiAa8CFJSkqj-5MwAuVgQ2h8W4QKe3TGqggixLalTxkYD4PZnBM2hyX5YBTMg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Creando nuestro MCP Client",
+   "descripcion": "En este módulo crearemos un cliente MCP para conectarnos a los servidores MCP.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Instalación de Herramientas",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "f1Dw5NYPA0PLmLv0HXb6DerkSAvdTQ805dKwDCuoq3q0xTVLJv-5CXi53lEPsZhvO9QGihWu8jQldBuODjDVEaMxmAmSAoKWznopJNV9Pe0zUwsxpQiypnYPphEGOW4ZoVqp8A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Implementando la lógica de creación de clientes",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "-y6iYZiJL90W3QPuQS0lEs4veR4mQY7mlQrZozo3wDgeEdD2DfYYjmsrOTK9e3bNX8FECVYPCUvMjNYFLK-2aXjZ8Y6Zm3bchwL1vBoE3e7HPSYRpmHg2huALKugt3iitVMtzg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Consumiendo recursos y herramientas del servidor",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "LLOe7I0acn5UAC51S8TJ3YSw1mVXEpjRMuintTKFfI3ZLVDsk9BvM6ORg3e5rp9S64S_2ZDxbQoimI1RywtrlgZlTqajETcBm1Fq7u2RpoMAw9dDAB2QymwLAnJIgqZztsR7aw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Consumo de prompts desde el cliente",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "dpbJ3w1gNTYoRzo3f6i0Dag4YYynnyQ10CveVTb911LYiu7n4Vu_x8Ca8HIQeX92QsVarjCp0LZhqwgmDwBwIk_MH2m3jk0ZQTZEHyLAfuCyS0npn3jDh56_pTs-eAsOXlddYA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creando un cliente en Python con su SDK",
+     "duracion": "0001-01-01T00:20:40Z",
+     "token": "lhnwtg8otuPQDQpspUBAr06udBUrnITmy0WxZeOwudcjOwV2bWH3nydSfIiReVwUUOtKJL3cGCsOfx1huUPmdykY0oT3MHBos7rftIikD6UMgXHMDptJ9J9Fj8455KPvXVLv-g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Instalación de Ollama",
+     "duracion": "0001-01-01T00:11:24Z",
+     "token": "n1z4dUsF-X73uYsN-oxZlIhxkWN0CWVrC7XRQzAYGibTKCqLkZhN5hY5HWBvdFbiuGpL9K2M8q_FlBSgaVqqlWz3or0vv9o0-fyLZvyAtFL8Z230J7ajKrnnh-2vc4c5lk23DA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Creación de Smart client",
+     "duracion": "0001-01-01T00:18:51Z",
+     "token": "KOSv5KYdML9wZ_Fv7aFBZ5V3qb3CEhYDYjkVLEqdCrBy2Di_MWqKAH-vyydts_XOfbzmRx3z2GhaqLSXtVsWP2hZz3S1mmILgdbV-XAOiRwYolP334i1V9yTxu56yrST4lsgyA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creando nuestro propio MCP server ",
+   "descripcion": "Crearemos un servidor MCP desde cero.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creación de un server básico de Python",
+     "duracion": "0001-01-01T00:13:13Z",
+     "token": "L_wIc2iFkuRi7fL6ZG-HV8s7wXtLiK6EkflWo8qjHdr8kcQrftCQ4OKs5MjU5PhCd6CpMfPrJ7WJazPmg0UH_c2RgXM785F-fPB9TIsBtuV3NA5Ena4G5DGmkjFHiapvcSa3gA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Conectando Claude app al servidor MCP ",
+     "duracion": "0001-01-01T00:11:03Z",
+     "token": "Em46XEiNElnC_-6S83QFgFd0BwAVTDCKzxzOHmWiX-GC6zcSS3TkXEYZvuIQJ5Ld_DhEDIMGcoOQKNx9uUJSS1e6336P_A9ilalZ8HbSxPCGqOHp1XPX_m46qbX9KofzpqjoOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Creación de un server básico en TypeScript",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "jzosQu6R4AL8U5Ja57PjNI6Mc39F6hZV-BK8D5UuBTI6u7aa8B_LwHVGKnC-OJnulFGzN7g85s-4-jHf-j6Etakq0r2xVOLDVL-AHSAM-VlBolL7DuLxCQFytl3qIMZ5_yCGOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Inicializando servidor",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "ZgEsZEqkvFOqrtrRzqG0QPNDwR5GiaOOl7twIq9WdibVxtJ2PYvSSqKN8-KQ4fpu6SesQPcGUb37mYWjJrHkuulOvjOi2-iupuy3i4P4MRCEfKpz2M9Y2e_Oh5sKJ1bFbclRpw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Revisión del servidor Básico",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "sZKu7cvcfrAd2ki_oYEjo-etAI0zUv_tzg_Svje6nDId3_qdBIPWbnwJMfRqiU3IPTTQeGlje7_wbbEmWRtbhQyfxIL5759P8CcZjb2e4zIbnk3G7Epu7bEVJWxSVfgENHkJ3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Creación del servidor en Go (Funcionalidades)\t",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "3frR0U35zP_ZRhmopgKTTAQIruEuQ_gpyTpxxJwdZV1tp9SKt6Md_7hTgUHVZDlIsMVZ9iNGUyE7xZ7PaXFLURyiyJgkxXyL931WzLhPtR1aE12fjUmD789Lfr3p3aQRNpOmsQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Creación del servidor en Go (MCP Server)",
+     "duracion": "0001-01-01T00:12:39Z",
+     "token": "oD9WgHa0RZuYX-6qE4dwcptZMrzcXnhqowrMCS9Nx3I1LmlWJN8X-IKI-xFbO1yEyU9v-wu3Qzz9tV_8JlP-VRnE6q-uC5pmAYwoOYU1HQwH4SBT2Si3mrm0UNmQQEd12g2r_g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Probando nuestro server en Claude",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "okiez8_PA1ZaVHUpRFXvjwiqrtLH3AMW6NmNXxF2eU4NrTHf17z3eq3a-62KUd8bzalRoduCRW1yhILWUgY4We8TjfmmwybUL64q7HXwXitmN1Hoy4rDb_RRLLz8MuY5Xdf9-g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-03-25T11:37:25.350174Z"
+}

@@ -1,0 +1,251 @@
+{
+ "slug": "pinia",
+ "nombre": "Manejo del estado con Pinia, el sucesor de Vuex",
+ "id": 5749,
+ "imagen": "05f873d7-b463-4536-be76-55ea91c6ecbd.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Fundamentos",
+   "descripcion": "Entenderás que es pinia, el manejador de estado de vue y sus características.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:02:33Z",
+     "token": "P3FsaYoSkhv_r2_H-D286biRRIDG3EGyn57GYjRIIZwb6ffUUbqZ1BUXjrjPmZ1kpUhnTx5WSoCNIAS5v6xvyk9yUppxh27BcMbwxrlm2IrZwis5lXyMuh0FTMc3ct4IVQ4UFOc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es Pinia?",
+     "duracion": "0001-01-01T00:04:47Z",
+     "token": "8LOvoNpJg_pm_dAk-jFf4xX_Fq0DW28HveZXN2ZETJDLeDlwcmgcUwJA_TCVrDF4hUJtvQ-W5hJoCJ-p9VT1pCSaPEY3XmzCXn0NmVakbnrc3ArSky-3AC6rfMmcEEe_4O9OiK4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Comparación con Vuex",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "Vg7r7FBKXDVh2qMjMdb0lbxnoLkTGk34pMMT8y6ReWXz8EDMoct7FoSTqubiko3IGl5Lj5DtGbssFoyQcrYyZiuG4klBt0uU_6FZ7DxzExaWZnKYJ-TFTTURZoE3eT5ktBW0kYs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación de Vue y Pinia",
+     "duracion": "0001-01-01T00:07:50Z",
+     "token": "1DHBFXQRMx8HQrmYPphJOB3AWG0Bd8hKxh-HhCgeomeUP5vS_66G2VRkModD9RCaFAOrDs2NMbHRuz4DFLVYVd1HWBfn9yYKAzqikPjl4DL5_fGb0Fy9MncleqVzjTv71oPnyLM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Agregar pinia a un proyecto de Vue",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "FDMiPLLaDCKQ1HFFZmmtUW-xCSkDU81nEhjTmmYNb7fnlH-ZNqhyUniLyzMWbzB4Szt7O_DGrMSWvO7pWt8t5Q4ncIGzh3WhBgi1bgPb9cyJxdyLZFzyMfb62rKRJ53ouTtFOZk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso de módulo",
+     "duracion": "0001-01-01T00:03:07Z",
+     "token": "SBPBUmdriQRfKzb4hvMRq0EaMJpZP4Y3f6vQE6JyDvgB3uzLRsgVsnS8zUva16figtK_paST827NfgJgYGxynRYYyRTC9m7frLjpHRtSUCly8Ftesc2XPKMbtalCcGZL1KYgSWg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos principales",
+   "descripcion": "Veremos los principales conceptos de pinia, para entender su metodología.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Definiendo un store",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "E-RssJHZE8xVuK3Q3qm_GQ44LcMDbheeD6h94dSTaBNioim6hplbqYw52ELH90W3kIGnLDLwn1KOQ-g6apW7eiH249OR_1uK7GQq5iyIdAW6H-bImpL7SAtamjssXPZvTNCPnvQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - State",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "rKtpp-AepXRtcVx201kuOAIOJEwoccKT2Dmetf38FMvmJOZFN3kDcUp8Ns6DlwruXzpBhiYJbbITY24wKjhVL0iPo3q2g4KtTVlsK3gEN1bPx2hCzkRe_8zF762CDi90_oilFc8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Getters",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "RkmaHj-0kZ6fz16za4yRRy2h2Dzkmygd9e4tV2focsUujKkzKY_4gx-QVpzkZaWkV0CWImQ7R2PYaOtWq8NmMhvntKa8sTdM05ReSd7EEi4guI5pOpqSNiHbYQgWi9Xm4J2Nkw0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Actions (Parte 1)",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "T3E0Nrun4PIVfAbOGTKitHdK4YD1A1iU8H-JytiwFOqThO4u6WGtxhImMd5qbCRrgq_ITdt_NP2D8swKwnEqknbyCP6U2Rp5dujkFLcuD6zWrM62-eUf7WeiwuPfM-8gAS9NgbY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Actions (Parte 2)",
+     "duracion": "0001-01-01T00:03:48Z",
+     "token": "LQCQp3swDYVLGiMK2HqPkU3cRH6ks7VpHlDxn12pwdDbVLyHc72vOFS6P6ZnVfpfhjT4GGup6mD_D9QRI6ELyvEIWhzruwEaVo9r4UFLw_ZYB0d5DyPoYdl-2t_10nHBJTQmbwM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Composables",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "9CXF0jhxle7zINHVg3MgWMsRF8OHisUxdywOt-EUxmPZz66lrtnDAYuJ3pAj8WB-smL38etb1rMNDbUck2mI76_4V6kxteaFUt0hq3w0Vuv4lisSOE-r5bl1DkpbLcIQIs0nisc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Estructura de carpetas",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "BLpD8UeO64NND88mpJjVH3e0qkyz-xnuQ4N9QaJSpwe0g8cIr2C0N4OPUZSGUPrPHkKKmr-s1L8m_x00bIlvGJPsmdToU9zCnd_nowMsd3qjP8ez5x7Jkh7Kc4X5NAppIs7JBxc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 -  Options API vs Composition API",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "asDFzn8b5VZuSiqk5KSoqrswsibsRQrtp3enSOnmATQfzX2zZbxOqpiwTzvUPnDwHancBXd2r-m8Qr2u-dbD098xq-1bbv-b7VEuIw54bCeyLzDalegsOH7OTV-IVjKreWB1FNo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - EDquiz: Repaso de módulo",
+     "duracion": "0001-01-01T00:03:21Z",
+     "token": "Bte-XmRBrItqvxRL3DF19ywfBaRhnIaM3qvhK9VXpm4qvm4ieAjA2-ftqgy0sGm1EiYInjKzA_8wcfDnfkley7zh_bIncFs4oV_J1lRbII2B5OLCYDJCsvly538pqYaevb_JJX4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Peticiones HTTP",
+   "descripcion": "Crearemos componentes para integrar pinia con servicios http.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Instalar server de prueba y axios en Vue",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "nbD7q5pF4c46HxRWzo3wSVLV7ZQS2mpoUBlhaJZraC4pfj5VwZ4K07jQ-39QD5svqoOEp3UJTiWmQ55nWTdGZo10AWyJhgXTj4ZV4myaicJLRJ9qEIhmbcQog3LaE7W2aLgMlk4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Crear servicios HTTP",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "HMyKakXBMmrTL6gqt8kkdTmOUA0W-ldMs1HPQcYTz_fPbRUMqzC-Lm-O_XUePIzNTctYxF-pURjL1ABtMY1v8e4AaqHvnUGNuihFQUEXkAqovgV0XLjGH4IFEwVTSXEtQKjjgy8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Crear lista de items",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "7XeGZ5pewGJyikxJjpBZLsZ2rI_c4Vm2acVafVJidFzth1738kMPjflEAk5suM9leg-0tNoZsYXmvWXft-pSe_QliD_1TN9_ezKX9on8h_YqJVrwzOKt3TPOBLk8awgZ9h-wvqs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Crear formulario para registro de items (Parte 1)",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "UJ-2O8SRPRVSenNcnjRUf48wDpVNO5pQLGjGY4ruNSjapZiY0D2sCkzzwpqRFz174v6ZRQdk75xGl-3po4B3Bj30P45uvaNUxNtnZasSzIHrTrco3hRQSzt70KThcO8tQ8nH3x8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Crear formulario para registro de items (Parte 2)",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": "eIdAJwPq146Y0APx03ipk6IXKSvGI2eK3o2cWKxdUZkANO8OeGSuW-HO711yPcK70tFP97-IpPFkg7GTO2rAgFXee37LSVV-h_12g7Oe1V9opu_l4mEFRsHJl6ozxZVn1-x95Fk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Crear botón para eliminar elementos (Parte 1)",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "x-0otst02LyFP_URitxdRQyX9_PLUmh2ntpH5SmkyVOD9EMt5WWIUbue2ztIPRoJ4WFOx9rxsqr3MRWXQ-FnD4yp7EbNKK4cqTXiMH58bWhtlSNv9rG8NeHj7Reb92Yoi5B1geQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Crear botón para eliminar elementos (Parte 2)",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "Ld4AidSCm5svTmhbcpeOBQE4Ghefzq-TTkXWxpnd-WsJaCchaSk1SaZbxkMeB-NhdxLyOXMkPQ_vvJ8_yvo55vC1jyHjNNUC3ahxr3vNHGiJEBXRBoJmegnAUOIGcHXR0TkzW1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Crear formulario para actualización de item (Parte 1)",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "fhHLAzEPgz1IxnDBu8SW6qt004KNAAVBI4RFDNh5s1850LpR1DXUAsInlFTXPY4BWLfMlK08FpofIungbkyLNt3ffD8TrY8DjmLrRKjlMH4VhZc5MAvxd4dupGwAxt_hVB_949A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Crear formulario para actualización de item (Parte 2)",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "VXw_EIN2zPdDyInDKpxQxRPNuoXHfXo2-VnQlB70AUnp9yK6EKxvsVkKolwKaP3tzh2IZBupvq2bVU7dbtLEV9owD1gVNXqCCHN9aNTUa4X5Y0gdtDLkcoITMms5K6EKOx-K9Rw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - Sincronizar con localStorage",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "uiETa0UlGFJNpl5Mu90-rhLh-tksPz--8-6pbVECWMQ-tzYCEiykmTp31THrupDNxaLcNkQ216vReYKj34-T2BTjwdNLa1GN_6UCKa0uBEAgXcaJAmVeKIre-FRIfjNQ9Oi4Hrg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.11 - EDquiz: Repaso de módulo",
+     "duracion": "0001-01-01T00:03:37Z",
+     "token": "cZLmkKgktYwYtV0VxGkgmsz4DjGrGXC8PxtamRHDvo02K0X0fezJ4j-5LLargt068SXhSIIASMC_fLsJCdmKb9ZZ-ycRayIg5ofnl96c4uLQMGqdqf9DuP08dK4XyQRdK2Wj-fU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Configuraciones finales y Despliegue",
+   "descripcion": "Se realizará los últimos retoques a nuestra app y se la pondrá lista para desplegarla a producción",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Agregar estilos a formularios (Parte 1)",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "os4gjPEYkzznTpmG3hTwhTyDMAVR0Cnudy1njdD8p_fG-nRcRGz4Gcg1-ooZ_7roH0GPnAY4PUpQGhUJQkMJv2UQRnP_0EY3e2LZo0wQ6pCyZHeavDxhUznr-kjsSgPVwQ9Fnpk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Agregar estilos a formularios (Parte 2)",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "I09x27NXPHFmtJk_U-wLC9wD7Ag4cn7nlf9kTJNSSB8plQhq6X9PYaRL9rMzShMKZJE95D7jKxX6jF84gPI8yQHawmboG42w61u7pfdV0LnQ1KOHeQtbv1nRKd7irJo3_LuzD5U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Configurar vee-validate en el formulario (Parte 1)",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "KMkGJEHYaHKGGCwc0JfHdw8vkfxBt5so04FnmWImiF-QaM-iwzIRaVLDUdXdYUzv9yGaT-jLupvCIX2XGm9sQdq3p1zNc9RKyW2vGJI1LaNAFAPRv-ayCdpoeI6hWKzxn70Y9iA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 -  Configurar vee-validate en el formulario (Parte 2)",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": "rumOsSp4cKGjeb7m3slk8cAmFeVOHiDi8e8urd86EMo9Q4rc3U6gi3ZGMVv3wgKgrU2-SROAkPwx4Auv6ASuFaU4RirGNl3OZGBkcQjqrVooAQ5uk2BnB9Hbj64APHOCKavWb7I",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Validación de formularios",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "s02f4jjOF0u5CL7MGkPYS-mpV1ESKbRAGfIHdGQ8xGF4Xi5ll9_LQGidBhoK4QlYMmd3W2uyDtuP4vT9ivott12o4WVKHTWmGwWGNnv2VzIPZjWZiY2xW7KTaLiaIWTMiTVwbDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Configuraciones finales (Parte 1)",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "yL7NZ30-J_IRX9bOc7mYp5PtfWd6JltVMeZSgihjG1SiC4tTtnjFNhb9km_pG7_owsgH6m7Cjhv1K5Qfa3my5XMpjpc3czdsSTrf7KYheKxtUUy0fjRgA-X5jOvi07PRRI5FQSE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Configuraciones finales (Parte 2)",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "KP_-eAliT8QBimU2Ll7kJNKseIMD8pgaZviQpswAzOETN-yUe8CQE0XP8LHlYRLVRGzPE-u--F80Plw2AlnTa1ATuxZLLEhT2KgJ8qoI44abVBCQI9ZwUSGHx8flch-uGYspn0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Despliegue en servidor ",
+     "duracion": "0001-01-01T00:12:11Z",
+     "token": "PxBUpHRxtpcGgA5E9-hclag7nfb9HW1FPfklx3Il0W4k8fIYfdyg1SY_kitc76JAXQ8_o3DJpccrfhVhyHwJyhBtxE9ovThpLwX8rvC5uS-_h4636jPjT0QskXI6Azg4BGPrZQQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - EDquiz: Repaso de módulo",
+     "duracion": "0001-01-01T00:02:48Z",
+     "token": "5jGwREZkr12sXVTyn3xtz64k8KHRt5wulxYNPCkK9QU6t9Fq7AsVWK4tuGgYbd8W5ULe2FG9p5O2omvR2r3cfVc0rC3URQEb8XFmtvlZlRSLwMLFIii002CvZgA92_wiTxfHKUo",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-03-07T00:29:27.832511Z"
+}

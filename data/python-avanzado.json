@@ -1,0 +1,229 @@
+{
+ "slug": "python-avanzado",
+ "nombre": "Python avanzado ",
+ "id": 4924,
+ "imagen": "56bf36ea-e182-4f0c-b2b8-3383d91db18b.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "El zen de Python",
+   "descripcion": "En ese módulo veremos como convertirnos un desarrollador Python profesional aplicando las buenas practicas que provienen del zen de python, asi como los PEPs que son la base para crear código pythonico.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 -  Introducción al curso",
+     "duracion": "0001-01-01T00:11:08Z",
+     "token": "uWMBaDJq1pfJFjVF5n2kA68CK7hJrdmRNhs0wy8KHWOS9P1R45B9Z1MW4QL7nTtSnyx3ierGbbQRRNYBVG4rrIbcO0TdfKQpXGkUKebh-I57vPaLo2gOXISQo3PrApx_8EkOOVqa_4Bnc-gHfLiN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Qué es el Zen de Python",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": "GlSfcc2XOqy0T4QkVdohVBH_DixiXz2a7FL2zZO3bz2JmOHXrSH-R8KPiQn2yY8RFhzu36BGKWcR9kVPqVrhYJcfQrQo3enxSLsBHirmNdkT-M4MH9sNjOG6E2V3swFEPlh1lrN8BxnGWM0csDK3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Qué son los PEPs y cómo aplicarlos",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "lSGy0UDShaOB24G9EU_LalWn1n4_h0jhifAkHzEoijEXjs7CE4h5wXwBOl2AU37wPbe27AiB2ESGYzXMqiHoI5ZlswEOQlxDG4gStGinLxFUVEobgOAh5cJZK8FW5VZHrqE53QTfSXxZKPWp9Ysz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Guía de codificación con Python",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "bLYIbd4MbJYMJgwJDR3-eC5YZ0LrkIr95mNnaKeH1BzfgeJzyYbRLEJ242GGg4Cpn53Y947_bpZoQWPnOq6UlV9eh_QIK-sb2Jmx5WqZvB5t3J2VT8IgRiiqrC3lHaXgHgHY1-OGROtcOAyeOheq",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Herramientas para crear código pythonico",
+     "duracion": "0001-01-01T00:10:13Z",
+     "token": "3hGCYri9iyCQ4MhAPZdPDoUPSNzwtu0mJPf3iq-UH1xXXhbgRI8SfWH9mLKG51qAop2SRVJQpedFjel3mGjEIBsO1Lp3dG_VMf6ldj1I5rkmM8Zu0iT4imCi48gEIFJgC4fp7Z6cUbCVgoopOP5M",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Uso de pre-commit para validar nuestro código",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "eQ3JzybVg_fgdxQDTWdyGOOH4LPNDzSyo8tMJFMl9uIi-922Y4NKVdWhCgNTmXx1Gk3hbe4gAPxB1JBAtVAM921CQy8JL0K2Xup7LSNM7pVej4WxQCgfjIEwRONqqJ08NBtadzR5_nLODAKBeTD7",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Manejo de Archivos",
+   "descripcion": "En este módulo veremos como trabajar con distintos tipos de archivos, desde archivos de texto, csv, json e imágenes. Aprenderás como crearlos , leerlos y editarlos de una forma sencilla usando Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Función open",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "tKvX4RlmGZUj-v8Y9Q1zkGZxRhsuuURU9E-sT5KLs3POdukcDdDrx5QLEq5XvrVN17EPpx8H9yRaZpdJ9Oa3lfDI8rjxnG4DK8vlBDKh99a8VOhUm77fqJvgYwx_Asqos8KEWHJcp-1g1lcDNXAK",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Bloque with",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "s_SIHx0du_MtCcCZ2-eeTQe8Zc-G3i2pW2ygfEu4N9-BTAe0uDpDDX0TptZXLfhrb3YVQEOIRQA07SCCELBghPzcNCs_7ve_7l5vmPZBnXydP6L9I8ndH-p1C1d6k3Rifrd-2e7NjBshOLxd5vyD",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Trabajo con archivos csv",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "TyJkQYZ_IhL6lYBXnIxskRbJ2Tt9sjitXE8lGxQmpiHBPJ0WCiO0i-Yw5lp3eLdF0TRhcmcjyYEmB-SFVLbZATKOpgutx9NvsGnsa_w7M-gMKNC46uc-O0e2YFb_td1n2-0GZrIFE8g0kUZtRwN1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Trabajo con archivos json",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "2zJXDLAMS3sIPj27_mFLRWO4bqoM3d9EqiRBsRfp7lm1Dn05yCgFU7qUzmnAynLhHFvfbx5uaoWjYARY-WxDqvelc6XkEcomWXMfNGielsprM_tHMjLy-31h1SjiMu7Kgdt1snInaUBMIGr0waVh",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Trabajo con imágenes con Pillow",
+     "duracion": "0001-01-01T00:15:07Z",
+     "token": "toSVZib8yL_ym0-8WKWaG44_kyWa-BH9_O93GXRfPGK0FDdrHx1Mpwndxh5wtfojG0WMM-sHA5Ef89MI7PMkfF2hVEiWq-pkmZG_t4cLkLOF5QA_1YFN-UxvUDeX6wrT1LUVKmRNRpry8LdGwELr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejercicio práctico (compresor de imágenes)",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "EiZGVYY0jEQb61P-0ZMj3XrOwgfLbf-vCFfyWKrGXVnobqgf5DRWw0bdRsL4w-O1AyQS8w2DgkIwYrctD04kv8qlT6_CCXA8gkwO59ubonSmi8-5JNfzs30B0wOCEKugF4mGM4GQ2LgyLhGWFsVN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Manejo de Cadenas",
+   "descripcion": "En este módulo veremos funciones avanzadas para el manejo de cadenas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Slicing de cadenas de texto",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "XByDhqr8yH6W3GacrgHw7yTSkJahsZMhdSeYlMzSCB5hRYSwR5qmgJvZBNXu1eZOysLSBK-hHjt36FBc5Nb9vdjNeM3HKMZhThUizl0tR8fmq4rek49N1Ih73pUEtaN1yi27j43w7Qx7c5YwbY8A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Concatenación de cadenas",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "xCEkURBLLtIT-CdJmSJ4SwTuWcAhnFVVql1duVQJp--BgTMev_ZzIHibKlgpCoCEJGNC-We663Py64bYxGYyn4HFMTG1QHsKyM-7-kAGblplvEVVCSl55RZoXOqrol3QnsuzZ8Jp1fGie1R5nK5L",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Búsqueda y sustitución de cadenas",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "Z_tIECIdfc7eL6vqHXPLuv3CBAbyz-kY4zUD5WkG6oJudDR--jIYKFGw-QzL1mHNF-gLh_It8fjTh22UaBbMec_ifUGsf5QlaVtWZD57MyrvQbmVzsUB1LCRKFcLVB5JCxWIuN7MQjr5H_woUWuc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Formateo de cadenas",
+     "duracion": "0001-01-01T00:11:58Z",
+     "token": "WM1G16JOwefr7B2wQtjzsUgN36F_tfLYwbWcV4MdetBLHbn5FBRnZYYLEvHdnBEdag6a9kwPXt0Y-vjMPLmhz5c2nl8EYxJIwUncrs0dCSoJT96vUvZK37I4fQcqJVUVyaaZHfFIhkWjXI1BrXCH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Expresiones Regulares",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "WdoqlkjlmmhHg4MKaNVM0eckvpruXn4Jvs_V_czAIQMogm-d3O9Jc88Yz8Om-gO_pI6xMWDkHljLMe1g7TdcsYj-JFtvABxyL_B-E_jr4gWnrqbGkj3S1M5Hyeca_vOr_Qe1yiakh9AAmOS9EdMl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ejercicios de pruebas técnicas con cadenas",
+     "duracion": "0001-01-01T00:14:22Z",
+     "token": "OlxjXITMyab8hklUj2zE8ln1BjlB21MT4BvVpQ6qrW5JztjHKqtSMCebw_LDiwjESQcW-5sgNV75pF1JUZaX61TsrNeb_-dnjMS97x0Psh-d1uEp50CkXW-AhOxqboOpTwq7gUSx18L9t-3mejiR",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Manejo de Números y Fechas",
+   "descripcion": "En este módulo veremos el manejo a profundidad de números con Python.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Operaciones aritméticas avanzadas",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "AfHaGtPBpbCp95dmHINWzcRbRxqgHNbANkI5PxCN21aXxho3oCmS5iGPtv2kBT8nTnKOHhCkUHET2D9_GT7e1NHRUNosOsy0S-lIN52B3C_RwYJPKbALy8aGhLAawgPzwMILXivZLTXGdSSOQnd4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Números decimales y redondeo",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "-wSoVkyHqCC7zRTQnTtYLp0YI8fzwtK_p5fAP9TVrh07ZYvknJw_siIhvglEAtIUPqQltIKHDHsdyrcB2OZquGT4YXvPQROYzPapFWO_X8ssvhKKQNxMDKHM_RYKZmn2rSanjALGuL0UTMRYYQIR",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Generación de números aleatorios",
+     "duracion": "0001-01-01T00:09:07Z",
+     "token": "SVbzBtWizrsWGGMc7-VYgfTryOujBy5RlqA2q_M-uxAeVystMr89XICiHJCPDdaENdUGXSioQX0OFZVycanwxernmoUwAvxRbLYzWbL9JlVAHuckfs5PbrC3Wa4FM3Au1IX6UZt1FNcQOjXjtr0-",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Trabajo con fechas y horas",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "9cMkVWE-ZNiYzpjGAKmaBzZJjZ06MVG-wZlsrseYayagz7oH5XVvZ0A6ju9CrrlPXYNyOK4NohzLcwuBi8MxnmIk8pq-WKRlK1aqggMlJBPBT3Uk5i7_qNwiBMalXEboQE-t37_uMWQukMsK_KHL",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Librerías avanzadas para trabajar con números y fechas",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "qPTNy1a6lVhLERuE1qmNSOAsJ3xNz-PKjMmZ7WyZS2YnTo98r4D6Qg4k383kVVlPV8TKTc-LXin9hzwMrI0Q6uTfSlCKHXPg_YdTKyYGSgFsQAO_S_I6nkLfoN_DAZtppmjzFaWCFE7lXS6EAwqx",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ejercicio final de manejo de números y fechas",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "1HA79liVQ2EG_O_SDR7OXx-Iq6nBKJg-cavDX2nOT9fEPcp_0dga7NqhhaoUwoAiG__E6bU4KZzRS4Pe9vl7KiWYBC56gCyoOZtvgGhZmhZpvvHmvNCg7ZS2tVQUwyRVPbLkWMv2gT4vO8lAOq5l",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Manejo de Módulos y Paquetes: ",
+   "descripcion": "En este módulo aprenderemos sobre el uso de módulos y paquetes, como estructurar adecuadamente un proyecto real de Python, crearemos un paquete para nuestro compresor de imágenes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Que son los modulos y Paquetes en Python",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "JVQuJy9VBzN5g8hAi0iihUQC6MOw_AOo1ppTRGuM3FSm2Wv8W8flSDGDCPFr72MYXV9UD1k7P4f70bU_Tya_H0v0X7STngu3fQybFHEj4g9mAmYJuNoLsZWzZE4JqjncUPfoQJzh97qVdg_--WVn",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Importación de módulos y paquetes",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "ftvjHD8htXJG4LHzCpLBR4YcoEQVwDb3TIwzBaA5CcJaWmhYsBBcKDwrmWMe4nu07bxzraURPZgxmKPBJmW-3F4H6PwJH1ZkSaS73nq7EA0-w2zvu_D6gTKietuHZ8oaDycSp0O80HzT19Ws1LFl",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Creando tus propios módulos y paquetes",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "yE_pfT3dwa0siVZyKbk95e7XrbSujCZkTgGlF8MNJ7Y64jZMNB1wZlmsx1WUpHxLHBtLm6g_u_BQndMpJ4klfrYChB10RStYkFhI0h1SUS829oXSdnWBgr572FzJpbCcjGO_sHt9lKKJW0HDmMxy",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Estructura de un proyecto real",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "RVJWK9WIryiop5Ew7Zqw3cgDkMmvOF2bKHvxCGviGAQui6pNvRiUi7l4u7V8WATqwRC1AJMMCQP0HxIY-yI1nVDxf_l5DCRJSwvRvqUNsYNzcaBHzhiZ3oChUnWSBLitjY3VSClbClIe1h1aoos5",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - El método main y PYTHON_PATH",
+     "duracion": "0001-01-01T00:14:15Z",
+     "token": "ahfatGzzYfpOHFkMGLgXeb8b34-a_t46SH--eg_QJIDsR3wvch_UsD9Pdjt-ZsCsXDJaz_JiXyLWfEv87DWTKF01roJ-jj9Dd8xerSVnWHewV4ug33GcNrYCUkGpjxQlWjwTxSCmlulIGi2sm8dQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Uso de setuptools",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "L3xfixPlEmCMHFR_BvRrI3n8HHgNqvPWXae5Xo9xmGF78xlS7dk2Fcscyl2MqXeZCjcNY3bOsD4khhrkeeieWcd6lr-wzEAT3n085AhdSryxqsO6kxtbSjEQe9AytPLFeDhhXHkD4ERpmqP9edoi",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-08-24T18:46:25.367908Z"
+}

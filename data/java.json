@@ -1,0 +1,373 @@
+{
+ "slug": "java",
+ "nombre": "Java desde Cero 2024",
+ "id": 5816,
+ "imagen": "348e49ff-3209-4338-901b-fd61bcf2f20e.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Java ",
+   "descripcion": "En este módulo, los estudiantes dominarán los fundamentos de Java, configurarán su entorno de desarrollo, manejarán diferentes tipos de datos, además de crear y ejecutar su primer programa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "fvmaRgXDwX7oa8jWvrgDifUWQGEfxLNv-zpsTfl65U2sbWMhB08L2GIWBFNHxxDtz615RW1J9FwOI6Bzq1MVgBcpxtP_8xXphBiWNAkIkNSehx9_HsY9rjlJ8qGJsvpyVlTMXA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Configuración del entorno de desarrollo",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "3piNyycK2GtJRfyk1sQuUDOFWqZkr76fK3IjCGUHGChtLPSgzvsxoED9dQhZxh33mAc19fBbBUNWdfaJwVjVRimx10CEeacco5JeId_8mk3aodA_Z7OHKpd9sz5TKl2kPbtD9Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Tipos de Datos",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "5LpQ2eTrBVKfBwNYhuthvwAx3Nv4OFx5ZV-OfNr2--PxlZFBiq8-1lhlR09t7PAukGT8iylnVAKdt5hAiKAM2nM7Kc7144tGFr1AsXPUGS7bAXTP89pY4ySqNncm-YxYg-8A-w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creando nuestro primer programa en Java",
+     "duracion": "0001-01-01T00:10:10Z",
+     "token": "YqyrDMOoLbkgQ7SRkSUzmboxxBRGQc1ZYS0uUwPt_DFLSBphmAzTVbMi1Kd7WbZpj7tl295-DDHKN64vUDdm4M0_xJXNe6bdoCyjvCcLBmzBPwFxG-itfGyrl2CilN43Ykga8w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "repLEHmKE96X3wS1WtujDs2U_16tuPcyyhQP7U1shfqbgF-dXOBS84pKvq6MqyBny-C5JU6J1W8eVyWfGflc4zHdT1W86lkfnmsKyKlJeIxzFX1VfbfHVz2bxjRtdJNK-BFXQg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Operadores y Estructura de Control Condicionales ",
+   "descripcion": "En este módulo, los estudiantes aprenderán a utilizar operadores para manipular datos y a aplicar estructuras condicionales if-else y switch para controlar el flujo de sus programas. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Operadores Aritméticos (Parte 1)",
+     "duracion": "0001-01-01T00:09:11Z",
+     "token": "9GwHxBLO02d768ikdEne7VFcYFqY7IWZLhACX5kReUBaSOYJf6DLTEB2pOFXuX9c6gg3IuMXmNGJdAhBjKMjlF2jaQ3jnGm2IqNzZR3prfd73GsFY0BxzIwsVZmsadAdA30s3A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Operadores Aritméticos (Parte 2)",
+     "duracion": "0001-01-01T00:07:09Z",
+     "token": "4hA-fRs-IP1p63w5tZvPb5i5BFPY-DCoeSR2w8ujV8qMqbrgS5dFvJNcVROYdNOKNwNsg_aAb8xRyhQhOZNZ5bL9IPsAkPAE7b06tE9I1CuCTDMeiqLGGtfmvu8T7umR7gZ-dg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Operadores Relacionales y Lógicos",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "Ocq74NmHJaAIQv4_zcnLhWX0qsuCFNtAjpuTopcQPP-3LQiHFOWPHpo-ojKwNJunpAndLAKpJZnk0ewqAAvWT5uwCMJ0Gwe-d8o8Fcv8DCp0w4R99T2WwMhNJzpW01G8On_lYw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Estructuras Condicionales: if-else",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "mTV2qR3n3d2LaJ_Hp-ex0XZ-VcxWycXozPTuNS7FevoFbMvEj18LLqpCFg1N8duTBOMokUZsOWDRuKldfCVkug02nqD_3IhCQlvigzDDaSOxDTvq5vkZyVLwvvJsMhbwzoRjCA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Estructura Condicional: switch-case",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "jyvpVuhZv_BBc8204Pz4YOCnVT3ai3oQTLXNWS0pU1iAJmvsC-Bb3zkK0lOyuiQC53mflVHHaAQ5z5rj9Tn9u0DvAULtzHJy9eBRfEiWbpT4JK4CKj0hal0l2YQzqDZ5DME1iQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Operadores Ternarios y Expresiones Condicionales",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "n33RMOxrNpiNvgbhggvUGQZjSTst5804W8cRkKPMmNGlzHnWROKZi2dDudShajwaA7jHUdcXPA8ktEprwTie0Jj3nI4HXbdSE6hSKeK7QaEhT56Mn0gjpOunaUHAMP17YxC_RQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "GyS7I-5LlFPDJ0YalqG6NQJnK3TWeh7aaXTYCGr_lIGxMkp4l8FgcQ6-NP41XJD03SIwsp5cdxec_sinVsedC2WqCy_LRze_rYED-_7EkBVr_xunpAlVNcUR0yrgbexQSJF5sA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Estructura de Control Repetitivas",
+   "descripcion": "En este módulo, los estudiantes aprenderán a utilizar bucles for, while y do-while, comprendiendo sus diferencias y casos de uso. Además, se revisarán en detalle las sentencias break, continue y exit(), enfocándose en cómo controlan el flujo de ejecución dentro de los bucles.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Bucle While",
+     "duracion": "0001-01-01T00:07:56Z",
+     "token": "0JTyyOJ_u9zRxQ1T_719PACP7MXx9RYJ0B-vK_2n9SB86gkHBvkKgYVw2SzjsX5LZQPpv2n8bmelZjp52ziksM8XdgqbGOeJ274VEtFayQwbLPox0vzz_e7Q23UyMRgSyenaTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Bucle Do-While",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "JBwtaUYdWWm1UWRtqllxFRj_X49DyqStzq9fuC951xRlqy89whKPiH5P4o6FOsg_gGgCN-K8nQtC1OF49frfPbs5fshDuwAUq5euxRSgJ13mHEW-DISt4_Fx2Z_dGI6gve5yEw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Bucle For",
+     "duracion": "0001-01-01T00:09:55Z",
+     "token": "FW0Bsvy6cLRlHg-SqLhC4zY8x995JoTMHZD45WSYJIfYQP257U5YDnmDsdgntfY9QnlkH-yxz4RUofh8tDLtD4uskC93LuZpF1b4rldFTuj9UD8C_9mk_xIfSDyYKjtGPOezjQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Sentencias continue, break y exit",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "1K5PqDqN6NMbP8gR5v2AS54LTs0OFa_wS_5RBRPMc9BPpXJDBifuAPvDzZf9vRXXzM6H3bfaER0rN70o9svcHPf-iuqpcPYyA4qSIt6LvFNgagww8GWB7Go4r_XmjQTVO099vQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "yeO2vAf3bd_UrxERUEHHZdDGHr-CkOYx91FKeyPhefIqjjuQPRuTR9uFOQXX_SDyiNVd57kg7RmI7HjXsuUF_-Z1s91-FBdpNbMNnNOnMztaHBHXpiATZOsGJJ6xqn-S56jzcg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Arreglos ",
+   "descripcion": "En este módulo, los estudiantes aprenderán los fundamentos de los arreglos en Java, incluyendo su declaración, inicialización y acceso a elementos. Profundizaran en técnicas de manipulación como recorridos, búsqueda, filtrado y ordenamiento.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción",
+     "duracion": "0001-01-01T00:11:14Z",
+     "token": "IsZvYMgS8lI7RkZuahRgU9REakiZlGHoGodtMBgpoOze1-0H2zQf0KUgnHvoCOjWeTlEgAb8WWcsc9GEWidl00MMH9bXWuF-6pyZ7exxYMe1YUXHtGEAcRyg490DO87dZOQwew",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creación de arreglos",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "VxEbJyb2nxABQvdrO3vfZ_5XUHq9Z50WmbuMmjBzz8m2HONW_NBU2uySZ4ow7B-D6mZ5spr3fWVYkgysKiILvoU-2yj6fYtxrRrTClCrOZMDHqekW9fdZ2X7Hg5otx26DG0A-A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Operaciones comunes de arreglos-I",
+     "duracion": "0001-01-01T00:12:21Z",
+     "token": "bCh-fHfHBVsWW19UGQbaukg2GloQywZkbNmWVF3KncydC7UntPvhOqtNaVxJUqM3lRJvqaZTpDd0oLMcJ7kxO5ZKO-rDkgM0P4wBq2KB5krl0UwzdrNZ_owzHGl7YI4l5DxPAw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Operaciones comunes de arreglos-II",
+     "duracion": "0001-01-01T00:12:27Z",
+     "token": "PLnYmv950tzq1OaAalyR6DmnIWnYZ-qwEDeJmd9JldKBYT1Tl6_zWwDPMhH4fFQNBTUJf8O-7ozjuMS05VgY9XUhnp1mho_JHrsSW8fMtbsJSpG9oAFFZ2oi9Emp2-fNoDjS9w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "xVrikYaYDuuR7CVbOZvowANOtLQqLphtSQUhENfQOx-BB-B17GLCtpVjixY8TyyqwGm4kabCGtgxsqPseWd40Fgwo0a18gH4KXcV0rvzlDrKYceQY69rv5ywtdqmeQg8-KWMhQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Programación Orientada a Objetos ",
+   "descripcion": "En este módulo, los estudiantes explorarán los fundamentos y conceptos avanzados de la Programación Orientada a Objetos en Java, cubriendo desde los principios básicos hasta la implementación práctica de herencia, interfaces y polimorfismo. Además, del manejo de objetos en colecciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Clases y Objetos (Parte 1)",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "a02doeTv9vrqNZKNWUYQ12dw_5ESyWlAFEuwNq5GR2MQpqI9mk4QQ44980SXUdiEzUae6rZJdXYGs7jHZIUWm5FRQ2RRffyfv97r9GZJRmiOIjRBEOO_T2OJYHnAApJNp_bYwA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Clases y Objetos (Parte 2)",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "gFOwZoB2d0eJRqPzEXqYeUuABqucXNp0NBNIhD2esDttvFLtdJpy3gVDtU9jz9he8FyxFjZy1n2IMmhrrUAkeFiN4NJcelX27sOseeOnpS0soQPlE6lbtpu_KwEngCnMVN8oLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Herencia (Parte 1)",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "hWNZzoLHL91R7ojEKjISJO1CU8Iew83e5q2Rq2Efxta_Rl68d7v8jRHs0yBtgbdyQsYD2feOVXmJCfAYpWH5pQwM7WKumpvhznfNYOhc-D9whsfYfN4kb5ls2cigadKLHPKaig",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Herencia (Parte 2)",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "MRkWnFFssQG6Su-CESRV0WB8t1MzL_q4lnMYaqiOQ5BV53u4-lX92ndVeZJjSMQzQb7fD3UUbSDWA3S1Gojhv4KvK-2T985Pj7TWbeBIUD1nrp3Ofcun0aYj6mWtTV2VPHJLaw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Interfaces (Parte 1)",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "8MRpElOL2Yv3zFQjkhX6Qa5oUF4Tlh0yg3332-bERIXxvnPoGLXV_yDv3jiKLc-0L9LKphHSGl1con_oBtMb7hDqZNHRk4xfaf8WBdEQuz4o5jTFM0sOmleLP4joGdeJ-ufyDQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Interfaces (Parte 2)",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "lfheDMNXgdYd40d-Ye4rZV72E__DCJmsDd7uKKiGybE6OfRIemMlRZ_CBG2mAmfnZQbuXOcpkDM-faLLNoDoQudJ1PVh26YoHo92sLeFpttuN6PYvlhI5b28g_V6b0ZmlIsMow",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Polimorfismo",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "r7KTetnbNp1L7-is9zbn_FYEnJ8ERLeaksUh2qkB9IqrGCTUkc2mvOLYy6QIWT2ALb8xZzuwdf0vBFJIunh4nnuV6869wxaUY-xWsi2DkWnHn3Oav6tjI0z6NgptSK_9H1LUDw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.8 - Colecciones (Parte 1)",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "828qVgDwOawYpA4-Ll1FqG6uoLBQ6AdFPFYioqqlwP3hI58vjt2MVK458IPEyfxD1DduUYHE50VxEVu8WYBv9B9xtbJ6XYKwh0qKAmqFD2EBORPagz0sebz4P3qz7Csc75kaiA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.9 - Colecciones (Parte 2)",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "AlnmxGJn2IKWsiLrOE_fC4VWP_0w47IM17JeaaGzRoVmgit26DhL2BGzU8M58WQxhEOxr7-zuIZTU_mRRRLbDYDOfxXwV9hoKQEDfi83FQ1einXIlmE6ruuQnNaMafBr7eznMw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "i_Z1PVsk5UgNKCY1a2F9Yoayqclcm9a-yTwlEedBang2FFbQfyhZerfFmnvA1VDAamlgGTnlaUJV9qsbZDTbig-i-Vbr3yZUhQe1oQrVae5vEpdKi5_fq2Y_3IXFiyIboeyzpg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Excepciones",
+   "descripcion": "En este módulo, los estudiantes aprenderán sobre el manejo de excepciones en Java, cubriendo desde los conceptos básicos y tipos de excepciones hasta la implementación práctica de bloques try-catch-finally y el lanzamiento de excepciones personalizadas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Introducción a excepciones (Parte 1)",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "gZQADi8Cu8S1AD_BEb3rZkh81iVlRafqGp2jRDcYd23AtcAVxoNskNPwdwUWFaQK_x1hL6vPlQA8XTrr4FBKg6QKr2vqOjcbo5E1HZ_nf_yuvZW0Fzd5PCKtUp4kw3zHFcy7DQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Introducción a excepciones (Parte 2)",
+     "duracion": "0001-01-01T00:04:43Z",
+     "token": "pn1PGyYHjgSS6fDGXO91MCM8BF0nXXOwdUEZcvoVVzYpYKQBKm6sL0fvusLt0x9PfhMgygfhn-oH3ttUZ8HooQZWZ54zsRZeBoA0TwDeV6fhdhqXiHT0bVDSvr05NmoccIaFHQ",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Lanzamiento de Excepciones",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "vm8dn4HhNjPG2gK7OMo_dB5WZspBPFjpI1t9Pc-7ktrqoblv_uT6DRmIxsuedvcS30PhLMOnmBiy8tf3Ue3n0YPjPdBGlT9wohOT8voPNhydCSOzg4FTZRjhjgqMAnW6mi-hbA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Excepciones personalizadas",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "woIABKDFUvYhW-V5s-gpkQ38V7Fk3Aqbpzlk3uOlTMPpbUBQEy9inYb2RFWTi1CAArm8dPt1uYzVBW57RN1Yjjg92uuYVDJhgLWaDjwP1HROgweB6oyhIXSr9bhakdwi0jBmaw",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "G9JC3rJHUGLBl06xx8jScicxSyioZdAWkjGrQzWXSYPAEgKQ3s2LskyeHcU_XsJAxj6CvwMeywIQDMnfPb3zdUGoiJXBq1jhatbEr6fCfqT5j-pCwg7DfjjY3pJbddSEkA38Mw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Nuevas característica de Java ",
+   "descripcion": "En este módulo, los estudiantes aprenderán  las últimas características de Java, desde la manipulación avanzada de datos con Stream API hasta la introducción de estructuras de datos modernas como Records y mejoras en la sintaxis con var, sealed class. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Stream API, Method Reference, Default Method, Date/TIme  API  y Optional",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "9LMj2gdKo9uHzcA60PmjEMCszD7jJlK1qEzYqCprtP924NZ_MTynwFAII-X5PFXRz1f5bwpF96uIkgpy3CSebQ_Do8AifeQnK6haHd-MWqiVkcXfrgPyjDcPPoUKgA9nF4_ZyA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Method Reference",
+     "duracion": "0001-01-01T00:08:30Z",
+     "token": "tIQdp34rEKKY6U3mMRbWGFHn-Pydzoaw-B4zt_-906DyzBIKfj-wvsmwf5k3kcrVe0rE2KvtGYb11KPOOneIE3OTZe-GeOqjasiUBwcajmSrg36Yhon34aa_LWqAZha98Xy5CA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Default Methods (Parte 1)",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "k_rLUwW-P4bBJ_iUwzVMgTYIthNdrQnEfYAVc06I7lsmTPduKi_RuMWb1h_r1CuBhC6ZKlJMWnURDi_U-7vZRbqQk_xqOf6Z2f-caBpG314O25b2AQABsfdIpfho1JD0I3QF5w",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Default Methods (Parte 2)",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "0sysqvjENheQQpzwJmYn64A69Jj1dYzdoT3LFhb7XMrMYoRmY3z3Ar4zOR0WhLUoj9uoBKAwy3UkaYar645w4-AuQmIRofxiVTrZ7biCQmZ5bjWin_bGLjbE2GdkR0PY8zV-0g",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Records, var y Sealed Class (Parte 1)",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "12hlG6IhGQ2xM42FnTp20ZKFgJlE4tF0SVryogSLkxzrHDMT5t-Ng4HQKvCb0uU1Wxf_D7hYp9pOuyc8KW3ZGAtyRQetDKTEleWsQ-8MfU2Kn6dMhLfYp63gZ1b8mvOqGnMr3Q",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Records, var y  Sealed Class (Parte 2)",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "023XWErJkIRIbMCH0QKDfCPrSt3O8mZF4gloLejucBARx_qIBO3QvzrPghiLlMybASfSyuReh3noho7h7J03fYEWgv-uo4tQ7j5k1uo_nGWAgyBbBIjFfxwPHslAmsV10WzavQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "UUfe_u38KGmEu7mOa3rEAw6HQFv1SyKDmEGtzNJYtYrJrj5fy2cuYfehdEOk0jbGi00d56f5wB7NQBuhNkR60ju7lifvppnpZtXXzqQt5L_7MRY_2TD2Qe8Jf003VbIzLrYW_A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Proyecto-Prestamos de Libros ",
+   "descripcion": "En este módulo, los estudiantes ponen en práctica los conceptos de Java y POO, desarrollando una aplicación en Consola que registra, lista, busca información de libros, estudiantes. Además, de registrar y listar los  préstamos de libros realizados por estudiantes",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Implementando clases Book, Student y Loan",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "-GPZCYBZtED6X-YCEU8UTyMKc8MZCW-4FdLZrVIqNO2-qflB4L6RNmG0BpCIf3FCFc5-NRrt5BavkQ5n2BF3UwigN0rXQ1IMStyEy8oJFGt8tdqtDqCNeiVIPSVkEbQxXmCdfg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Implementando clases de excepciones y reporte de prestamos",
+     "duracion": "0001-01-01T00:12:13Z",
+     "token": "7sVCDnQwreMIPOt5eJK1hv24GZTDJKGdNqoH7ysA3vYEU2dhIAeJwt2-I6me_xjY5lC6DUjxkReTgtRbPz9G4BP047gn0aQbtG5UZ-2i_EyJUmyxeaIx63QwiREc7oHDV_WVpg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Implementando clases de servicio: logica de registro, listado, búsqueda de libros, estudiante y prestamos (Parte 1)",
+     "duracion": "0001-01-01T00:12:16Z",
+     "token": "c9rL1ctc56GTXboDTwU3qIWgircnL2FpCIysvJMHhcTdHKT712zkkE8sufwrDn33rBxIInLTRcVw0Q7XukpqURYkzIQpDzfFjwTUJrnLqnGzDa0o-Kf1YF37FBVmOWDaRaHAyA",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Implementando clases de servicio: logica de registro, listado, búsqueda de libros, estudiante y prestamos (Parte 2)",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "x2p-RARz8hD66ebJUE_I1mFgiY5LedzojOnsMlLt1OJBZSm-AsoBqolAy0NuAXoEB9vWwIBMionk0tHwiYnJWcxI4Kupf7ZKZEB-nxE-q_bXLUS3DEmc-59oL-EOM0ccTpO57Q",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Implementando Menú de Opciones de Préstamos de Libros (Parte 1)",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "FN_o5bLKThSOa0EMSqZtIehIawHCfLzGtqIqxHW4gvmqcvmMXnpyHwkhmPnRFMjO56iHvsOFWLbhA2RbE2NrA0KGXyLLAmT2w7Eskol1BNPiUeNztNbOerWmXBTQw64Iu5vkMw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Implementando Menú de Opciones de Préstamos de Libros (Parte 2)",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "WKrhmShUZOj94H3AE-8vf-2uf9TvOxQ-FtYM4_5UKgaARYkEyA1IH1FFwlNZUFTMPyg6gvnl4kHvAQlFJaSxD25UgyKd2-m0IS4VofeiE77GCu4BUg_TKaHt00yNggNu-iunPw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-03-08T01:23:37.428143Z"
+}

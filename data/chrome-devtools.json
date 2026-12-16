@@ -1,0 +1,197 @@
+{
+ "slug": "chrome-devtools",
+ "nombre": "Introducción a Chrome DevTools ",
+ "id": 6112,
+ "imagen": "c30af74e-44cc-4b5f-8f1d-96dd6d834418.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Entendiendo los paneles ",
+   "descripcion": "Aprenderemos sobre el uso y las ventajas del DevTools, abordando desde opciones básicas hasta la inspección del DOM, la modificación de elementos y estilos CSS para mejorar el comportamiento de tus aplicaciones web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "5KCJd1jVvL6FiheZuI-0K8pG9fcbx4ohXWQRVPVu6ZVXGT_KQIBbnQGa8Vuuq--jtJ3l42kcbTzOt5tvfLY5MgSiXiQo7uH7Ie1uGjnFo0Rnt2SKT1MJjeyV-K2aJZoW6OpqzEfx9ufAvaeMX7sj",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Usos y ventajas del DevTools (Parte 1)",
+     "duracion": "0001-01-01T00:11:25Z",
+     "token": "5LnkHEtJCQmpjWDm9kkfVgD3UXhS4yuszwT5-lqsducsfJuvWYJbIo5lrSPSZURGcUF5-Y_h32knMImq2y5whiRRSx_U71xVstRN1QalQM4KTqcxK3Qm5177PXLuYE0t08kD5kNdTk9zYUgCjYDG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Usos y ventajas del DevTools (Parte 2)",
+     "duracion": "0001-01-01T00:03:36Z",
+     "token": "YaoB7DEDFVn4HF_luVJaXYDjPBWe_z38DlTI1LNo1DqVE-6AuLpg9Q45CR4mQawbYC_h49_JAJeDOvbogqpHv5lIzbkr814twvnAMqLWVJCxdDb7LFbntwhS04y4ZUgQVxGwCwP-s5CurlmnqfAN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Opciones básicas (Parte 1)",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "uzSlamiO1QF_usL_55e4v5rHRExqreL2ScltaDBFzjFWSw_cNXqBFCTYPChvZOOfElfCwQgGUANvvtoI5XNGEvqKlCWCbCGlbvdSTymtK4eoficDyW7ZBs0yvdoz0wczZtVw2iqvVPSd0xLj1zyt",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Opciones básicas (Parte 2)",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "3XI_fUVn6ii1d3cBjAupuX7eD003sha6Zq_XKhr9V5NZNCbtoAZGQgADMkdB2KIV2MaSvN27XG3zmww6cZg1XBwLbaer0gt7k-mimgAgSShSi2Spby2tGzCgdzZlGKWU-cLFhJrLai0a8MdgnyXI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Estilos CSS y propiedades de los elementos (Parte 1)",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "YdofzTm-1lHhNadJSl_DMWlarRICj9qEBhuogUTstySKhwOsAap6_DBHOh_YA7IG04BOTFv8TFTVQcuK09pc3MyZpwMg_OwiXMvbASkyv0HFTW2sjSjJe_dP7GIIKpPH7H1ABrq_Jgv47oMP8vfe",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Estilos CSS y propiedades de los elementos (Parte 2)",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "AUhjskbCXxJBF-2wKWbo5U3Rr_q7lRAjccqLQ3iQEqkFirNfa_UPfnSdonByh8oBcdS8CXLaAZJYumHMN-6-JztFhbzeDEoqxCZYaR69SO_3O6iL5GfZy_dr4g-YjeyUH7FOFJg-cMUTlH4RmTrI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Sección design",
+     "duracion": "0001-01-01T00:12:40Z",
+     "token": "SDKu8T1k9mR6j8xiNqSgJ6sM7lUuAUiyRl4wR2_XfYPagPFi31lsSGpchYYDWhEyoN4EKCKC2X5pv5TdCr4Y7eiGbbjFLcQR5us1MPk4j5421Pu1Y4Cx7P3rz7-BlTOta9Nx_sii54zBskimegcG",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Consola, fuentes y funciones de red",
+   "descripcion": "Aprenderás cómo la consola y JavaScript en DevTools impactan tu página. Optimizarás el rendimiento analizando las fuentes cargadas. Aprendiendo funciones de red para mejorar la eficiencia y explora trucos avanzados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Consola. Ejecutando JS desde el DevTools",
+     "duracion": "0001-01-01T00:13:31Z",
+     "token": "lS5sQhNpWuvIDcVjPlvHWiqfoKSwZ-VrZOX0fPSuo0Ei_9Ct7qpxspt-46qVx4Sco7HkV7erAnN11T7mrqJMlZM0jNBTARIavdKsfNY7OvfjBQV8ACcyTxsuRsVTdcHD-Ez_-XeFjitF54ezzabP",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Explorando la consola",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "efXj0LOevRhQko3OhMeZFeHLBrvt6G2rcGI0dtnblWeT0b9XHKd09RUA18LufErGTMSvqKnzRmJgU54G2B4fFRx2A29klMZMnndujNJxHAG5gFer-GgJoZgSAqBVu7-bi7K49Lqxk5oopEoDiuh-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Funciones avanzadas en la consola y la pestaña fuentes.",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "BfJYAeTnlDutbECcjNh60XwVukn4k6jXJSdXvBzJoQL_VOLsd72DgAZNNxJHcrKmHA-6roLwRJWpvB16lRlderb2MnLIOhH1MzBhyIBGgwbN8qwDVELYDy4xG8CeoUXTdNaUoaMweKQe0E2NpSmz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Explorando las fuentes que carga una página (Parte 1)",
+     "duracion": "0001-01-01T00:12:28Z",
+     "token": "tvyWRCUsiEEi3gdheIhqowoKtzGW89CTDEa0j5K9kwimuqf2TlwmjrYewcKtK6EmzoOgbbjux3uZa9Npyr5OnRxh8RM68vRQnZF-SJBI8dm1zn1ymcNmy_7xC5D9XZHOzUld_xx01jSsm7tH1Uu-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 -  Explorando las fuentes que carga una página (Parte 2)",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "XC_FwUb6_HqEW4m3DAG33cfEjyqHn3eJTEI9uQ-Smh4ZpYQUCk9-61JBosQrAfGpl7GHQjDlz1wy1MPkJk7EvS4IpZKDHcNVBbKHNhKMBaFPQf_-AlAoBII6Bx9oMne_BMZsyq5gWJee_mWpwkPG",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Edición directa del código",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "2N80rr-r7ZTdfDz7-fzmDq_FfhUYkJeYFGJ6OzPzczg_wkeP4sB-ef8xO_buUCPG6BtTPK8ppsG4SV4o4BARuzcq_UjeM6psxbaJmt7ztMtNK_C5e0yfxBLXkQV2w14BVGQSbCKhkT0JXM8lIZ1S",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Probando EDbotcito",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "2kxI-WhHZkrIZuPRzZlCjNChpgeHXWi-kjuc2kAlC_mDJ3xBk3Q-w0Co1FzQROCGDNBA2OFMA2TkvuyxmBJphPR0q-exs2Fpxb98CYFFa7FqRf64tiOwJ6tKWziydiHcL13bEzokW-Xfl48X-jbg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Rendimiento, memoria, aplicación y seguridad ",
+   "descripcion": "Aprenderemos a medir el rendimiento de un sitio web, optimizar cambios, monitorear el uso de memoria, y examinar detalles de la aplicación y la seguridad para una experiencia de usuario óptima y segura.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Explorando la pestaña Red",
+     "duracion": "0001-01-01T00:13:09Z",
+     "token": "VfVAORNMkgu5LN-qobvL9QcUP4LY5qII7zZ2t0Kf6jh3qVfwM4afR8TuYvlqigErYxb4EoU7JlLWnIUAPFPSNDoq__98gc_JE8QdOQ0TJs5N8GS5vlmxoJfd5Ei1vrcFZ7MJ_R0ftCeKXlBjBRQy",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Optimización emulando cambios (Parte 1)",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "c9udihdYRVN3rEk-VQMnsUCYhKugTU9XXjiaQ8LlgKu1Hl1bpj0p0C7LpIN74BnTd_5eaZjmpV3Lmvw4C4V6hjw1OR6N5yV9C6p2clHu4pTpBcvwi4ar4vkehrQmaE2cEt2nFEek6CPsch-bYqYd",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 -  Optimización emulando cambios (Parte 2)",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "JVJJyiYgI-eESKSDaNlsVs3eIjtUAWpncu2cefa95lgx2pU1iQXlx2LwVdGEYEt4lWj1QkceYXL36WDdpOc9YzsoHsMNgVqoOq91JIod7zFi8RfWzlI_BOPf0wDKmVJoqTnf3R8eXr4YJZu1rSII",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Explorando Lighthouse ",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "UNpjNUpoi_TpQnk76supEZWAI7vBmbLaSFil-dJ3xYZCjI9Yxh8aifgdKqxJVMwizRZ1apbSqolbmg62RkrcRDRfGAMhMR48uEK01QawEneOxq6fVdlv7OH-DsjqFcNEzrO_F_4VgqVZ-6EXLwSI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Explorando  Memoria",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "2v3nXpWNIz3aqz39pg2oQykwW9qTSSW0e1aNSISFzW4Lh2DGo5YGmZ9jX6lkOrQN6Z_Z3iH5e2DdNtXYXHQ6mtIzfspyils6jGnD0VYZj8CUIeuj0jognibbI2dOzV3trISObPUobKTcNytGjIw1",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Más paneles y opciones avanzadas",
+   "descripcion": "Exploraremos las funcionalidades avanzadas. Descubrirás paneles adicionales, configurarás valores específicos y aprenderás opciones avanzadas para potenciar tus habilidades en DevTools. Además de  valiosos tips, trucos y consejos para maximizar tu productividad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Explorando paneles adicionales (Parte 1)",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "U3dUJzLW0qcovvEsU9mSdGjFamnVmejYkPHxBhTIB-qYJSP6vkFKfjrKjcl28CGVF17vbnmIHR0S1xmLyu3iuV65T74y-rBCeHWdB_rSTq8ZucxZpYjIlL_CQxYgP_ETKXbtnYXsLJ7IJzFnXmD7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 -  Explorando paneles adicionales (Parte 2)",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "Q6-U52hkPC-vo-ceu1pTz0t3QJE1bj88OVNEOzrd6koQwJjJIFHoTh3EjSdkn9-gyPWoCfcLGeTBCF85-Pmd3ELJVW4pfQ6ASahfSh4zBqpOBzXdEA0WFkZe2mo6iD3ma7wzK1X0beS8elCfjYFG",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 -  Configurando valores para los paneles (Parte 1) ",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "Q3hbyouhGfyn-KJ41XoP5MbegXDhwPIrTIxkNIxa-oQbj7dks7JjmDwpo7lcUhUUq3B82IahdzZsFexEgR7WrM_xvU1mRRPCiqsem6uwPb_tl7seCUqMlwVP-FQw7Qn-NOOZMlPdW5YfMPba8MEX",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Configurando valores para los paneles (Parte 2)",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "8VE0niDibZFtfNcn8G5FoILm6DHZ78cDh7v7RJMLMMLgp3YsGznSQDyFmDn18FEEz42Z1FyZ1kOCtHLmTFPxVa72s8Gh5W2VnhT_Yu1jczZR_ne7-EKZEinjMRuljukoVWy_chtP5uOh7UlBDv3g",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Configuración DevTools",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "HQiC5QjhXGibCKjS3t3cdftEcrAMlNKdefS-BsSfoq_3DnhwGDB--iltegOhCnzJJ0cb-1xUtIveMaXYuJIBbVtBkO8oVvx-lGts0IatvVFZcgOrulSqm-RK4b_bP3l6hWv4HKuLf8c1Zg3wdtMY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 -  Tips, trucos y consejos",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "qGm3bg8uBu1GBU62hs__8ro9AdkKAue4t8tG2qReVHRO6KlwCA8sS3o3JbzTeyfdtyXfyMCLT4NJp3QHPk1mJWY984iINrGmxiT9C2XoWoSSbyMw353FMt204b4w0FOIpJgHVduor-qfFc_D4KCW",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-04-23T17:04:40.678613Z"
+}

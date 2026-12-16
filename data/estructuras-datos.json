@@ -1,0 +1,275 @@
+{
+ "slug": "estructuras-datos",
+ "nombre": "Domina las estructuras de datos con Inteligencia Artificial",
+ "id": 8521,
+ "imagen": "f3994b40-4b03-4e97-8875-e236387caa1c.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción ",
+   "descripcion": "En este módulo se presentará una introducción al curso, los temas que se abordarán y las tecnologías que se utilizarán, junto con sus propósitos. También se explicará brevemente qué son las estructuras de datos, cómo se agrupan y se revisará una de ellas en particular. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e Introducción al curso",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "3-GyMbOxpedk2S_uIEuTGZopBSVZ3oxa7SsCI0cylfTQ5WLiOXH1QM1vUJcMDnysNMN8UE7pdqqoQ6KHrHgz3PSQiKwWgcZtLnkwsYF1eYz89MvvtZoBcjJyr3zXXzynyZ2dt8WJFfuGnw9jeGS_U3Rw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué son las estructuras de datos?",
+     "duracion": "0001-01-01T00:10:48Z",
+     "token": "UPaUxO8JHZV00m4hXUZCniesJ21lpqn7mw4NX0fA5ICwIeTuYpXc6E3hr54w-5p5KDVqqz-DuVx3KFDry7dWO94HRkv6powBhGqFy9BaTu_MVakm7642wyVYzDXsICBZ5R4MTaAU3PoQ6ZPm7HoCZIC0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Niveles de abstracción en estructuras de datos",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "9gRMp1qQWTV9Bee2HGo-KOflPQq__UNFVL6OGSErq_EL2H5TkT4xlVGKy08R45GPEDL3qoKSY8jmwiv99R57RQnQjnZy-Dh_3I7OUSTvET3n9FwqSzpV1sBz75q8UZlNWehzKIOZEQP1CDgIkrLy8uKs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Midiendo eficiencia con Big-O",
+     "duracion": "0001-01-01T00:10:55Z",
+     "token": "zE-_wL_DVEzQfzyNQVOl0ktISSnI8RrE4aiUcdjfkKI8mIiYFE0rHDTwYTRq5zSWCSVNdUSaq05gvQGkuPucr28xYg459_55zEA65eJ29w1kQY3UetfrA0J9XxxeJOSqzP92X5WGZHhzO_j0Qa6WUHeM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Errores comunes al medir eficiencia con Big-O",
+     "duracion": "0001-01-01T00:06:08Z",
+     "token": "Hp6o_mNCMqAHxK5CX-FVZYjvI3YCozQbarBoWN4RYzA7pHC2aFRVGEzPaaZTieu44FH-Kt8AErK_YQmi70xPOIXy7ZdYXeYPznlqdARIP8VhOg9NnY7eCSXGCuwYcd8Z-NXbBIJ1P1OFDqof1dcPRlYG",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6- ¿Qué es una Lista enlazada?",
+     "duracion": "0001-01-01T00:07:05Z",
+     "token": "i7RxfbfqThGvqIoOOhSvut822M8Kb8SrLTepQ8JAHlIB3zHennjwejD4fxRspTzJieFL1hbr6qC3ZBE8pgKrHW7BuOAkqR0cOLAepRvLhCipC52txhEwXGkerQH8b28s0uwqywK-2rmnS6Xf5aczuikQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Operaciones en listas enlazadas",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "GShsCZLq2Zfv9Qrf_g_mEEmbuLCN4GlXf-bx9u0FX8l6vLY_mF-SomdNBSR8Mqie2-Gmc4CIcJSvNaitjOsDlmj5gDI33VcmKNj-cNeWcbgP-lms-_pX3yv8xQgVDIr1vIzGI3DP1yScTEpwFYzV96yX",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - ¿Cómo implementar y usar una lista enlazada?",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "iDeyPPA7RFdSrifhWNBNZKJqySSZZATsJXV31Fl0LmQD3A0e_JQdHfcbxG2Cs4uG7JOP_fXmcrLy7-x-rA7lXBRQZAc9Mgj75yd2z_bPNBe5LPXpPutn3NXe1c69xqJY0XYOyqiemCZO3xpL6GdKR9a-",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Resolviendo ejercicios con listas enlazadas",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "QDCNNzh1chu60mXMFwdqqet37OMe_Msqb7umf4rXxoIqoEsZI9vFEJXehKP0L9Ao6ndipLnRb0KEtFO8KiXIY7MBnpVQdqUxvgUTyxJA76YT8M7wIidZ-vMFxQR5CDGQWsuz3l9eou4HheJe3i49G1i3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "j5gpk03lBgADQL_tZHG0W10-DPQ8OyFZvknZgGNuEbrLtxrtT3ZmKZ_LnOXE1oQFFQYFpCncbeUrGDNj5zg7x80A2kYTdXVmZsViPb_UeWRWmnzzZ4nXCMcXzfF_HFHTnFVxM3_3kkrq4COXomSj1Jvr",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Estructuras Lineales ",
+   "descripcion": "En este módulo se presentará una introducción acerca de las estructuras lineales compuestas por pila, cola y cola con prioridad, explicando cómo funciona cada una de ellas, su propósito y cómo implementarlas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es una pila?",
+     "duracion": "0001-01-01T00:10:29Z",
+     "token": "uUPTTToN74H-aMTPZ17yCxKjVsy3TuQMilWbvzXoXZQMDbpGJyM5nKDj4ZkA6DrckKcM9-HRVznelyn5xOdYkbdBiZ83CuBCc6CHRdIeogJ6AsEG9NvDcjQOXcD3v5yx1HBAQXCktVxDUMftmnVsAK6O",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Cómo se implementa una pila?",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "jdazxy2dcdQw878-szKHWY7pIDOFndKZRMuTie5xDbqztgKJx0PLt9wUvofTTYKkAiEFOUOPmktOvsJ50vSA3oGGsFOenF7jemN0OVgo_QUbmdM8Y6Mk49ySgp4e4VoNPCbvP9_Bgq_eXyKxYupYZAK_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Ejercicio práctico: uso de pilas",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "2YgQBhsb-rpdSc6QYcAHtrAGR3g9XKjaKdrpTLxbPm0i0frsjoV7pH4wnVS4FnC0QozdlmXuRqZdrHeqZkow_PzXOHgS4mOfdD2m0gqiq4LFc8pTVrm2_O_pix7CeFRmDJ0lTJYt9Rch1YvrlNSfkvVJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4- ¿Qué es una cola?",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "bFyCtcDMERIJeafntJ_DJIodF2zWNGkkKOgGAFWN1QNpxbODrQUM9T8Z1icV35FwmFuPRmOxlZQ3p3fim5lxiYePLW6b-7QrzdSO7rcXe5ayK7hzvNnPe3JQk7rANTFiWG0dAp54BPDHgv_RuC7WEBKb",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - ¿Cómo se implementa y se usa una cola?",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "NKxwkB308mbPAOhx8D2NjwPPDs9GXVVAu6NsgZ6x-ixbIzh3U0ppXYlRtCBHKZ6H-BkFR8VkrfR4SrrdDUtNUiUX8ukdLx3r2ra7orZOm2u2SgCavZ4smtjmZp_YlHID37-s5-PLnst9HvhY7oe4aFcb",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Ejercicio práctico: verificación de colas",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "iAhlnKQXSPTtEAjAq1V-sR8OAcuuut3V0V3SGMrqUHzldr_ELt7jF1GCacBZGYM8IjJYa5MfDM_sENnsdSC9HUoIm_RqW5WLXZVCRprIObhbogoAdPjWwvh5vycDgj74MzsEMFpDKMtauNQUBF2nvkXJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - ¿Qué es una cola con prioridad?",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "LYTGYh5gw5O63AXxHjq4Y_HotWmrp-aqkimizXOzaT6k2A-auCVMklQ1uvw-kh5VOsazSfi1__IjqK_vXnf-SCirC4mvJpldSQKIM9DksyhobMDWoF9x0qRQMDbC4amGS9lEOLizo3z3a77i_4DoWQq-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - ¿Cómo se implementa y se usa una cola con prioridad?",
+     "duracion": "0001-01-01T00:10:24Z",
+     "token": "E80oXR-nYRZxcRJESWoXukQFIEd776NzZmt3SCWxUWUz-ohH7XgZ-NhYFayh4Q4quAu6c2iSLBAhYHAxinyEiWpkPZVYTqYlLI5z9OwXyeEkcd7Tfj5EmFz7FFSMjGnslCzzbKjg4tCUZFme3o8y2WZB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Ejercicio práctico: cola con prioridad",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "R5MrVUJrxs-75oG6WvFGYQrwuw2tldDBI8REEoXkn1G-xdB6QuM5k_zA8xgWUyGXidnNWfzsH77RRkSLADSo1OJVKN0fND9w9ep-aZWbcG5JFb2VtIzzaPNvLLCOP9gaZYMikbvYjx0-pPQEORL5u4Vb",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "9wvDEbUTsIXWDKYCuwQj3Vi6LgPaJqsHCByhc5zEOrBOoretZ7WGr6rHlozDVmi4vVjngNsuKqorcMDcGHyJ1vXk8uSn0U-d2w7r3n_iQaNFBChPrsP6frxPfkpF4LrU4uppvnAcrSx6adSTv2AxlwPX",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Estructuras Asociativas ",
+   "descripcion": "En este módulo se presentará una introducción acerca de las estructuras asociativas, compuestas por conjuntos y diccionarios, explicando cómo funciona cada una de ellas, su propósito y cómo implementarlas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué es un conjunto?",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "_kIK3-4zyuANT3bXRMudJwCRetWJ_YgxtZg-v-CJe8g7TWcWcSNJDirUCUtsabL3Ty3C3SeXLTSl-6spWrzjnD1H1OlEhRFrmzhUIbrcFgQMouXfwmUFtJIc2LqCfRYwInnMyJZt4Czq4jVSwudKLtzF",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Cómo se implementa y se usa un conjunto?",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "OCs40osjKIHdoCnJyqg7RvOvt09hpHGp8nC8fv2BJu6Qo4Ldts-SBhzi6y8fxWH4CJ83_H-3yfP_H5mj2t1XqEuFPY9yeFFsL-xccBqwf2_HPxC1KtSlxCiPwOLCwmxGz43Md7X2eaLGTgzB6a00vK24",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ejercicios con conjunto",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "8weMWnOPYivHToK3YLex5U4M0NaKUquefCOsuePJ6_fUkEUH_mUJjJ8d69F4JLerih22pW0E1IRZqHR03sODi4t-s1OxoE4JHujg3rxo1sNg8uvuH5KdNAIXQroqkv8HGWKhqXUqdvQXLVAuJLdr1cM8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - ¿Qué es un diccionario o mapa simple?",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "H3B91a4LsgsmyzAZu_6Nfkt3_GvBWoJNGo42Tg7sgNuyfcm7IDFnOjFO5unInA2xngSPEwMaKqAzVYCApg67-udIQumHkKGvPJGZ3DfgF3ejc6lPfjYrcV1fP7YcuVMbTkiaicOU-dgyQHCC48VaBFsT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - ¿Cómo se implementa y se usa un diccionario o mapa simple?",
+     "duracion": "0001-01-01T00:08:33Z",
+     "token": "qYZ4kyb2uibmq82Sr_JohigRQhgkh1C5LVPzsV4OTUq6nv-gByzcnGJVG1s88Qyst5PRsbLCdLCnmZ-fG-_U18rrIIxJfc503A3O2dVDDqAIFOiG-17UNLLImEalFlCtMODvlWcAncJR-b2EDrYbfYKs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Ejercicios con diccionario o mapa simple",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "U3X9qWPXG89wXtxbb5OnM52pRieV1jW_hugJC2EIpaSdGB7u99J8eNMaW6-ZgO0RX4VTbuZQLh9rJQOOxqyo_MEv3scKXZ_YyQKUyrhM5GvWeYwcBITIjx9zhevwKc_Jt_Mc6UxFWokQPetD_Ydre1C8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - ¿Qué es un diccionario o mapa múltiple?",
+     "duracion": "0001-01-01T00:09:27Z",
+     "token": "m4WoZwWG95g-ArZxGKl5j9Y54OKq0No9Wox3bcP23JZUqK_pyyIqoI4wce1a0k7L7maRIm39cKv6ESfXiUK-puZShOVnCifwU-lxlXgLvSM5ZYZZQGLDVUUwH1uWIb9f_6NRxDhlt1d6rttpnX5sVQ0-",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - ¿Cómo se implementa y se usa un diccionario o mapa múltiple?",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "1hzgmTGGYrUIObTNdRigbuhdnzgaRLMNfjohPi4svOsfar_iuXd30fVKpI7BfPSApDcXGzh0SrXm1vZbA3nhJG8p3AG6oKI9EZU2bdajc3vzywHtUfffsz9FhgoAlhqxoyYwzHvGKLvHd8gszeO79Sce",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Ejercicios con diccionario o mapa múltiple",
+     "duracion": "0001-01-01T00:08:03Z",
+     "token": "NgAq-j5AEd9tfZJbADq_dvCmlUcc-0uNJQn4oEgFqWRtsTSt2XBMf1AeRdMKo2LQ0nMTrv-PTccQ18FWFfarVuAG8p4iYkp4oavhytrjTWID4uqBqN7P-ckU8O8ldJbOSd_PBWCe9q72WsggKdrUD_Px",
+     "vivo": true
+    },
+    {
+     "titulo": "3.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:52Z",
+     "token": "ZMr9hTSMebNSe_SPq04FRq2rP0hy0QaZ4v7PJYgbbm9pp795DuNAH0iwdRyhPoM3elBUgB8lG1rotDhOAiQjDDrb9eKr-NjgY7hDRWupN8xEX43v0p4yu1cGbCsM7AjbXlJ7SlEBpNQMsczLaSc_sgeO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Estructuras No Lineales ",
+   "descripcion": "En este módulo se presentará una introducción acerca de las estructuras no lineales, compuestas por árboles y grafos, explicando cómo funciona cada una de ellas, su propósito y cómo implementarlas. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es un arbol binario?",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "qt-sHiuqX0tJvKOUrNWWPZNjUlche3Ygn6KlGME_onsWJO-HS2shyRPp9YMG014qglnoYYGykqS-g39LgZ8bdDV78M3j4ovPRtfFjEEH4MdzSii4ALy6Z42_jf4iFp7cTPz1I7gYpCQ4gHxhml44F_Kg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - ¿Qué es un arbol binario?",
+     "duracion": "0001-01-01T00:05:04Z",
+     "token": "52aJoU_Cnwu1CyiG9jhvA69UoUg0w0h9gn8B68vgw5zL2TTbv_eqsd14jvZLqXFkmvpzML20Oa0oKAn3Tj7dNWc3-baNTyLHjE4EdHS9NQYnZ96Cq62YfDt9UR6KEwtyeJls676W3-VR5Nwg75ZNfdxA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - ¿Cómo se implementa y se usa un arbol binario?",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "R09Bevtil2Ht77g68yo8igRAgCvSlMZfKpZQDQ6XmgJknVoGLGtg_lI9PCn-JeE5h1-ktfQC1RY_WJY3vOEne16SX_av7v-OAErWXhEH0xhXPctwkcJVhrMgQFGkkqxaqS6xmI3OfYPQb4b20a76V-sO",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - ¿Qué es un grafo?",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "LByOaPHF-8VhUVRzzh3ljNVS7WwOV7fBFbOeupcEi-rbHUxhYeA8hAoalFlglfH6O-UnC9e2jbnOxCaLkfvyieCEMXGELdrdbh81pMlnKisheG2oPN-gYBB4EdHSBTaJ55DVyLAGNYGfLaST12ZPD9ua",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - ¿Cómo se implementa y se usa un grafo?",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "lhPCrenHHDZEjasgs7hrt7yOLDjbvKCpCOhrt30BsJMS1U6XrdZUajjGdSMJ-mfOwCiBBvz7nHudGgyTiV6Kc6khlzyHICFFX-mjyDkZzIJdsi3KJt6ls044MmwXWCDDmHHinojaCANjyQ60iFe5AN6l",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ejercicios con grafos",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "xQjR7Lb2EORyAgDCtrHAxkdoMU9y2kcfVr4_E7RvQ9wxN9pZSoFU6LFryjzusDHDkXDx2jkY8i5qJyPOPyxk_uLVUBvwHI5jJoTpfTVbZEzTyhUJAQnE9vjn5x4QKAv_h0ozEeA4aRUY4SofLDCuYOuW",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - ¿Cómo combinar varias estructuras?",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "SsPiJg68vGAXsA65OnNOgcsM_NvOVAJTGNdN3VhxsyVYyVfqt1NI0P6hAQCiwQpw2hMndfRB6zeWA3XbltvNzbv36cfRE3b8iwDlHQ0YdReL8anRM1T096ro4Sf4hZ2GJmDdHPy5LuBm2eb9cBV-UY_Y",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Ejercicios: combinando estructuras",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "m7dYoZBV8Xcu6aoZH6qWZpKdj1ZpURlCEf4ieTXIVk90WshQqUcOapDjELq9Zmw6XfJbT34DtbzO6_jGQX5wRZ7UZduOWLxezLarfdnrkIWhVoYSjRpgJWCzcKszGGBX-11IpJajmeTSdJoejY_qQ85u",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "7J0xDGCRGvz_MP38_4HZF9YKQJiQutulHCOukOr9_BdZsDoi06YjKZdOfTpygGy1wkyuY6B6_Z6Ur_o9B3g-ciMFFaGNxc1Lt1OMJ46yJGOhytohXH0dfyrO9ar4OWgKfsjtK6ksXsh2_Edo-yi9ZI4K",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-07-15T16:24:49.252899Z"
+}

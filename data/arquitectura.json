@@ -1,0 +1,182 @@
+{
+ "slug": "arquitectura",
+ "nombre": "Arquitectura de Software con IA",
+ "id": null,
+ "imagen": "c5488190-fe5a-4558-8e00-908f8362440d.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Diseña las bases de la arquitectura de tu sistema con IA",
+   "descripcion": "En este módulo partirás de una idea de negocio para definir los requerimientos y atributos de calidad de tu sistema. Con ayuda de la IA, evaluarás distintos estilos arquitectónicos, elegirás el más adecuado y diseñarás las entidades y el modelo de datos del proyecto.",
+   "semana": 1,
+   "slug": "01",
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida: el problema que resuelve este curso y el sistema que vamos a construir",
+     "slug": "01",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "demo:arquitectura"
+    },
+    {
+     "titulo": "1.2 - Requerimientos funcionales vs. no funcionales en tu sistema",
+     "slug": "02",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": null
+    },
+    {
+     "titulo": "1.3 - Validación de requerimientos: contradicciones y supuestos",
+     "slug": "03",
+     "duracion": "0001-01-01T00:05:49Z",
+     "token": null
+    },
+    {
+     "titulo": "1.4 - Por qué elegir arquitectura hexagonal: comparación con layers",
+     "slug": "04",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": null
+    },
+    {
+     "titulo": "1.5 - Cómo usar IA para generar un template hexagonal sin suposiciones",
+     "slug": "05",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": null
+    },
+    {
+     "titulo": "1.6 - Modelado de datos: normalización vs. desnormalización",
+     "slug": "06",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": null
+    },
+    {
+     "titulo": "1.7 - Genera entidades de persistencia con IA: mappers, migraciones y pruebas",
+     "slug": "07",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": null
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Diseña las interfaces, integraciones y seguridad de tu arquitectura con IA",
+   "descripcion": "En este módulo completarás el diseño de tu arquitectura definiendo los contratos de la API, los adaptadores de persistencia, caché y servicios externos. También establecerás el modelo de autenticación y realizarás una auditoría de seguridad con ayuda de la IA.",
+   "semana": 2,
+   "slug": "02",
+   "temas": [
+    {
+     "titulo": "2.1 - Especifica el contrato de la API: definición (OpenAPI 3)",
+     "slug": "01",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": null
+    },
+    {
+     "titulo": "2.2 - Especifica el contrato de la API: validación en Swagger",
+     "slug": "02",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": null
+    },
+    {
+     "titulo": "2.3 - Diseña adaptadores de salida: protocolos, auth y timeouts",
+     "slug": "03",
+     "duracion": "0001-01-01T00:10:32Z",
+     "token": null
+    },
+    {
+     "titulo": "2.4 - Integra una API externa: contrato OpenAPI y generación de código",
+     "slug": "04",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": null
+    },
+    {
+     "titulo": "2.5 - Asegura la arquitectura: autenticación, tokens y auditoría de seguridad con IA",
+     "slug": "05",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": null
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "slug": "06",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": null
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Lleva tu arquitectura a producción con prompts",
+   "descripcion": "En este módulo evolucionarás la arquitectura hacia un sistema distribuido, resiliente y listo para producción. Diseñarás estrategias de resiliencia, de monitoreo, de infraestructura como código y de documentación automática mediante prompts avanzados.",
+   "semana": 3,
+   "slug": "03",
+   "temas": [
+    {
+     "titulo": "3.1 - Diseña la comunicación entre componentes: eventos, colas y adaptadores de mensajería",
+     "slug": "01",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": null
+    },
+    {
+     "titulo": "3.2 - De la auditoría al plan de mitigación en mensajería",
+     "slug": "02",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": null
+    },
+    {
+     "titulo": "3.3 - Arquitectura resiliente: fallos y Circuit Breaker",
+     "slug": "03",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": null
+    },
+    {
+     "titulo": "3.4 - Simulación de fallos con prompts",
+     "slug": "04",
+     "duracion": "0001-01-01T00:03:26Z",
+     "token": null
+    },
+    {
+     "titulo": "3.5 - Observabilidad en diseño: logs, métricas y alertas",
+     "slug": "05",
+     "duracion": "0001-01-01T00:09:30Z",
+     "token": null
+    },
+    {
+     "titulo": "3.6 - Observabilidad en práctica: dashboards, alertas y trazas",
+     "slug": "06",
+     "duracion": "0001-01-01T00:04:06Z",
+     "token": null
+    },
+    {
+     "titulo": "3.7 - Dockerfile y pipeline CI/CD: bases para desplegar",
+     "slug": "07",
+     "duracion": "0001-01-01T00:10:40Z",
+     "token": null
+    },
+    {
+     "titulo": "3.8 - Generación con prompts: Dockerfile",
+     "slug": "08",
+     "duracion": "0001-01-01T00:09:18Z",
+     "token": null
+    },
+    {
+     "titulo": "3.9 - ADRs: documenta decisiones de arquitectura",
+     "slug": "09",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": null
+    },
+    {
+     "titulo": "3.10 - C4 en Mermaid: coherencia y validación",
+     "slug": "10",
+     "duracion": "0001-01-01T00:08:47Z",
+     "token": null
+    },
+    {
+     "titulo": "3.11 - EDquiz: Repaso del módulo",
+     "slug": "11",
+     "duracion": "0001-01-01T00:05:08Z",
+     "token": null
+    }
+   ]
+  }
+ ],
+ "pendiente": false,
+ "fuente": "ed.team",
+ "creado": "2026-12-16T12:00:00Z"
+}

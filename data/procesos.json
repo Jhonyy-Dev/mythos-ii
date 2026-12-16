@@ -1,0 +1,175 @@
+{
+ "slug": "procesos",
+ "nombre": "Empresas eficientes con gestión por procesos",
+ "id": 931,
+ "imagen": "6e5d2491-63f4-4189-8355-3c63ae5ed813.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a la Gestión por procesos",
+   "descripcion": "Establecer los principios y conceptos generales de la gestión de procesos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:02:28Z",
+     "token": "a7tOTSb7BnaYncnhE6QkaEN-L6d0f_XF_GE7hcXN1x0Kk6t5of1Z88t2cRz7-ZEn9G4mAJjT-u6Y3-aMLteld-qEf2zGVkOPyiHB3cFA6BKxXKERMLdpy1SMSGnUoHcyI9qKA7jqakE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es el enfoque a procesos?",
+     "duracion": "0001-01-01T00:19:48Z",
+     "token": "pzjt7dRyOjk_O6dCRdQsSTfdBET4kKRYrTKXYSiARVenTsaeuH18234a4iYhlQBt54woQAcPfN4GPPGebsPWj-1vTAzhulBCBT1Wkt7wvUTyberVzJeBL00hhFyZ2065J6-2B8-a4z0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es un proceso?",
+     "duracion": "0001-01-01T00:21:41Z",
+     "token": "wHwCDNyA1DloSoB4rYpTdDMgrmEfWyMRGPAkbd_DPKPHnesbxe115JyTbW4JFP6GFS9bV8k2yWRgLUf9wmKoqpjDLGKwvm_c6zsPiAP2auA37RhCZ2-3htcjnunGNAHMmDweXaLdLBE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Características de un proceso: elementos, límites y factores",
+     "duracion": "0001-01-01T00:16:53Z",
+     "token": "0bEvuk0ErJVWA8kwWDfLu3TcGagkvUcU9UoOfMAWWPBEyEcBepxSGwtTM3xU-c9_9IEUQ39bxUj9Se4JwMolF1X7Yf67VLl825JYxBSFNVtlU7SHA6O1Jhdm2FlNjWya1RyNzZuflJw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Dónde aplico la gestión por procesos?",
+     "duracion": "0001-01-01T00:11:14Z",
+     "token": "A4vtImw12uVs3Fk-f_y0vtJSYA--XW1arbvB2c0v-5d2fGN3o7A42wMnorkhGAPwKDBSdezefBULUSP0jjrqvrAKr86Ap9Pu3GNEEhmPa54BE-lqPJlsIkZYQWXwHyLIYWA9OTM-htw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Cómo iniciar la Gestión por procesos",
+   "descripcion": "Una vez que establecimos los conceptos generales, conoceremos la estructura de construcción de la gestión por procesos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estructura de la gestión por procesos",
+     "duracion": "0001-01-01T00:30:14Z",
+     "token": "YNz7bIfhD9wRfd3mkNS6wJuqkZ6W1xFbCyEZ3T69l1Jv65f3oRbLWagtIbbM5IUpP_DusF-aTyLkoE959DyEyJpkf-kSsQpu7-PxDXbbelq5lGHzY2zgSO8mPwhbYCnrxuPlAsC4-zg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Construcción descendente",
+     "duracion": "0001-01-01T00:11:45Z",
+     "token": "QvdM38iiNjH-D92MxwdxOV-A_Z6k2VSxqlzMqoY6ec9dfr2iVnSk38_wETj6rV_gdYGhdUafc-W8p2J5GGe6Fs3bU147w0A2-FcnGH_B6CzJfpFMgnEJfKoHRousi_0LgyTuDKefRtk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Vinculación ascendente",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "IExAdc3wtHlH0LL8pgSgdVVf4S6XbE3gfi1t_GlaKyqk6-jroqkeA3XkK0gFQozYdGeJWVQG1YSnmEx4lM0vN8pxawEhcdh8HhqM1uIcLs3GPOyfvdBN24uv3Xkyy2ayfcC8dXo1_UQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Elaboración del Mapa de Procesos ",
+     "duracion": "0001-01-01T00:29:38Z",
+     "token": "eK3qfXDhS2xBQ345t7OWCALBAr7wmteLpSlTr_sSyGldrq7Y2WhSR-u5jtPcVoNMoQ_cqOwz1BggVm4kAgjPr7qIly5VuoYUaF2QE_iQPtlXNsD5I0RQVdjaV_D29Q0TSPxvoOBY1XA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Elaboración y representación de los procesos ",
+   "descripcion": "En este módulo aprenderás a estructurar y representar procesos, procedimientos e instrucciones operativas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Representación gráfica, esquemática y descriptiva de los procesos",
+     "duracion": "0001-01-01T00:11:17Z",
+     "token": "cxldTh7WVOoDAUiZQ8abMySxkjrPfBZYSq7we5V8REN_Q5g0LwkmPRa2sf7gRPkz1ob3K3BU2NUd5ihYIl1v_GLsbSvt3OPyjsHKNHFDlGnmgR15OgNoX1kw4su2yebhaQX6lcKFx0o",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo definir y representar un proceso",
+     "duracion": "0001-01-01T00:28:02Z",
+     "token": "3PI68iFLki2UIBWRudFtKh5Wa1ZrgyJGVXmebS2U5RNV_XUS723fGm6K_c_nHu8fg4P4R4mawyTg1i7XvdI8fhB1cPuHAbu82MeA_DurX_o3nqaidBU8L7IkvZQSwQ1cZQNzoep7cZU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cómo elaborar un procedimiento",
+     "duracion": "0001-01-01T00:17:05Z",
+     "token": "aODnmuwuksi4-sZTFnJPCbaaBFvg8gbQ6sbbTNkAaZWQuvd98ZImn-A99P81duATyIiIExnA_YUjNN5_xo1wAU_7NSFlLEfD47169ZJQ2CMeL5LRTtl4hLR7XlRV3YHMigEOB9g74f0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Cómo elaborar un instructivo de trabajo",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "5CtG93AoJhw-xJ9I8bOI-hehdGbEoNLdjFMoJSjTa-VCS1RvhgFIYU3ibcFNugvPDbBSAtv-SyNJRXTo9q4EKr8NPMPVxgmMdaXFw8gCRVQSPIcLdkJF7LforKWMR2N0cJn9vgULa_M",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Gestionando los procesos ",
+   "descripcion": "A partir de la representación de los procesos, se debe establecer los principios que permiten su óptima implementación y gestión.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Etapas en la gestión de un proceso",
+     "duracion": "0001-01-01T00:17:09Z",
+     "token": "HFwrChShOvQsmYm98aW7AvQrSNe9ewoiSogABBznfz0umm-kR9WUNUdha6KocSyJqooD3Fneu4lk2OkmgVzLBPLYGg-_hZT70RgdR7haK6gAFjsKLYL9KGEXsZMLjQQrs0cwh6KHfk8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Características de un proceso bien gestionado",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "PmnZRSeSVtvy8HPThJBwpgf0r0hPTRAYHBcuO-uW1gnaUFAEYYmNINKvL7oPZ_rcFTBi9xkg9HJ0bhEcWcP2wCnanMGcUSipwEuqJOq4OciMpTu0mbDlwgXkt1ilRFmvjQ279FDWNMw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Sistema de control de un proceso",
+     "duracion": "0001-01-01T00:18:39Z",
+     "token": "0aFsnvD8Rc70l0QwJgabF8syDvzGv6LMzYYZbLqkyRkbNVS-wjQz6DlyczJ-Gh2g-k0ysccRaQIvcjUeNAU4QBqs9MhkPrjrNz7icERIhjYIlg1T0GpTdLM2e1s-YA2SFIRZgp9jRK8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Indicadores de proceso",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "BjS1LdxnDVWjpZc3_rX9mlYYd_vVPwGMoZcqlIoDuGHR6O1KVm2e0ofQGrXP6vreIPGjLAuVQ_UAsBCNFnV4VF6I4Khef01Yq5VWRmGBRoIwjGqw9iTHcj4Xuj1f35E1_kSMz-J-M50",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Métodos para la mejora continua de los procesos",
+   "descripcion": "El enfoque de proceso está estrechamente relacionado al enfoque de mejora continua. En este módulo se establecen los principios y mecanismos que \"ponen a prueba\" a los procesos para mejora permanente de los mismos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Ciclo PDCA",
+     "duracion": "0001-01-01T00:29:26Z",
+     "token": "7cTuuxpxYo6fHEdNYe7nRQo1SIrj2KH7Vpsf0G2OtWo7iD-JwVhITbJkykCzyPf6pfr_RsslwtD-CtuuL3_FyoQgxY8mKYsmQXpbGreJ7GWqrI6uOBvdyrjQfV_QkVwDzDSJ3NKJDPI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Auditoría del proceso",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "8h350PQcvz1UEtDL-VtxKT3m38UcjuSUn8Zvn0UjbF4m6RE7VaTTdlgCfV9bqAYweDJqcUoyLLZ80fKYv5kQkyyN0e0--a5tsGtz1k-MzkDE9YEHdpsooPISwK9Z-KWdrLpwUX0xKGo",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - La Reingeniería de Procesos o BPR",
+     "duracion": "0001-01-01T00:18:55Z",
+     "token": "iuyh_DDAYm3jSMZkLMDYjFD7oNzvaz9M-vtHePyYKwbuLt67Sm8VAb95XLtnskfbQ0khn0qGfnwDnYS5B-GChinpMtSdsnJ150MsmmBUOitMlqTh2PRpkDFRsWYuDFcV70BhFg2TuJE",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Medición, análisis y mejora de los procesos",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "MTUOehpIiVJgAdAoH79dDTNIVG2RHQ_GopOclDrlBF5Z4oLEswmNFw4n1b3cF2ZhRk6iL1sjUOM--8bI_g3dSaphpht1FsS5hwaAkkVU-z1IycnZSvJSur62S9VL0FVooLImJndnf6g",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-05-12T16:32:42.671951Z"
+}

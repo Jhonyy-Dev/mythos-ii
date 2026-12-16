@@ -1,0 +1,223 @@
+{
+ "slug": "gcp",
+ "nombre": "Fundamentos de GCP (Google Cloud Platform)",
+ "id": 1460,
+ "imagen": "33d0ca7f-ae71-4a0b-834f-93540b957442.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Google Cloud Platform",
+   "descripcion": "En este módulo aprendas los conceptos clave alrededor de Google Cloud Platform: como se compone, donde está ubicada, como interactuar y otras cosas más.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "svr6Jjwuo9uVVP9Hwulrg5h1T9vt7mOJ8M5eD2VEt33LkZxH8DgJYR_mbzDW8EHDHYH8sF75We6nKCXOkbtPYxjFSdaxT4y_5DjyCGqvc8zVNVCsdoYEnuRQ_D2WuxkLThgi",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Introducción al módulo: Conociendo a GCP",
+     "duracion": "0001-01-01T00:13:15Z",
+     "token": "DNU2Y9AK2ewIBYrUpnlQ1SVo9ZA2QeQx3XW5fUZtutjsJVZ_C-xdUJBY-nDq48V0tfNB8hSWs-qTBL8nKE5HbyWfYrjhMAsDmfRIKSKZN89SRh3xdOixeJxjZItfZaV83F9F",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Conociendo los componentes",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "6u2o8Nq4SFBa4Sp-2g-_87tpPT5Ej4cAyEkhnIa1udf7N25Ex4HXQjJbyNC8-0rh8ireOPJbrJsHSGuVEWM-hg6P7dhAOXs9nDDJhbFw6Da66hhWvK-VB4MCpg-m0uyySQsc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Crea tu cuenta en GCP",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "byWQHjOwtMWyNjzcFJdBEqljoHFeJOlF4Axjw7dbwv3uiknlg_zuAEy1l1jDJTiWOTw8yGa9AdeWKA1y1MKqAXJ5KW5Vty5ZVxBm4Ez3M-eKMZwq7Aarhco7wY-U-xrtQKbc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Interactuando con GCP",
+     "duracion": "0001-01-01T00:17:22Z",
+     "token": "1lhKqiYhSOn-k0bPt_4k-LIG3D44231msCjpCS4D1F2LeD1xBBuV-W8_ZR0_kIyZ3om0mpkiVHgJxqY867fht-_rXAEeko_d1qfaopn5N7JofeULwCWsmrHgaqsXSYqyAVo2",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Gestión de identidad y accesos",
+   "descripcion": "Para trabajar de una manera segura y controlada en GCP, es necesario conocer los conceptos y prácticas asociadas a gestión de identidad y accesos, lo cual te ayudará a dar los permisos adecuados a las personas adecuadas, evitando riesgos a futuro.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción al Módulo: Importancia de IAM",
+     "duracion": "0001-01-01T00:06:04Z",
+     "token": "AueIZMHdNEUnTrtLcE8RYAjqLm4iFYLsE9c75xZUNsw5Ix9ob_AWzEy65fVrHSVJgOLAypG6iao9MBezqHcIVw0D7PZ264eSXUlWEjgH9kNe8PE3gspspXlwe8TQYtqQz2Sh",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - La Jerarquía de Google Cloud",
+     "duracion": "0001-01-01T00:11:26Z",
+     "token": "0AT0R-2LAMyZiuyd6fMTR2xGDXdM1N3ITcKAaUMKUmtfW_uYs37hBo1T659P4WtYNDqKZ8eMK2Z4p7DYkj6byvF1YnBTF0jmNRn-Cf2LwPt-77ZIIeg3xNIN_E4b_od906MM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Identidad, Permisos y Roles",
+     "duracion": "0001-01-01T00:16:39Z",
+     "token": "Qzlv-bBQFr0xbZAj_K566taak-0YoY8iU-sxlO-BE7DtcX6zHYxso6fTL90sOOo28xvajbcUkd8HusLfdPzNQzrUJKx-4GuQLWehmLBP2h4kMAjJm-1GgNVU0JTKCIxb9q3O",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Cuentas de Servicio",
+     "duracion": "0001-01-01T00:15:38Z",
+     "token": "FhVB-jdjaeNHwk7m5X4xOMnTpMEMJRJzGt7BAYYzcamMeKvqycpKk_WIfd721yKBoUz0lSz-iwn1aXXpb9J2cHeuIMZ-CVfhQmXl-10I6KpyNe9UGJNP83aXJZKAS6iJv9zI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Prácticas recomendadas de Cloud IAM",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "htXYFAUP04OfyQqKMcHUf8sWe5CxWIVdPygF25CTzo_VU1E-DEGH9zSRWdJ-14ppg3Ff4BJYsvWFVkmoWYNn3Tg1olO59C_DF7IzzJNooBMS1bzwVeN4zcqwWVcE1EDG3-zY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Servicios de Computo",
+   "descripcion": "Si tengo una aplicación en mi empresa ¿Dónde debería desplegarla?. En este módulo conocerás los diferentes tipos de servicios de cómputo, sus ventajas, cuando usar cuál, etc.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Introducción al módulo: Modelos de computo en la nube",
+     "duracion": "0001-01-01T00:06:04Z",
+     "token": "cyH_JxojiRAIBEV0F2FkMChGoGK7C9WXnDnUbKSv335pjuUPOMhYclHq_NhUaGp0yOOC1gzSvqHhScWvvVqSJ8oEUliky6WTaFeW076x-QzJpTYT4jQfVWJYDFru4DqD62dK",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Compute Engine (GCE)",
+     "duracion": "0001-01-01T00:18:33Z",
+     "token": "tnKwbnqWwMGIU7_ePXQWwc80VSsI0CZuhK6KcfQ-dnNGT0eIbhIEZlNuWHtqDC7L7pq21wg35TLKsW11Qxp1C4APqbuD0XTYeRHJPIZtQ3-MB26n2iXcLbe8ZJl7FbZ2CcPg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Kubernetes Engine (GKE) (Parte 1)",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "34J0xFSC9R0tVA37JJesPAG2VEMNoWmkRkDGzlRvOwwf5_ZTAGe0XeBV8QQu3wCkVBTvQFbTBnCdl8OhTuhWXLDo4JlbF4IbDEVvyX4_fTaN528y78T1PCkM5EWT_MOHe0yG",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Kubernetes Engine (GKE) (Parte 2)",
+     "duracion": "0001-01-01T00:16:44Z",
+     "token": "PPBUtz8NskESpetTmVrOBVNZwm2x5URmyZmeKkypNfLBPuW_rwyGipi1wcIcBsZiqachB4SmDFWc85pctWIvRtJ7BVNgkc1TPNRkTEjdZ1H_i6LHnBh6EVyh9OR7HlymbRfg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Google Cloud Functions (GCF)",
+     "duracion": "0001-01-01T00:16:31Z",
+     "token": "7lFdTQlnaOCnmAvY2k0PFI0NWcTqrZVxNYhObEW7j1c55tKl1MmBhKSTAI8UrcuWD24yUWDnt4JDFU7KWWnA2DIbaRhdyxNTRkZ8e6OcPWS3C1ka_FfzRezxzBC5gGoGGKNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Google App Engie (GAE)",
+     "duracion": "0001-01-01T00:20:59Z",
+     "token": "VBzyHzUlbxCwLipdxtzlx91-U4k1_a0BMGOFAX3rRgwSG7KTAvnnmZKZ-AfgTHlb9RP_J17EcxDBRks7oPdbF-LZ8GWDmA1MNfE_Wc0ug8Hhc9I4hASQ-wlZMzWtZXtu5ghX",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Google Cloud Run (GCR)",
+     "duracion": "0001-01-01T00:17:36Z",
+     "token": "CddXbMp5nMZ1hUahYH5fuwwU33-2lAXLmTFziFdoTZDAlZaiinsGAALVDocWPdozm6y-fkvIZOvTeWXUN37hAMxPILQY-JBtUlfOOqj46RVwLFulVD4ADbxpEJnXHiTogQj_",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Almacenamiento y Bases de datos",
+   "descripcion": "Si necesito almacenar información por el menor costo posible y de acuerdo a mis necesidades ¿dónde debería hacerlo?. En este módulo conocerás las diferentes opciones de almacenamiento que brinda GCP.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción al módulo",
+     "duracion": "0001-01-01T00:53:53Z",
+     "token": "O_7mLuoTSFNdIax-CNZbuKjxEZcyOXNmkfk88e32x7C4KcV3bOeGXc72Jy1FyfRZ7q0g-7I5B_d-D0D36cuz0_ZYMvFz3bDTfx7eOhB5TA0xNjC01gEDIgIkVRAeVlRDJmn5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Google Cloud Storage (GCS)",
+     "duracion": "0001-01-01T00:16:33Z",
+     "token": "zw_iBio07uO85Qu-UJbA4l0Cvrr_VVvlz1TrwOlDRd0ItStVe-L_xwBO8QOCoOMu_-MZ2kJJCdfya0clM7HFTWlL9TO6konvLjZGfo9LV2qIi3KDKssmM3qBR2PtHteoBM7b",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Cloud SQL",
+     "duracion": "0001-01-01T00:11:50Z",
+     "token": "wX-Q2tXZoAm0V3IBYHCWWdoM03FIvGeF2Nwvgg2I_B9sZUrJ7xPgkOyqpciXknPu6yH_2xG-AGGt6CDz_QvC45qqOWbzhup-dFJuR13SWsRX4cDCD_Bm_NN5KqTrDGAbDYj2",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Cloud Spanner",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "mTpF44R9HcP5Zds4etbehWJHEkBD5GwhUKRo0_aTHApf6b4Y73tA8ushdEIs2bHAvu9Tuy9rqJEngpvMBPGrd7D0bTRTGjsBx_-AzgQu1zv9fcBtCnBtv892TPh-eZAqW-fn",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Cloud Firestore",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "eD8WDyigyuH0-eWpl9dtBSSQq0m1eEBvjLunuU9c6rGxsaXs3p9QQX6YCIaieMerdWTfA7NZeuBDbZ-pAyKIVNUf9SiDoLq3ZZgge5w_9k2e8yBafKnKUMDp43dHLJwy_d55",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Cloud Bigtable",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "8MWjYyLYahPL7hk_Lk3bFWm2la1patwJgjtq7yBWNir7Ml7rlS8Mn7jMAupM5IUVzrXdfhPw3R4rn5zYgaRl7MODj0I9CwsfeinlxehTzo32gFjpUwuPnFvIEWNtCTCeSvN2",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Cloud Memorystore",
+     "duracion": "0001-01-01T00:07:49Z",
+     "token": "oemlxIkmSucG0oeFGobvvXP69qhMkOvjpgBih__LtUFhE74dC0hjpgiJiJrpgkLldnc3UvL2XX7gQZ1DSw1EMOlhZqvI0fVhlyNtWcDsjBr71MK-aBz1cpVbNUvTgXwR7d5U",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Facturación y Administración de recursos",
+   "descripcion": "Trabajar con servicios es una experiencia fantástica, pero es importante entender como te van a cobrar, para que no te tome por sorpresa a fin de mes. Acompáñanos en este último módulo donde hablaremos de cuentas de facturación y administración de recursos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción al módulo",
+     "duracion": "0001-01-01T00:07:16Z",
+     "token": "wOs_CGLkX0ZLqdwXOnOgSUpOaCXsJu0mdqabVXc9clwi8gqR7wNrDbbL8l-1aYJ_tujAY41JMZmBsCxPm8NfmN9v-xYvS5702_OlBg-FhUW2lmglbhiWh79aOrntxj8hd_yK",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Labels y Tags",
+     "duracion": "0001-01-01T00:14:17Z",
+     "token": "RQRHaoMqcnwXmEyeL9ZwfuuDSMCFg2IYRfih4tSE6rXBdhhcZR2y0hhobd_iH4Fsep1bYbSYg9FVcsIx39jEugz868m0y6iTkDNAUT2HGUd-RQqnH0MhsjGJRsZrU8WhO55X",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Entendiendo las cuotas",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "krPsY1nXSneKPHm9suGwE9m0cigH1IZTWaiM0enfn-dOxATIBBnu2eMl0apeZkbcT6k_5NSz7ib3kGE-scl1HT34pZk8x7_WILV78Oj5FbpABG6Fb20D9c3nJMqu5y2Rv458",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Facturación",
+     "duracion": "0001-01-01T00:14:19Z",
+     "token": "uM5KpOnfEtZPF6wHrkkDLEmELSmM5PRCKQzk3DVLJkuc1MlA9fGRdbig9vo-Lu06yE5kP83yQvYhanaE-DHk1WtaMpVwftll78jwNkgGG_pExB4WMcVlTICIUtbrVOtXBZZX",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Conclusiones y despedida",
+     "duracion": "0001-01-01T00:01:07Z",
+     "token": "cZvA54uRR08UBTfuiPR1pIZjMMfZL8EeUE-smnt5-Yo2DYIaB1Juk1ZufcJdLA15r00xswcvT42BN_iIjKuJ9lxiwSRJJj70b_YS_TfSQ2enRgxm-f9SSjscVotUZ322uE8W",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-07-27T19:05:36.700452Z"
+}

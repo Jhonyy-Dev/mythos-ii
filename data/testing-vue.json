@@ -1,0 +1,197 @@
+{
+ "slug": "testing-vue",
+ "nombre": "Testing con Vue 3",
+ "id": 2351,
+ "imagen": "75715d17-7b33-40a0-8520-e3b760c4dfb4.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introduccion al Testing con Vue",
+   "descripcion": "En este módulo veremos la introducción a a la creación de test unitarios para vue.js.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:38Z",
+     "token": "Gd4B2gsIANSWnJMxA3OvhvZjMDwCK1EiEpTN3qBZt1BavXw3syZQh2mnX2Dc7jNud42nGZbtY-Soza1anU4FFStBHCYLfUEzalful8BWc8et96fHDZyWKD9I9X2jS3g3lSSWOdExHnclB8s",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Testing en Vue y tipos de tests",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "-5Y6MYrzT1k4T3EUY5QH4Q6hqbFDMrRYrUPOcOwulMA8Mx2E93OyIQ7HBPdH9osaY2W3BvJWLlr7jH-otjY7PTyPhBXCtyNgBGg6mh_iZ40-cRPL9RxAUs_FGtNsQ8FPOUGGh-19DO7yRn4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Herramientas para el testing con Vue",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "uugRdYOCo4osXCDRE5Ft-xvACT0z5AmmKVWAnms0LjAwhLG69NPKk_b7scqlbtCbUAPWEKYD2RDFzUQN-kUXjOYhwjgW8UqouB4kdlxmxetzP3PpShXhhBcMKjEjwjHX16N6Hd3453iwVAo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Instalación de nuestro entorno de testing",
+     "duracion": "0001-01-01T00:14:52Z",
+     "token": "QCREOaFZwOb5YWWBUhkM50eph2vR8yk71QtFJam4yLUnCvfmVoNnV5nJfppts8JRWxc2vJJuYkmoEvkIIEBtj3Pd7Y9-vqlZb7vLfk_EK-oeML1-MpDlChMJiU6Z_RULJlFPg9NkZP7WRzc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Nuestro primer test (Parte 1)",
+     "duracion": "0001-01-01T00:12:59Z",
+     "token": "rL-jP0gXeRFVrtDxpPrflfiq9uzA_CX8jcU8I1k8TgO0Zett0Xi4PM1Z0I7_QD_ygsoKXJ81BuRCxMZXL-NvSNFjLOeNK5ykI2saxqwZjaQv9WR7OCrERS17mCBv2OeSjNuYzdCj_EgtNqM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Nuestro primer test (Parte 2)",
+     "duracion": "0001-01-01T00:12:33Z",
+     "token": "UxVkY9CZJ21POppqFfko5PHfV028m30LMHq_dQP9x1pSG-dsy_qwkJbyzMBJeQl9sCm1QX5rpgiyr_SPfatzpKgunFv8wg9EwGmBi9wiYcKesxCO6_-r0eUMDMPPeQUcOYyTmSO7SU69adY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Principales conceptos con Vue Test Utils y Jest",
+   "descripcion": "En este módulo revisaremos los principales conceptos de los test utils que provee vue, además empezaremos a crear nuestros primeros tests.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Test Utils y Jest Framework",
+     "duracion": "0001-01-01T00:08:13Z",
+     "token": "iwtEqP89FtJh6XomZ9s_IYymLsxpHSV8UF1f0wHjB3WakENo-NHtfx2KT7e8rz_z-9b31wWBlXwPIsHHIxJC4K7BTNEVeMohNoSxhuIu9QRANrr9jeGymBXCzVzOAbAiEWpVabi5en75iOI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Montar Componentes",
+     "duracion": "0001-01-01T00:15:01Z",
+     "token": "InQ1aRbKNRYqcR7vTbqWVY2sGDvfBmltIA23UoB3Klq7XvR3o2BhlMOsdNQWmMGw8IlTu0UGiWKmNjiAxxjxU6uGajylMiGe0wkIVC9Tqs9ST9g_2Xd_hf4a4FH3KEL59rH26jTLLdmgas8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Mount vs shallowMount",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "JEDO9GBrLU9c4-E-YCaKDo2hzXWZZ9wJF-s02FLWUVp8vNrpUPiFnfrDYTQ40V6VAau__RReIZ_ulABmzo82fW2leMqeZ-I7ifkcG8A_uY8LthK1P5sQ4iG-1DebC5Us7RNuukPua3LKUGI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Test de Propiedades",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "hoMjq_miWroAddBlPmKe0O2r3O1krzOhk6s5Hhv-Qus-u67yOziab7vRzkhNp6TiUQmsZkB3GZicE3RW4TNGdOmq7L9RC5657NWByivu-wqf6AWEvgEcYY--eFa5YsclkqUoGrt4kHuvltw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Comparadores en Vue",
+     "duracion": "0001-01-01T00:19:57Z",
+     "token": "aPmGvDUSOAURReEjv75M9qW4P1RFDqG7d0hyABGr3vKGKGN_JeVOAouPM1FwHgmCTBO0H2DOj2ut6pj5hZ1d_jPt_z8e5FAo-wcnW3UCs4lwnIbTPMjdv4z49jUtpwLWqxAde6rywBerlG4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Test de Eventos",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "TXqvTy1hC679m8AeIEsOGd0K3I9OKNVtejEu4ghNk7GiS-9PaUuVVKEFRZC0IKHV8jxjnxmCV7c6uxNbdBeYE_Y3-6dcmWT-tkt57w8waPusFauITb9jXMrR2YECJdBsCYhFewK0hSM8Km4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Agregar tests unitarios en Vue components",
+   "descripcion": "En este módulo profundizaremos en el testing de componentes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Revision proyecto inicial",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "8x3ms8_6d29kfsGlZwahnQGo3ZVY-l5a-B0yiYknkmUno0AOsMk2W16w0nhSCxirrmr8wJ2W8mRptWt2Pgx4vSQb2phHJ8Ab5K10vxBPNBppVTWGbqetH8A5B1Sl61QEgmqKuW9hxy29k84",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Integrar herramientas de Testing",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "UPi8wfGSkkzhWvomUrtexIgliKYF1D9Af0Dr7DVqs6GXZj0kwGakEH3p8veLzOHzpGaH6nER53BuxD6no0Vup0pGuduZ8fMkBHnkn0Y-C62W96vim_veUpDE8Fgtuhvn3PeQmEsKpTvnj68",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Crear tests para componentes básicos",
+     "duracion": "0001-01-01T00:22:28Z",
+     "token": "4sgKkTDQqN8x-umXtT_2EZUULabY-LrTVDokkZnp-y82U-9wLdWEvRlloZK2jqkDtRiEcIaBLmhUZ1Mq-W4RLYDfAFCSGaD4RoRI2oNczXdb8sv_M6HNTyouQxSmgysNu26h8XMuLkWQm5M",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Crear tests para componentes mas complejos",
+     "duracion": "0001-01-01T00:22:52Z",
+     "token": "an8elNHgz7I-xz_rrKLY0z84GEH-5tjJO_dfadJuV2rEKy1o0niD4EiCxW6iUYltM58LxBW5N3fYcZ2y6cLjB3ZjWx5E7wRWH4hqrf-9990VmlJ9aukLR3R05O7WK8OzngXnGi0GxAXfQIE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Crear tests para routing",
+     "duracion": "0001-01-01T00:22:15Z",
+     "token": "9A_JhbLXjIJNPc8UG-kWdpapdglPzvH3gmqPYjZmguJfOcbw7_hyFWdeY_hfBxQXj0oV2_NUwvUH1sANSmo2CasI4HHRntfAfdt-ui-j1d1mErmFmMGdF23EFUsAhNXr3Nq1oB6cM4oPxl8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Crear tests para peticiones ajax (Parte 1)",
+     "duracion": "0001-01-01T00:20:17Z",
+     "token": "DcL8_lOgGaQmLM1u1mhG3Zr-jnspJU2kyfzQxTivQxt_ehno66MYfF8An91WcGF-9OmeONl13dq4J8FScv2UZja9UNP8l2qhJaE-qdJXAHKmNsQeLnRWXWPN41B_Vm5smDo27QFPK7rsjXs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 -  Crear tests para peticiones ajax (Parte 2)",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "C7CxH5McpV9GLfh6vbhEM40B0N531qLjb-7HD1gsHDa2VKVvwBK7OPLHyDADjjt-tN74UTzg9dRa91DqBFHHMGRuTSnEEUkCLd1CSbCrvIZVOqcnh993u104sBZXhIn9ISKCTBrgwD2GOEE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Integrar tests unitarios con Vuex",
+   "descripcion": "En este módulo veremos los principales conceptos al momento de realizar tests para comprobar la funcionalidad de Vuex.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Integración de Tests con Vuex",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "bvWMS4W7VwvFAYK0q1D9PCJP_Eg29MnRR-bO3nO1J4JWAMuGG_fHkgN0NNTgkCS_S7H3l_HBMmfkE4eLIXud5xyMLSAiS8ThiUaO8VDY1y9doIhsE3ECkbZvmP9WtwrwG8IYtmy-MEQDZbA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Crear tests para getters",
+     "duracion": "0001-01-01T00:17:58Z",
+     "token": "YkKbmR_dsXTQNIZxt8Y0grAA1p4G-Nlv6-Ib7S4IAfvrMKUjB7fuwqlaQdp-TXjoNo7tNspwet2Pjo1mUJPXlWm_8rpY_zmxLhR-iYsJmVbhHWO-2aD4ab2x7SnPSoDw9aR4h6fB2QpHCQY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Crear tests para mutations",
+     "duracion": "0001-01-01T00:10:53Z",
+     "token": "uCqdBs_vEAw96BRcvIwqdZ8mCSI4sGGbMmaBfI3zdCcaiBdwXnqzkNyys8eMISvQJWhWqtnBIY3fW3NeHHzv_m7WUEkktz2Rzm-CFWO4WyabnuOmD6JOwVh9tEh-v2EKPdG8Ckl0sqPxjKg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Crear tests para actions",
+     "duracion": "0001-01-01T00:09:53Z",
+     "token": "ahYuNmFo2WZg6s7tQ326ompvPUcnMOoD2YZaE70xV6wYGEyUcoYMilgIbNp6rdGLklIvmLp5QxcfGgWdoSOWlrbLmBl9xhS8PCZEDHrzKXxf8f-GoggFrXi2F3E8qtjMmn8p7VfbiUX1KdE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Crear tests para Composable functions",
+     "duracion": "0001-01-01T00:21:55Z",
+     "token": "wyqS4i051NWschusNjmRq4aJ1spKpwAdK7npRMcMxO0gPCd3SrUF7QIujaQWTpTyMIPCDJs7utaY4uJHOT0GjvnoWrEH7Us0bLy9d1RLdyi_arWlOB46NrjrNgaQBvjuX94DWwNX9pJJt8U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Configurar husky para automatizar los tests",
+     "duracion": "0001-01-01T00:09:23Z",
+     "token": "IAZH47__K5qHKK245uvlXv2QSS9SONr-7TMTG77nvSQr0pDKKcXOliENrV0B0p3d8GKKTQjZw4Q1pkeHugY0NxrxRSA7W_4T-At1c-9Uwf0temIYOXpsXnoODOj9bw3x7mcObOo5mLPLSs4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Coverage y Despedida",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "UBvS4HVUp6zaog5DpADEepClG_20mpjmcJPuOegwmt4GXVpDukmUnT0bd-RyYzWyApI1jp-3fK2qWIpIvlSMY6YMuhbnQBEKNUCiBKk2oGmeDLV0TRPQDHDgZS7UDDDiwUwQbWqc-1BpoQM",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-01-18T21:33:17.86765Z"
+}

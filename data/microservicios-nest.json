@@ -1,0 +1,299 @@
+{
+ "slug": "microservicios-nest",
+ "nombre": "Microservicios con Nest.js",
+ "id": 6970,
+ "imagen": "3295fa13-5a3c-48ef-8574-0befd6804f22.jpeg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Creando apps y el gateway con NestJS ",
+   "descripcion": "En este módulo crearemos una app funcional para utilizarlo como nuestro primer microservicio con el gateway.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida e Introducción ",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "sY10Lob7L5CtmXlHWI8C0GyxIIw6W-Jw9YfhBKu1TXSpWWz7L4XGp9UiYc1pYksjkEpH1NeOELKESoKAexPuKKkYtkjp2Z6wkLMjZ7MHidnMAAjl7NmY5hOAKaFJta3w_jCNJ8vC0ar3itkpX2BdhxTURoo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Desarrollo inicial de la app Cursos",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "1JoVqZPp8nzf2Nbxvf43uJQwPsf6RW3jriY2OEfB8P1flx9SZ5cMZiz4Wm2AGWTVR5Jipo5ELDT0yGexcoaGYo_ac3enE79RipltNbkTnDJ0Hun1UO97RdcTx4UXfZCAlsH8lgtUvGdwXtrNj9y5MzQ14nE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Persistencia de datos con TypeORM y Postgres",
+     "duracion": "0001-01-01T00:18:41Z",
+     "token": "OyqgkB-r_DAEYgPThG_rxkuMSguxIk88Byk2GJQ3HDHekq0iUMl1loVyS_IxVflL5DKK-xvjqs0WPBiMMsFQvAQS5ti5BkvCZgH4lQ46ZskXXodmjQQWSxB3UYXLzr3N9g55qa2SoehAjplReluHoMm5Qe0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación del gateway con NestJS CLI",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "ExKMG3D8wF1ujH8no8rHuX88d-oTGF1xNgjGySILJMv6ollu_YTXGRyOJB-4taXRFfjOetbsO_sCHMiM8TNxGp5DobOc3iTWNxKnptytFwosMN8naJMuq2A_t7CCr-IrK_Ie4SENROalP14wHEgMkU9mrG4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Planificación y herramientas a utilizar",
+     "duracion": "0001-01-01T00:02:45Z",
+     "token": "vGQwUm8xj7UuqE2lU3Zn0WnaP972ReazdXO6U50E_prL6JdHacBlKf7biaX7NkggbqFRhrh1Y7tio40RbG1HV1Xg7q8LQpE0KksfNkHKq3cHKwg8TmhU6Z1cnY7oo7_50x3qVdIs4dzOphg1q2EIWbEJeYo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:43Z",
+     "token": "mpOo9VXnvNhZ9u4zxejgtLVlagigqlgTeZbIsyJbBRPuCeFxyTlRyFGgxmFCdl2Uit8S__zx4-W4Ndq-omzGke6OGAQfT5ObIvvEMBF77efF5dVGiChz4I-j-8tgvHmgGLKH4w-cHXNz35iDhpx1vsDDN24",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Microservicios con NestJS utilizando TCP ",
+   "descripcion": "Microservicios con NestJS utilizando TCP",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción a los microservicios",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "vIZ4HMMfgTOn7NTuIhdEpmOPGWA5mUIJ99BwwRBExx6t5Hz91QspulvzkES6ZQHU0f0LrKD-AnzCsJkXweJTj7dPvg705xlNszHpuFFSXMK2PCC2KT2hqrPktcNUJOvaHP82KWRuYIMnDif8DXSpqVL4ws4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Configuración del transport para TCP",
+     "duracion": "0001-01-01T00:13:11Z",
+     "token": "tEFSJHmwxaC0tQRyfy7AeYjNgIfarmDUvtnL1rMBNjDff5_G8Ttyg92NOE6YOydBprjMG8ash1tTZ1SVP24hQZw15sHC4nti8unOrUnQuDzmrtCGdHfTA9hG4NQ8q5kPzkgwB-Q_jd6lklUxerv6w1BTt1c",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conexión con nuestra app cursos con el gateway",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "gIOXYY0oHpLgLxHwe136V1x5EgacELe5iWmFvc4G2V0hX_yk8FfMzG8z1jmvL3dbZg_oGoLe73hLpDY8vD3v2vrZ_K2NIepupe3f7hY1b6m5DCiTZl3EZc9P2tSmwg6Zd8kpF98EtCrKfs3QgU2Iz0mqo-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Verificando y testeando el microservicio",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "t735tgUYTSHFtD_NfyrAs_QGljOpFrO6hzK-yfoJPOFAjMj8oFhfG0x0BRRFBWT6dBCiMQyVEmFeJkTdIKzqvgCSemyuYLnm7k2T3SnIeM4IzYbCG1Lwev6jGH3fx_1XBdm1ahUHDJkN4Bf0FJI88Nc-LS0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "u17weq2y21KPAA6_t7vCwL3nuIQpBnVRDCc_5K90qNN65ri83TtfFpedkYz0bI1GkH-L-m9x8VIre5wDgK8rtQSVffmPA3PlMEfjhrgDfXEHQocelwDAyIPEIBR4eFeObXHAAKeKJfo8k_FP-nZUp55jOxY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Microservicios con NestJS utilizando Redis  ",
+   "descripcion": "En este módulo implementaremos el uso de redis con nuestro gateway en el contexto de microservicios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Integración de Redis con NestJS",
+     "duracion": "0001-01-01T00:15:46Z",
+     "token": "8_I3p1RjMmUiQBgzGmuuYTeRz0_qPL1ae1rU052uw-XpepL0xec2enTUzrts5Wd12pcIzXnERW_QqcQfZdWtKxAgljy40cC1xZS2t90hkP_0V1euPgOXrFr9KnwOKtRHWD5vORIKDAdyW9lKNLxH7PggN4o",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Implementacion del patron (PUB) con Redis",
+     "duracion": "0001-01-01T00:14:31Z",
+     "token": "YJURFgfnKko-mSNz5Ry7PqCl9lay83eU7JCaIL5kLTec-dEW9d7YoXVQyQap12Ono6wiiUPRFZaM_DJirxwq2lGyc5g4CN2AdFPRq1Vm3Z4YHIUVK419OZIOaHfzJSvJ3N-XWVysWmQ7GAF_-Ah0tYHJUp8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Implementacion del patron (SUB) con Redis",
+     "duracion": "0001-01-01T00:17:19Z",
+     "token": "jcTiocWfRhS3ecUY_5PjYtoXA7PZlbVc_je78lDjT3-jqb01UGFxITqZCopIVz0c9Aq19BX7nDgDjqQUmlDxQjxy921jDHH8E5FW9DIhLHVHmQtqnJMcQTxy6-K41hHVShUg-zieW3VqD8OWVXQwP5hPRbo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Verificando eventos",
+     "duracion": "0001-01-01T00:07:54Z",
+     "token": "q0IU77vkptzobkRNt8CNx053pRrEOhYFlHOF9rVS5Hec0PhB6eBm5ob9xoPp4yaLn5TuPq4UpIWAfs4apJfRz2z78acwj0E4vgp9nBJ8qEoPoACg8ap7G0RDKUpeEjKpiJ9ksIb8iVRmAwRdCVJWHnNvUH8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "DutZHfdp3TdaTVxIILivKby3iKt-nx9R5MMAosIELFwTlN9oD18JxxzeLeg12DfWs6IIsb-1tjgccAEF11Qe0y7071RgTXvIFOvdLVo86XDHeqA3xktyiy_A7sT9-ZeNXrYY5eZXQTLf-wMaYHC6J9fh-UM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Microservicios con NestJS utilizando MQTT ",
+   "descripcion": "En este módulo vamos a conocer e integrar funcionalidades  con nestjs mediante microservicios con MQTT (Message Queuing Telemetry Transport).",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Configuración del MQTT con NestJS",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "a6Ju9Q0m4vyNzDeUHvBA6s36Zqv31Uv0TN30uax1qxh4IzGsNYpgC9AQqTTMUU0M3AF2ASFX-OgooukCSEsnN6ktz0761zMg3Egdbn2WJEmDue2gZSO9TJwWZYSCSNKkqARnSPD_nm4kJCYHCFA0mhVB9I0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Implementación del patron SUB para poder trabajar con MQTT",
+     "duracion": "0001-01-01T00:19:34Z",
+     "token": "ea8SszvdrmLKlNLqYTDBl7ZvG-TMPggn_Fq4-WFqk9ZhzksJ9TnwPwCTdB6u2B0mPMfajojhgWY0uGzZy8M1MMOYCUCz9o3HXmfOV4b5cjWPtSjUege6J0X6Ihd_4Wf028dv9P7b6yy2REFIDlv8_YwBeBg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Implementación del patron PUB para enviar data",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "8-e1T2OowZ9NijsW_QhKyJWl2NZN-G9LD1kSeSdGbFT8LSypiz8H63hBD8nEawLuIY7xkzDGu1zR1yZAl6bavsM4IvY3brq9cbOE2D9T0ZS6fG6Y9X30Q6O9Q7WhxrrFu8BDgOgMX61UuIu4bbDRfdN67tE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Verificación de servicios con MQTT",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "vWswWlVIfPI64NBPExSzDeZedcSmM_gzj24Z-nCKordLyS37FVaw475sk5lC6UIooIjNp01U5jv3OdQl6MAw6-uvOgyYIIvMEcsBAMMGk6cEHeNezx71SuiBPDFXb8NoSbZB_kTqMXxRy_9AJQl8yVCSjZs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:24Z",
+     "token": "EGy_w6uNEmPkDZssobaDks1q8lHZlLp56wPI3AEaN0AGDrJTXSlebemJ-MYTdTDdKnMXKWvtzVkiM4Rki00-xae7CMXuXLiQoDHdOSGR0QOWS6-3z-7o0x_QgH3p6_isK5M7dDA5OO_gbkgpWWoO_0-38aU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Microservicios con NestJS utilizando NATS ",
+   "descripcion": "En este módulo vamos a conocer otra herramienta con el que nestjs trabaja en este contexto de microservicios llamada NATS (Messaging System)",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Integración de NATS con Microservicios en NestJS",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "FHWAaXVZtpktfage2Q3_037I63L9Veq_DxYJUUueklJQyrxDFq3IIcpOxx4XuqWV4bOxDNKKSo0bs5-AluWcZ54LbpgPBxHdMozWhj8CbndeZoGw_mCw02MGdHGS50Wj4XnvC80t6LDx7MhpalO9WDol2uU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Implementación de patrones de comunicación con NATS",
+     "duracion": "0001-01-01T00:11:30Z",
+     "token": "rZ8cfC-lFyS7cjyWQiOMC923xpiqj64DIGBx-wTOsT9kNNpNxoCC8vLYisOMo40-2ColBw-FjSANtVRv17MYx5PFModx3rDrP-8hIWXH40ay9tfpJVNoOkVuhxy083DQODkMMlXhwrTIibObLhyMPaKn78A",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Implementación de manejo de mensajes usando queue",
+     "duracion": "0001-01-01T00:06:36Z",
+     "token": "h_smuBm2Q_jHcH_4n6g6zkA4F3gts6cHAV9lJb247z2wNBN4ifKenWfA5iCJg84c5M8g9qyoxGN1vFi2HXXQUO2TrC030z8ZBIRBap17W4shROzPKpIFyI4L8wDoYXmlg5PuGzkDho4Fe7n1K4MGbC4cjdk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Verificación de NATS con ejemplos",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "niBlvRCw3hcC0nM5gtpmgH9iDO2DtJNuTzFZInarlIOWLiro2MAF8KHEtAIvCPGwz1-YZKu-ldRKuQXu9W3mRfuTUGP1PVR6ivlCJ0Bwa_R7J1bkR2DbPu88kPHtMKdlFKrhWAMOvtjSziQ4B8Lu-r3A3Bc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "nCM5ULwKwcnZh4KcPMSHe56vLXkNOM1L3HqkxYExVekX7gG4q1VVHqpgZbSwik26PxsGZawVUFcQWrCQzBjN7_jNX1KkuKjvG83rG9G8dk0sXzloWWv_V9P89CF4mCL8u1ywbdZVL9vbmckS9vwQi5F051s",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Microservicios con NestJS utilizando RabbitMQ ",
+   "descripcion": "En esta seccion implementaremos RabbitMQ con nest para ver todas las funcionalidades que podemos observar al combinar estas 2 herramientas en el contexto de microservicios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Configuración e Integración de RabbitMQ en NestJS",
+     "duracion": "0001-01-01T00:11:02Z",
+     "token": "7PSfyAToNOUxLGCD_lZSLWrhTxZvZaPWoQjQh8oPUf3_91Qw76C3cFTyEOr5kWDyJT1LxIp0TzQ6bfeaiGNWcdXG_AWkBTEA8pQiP3EPqhSSZMjCVM3HlZbMGbXSUWBVotbuSQH1am2CnhwEGq2CRYM1-40",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Implementación del patron subscriptor SUB de comunicación con RabbitMQ",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "q0VYztiHts0BRSEWBFN4_jBVjQuowgXJE2okq4KPqcP8VgtQZteestCpQ1gbFHpPZ02glD1WR8SEEG8YDyBp1B-SQkoCXltBd_H20z-0CprehJww49owveK3bFQJdCGay0Z33IVIVWOPpkCiBxn-Ul5V2sE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Implementación del patron de envio de data con PUB",
+     "duracion": "0001-01-01T00:12:47Z",
+     "token": "6xo_Q_3suJ6H7pEX5FHmGc1y0dx0UqQKFgD3AuaTVNw1ejhXcDjx0RJhUSKgj-vU4nVAlYwQvi6Ov4L_Ij74t0UJZd_JqrUROTjP3tnMprCcoKY8A4q8tZnURbKyxcDN5_fqMivk06tDphCorXOgsFAbXCM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Pruebas de servicios con RabbitMQ",
+     "duracion": "0001-01-01T00:15:56Z",
+     "token": "88cPRzbG-Ahg56y04LB7t2oHFyDalERmsqgCl-BT-A3jUQQdtHgpg7NMvq2ubvwuW5wLGrrSHth6DunpkXcTNI4KEd2X3R4UrgJbKbPDY1CYoyXDBJCCy3VEB7MoaeLaoxJKHuUbA3r9PUIGX0d7IsaVN40",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "PX7sOcm01lWONaDEQHiwQKxPGRLBCgqjM2ji_IPSDnY-3nYDQl-kn0zVGZeLxgivKDoYt8aQHCACFL_6gd7zqmx9mqDcDxb_1RwWGFwVCL3kNV6Z6_vzU8rMk7L-cLCzWUOuoyY4qE2LViFrVOsHoWzE88U",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Microservicios con NestJS utilizando gRPC ",
+   "descripcion": "En esta sección conoceremos otro tipo de transporte que podemos utilizar con nestjs, obviamente en el contexto de los microservicios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Configuración e Integración de gRPC",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "vgl_HQifn7qLcHxfBwRL58lWlY83IdKsiZjsaC1CvsVjGFoj06REmIw2LSkGsqU7zP2ulIcYFAxu_TQXj8bbYDPM3KERn_x7QAShgk-0GMzWccgj4GTC9q-haiRHed5mzBhZeWLM4VlSYIAvgd0Pzh6CPiI",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Implementación del patron PUB para enviar información",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "aLYdmYQEf1Sq6qwnTOUkPavm3vd176GkuJ90dMM74i6Po4p9_3DwzcNTHapgfou-X9fqaaU4u1h6sueCDKd-Z7r1Y_RnL39Hv6SXuqrZdhU1wYZcl3hFudSUUKQx_4HIvEgzAjnehSDJZuNi9xq_ETjo-Zk",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Implementación de patron SUB para recibir la data con gRPC",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "ypMMciiDr4qhiDiQwoksvXJ3W8iJPccWPEAzp5TuPmr2z2HeN-UbIJyVyEH7UqSuArdWux6ujV57_XSU1ss2msX4Mpj5hgATk1_vgqPRo-N9pClw_4JKP1f2jAFZ0o_fD86blS3ig4Tuee7QkA1qMdbfYtU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Agregando try y catch para controlar errores",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "tx5xEpAwjsiptTN2Kj0T9LAtK_FUjncYklKZ_VFx2TfFmqAtXmHzVTzXBYPzvabyBWOHVBYtZVlquB0Sa7KLoKmOPw5XQF0RaAW2LfqMtp1eSfyltBbQjcF7GXzwL1z5_JTJPO1yhGBYMtU2LencR1akAtQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Combinación de todos los microservicios",
+     "duracion": "0001-01-01T00:15:27Z",
+     "token": "ZYF6hy2z6LyX8Tu1dnvlco50Ij_hKfuMf2fAZdNFLQoEgKkFDX7Ij7ZJQsnRfYFD5v4bhUAh99PVXRBNtUnmCjYpVXUDPwQR1DZXvN5ma7N1d8tz2OomZgLdT9S4z3ZrYyD81KC5D3EvF1JMyhvHt6Q46oY",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Conexión con el otro curso de Introduccion a Nestjs",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "4mPDM4pkiK-aN0uV0fBnYtXQEh4YcGQZoJ3s1YvLckiGpCnW7AG0hOvTZQPHyHGooZuMtNcEY69SjMJDoc86XCXqCvPeeA7E7ydLG5wCW70t7CWjtu_mF5_dbZbPQ7sG2dNgpK_sBDPplABMiRgu9_DCAeg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Verificación y pruebas de los servicios con el Guard",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "HLu-g8nXlHcsOgBT1Ak5zot-HnJjf1fBzVLQxlaO1Q4g_sXEbV0K16pRjB3prumDTiaI0yC8oRLqYO__cyJIR_C-VZXukfR7XzktZ4RQRfwSPz5-DkjzGTyx78LxDOvNNuMIka-3gjIlMGBGIrO7N8Ac7DQ",
+     "vivo": true
+    },
+    {
+     "titulo": "7.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "6LKlsIZU4xYVo2sLdfiyrkB9RBsozcf5ZVvXJcLzzC8lY3QWvDw0iyCeMUsJejfn2sGo2wB0MBKi8ofmqp3LbkPn-FO7HoXGlyImAsAZEuo_I3qJ2Ul2KB9O18ewSlcD3B1uzDmoZXH7DLEuf0b3NMQ5dls",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-10-15T14:26:55.308665Z"
+}

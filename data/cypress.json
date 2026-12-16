@@ -1,0 +1,247 @@
+{
+ "slug": "cypress",
+ "nombre": "Automatización de pruebas con Cypress",
+ "id": 4066,
+ "imagen": "24ee4f36-bed5-4011-819e-3c921c95a5aa.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Cypress",
+   "descripcion": "En este modulo de introducción vamos a instalar todo lo necesario para empezar a trabajar con cypress por eso hablaremos de teoría y también saltaremos a la practica.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación",
+     "duracion": "0001-01-01T00:01:25Z",
+     "token": "Ry8tj59EX95XSkkf2Bz0kZUcEc8k1coj5XksqwuALORQTddKzMKJ8R1kOlGPtbpzyGbLEx0XtrqKjGRzSAbRqqBnGjPtOrInaq6-rlg6HFvuBuU5uXRfKJFEXQDkLwqWb8xXGAzWNg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2- Instalación de herramientas",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "7c0AomiQaCi4RkkiQuBnh1Qnny3liQlHfXJru0eGB6BKDNVhB_0DSYkGhW7MbJuHdildQx_D4pkAq2JiwZZC21RfVEu8St7jpXGz_tNBaCbMUtOHmAJ1rxJWrZ0tAPE35JvnmHUmwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -  ¿Por qué hacer testing E2E?",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "EBDwBB1P4T0bQuqP9uOFiJky7pghXvCQC472rH4jSGUNNBEJg6C3NVu1wg3NzPMOdRy_HUejtPvFtrIPam1mzG032PvDzKmqu49Tkwq_mmQY0tYneYLOo56GL6GbOjKQyW4YAGQbTQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Qué es Cypress vs el conocido y famoso Selenium",
+     "duracion": "0001-01-01T00:02:13Z",
+     "token": "PrnaxVB_Kzl1FMb9jHpFbqMSCjVMGsQb2n-hKWnLxZGxKqDp7DNSUY5UtKcpTUFJyYnOVQfDGvPQiseZdsaGzuWPTCkamRfYeCsTTsIbigxx2s2QA1wZzqDSae_sVccUnjiBCL2S3w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Iniciando con cypress",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "ZZvZsU1VoMpIMMkRuRMSMTxeKNNIiPUv1aukIHrVotWwwb13ilCSQPCYx8B15HFcBK3D5IJG97SvVVTgk4FY0CCLMyvohLtqHJD6I9q2dUH5Ao1-W4wgsUxLt4m0hFvZ_1SU6rhdZg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Se puede manejar cypress en el frontend y en el backend",
+     "duracion": "0001-01-01T00:01:25Z",
+     "token": "KI4j4yAVSw1vteCfvvXDw7Nz--4kx7TC0o1PkyvcaYfoYVRLBP5p3qpDC1T9ybhFi6GWG_zBMB00-_k9pbB7g0AwAkenaMCvqkHUzK7ZLUC5TY9p8aECOqAfIsLV1wiBRNCpjcbBQg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Configuracion de json-server con mockaroo",
+     "duracion": "0001-01-01T00:12:17Z",
+     "token": "r_Tfo4-uviEUjwgJcYE3rb136NDZrT8vlnca6Eistcb0faXya90gBAP2fV_7qyVlnrFaiR318-69V2lDDQeEfybcLqrFFe471FH9tlSTdwLhSM04vUfEl_ex3tYtmrLBMdjjeHgm_A",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Promesas",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "puBR_1r7wtDQEEgPq3CUh9YwJamp6WNcRaVUR8peEBXkJU76wneUKds4pBK0wCgGd4i-wl1LOuN2qANL6y-wQVbvxL41SGkZCq8tcK3NthlI5sbEmSzmT87oPQzSLDcfO2AiQ1XzsQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Testing a servicios ",
+   "descripcion": "En este modulo nos adentraremos a conocer lo que nos ofrece cypress enfocado a peticiones",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Configurando cypress",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "CPIDEcNNsEILM6x2qO86VUmxIA25KACoBEIWqXhPCZB5k5ehsdBHv35X6jRIowsnAmENdUHL01R_mSPgY8GOm5tQl7cGg-Baz8QF8Yoi9nlvgFMU7Y11WZL0mvdfLVBzMz1cOuCv1Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Validando peticiones (Headers)",
+     "duracion": "0001-01-01T00:14:58Z",
+     "token": "9PdM-mn0HnKe6pNdM_i61EieTrOK2Q3Mb_uqI_G8lIqDkJ-jbmOmxM6U3Rf9Md1EZ0FzhbAWjhigPTR6YcLKOXJBfitSF77MQ-i9tJ8t47xir7BRBIj7e9fbwd7cQVVnqUQuICbY5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Validando peticiones (Status)",
+     "duracion": "0001-01-01T00:14:54Z",
+     "token": "tMmWGJWNKyzMALMIkdICDIB5LtuPbL3bpMQ_fu5NCpPLYTlkKH7xLO4Q5CIXrkpsaB-lhL6ElxGDBBrQ6HsIOz-M_APXrLxzHplPYnDhqjIuY8plu_rDlBhfnODasUk28H_SqmexaA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Verificando verbo POST (status)",
+     "duracion": "0001-01-01T00:08:32Z",
+     "token": "5GANr-kvDzSEKIMj4wTk3s9S79pNTARG-FO-TGGBkztwQmMbb_9fXsoC5VqAbrT8OyKxozYWFHSHBDGSoqKmCQedEhp3mLuYHjSFMYGR3TIMK2qMzB6ci-8xngZ0Tcx8dlXUE86HXg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Verificando verbo POST (body)",
+     "duracion": "0001-01-01T00:02:35Z",
+     "token": "FlT1wQoHTaLfRujn2x6qJxGs-5CJKFFMOkdBczpUZEZQ1PslZs73Q7whXWAljCtLV0-y5XhNKT55rru1E08YHpk8rpet4xmft6voWqRHpC_ZqGaN43jnCo-dWAoa7JQ9V08k6R7hKg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 29,
+   "titulo": "Prueba E2E y Bases de datos ",
+   "descripcion": "En este modulo vamos a incorporar bases de datos y probar un flujo completo desde un servicio, la conexion con la base de datos y la respuesta, estas bases de datos seran relacionales y no relaciones por eso usaremos mysql y mongo respectivamente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Verificación de una prueba E2E",
+     "duracion": "0001-01-01T00:14:17Z",
+     "token": "D40lre_LlALqLR-Z_9zwQOi9IemBWeJgTntLilVGzWRAvDqrC19UZwo-c9zyHfikcVYxL8cmiXYpv5tqHnZrLPDO1Hs2MU9rB2oWuKbK-N2k2teJYEBIf6UPkiCTl5ldcaaRU-NwkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Swagger",
+     "duracion": "0001-01-01T00:03:45Z",
+     "token": "du5RUiCaWWbbSmYcka7V1F2hAEvokihBanc8Sp6EafaO3ZlMq9qMtj9qY1T82FD99k7iZhhFmh6UfictbR6E0FPIvOt8ArBYo4pXrs_9Jm80w71rqtr2G4LIYoxXkrtfxrdw_IzhLw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Expressjs",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "8v4qe2HtDw6rBPIJPdcJFszjiPaWFA0U4beRf9s4ky9xqfBcte_eQiwveledvhsXEP8X28RDkN2Vil1ZlovZq9_AE6pmeft_v_k79BWfhwvjTMwn8WuMaVQKst6mHRDhvFNxRvzMwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - JsonWebToken",
+     "duracion": "0001-01-01T00:12:05Z",
+     "token": "Oxz_doQRSgO84kNK7zzekzXQBlEtPZPo0WAsRwMTnrA3ZgNJpkSY6NC2bP-wjCU01KJn4tkYxX1fUzxiSngidE_Jm2lIHm3zgdjc0OW_i3jp_gOICWoumo6lZraA1rnce-tqMJ_RnQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Validando login con Cypress",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "KoGFGzys9aQjR3KoElEmUEB_Du_ljzvCm39vJWFvcHSph9mBP8vdyT2ym3gca3fnlTfT2y7QCULibYf_sARPB2go0kauKwilgNjF0yaZGu23yidUo1CWEAOFVaDGMJtVkeyKOElcjA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Verificando conexión con mi BD (mysql) Parte 1",
+     "duracion": "0001-01-01T00:12:27Z",
+     "token": "HNvQJnUpuKVTNBxs_GIdufFymNN57WeFfho5LTEjRZA0DlI6Ud7Uxcn-TE6dL3YF0QvNZWfuSt8b2val63JWG4fovA_Tvs1jVZf2fUvO-t1NStvNjLHGefmYQQSm_dLAbnXODDgZsA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Verificando conexión con mi BD (mysql) Parte 2",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "bFAo0egcGrYs-RC-VHQbBwyJebyLIWtu_fA_pUJe8Rwjvt_xRsnhWWDkxLl_lxiMkhwHcbH1POyYtTAsMnP7d-Y62PHcTdkpqjrKD7XzsNIrfCw7rnMAgFa2KvoBvZx-UAaehh-XBQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Verificando conexión con mi BD (mongo)",
+     "duracion": "0001-01-01T00:26:01Z",
+     "token": "zQSb1ZWpA2GrkfaGBgZBw-zXGgMSgbaZ3sNg7yK8UvV5m1RBOmQPKwzePkFcS0ybs-l7Wg5lJ8w2e3wtGIWG2-8CSBDzX7NA4hj6wsjjtP_JwuZMgdTro14FzW9rWimD5sZshlHtpA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Aplicación de Cypress para Frontend ",
+   "descripcion": "En este modulo de introducción vamos a instalar si es necesario mas herramientas para aplicar todo lo que ya vimos para backend y enfocarlo en la UI (Frontend).",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Ejecutando Cypress para el frontend",
+     "duracion": "0001-01-01T00:08:59Z",
+     "token": "h9J2JDsKck_v-SL9SMyfigJyuNrB0aWIM2uckEsEFaxe8mjJeQvS2rdUWRQGRIzSK_j6-Ro_BkcfjZ3lyxHKiRrH99G-anvd3BRLy_zadQunMUyF7hYTIxXYa6qEpjlETxVaXMtTzA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Opciones del visit",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "Xb8-wczUdwsi6iVJbK_yGpEwxP7XB-NGzkjc5kcVMI5fqqnRUhpcv_EDx7SeKLbIVQPfMjQiIv_9zn_yJYWzBF52YjM6BxPfJmpzRbqxeyoKkuBT4FlXc5ZSGajlOltEfYV8YOao6A",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Nuestro primer ejemplo sencillo y agregando el only",
+     "duracion": "0001-01-01T00:05:59Z",
+     "token": "dyYZ3VrXex3vQlgVOMwgQ6UVxkcpOV0CjX2weTY52xoGaHirIuR2G5NHhobSl9Ir6WGXNOO9U2M-E8TdXRM9CWPN3jIYmZdzt1MvbSMCqiFlU7b9enk-BEBw9g69zZ3L3lr-ddoGrQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Ejemplo y flujo para buscar elementos en un sitio oficial",
+     "duracion": "0001-01-01T00:02:11Z",
+     "token": "DAppf2x2toaZY5gRoSAZ0m4DrgMCJcAglRXeVKXxi5kagv9AI4UpSCcYuHUz2wFLa9QdHwa5z-HD5I053sJuZvqRHhaJL-P7FkWdn6-m_vuY10A30U7L_EK51AvlTvftxgaF7StGwA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Implementando un flujo real con cypress (evento click)",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "s_Fb2MaxrUDNG4u1IJ4_H5w80s358UO_8sLocrn2KttaRJSkNuEFsZgufmuzaSNBG8X0qA75XfC8BZvAz3B6bxaPQ9u0s6kjbNeH_V8G0fyQx-f6VJ-Lft2ThUQ-neY-JMvX32PiTA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Ejecutando aserciones al flujo implementando con cypress",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "Z37ai31Iygi5bItADlNwFxu66E0Am7qsZO1Zoqab0cjAYGJ7zWPuvUOWMzlqgCJ0E-Rp1QNpxZDEiEzqoO_MV0ybRPEwgI7yG3TPVCT3B6WlSHVl5GmwqrtGRALQjx-cPcF6ymX-XQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Búsqueda e interacción con elementos y eventos ",
+   "descripcion": "En este módulo vamos a conocer las formas de verificar y ejecutar test con elmentos que se encuentran en el dom de nuestra aplicación, además que conoceremos cómo trabajar con los eventos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Localizadores",
+     "duracion": "0001-01-01T00:12:12Z",
+     "token": "feEffqMV8Sl6zDWIN2ofLsS3GWS6KEMd0MQY7MR2pEockkUtBuyKQDDRXil3vi7RmI5XHxJDZZAYmqI3ZVllN8euZpPPi8cZhsIkEY9-jTgHceSkM867cWN2oiC10HSHuov8i7BtLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 -Trabajando con elementos de tipo input",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "qy1fZIPQR8WrYubyJWpo1lyRCH0C3NVFgsm3f9AgytfAv-A7lwNb-tYno3HFpPRVZjtLZQ20Rgre4yc45alilbfp3LkXxuXe7EDKVR3kW49h7nqCaCMRvqAKLtdMKGj5rIHAOgkV7w",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Metodos de cypress y mas opciones de aserciones",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "IZ-K0N5SYqyYjo43QPvRaz4awzVrNinRFPYhGRJtGIEUUcfuSSpB7Y4bx5g6Jh-TF0cZEVaiGTfgrUdNi6-CAFYmHwQN-UpDXiGJIpkg9DT8ikNtXL13cQsajXEDxmhGeemZL_g-iA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 -  Trabajando con elementos de tipo check y radio",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "fvImQiSvsMVgmFXWNBjbJMo_-0tmpst7of-EIvzYkWx8i77DYJMChkcDQd9qPHSP3CrP6u8AURF49kr1foMTFWzVmkqBf5-V5tygUgzlS21gPTUPHEdtdU0nnqIOHJ8qzke9jeK-wA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Trabajando con elementos de tipo lista",
+     "duracion": "0001-01-01T00:02:35Z",
+     "token": "MHhRF8XPP8YfULGuJidy_7py8lVtUsPWRZfVZgQrKBvdr81mpwRIOZeegkC1U8UElaMboqFjD__wPf9mWq911ybHGi5DaCSU8AL8B4RvdwltklekkG5yiKz70dmaUw0rm-ChHR7BJQ",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Despedida",
+     "duracion": "0001-01-01T00:01:04Z",
+     "token": "e003gMdqajhWfWwdW9BsDkhazIxkD2yxOFYnBn0Z91_rQcoI29NK7dmCZ4uJOw32rEKGq3cuUPhidr0P3n3DjsSX6SrEHF6uRk33jVCljz35HrqFeevyE5M0FS7YeJ8Ihy1HVxFl1Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-02-22T17:17:42.780708Z"
+}

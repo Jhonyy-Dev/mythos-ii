@@ -1,0 +1,291 @@
+{
+ "slug": "ingles",
+ "nombre": "Inglés para todos",
+ "id": 3175,
+ "imagen": "5e2aab04-d7f4-418a-8eb0-171194531d5d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al inglés / Los primeros pasos del inglés",
+   "descripcion": "En este módulo conocerás los beneficios de aprender inglés y darás tus primeros pasos en el idioma.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿De qué te estás perdiendo, por no saber inglés?",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "uZ1deeaSnw_2Ofo4SqzTkshBPXT2lqpksMvqAIgpjDVrg7dg2bzAVJlv5o2iuLb817TDBG77nx6FYaMzhnL9XWE01Ed9IU-ytYrJ1Sbk21lCIRR5lo5MXL_xwppqaXl0zz0jZq2a",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 -  Objetivos y alcance del curso",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "zfxsglyaH4o-lswCHTaJEU2D_GQ4cRIcGiFWUv-BsH0mtXRTmAH7IXZ0C_4VQ6KxwruUu0sFSjE2cHk0ZhpqVMWRkyt7TDwNUW3Tv7W5rF9LAYYXJabZZHtwAl1to-ug924w6MQy",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El Alfabeto en inglés ",
+     "duracion": "0001-01-01T00:13:22Z",
+     "token": "VVcf877fikThYN8ekhfy9WnMAhD5mhlFHkDocK7-9Rny3KMyU11qJUWX7--UAt686DSdoaDiqC1MvYp17JVQE4RtBRSe7ObkH48zzrpRxaE3YcueEHh_gdQ9h4bYOdWcC6u-xyI9",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Deletreemos nombres",
+     "duracion": "0001-01-01T00:06:18Z",
+     "token": "IwR8bKuQzAgs14lF8hcs14kxoMNH3-sJQr-8tCPJQRvXa10CcVHqlIXKpPjtGC5ieqsVueHSBWcju23rjoHP0xzBRFKmqWr8mBlYVDcXTBI45Di8DaxWY3JJPjaZLP-yXHVM_Vph",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Los colores en inglés",
+     "duracion": "0001-01-01T00:09:05Z",
+     "token": "59uw9pgUYXHcTmrje6YbR-ANv_unSa0y9_8tEFYE4_bXpQ8-W-VNXajQWg3PcB2M6pFD4gzXV9_l32grgE1UNlaLAQc2-j732U7xHcn5yqbqulM935RGVQPaJ5Pb3aoxBSPfawEm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Los pronombres ",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "RSz52mW7jJOjjibDcpxiMKl_Db39YYgaVGsE_2ki7eI4UmVAfpDgrxSY2-D5sc1ILWG6DwRWNy2_sJvdz6Aa8Awqu2ZONg8z3J_0PYVMwioIqed6E6KWLVu3EAH_Qk_PfynurmEm",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Practiquemos con EDteam",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "GNs0v9uV9bHw70L1-9v8eHU3pTBTqGUIm2nYaNSFkz3BsxrJGY4CIdhAfXoOyk1NoxJUOrJFBfkuZjHc9E66sFKoj4UaXn8lcyAiIvAC8XIIC83_zd9z5ad_hMntwh1S22XQOIGM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Verb to be",
+   "descripcion": "En este módulo al fin podrás aprender el tan conocido verbo to be y sus usos más comunes.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Conoce cual es el verbo to be",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "4AI0FIIQKPIaFdVIlzT7ahSB3MCrwloPJ0hWxyBRX4cOsG7SmvYjtc7ZYYWR3EwkVTbcDIEP9OOWcQGDUThYbVialnlO-tkBKcwmiEfPzb1xW92PAH3s6ijt_UeOu2gGtXkVZoyl",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Estructura del verbo to be (Positivo, negativo e interrogativo)",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "5_I5Oojt4k5YqPWnxQbI31oSTvWwRkkNaEKFFPAlNCLQ7naRJVgpi8r41M6Emn6lugK9fYXUXp53d9m36e_raNF0lnuqF8s47rvAsfcbt7zOIb79e7PMORsQUCKuFxjqctdXqPyQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Primera forma : Am",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "aXN0mB0VA_knmYa0y1xMDW0nr38azVlbcbcnC_TFl6O71LqFx0oTWe_U4uzBJwd_C0_Vex358Pjq9oCfd-IpUJSyjg4thh22zrrXg7_6riDDCBPjs2A6ea1KWn8aWUL5XuSFno-z",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Segunda forma : Are",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "Z3qZ0FAkCY33ybocxuwcZRkxcBoh6jPfSAjSMBbKDxv-Xl6QZXWVmteL42A0R1QwbcJzsVvL0hAOXgD0xhOh07uU6tj7GEoouY-0urwPFHEqsZ2iY_EH3kFCEud-jUjCC68DF8mH",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Tercera forma : Is",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "9jo1ldbvuhsXBUSSU2kiQ0HnUjj3RI-MOGW7E3cz_M6_u8EmP6AHUp9L9b_yLccB9-j0uf6s6grHnbyW9u2bKVZine0RjFhv_QgS4r43GntAkJIoxorcXAtcd5VNcdpbYw8GwhWo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Contracciones ",
+     "duracion": "0001-01-01T00:04:49Z",
+     "token": "oKwvfs3IG1g30M8qrhDcg53JBim90KQTfKCzkIWetiXIaOhZf0zEhdgjExOoiTb9NKXiWwGT6tVw0Pj098efl5QzKmsKXtkVlzhYReViiTOWfr-gitAU04NAs8XG9B9HsmaNoKW_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Practiquemos con EDteam",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "ppG_AjGk_tT-nIM6FYbPVjQGuMJxucdYjSjBESRQshAgG2uClrjmIe8TNwoBfACTOdUJ9q5nihIyCibMaLjo3e4Tdg1TdQG_nksUK96JdqwI7jISG58ZUMBwaUYdcbjr2Csg18h0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Posesivos (Adjetivos y pronombres)",
+   "descripcion": "En este módulo aprenderás a crear y diferenciar oraciones con adjetivos o pronombres posesivos. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Diferencias entre adjetivo posesivo y pronombre posesivo",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "ZHfMufXDHanjLUaGZWUzBtqPQ9RWiSsO-lo0P2TkUQZUENg07npUB1uM2IyhoZl5CLXo5nw5cDiwX-QjuKfMuAeHUyrWr2_XRNo33XElomZiFOEeTRijMcTRA3VRv7Sgq_YmjMLQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Conoce los adjetivos posesivos ",
+     "duracion": "0001-01-01T00:14:16Z",
+     "token": "0rkTI6cBGJTaEqDBlxvqzq1V9lPa2WgB8oa8EFiZj2z9RMtEbOjZ84upgpauoWKSeCTJ4UyjRgFA2BbB11fHMy-4Cg2OYEaLKMOS_uOryI7-ySkeSwgBZ9guKea3QWK8FVOKJGw9",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ejemplos con adjetivos posesivos",
+     "duracion": "0001-01-01T00:05:22Z",
+     "token": "wiiZ8GrX3bLwmrk_l-Kv06-SlMMHYxOmSPb1_vm6VR1B9bLWA34y8W49c_ZvOK1bi87h1dVNuidtesvMkAdVx6brLUnpZVkEL-BIx9gT3kUOhoGDF2_-h2EBhsAxdoYKXYqAqSi0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Conoce los pronombres posesivos",
+     "duracion": "0001-01-01T00:08:35Z",
+     "token": "jT-QStZRNdeKsO4PIl3kJFWEWmgB4L8jaa3NmiYVbh2aSk6EC3hTMtLewKN7i7GRcs-BwwUmKEfrKWpocDSNa7EkYqyEzp7U4fvIUS4h4X28NRa0ncPpHOqm5vsSVOPlKNgwIWYp",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Ejemplos con los pronombres posesivos",
+     "duracion": "0001-01-01T00:05:07Z",
+     "token": "yKeMduTGJIwMQ51OtIXM6I--1RVBt2NOJ4DgjiPWtJx-AMPn4wY5yiIh8EfXv2Je2CeKheFyTKu15LkFoYw5RCJgjw16_OUs59UsH6qw9PwMuhY43tkmFWFa0YVSO9gSX1VUo0pl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Otros usos para los pronombres posesivos",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "iavj2TmxaXdxBFArBIeSdsjXSSyi0bzo1EHkQ9JqueeQ-udgnbrBOgScWOecVVxJuXiXMnQpKsPAEaXv7NP2T-T4gvI-tqt9vjdv-EKjlIR8csEFrtUh-4zDYcaIrc2MWbixUoEc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Practiquemos con EDteam",
+     "duracion": "0001-01-01T00:06:46Z",
+     "token": "MIDvljPnX3FjU-70SVOPb-kQFrlXfNdcH0mOy7Emp7oh8PIcPwn7cpOcgN1RGDx-WBcKhQfL4Hl3e0A1P3k0z431n1T8eQ_rFXYWAUi3mFrvv4GKkZ2v8JnVuqAyMQtFDe3aNoiG",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Simple present",
+   "descripcion": "En este módulo aprenderás que es el presente simple y su uso en actividades diarias o rutinas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 -  Introduccion al simple present (1ra, 2da y 3ra persona del singular y plural)",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "U1D5FAslaVvM-ACBLO2cPvQHZ3rBZWnh0A5WjwlApABbZlkTP03Dq3ch59ZKwdgXFr9aT9OVj18WqKSz6J0ylMSD_44ZMPSsCqL9dRg4xLC4dB7XrhW7PrMBKWU844HlEsolt7Ib",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Reglas para la tercera persona del singular (Afirmativa) ",
+     "duracion": "0001-01-01T00:17:42Z",
+     "token": "VrHc5-hdadE57xG8ciSZN_2IF7pbH9A_1bngvyG2RZb32x0pEVqCLqj2e4Wsl3_YYR6-TsdMtep9Isb2_LCioBvUtbWtGxSfdgTGreSFWpOhs-Wa-tA3f7EMDB3T5dIrAsYV4wft",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Ejercicios afirmativos ",
+     "duracion": "0001-01-01T00:16:56Z",
+     "token": "AzzsTv_3W4FWQ58X6b1wrCyv7OyEzStkzLJwNRttfxkhliyG7wsKW5jdNTZXKR1YtvjX6jQE8BFIFEYDKJ3gYaShOXbWb2w98fU_BLoyotDkcdCvQe_RKBkgFA3ibFSlI8nf3LSM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Simple present negativa e interrogativa (does)",
+     "duracion": "0001-01-01T00:12:42Z",
+     "token": "mRJn3I9OtcYSZrVDtQRdgcDVc8M7Rlppf2jwhdK07YNPFeK43geENsbQ0BYwnCsw4mZIMctFgTH3DdDfFso_salVHXJTqab0oPFdvYCY-R3eZUb_Z1uJ6dm823taNBHZGsC2aru8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Simple present negativa e interrogativa (do) ",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "6r1AcU0TRbSjbTGAGU1jrM4PW2TxvgZnULOwQ5xHWAdabPHBHmgsybbJK7Zm-hui7NT-dEQlhK8Kf7CWx5OMWwbvxxQ7YcpRjYGA0HT3BnqVIFHaXu1hiL8bxUposA5TkGU3UwXC",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 -  Practiquemos con EDteam",
+     "duracion": "0001-01-01T00:08:16Z",
+     "token": "b_j3JV3QsDAW2Dl-MJ4NF5HUgnlkpfksXW5dAPT0FZ1wUDpefdDQ3qAM_3xv_sfqSihZ5QYKbTZ7G_60BStv69Io8EfMKvoiPLNu4dEBdUo72PhPRQdzXeVTgZhGaDix9bIn8hBc",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Can & can’t",
+   "descripcion": " En este módulo aprenderás el uso correcto del verbo modal can y su forma negativa.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Verbo modal can y estructura",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "XBcjvFTpQVOo9R2x5Jznvu3Tts_9bGEdunR_zWTenOOnbVIwVbeYIHy30SwVd3EM3Ty8YZsriKZHZOVebmAnkWsgWByFUUmkxZmV521UikKyAWcdbJvX03nH0e3StcrHKqauyS2t",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Can en negativo (Can not - Can’t)",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "MPQjSXJKFpy2jDWoJ35t99nDtsB2Wu7qRQzeVhQuZM6J37M16AMK4k1exDP9mMzWNj8vzgYCTebFCD9gdIfOAzLXki5YidZ60AD25ipzvcW-jewwRS4ZFFPZS2HEdmXC1B1QK_Qw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Can en interrogativo",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "NP5CYcTfYAoURVHLbNSNQY2NLhTSOGQx-ggVVPCLB1I9bUr9gir5_EtCs6eG84MQB8eD91BXmWf2FxEoQUYFBGKGCv2Qkue6J1R1ot1STtcsU51BVjpLVY1fZDBb6HpmCT2okd48",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 -  Ejercicios de traducción",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "hEOPcoDq8pxX8kQKmgmqoX-YMD0ApUi_slBeRcHGHKluI4q2OeGsJhElswSMu7bv8SXvXJ5HcEqds1QEzrFtik-4Ap57xAwI_8nws9F_rB7AcPAbQ1Mt2OFz4h7wZIJfs5oy-usz",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Practiquemos con EDteam",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "vr062axVGLJLhEzW4a3_ofbVD-tAPuLFXsmXzfUPYOS_5VGHg26yay3mUOh_rKGZIEy5OtJN0gt2927rZuyKv-mLCOB1kJZezhw7DhmUxJuSREV5mhsVyLxKfu-oq88wZ60RCr4U",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Present continuous",
+   "descripcion": "En este módulo conocerás el uso del presente progresivo y sus reglas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Conoce las reglas del presente progresivo ",
+     "duracion": "0001-01-01T00:10:45Z",
+     "token": "Xovg8SVv5aZBHgJe3Y14IBZIpBhaRpNYL7aZTuZ1qohKh-fqH5bv-VUhgnex7UvZKhwUaX3cyJamVHMw-WF6vsOjIMKzxdeglLkbM1QodCYr6c6IQ7DmwDu_S8cAA5k9MQ8VhzdV",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Regla uno - agregar ing",
+     "duracion": "0001-01-01T00:09:13Z",
+     "token": "GDPtb4qwQFJVxex67V8DjOf5LpERUZy8l1K-HGome5kiu9MKEllpjHvwqKsY_l_3yi0zy2hlDuXSVvVl9_gX69dGMu61A99lYQOJFotg6ulUi36Fw-3ZiIt6aCBgIHODLMzO_36t",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Regla dos - eliminar la e + agregar ing",
+     "duracion": "0001-01-01T00:08:26Z",
+     "token": "ERTJqS1tDUtVlSHNKg9IxumfkXxsd-4m8KAsyE3sqVr_2VLDg78O2aKSlwvVJLafz7dEMXoymoSills4oLoymv7etled-SV2I5yYWnNu_qle_z-tb_1UZNaFFWnucXWnVysYfdIC",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Regla tres - monosilábico con terminación CVC",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "qrP1PRyGOIiTckeVOS0NSjM0tAmUgWZ8naL0ltXqt94MuZVAfCpLlSRC0gdUqIepv6Nk5sRLzq_L9BqHeN3dQN5hT-cOSaeGUm0szSUXmK-tEynhCqgBVkQy4dqwTpA_s7ums2Xu",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Excepciones",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "_Z-0dwDDL_hVYb4DmsMj0J7SlJojlh_7KGRlzH5kyaYv6bkBMS7pGdyfU8Jmu90T3FeRlfxfZnxEErwJHrSSKZl05dOCWgiSBMKk3pg50N5Gd9aXQMVfk_ch1fuWKzlc0n6ozaIe",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 -  Practiquemos con EDteam",
+     "duracion": "0001-01-01T00:07:19Z",
+     "token": "GhfT_F4LWPdp_XOgs0U0uz1u61isPatY0yFuSb5ZWj8GTQzCqk1ISjOMIsTPZX2K2KOfAUjuc5IxdSKFLYk2FmJSdSGWQYVOLCrSI26q9G6XLSdKklVLpL7qudXTkZZ5hIR6gyh5",
+     "vivo": true
+    },
+    {
+     "titulo": "6.7 -  Despedida del curso",
+     "duracion": "0001-01-01T00:01:48Z",
+     "token": "6N7J4jC_LSu_yWb0-if6jG4bORsoxUK_SEQUmnRMhR-IPTXB7yPLdPEhnstq8JhyiMbwSJt3YVqon2RVUQMSRt0atnDU13bOKsW2gyn9tM6qbaqDWptum_Gh49-UqUmJDv7dTfoG",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-07-13T20:12:33.385394Z"
+}

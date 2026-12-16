@@ -1,0 +1,461 @@
+{
+ "slug": "woocommerce",
+ "nombre": "Tu primera tienda online con Woocommerce y Wordpress",
+ "id": 837,
+ "imagen": "8df6b98c-5562-4ae0-9a2e-abf1da80e89f.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a Woocomerce",
+   "descripcion": "Vamos a conocer la importancia de crear nuestra tienda Online.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es Woocommerce y para qué sirve?",
+     "duracion": "0001-01-01T00:22:37Z",
+     "token": "dosmYhbwQA6_M11Wj5NnQKatWljP1x7lpvw6Iy6ls5H1TecNterKk3EcltJwMzi-DFCXY-Tf9NYhszWIVVYscY2I2AFr4Ne4CToItdezB8pQ21shJoVztmOdvUk0_oJi1cy85oRu2u2XBdM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Woocommerce frente a otras plataformas",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "kSPuddXpcz8dBvpfnRZ5WfQisyYN8XIjnX-p8XDzghmVG5JRXiBqZIFuXdbg2FEq3654IFiyVdM9MFgzC46n9mohqxcI-OkF4StIeHZazBwKrr1WEGMwAoQNoeHdjxcH4_ZOI4-5UucUzLw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Consideraciones antes de realizar una tienda virtual",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "Siuzw1IJ-h2Fu4p4YHHErDmeJdYUVhTREnY-ZP5K4AnM4CSATXItsH6kdhy8g43XPaQ4ZPIh2iVRReDUb3jhPbkqzy35Iu4Gl0bLhVYZD0U18sEy-Plgkcocq1nkKjI9PXh8vU2CCt0787k",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué hosting debo elegir?",
+     "duracion": "0001-01-01T00:15:27Z",
+     "token": "TX3GaedAL-o3gNgcHARIB2vimwNuvSdUWvD3cIHTndzLc6jRcBqQeRrBRuEhaYNh2GrIWp9DeqZjMQ11L2UxfS3Aen2DvziJ-hgxe_jBHQardJ_kHOj7dRmPw_7IFiZES0Ppsalw_ZHCC8Y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Conociendo el cPanel",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "x1sfu4ft8_v6-3Rj93CNI91t7keGPJi8OidAA2k4-11utwxxm5TuL5UONO7zdNG3QlGI2FKk-FztKLW36CzU1gUYeKSfrZNrvrotEGejhMP_zKe-kiLgyQCj6Ssv9qT3DHrZxg5RGPElEcg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Preparación del entorno para un E-commerce",
+   "descripcion": "Ajustaremos todo lo necesario para que nuestro E-Commerce funcione bien.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Instalación de WordPress",
+     "duracion": "0001-01-01T00:15:51Z",
+     "token": "5oSy0XuZq8iR-QQRPTWt9XrOohpSMomdm-8d6_SPnddxQo8hXfdATgI1J6ohkg3UhIIraDaRZM2lhb2Ku-gCXxQljFdG3IU9J5KgjblMlcxv4cNX5FjrTpTmXD3bbndN83jNhyOJBaRbKj8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Configuración general de WordPress",
+     "duracion": "0001-01-01T00:11:15Z",
+     "token": "9UgR-Jaxr9L-1S9n_1LRoEHwUdQOSosYHVEeJpAlHLY09T7u8UWbbYxM_B43Q_mM2KvqNvXynVkqx1sI4k1xqNRq-OEPHLa77iM93LbJv9z28ap95qhsRnLHI_urq3vkNlPmjIZZVEEPl8A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creación del menú",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "KxDq_SBixtnRQN4bSrVYzDLfOIQoM07PlGwBacIMHTxvDbk6TI77jZ1RLCzcvoYY0UwuBV7b4AYEHiiDoDUd_R-Lc8omDFL2e8b_LqWHr5VZL87kWzSN9bbIZWFQYe2P-nwho2oE-7Unk08",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Instalación del tema para un E-Commerce",
+     "duracion": "0001-01-01T00:20:36Z",
+     "token": "9gGZwlK0BUVZwwUxJBpWPBdF0DwxIm7qVBSaxRrv_pI3wcU1a_tm3TswPHbYym72MWU5XZbsv0oZQK99q4Lewa_woJtqkNJptzdJWTRBaUamhf3MWH_mpPvZKlMwLvS_UEwn6ofPQUHgjjs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Instalación de Woocommerce",
+     "duracion": "0001-01-01T00:06:22Z",
+     "token": "I2OGWelA9l3jXfGgbOgdHFcIz-WcD6imdFxfKMEsPE_x36t45Gt6UBzBFQ7WRstqOtRQfMmgulngaR5FI9oMbagqdiXST56-rFS0D0yzVcckL2NHz1sVCKi7nDN_ZlFSdSlNDlwlhQwOgJI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Configuración general de Woocommerce",
+   "descripcion": "Vamos aquí a configurar propiamente el funcionamiento y el comportamiento de nuestro E-Commerce.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Configuraciones generales",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "lxXR1TyMh3QZ2C3OwdncHSUwd_x8t_AuYj-HbOlYU5py_4COD6MGJXQWrNu7_NsOhFYusxoyvPK0EvLhS8eZZGno_meeLxaUvR1FSP6MtW9OjrU-_7o56W3Uaj2BjGV400BHqgg1PVKX-nY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuración de productos: General, Inventarios y Productos Descargables",
+     "duracion": "0001-01-01T00:12:38Z",
+     "token": "mBc74U_dp9qm61nVUgkr99C8_EXFek-tAxguWD513LF083csAUSAYwDZO5kmFdWDbDJ1YQDL8wophVM4pv6lskZvfEGBgt176Yu3tdywPbDAHp3l3bEgE6B8eXV_aTVdvtWMFlRvuAPLhWI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Configuración de impuestos: Opciones de impuestos y Tarifas",
+     "duracion": "0001-01-01T00:11:22Z",
+     "token": "pBnypd8jULp2COGOL4v9chnvcgdlJqeYOXTU8HrsiClZzdV-utALBBLXyiy08aGPiooQalekwoBjNAZWlVe_xAaftY_dZlP9reZ1DfBRurhAxyoWXB2JJyw7CmGJnNvSIYbQ-gfhvvDdwqU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Configuración de envíos: Zonas de envío, Opciones de envío y Clases de envío",
+     "duracion": "0001-01-01T00:13:46Z",
+     "token": "81mRbxjohJ82rl2zDYkt5r2-HNrgTxcwZhO9mKKtb_sI9_I4kBpKhfs2n_lddFPZF8lZSYAWdbKBEXHnZTVYA2yxrqc8cwphk0G8u4sqdvqxV9i3e92dNKErwVWcg3s5CzSott6uy40Gupk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Configuración de métodos de pago",
+     "duracion": "0001-01-01T00:08:28Z",
+     "token": "sNdPyzEW5LD4FRqohX5nZzz751OQyzNjMyYd80DXEqId8RPc--ynBYCfiWWzWDme0yDWbfMIZiO4As6oTNZcEjPpPLvhhEyRwSQTsMFCKXBUsWAZ9sLxiXwaTmBqaSYUSLQgPkLhRVKG12U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Configuración de cuentas y privacidad",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "UkMk8-KDBbaXXW6yrNDuB62cE5oduRYr7rL28TPT5zJ4fl9weWQMzGAZQ-G0EmkSy5-KdUHlXlPG1_1RFJeCn9bQmIP9iAcTGdsrXLSpsM6A5cPQHA-rwcPdtGbrtvaM1h1AtcEBxCdi5J8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Configuración de correos electrónicos",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "Q1c38dT7yqpVOLmRDFAzCiwBwmPy8IoHcRPaucg8Y7VN_w0HpRf_PyCZwx96gicI8boO1ljbDF0E8zXgtEqRYxoj1RlijIbS-3-aBg3q4rPZfRbQmJ25R7p9wLwc_aCIOsU3TFGbcjeMTjM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Configuración general de los productos",
+   "descripcion": "Vamos a aprender a crear todos los tipos de productos posibles, así como también la definición de importantes elementos como lo son las Categorías, Etiquetas y Atributos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Categorías",
+     "duracion": "0001-01-01T00:12:46Z",
+     "token": "ylJK36KtbSMfK8WeQH3MvNplyHAPSTCLJlR5hjmzSWOTubTML7EPLELI5cqGXVKA1FxmrwmuvijddEc8d4sS_domhYIyHWGt8eZoEAk_g1AyScBhQIg4r8_egI8oKK93ouLQrc18xpnhRBU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Etiquetas",
+     "duracion": "0001-01-01T00:02:23Z",
+     "token": "PKXY3sihH1IcxBonYkclVz6ZJCszTplkqXlKPlXQFN5M56N_nG5wFIxrY82nrRSfD0j_IuRWvIt24jPTwXHjzgvylEoJG_xtVRNlhS3pSFspX9lMAhWYAVLyHFZliFOf1WNItDAvtRpsPFc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Atributos",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "k8QqML9HfoYaY9kseP5Nj4UNa8N9oeTQgIh_xS4HaUSp-gKMpy15lbllCzOOctsYZskCB5YNyAMOUBsH5gysmFOz_ega09EAq7kdzdFQEYCeFzhQvO8BApblPIS4Ts6a7W6f4CgzzqSPul8",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Cupones",
+     "duracion": "0001-01-01T00:12:43Z",
+     "token": "K5i9r4aKlO5VQhUaRn1h6vNvDiETn5EetnRxE3U0IrSqPLxTjK_cKJfs_wCuzTxg0g-Hwj7lMaSgH3RdU7SWlpiHwQEHpoY2w-MK6_V1aauKSA0bLHYMsy-VMYqhs39RRMhWmJanDa8VNzk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Añadir productos simples",
+     "duracion": "0001-01-01T00:31:18Z",
+     "token": "3PRkflA01zUdgL8aQPqs1Icee15u46G2wlJdRYWyHE2woITADu9Ioy9T2V5IQCBkv-wkLvy_7kTwxYktMji10vFku2AxsNQ_3z-ugROpKwm7Y0Rcxztz3pWmaRAEj5zCMld8p2dZxAsUSo0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Añadir productos agrupados",
+     "duracion": "0001-01-01T00:05:47Z",
+     "token": "Guk1euQ_LSLOIG2nZnr5PxB2p0k2CsNSqiUUSgSJi4bJijUjCdN-r87sl-nWgvolGcVbWxnTryl7CEgu6gp04NafE5t7cM0VrtDOHy23EsMP4B98emAi8vzZVfge803K4DIyp3m5fg-uUaM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Añadir producto externo o afiliado",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "yYFKETq--jP4ttEoH_F8W7byHY_LrM6Sy8WB330X6zm9QtuhJQ711mZMcJEyQw9MzhgtlQDBkL9JyHZVMGWp2nnSGO_xL4JVScbuwRltDOSkZaVnan3aUbQK6-uT4i3YiukJWbAcEV6YLFM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Añadir productos variables",
+     "duracion": "0001-01-01T00:11:39Z",
+     "token": "aM3QseBK72WE3e7hhS1-ckw-C-J69stSpVR4RDMcU6seEx0bBVxhtl7WRqwBbEB1rKPa_allOfAw3kcOxzM-E_NLKMqyg7otKfDbzL64XyXZXg1WYVF4VtLOZ6c-lKert3NJCTrWq2LJkFI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Herramientas de análisis y reportes",
+   "descripcion": "Veremos aquí todas las herramientas necesarias para Analizar los resultados de lo que ocurre en nuestra tienda. No podemos tener un negocio si no se puede medir.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Proceso de compra frontend y backend",
+     "duracion": "0001-01-01T00:12:34Z",
+     "token": "Q-0WNMun3yHya22hipZPq4o_eHlXvmR_fRe70OSwv3gFTLctaDLj9dSe9E-rc1_KLvEVdSFjqSCo_0rORkRfAlE0fx5j2l2I94dPi62KB1UCZ1-r2YSLORqGO7Z205dwgRAY7wCtQH2j-N0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Análisis resumido",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "Q8BuSf3bLnAsQe4clDJuh6ZbPXcaV5C3nDCSuSb3nGHLda6DroZrW5r4how-sJJd86djHXl0ENCnp27UCdvJ41XQkaF4M7Ll4UamZcE3b2QT-aZreJxFTU86Iv3c35zKgQUFxIMpqEFhaC8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Análisis de productos, ingresos y pedidos",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "qkDMrfrk3iGOp93ehdYNJSLBy143j1sLoo_JmaD3i5HMngSu2a-dYbNbJ2Hx1_ry_xTlrU6J6KH2jEF7N3nK76A14jbTKBLyVimjftKhZhGiFhfKOaLwE_5b-8hfVHeFc3cwPFqK8OZw04k",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Análisis de variaciones, categorías y cupones",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "Ej_sy-hkSy8JK88C9ZlUKdOTIUk-YDQ43V6qBxipNwSBzSxSOUtVutz2r4PUgvJQvD2cj4adxJCwYz4ICheWY9mGjFJHdxglMBgXIoeKsnPUBTbMHY8j6-m8TNhfubTEIY3--AdHyDDmagg",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Análisis de impuestos, descargas e inventario",
+     "duracion": "0001-01-01T00:04:19Z",
+     "token": "ARKsBJji4nVoHh3DII4eRK1ab-jymHlvD2-StoVEGJJnM5OdesYvgh46UNN3fG1rXOyR6rANR1X97HSoIp6xam65lRkjh9DPCguB8BiO4DxcOdAz4dPc2Jo9pqC9HsZwWkccX2L5a5m-gsg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Configuraciones de elementos de la Tienda",
+   "descripcion": "Vamos a aprender como personalizar la forma como se va a ver y comportar todos los elementos relacionados con el proceso de compra de una tienda.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Configuración del aviso en la tienda",
+     "duracion": "0001-01-01T00:05:32Z",
+     "token": "AFSdFMWbNfVvCwiHs0k9bArFEJpS7P3UXCVtiyva1JPzdqo8loPmrBkh_oyJ_P7V6hpjR4b_h615XKJaNgNM0DNpEP9YXfJwAOw6QSOIPga5uHLF_p5BYoGAWKrthuPagz5_Jle65eGs1tc",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Configuración del catálogo de productos",
+     "duracion": "0001-01-01T00:20:36Z",
+     "token": "JutxTxfmA18tptO_sf-Vl-tiKnTOeXqPMe7ylq2BKcKF0iNtDat2FbQMOKJi10zl1VVzfilif18w-zAKeq5hDz0G0zA5KYzThkTVbOXKzqLpCdOIGzR09PxGgusvzHuEaQMtlql-RhEnkc8",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Configuración de la página de productos",
+     "duracion": "0001-01-01T00:17:33Z",
+     "token": "KcBCwCoUB6aXYJfBmyHkR95aqJBfExy-2-IMahS4Icn8MR3wINyoiP0in1A4iVC6_YVFA-pqttkr4WokzD2CYbPdPPcPvGX23P1Y_Oe8iWuEIjwS2bhDE7q8KKEmNj5W4iBTGxc9sVWpuHk",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Configuración de mi cuenta",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "wccZJuw2q1bD_PqIfeHU6_Dh7ZioV-eLBB2BUZmITbQ-u5hDYaPBYgJoqyalcLP-p0HhuCwHPLzq6H7x6khnywQDbLXSeHDESL0oapKd5PIHi-M2wKtHwEvadR3Kr7m08C2U-HaBU9hlsiM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Configuración de finalizar compra",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "0xedeRBbsQdhNBIXZKFJ1imn-yEkh61BqboPaL2_A2EZ6F-olETpsZG4EvHZaohg_lr-zPFmBHHolWhQsaxHfMqkGv4ZO0TxkTr5eAlU0KYCOD0MCy5xO8L38YroeJhwkcZ5-4VPx9JtjPE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Configuración del carrito de compras",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "AQvXD_5sb300TXmiRPf1vmwRiUV6nTJhFuACXEg1RsUUTG94Uha2BWB7aPWW-aUcO4k20bHy49kYY0eGJL0y7JpaYaP4QPU4r_MBB0eJiI1YNjUYT4zS7r5FTvdOlhSrcbcEH08NGaIpqY4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Configuraciones del Encabezado - Header",
+   "descripcion": "Aprenderemos como configurar el encabezado del Ecommerce, junto con todos los detalles que se pueden adaptar.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Funcionamiento del constructor de encabezados - Header Builder",
+     "duracion": "0001-01-01T00:01:39Z",
+     "token": "IKAhZbDfS90vYlYH_7OdSbxKFquPifJKDrp0q-FAH0QI_XuEqB2dD7WUrTLieiyHzkf5lr_azlKjq_BrikRwjBWmledo6Iq1frykG6lzZ7fosSWGSeh8kYNRYOj-NUvIbtODxqAA0FnmB2g",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Configuración de Presets",
+     "duracion": "0001-01-01T00:11:20Z",
+     "token": "S8H_IQ2S93k-i_qMN_fziuJc3eAc5uM1l3Dq1Qp0R_tGVk1emtDF92FLpLEHZUgBFxstytv2YRR8c7mqqhzl8pZ4jPrEdtb-yio4_1cpC0mTc5ly1JxXjoQTq_vCYphi5-ohH-wkfNag3NU",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Configuración del logo e identidad del sitio",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "yFUeFXJkKNEj2F1CFuWseGumsSM4KG3P0RlGSgjvUbJaYXUasmTI5Sn-fic5o4le8HRaeLUCse1JeseNI-u2J57eK7VoOPlGZyqUhjO0li7MQc5SJ1150aS2miRZa_SEIdzMUwtcLQ0css4",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Configuración de la barra superior o Top Bar",
+     "duracion": "0001-01-01T00:09:26Z",
+     "token": "8WZoWE6TANCaMzo3p3T69F9jDwPcMgACK8AxyHjy-APXaEpdX5d0p_a1--Eh1TEpJlUTndpEz3-958tXu5QxnimX4jooc-MtuuXYQcFfAzi8sZCvQzA-YJMia91qLbeHmSEjdlmViODidbw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Configuración de la cabecera superior",
+     "duracion": "0001-01-01T00:08:04Z",
+     "token": "kGLgUa9tJPqpUuFuZlYZfhSnWfJGHHSf9JjNW96qZ3testGdvliDebUkToBIDw6-DALM6xjHFWkQkpWMPDqyqaPo5T3piNkqi6tG7VbDCGC-2tM3EISQYgPHcgiJx-cTlPBoyBC8VbBu57A",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - Configuración de la cabecera inferior",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "XHwNoGJW7vLfy2bcsY94mIDJzFUYwncpr7CbHNo3RRc8Cf-8fkqeg13cAJGqW47_FCkEaxn9qqHXnrC41pR5Tzndlm2kABheORUBF4F3wRyBwFjuUM5cifBHZ6Z98poeg3mELwXIMIZfiwg",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Configuración del Menú móvil",
+     "duracion": "0001-01-01T00:11:01Z",
+     "token": "LzlOJVP-G43oM3pCEzUxybcwJGz9ULTMGzgFk--xxq8GB8gyQL2qFPHZbNQtKoIIX9N7Nd8Ejwcys8_jM8bYnPiDGw1tF-PoFifwocxriVmRdYT_ipE3k8l8huhB2lWd-HxUu7E_5mrwK8M",
+     "vivo": true
+    },
+    {
+     "titulo": "7.8 - Configuración del ícono Cuenta",
+     "duracion": "0001-01-01T00:03:49Z",
+     "token": "_i4ejccb8Gg2A4x7w0JIALBjo2-V7YBndigIYtauGTNDtIzlTpmuqSfxIViwPWBBx5itGCxsqqy1bBc-Rk5g-3bYqod9BY3sIXarEVr5nQP-qU_U7OVVNPUgALY3kgIIRX1t3g7KJ4BvMqs",
+     "vivo": true
+    },
+    {
+     "titulo": "7.9 - Configuración del ícono Carrito de compras",
+     "duracion": "0001-01-01T00:03:33Z",
+     "token": "hL-D6GJHVYz7xhSQjvh9DsKtVqh3vKlTJgNW1Bzk0gL_hYhpc4s-aEl2FAsjtwn6tWZG7vNdpLwLizYPf2M41Gb98Zo-8ZG89GywK9oHU6kCQZGs2FRNa9wa851ktu657L5SAcEacir6Z0Y",
+     "vivo": true
+    },
+    {
+     "titulo": "7.10 - Configuración de la Barra de búsqueda",
+     "duracion": "0001-01-01T00:04:21Z",
+     "token": "qWo0agcAMc0kcFtobZ1YqQo8auwOZFpl4HVUChXAOqB_pyumV4MPjkrWslTyLf_yrXk2gB1Wv3zgxIZ3LLECYCVdfomkyvH6hSaFclmyRZSdquy2Fuc2Tnu91NUzlS3R7sz2wiYemy-M2Ys",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Configuraciones adicionales",
+   "descripcion": "Veremos la configuración general del pie de la página, personalización de los menús y Widgets.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Configuraciones de estilos",
+     "duracion": "0001-01-01T00:20:55Z",
+     "token": "gTYTKUFFNVr7YmugbPU3LDOhMUZuAAV5Z4N4D-_ZYLTrABMvH5lTYLL2_xUwgMmUU9gVHiRdODLIXJdJRI0iLieQEnqyBlTT33yvvV97fAtLc50ucpB2E7LTRUcke0n0wXw5PdN1HZ6f-ao",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Configuración del layout",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "bdtOy6ZT_QqCV7bW7CDKjs4TwBrbRybprz9Hcdgq4fdzO8Ow6xkvLTiOhtgy3w-Oue4t9lCczfVVs-xlkwUre42E3XRecVifVbgKgrwIAOcTdwV2VQSEtVo2uM1s4T2K64eP_uX634ZxpkU",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Configuración del footer",
+     "duracion": "0001-01-01T00:06:05Z",
+     "token": "lMb5wm3Au_5ZOOa62M86hlxzfvZKsK6A7sMusmVwPfNSWcaCTKJ80yqevZrzrlNIc-GVWQz_5NulaAmuSjQFwmi-Ga9jFC8tKN-VndpSwDJqE2dHiGJbvpiX_nEjr3Hz_42p0brTdPjxJFE",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Configuración de Menús - Personalización",
+     "duracion": "0001-01-01T00:09:45Z",
+     "token": "BxIR3MIxtV27QhZ3zTRmPhw5bSaxbLmnW_1_qvbj9UFxFEQia1NwfiLxqxtOubYDoZVLTqkQOD8Xgq8GV5lVuTk08i-yTcCn-nZAaK5RVoGXkS9HM1Q2mI_fM7arLhzdPWl9ar5XhLnCXOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Configuración de widgets",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "aXKMEaisjXrwopi9tlEIr-NW39PwE-w0SW2dQR7S7tGfbgKlLm9W3AMvzvsm0vCveafbixWrNcttw_5fziwu4mtCviZ_cyQ0e5DC7ZyJAxbJ_kgIDj-wOLUicmzaHCX0A-PdtVM4KIevCJM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 90,
+   "titulo": "El UX Builder y FlatSome Studio",
+   "descripcion": "Conoceremos el poderoso constructor y sus complementos con que vamos a personalizar por completo el E-Commerce ya que son muchas las opciones que tenemos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "9.1 - Diseño en columnas - rows, secciones y sliders",
+     "duracion": "0001-01-01T00:28:49Z",
+     "token": "zea_WSiQFEmurUkgaPD5vNerD4DkMeiHl4B4X2M29dkeYq2dIKvi8vjTYXlzIQK18aKCDlWNh3ZQPdD_V08GWo2PKtQRrmvOD5C8rzLViXEYJjrN6_n7MYpN5E0bNqMJc3HBMPM9TwzDim0",
+     "vivo": true
+    },
+    {
+     "titulo": "9.2 - Botones, productos, categorías de productos",
+     "duracion": "0001-01-01T00:22:10Z",
+     "token": "TytsKzSMsCiKF1IgNy53SouxEwxNcRyiaqE3xQC_U1__ppcdIMyG7Kjr51uHsy93iGktHjQP1XvyOhGQQtO6iYiC6hacGTf09T9L-ny-I1IwLDu3FuW47nmkjeHLHhk1T805-2cX75vrhzw",
+     "vivo": true
+    },
+    {
+     "titulo": "9.3 - Productos mejor vendidos, productos destacados",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "mwTFZ6s6JC_G-aPwv2g_hHjGA1jjeFD4VMj5MxDc71EkImAFZ3kXzYHrrf6SwOGsH1IoJe6Z0JyRbG7tiMLEHskKeDi5lcWyd_1m4ltlz0tp5IGrYJ8zUVtPmmxLI7SkHEXkbyq5TK6I-CQ",
+     "vivo": true
+    },
+    {
+     "titulo": "9.4 - Productos en venta, productos mejor calificados, productos recientes",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "y2Js8Q7XTchcvyWntQewCM0F05gJvmEJsfmHlEzs5W2pS-nVfQVcYDxDkDZ8Hljt8_Vxd0a3AOAymQ04cIYsP3k13LiE_W3T879Y8UlCtEBfPUBu1ScHW8FdveSUd0Mlbl9NGTyoizt6wBg",
+     "vivo": true
+    },
+    {
+     "titulo": "9.5 - Baners, conteo regresivo, formularios",
+     "duracion": "0001-01-01T00:19:46Z",
+     "token": "vuK0l4s_0esQb2DPDpfxyzqHIWJfUJkM6sT7lDdM4rSkQAPRGogR-tw5P1hwg_uhkeSqN4H6FnCfrH-V5hbWkLBglf29bTcf0m8lEwI6ydRyvniViS4wVdOcEjFxMuVTYNYmee5H23EW1fo",
+     "vivo": true
+    },
+    {
+     "titulo": "9.6 - FlatSome Studio",
+     "duracion": "0001-01-01T00:16:57Z",
+     "token": "Z8IzuJVHf4pkTnxJMSgDHZC27U9Dh1jnYVtC0qj3e_UWatfiS3xsBDMFp0Gl6bKa9buTNLp1gDPq-zJNifzgsC5Z-VL4Mom2cYjRC9oUMcnX5rLkH4xF3mMlEh6ItrCWbNiHnXbMBeAulz4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 100,
+   "titulo": "Proceso de compra frontend, backend y consejos finales",
+   "descripcion": "En este último módulo, veremos como es el comportamiento de la tienda, y otros detalles finales que debemos tener en cuenta.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "10.1 - Comparar productos con Yith Woocommerce Compare",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "Hy67XYQZZF3nWNYjwhH6cl3_rhopnh2M31swMVsaRi3ZPndcATSRRlUnUTD1dDlhztxjN3aEeTCz_oWXD3sI3TQ8JQYDJxjrrfsxUldO9ZCs2e8YBZGsOHWS-X10Ppn6aulW9vpAyhrtqA4",
+     "vivo": true
+    },
+    {
+     "titulo": "10.2 - Conversión de monedas con WooCommerce Currency Switcher",
+     "duracion": "0001-01-01T00:12:49Z",
+     "token": "HRjYRVA9lj9t7ASb42U9JcnRJ-Ti6Kc1cevf5pqY-WPSxTRNmmcEKgXVHnU_peJ_aAIoFYDytvDYF6sB7YEf_9hFM6KqL-IE1q4BmnG-4lX7bB9dfKG7iMpmGcG4E3YI8k4HTClKXfmF5-k",
+     "vivo": true
+    },
+    {
+     "titulo": "10.3 - Agregar botón de WhatsApp con Join.Chat",
+     "duracion": "0001-01-01T00:09:16Z",
+     "token": "rYfsscG91uP-Qi1vw7OtXS-9ld-0gJKLArLEeco6KMoyxSUL9E1YRWol3qwNOfSOh0sEjKiNbxybmp1fAsRkIDDOkHqhEMf9GU_AE5DGM1Be2O7qi5_ANWfnF2hcdriotsaHHDoHw4lCi7o",
+     "vivo": true
+    },
+    {
+     "titulo": "10.4 - Consejos finales",
+     "duracion": "0001-01-01T00:13:33Z",
+     "token": "kj64eD0wIH3d8R-lAGoFl4gBNLMWgDvM0GvsBVQ3rxo4lmjaOESOeyxxU2thTMGz5mkFOWDeqmT5NZ_uCMfh87TKeoEiXgZpbnSwjqUBQajAwQuLIhk_eG7TpPVSkSBi4wlRle3RuqjPO24",
+     "vivo": true
+    },
+    {
+     "titulo": "10.5 - Despedida",
+     "duracion": "0001-01-01T00:02:10Z",
+     "token": "MqpvszAshpKhpwF0yvnY877hB-P9nwuIFDbIaBqGkP41qmnHcGJysvHc2hbM8IbbeMDi8T6yRvWtrzpsMzT4zaOvHAGfZSM2ohWP2wCqK8VWrZnF-2RDYyneRv52rLs2ka-1VnvG8EjCVpU",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-04-28T16:51:54.983976Z"
+}

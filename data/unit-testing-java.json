@@ -1,0 +1,265 @@
+{
+ "slug": "unit-testing-java",
+ "nombre": "Pruebas unitarias con Java (Junit y Mockito)",
+ "id": 5584,
+ "imagen": "9f096b9d-0399-4fb0-a89b-f67e6d904283.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo, se dará una introducción al curso, los temas cubiertos, una explicación breve de las tecnologías utilizadas, y el proyecto que se empleará, destacando los cambios que veremos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "dinwCoy9Bia6Hqm52wmugyxBilphLSbxZd_E3R82j02ZZL4kz-cHyeh8etX-Jr1DcmFYM_m1AHqLcjBbIwillC4wPQrbHKES6II1Mq77Y96Nozz_v2CMQsCmVmIWs1OJp6jUQBy7tZhcUlMwGO0s530",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Probando el manejo de reservas de una compañía aérea",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "zoRc8jH4czDC_y4bDtAvEvECxfNyNNSrG3gDBz2Nu7GRc5_UyaD2MHVHcGdNu6yHxDdkw-FsHn8T6BF-JloG-qvg0DhLbIJrV5dE1ARlQM6B73p--wFjyvd3szpwPWDgel_Nre3dDB92SE6PJdGItlM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 -¿Qué es una prueba unitaria?",
+     "duracion": "0001-01-01T00:12:02Z",
+     "token": "l9wvRGRFYoZAsugmfDxPJjkcATjKZMejvcBlwfzvFlBuNJhLEiYtVw65sCfMHzW2ZhYrT6p7z0CfckAjTDebwnc8pALef7Xxq4SlGgtQRMfbpj9DlCFpOW8A7DVmHKwb4V3Qkw_Fqlqs2k2etvxeexs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Mi primera prueba unitaria",
+     "duracion": "0001-01-01T00:09:31Z",
+     "token": "wSdYDqejcJFCDd5cfHfTw9rT4i3KB-8KkgAAZn5IPRZnyzNRRXT22URJ9AvQ7CLVoYmA-1APDs3GLSu-ojok1c_hBl8Ygda01q3aRXDe-pc64G7hypd6Sm7eH8UfsVRKk_Jn7Ns3JCBxG7e5Rus4q0E",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Estructura y nombre de las pruebas",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "sGyGMbrhIGDRSZuA_QrYb6ODnWRjIMMcuafJrG8SwykwMnd6Ts01-C0hOT5PjXPkGx4bgQO6rmm4AJUxXqMKH4eTVeWV8SJZVkWFWAR_X696M2ubfzc-iMl69fkE3PiFDRsuhfvEoKkFty6e9kVrFaA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - ¿Cómo funcionan los asserts?",
+     "duracion": "0001-01-01T00:13:36Z",
+     "token": "Rvaa9eo6uVFiBOhAYlT6T-6c3Ti5rlOoPirIeE_73V1ss_zawxo3mqJsWN5faQl9pUL14jdzBAOJokorp6t88ifcewhd2dihBc9Mc1aUdVvt5rrF6Z8Zr4DB685BjrGPibSgAed4lf1CmXwGO0UmCCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "HsJWe-1304nsCjk9shqgnZD1jViQ2GEol508rEenoyBqjvcosm8Fxeljz6vVBe6I36BAHBLgWSH1XsyaPXeyBfn64L7fR8zfwYesPNqTs65YDclPeRpCPGYqrAgGINVkkt9lbe6CtXkw3RYSOwiTzi4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos Básicos",
+   "descripcion": "En este módulo se detallarán aspectos básicos de las pruebas unitarias, incluyendo el ciclo de vida de una prueba, la agrupación para la ejecución conjunta de pruebas relacionadas, y la creación de escenarios para validar excepciones.\n\n",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Usando annotations para el ciclo de vida (Parte 1)",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "HlYrmWzVN785HIH71A2osFex_NAZOXSeNxzgMsGDD9ZkQ8soDRbMFEg9FtVPMafMQx7Irj2pOKWz7OKWy-1u-TEwL21I7P6-71WhyadfbrplEGZkqprDAYNOmS1ZFm3zWz-njNjugyP_YpjVrM-pmGk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Usando annotations para el ciclo de vida (Parte 2)",
+     "duracion": "0001-01-01T00:08:38Z",
+     "token": "4dTieypP99uKSc3g1iBmwSUQXPiCgSMtRQyRvfvmFR-W3l62Fpu9E_VYkgVpsCA8p-_YLk81lE0jwDb4gAq7pbMJZgzW50mkAMNrGC-i0NiwPp8Etr7S6GyoHjJyeLAg6z_8xvoc8trJxN78cOUnKzM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Agrupando y nombrando los escenarios (Parte 1)",
+     "duracion": "0001-01-01T00:08:36Z",
+     "token": "LaQKOM6DbgRvRuA9Q97eVXkdzgjBHIJPJuWaVjuQ7CHQAB1EUSfOXoGqDFAgQxT-e01KP42YWZSt1_Z21hn3tN0feMjevEjVmIRDkMjoA2AuADbqmWep8MneSy95Sbx5ae7tktPuFrkPE2U6gNlAk3U",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Agrupando y nombrando los escenarios (Parte 2)",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "wLZcXimyMo3MIiqVPbJ2WOzLlgPFeqqnIrLBsc2FN-feHqd5SFU17w-t2wRH-Sr0ysUSaUtZT-CfQBoRGY4maKx587XC66K2JoeX2ju04pZiZ0rixerxmuv00zL6UF1ASzu1vLJ7rpRHVQ4223z7yF4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Uso avanzado de matchers y asserts (Parte 1)",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "m7fzwLkwvmaEinL8ktLVbbCHVmmCiMS9Rc2msMgzOlcvjFsQKn26NNkSozgCcBdvag_N4OccWqZAHvkU2YzJX_eTs_Lc8iUk5adxOaocA78OY7fUa6ajDGF99CVnucDEHgE-MKwvhAMscLsLYHmGRoo",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Uso avanzado de matchers y asserts (Parte 2)",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "tHQAU0bZ0dpozgkv7O0Wq8FK9EPxTxEDkhT5nZsGbOgtt5O1HEO4n2URVeHd8VHuHoUxQj37DqEN5jj55EFSMnKwAEsauOOBHBOcPRaBbYRETTvfObvAF14FBVPXgYBViWY0ZF3OvbShxeEy_FvGjSg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Capturando excepciones",
+     "duracion": "0001-01-01T00:13:40Z",
+     "token": "__hBn3ZGxWy7unJIwVT9jyB7ABNsoc2DmQx1h8Kn_aiDIJ8ZcVvaZW_bLA_QnOpdmCDZcaS8f-5msBeZJqGj4MEOQ5AwQ-02WIRSsldqPU9LM14FLpdJrFkwbrob6lapZ_pZTxdwuzXdN80mWaWP8Hk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Deshabilitando pruebas",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "axojMfqXCi6AXlFO0TGGlYUCMjVcH6KsarrZoX6H4PsP4ddCrhFJufaHalGE1dgxRxw3UhNOSh-fOjFRuhgHC8j5THtlmnrj_cr6WFsomt0uKoKljq2VfWfozoD0AWJ72nMqiQWpSQLVv-MXRw2mB7w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:40Z",
+     "token": "WI4rGSK-KArGQeeHAtXVtLYAImN4oOIzbMuQdHMsT0UiuVo22HBQpkfLyvDSpptmwEgC34PobDS41E9p43lq0B5sJEYDLbxFhZCgmhCYfW7PXt4Qvz-KQ6qlPfbPXpIw1YZ6v85r_cdldeXuddkgvc8",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Conceptos Avanzados",
+   "descripcion": "En este módulo se presentarán temas que están fuera de los conceptos básicos pero que son de gran utilidad, como crear pruebas y usar distintos conjuntos de datos, y definir el orden de ejecución de las pruebas en ciertos casos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Parametrizando las pruebas",
+     "duracion": "0001-01-01T00:13:05Z",
+     "token": "Rjuh2oXvK3uvMQlRi0q5p_yLCJwC6QI77dcYiz5bFc0faa2uq8-XGrN9NW0NT0Yb3Poz3Ssg0Hcbt-OxvCOAlU6QjuGKkJEzanZ3IK8Kyo7N9UO3es6bzTpFoUiOfJd9IYIf60pI-QUB4AF5Tl7BH_c",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Definiendo los timeouts",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "py3Vx2hjZ4ur3b_bSnyj6ttbJst9DbydkXtm0-biNduskHV4b2q6Icd5HB9Mr-0RcegJmSvi6a2CsxfFQ039jzyEJsfAjjNZDBCJeT4xDwBwDk7lLfhCeEFC3TOKKlJXNK8rvmDzyufVc1tDNIpwu8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Definiendo el orden",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "vhABo14WZPWiCwDBVl-9ksZe5SHXT4EpreUXpsyEkQIaGeKNMr2Mta4YKqk8uiyHrLqDWmM3rskZd-2gbnoRJ-NTygv7r9u4H6QoOmMgXYSoqLfWGSxWhanW3Y0qFh5CIvcOWZXTxPHvlkHwN6fusaA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Definiendo Nested tests",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "mmC8dek4ZNrbd0vGNiUQPevpihMHlzJIXmNWisVjBrC8R6RotzjzUcHq47EgaGDVbrfROJ8u7Nihje9cuH11m9q6CGKYe2wsX-Sd30kcncrJ4lscOT7609S2JNUXXPCu_ByOzcpOJfAQs_1LCyi_prE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Simplificando los pruebas",
+     "duracion": "0001-01-01T00:07:35Z",
+     "token": "APMWfUq9wFo7nlTJbtoEFPVU3ZEE1Vb5rE1OX73ae1Qxc7dliN0jsS2M9QfUi1WkTE-mhxoXWX1eg-6CVe12StozOqZO0ASit1m0fNqZ7kFgOJN3Fxtje4SS7Z4UkfJFbVXgLtJUr63hCN3lTnTOeNE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:48Z",
+     "token": "OsLC0Y3HDxRw9GANBKcc1Yblq9pqxk0eO4yjIxR9hY7HvXrHVqrnQZ9ec0-GhueO5tcRzqOwPRbNtTQVmyd7b1GItDBje9BPDIDto7EX3-JsmBrex_i18sjsnlw0AGcLWbUI8V6lbCd8JUcAr_HfnGk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creando mocks",
+   "descripcion": "En este módulo se abordarán temas sobre la creación y el uso de mocks para simular el comportamiento de otras clases o métodos, y se explorará la prueba de métodos especiales como void, final o static.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creando el primer mock",
+     "duracion": "0001-01-01T00:09:52Z",
+     "token": "LScqHAnRWvAa5Zyvz6aAbGbCudlj4xbWdFQe43T4NVkKciTU0IaDD-HLsJh7ev0ocgWUoy3Y3VyQLCrtKXJKe8ym9KhtJy2GylFHGfnow3wjM_jUbYI5PPftEeKCISl8Yxd2HfjBoHgTS2uSJy6BhOs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Usando Matchers y defiendo comportamiento",
+     "duracion": "0001-01-01T00:11:54Z",
+     "token": "GD45Q3r6ID6D-C7XCNFGr_wZ7D6_cs-7IaQt-NihYxZnA96Cf_V_c9aB4Ta_bPvWUwLWV_39pHmTLTs4hVoj42Xz3cz7IxbVC9V8re8j7cFtApGn8XKZNe20kTwN2G0xYgQk4Ugfv5047hiMu5CSXpc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Verificando las invocaciones",
+     "duracion": "0001-01-01T00:06:03Z",
+     "token": "cj2rc1Nq9RipfTXJEkTARwxpxZ4qKUiEjtbhAeW2l9_S_jvpSyrlAMl1yWW3ciOU_59tA5Tv9I9FT4RGrE9S9yAePk7cUsrfoijtxj0AlIrsik2hTgXjSiND8_1R_wJwuMBwGs0r9n4gWmrW9x8fcSU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Usando el Spy",
+     "duracion": "0001-01-01T00:09:25Z",
+     "token": "pFZMijh6-mDVyDiRJQnYYSjvykCeaFwdyTEbWIJJNR6za4mJBMIbBIe9WNQLbi_kE2lkiZRMtRJ2EOkzw1Avd4NlvJFuM_jqT5PeTUrFZWQSkFjAOIdnRi2SRhhjrkIoKWbu2gjofs8gMM7GTYAhz-Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Conceptos avanzados (Parte 1)",
+     "duracion": "0001-01-01T00:03:32Z",
+     "token": "4HBCdlJypCyFygY09D1Xf-37Mu49Z2yMzUZuQuqUoAqSbQJdNkeKsPV7MLXQx8tiCAq5hpCrcV-pjzKn8WOZykdt-JGuo3WuX5AyfccMxxvq_DWexJkAVNsbqHKsqF1-5YXnyep3wxt-vUwEVQF0upc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Conceptos avanzados (Parte 2)",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "uXZBR0VME1T3BBC70pOlGCt6H_ozvTRo72P9O256TNdtpnRjvuLb4mAY0zPI8RDbfrdTTytQD3XFYjBWJt50KSmifsWVL1-lm6eXN0Hhb1o9LIouobgaUd_PGXaqAi2IgWxQv-Y42-KOGaK3KQ52pmQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:10Z",
+     "token": "vYYmXNCOcr2Dmv6bSQgR4wK9PQCQx7rDQ4rMj2HWuiJAiCO0nqva4PjGAqrwWY15CR86EZjIJ5L_p9MHZvAyYyOgQWHBNNzeAsEx6vMJ0NQ38QXu7p9qjp19OTA6irhMt85ss2cYkQkx63gLitXPUi4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Buenas practicas ",
+   "descripcion": "El objetivo de este módulo es enseñar al estudiante buenas prácticas para mejorar el rendimiento, medir la cobertura y la efectividad de las pruebas unitarias.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Midiendo cobertura (Parte 1)",
+     "duracion": "0001-01-01T00:05:05Z",
+     "token": "4I0pAm-8dRIC7PjzzI53FrXoIivjfkifJLgJvRVRqQhgIu0O5FQ2WaAzSfNuHUdYKE0Byg9A4F_5lt7a2e10RNxbszFrmHiN9W8CQunHK0hugaHdo_7SqfenKK6qY9zD2pt5tHfCosJde6E5ktEGpO4",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Midiendo cobertura (Parte 2)",
+     "duracion": "0001-01-01T00:11:39Z",
+     "token": "c_W38f4y-Jin4roCFNG1tI7it3e9AQfzZQ-hCVxs8VLzQgjSon2VhfYhLDZN2Rsa8Exl5sG_EFpx9Yq_l2YYJRv6GhS82xS1onTgCkWuY9CWZPRNJjlighoSJBulYRAeJpWKKwjC9-gbGUBb3ZTqP2U",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Midiendo la efectividad",
+     "duracion": "0001-01-01T00:10:05Z",
+     "token": "JGS_8dYo1FR34MS6SW5VMID7FqfaJNeY14jl8Og1y5E6uQqjjKVu7IYUr_G0mYk107d3cEBpukaojk7Kl5OsqYyJwUp8qS8Ap0_X8-9bYc-XeoRhGZgHes-nJZfqz7t4NxklLSLqSP_mK_m9EbmgQpI",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Optimizando la ejecución",
+     "duracion": "0001-01-01T00:12:49Z",
+     "token": "Ea935r7XK8brwT7LUm9c1J0TdZj4tTi6QwoVcXsR6CIYQu7JJZlpryHreLdwUeWaLnEiQ0pOjMuJXVMDBWq0vEVBfzQvz04wHuWpuow4lX1wZqfeotW9-ytx43ocG7nbY4Z-oRkpE8jJI4taswjHiZw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Lidiando con pruebas legacy ",
+     "duracion": "0001-01-01T00:08:44Z",
+     "token": "Ecf1j_j3BMeeI_ksMHRg7GAquDMnk0J_HMYSd7KyYlJv3-PJJ7XMMRdC_rSKF1Z-YfI7o7EtnxB_pJo38JCIoNEvRFE1qijC9yL1iG_poMQGSjSDLLoJL9SyEVMDNwGwZwUgSQkcQFSpHCPTO4Zp_IU",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Pruebas sobre endpoints",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "7Q0Ua1f2liapHK8pEQQ6QcA0GWIyVpjboNXm1VlmIFOsLWiJlV8lua_eZjZ5xmBRu8yzTRZ1Vece4T3N1YEhgCoicZwN1uB3LNNsjDdvri6P8QhNwABt1rVLz8BpKkpJNvk24WeG7Vu26zpFAmO_t64",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:06Z",
+     "token": "FlnTRMgG5wSj1ZNSG88qNcGI4xY7xpign8IWsvmdgzF71Sg9wVHCGg0etnumOnwnOUzE0DYopie2DXBqNHUCbJZe9p6octzcOEWivZpGtDbR37Gy1Li5lFtjAG8r4e5AD29tNQIiYcHOxjJzuDA7W_Q",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-02-13T12:10:38.699155Z"
+}

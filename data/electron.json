@@ -1,0 +1,167 @@
+{
+ "slug": "electron",
+ "nombre": "Crea aplicaciones de escritorio con Electron.js ",
+ "id": 3769,
+ "imagen": "058b0c7c-aa2f-4d22-902b-0abbed87f4cc.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Configuración y prueba del entorno para Electron JS",
+   "descripcion": "En este módulo conocerás Electron JS, los beneficios que tiene aprenderlo y las aplicaciones que han sido creadas con esta tecnología. Aprenderás también a preparar y a configurar tu entorno para la creación de una aplicación de escritorio con Electron JS para poner en práctica tus conocimientos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso de Electron JS",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "3wUl7KC59o3WR2DN88LyffSDbPVxPUW9GA3BdKdYMpgcQXFIvWxZqwauWi7osAT7YONQR18G6rvtuwKsMzYqIRA1Tbt6F40sDjAzs_tiDHPUwqgpHxeauNbDX1P2aM8hSHaRCgJm6KI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es y qué puedes hacer con Electron JS?",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "tYEPu0NFwmmuFfmKO_v_3EpaNzqWDuDeQ2W6Kp2fFMJ-3PkOfaDY7GmuS7tIhd9hpLWabl9aZ3dv9D1t6xb0pQ-Da-7FTRuA5CAidcgVnZB7ihI9lnXQPwuJnS2wd35wED7Hc5K6NHk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Configuración e instalación de Electron",
+     "duracion": "0001-01-01T00:08:29Z",
+     "token": "4_ZXJ_9tZT7hAQk1v1vMOtwt19LyrsqvZkWdToS3r0bNvcY6E-ugfIVuzxRVJqKpzBFm4E4qz394k7dYKxo9dqoFG6WazuKvNh8Magh7-W8HLZdnhObYCJ9tJMhXpAhEiO6HuBqtcLs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creación del Main Window (ventana principal)",
+     "duracion": "0001-01-01T00:14:31Z",
+     "token": "cnZTZ3NJlHP_XIMEfk7twszg8G0pAyeyfjpIEd9_z0BCJ7nzcZP5mLJ0V7h8TufArXMv1Li_1oLAR2c3AELQt54XHdW54vCN_Z37XEkO-Tx9LzS3PVXaUQF1q0RJMdr1E9y0Pg3M008",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Personalización del menú principal",
+     "duracion": "0001-01-01T00:14:32Z",
+     "token": "oc1zAFssvfRKdUHMEqqT-QZKsEiU1jDqIu26mffHHDZVGQvybSEA1Xqb_6T42qnPaiuVzn7YAmNBd8NtRctbv0nbJJzKgBXB0By3ufhMAFql-04w0HOujZxhwBkCri1tFX-VzjfisVk",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Creación y comunicación entre ventanas ",
+   "descripcion": "Una de las claves de las aplicaciones de escritorio es la comunicación entre ventanas, en este módulo nos centraremos en aprender cómo realizarlo con un ejercicio de administración de productos con Electron.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de Home y de la ventana para crear productos",
+     "duracion": "0001-01-01T00:12:02Z",
+     "token": "mgRXumlN6QkYrYzYr4xwicNXzkPVbx6uy1VylTj7ZBBb6lrkov7WZaADT6PPZmWqFPMO3z8ufAYVZ1aoym54Wr-PTgS2916NkMc9iZecl-aPK3uWvtuz0MnpQEZWo0ytuwHbnWJhkLk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Agregando Tailwindcss a Electron",
+     "duracion": "0001-01-01T00:17:25Z",
+     "token": "9soJIZAS3pxtb2OmffjGWK8WKp79ZYIDjM4-fq-rFOEIuza_fEzv8i3uNp3RjLwW1iFfDoq50kEcsYC1yJxld5eKAw5hsveP3jfkjSV10YfyzmU_H1uuKR5yZrUto-Q1g0y7-7_VFBs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - ¿Qué es el Process Model en Electron?",
+     "duracion": "0001-01-01T00:16:11Z",
+     "token": "7Rq3QY7dJjjIfbckVZqXD7G311qm21C-bWwt1arxCyYrs6MwEx7bxKMJWaiF-61swQR0vFrJ_n1E5XyIq7xmHTvblRF5Wg63MA4-VwIhDqEn1kT0pExAIJc3XPpPWkag1OWKFW4vMGA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de la ventana para visualizar datos",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "c77tg3iDa2kvKy8m9IVopVRjXce6el-YELVYwy7iubNUpcyZBaVWvup90EHRVVJE22KVsbSK41RRaYt7FdoC4W_QHu1Y32QdLUyclSdE_1DYIYaQ7PLvO0bNm8ui_1fQWwlxDJZS4Hk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Renderer Process - Enviar productos desde otra ventana",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "BJsCFdr2vkrdl24CJ5yv4NqdQNstNRj5dkg8KXQEMBGPsC7HjeiljSgu26zgHHpEfh4b8fzepGySx-F1gv31tirRjFKytgfIOFGluKEX_kbKcP6o-O60OR0hh3BV0ogARI5qCkyRujY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Main Process - Recibir los productos  entrantes",
+     "duracion": "0001-01-01T00:15:20Z",
+     "token": "Agbo_DTiPVokO7voTY2dhDPDeODVyLVYptuh3fXJfIrMGIcU2vbWdI15iCOtT9SAthsin4DPzvbmfqOK1k788P_BIfv1I9ILdr1dF1z9k7EFSOzj1CTGu1es3gU3J0XHgHdPUuJhIkU",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Persistencia y actualización de datos en MongoDB con el Model Process de Electron ",
+   "descripcion": "En este módulo integramos MongoDB con Mongoose para que nuestros productos tengan persistencia. También aprenderemos a actualizar los datos con los procesos de Electron.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Agregando MongoDB con ElectronJS",
+     "duracion": "0001-01-01T00:07:12Z",
+     "token": "t_DcEMt3NUwwLu1VMyKyKqgvFfMi-mfyDcEev9hIe2O3QXPax0kIiQXV5k6RunLYoky_IVn3dljh9jL2fTCqKLll5BzMg5OUY1WqsL2yb2RJ1RjzuD7Rcztzcm05SzZsgxTrXu2WovA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Modelo de Productos",
+     "duracion": "0001-01-01T00:06:49Z",
+     "token": "9t__mKT0WDkK_kibZeRNovLCgM3jV6Xj9_Tti3BSGM8gZTUIaoV2pbWDT9YVuCarspiV0hdewVjhldCneSP8fNcD_SNz9yd9pJpv8Zu5YG2ECJztUSXubSGYBkMpOM8DA199VBMjuU4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Procesando los productos hacia la base de datos",
+     "duracion": "0001-01-01T00:10:52Z",
+     "token": "xJMkc5ICJUy9tFYfqH8PyEZLE5jZ89-UaspnxFJbKDMrblpeESqoZvVaBXIB-w6xNjr4Xo1DpZQ_FDMrAtK1iXtXW1WsGnd-bg9sPMCYYX1Lpm1OBAevh7OpjuuEz90vb0AvMsTIrDs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Visualización de todos los productos",
+     "duracion": "0001-01-01T00:18:43Z",
+     "token": "gH-s-rZRyOZ9Fq8W_cxHGg96QrSyZbGEYmmVXtkrdw0puXgUpeUp4yY8RZbTAOwBzNk4h24rbgtrJA-IfCJaIvfdR6aeQlk8VBy7nXWbnyShVU7-v7ufYEZnK9Thc3GgJUKkq2TBIeI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Eliminación de productos",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "a0rGgz5WVBMF4ZsbhXoNS9JQVKVqvTp8QeD88K58Rc3ScY7vual9iRZbSWSdnfLaRLpn_O0P4RFvDuQ76ZiGZ9ySr6L55CzC47vua0fzngxm4pt2znaJ3uQYUD_Bx-JhQ3hwRXo2DFc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Actualización de datos con IpcRenderer",
+     "duracion": "0001-01-01T00:25:31Z",
+     "token": "Yfp5HwsTBibnFUTOFJFeOCIuqeBc1qc1daq4I0HP0cR8Bmp8lH3q0hse4XqMiETO0QlKPdvee1KYcev3gFb6hZz_gOBdSFB6RBeY6IPLOjLa2Y7gQ_HbQCfWwR_J59UtAK8UbuTufK4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Configuraciones multiplataforma Mac y Windows con empaquetado del ejercicio",
+   "descripcion": "En este módulo aprenderemos algunas de las configuraciones necesarias para poder crear el empaquetado de nuestro ejercicio y también aprenderemos a trabajar con archivos estáticos y notificaciones.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Cómo cargar archivos estáticos CSS y JavaScript",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "xn-1vRiwEP37NpuangFadhvwffs-SthEP49aw225ezJonK7qZWRGI-hYKW1yGiLppXiJ1ofYw0jw74XQHq0AoYz-MxfnpESu-Lc9ujPyoA_hlKHCsEQEpokK8uibo3OMhui7syTDi7k",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Configuraciones para Mac OS, Windows y Linux",
+     "duracion": "0001-01-01T00:16:53Z",
+     "token": "R9yOmm2bzccGvujbMh8Udr0ZPy8HGzBOAwbVZ-huoFk1TE2QHkZ7l6HC2jDEEtCRK9vZ4U43_Dc8CpdczGFp2MfS7iSIKHDyQNvECclKSeS-3sqoOYAPxWXUr1ggfGSYl_p3eFRwjHk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Notificaciones en el Main Process",
+     "duracion": "0001-01-01T00:15:04Z",
+     "token": "taLXOC55cReOFv1WfwbD4eIESgWdaN-p7kDxpnpLYmXlqsP1oImCjvdZYuC5NN9xZTXLPzjfbt4xxlnVwU4htZ3TWLpXh852CfDb2XGqahbezkwO9Qgr2DoCthM45kPHgw3Snex3SCY",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Empaquetado del ejercicio (Electron Packaging)",
+     "duracion": "0001-01-01T00:22:41Z",
+     "token": "0KiZaNFfjyykYS6iUGpBFNgBHIftUXdp_JKO2ocbGvvhRnAq2Y3Oadw-Qr9wEw0mG0Z7EOGqPCCqK9NjcHwr_3SNeZXWwCIE0mm6L9hqbS5-9mUs4hKmuH4hkc4DYp-bvqkRosONvCc",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-11-21T16:59:26.944438Z"
+}

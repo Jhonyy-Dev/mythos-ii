@@ -1,0 +1,141 @@
+{
+ "slug": "mlops",
+ "nombre": "MLOps con Python: lleva modelos a producción",
+ "id": 10633,
+ "imagen": "f72eac78-8561-4141-be35-6c97ac439914.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Configura tu entorno MLOps y registra tu primer modelo",
+   "descripcion": "En este módulo prepararás tu entorno de trabajo para comenzar a aplicar MLOps con Python y conocerás el flujo básico de gestión de modelos. Además, utilizarás MLflow para registrar tu primer experimento, guardar métricas y comenzar a versionar modelos de Machine Learning.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación del curso",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.2 - Qué es MLOps y por qué es importante",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.3 - Uso de MLflow en el ciclo de vida de MLOps",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.4 - Registrando tu primer experimento con MLflow",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.5 - Proyecto Final",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:02:39Z",
+     "token": "vOynugy0EBPYmWNkgYUN52X_JLYhEShB1DmzCEPiGo5Q6jfBXG4RhDz6wTiGT0HXAjkIPhWlpStWwVH655xqOj9wl62wS3ujTrZip_zSgxJktSH4Hqfwz3mYcx49ovcFOConci6B",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Tracking de modelos con MLflow",
+   "descripcion": "En este módulo aprenderás a realizar el seguimiento de modelos de Machine Learning utilizando MLflow, registrando métricas, parámetros y resultados de cada entrenamiento.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Tracking de Modelos",
+     "duracion": "0001-01-01T00:09:33Z",
+     "token": "i54JXFKJs_i9jxFFHUStctHyqyMXhuti6qokXtLYsXgCTr5waq0AMcv-wg0b6bN0jvKiqQKxkYCqKguMmoHn9ScQSPSm-tfxsr6wBP2ESYFFkK4_6x8ukeQnAeEUL7JnCWfaGQC8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Métricas e hiperparámetros",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "yeqCqNlBxFCg7o_ufK0e9Kp7-jh1CdbUzQ5W1xwRQs19w4-B6mejj8Y7UnvqEANp5NCqZu16qLFZE-hrByeQVoLid8DR8SxUUl026yt_q2v3gjLJrWnPur45qXCYag-0Xnewt-1j",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Optimización de hiperparámetros",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "iNdDWzpfWoxPJ1ocC-KI_BIKk7wfPuVpCtl7iBhIhpcQ_4nkRk1xcOasnVo00M4dHXSbszNIYgUds2vfad6BPYOmgesdGLLG1ytpEmsuj1EEBqVqp99sBGFY0LRsV8wLjSwspE4R",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creación de experimentos",
+     "duracion": "0001-01-01T00:06:50Z",
+     "token": "c6-E4GmhD2fpOanAX0QDM6MoxoHVMEjNPGlpTLNS2yX4aZPfuhEm0hGzTtUth1MCx-QYorPh15bfen7lMx0AQUf9W6jyPfAgfPG8oMwttYUhUobnNyBARRTx4z8DEJg0KdAnI1ue",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Promoviendo modelos a producción",
+     "duracion": "0001-01-01T00:05:41Z",
+     "token": "-57el8fHIdlDP6VsShgV3WIyhSMYq14VOiBYh9wROYmt9bz2WE0ZO1SBJAN3w_VNB_J_QYKjpmcskG69_5Lt8SZEBVU5ftZ9bm7zbfrEyu9C4kFVlPVluoSMKik338MdK8uKVKKK",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "5rlql77zSXDss0lGvRCopCTgUSNX4sLB1GOnKDmINAgq14Z3CUrMUABpjiklQhSh1E6SV3teSIh26UDVE49-I1tPIG7mNVzE3lTZiYgC8xs23VEM74s_LAHV9WbSn_3GM9l4KUbw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Despliegue de modelos con FastAPI y Docker",
+   "descripcion": "En este módulo aprenderás a llevar un modelo de Machine Learning a producción mediante una API creada con FastAPI. También integrarás el modelo registrado en MLflow, empaquetarás la solución con Docker y realizarás su despliegue en DigitalOcean para consumirla desde una aplicación externa.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación de una API con FastAPI",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.2 - Integración de FastAPI con MLflow",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.3 - Uso de Docker para distribuir el proyecto",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "uGw0tMyHwNkCE0pLfPLsO_BVZK0x64pRjp5GSJtWVn0htMLyVlFMf_Xr6_-KBd1Cx6-PAsz1xQyhYOIkTXWU6F-3r-P7ArokHHo7hgcDBNrLmA0H0zUvD_M8xmXAPWpYUjmoKuz7",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Despliegue del API en Digital Ocean",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.5 - Prueba de consumo del API",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:42Z",
+     "token": "CV6i1W2q3Xft0b-owCdT0SgPhYkllZO-8zkUA2mekRksCobesv1B6hOIwKvl6J2a0x6vb_OrySmDRkXgxzPGoPStqKfBDDR3IwyfY4av-vXWXEbiasKgJWL3fFzMMttqe1V0-bJz",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-09-07T14:30:20.129719Z"
+}

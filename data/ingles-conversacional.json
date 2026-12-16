@@ -1,0 +1,235 @@
+{
+ "slug": "ingles-conversacional",
+ "nombre": "¿Cómo conversar en inglés? ",
+ "id": 4330,
+ "imagen": "a548d03b-1b82-4412-b630-8c9841986470.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Perder el Miedo a Hablar",
+   "descripcion": "Aprenderemos mucho vocabulario de la manera más sencilla posible y nos enfocaremos en perder el miedo a iniciar una conversación en inglés.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:03:15Z",
+     "token": "QykKSoqurhswCCipygGLzvXddHl1Zdivav54lhdMMr9Pts57mHAetZcBLYSP3dGqk818gZwMc5GcH41tyLq5GvufxUbW6cO8N6hL-5ZZXc2sDEYJK1T0fPeLt1iP6ILiTvZhGaEEW5eZQLAHTVLF3TjTJWRJ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Vocabulario fácil",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "3gkSLyhxGXva0z0FyjBR_9myNkRHr6W9AXvm4JuDHvsHAi1DYcFU1PcvwqrmD9I95kUxSy7tsVjFDk7B8pgE9XWIcQPpWF-D4ozym9kLIZhB-mcJVuG6ZV-e6BWC5JPq1g8146PSmHa_LPWkXz0HA6BklkNe",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El acento no importa parte - 1",
+     "duracion": "0001-01-01T00:19:41Z",
+     "token": "QxUSwBf_X8xRvyQFDZou-fv_B4bVdo5_HFNPyoP8cq9bzzdFGKG1uIfcFzlh-vgXDZpHtoq_Uck6e2K5QaaYA4hXxZrPd2tVq7Kr6KuWLzlpz7gJYFL34gOG6YZ-jqFZyGTcS3cQDHSzc7kVR2nfcz0MsusZ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - El acento no importa parte - 2",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "4f-7FvFAbUQbiBgG9hT5W0Pze3x1xiZF_NkQ-MmaZYKPAVoejO9ofiMLMFJRxKxubKC99xLKtxurHu7uXxWQamsSFPs9Jnfe6JzVmmFzQRsltDtfsmH9mS6rQdFAUOpOrjVwcaw7ACesx_DdxH-c93GHAERa",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Haciendo nuevos amigos",
+     "duracion": "0001-01-01T00:16:00Z",
+     "token": "QVTP2FUMOoRThfUfvYdBt80cwWDwfYxBHM9g7NZMvtXSMU9jT0RV6-VXuNKylRGqmP6b7cEzvV_ZqZwHl96S2P1yXxRYgyqIxOCxFEvpWHb8NMeYVYvU4ee6yuIeGhkt8ithfVMiWDSvGD1_TUcKXLasNLzn",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Entendiendo a los hablantes nativos I",
+     "duracion": "0001-01-01T00:17:16Z",
+     "token": "AOBn2IBfC4nYGRrZ0IW7iDOf1FHWii253r6RD2PZzxvVDjHP9Utcn_DBPbmjiORZGQHQdrnQO6fonklbJ0SHNPrxWOqYyc819r4BGO_0zN76TFr9emUj2Pluk6tgexrdoXNW3YkihDKP48QAOH8fZ0OY_sPJ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Hablando con una estadounidense I - Nice to meet you!",
+     "duracion": "0001-01-01T00:08:57Z",
+     "token": "GLlFCMZ5ErP0Q2E6jS91RucsAEZRezK1SNw0IJsc8m0sqVCm9vGCSqi4jBNUUcpCISp0uMbz5Ut7TwlWfavbHVijF17RrPrKEgwBnHGeQJDGzrL-njtcde_KDNmlRa2GgDJz1RlwWQ1FcRF959fkezH0P8Re",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conversar",
+   "descripcion": "Aprenderemos frases y estructuras para tener conversaciones sobre la familia, el trabajo, hacer y contestar preguntas.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Hacer Preguntas y Respuestas Claras",
+     "duracion": "0001-01-01T00:14:10Z",
+     "token": "5cvyaAA8k2Gd1TDyXDxjN2CQ9_qPXxhHo_VkrB_KKfHAoQmvVK06fAISoYgJnV12vjTK38DBtICTDDoHNahRz5LFejmbz4S094Edy02d1kj47PuYbkA9gP2Xr04BqYumA7viyXKy83ru2JoLCYEy8S_n0d9l",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Entendiendo a los hablantes nativos II",
+     "duracion": "0001-01-01T00:13:35Z",
+     "token": "gwwpW5XoAyV2Avfi3hrhr6yB7CCYTOMfLWXC8IKXaSIH_ejJsBwjgaoF6hR9jpUDuMbSTgJdj1HBN4tmmlfUczJE7M77afpd_4RZUFSS13uf4CRtAIqpx4X4iGNMgjBujv6IoAiecqWC2VRJJz_JOE_XNCTw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Conversaciones diarias",
+     "duracion": "0001-01-01T00:19:18Z",
+     "token": "jZ6JN9W7MRvef_a5nhpVIsyzqFLWWkXSmdlPfXljHNt5eHFyIY6PbL_RccwJTZ_PaShJH4XF7-m8lDpYE_1QaRKNVy9s4FASWVkILpwcXjgmE8wx4daAOT5iCS2xXRqOYz1xukzFIeao4U9Nozo9jsf8n_o5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 . Opiniones",
+     "duracion": "0001-01-01T00:13:35Z",
+     "token": "99ooGo7ovWdJC_U__9e9YEpePAN9lBwaZtSadGiNI28CNNzWqhStwWOnkY7WFCY1S_wxTUmr-A2-Lss8LQW1ApAGPo4jr6Zbcxibi_1v8hILl9tcZFJBcKKUh3L10tAW-W-2xzmA39M2l5TvJWXqsSGnvdSQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Hablando con una estadounidense II - How are you?",
+     "duracion": "0001-01-01T00:13:50Z",
+     "token": "aXjknWxHrU4I8osaJ15QCthglkliT43nmwm2yP27xM5cm0zBrFFjsUgJlcODbpSFDUJzGOnO52CXAyZU40XyGJ5sioGOERyUprYISM1BG-7Bsp98wQfTY3yHrGaHGFZE4Ac5jOX6CAnM7rfsiDIJW-yjjfok",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Gramática Necesaria ",
+   "descripcion": "Nos enfocamos en los tiempos verbales más utilizados en inglés con el objetivo de estructurar nuestras oraciones para una comunicación efectiva.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Los Tiempos Verbales Indispensables",
+     "duracion": "0001-01-01T00:15:43Z",
+     "token": "qCJ2Jz-dUrdba7TQCLE4wN4piowE0vgdpDx0wFSVAfjaeMzqhIrmLcKHmgaDf32EFy-bQQ78FlrM1Ca8pGE6AdrgNMFqR69xabRCL5dlIBAEByBF3PnURETdLcgOzrLIHfaBVVuClb09mKzIyOaY6HEURcFH",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Dominando el pasado",
+     "duracion": "0001-01-01T00:20:02Z",
+     "token": "Si3Bf6xHlxX0P31_rishuIIH9k13JdRZfrAPQ8plah5l1cYCTnoY2THz5GAqn56XDf7YkV2-yB4I721_aJCcKtln886rpf7A7TTCwll19bv-SFa5JNVB0KhWYmi94-l9PDxt6m2tuHxMhlmBbTYJQ9fVUJuf",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tiempos Verbales Útiles y Versátiles",
+     "duracion": "0001-01-01T00:15:44Z",
+     "token": "5vUEfcv-iOnjGkxQFEwpZb7shcLmumFZH5SYlXysnCe9fW1D237jmsMmKdYTvPVweq0rsdVzSuBCyAd5FhSn2CXxizhamkqzhIqJWJIDAYjP17Ta7TnqKxOU0gc8todPg8VK9hOH9Lpl13naQ1nt7cUIBCPD",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Comparaciones",
+     "duracion": "0001-01-01T00:15:26Z",
+     "token": "Vc0ON63Ov6IwAPhDQxK9FZkiYtwggeYMyouSXWR0AL1fMCTB7RDMGvGxZzTfxfk7pkLMGBV0BoPVllFnBiSHUL_6h16UDke-muyldUC0LKJZ5033ANwHzP0zZ6Wl3dj6jOj4VoK3xwQKK-tIXaVzl99Sm-32",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Entendiendo a Los Hablantes Nativos III",
+     "duracion": "0001-01-01T00:17:51Z",
+     "token": "a4KskKaQE6LhgpGew70rtW7-KwzJE9A44K1nPRXYTY-u6QlM38xrkCsjN_UF9_i9mTAnwMN6AH8hI4caI4bB7ZUtF7eTemyxxiplql4yJoIZexg6N69EPqI58AAaRa9ltFTLn5NMJLJn_FgM5hwgyipALLwU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Hablando con una estadounidense III: How was your day?",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "P4-nN3Y7QzKD7rXFjVc95oWxMO_IOhs4UKAfW9EAM18W6uPldvuBBKk-1Jpz6YWarkF5CXMSs1mPMjd-tetbGAcCwmBDPB9sDsNLQAnRQ3Z45aLChsdp6n_F8wFnTtKmGNOdQXJbzS06sOyD_SntVW7mUlEm",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "¡Vacaciones!",
+   "descripcion": "Nos vamos de vacaciones y ponemos en práctica los módulos anteriores: Preguntas, conocer personas, proponer planes, los tiempos verbales, y contar nuestra experiencia.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - En el Aeropuerto",
+     "duracion": "0001-01-01T00:12:41Z",
+     "token": "Qwfp3Y4iuNpKy-xtj1DRHGo6LqKQ4xCD7WKp6t8t4iVuxyds7iFSMHe3TvTTSctdU8Xnx3K3uxtirIrrFkm8IwwJhQGtP9aGJwpcd5avVVbOToBU19Tg-HhFLh5_WpDDelxbruK_FuBl64rrMY4cqilJJNO9",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Guía de superviviencia",
+     "duracion": "0001-01-01T00:17:16Z",
+     "token": "zTVqTsGgwLjlfoWxJSaLN5760htJ6E38RYmWOTzNqS7BI6XpxcFbhut4jPkq1lxMDzlD9OyIfmaLcm6O4TWAqsqCiOcN9u9uf-2Y77u8uzyVPZ3U75Or6GkxDBE1wLWN8qwhsM0jymfTgKM-mgCNztW-Sep2",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Pedir comida",
+     "duracion": "0001-01-01T00:17:05Z",
+     "token": "84jI0uOHfLBHT35UpqogHaDWoCtOOw4WXF-JvL1b7SMFy9dgBZrqic-OCx9VliS7bc6QmKOAvdP7wGCsfD6k9Aq2BD9OwxuiENW4o5AsqkP1MJkhRiwBTTDCEXs-Nf9JvKT07_LMtaylmNJoT09fEOi0F-XH",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Entendiendo a los hablantes nativos IV",
+     "duracion": "0001-01-01T00:16:44Z",
+     "token": "BzsjfiYiXPCJ1usE-IcbUE5_dBEJUzu4n87Nz_JajlxxTTMDSDVO1m33v9qK9RuPzyRabgSp6HuPuIJ6jc1vdNFrYdT7Pyv2Nb-koCsQtGNTUHYh3SB1dyQ5JqJKHrcQp_strAgyng1NmDsV-7OlbYbFYbxU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Hablando con una estadounidense IV - How was your vacation?",
+     "duracion": "0001-01-01T00:12:49Z",
+     "token": "1xr_BFGyoXWqwmOFWZj44e1PKVKAp36vrMXbZ-JYcDOv_3CrMt_o90yIUJFOtVJ7YH9nlQ-5Slo5IPyAVzZHdIfdhKTTWmkwXZaeBzP9YJmPwIOBOKm6hjDvRiGXATbiTMrjfbBenm42EHrd-nXnd_JdnrYs",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Bonus",
+     "duracion": "0001-01-01T00:20:02Z",
+     "token": "Qonf9_rz3CY_I9J2BRxXxmP1IRh6AqZARlniPU07zIgo_t48dpMOfFXIerhz0HeKRUnFuYQZIaPnSWbdOemnf9i1ThbVJH6v9lgy0qzDOjWXp0GsRooINiH8ZVkxpQIpY8Z7HjFfv1wEch3ERQEUp2IkFd-I",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Encontrar Trabajo ",
+   "descripcion": "Fin de las vacaciones, es hora de buscar trabajo, hay que redactar CV y prepararnos para la entrevista.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Cómo Redactar un Curriculum? parte - 1",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "WVLVFMgfILtX1w3AsmjuvhhklKM40Cue3L395p6nFxj-W80WkQcvBlX487DZUWyMKxMucDxpfuXU2yRvXGanDDURFbs4BGyZIgvkDyG5PAmSa4QfinExzmvNbifAHrFRHnTihjCJgJeXoJoGHNxS54InJEnK",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - ¿Cómo Redactar un Curriculum? parte - 2",
+     "duracion": "0001-01-01T00:13:52Z",
+     "token": "q6AWeUrdt2ef-0Ne7HrotzOt-ZYto-2Ra7cNMNKGhGLffkaUWhNiKpb7GwBh8bJNFc_ogp72fwzUsPVvw65Ovlubnh8BomuE2ZloiIYFcdhQTTeVFB-yLn2-YfLAkcWZ0SXIUuaswD4CyjnSDZgoec8Whsmz",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Preguntas Personales - Entrevista parte - 1",
+     "duracion": "0001-01-01T00:14:44Z",
+     "token": "UhVLWTWlRSYxM09votUGZ5b07__sUsllgZSR4YsCRUeQC0IQTaNoT8fqtlPWyu7z3gtS2e0rATSTTmvYs-MwfMS59P0iS3L-bv9Lsn7qwDFj8UGGdr0b7WxgZocEYJgVRF0uTuashWlsy3wg78UhoyspgRT-",
+     "vivo": true
+    },
+    {
+     "titulo": "\t5.4 - Preguntas Personales - Entrevista parte - 2",
+     "duracion": "0001-01-01T00:13:06Z",
+     "token": "3yULQpQ06VdyrJ1TBUFaGKQnbZlzZjgs6NzRKIwfmZxA5k9iDUwbxGaV74cnZ2i74LZcyx_a4um3R6CFiXaGn5CkdjHwDPpAxilafgW_VdfjtgtdDCdwYY43QeXGYVGHwC4-qsK6O-OUNuqNyQ6f4bst7Ebk",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Preguntas Técnicas - Entrevista",
+     "duracion": "0001-01-01T00:11:07Z",
+     "token": "SNyh0FjvR3_lSof-oC-CkdQj2B5biQpUxKqMGBRN1ZmKj4gMEQwQkKB7lZDpe6oyZNCWRw47-YezQX10UZmmFrbJemT2ZFAukqWZ3Xbp2awOex1nZDHF24Nds-BKNwbLXpNQqbWwO-aVhpwyD3KjjSXoTou8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - Preparándonos para la Entrevista",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "JExVGNGkbdhZcb5y7vuHEz5z4n8gJ4XLUnJL5S5Qrs63N7PS016rcIzxhHLvGK2eLTNEhXZmQrZUacwwpfxHkr6TFujFo8peIioj6HkLKkuNwMDwsckbQM4rTdJ9RZ-Utnm-aYinRH-Zl6AQw2tf2Gr7HNlt",
+     "vivo": true
+    },
+    {
+     "titulo": "5.7 - Entrevista",
+     "duracion": "0001-01-01T00:14:25Z",
+     "token": "kyU08J_ZlwGyP2M64aj4f_EDqMCE8tLy44Y_3vGq7ppAc96mVaYu5uL_NJaHURWdOlEcQ5kn2-LLlRBR81Yphaz0oneIXHQWzLDLQHefY9jxAQLzRdaHP9X_W7HRGAhvE3xwJ0D_luYBsN8PWs3tvaY3xWev",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-03-30T13:20:30.967684Z"
+}

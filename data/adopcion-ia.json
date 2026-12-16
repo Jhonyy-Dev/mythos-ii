@@ -1,0 +1,151 @@
+{
+ "slug": "adopcion-ia",
+ "nombre": "Adopción de IA en las empresas (Gobernanza)",
+ "id": 10303,
+ "imagen": "79bc95a8-dc2d-4392-9569-bafefa99cb49.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Estrategia, Gobernanza  y Decisiones en la adopcion de IA para  Empresas",
+   "descripcion": "Resuelve las decisiones de gobierno clave para adoptar IA: qué datos puede usar, qué decisiones puede tomar, quién responde cuando falla y cómo cumplir con la estructura de tu organización. Además, identifica tu nivel de madurez (establecer, escalar u optimizar) y define un modelo de gobernanza con clasificación de datos, matriz de decisiones y lineamientos legales según tu país.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - IA gerencial: estrategia y gobernanza",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "yqL25hCJ3f2V5qiqmv5udP3u_jo1KiGjI9sWSMkWLZZAUYQ5E1dMZeilD3gpmyiuFDX_OHlBvY4utCO4q5YeHy_98Yk8z5m13YzsJ2ppkhVDeJiO2a_RVm8FvEWLyr-ChqfnKytdzR4ybXRI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - IA gerencial: madurez y adopción",
+     "duracion": "0001-01-01T00:05:36Z",
+     "token": "Y4o3MnMh0-raEpx6APSoMm4Bp5U2F448tx6_UnRlKa8ocvhzsU2tB10uxapCtWJUk-5eFXBLoBuBWs7ch4hKWUBrcK-lUn8dWNS8AV1ogpC9L9-P0FlIGbRcI4vorxikpBLMlicopgA7CAed",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué datos puedo meter a la IA?",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "LvnIQW3TSJX_8ELN0HTvXhCi_dz81DinmnFeesTov6mNJ3vmcux96dfbTjEz9slw-E-5ph2lDP5NJAGxES7ga6tf3XSI3iJUcz82TWROEBnI32uQ3AEFyY6S4aDW8Tt2M5CV7GEX9evREX7w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Riesgos y datos para adoptar IA",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "KxGHyhQkRar4eRuKXVtvO2Xq8ihqt4TSeK1jjWNhVxpefMyRB3vuhPN4KKfzR0CpUKlfCYyAMejJp9wcak5S17Kur8sqM8XpDPArRHzKrdZHN_FWljV1RBionRMR0eVNzfp3oG6Wd4fz-lVJ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿Qué decisiones puedo delegar a la IA?",
+     "duracion": "0001-01-01T00:04:50Z",
+     "token": "scjuiPtXb523IBorVWYJEeUZPjXhBqbz4iYVbCsZQDWOkSBokTr9t3SvPKQTN76tqq2iDSaD1c8Q-8SmEbVF7D4E_pQfl0i612g47UNTAkvWKQeiqmePV6mOvm5JQIN9uq-yWJH_EdoAyGON",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - ¿Quién responde?: responsables humanos",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "YX142HPFW1wOBVqXRjnr6oXEkM9Ky9qK6U-cG2F9KsYc-5znA7Z-jy8VC9-ECTxxH0d5y0sbf2FXBvc1TyN1V6B31UHvyERjFagKx1H4c3b-SA-IaIwwM5NZijcP_-3ZlIwM1OrvoLYwXEW3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - ¿Quién responde?: comité y accountability",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "ko__s1oos-r06r6WRgEUoOeKPwCA8dYPqR2_LhCQgoPlI86_eYj01X_n-F8vWFcu1ABbfNPvYrpi9g1ZfUOKOBWY9ZYAvTuP7d8MDKLnHTmiPXXEV5P0wAbafSkwDq7Z8AGGzT3MuMa4h_Q7",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - ¿Cómo se hace cumplir?: reglas de uso",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "Q9DdQCtmgaBTFhAEppnbRBXOCYm8K58rDYtpYkiv-OUCExUeSzVElrrmY11gxbY_H86fM44juhcKsZsoBVV7lLwmaqJFg6fzEHyq6nuopqkUSb66X5rbkksGN93md_VqoKFPXjxZ1TmtayVI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - ¿Cómo se hace cumplir?: transparencia y auditoría",
+     "duracion": "0001-01-01T00:06:59Z",
+     "token": "v2Hh3cWnY5-I-u3XnpcCUo1MOLDeK3HvyvasoBJ4gdfwW-gDIKikBxAw7rs-WbztQ_4AaMBtvQDw6ALZ_pIC1H6qAMzRXsq8jlaTQU08XI21zlTO-ACUFUGoUdJizCjBWn76jwzdemZM3e9h",
+     "vivo": true
+    },
+    {
+     "titulo": "1.10 - ¿De quién es lo que genera la IA?",
+     "duracion": "0001-01-01T00:09:12Z",
+     "token": "vLSgP7QOheCJXkQCf9jKFTpQVqcvZtb2q186VinCz2yxLq7REMpgbWOk0vPTN7tYC3djNB0tj-65WSqi7hP5k2fb5zoV7qy8lCXhQFfrjj_IZ5GLsaNJ7Azayj4KKthGL43J6lJo2q9Vxv-G",
+     "vivo": true
+    },
+    {
+     "titulo": "1.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:55Z",
+     "token": "MezCBYOc-OvDxagxrDPA75f5O22zOzZhoJBCiuhe2IUwdZknfhKcIFyyjcy1nEFIrx60etCZq2E49Cn13P6Sp0JJN2HlnhkEZgde5rZiG3DMTTRZVJ1v0tmgX_kMWIlVUhhv-sXjkphD1B8x",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Habilitación, Priorizacion, Medición y Sostenibilidad puesta en Marcha",
+   "descripcion": "Convierte las decisiones del Módulo 1 en un plan de adopción de IA: prioriza iniciativas, define KPIs, presupuesto y un plan por etapas con responsables e hitos. Además, aprende a gestionar la resistencia al cambio y evitar la dependencia de un proveedor. Como resultado, obtendrás un plan de adopción con portafolio priorizado, KPIs y presupuesto.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - De diez ideas a un portafolio defendible: Criterios",
+     "duracion": "0001-01-01T00:10:51Z",
+     "token": "JjRgdW058l3i7c7kInYPclAvIGqdiq_XxisCXxnEUxI3XwS5RhlM1Zy-FGhXWHOLbgJhBMp-3oXVkXWuTyEpCy089xfxdQ_1EnD_tv7sY3QTD7_iJg9wuzHff0F5SzIQ-QQnpHOjuub0Ra0R",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - De diez ideas a un portafolio defendible: Decisión final",
+     "duracion": "0001-01-01T00:07:37Z",
+     "token": "fAsVd5eUw0HyZo4G4NqSEA92065dWbN9nyiIsA3o29_9FJ77jC715PW7LpDBhj0ViRJzA6XQUENn4q8ijZtZnR4AOICYJVLPPaYwiubuHdKai_zvArUaSU1wLTD_hAILYjrUvZKILOuqIosS",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - La gestión económica de la IA",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "4AgzIwxUC_6-ePhRMHk07PcUsPBv2EeQMbKuOgDVDWRzmLoUI6e1SGeapse5T93HS8p1MpEufVuVPZdvmIgTAilWbl7ENU_m3szxZK8RmPCkObuJZXEBWY_ClqMaY8LQHN1mSy9XygRIsY2o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - ROI que sobrevive al CFO",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "K8E0T888quCB0bAM8cTlTe8TADvsSx7T-HxJSuLUnKaSUPjkIWXhs05zNvzeHbHQgRn-OqArv22q306jZCoDbvyAKz47gDno89zoqATjfmsnUG6Gl8-b7fj6Oc80vAbbE2PAwujuTT7-VcF2",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Business case para proyectos de IA",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "fcJLI22JvKdIRRFtt5KS1jCgZ_PmyrYsBf40ipSCCUSPKCsP4XLmGGWKpHKW8IDpQejj47sJWskqUf42dem242W1A58vYotdYxPTo5qwJEI3WnICyWQe7D9unBf6wwUdM7Zy0z_pr_TGqkZ5",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - El plan por etapas: Implementación",
+     "duracion": "0001-01-01T00:08:51Z",
+     "token": "t3mzI0wHxAsP708-HtOj8DHaeo4GSflnkEfunGwNsQDY76DiTTeiBsQ1aamWN8mdgYixC1VbHBSTjSer4XCovhJ991mN2MrTAXNggA3B0Y1trBlpgy1i3D57QnbnNXOSx0_nCX5A1H-Txze_",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - El plan por etapas: Operación",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "EQKQxWL9JPnXlG7Emricj9-iBsghQJ0GpDaq5eNFeUl_L7IIkcTMWt4sfqf8NUQAJNP6bVnZTois-0n-jvzl-s5jqOQK8UU9xHFtmqgU6PTRNMLpeurEexb1aUck10egFwMfLWmKlSdHMgw8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Gestión del cambio",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": "SBNLDVNIJZGw2EIzq3VJc0pFDMNup-Ldc19y5IXneTN4lSY4hwlvtbAT6ZnCwQIUnomg-au-mP1XdiqsVHdxANfXzmbR8GL7dLyqOpP4w9D765IsAy2KktvNR5lwSlyV51MqiC_AsHf4uB8g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Sostenibilidad  y ser tolerante a fallos",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "k_3KyEX2d_eAcu3x0rPBQ-RDICFRtqawKze3kFHgb8kvcANPosPLpUK5EK2PTiFWg_oqxZ32KwOwkWCrXV1XVXa0AXVRyZgeQGzeypONHOiTFkWez6DNSzQhvxSwdzuPzydMIltb40P-LJ_R",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:09Z",
+     "token": "DucH06rSO47_HWskEKG5A5ATpudf9kDkfvdgOhOc0UnAnz3LS4fhsE2T5AC3ir0cjtPvOoW5--yn38mZtzlkWz90KYvOVrAvie_yS2l0e3LhgtLwUaJZdsnEx6iaeh-tGiD05TCKj1nbnSjj",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-07-07T17:43:42.721835Z"
+}

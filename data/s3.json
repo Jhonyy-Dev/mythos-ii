@@ -1,0 +1,255 @@
+{
+ "slug": "s3",
+ "nombre": "Amazon S3 (AWS Simple Storage Service)",
+ "id": 601,
+ "imagen": "006e4505-35cf-452f-8fbb-38ad86b3f3e9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Seguridad básica en el Bucket",
+   "descripcion": "Profundizaremos las características básicas de seguridad que vienen en todo bucket.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción a S3",
+     "duracion": "0001-01-01T00:21:55Z",
+     "token": "UqIcXc-NRPLTCnIdCEZH6aEx-IzARdmmIzml83HQBZ5hD5zC-fS0H2d-VykilP-Z9a1ajPv-0CW73nMVrozosFkTkIKm3P2wxYGDz6AfkmJRSTjuD4QH5bbd8JNFVjG-NkA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es un Bucket Policy?",
+     "duracion": "0001-01-01T00:13:58Z",
+     "token": "8zX_dp9RVIU8QgS0Ju86gp_PJok34zLDqypRhCkfJTQZjKjadYAYw_XmH_dtQPOSmmS14jKJzr4zC50Pay5fwZGgcF4kauY4fvwrktp5imo7dHgPU3-N_vCMWWJyADeOBMw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es un ACL en S3?",
+     "duracion": "0001-01-01T00:05:37Z",
+     "token": "NYux94YIw1Uzsan2HtWZykTy9lowlwzk7cvExR7-xf2nQU5sVwE6ikyUXf2_SoowyNpOAMi7450fCk4rqKn4HtCRR_ur2ACU6S-obYvMWJ_6Hr0ERFTN8duxwfCzs1fokMU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es Block Public Access?",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "4k4FWLffFRvPi27iOcNt8iJgxG2hyEt6axZEnPVzKPD3HQHytH7aWZyCZGC3J1ju74wxe-3wJkM2nn4ehSgvNezFX1_2h4Bq4yLjdux_G6Pb_Vp6FXaUbm86x4YCBzXqQI0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Laboratorio",
+     "duracion": "0001-01-01T00:23:34Z",
+     "token": "uHXAWG0nl9jtptXYKtB2aE1et5g2q8dvJzPPtlDMCSY2IVYxFD0KYddTZv4DDU3yUR13lFnuAba4VJ2YMmksFER53-I1xHrxDN_MYK5O3UpIE7LO-DOp7XPGpaRB7bY1-zY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Seguridad básica en los objetos y rendimiento de carga",
+   "descripcion": " Aprenderás cómo asegurar tus objetos en el bucket S3 a fin de evitar pérdidas o daños que afecten tu negocio.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - ¿Qué es el versionamiento de objetos?",
+     "duracion": "0001-01-01T00:13:31Z",
+     "token": "pHBULObCTIFHbUTleqIG1HYf2KaW7ykeXViOif5t6BpK7XjuztVG6VA5DHMa1gfrXslesFtFe7SMw-ImeccNg3-0qY9cqqCx-pjOVevGjhYbtBbIFsiO2VFyLKdNXss6bFw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Qué es MFA Delete?",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "y81WS4PoVJxpPs56H0RGs3mw677H-_FaYeO7LaCJ_Y_VtLJxYzqiWsccT92bqBO4MfIYCYCl2jWCwPpE3VBvdKzNRngxzgFg4wNEt8iYxm8HPt65bhMBtk8KbeOKIrkqGGw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Laboratorio: Usando versionamiento de objetos",
+     "duracion": "0001-01-01T00:19:14Z",
+     "token": "13jKMw3lSzlV06hb8PPKymOK0i_pzvq98XIcetJ8jPspZMQdz22-dlslg3lVfvnZwlsXHsfboTr3LaCfkjq23Kw955wmHtqHUIklg4qg_CYsyPkdaEacgKrpfpV59fCVDT4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Single PUT Upload",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "D7-OAW7n2tCbyxpeWIQYDLYwpbKBp7rwQtbtavbpT8AZpFCJUi1gW_hs04iJxmW_qBwIyVT1OXcgyh5a6lVAgmvbT5Ncwjpc15NFDXDR20ePJlGCuVHOe9UuAQkdKNWzEes",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Multipart Upload",
+     "duracion": "0001-01-01T00:20:31Z",
+     "token": "9pBydF2gmDax7DIo0iRSIEWg_77fiOHYapC0K79t237UxpiSuVPo7fVa9WRmjO6lTDzsmjMTg7XMVxdG0ffssbVO4-YYgcED4EyCNbo8XnTeLrsACdXKOah39-ckR2tc2jM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - ¿Qué es Transfer Acceleration?",
+     "duracion": "0001-01-01T00:20:49Z",
+     "token": "adU6opJWaYzsJWzBOZjYmXPUeUFZm97py1Ay5bmtzI_Ncy3hfd9yPcaw4tC0g7IM1QUOc8QeIUAKdPN8jscMjB8uGu5XhDj-dounEsa0QL-W-jA-gQHg54-tzQog3nHVRQM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Laboratorio con Transfer Acceleration",
+     "duracion": "0001-01-01T00:17:23Z",
+     "token": "QUt-4cyFE9FkAwPIMXVmVTxF3M-ngH0W3O9EGekI4T2G-2QqYPwDFEAhj0bugshZsv0qh5uaZna43uEn_x13gxMdMCPAijWUjZ9I2vkxqhZvSiwfI4u_JYPaYfobByJDACY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Encriptación de objetos S3",
+   "descripcion": "Existe una gama de tipos de cifrados de objetos y en este módulo aprenderás la diferencia de cada uno de ellos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Encriptación",
+     "duracion": "0001-01-01T00:24:35Z",
+     "token": "8sW_qDzwpUcHAIvgOewUpjQwtEaN8kD6yZ2GhDtlRgGdwWGlxfVrlZa1nTWFaMEI4jm5h-hTKm__XWi76N4v4I-lmCh0Lz4D3JKY0w7BtIJASZBv0okDmSBBAosf-CFBUy4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - ¿Qué es AWS KMS?",
+     "duracion": "0001-01-01T00:18:44Z",
+     "token": "anU61JxbkprbmmJMOBlxUTqWXmZbPxYDuN8EHxGmM_MPJOIFH9OSACSaC0hvWSPSPI_lOowu3l1ZYNjYknVyUyXEETzmO4x9R-SVJDWu5AeeGQ5Aoy7SuQwbD59TcZEq5Yo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Client-Side Encryption",
+     "duracion": "0001-01-01T00:07:01Z",
+     "token": "7EsEQzdwOpCcKA45gFOT5W4zfB99ly7McilrSA1NiPjDNz8g4ZtXvt7QjFl2-FGEOR4_NTJ2Ah4u94Wvfccb5Rp_sUjZr5BDlN9BX9muJTbKsitTFFzc5DIWYp6i0yUJZ4s",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Server Side Encryption",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "JDFHQBJyXzxNumpqMlS1amAPB3R7q9fhYJ8uqIx8wZ5qz3ihZpUTpr9tce4WNdHJtiR9ImdPmtdlxGpLcy26P96O8OsnTtWCLaWi5bEtIs8YJBGNoviVwaXISldP-B2VvpM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - SSE-C",
+     "duracion": "0001-01-01T00:04:37Z",
+     "token": "3yylHuym9OR_eV23pGzGVl4r95IKb8tI6w9kjaUhFXQ_i-3xyZAZRru2G1-qkZYTDpHM0svwnSPcG_CTUk3oPuBOqkEzs-G5ZpyCxiBMUL8AzJiChkeBfdzZ4ubBBbQuMZM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - SSE- S3",
+     "duracion": "0001-01-01T00:02:13Z",
+     "token": "W6ziMBHVtBY5VEa0tgfINNyJOmPYG-Q3Nt866Nn774fACsQyAB7Knf9euiQcpgaN0ZnOQ56WwaKWyJ5gZyPxORVTo9LlUAwzaD1-5jGU9yVt-SXHnUYBWshfBn_ZeQlCNZ8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - SSE-KMS ",
+     "duracion": "0001-01-01T00:03:01Z",
+     "token": "Th3BSJSxzXAjHtogbd8LAOXEXoJt1qu1dvLjeEbfJFskT-qEVr1BHF8xsJWLEYmjaUVfYVtUDf6d96NG_cpoy28hzDdAMjSPZALNRLvzdQl9sfkbKq5pMEjcSM5hG2CP_SE",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Clases de almacenamiento para objetos",
+   "descripcion": "Es fundamental conocer las clases de almacenamiento de objetos y la transición entre clases.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Storage Class 1 : Standard, S3 Standard-IA and S3 One Zone-IA",
+     "duracion": "0001-01-01T00:25:13Z",
+     "token": "bLTObC6aVLDCKbvG7wHOO7jC6ifYF69LuWy2kZnqtIikxUTQprsrVWf-K67BDoxeMy4hES2JRBqkmm6Pb21jSDGvG_tJHFN3t2ddr9dWQQCXyr9eLNzjTD7LztEEzNnPSb4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Storage Class 2: S3 Glacier, S3 Glacier Deep Archive and Intelligent-Tiering",
+     "duracion": "0001-01-01T00:15:32Z",
+     "token": "WIWRmHGAqCRLoIaMEUmpOptj4oXrg_997BOLbYyaZXrJbRUdjz2ATbPrZjIAYzgdaOcu1DGROSsUm7-ZU6YqngD69QUH95n9dEXW-QklAFTP95h6b7D-nHW82YLuzJKRIVk",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - ¿Qué son las Lifecycle Rules?",
+     "duracion": "0001-01-01T00:04:41Z",
+     "token": "R3xNa8Os4vWbRZNGSiEjD7QQznZ6wAfdNQoShjVOCO8MQ_x-khQvGXr6QDaWGrPuk2sXyxMUc4Jd5CEW06vjV8_aNptWGc-aHctkSNF_Q1EfZrI8MHiLq3jEfz-gQy_t8YE",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Laboratorio: Creando nuestra lifecycle rule",
+     "duracion": "0001-01-01T00:22:49Z",
+     "token": "cxK9FN4rRxzJkfRLCZ8hslm3cxNZrcvgsTV4Oiy0ljWu3aD3M3mnj7wtuiZ1Z_yKA-ocHesK0LoTi-LQjgG_Of1afp6JQ2ApaKvqXnWdpasYddUtuS49n5HCKfIb0c4HFNY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Replicación de objetos y C.O.R.S. en S3",
+   "descripcion": "Aprenderás a usar la replicación de objetos así como el compartir recursos de forma cruzada mediante el uso de CORS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es S3 Replication?",
+     "duracion": "0001-01-01T00:06:06Z",
+     "token": "OI-VfOi6NKFxRerrF6GqQ78E02ST24fEbgyJxZQfPOaGHu7ZBrGOW32xw7fB3zXopzbZw4pyPTBKEVtI5-K_aGVEVPLCqpowdei6q4BeRFF8RuOKoskQ7GCLL_FqpBWiRXw",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Laboratorio: Haciendo un CRR de un sitio web estático (Parte 1)",
+     "duracion": "0001-01-01T00:18:28Z",
+     "token": "rKak1BqHW3c_iK0hBE7YkzTBAV5u1-dqm7n-tmfaQW0XuHZH7BDAlNhKzGaiYxBdIF9rtmvlVEbfEZv8yfdoOZVI-HLbQk5vXKHz3RXqfN9E2vl6RJRswx2ei6nVvNQRuH8",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Laboratorio: Haciendo un CRR de un sitio web estático (Parte 2) ",
+     "duracion": "0001-01-01T00:15:57Z",
+     "token": "HIuTe6MqcsooiaPAjFL6Pop8EE9iXSCGOnCOOzAR7bkZRKGq1DGfOszX732eSHVxrMZAXHquELq5DFEJrncaqpMonejcX4mwT8feFbIjPvV-pKSJwW1vp1srAoVWi_ouN8M",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - ¿Qué es Cross-origin resource sharing (CORS) en S3? ",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "iMUl5zl3TLMzW8C_XXiKDYPsUXeayCxltB85TwK-27vUEG_j4-Isn_iDISGRYTnSYYb4409_-0DCpspIZhtRoTTBPx6Oe50RDl814DXmlyqAspTEiHzROuElFhVyzA5qC7k",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "URLs pre-firmadas para objetos y ¿SQL en S3?",
+   "descripcion": "En este módulo final, aprenderás la importancia de URLs pre firmadas para los objetos y también a realizar consultas de objetos usando sentencias SQL estándar, (al menos casi como SQL)",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - ¿Qué son las PreSigned URLs?",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "jyHAlVKwc2nBvSC5F9VacD3i6DOZftbIMRBWbOuw3ZKoNZe92f1iOxBwpV9EiFUkP6bYeWeaoYIIOjgi86HVybrw8-zzJ-GrlCcwwqwzOMn2ufJTi19_NByNrSgUUqODpn4",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Laboratorio: Crea una S3 PreSigned Url",
+     "duracion": "0001-01-01T00:20:18Z",
+     "token": "b4C4KCfFM6vzhSxrQG4pQQLWpvk6HOGZWX4vChqMZ3gQv52my89LWzE97oPmM9jUSkCmZPDdjhBnPNXsBIwaEgxq7fLCFodrA-pWnKTWPGx3S9Gq4qs_dAjoSxd_gVo_H68",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Events notification",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "LzNc2L5EczjguW2C30Q4bhfWPrR1y_y-aVy5Sjp__JPhzOSFn1WY-fbBJHjPZ5DJa3fIvbki1Y99UDeCfoMZDVer3UYDeWOJBWQlH_wBR-IMB-hyqAKkDwYLSUvMqAIQNMI",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Access Log",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "d7TZ3cBoVeoxS4Yi4u8ciJ9geAldJGmGBrSO0OcpPc7ZmfbxaIve0nxmeQAE_Rbh7cejckEai-g2iKsGGPW_xBiGN5CpD_EiKc4KreNiOHY8Uvk24RG6acdAKAhJrC45pHA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Laboratorio Access Log",
+     "duracion": "0001-01-01T00:06:03Z",
+     "token": "T6pV6ri-8MenEIn6pMmNJb_6LgeJ6ugHJKNHeuGPLIl6qMlPlBHnninPqPV6KDg8s9n6BmI_kbAeab4EZvpIG39TqDJ3RI9zBTyC7sFsVy_W0Ejoz33J1ZS4rvWWcC3NTt4",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Conclusiones y despedida",
+     "duracion": "0001-01-01T00:03:09Z",
+     "token": "JfJPmwhUQx897zW4p_A7xpIdNYnuQ9X3kW0AvhymOKOC_NELPfU79XRYWafRb6sXkBAt_rEJu_Sh9OqYZO6aSeFinmh8f3KZvYoPbd90WMYirQ-3xEmEZ2r1K67eWuJiijY",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-02-18T16:30:21.33866Z"
+}

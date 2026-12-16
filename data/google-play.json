@@ -1,0 +1,127 @@
+{
+ "slug": "google-play",
+ "nombre": "¿Cómo publicar tu app en Google Play?",
+ "id": 6244,
+ "imagen": "10287510-9ee7-46d9-9958-da2498596034.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Preparación antes de publicar tu app en Google Play",
+   "descripcion": "En este módulo, los estudiantes aprenderán los pasos esenciales para preparar y configurar su aplicación para publicarla en Google Play. Cubrirá desde la creación de una cuenta de desarrollador en Google Play Console hasta la configuración de los requisitos previos de la aplicación, proporcionando una base sólida para el proceso de publicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:02:24Z",
+     "token": "omgnUWV4V41ls9kjdOITtFFy7c_leZSMYwP4G9VIxVmj66MQdvPDtHaMW2bR7C9K6dUNSKs_NLKShfGzMp2w4da3XxS0S6zHClaheWkHFJ3qECKIIjrKtlNORiI27Qy8lSlrW6yc6SJ-i58",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Registro de una cuenta de desarrollador en Google Play Console (Parte 1)",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "qqKJ7Ta90Uckk1o3bHntJ4XDU3KFiAlyla3HY3u-KL3skbmu-JctI3AceCw1hiMsMHYAU9iROGwaeWcp3HBPBLzOxh4lHNxUkN2LIrjEN7S8kErK0ro3Bj5s6WQeJZRRzev8bXiKzu9b9T4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Registro de una cuenta de desarrollador en Google Play Console (Parte 2)",
+     "duracion": "0001-01-01T00:07:11Z",
+     "token": "o78KjvHAFou4BP8hL-0buUGIOeP1h0xYSBqhPicH1W9Dva7RJ2FdSB9jn0i0lDAZhJDpOBZ_DlbLChOW-GfOnSHQELBkSu4xgAWEB_B9Or9FS0E3wKjtlZI1D685yibHW3nA8wkCtWFpXmc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Requisitos previos de la aplicación (Parte 1)",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "iotgHkE_nvOLdAxsBdAC-IMHQWwz4GUDn9h2bg1SrdzaeZqpdebb9_qYC52K_0w59iM4Z2zhOS3NGTinIkrQErf04Lx09Zyee-M3IIaRMDUtW8geYObenmcm0yJuJ3BAPxEBYGZlriS592w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Requisitos previos de la aplicación (Parte 2)",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "xi8OjbegLwN29VH9ErAk2c7bpEepy3qQH5d6Un983I2w6f5t2bl7hy6yN7rZF3WtJIY1uiHNG-lLavtIRAKm3yv-6v57_Hz0Dm2Z68Xcr3A806ISxNGVY5pm6GeDT3pMod_w30Wr6-jdXU8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Firmar, generar y exportar nuestra aplicación",
+     "duracion": "0001-01-01T00:13:34Z",
+     "token": "uDH-Ma2fEMqrwrL7X4NfbHGqfDcaBGrI0ZDjAllK_FXVHk22M0isf2E9zsywYWCq5Os7W3XHs0dJBNmCzQJo7ji7ypqI2mQSKtNo8yawREUcrJhjXfdMGOiPeIbTaixL2nX5AFX_IOaKMU4",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "LY8gMfSE4EtPOAvZOud-8hTrtsNyHvmjUbyFra-uX29mileyOecw2lsnk56AveLElxz2IPL-ksinfmjGpY7M5X-Y3FmmIyy6RFikQiuo-HqpSd93gCxJWsGD9eIpg9FPDM3RtPnIKAY4KkI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Publica tu app en Google Play",
+   "descripcion": "Este módulo guía a los estudiantes en la publicación de una aplicación en Google Play, desde la preparación inicial hasta el lanzamiento, cubriendo todos los aspectos clave para un lanzamiento exitoso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creación de la aplicación en la Google Play Console  (Parte 1)",
+     "duracion": "0001-01-01T00:06:34Z",
+     "token": "P4KBtziM1hDJaLhU8w2atKVVqivSxY3dTR6yK14FWtGFrtHA7lPhkV32j_Foe-OZVYwzXurV1SJdhIPB7gU3EYSI4b1t-PZUYq4l-vgV3JxAd9NMj19AEM_2wkk9A6dpWbANotSAsu4uy5o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creación de la aplicación en la Google Play Console (Parte 2)\t",
+     "duracion": "0001-01-01T00:09:37Z",
+     "token": "kpRZ9Q-G-AtExAu70BSr6mv46D5CK7_MKdcMu9lv7y_xSO5NWpw50D1DzuVf7BwTGmJgRQSh7scRkWqJUk3u6mqOpv6xd1HFLg46JH42UEIUe_7OuXgbPL46JkCM9Pmdl2SyJugrN6t7bs4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Formatos de publicación en Google Play Console",
+     "duracion": "0001-01-01T00:10:06Z",
+     "token": "T64XXo93T3OLcTnSz9XZpbFIabFSmOEq3SCxUAhkKSXo0WQNeFEOI6CyCp2ClnJz-Cweh3oXvM3EhMlwaLTg5jTXmncgyRL_ia6WVM6ptse9-FcGOMrtsfqdxg63VAoU_GvjOZYfL4MMbtM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Políticas de seguridad de la Google Play Console (Parte 1)",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "D8uPykPxZkqz8sFyKL8XbZZblwFodV5gbHBbMInyjja38hnPjmd09TQk8fcE5LZ7v-NfkmE7jpOhxMJJ07wJcEgD1IpATuEOyMPPQr_oqKV05z78w1lxPbCac4E4ainVvwFWQR8SdTg5bes",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Políticas de seguridad de la Google Play Console (Parte 2)",
+     "duracion": "0001-01-01T00:11:42Z",
+     "token": "AXIkvLxEArd3MDSXefIkAcuXp1whl3JLgPeW46byoJS5OBri4LqSOpq9nDVX20UYFl-q7Kfj6dToBKpRbqy-90_ROivjKk2UvyCQ-jIpV_wVi-Ygl0ABQxaZyNSnP0pmC4HBwAhXchxteso",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Envía tu app en producción",
+     "duracion": "0001-01-01T00:13:08Z",
+     "token": "Yrt0fm0Cn_vnfs6aOAr3fbjLORVQFxDJGTcCCROO6s32_jN6AZN8DiYM6exm5cymK4EplMDcGcmcRCr5EPZmN4sKuqsWpFnV-eQjGatPVqpOlGJs01EUEZSYM9DAJtwAskxlCqjRGYe7DVc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Entorno de pruebas",
+     "duracion": "0001-01-01T00:15:56Z",
+     "token": "sxO9NMyxQMdzCsrqCxWXgJpsZEEWZ35WluI8jv7ZDsS7bC_YaCLDFC1e77nCep2EDiO6VBYP0SnoVKxO8itEfD0xlzZ74VDhXfD9ccJ_LPE1jgJXwleOmBizrM7_l4GZwxPcz6-UTyvXFok",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Políticas de Google para nuevas cuentas de desarrollador",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "lPZ3ZijhoAVVCAGG7et7qdhrRHk9v7vE-YHQzgmrU79vzZva_H_SoVg_gzVN_1hJQ7FTwSAMzxi39yuedly4jPZPGjjlxyg3JwwcFpkUNSRlbiphuiTI_D2Nl1wEWSpiisLWQ5_oYx6AIds",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - ¿Cómo ver las estadísticas de tu app?",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "-4E2Ej9N67XubN9Gsmt2-g6D1Hvamp5-pGE-tnbTR4Db906DTP74iwEu7M7NHf6nN78NpPl4ABMCOOdZqNzJ7bIjUNI6GBAu7al9IDwzNishAie2G9vEGlrg2KbvORqx5-U-Uf03lYLlfhM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - EDquiz: Repaso del módulo y cierre",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "iXaUt8cKCn4viLbrGR2COL1AyLnEeDKlPqQFJ3YW8KpC7GqDg6neMfcj8c1JF7Vp9vp6G1XwEee75l2tenyvHygjOel3Afg95ANyE63Z1mgvAyFmcFubLjkYrLra7C4V-4I9EVIJJGmRWPw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-06-04T13:03:42.967121Z"
+}

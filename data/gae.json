@@ -1,0 +1,193 @@
+{
+ "slug": "gae",
+ "nombre": "Google App Engine desde cero",
+ "id": 1361,
+ "imagen": "375befd4-5198-45a8-9288-a4ba751ef045.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a GAE",
+   "descripcion": "Google App Engine es un servicio de nube con más de 10 años en el mercado, es una plataforma como servicio que tiene múltiples ventajas así como versiones y runtimes, en este capítulo aprenderás las bases teóricas suficientes para que puedas implementar tu primera app a la nube de Google.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:03:38Z",
+     "token": "hu88Z9mFBmCa8hasr7BpWkY9Pc3bVUxBO2xTKgWL6IBjYly-urQOremlvZcPfiP3blnnG-rZtj5aIUU9yB_wzK1K-c9oSzOAIdl413zcRBI3DiEa2dBnya_3PCTSJCV_Zw3s",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Serverless vs PaaS vs FaaS",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "FguyQOz_Njo0foT501U5JTPUM4Hyxgbk0tgNtVoXc2-9OYe2dVruvE7cilyjxjjfs1qbOf83xfCbaDL29NQSkr5zbELsIdSmx76j7qrEeov4qPRAM5vfJcAb6pCw6gPdUvax",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3  - Qué es Google App Engine",
+     "duracion": "0001-01-01T00:10:57Z",
+     "token": "H-VTcmrXUMZ3RzltO4O3An_m_mO6lmz-vikXHaq5AxrLb7FCdvrEv6dmLe4oELHuUkISLZQL2WfVfmU3pBLckL0Rass9bkETy6FUlCwN6Zzg1lvMOakRjNhZ19Xe237sb6ce",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Seleccionando tu entorno adecuado:  Standard vs Flexible",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "YXtTll8jbddXniBGbLmjWs7z7xxCxpgQvnd-29Dbq0Xhg1qRst9lGmfx2LqlPWhO8s7n6trbRFAbMMExDckVmW9tNU2jMjpLOMxJJi-MwOIQ8yaSqgl_dVPbqbinSU_yf1nl",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Cosas que puedes hacer en GAE",
+     "duracion": "0001-01-01T00:07:59Z",
+     "token": "VCOUQBnyFJPhKp-XjNn2uenZE37xyQh-ngplJEa-a0CvpfvF3PIRTuaglHSkebgPdzxAZl4Cih7c7DAFlg6mtmYluMGTLprX8-4T6nbs3iE0iLXR0XCuoWWF7RGPNfQ3ibDK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Hola Mundo en GAE",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "v-1CowH_o-GaBRg_kIc7Cm-wGyqfuW6faSK7Fsrgp0FnvEO6uX-FAz3o1N0KeVcvkAn2-Zdj7mm0QnMHj8tezp8JIzz5Ic4YqX68tIKwjEOuGtAiAXnnqMDWV3tH-kGaVq--",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "El Entorno de GAE",
+   "descripcion": "Para poder trabajar con el servicio de manera práctica con GAE, es importante entender las herramientas que nos brinda el proveedor así como las bases de configuración para desplegar servicios.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Estructura de un proyecto en GAE",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "WcKt-XBPqzWO6Ngh1gdzCKfMJLPYiy1GSiWypXwVjJNLakGlNhoN-x54f9iM15Ult4aHu5Q2gpG-BK9jnuWpCcpqrIaRwtNeZS9asdmG5N2GfsVOi6g4Ot8CryXnjXo-2qW6",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Probando tu aplicación en GAE localmente",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "6vMWcEvYcr-tQ1b8mk2PI3rOeFiDZNerw5Me42gQtP5P4Q_hlxfm_MtBl61PN6JKXk0OBM-BCDfngE60rHujraV2o1jYlkTDtTCup3AMTIKSdRxtQ00GLyE6vvW5T82bpdbJ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Desplegando tu aplicación a GAE Standard",
+     "duracion": "0001-01-01T00:09:46Z",
+     "token": "JgrqQsAjCBxPxG4Iiy7uhRMl1bABhV7I3ygkERV_IjqwhDwpdeFKoXFUPwSKnBpNXUKqQ2OFr3cBJR23-avQKxcLFVli1c-Gpta9aqLN3tU10vrBtzoYGXT1ajoxEoTLnEfv",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Depuración de código en la nube",
+     "duracion": "0001-01-01T00:10:03Z",
+     "token": "s2NYM_TX0qjDytcA6EIH7dHsT9B_nC2fFcVy2MPzcHuCoJX72zqA6s0sNB6UTWm8cN2sN2WFM64lhVu6TdZxOjFv2CHdVm0qBw2l4CaGEc1j5oTge77AuAGXeFvjO7nPcWkq",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Desplegando tu aplicación en GAE Flex",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "lK_ffaMEFP449bngX4k-Ip6oUaLkkLA4CXsD1C36h949a4yvgOS8T3LvkxMctUWkq1VnoRukJYeGeXR1P8b2__OlfVTmAZYGRQapSOSXhq9VGWs0TI2rRun49RFjq-vKPKMX",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Gestionando tus microservicios",
+   "descripcion": "En el mundo de hoy, los proyectos son creados pensando en micro servicios, estos módulos que componen nuestra aplicación, que son independientes en su lógica, pero que son indispensables y reutilizables en nuestro negocio. En GAE contamos con diferentes opciones para manejarlos, mantenerlos, actualizarlos e incrementar su capacidad de manera automática y controlada, para ello en este capítulo podrás entenderlo claramente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Versiones, Instancias, Servicios",
+     "duracion": "0001-01-01T00:13:29Z",
+     "token": "tssvtqGeJlF1ThUnwCQCRPHobYl8wvOczUbezBd_uKK0mHu76beeb_XWT6nDu8eJAU23UHlK4wu6gCLuML1z_ulYqIZ8xvJkaOcFUwE_fkHQKNLlNqLMbpuTFKGgqmploz4Z",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Manejo de tráfico entre versiones",
+     "duracion": "0001-01-01T00:10:33Z",
+     "token": "R3I_QUjeppTEDlw77RZs8fIuaKWzlvIsu1vjN-JnT14OsNRFpmfH6Ha73XHCv2KDq_t2KBlUFr9YDTtSRUIvpgLm7dG4DpW4UDlWOY9XtwwxKTxggmO_-9KjReU-Bg38iYlZ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Comunicación entre servicios",
+     "duracion": "0001-01-01T00:05:26Z",
+     "token": "nCFxuOyLi_rPFAm0OcHxabyFBXXazFRiONMJa5kNMGu7nfIfDpYbxObklBv1eUpR7qd8tGjgkvYw7lgYwJPgHizsRDfg4T6QnbWeH-n7SkpySURgsOxRLUcUw4bmvWfjoGh1",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Enrutamiento de peticiones",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "l6tbLauWFbxb11p5Q-pCCQdJVZT_rJRsxpn2XukeLkYS8F__Ix_c5d90U4-P7fiJNCdVXNtC-l9veLycKLSwN-jCU8XTMNB2spyX5oBSq6SK_1lfgGhtYHCeLRKOHagncTFN",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Performance, monitoreo y seguridad",
+   "descripcion": "Al desplegar una aplicación en la nube debes ser consciente de diferentes puntos: los costos, los límites, los escenarios de riesgo cada día y los mecanismos de recuperación. En este capitulo abordaremos lo concerniente a performance, monitoreo y seguridad.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Cuotas y límites de GAE",
+     "duracion": "0001-01-01T00:15:21Z",
+     "token": "uPVEH_kJ4AEbCGnqlAoJHnLVO8m36C3o4oQi-EWM2tfS874zIe6lu7LLwd6n54Bf5RMdry_fDePiVdlJaONtiBEgzrjHMFG7SPd8kPnrj5igVNA9_XVGzI3DzoWbBlCAd7xD",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Escalando Servicios",
+     "duracion": "0001-01-01T00:14:29Z",
+     "token": "pFBQJy3bIxUlJIMPHXbw-9thvjpxDxSUaeZ0zFFWuzbuipc4jZ5fnp_9tjkkDS0xUOc3pN_sBNZpFS_h1uBh-V99Te8EFEx7tM6mL0F80fOTMuGuglDvM4XCDDB0JxvFkAPD",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Logging y Monitoreo",
+     "duracion": "0001-01-01T00:10:16Z",
+     "token": "fFK8NyhXnexs5KN7zNpJFoq5XnEKsYhil3fQP-prYcQnoTgMizlk9UJSUXYwMq-Q4dhH-Q0tewAkQi4y895b_8ZyStLj8VXpKoc3F3BbUYb2Zqp3grYCjPGbsMXHT5SEAkn3",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Trazabilidad de errores",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "FcdI_DZB2sSbSRXp1cAGfzyzuaZIG8kEQUUaW5e0q7Ols1keMvqwMM9mS1wGYPYL4EJL0W1DPZ72-03zNAcOF7pdqGKRKtUwKbWCbmpXA7vAzQzQCYXlilhCHaV3q-IF7x1d",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Los Firewall de GAE",
+     "duracion": "0001-01-01T00:04:56Z",
+     "token": "dWPi4bU4UOaK6uKvS7HR7kVMwQNmV6E9zJYppzsZdITEalShzZIHQj-pjCnadmPEnCjs-JuDG0kM5MsTWhdE8WkFC5PPT44n_RMVIC7IZtEPBF7EWzziB5Tu4RvHR5H2ILFH",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Automatizando tus deployments a GAE",
+   "descripcion": "Google Cloud Platform dentro de sus características más notables y valoradas, encuentra simplicidad y flexibilidad, uno de sus servicios más útiles es Cloud Build, un servicio de CICD que se integra muy bien a GAE. En este capítulo aprenderás a configurar un pipeline de CICD que compile y despliegue tu app a GAE con solo un par de líneas de código y un par de clics.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Introducción a Google Cloud Build",
+     "duracion": "0001-01-01T00:13:54Z",
+     "token": "G68UffWACAuDhD-7tjGtJOSftISm-h6o_rGm9HVpcyNakKN9i0dmmq7mnMrOV2znFlkiwdzbiqoWjzfjqIKa8dI9eIBI3VhNxP58Fo4KKl-q0bXPvL9L8MbC2loOCwxVw272",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Configuración de tu pipeline de CICD en Cloud Build",
+     "duracion": "0001-01-01T00:22:38Z",
+     "token": "OUWCekYHJnjY75lV_Gt0QIiVDuaI2Zcuq_lmUBtDybO-FkKqdNSrYfdveCJHRx5PqoBa0MqO9susdw1YCY0AjCU_e1YdHyw5ltzji-Fu_THPLzEgrcdGhDmYj3pard97ofCW",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Configurando un dominio personalizado para tu URL de GAE",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "AOG2Y7aY1ssKKeI9rwz4g6JoYURWj5p6Fbkli0fQnw1PEdIjxFGLdnHK18A3y945-ecZhV39gvqtNpZbvM83YJhzFhfLp-t6C6IgqYakILFUr4LXtDwpw2Bmwh2i0b-tImfr",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Conclusiones y Despedida",
+     "duracion": "0001-01-01T00:00:57Z",
+     "token": "LoBZIQIyNeXVKNaaOG-OIH8ppIenpKnl10VrVWOzAmtflVgaWYJr5xLcWT5kPRlOEDnQG2EC18FwTzTpGn5lY7cK2dORDWPukgoFCAG8L6jD_wpnYFXj58SJJLz4J_xL_Pmq",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-07-07T15:36:54.025078Z"
+}

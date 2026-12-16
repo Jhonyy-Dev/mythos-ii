@@ -1,0 +1,117 @@
+{
+ "slug": "ajax",
+ "nombre": "Ajax desde cero",
+ "id": 3076,
+ "imagen": "13728245-c59d-4f37-966d-eca63fc08248.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a AJAX",
+   "descripcion": "Entenderás qué es AJAX y cómo funciona en el navegador.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y requisitos",
+     "duracion": "0001-01-01T00:03:06Z",
+     "token": "_wXF-Tfk-ILTFT23kBYOjJFpZxbdPvATzUJyH45Xy4n-k3XARHxnfRJAsufOKuXADxlQRzqRWtRJAoZ3CKdlJcvCZlIoFyxNxfJjldsCXebEEMIku0aSBWzAp_nPjaku4Uqa2Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Servidor API",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "JEbYaVYSUU-1pRYUA1Ckc5Yt1ksUWsC2eNbdZehmBTr-79hmBcj3YKF7yJpzCesHH0OPbwRJbhOHVQYQasE6dxw3z2NCcqZFJMprEWHdLd-jfQXDyydHPZLPmDbWF6K_hEg9qw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Servidor Estático",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "ZgVHs9p7Gtzy5FPSy7Z-etU2aez8y9-IR1YYGaNFePMPsWJ-MyDvQLTCHr6FRlGhpm8DuLRZNhjlvqCZNlGPpTKgmRfToc9De0CNv_n-8LCUS9v8xx6V4H_5IJeULxFBqwq7hA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - El objeto XMLHTTPRequest",
+     "duracion": "0001-01-01T00:11:46Z",
+     "token": "WzyfR7D6ag9sKp1hQRSkOnHSG_whqpRnBdzzEIEE6cEDrn9vy1Ztx901XC_4-iHzsYhKsmxvIfhI1S0sIy_XpCD7MWw9amqMKbdMV70ICnzzWYzgHnbHobrOJk7MfJ2ihXUJcg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Fetch, la nueva interface",
+     "duracion": "0001-01-01T00:07:29Z",
+     "token": "ol8O-i_p5IqZf4nxr-gqF1yrGX42TvE9Z2bgnzHgHOUwSygb3hxo4BMJYVLiJ2b1RPUL-KUQPP68U4FFf9pFUlkA9ZalTzl64I4vjaJhO8Y6cYmPDdnJ9IMdFL8G0BsxngDlAw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Procesando peticiones Fetch",
+   "descripcion": "Aprenderemos a cómo procesar datos de las peticiones, utilizando una API.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Promises",
+     "duracion": "0001-01-01T00:18:33Z",
+     "token": "0zK5ng3hym4p-wFzBXJRPRVo4f_c_7ro1aVFV4KFa8kIK79bx01MaMCNnDzKlgxR-0OsH2X2p1jpnfEwpH-OhOP5lK2vsngaABNJae6XyJ-U4A9EIJONng2Qs7vXUtlgR9terw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Entendiendo Fetch",
+     "duracion": "0001-01-01T00:12:06Z",
+     "token": "7IezUmZrXJ5KT5VCTCCVgNDxB8EYBRJ1_mqne31PzZzrALLM0BWmOAkLkY4TSQu8Cy7zklH3MHL1poyWJC_ruyZSiszczbLRLx_QkSWAcacwlejWmkLSVZXjkedfmED0UzuDrg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Códigos de respuesta",
+     "duracion": "0001-01-01T00:05:52Z",
+     "token": "fm9sBeagMLL9fBdfitkFVEkwXB9ZaxlL0K_TzAfFpUCibIbdtP3UOxv4zvxluHH3tW5cA_d7ICbuYUHu_Cfc69XgEvl3RyOPUuj5R7RZbLP4wBEA6ax1LbvLexzpkc_6Mg51tw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Fetch - Init",
+     "duracion": "0001-01-01T00:17:06Z",
+     "token": "Mze7glInbogpKAjYf7WgHORNUZS0U_JawsaHtz8R6ikMYO_6RL7j4ZwrllXwd3lgwX8L8RaP2v5kWykaisXeL4RL8rDMCH75nP-Kr8Mwue2UWMCmQglT-hmYVKMTSE-7fOVLvw",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Procesando peticiones AXIOS",
+   "descripcion": "Aprenderemos a usar la librería más popular para realizar peticiones AJAX.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Instalando Axios",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "BBeR-Ek-2UTefrIlLgYNr5CNstelB4Z8FxFr9pVRgImaW0NYJ6RlSpR-M_ZkkhKlSgkuKWJayKM8XKG51_Dv8eAOVWJ0CmfuWwLJlbGmuSZzSvucumhHDJHG70m0W6lqbpy_sA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Configuration object",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "vhYzfPsIkglixZ74P0PdjhSb4Y7OpUayL3l4zQ-lGY_iUOh7BAGUOznUc4ExDvwwr36mKgud80z2c2kKvwrgGuFrcVZtJE2_uIxUQ2ARbBKdg8r5Yh_qc0BvcyIdV-mLHYw8Lw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Method Post",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "8LnABZTqxDWk7jaizRYelJ3C7lK93jEioZNMveyDvfcIc_JvC5KJftwyOFVQ9dDKe4eQysZaNZWmlPoqf3qYWrB4Sd1sXSGUsZfxbA79TpEVdsqhrup9eXrLo7TiZnyiVqhEmw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Controlando Status",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "Wcb-yNfkbV5nOklGk9b1TPuvlwrdDfrszkMqeYIZMl3AtvH7zebboU6ilCB4iLDG9Rnpprxw46zfswevSTuCjbhNtyb4SLISUgYpIH8NvVHODUdTz2imoQqMosf5l098_yztCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Marvel API",
+     "duracion": "0001-01-01T00:20:57Z",
+     "token": "RVB918F1SD7MC0VlUajJydRNeV6DbL5vOln2fWhaMWAjZf66zPm0HoON7nJ473YZu95tNJqAYDh45p5G3bngp-kAbK031bIzWawj-1WBmU-J5Y6RUp5eX9imFhnISlpIoMKimw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-06-22T15:56:24.586777Z"
+}

@@ -1,0 +1,257 @@
+{
+ "slug": "int-testing-java",
+ "nombre": "Pruebas de integración con Java (Wiremock y TestContainers)",
+ "id": 5881,
+ "imagen": "017687e1-3ba9-4e1b-b2a8-2a352ce65295.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "En este módulo, se dará una introducción al curso, abordando los temas a tratar, las tecnologías utilizadas y su relevancia. También se presentará el proyecto de estudio, resaltando los cambios que veremos durante el curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción al curso",
+     "duracion": "0001-01-01T00:12:22Z",
+     "token": "vGYEf4O_ZSvFszXzhuvCYIQYR5w1iVXwDQJNC_xqcKHigkDYU500DseFi3ux28LWE7MqXYucUMqO0aChOFvaVxfEsLoZAW6Fhmk6YETW9TDCIOmLu7Ka3BRN0yGIpiS1ZO437y77kBe17IS4SbCsog",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Probando el manejo de reservas de una compañía aérea",
+     "duracion": "0001-01-01T00:12:30Z",
+     "token": "1wIRFKgrwQkED3tFILSL0sH-Zyt3HiewMQvtplkYwcQC4KQ6HK74riSeSQcCZ9KRX_BdzOSSAoWfGU6r9qrz5WgyeG53SNbGOJ9Ovn9QHm5gOZrQiv2UYq4QjELu597MWjqbgje-InnTRKSkZWT-cw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es una prueba integración? (Parte 1)",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "S9pAVkx6uiSNDPPzazxBoEtuusF9p9wCZ22TApr2nTIVZ1pNDfsuDJL7RaTWJXMLnUgnsOZXf75ITtw5JyYYlkot8uhiVGvlmvgGIi9qmN01Q35kSciOBbRKPkE1UiB_2_Zyr33djKgtOU7ieAQLkw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Qué es una prueba integración? (Parte 2)",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "Fe3BcDTqRiBjHYd5sFZ-CA3VQpAHe_R5c6dmjjiRajudGdbXLfruT0SqnhoDxiWSMsetI1CMBSCXeFLFn3uB20yY2yzagju-OehMmbs4Xc1_ndBNeauIebfd2TdMDJtOXz8J_8c0QhXlL9TrxHFBBQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Mi primera prueba de integración (Parte 1)",
+     "duracion": "0001-01-01T00:12:24Z",
+     "token": "N8GFmlSR8rXd9EpLgYqhFyrK9O4LC_uXmBTzG7H-pw8v1OXrniNJHpJHjgC-l9ljMYXoHY53ys9jaip24Y2bYtTsuigli6Jkw99aJ4OT-4sP1083pWSrDeJ2oRunnG6MvU8y0HZyAXps_pBkOXigXw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Mi primera prueba de integración (Parte 2)",
+     "duracion": "0001-01-01T00:02:56Z",
+     "token": "XxWVByGPtMghR2RnxYwcStcjvfTdHjuykuDNHKkayv2AvGoT38CWLPx3sSrOgAvIv6v2I_GeEhKqasBTkoigmuZKYmLHMZrthH2e5asGv903wT4HCfbEkcGoi5Xp6XrcXx9YKwWwQrhFL4Rq_PxWdQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Estructura y nombre de las pruebas (Parte 1)",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "EM8W8UwPfBHpm5j3WWywxNlsk19JFVW0NQk_QZ5O6duMl_OCS1GOK956uSx-JjBXeEtbOca9MJN8RiGpE8P4kFiTfgm7cxRp7ZOH6ZhMcZ12Iin8ut0ZBt4eWYuno_Oi5gSItIaB9E1xC18inInXUQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Estructura y nombre de las pruebas (Parte 2)",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "uaF_9b-BExNyUrZkbIxLd9crhN5cRy3ApOggpH67tLgZyv7n0vVuB_GimRzojILSmOqxgbzJ9Xv6k84645g-HKk6cNQuzls8titxOAC97s1VURgyUKoE7puM1epBgzOo6XyrJDC0YzMNg7QHze-w0g",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:15Z",
+     "token": "O-9uJ1BOsMZXYN3OYeUmTUeEaW3bx-0l1bm_bTQ2zK5TmHEx_6iFGyfvHNNJETgJvBVf-fzh0YPVBv05eiXyqTLpeCRZGH1o0gYG-8RhSUuBUwsvvDh43gyadgj5W409jxrBYEA4X7Wif6td7to-2A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Conceptos Basicos ",
+   "descripcion": "En este módulo se detallarán aspectos básicos de la creación de pruebas de integración, incluyendo su organización, variedad de operaciones y la creación de pruebas fácilmente mantenibles.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Creando pruebas para los distintos tipos de operaciones (Parte 1)",
+     "duracion": "0001-01-01T00:12:18Z",
+     "token": "6o2F7UcUtCluPnoKMyqjc7PYq9BX1kDzCYFpa6LKtBqmXaE67NZgK6tShcc-9x1xW4lRqxClhrWMUfR1fBPdwBfIJQLoKSkZ9aLVeGGFUi9M170gA7MllQztgXOE1suB-vRFWU24AXd_TZHhD1B56A",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Creando pruebas para los distintos tipos de operaciones (Parte 1)",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "tMfkBS-g58yUgBAUMREUo6McChTp4-SPp2JWjW8zxke7t7D21wbVHggmm88grH_LJRK0kiTDoH2reXDVmADDrS8gk49CpzoAbDpCUURSQcDT0B_9m_cP81P_-h35_5jjmLCCpBnBQky8TXN20_WGeg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando pruebas sobre las excepciones (Parte 1)",
+     "duracion": "0001-01-01T00:09:02Z",
+     "token": "b3ZFNHo233iBp_F2C4IuKo0s7aOLgFclqNzJgzx_vQS5IrW2p5w2kDbfC90a0Or1pzz00kX4qtPfFChH7-i-cbHJSRf8I0XRvvryXe47YQAkbgY7Rn7zSgioD3NaG-aZOt4vZeNZU_0I4byvzpo7hw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Creando pruebas sobre las excepciones (Parte 2)",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "xL1_IOZRzNyFyWnAf607KTmw-6hVdhxxYmroV6Ppe-ZEXm-SKGkeQtm16OCv_a4bKIxbyNgQ9yq2nQWlxFoqO05WLogmPRLCi3l-JVPNutp7Kha-hVw9QdhutebXpuIYD263mLfMCibGi6AKkWaqsQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Creando mi propia configuración",
+     "duracion": "0001-01-01T00:09:14Z",
+     "token": "UUvKkLEKeLjDIwq-Hf-yHkPVtWP1WdnyRIyXYJw9GN96PS2chixswlYD9FqYMNUVkdGGS6Kkl5h9LgTDtx9QTD_8aZZO3NrurdnPK9buTkd2pW9GPe9zeCSI62GPEZHH9iNlIukR3bWLviDVc2O2Tw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Creando pruebas a más bajo nivel (Parte 1)",
+     "duracion": "0001-01-01T00:06:55Z",
+     "token": "21pdyrdjuL_Ouo2j6ioUESQ1EQysxWdgMjLFXRTXaftQPTZP7caX4vlfmoXhGKWp0ZY-O7Qm19FSfgwzedKztCrQ94Nrb2NdLu3F_jhYYHPAWFjCdOR1Nqh2ul-pQvfTbQ97uOxdP3Gpvre0fOObCg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 -  Creando pruebas a más bajo nivel (Parte 2)",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "bhgQJZIOxvzsf_Lp2gl4EzQLviox7f9gaKSy9Zrb9ei03Jm8M40WZaIhPODJtY6k6NUvhilYIkoaa2SRVHpqurPTGuBNFYNkNG0RZlAbBtcPa7pM-9nZHxmugVlOVGxX7RJgaUHKqMS2A55J18JTnA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - Creando pruebas sobre paginas web  (Parte 1)",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "Kp_VPKfxLfCoq1fvT7P_sbAjKJ8cSMK-y2gGOpC5jNz9F1J16aGKcqSyHsCSgIs9WStSCD6I7pGRTUtS7Qc0qLGTEZ4ltwGiHGSHJbzmsTjossilGLTfRvUuzsXl2brNej_o9aRAgfA0a-xEWKIYyA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.9 - Creando pruebas sobre páginas web (Parte 2)",
+     "duracion": "0001-01-01T00:12:13Z",
+     "token": "7X5JYGAs7LkEMbczYD7ZSv_3PSMoDgMHv2EkOak8rn_QvkRovFCf1cg5M4sZkXLYYm4_PMpG0djo3HtM7Nhf109we1HtQi6Peh-hksT_IF46wMaPBuVctORpk_CZIAmB10ct5yqE3E_Fuwja2wk_ig",
+     "vivo": true
+    },
+    {
+     "titulo": "2.10 - Buenas prácticas en la creación de pruebas",
+     "duracion": "0001-01-01T00:12:35Z",
+     "token": "RfrkxyQTSqxg8qULXurSADoGmuVv4_HfZNP0xPenGFSCGQmwXNlQ9R843z7alB20v_YqYniBUdlvgh-FL_v-y5_O-P8NhPEj07VEPK_0Duo00mZhqNpPi7sy1EADDgEOOugiRMeduILB926mEq1yrA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.11 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:51Z",
+     "token": "zblJb9T3PQCD4ExjOP-ZWnHtoavNCzNa4tRTFzV4ZWs9xiB-JJO4scUk6XjooZnSFjzReI7WQYV1-IY550vmoJL8n1Vhs7KAt9f0NnGMMU7OptvucScppp4WIWQXca54bmPiUfpRLQKA4Qqi4JQqKg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Pruebas sobre Base de Datos",
+   "descripcion": "En este módulo, se tratarán temas relacionados con el uso de una base de datos en nuestra aplicación, incluyendo la realización de pruebas de queries y el funcionamiento de la aplicación sin depender de una base de datos específica del entorno.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - ¿Qué son las pruebas sobre una base de datos?",
+     "duracion": "0001-01-01T00:11:57Z",
+     "token": "uqeCqmluGWCu1ig34EOUKSMu3I4LLlnvN-4zvRxidjjpbDwMlaG5ui9mBLPPNjl-J_DkYL9moDRRFHFEeH6GwkW5EEPrLyEos1nMNt43-WaVf3_tFO3HNPYx_VltzUmxu7qerrRQ17s4ig6s_6sd6g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creando nuestra primera prueba contra una BBDD (Parte 1)",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "CJ_rJh7sYiss5lf1jx-jsJN2F9jK-awFVTt-bv3846BA2idQnYByVj-BYet7aRAmZAVhGgEaydYPQM7XxwvvwnEh3qjiPTMX0jQQDearpcxxSI7hvcB_IE1PhX8chJEArWAASwi7jrN-iXVQiQuesg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creando nuestra primera prueba contra una BBDD (Parte 2)",
+     "duracion": "0001-01-01T00:05:45Z",
+     "token": "olQglC9NUZwFDEpQEdfZARSmfhtmigJ-PJi7BZk0osdW9xHkleP4Phrb7MWNIeDLgO70iyICMDbTxEmyo3L5B_47iYDxwsNR55NAw8yfdYzfc0XQg_7f5SVVP-UdYzJ1PHNCYWnsvOCb6eE6m6NHAw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 -  Cómo precargar la BBDD con información",
+     "duracion": "0001-01-01T00:11:43Z",
+     "token": "Jwmslxiwq2g5zUKBOYSioTP49_RtGMMYWv7yShmHCPt2C6TzBkGSpTLNUJ6WtjuoFduXQtB9Ot0qayfrf1WTmPHHjKo-aOuednaxfMzco3owblxHR6ZiwJWVYmIVCWQhsQpIinoZaEfff_6-e1Cj-g",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creando una prueba sobre la capa de persistencia (Parte 1)",
+     "duracion": "0001-01-01T00:05:04Z",
+     "token": "PSMy4ixtyjh9eADQLPfpn7ESFQLSuFZCYZILG34Dpv1lUi-MN5s61M-ajTz86BdZ37ymwQWDHE2YLbGhAAjatXaVjMb8Axv5cQiO-yWmeK9osXZjd0sHUtqIHjc2s4ydw46JNMb9Ta6oLMtNhT0XgQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creando una prueba sobre la capa de persistencia (Parte 2)",
+     "duracion": "0001-01-01T00:09:42Z",
+     "token": "nnmRlGYNfy4Pj6S8FaGspRuYkW50vTT1xJsHS-l-vC3DhGq053ap36Vfz4LSt3UOefBce68bMRgntK1Cmj5xpWR-dyx9KeheG40_pj4-QdKulvaL9BDZgIU51gtQTng3MJmUCzIKNqtcdjjyo61kgg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Detectando problemas de rendimiento en las queries (Parte 1)",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "qJ7GjbOkUCdflqMr7tHltmVgR54jo0yvpxD3-lDAv9XhhEuSe-V4cap62KeaIy9eSpzxbAsB7l6UNHbE11X_ELuSQV_qkmRIOxE5zJK44qivGll2G3pVZSymSVmvP1IxT0HXnAoLD4Gug0ImpvFmkQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Detectando problemas de rendimiento en las queries (Parte 2)",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "MbVwSS_emr68_ewsCm-HqxkSyZ2RsHR3haD4i6Uh6HnECR63cG0JI3aepEVJPfRp5PhDZqGBIxoV26LvRAuzH-9maYgzWSjmF9Uo5K_Wg60OQtMeund6yNtXfogrCBpb6yA2Ej9b9k4ixq_ZgUTnOQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso de módulo",
+     "duracion": "0001-01-01T00:07:25Z",
+     "token": "Q8Z_lr9Wkmdfwo3YxCgbben3L8pyS3EV_KIY3ycrd0eH3Xr5591uRht5xZ2tQQuYb0rT7vpaQw0BAKJeZMLR31SWoxfXXFBNmA8kzbrzFaNICV5xTQSI-AmvsQtPb22nRV-mEHTPAp1_7-FNQD8-jQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Pruebas sobre servicios externos",
+   "descripcion": "En este módulo, se abordarán temas sobre la creación y uso de mocks para simular el comportamiento de aplicaciones o servicios externos necesarios para el correcto funcionamiento de nuestra aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Creando el primer mock de un servicio (Parte 1)",
+     "duracion": "0001-01-01T00:11:33Z",
+     "token": "efgTK7V6CG5wqlfuvkUeiG1bL2dqYiS9DLvFKrIpjNYLPHRsMVTvwbk-UR-6uBLJuYIVAwK9q71t09mkhV1W5CaN7lUWaIASUYx4j-1b8wwzzbBuL7YlI0Vp_i38Z2W9YpmYhMtYajQ3Ctb-L48MdQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creando el primer mock de un servicio (Parte 2)",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "sXYVwI9CfUBCmd0eWaff1_-2y0CcbntN-U4iy41dTsX2b6QpI5DwS0eSSz8omprWQyML1lgh9DVlxduJbKjANJJaGBOU_GP7ksqD93n9myJDEu0HEzYiG7LEizjcnUZPswK2d1Ih_a4Xf3W-WcW3HQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Definiendo el comportamiento por endpoint",
+     "duracion": "0001-01-01T00:09:54Z",
+     "token": "-3TAHwRs1Pr76MNRuOjcXX3v83ZS13P3QwjuGWbt3YRJbf-rMpfbRuOFaP0YkIiOLd424p0yCSBeZShRlLR1kG5SRhdoeWFLIE4CPhVqYlu4DNWDjUUHRuJMs9yzPVzfnCe44pyX9KU1_gvrmcqcBA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creando casos de error en los mocks",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "fVOLI8ZX2YVq04V9UeA_JUKqlAyyzr8qGkNHPcA6k8EiBORd_cC0AxiN2RONsquNFt83SdGSNmkRyrye6_dJ7-rxsmy8jH40cQy6lBduLtU0SzQR6dlC9NpeFyR7NpE4tfyYIM5OSN3ERNKxuMjI5w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Agregando latencia en mis mocks",
+     "duracion": "0001-01-01T00:08:43Z",
+     "token": "XJQt7-NGY4wpsYK5VPxp_MwYyd4qBKna5GSt0G96pm6NdzCHR7av0Ey_II1SbT-MFm4p0SMcpsDAkUwyJ-Vldgz-Ezoz2nNW7IchORzzj79v_rM1sOlWHG4tvkkbPpKppxj6wYNzUBWEELA3Vt-aCQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Buenas prácticas",
+     "duracion": "0001-01-01T00:11:19Z",
+     "token": "lGdnxgQ3471sLfFSmy5jhQVwH0uq6idFfe7ksB1qCy4xnb8m4aAP4vyHNrInlgd7X8-VhSUDlDDNLKI5A5Rsbm-faoLwr157OVHHIqsn8SYnNEsg338G5WdTfSjC0IfH34ThIlNOYtPVzo7musu2yQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "OrP3Tz09RhMrbkiVXiie5b7VFj6nkS31iKBLuIRqUB0tkBYC2j-MZjgSLpJpwCplviwZGmBpoqpEalutwFZQUQBGu5ZCXz_etD2zpIzADzjuu5X3fEcgPG84tF1S5-iMrNiN4yBErBfPwclgXU84bw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2024-03-08T01:45:47.209209Z"
+}

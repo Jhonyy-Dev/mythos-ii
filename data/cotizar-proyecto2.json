@@ -1,0 +1,113 @@
+{
+ "slug": "cotizar-proyecto2",
+ "nombre": "¿Cómo cotizar tus proyectos? Parte 2",
+ "id": 1922,
+ "imagen": "8ffa02cf-4297-4af8-9d45-5cf44c6bb019.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Conceptos Básicos para elaborar Cotizaciones",
+   "descripcion": "En este módulo aprenderemos a definir algunos términos referidos a la elaboración de las cotizaciones. Asimismo, diferenciaremos los costos fijos y variables, con la finalidad de elaborar cotizaciones correctas en base a la asignación de recursos estimados.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Conceptos básicos de proyectos",
+     "duracion": "0001-01-01T00:21:49Z",
+     "token": "BHsEQ46frWgFeFGKOLfk3c5u9t1dxdwX-8i4w3dCkO2GLcrqvi7UUZHFGFS1g3rXLq6-GeuSyCYpF_UE5VA1qPlvXAHMB6dShbEfAy-GxgUDdQ_Z5hoFLqA7_InQHQlR85xioCrQIJlLMsvJpGVslds",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Cotización - Precio",
+     "duracion": "0001-01-01T00:14:33Z",
+     "token": "5unydB--P2iFj5p0xlm9YzS2_33fP5Ei6T_pzyDWGtc4BGJEwQUnY1wsHhr4FldHEfdWuBhi-CwiJCOq6mMSL_hadoZ8A2sg9lNXCkhI6OOkLK_tLM91qwu6yOF69qPoij2sH__Y9wRfMY3arf6rYNo",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Costos fijos y variables",
+     "duracion": "0001-01-01T00:10:54Z",
+     "token": "F96wbXfZBCdgGLnIK0jUnTLIR4209GnbohbN0PzqlYFuapXXRtMCGXpnc0AJOZdugSXOvTypTHwm6LfcxjykSbmGo-9ibVy0qDNouOlIumSPWQGnr-t-oNr4rRqc32A2F-hHjvKYlCspmFQYOBy0w2o",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Diagnóstico del Cliente",
+   "descripcion": "En este módulo, nos enfocaremos a realizar un buen diagnóstico sobre los requerimientos que tiene el cliente y por la cual tiene la necesidad de implementar un proyecto de mejora en su organización. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Reunión de apertura - conociendo al cliente",
+     "duracion": "0001-01-01T00:17:38Z",
+     "token": "AXayHD0DI6o4rXkou1KYD592r_zguENQqUif6IzybXGt4siXP1niTd8fjsaBw6Kd8pfUL-5jLqU2DUEZZo8hRx0LB2TNDDAKVmY8SPZb4QUKJBzxR2_AJIGj7GmMV0BgjjdXObBCJwRMvxDHva9WY8M",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Revisión de información solicitada al cliente",
+     "duracion": "0001-01-01T00:07:26Z",
+     "token": "y0c5oBoBwZFzQXsdCL3gZ88R1qOkG8olzdeMYzQtIehqmgGNPFZTA0Fyr8qi-jV_rlJLBzuwJQdxKrpFaaVMtAmxG3SepXuaDCOzQXvVQ8a1q7xO5Wu6VUX-BnPw55ts1LKy_tagyLJr_8vJ3ZYWKkA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Identificar Solución",
+     "duracion": "0001-01-01T00:19:40Z",
+     "token": "xtZxmomwqbLXVkVBCNdeY4GRN0AC7-lNtbeortbo4w8Eb4v9Y0XelVcxBdHCAm8OKZmlbA8i5tiWGKAAAE_Ijr9neGpPMYgEWRAqTFgWAFlaLc_G5-kZZFTSoWdM8Pme3m_tyNFm5Ljm8CtQQow2elA",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Elaboración de Cotización",
+   "descripcion": "En este módulo, aprenderemos a elaborar una cotización técnica y económica de la propuesta de mejora que presentaremos a nuestros clientes, en base a la identificación de las oportunidades de mejoras identificadas en el módulo anterior.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Elaboración de propuesta técnica ",
+     "duracion": "0001-01-01T00:14:42Z",
+     "token": "z7JGogc3YpDn8UA0OrrZuCT0VUrQ4XDi1TUMkrv2bXnRyMS2hLXxBbikcTVStvnDgnOICW7Fo_MyaKVTKYFf97Gybt3LE9OG4OVLsXIxsgJP_aYA26xH9mgd6kNElZJjFfWGPNe3MKf0JS4fPUfePdA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Elaboración de propuesta económica ",
+     "duracion": "0001-01-01T00:18:25Z",
+     "token": "qLev_yFSSl8MPkGZb0PHw9eJoUhPJFRW973U_1WfkvXECjVkCk1xZmNmdvnhB_4QqKTRlJz1t-F1DzEw6bwWjjyuwWe6RtBEINe4fYjg89ha4zd5kq2nvaQVQVpv1Bo58CieFeisW_WUXTYATikjgts",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cronograma, Equipo de Trabajo y Compromisos",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "rXHX2w4QuFJNoVAyocjqA5DIvTIwmrzC1nOOYX_fx_eBIb2fR4IL0tw97I-mLaBDLfY86ES7WrUdAD3jG7UQPqj5eR3JyW19XhlazhqUkb5T69542EJZEP5CG9VlQinHGlWkfS9aSe3TAN3XIgavQgQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Presentación, Negociación y Cierre",
+   "descripcion": "En este módulo, nos enfocaremos a realizar una buena presentación al cliente sobre nuestra propuesta haciendo que esta propuesta se vea más como una inversión que como un gasto, y que se evidenciara en un impacto económico positivo para nuestro cliente. Por último, te daremos algunas recomendaciones para el cierre y aprobación de la cotización.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Presentación de Propuesta técnica y Económica",
+     "duracion": "0001-01-01T00:15:18Z",
+     "token": "vPETZ5zpqwMZXqu2eWzYt-0fNenSTr7difYJbbjFclNcda3PnztgRYs5Xx8JjEBpAk--IhH1nRo9ubchfhv4W_jL-Vdn646qMl1a7PAdRldFc9V279s6Elr-sWLT22a6gWOcy4eJ6JBIMVWhY9Pp3M0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Negociación de términos y condiciones",
+     "duracion": "0001-01-01T00:19:16Z",
+     "token": "Gi09qcdxWbmofNma7kOzPesOHetvqn0981GxXGkxFg0h9ekZ5YQeHFnHyHPKlgJ5WgGQT8JYXOgJI6ZDp3K0-WoZrwlC5wMWu7jWhDjw88M8sX8p8yqkQl7y2x5fHIXlSOGWzJKB9SqWckzt6oxrFCA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Cierre y firma del contrato del proyecto",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "dDMfEMEYz3AgXO4EAwYF0H4B6sf-FmjlCJXDb768mF_Uvz4o3hCbxzMi4_Svp7Jiqt5xD3WamQ7s8IF0yquoUZkgKbdjfdiVGxp9dU6838blCDPWe64EqHIU9ir5rfMOUYvG6YYPgB3SoWemBjlq7P0",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-10-26T09:54:39.263169Z"
+}

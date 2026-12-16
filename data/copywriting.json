@@ -1,0 +1,367 @@
+{
+ "slug": "copywriting",
+ "nombre": "Copywriting: ¿cómo escribir para vender más?",
+ "id": 635,
+ "imagen": "8c70f310-47b0-40e2-a779-5c3a54f719d9.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es el Copywriting?",
+   "descripcion": "Empecemos por el principio. En este módulo descubrirás la bases de la escritura persuasiva y conocerás todo lo que debes tener claro antes de empezar a escribir.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es el copywriting? ",
+     "duracion": "0001-01-01T00:13:12Z",
+     "token": "BTD3tLP8JcetWqbc7oEZgqMpYEHAqKNBHNfI2WJzlwwuAcID8uWRv7rGtrTdJ4kghoAX_3pmL4KlPg-y7rJkbHeG21h8hpfYtH8voAXUV7brsX15Sbh8rzF1khMn8ZYmI7lvQP0ljSe9OK8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - El gran reto y la recompensa de la escritura persuasiva",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "LTbvonOigc7B4QRp1o-0YnAHv4cTiYH71WkcWeuhfVVFoPyIXXIMWdqzV3xQNh0Ocm7-EGzYnfTpPYP1Euy-K0IfOtkghqQilY0BQkttH9mUgQYdqUoQgIzTNaHz3t0GeoHp67NTf42zx4Y",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué vas a aprender en este curso?",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "gjhLD5vSzWeXN_ecKOR_OL_CCFzIiC2cHhIR2SxNC4cWbvbUKbj-v6yEW1hwM4VP1RiLgHFTvn24EaDxPYcahXg8wAnta40xZPzPYEh3Q0FvYeeFYpiIeB2j1YxdAESXLdaVt6JAIRvwSNE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - ¿Cuál es la diferencia entre el copywriting y la redacción de contenidos? ",
+     "duracion": "0001-01-01T00:05:31Z",
+     "token": "P-D49Pyr_4sjo7egN6s2A1PKojw1dzrpW6lHy9NAE7VmulsaxEVqdwWdEopGuiP1X1dn8e5cdDY5HS1GMVYXSlzfZv1wPSbWtIhl9Wack57XbQlVaMiq8NXaWnEKZPsBaUVkvBvqLbry4w0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - ¿El copywriting es para mí?",
+     "duracion": "0001-01-01T00:02:08Z",
+     "token": "9RiViA-n5bGvFqo0xkuWgL8s5JCeBYRigyd7sCXWgR5aMpKyfjysqq5O_w2cbXpJDrZxwmSQADqlP8Pe5Vc8k-SfYgDPzzE94ynQ6Lo8R0-2d4QuQ_SwF3NqriQ1F8seJFalKVHvIrlBIhc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Conoce tu producto",
+     "duracion": "0001-01-01T00:07:32Z",
+     "token": "Kf0IkOWfnVdXUJdlO6QAn_6zVi9p0hRwk441wR6GarP9R4-dTJYAEANJySbQwvKM-xECXRejl0b8kxOFyFPYxfMk-hImZFg4XENzT21x33NjOKfzNzYhBhF0y9Q_bI1155GxMrgPPd8vGgw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Conoce sus beneficios",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "y7WmrDrUt2LjpN2-NziXiyQCAz5Uu6Y41pWNtFJFeAuWBm5ZBRblrk9skHP8JTKakfGu8z63EZK2vvb7iPhpOv5wU_8-xhEedaRGFea-N-l4gzf5JXaTECaFfV0ru1Fh_OnWXjARxl049rk",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Conoce a tu comprador",
+     "duracion": "0001-01-01T00:06:33Z",
+     "token": "N90mOJoaNKP1-6nbvVI6L3wnBPaN4rQ-cGv1ltuLL8qH0rxk62GZdDPHU7K-SosRLFzerOavESvFgp4NIdvDKNkcyqH3vWlFIMyGrfBEXgUg4NitdlT3YcXIeCGCvXEnog048_a6mJsjPj0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - Escribe el briefing ",
+     "duracion": "0001-01-01T00:09:44Z",
+     "token": "Yk-hKPgFn5dALV7tFuF9onQFBC9veo0kwA8pAIdFlMh850CBjzSGA3brJ3-igXopNq8LrFwmjWKIEaDt8rLKdGyAWxWMH6Fz_AgBV6qMQeNGP9gfvQj1mhrvV8N1dxSX92nGafEXMezur0w",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Lleva tu copy al siguiente nivel",
+   "descripcion": "Ahora que conoces qué es la escritura persuasiva, toca ir un paso más allá. Aprende a potenciar tus resultados con detalles que te ayudarán a conectar con tu cliente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Sé creativo",
+     "duracion": "0001-01-01T00:16:27Z",
+     "token": "OX7JgI0uCkPYU9Dp6kRXvUZ5Xs7FnHvgPuZOjFvqpNQtyFLG5viTktFZUJ42bBko0O3Qvc6wbLZpyiZs3nq74JDuThKfQDWFdDKODhxuzivv3q_ikQf1dorOwpsGtFro3xSuYa2l5K4Cgrc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Encuentra tu ritmo",
+     "duracion": "0001-01-01T00:06:30Z",
+     "token": "_dzyZa13vGYEoEqK7imv3v8q90NQKPG0EKe1xw5ZcWmc1-12Nn6CIfA7aow7vvRsHAMClRffBg__A5Xd28spT524FQKBtzD2SXK96UgfGla1r5XGwVPXrfgFfnCqzH3VRNM2HCkxngT_kL8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3  - Conecta con tu comprador",
+     "duracion": "0001-01-01T00:12:25Z",
+     "token": "Fwnvz97_LZ88bZjxZAwOK8kQTErMtfmlieEfkBw7VmTnYpGhWOq8ofnix_V_mAmTKPTLMHCOtCX3bk90wFXG8DfexNJvW03Qxf0LNQyvR4Outqbd0Vs1zgCuezTCXmlT6bvuPgCoLU9KNtY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Afila tus textos",
+     "duracion": "0001-01-01T00:07:52Z",
+     "token": "4v8JGy9M3aHefBFxMCpSpklIH0hIJpTOmIwymoTlYYQauD3eYTYqBtbpeUel2yFkkYRFG6sHCu5MjftPGRB99cPARHOjJk15FuUofvtMptk9EuE65YKq-HfmQ50SGGNj1HC6x3I8NVbBUiI",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Sé persuasivo",
+     "duracion": "0001-01-01T00:09:08Z",
+     "token": "9cwMwqy7rEe6GGP58Gyr5OcNrIw4QAzeSF4o8rE0nFiMTAyQlDOIDgupqyixGpQI0k0Yh7isSzM0BI0rafwLeoKPpgfVnbHWovEgwI76hSHAg-D51kqxOlqpJ-tsk0fCddQ4vDbyXAWkGA0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Aprende del feedback",
+     "duracion": "0001-01-01T00:02:36Z",
+     "token": "AiRAtWKWhBUkPkaBCJM5TdPSYiD1NWT6tE_3nDvehNLrbDIlygoM5JxeM0j7y3WLjiD-2KO_S2KTJmGkGmNhjHF0Aj5pEmzXHJGyq4RvxL_WTiKWZmlO5Zmtak56zAgmXSycZ8RAtf5P_xg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Cómo escribir tus primeros textos persuasivos",
+   "descripcion": "¿Preparado para pasar a la acción? Descubre cómo llevar todo lo que has aprendido a tu página web.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - David Ogilvy y el poder de los titulares",
+     "duracion": "0001-01-01T00:09:35Z",
+     "token": "xfdE-Llq3MuQwFsQ3saw5E8IoJ7STFLwttqH1yqmb71b7pSduiXDGCQgZ1oo7PRZdpatMB9YVrTtBl1eS5BhRJbR6mwvMjU3OSDBvzjeDAsyI9_81M_b_4hCGOg3A-O-HVT7sr7NliuAQ0I",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cómo escribir un titular que capte la atención",
+     "duracion": "0001-01-01T00:12:45Z",
+     "token": "3TrY-pDnR4L56ltj9SOfXT2YL5s-Qp0V7YL3oj-poYQOLrnMV4-UcRYVMygpevqrNdCEP58U7ZMXJdHbA6BsUyHNGux9M-o794RdWe5Eda3ktXY8XTD2mLoQULky2KRuVVpYuUl4iAODKrs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cómo transformar la atención en deseo",
+     "duracion": "0001-01-01T00:14:18Z",
+     "token": "TuDHq-4AbHWMOoVNbR_DG12vuAdfNu2zVLh70g3NfQ-d6BzjSI7d0NS9Z4Jd2Bw9yvAbKuIjGWndLkCiYCrTYwM3h-Lfzbwxtq27Yx0DAmZrN01qCqdy_A-odI64M219aHlQSr4HFYN1-dk",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - La importancia de las llamadas a la acción",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "a3KwXeyshMTxDjuvXuxwj4n6yLFYoLX8_O-CevCFBMbWk2g4jgAOoMZxJtz_D52UyzFZ1iAMSTxuCuKa91xZuWfEcDq19immELANa-__gX-36eyxlSaRWojxWXjtKEPE5goewu9DMyQFUrY",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Cómo preparar un calendario de contenidos persuasivos para tu blog",
+     "duracion": "0001-01-01T00:08:21Z",
+     "token": "vaBptqYOJCdh3mgXuUVAX79_244D99uqbWRcFwLMrCxWLA0cG4oWwYs8GwhVSZ0b91twU3qO-pyFLbhePo11eGq8EXtGEh1X4zFMv2rjJxQ-xc2ibxEi5aSO4YOgZ8mpmEHG-PdHR5aGwto",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Qué hacer antes, durante y después de publicar cualquier contenido",
+     "duracion": "0001-01-01T00:06:24Z",
+     "token": "qrHTx_hfDB4Dj7BRmu-GeETWOHZReKXr6ILIxquTRwfpJGwMzrIje7amS8o1HkhOK-56HWxvvhRNg5ShxNO87V1kID91ywnXTxBy3d9XO23IE2QHPdH04ff71AaLOmiSpaPYoOETl39qz6E",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Aplica técnicas de escritura persuasiva a tus anuncios",
+   "descripcion": "Comienza a escribir tus primeros emails persuasivos y construye una estrategia paso a paso para convertir a los miembros de tus bases de datos en clientes finales. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Cómo redactar un asunto irresistible para que hasta un hater quiera abrirlo",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "uVVf-395qMP4jFIgyqkK3M-G4D81tHiuMkzd3p-2EidIl2SLdh312jcJzQHourea4Mem0YNyoJdqdGJxFE_ntnMAlAB3TxhFmloRqsKDicNlRK-vHRWsQtEVtqN7-LmwN_cbkugQxWrkjng",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Cómo superar el miedo a escribir emails que te hace pasar desapercibido",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "Ij6mNm3cHOTz9l2a70KpNRGtrNsYV9bASgHAIZkdfjB-tFdfpubiSTL9sdiBGDz9bAkl0eovTcuse8bEtieB6fsUxS3wxtIOBcR0RZ3B6T9Nkqb2SiINz7W8ivFwbuyZwuiuov0L3GiJDYI",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Pequeños consejos de copywriting que dejarás de utilizar cuando te sientas cómodo",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "fiHEY2In_pk422kwsMhVV7u2-PBS-t2YaOBLFxwZCYmf5EjrMQ3xkSvhS2to81fWeSQlBuPDqIX2twAKHwL4Se-bX8NEq44ex-ljCiykrWTJ7X6yZPcr0poxuWCPilHGj2qm6_dDi8K6ryA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Tres lugares en los que aplicar la escritura persuasiva a tus correos para conseguir resultados (Parte 1)",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "d9mqkRM-PSyuI9Nw4A-cRhMv8BmQfT0cfqwr58OxbnBTZx4KdfH2iiUPl_qIVcdXuakGQ-GHIhXS-oj9DDaRB-svMDDVg1TypfDEeSu24bIEypvD6DGdNNoLU9XIOoz3ve4YtJwmvfMemo4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Tres lugares en los que aplicar la escritura persuasiva a tus correos para conseguir resultados (Parte2)",
+     "duracion": "0001-01-01T00:11:31Z",
+     "token": "oFphJXXd2Ftq8HfXRqU-F1VQwpralk5EYQHTAzwb1cqMHbkiVDjwXX7mCIlQxsQpvRvtWBX7yxrJu8cUt4itkc6_wfBfb-MA2RFPKEqkgrr7zqcKq9r7ZmeijUFQLcr8NeJEd04b8cgxfEs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Cómo redactar anuncios persuasivos",
+   "descripcion": "Sin copywriting, la publicidad digital solo puede matar moscas a cañonazos. Descubre las técnicas para acertar en el centro de la diana.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Cuál es el papel del copywriting en la publicidad digital?",
+     "duracion": "0001-01-01T00:05:13Z",
+     "token": "-GElGs9sSnhzOGAU9pdahMQ_o01RBMnj0etvLOocDXPio5orjBs_9iCeZnnqlw4CdYwmXrWZq-IAmBdCeQKeRa2Hfm67UVcg971rIrcGDTr_SYvN5g7StW0AlliV7DgvAUfMUnsGz6UH9Vs",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Publicidad directa e indirecta",
+     "duracion": "0001-01-01T00:11:38Z",
+     "token": "hV2rT_DD66foGYeEBGccBT_sBN_V1bE3vwwm-_iAXAgRsjj_M00G0KQTIyM4S0hvzm-DwMrbEIzom0KauuHdvgFUlxigsee_6PDzZ3j1CI1suzn-doD5TdSJ1XLPps_uSdReKBzR0io1fks",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Cómo escribir anuncios persuasivos para Facebook e Instagram Ads",
+     "duracion": "0001-01-01T00:12:49Z",
+     "token": "RedA-oq_0nrCE8nAYArYYbWn7hzNrQXOjVO0fdMU4JOocRCMwtjqmY6bGVZcEl1x3JeJtQB3xwTkLpPMRqjut5PrZrU_OMCejgJZtM8zbYjhEEyOmlfGjnNq0cr8WPW21b8v4G_CjSOpsTA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Cómo escribir anuncios persuasivos para Google Ads",
+     "duracion": "0001-01-01T00:09:04Z",
+     "token": "CjUmDgQNdjAQOTjR8WO40Sche5omhyS9wgDfFBA-btcFXP3FL8d29styl69LgKFHKS6oGWvmB0dKejp6B_flOFFPaO6oeLgojuJYrDTILa--bJAZtxbnA2MSDJETAdUkGgEwdacD2P3KXs0",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Cómo hacer una secuencia de emails",
+     "duracion": "0001-01-01T00:11:12Z",
+     "token": "n2Rr6UV3ZivXZrYqhC7Th7l_O81bZKVkR2Zif6_FqU_gQTOcyLeYsn1hw_6PTRnjL4n7_oqHLST1l0cDLkFlXq5N1cw2VBdJSykSHZfv1fW7ueAcpkxJgRaksU2j-2Rf5Jp0M6sDZhgtViI",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Cómo aplicar estrategias persuasivas a tu página web",
+   "descripcion": "Te acompaño paso a paso en la creación de los textos de la web de tu negocio para conseguir que tu cliente te elija siempre a ti.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Home ",
+     "duracion": "0001-01-01T00:22:39Z",
+     "token": "QhL9OsIGTC7Wpxu-42MMDz2M0VDfUEWWEp_Pqarp9GyefClqS_QYar8X1lG-yIw4r1PigB2J-91iQkCL98hXe3i4w7Tpxgr48F_J_KRXwib4wIj_n3xY7Aw_AoS0dPpGonx8uD4B1N1RLDM",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Sobre mí",
+     "duracion": "0001-01-01T00:19:33Z",
+     "token": "h8QB2SHDo7HL1IDYt4JO3sBdtZMdOwJKgAGKQhDa_T6vMo44eDu48NF99_Ir7-Pt0aevXRayIZJUnCoTCiJ_TWCLORZqlBLr5MTfALaU8lCumObK9p3YXzr0YCysmyalwXpGH94AtSdK4jc",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Servicios",
+     "duracion": "0001-01-01T00:17:07Z",
+     "token": "6rWn5sgdjLYN2oqD3Zu7DfEvoTUg-hc0uK_dulrC5-G7NikqkjAju7QUc51Be7KMYBp3k99aGt4gMWPzuNEgSPITPDcHD09s6p4ag5WdK9V1tMdRXCYfIIzIef6upnzdOmearuuNRVasteE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Página de contacto",
+     "duracion": "0001-01-01T00:12:12Z",
+     "token": "3bnMw55NU3kRUJwWmVDkz4Mk878Q72erBRZ5Im5dIHJeTcXdi81ILZXCMfoymPX0fQPMWvMT1fhlKnAxonOM9-GBPFEtkxlODzkdtLF8r1tkutkk7uCu5hIqsxGRc1DcUPGbElRQ7jXFCEE",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Landing páginas de ventas",
+     "duracion": "0001-01-01T00:14:50Z",
+     "token": "0HxKiZFX5sBp6a5B1-CHCj2pWdWGJO93oppYvBvZXiFHzJaaLOdArTd9-lbkJwPlKCVobUSRjFldM-YcasocBLf1C4_vJsUxTBwjnrfJ_ne146KAykzh6jhfj7jF5Mz1W-BAQC-t-dRYVhg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Técnicas de venta persuasivas y psicológicas",
+   "descripcion": "Para vender hay que comprender a la persona al otro lado. Estas son las técnicas persuasivas y psicológicas que te ayudarán a que tu cliente te dé el «sí, quiero».",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Introducción al módulo",
+     "duracion": "0001-01-01T00:01:13Z",
+     "token": "f4z3ldIs8UurzuVxEw3FplNneYjX8VU4--KfkuEfGj9sxzpx7druj-qqCR5GiqWisZ-Lbu24aY04rJVM9tOo5_yOBCgz42vudU9cWsnNSyuCtMi4usd0TCAMW7I8Taa10kcrTNaZeKhcnws",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Cómo contar historias persuasivas",
+     "duracion": "0001-01-01T00:13:25Z",
+     "token": "Z8B9JG051ufNJZzTJapT8DijIe95y5GRArkUxPgknGd37MZHUSmYrrLpucBvBEknWGS2vLzNSfdtidTV6tzmeQsC4ejSbO1n7g0y1Yy0y3ok_PKn6PgtxKY_8KXBD8H4Dzpti50w46TEnr8",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Cómo emplear la prueba social",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "2C5KoJ6V317zgFiNt4gWkFm5hFTeP_Q_cR5iX7wjlJGgKSXQrOK6N-XcFYEBltmCtPsFYdItFvvqQGjMq_-PL_4Svk3A1q1OXR6BeIDPdLXaVO2_5zJWTPG-dJxi_mqL3RAHxDtGgk7X6ss",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Autoridad",
+     "duracion": "0001-01-01T00:05:21Z",
+     "token": "GzHx_T1N3CnuhA-wvE7OGE-c9r2Ftit28RiNh0EQEJvcKgfgwr8p7MDifIHFR2ND4vtRoYxENOz7cXSI4Vp_J_HsY6sY4c_HtKz6mdJnxTyHgxU1J688iLTJT8ZKOj3o2XF5ko8pmGoLIzw",
+     "vivo": true
+    },
+    {
+     "titulo": "7.5 - Cómo emplear la urgencia y la escasez",
+     "duracion": "0001-01-01T00:04:35Z",
+     "token": "hTd3k_K1OwsfFk_7GwvjdXzMqazhS1-I8w0hgiEd6mmUoBIqroLjeqq9YbDNM2pcbEJCbgoWmibsakoqkak93BheH_g-XpYZTzZ1f6tw9eZl1hsANLsF-m2a1L1rVJbvPpyP5DSyazhUUJM",
+     "vivo": true
+    },
+    {
+     "titulo": "7.6 - El poder del principio de reciprocidad",
+     "duracion": "0001-01-01T00:03:54Z",
+     "token": "B2ESG2uhxmNu1nHLHQG_hkUVluRixOexw33QtVLykFRBz4hG4lc7JzHuqTSwZUtGFCoOaLV1juBqo4aKeKUOF9Pd3ruURC8BrNx2yLCvvtXjKCF3Exj51bw0IZvJlPemu9OkJ4BRzWy5IxA",
+     "vivo": true
+    },
+    {
+     "titulo": "7.7 - Estrategia del bueno, el feo y el malo",
+     "duracion": "0001-01-01T00:04:13Z",
+     "token": "YAjH3nZWeN0QOSxe1PanjJVkAKVuFpvV5Ks_VMYEn_QZ-r8KinhgMqG5KoK_Ay1zvUCftAo98F9bSqS32Q1u7YQN2v5_InNhsZaIgpYbbPkSeqlbOo9CrK_TpS6O7ElQ7MfDyKwh-I4YEVI",
+     "vivo": true
+    },
+    {
+     "titulo": "7.8 - La aversión a la pérdida funciona",
+     "duracion": "0001-01-01T00:02:33Z",
+     "token": "xSwGFHKPyHk69tBzH6zg_cJLwRnHkhc-SMEE3DBt2NHJrqmuBh4OhPll64RW3DiNTaZOxwiIN8BbNLmteJvh4Uit-Cyh0NyGaTF734vTeZqjjJjt8fUk-BZSW1V-xL0Uii3EzV_oU2i0QGs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Fórmulas de Copywriting",
+   "descripcion": "Descubre las fórmulas de copywriting que te permitirán estructurar tus textos y organizar tu información para ser mucho más persuasivo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Fórmula PAS + PASTOR",
+     "duracion": "0001-01-01T00:07:44Z",
+     "token": "mtcDFAi36UwaFB8RVcN7j9gbdwP4p5I4iZMLDyVKzLxKgYxfGml6E5Q1jxk9x2SCyoAGIwr3d6g_xccyk7zRN0pZkaMFS4tzCO4PIcWVy8RBq1AC39JQNuE_GQyoDHouRY0AoPb2_qEwiSo",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Fórmula AIDA",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "W2UJs7c88Pb5I3U5hiAmoIzru0j-v4hYi2CEBdSz-OULNH7WcQQgwF0vx_P7BsuYuHkTFrYZmi1uXfEWHtRXsaIMBuAQ9JY4-9gdCUFxvpes7P5eMTZhgdKWDl_QTTNFuZsRSedPYNNZTNo",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Fórmula de las 4U",
+     "duracion": "0001-01-01T00:04:30Z",
+     "token": "YIuniy7nt3FmGEUfy7SieJSvftAFRXkPT3LI_cEzhwxCzBsvankOyg6tr4jk1HNP6pCuU4LitycLZ68WzK1f1kWovHp6NmX7iVbA1INxJpkrZKNNHfZnHkXAt13h57Mg2LCY3AJjseQXW4s",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Fórmula de las 4P",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "Jw8C1EpTcyA4kxu_F857-9nUsq9wE2LgNxwCY1LEc2V9bcNvj-jWXx60wt8g3kKNwAr2rQlG2--xKlEQz56RWEoACk5JSiUKGTFowWfIlfeyuY1EdXCrCZ_QtB4rHGBJ8lkTkRGyx3qWlpM",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Fórmula BAB",
+     "duracion": "0001-01-01T00:04:25Z",
+     "token": "JcoQ2H4p8Ps7kweyPLQzm5o_QSl3cXkGkUKh-WihNqn7TJPXBnkQ2U-ox8iPf9WIJGwgGssp5Zgl_sMjgBHs9zjgoBtFLzYxumBmdKz8nDTdnbXIEh5OspQ7LDBjEsZn3suyTsCdqM5tvVA",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-03-10T16:00:27.572562Z"
+}

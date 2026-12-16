@@ -1,0 +1,203 @@
+{
+ "slug": "scikit-learn",
+ "nombre": "Aprende Machine Learning desde cero con Scikit Learn",
+ "id": 8818,
+ "imagen": "b96ef0ed-f853-4805-842d-bb0f3c78834d.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción al uso de scikit-learn para machine learning ",
+   "descripcion": "En este módulo aprenderás los fundamentos básicos de machine learning usando scikit-learn. Conocerás las distintas versiones de la librería, sus formas de instalación y cómo realizar los primeros trabajos de limpieza de datos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:05:33Z",
+     "token": "snDnOWAVs0lIt_2R70yovdumrlIxYzjr_hw7fckkBdleURpRwsjNSkvCgX5v1GQdwF8zOoYpnPsfCiWo47cD7kgaarJHbUns_Dce-kNwBzT5BZreeiFZNWdbUjVBIYVfFgl6ijnDlDqT2kiq8Q",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Que aprenderás en este curso",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "w_cWtA9Fy9gVOA3_h-5yctdGJcX11Uk496oIoI8AxL_9-jpxGzjZspR41yNI18uk1ZrpwDMpnttxSFItGnEjgU5JIuiwjDauDVGHP9htEgYWRKMpgW5wMs-KGZ1pCarxqAf-T-pMBVs8aq3d3w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Instalando y Configurando scikit-learn",
+     "duracion": "0001-01-01T00:10:08Z",
+     "token": "qtl4xh5m56Rh4ehK9Bcga6QfibxuBW41zafSIH6Rm-KLprkL6Y_Tg19l8sbGkInhP2TkPBZa1c5M4Ui-UxW-EUZXTU_CeIkZS_qd3juTFk0dzLe8CpJBzNS8w9mQNngDKl38h8JgT5nfAO4amw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Conceptos Fundamentales",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "KTti6xrPeCv8MaWSt4P0qhOkG7E_7NMZmzjEq1s1DwEQBaWPjXFwIJ8YPQAPZtc1Dwjizh0CGHzYR6pscBe-Sq5ocoR6MN62RwSVuc3DNLfLY7CLesP2GH1GSI6iIZ8q7NHQBsGitkLSmRymAw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando tu primer modelo de machine learning con scikit-learn con IA",
+     "duracion": "0001-01-01T00:10:12Z",
+     "token": "dvrm5iOIalwnD2-LexzokH7G23gqzpYPQueZH_rN9Yo_qKM0IrabW-HEv1vy6Y1_8JKa1Dxtr9a6o6edqVL-HCa-0qRI7dENzJ8s73OCnngQgRw4mKrcRacmoNLQLeX6hhE-8fnLm0LFRhIxrw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:16Z",
+     "token": "8cOPBzqppb1uR9HVtl9Y1Ha2o-TsQWdqLYWKXxPn4mYjMfeZBDyStTde5jIi3REbIq96HV8w_g1t2FvXEHyZ2i3VNOZbtxtkfgKv5JRYOre0gk-_Xc5VN1u0GNz6pxOgtrfQ8VjVRqGnAs7Dow",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Entrenamiento de Modelos de Regresión ",
+   "descripcion": "En este módulo aprenderás sobre los modelos de regresión, los cuales son ideales para problemas donde se busca determinar un valor específico, como el precio de un departamento o el costo de una prima de seguro, basándose en datos históricos.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Preprocesamiento de Datos antes del entrenamiento",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "Jqr4hhhloM_hjYZWgiZ3HtQFjmEwoirR4bWB5FkX13QtW5u-TZQzKVl1gqKSlpox1iKowc6cxtFg9au7pBIooK7kY_aPeBUzcrVe69oqmyx3vpCn95nNbvBKUehxZCuDWsyYpReniAcumodkog",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Preprocesamiento: Distribución y correlación de variables",
+     "duracion": "0001-01-01T00:04:15Z",
+     "token": "beV8pkqzP6xQPKdzO9K2ETDZvWiGyMJGsvyVM-ViuFhesDE1ImRW8lutHTZi0mlzxZi7HVqhOBJJk4jaT45eQnHXhpmIrH3UBSYG9lTbtUyCDwcbdz76qTfB5_ZkLiX1J_dvecxZLNRKUf0ywQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Regresión Lineal",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "6MEVD_BiAhV3cAURLPYE56rs9oewkoeA3LUV2SBVLA0yPTgo7casultFMPs-C5wz80TxCMPgyQEqfe4Nss-OBRO--wv2vzNAswU2mLvUgty5n_TWjLcCvVeiiU0p-7bUcvSI9oSYr81c1jt3cg",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Regresión Lineal: Implementación práctica con scikit-learn",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "RnpjeCLshFf4ZT_f1hjiXYU2XShkOxi_rCc6sPuKAXxmkY-tFG5t4xyU1FvLTEzu3_eKFm8C-JmjZA7GgmbRFxSEK6LPnKJFgLYyj7kmY_tWGlHzVocDGj_Y4TnXSkTjziXgwCg82086e7UL4g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Regularización con Lasso y Ridge",
+     "duracion": "0001-01-01T00:06:41Z",
+     "token": "N89gH452fD-OdckFWswn5V70eeVZVC6v56P9OwVRQj-d3Xn-z-wSStvlElcfnO575_4FUzipOTvBkRJApB4GCKpUiB1i3JVtBhGyBQJdJResI2jpzYC4CDTupRVzVrrKc5FW0PBRkqy9KH2NtA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Modelos no lineales para Regresión",
+     "duracion": "0001-01-01T00:10:59Z",
+     "token": "EaDkOttBNQc3shZ8Mg2pF25pvuM0SQMyChZ6ZoecZM_trJxVtYrtnfe-tGT1gy5JGXCwnB-CcXU49EPL8aW80LTAwLRroLF0yCU2rSyyrBXEhEqk-9wm3XlI3PYOglx1501xeLTtVZ91BjdBDA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Comparando diferentes modelos con ayuda de  IA",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "yAEYwhHEB-rV86gCQIRRJm0xGGpKrXF583YMKHW8W340Vt556im_M0j_K36yi-etg863kTnf6Y95dO0Uz0JNvprMl-W2rIsEJqiYdHYd6yzm8Abd9GsqkQE_uiY4fWGYmUdPziUBaculYjYhjA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:20Z",
+     "token": "gYt0Djw99jpMJGLsDOU1tog_bLfXxhf-lz7SJ915_ql-n0oN3R6tW8Gi2ogNj7XDpqpcSIf503MB0JURje8X1UftMwcrXY2PRs4Ka_IW--IK8aWkyVHwkJd-8J3pzH-wf7LgLh1c1nsM-T_8HQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Entrenamiento de Modelos de Clasificación ",
+   "descripcion": "En este módulo aprenderás sobre los modelos de clasificación, los cuales sirven para predecir el resultado de una categoría. Por ejemplo, se pueden usar para determinar si un paciente sufre de diabetes o si un cliente se dará de baja en un e-commerce.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Diferencias entre Regresión y Clasificación",
+     "duracion": "0001-01-01T00:08:45Z",
+     "token": "bG101exWtRPtdBcPwLKiUOi99V0ZLbCL857-aIKx8Ps4PIDd5m0LZrHtQgy8pOox62_5kaKiV4JuSB-2nCgu_msGkvHsZOeaquO29IaA6lVuOK_yXEtfmCHhP0YHqQ1P6Jok_IB5gtbUP4mswg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Regresión Logística: Preparación de datos",
+     "duracion": "0001-01-01T00:04:57Z",
+     "token": "GrRI3HxTteKHCMeX7bGdrcAilnMX_YJwK8eT-N9XNRvopgSwuNlP4gIS6Wqm8bh6gzln9GWb8An59klO3mmS0NmHDMdy-dw9bTIGhnvOi0mDkzZpKQyphv503t9CrIx-q5tHdWTP0D1iThkSJw",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Regresión Logística: Entrenamiento y evaluación del modelo",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "BlaX-2BuTBCYzDoTKnKxHwPhHqmt8KMFyK2l4oyY6N0aUC1JY6E412IricRIxsOUiFhy2ZoqFvtZzu7hao9IULmW3GdgUjt6nFPOnHgjHgIzq3Hw-UoUJD42fUCh40OXj1MCovtEY0UyHDcYPg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Modelos de Ensamble",
+     "duracion": "0001-01-01T00:08:55Z",
+     "token": "_o7O012-s63L-n--H3GJ_LQqlNPOJJjv7JO0DybCzoTFJ1mYBHZbpVF28f-sDt8ISXORL05bm6X87FiWO5GoYyZkPFjzu4VSCb7IZ5z6eJASuEy9OqwAERZj9I-BK6KU10XbNRbt4Ua99NNV-A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Modelos de Clusterización",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "WcEO3NrAdE8yRt4ohp5KM_0WdfhpSeWF8zApKPfyi8Jx6bCGg00Uw2UV0lDWBrfRGNhcsEWCNhPoyxamqz6c_7n7S3kXDwtbgQMxYedSbgLo5H06qyPdC8qjvxXZaKBG83KeSsRcHEa2cjHmFA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Comparando modelos con ayuda de IA",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "mjABS1AeTLxxkBOzb9_jdo1PnZ2IubH2_GvMyg6oVQMLUSLYgMGvRZO0gbvd3lmsmkvxUxv5WY58CkWJcf8-DRNqrq2u-sSB1nUu9ylyvgwneYknwrSJqKO9QVaDu-goI8JnJp96QoYnxwKEsA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:05Z",
+     "token": "LvtSI7NgmtLKEq7Uh9-KrNLMKb0PjCHrDgNiDznCkqyU07ErjEnsvutdzlEQTpsMEECRnvlegdJaykRtlhwwsJI-TTd7CFI2U9LQD2nRmTfN6MJclNAwK_qG8rCjFo2osnUqHafkrOo1crQA8A",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Despliegue de modelos ",
+   "descripcion": "En este módulo aprenderás cómo desplegar un modelo de machine learning sin necesidad de tener mucho conocimiento técnico en desarrollo web, usando Gradio y Hugging Face.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Uso de Gradio y Hugging Face Spaces",
+     "duracion": "0001-01-01T00:07:03Z",
+     "token": "PPkwb86TK3XDW0O68lcI5bLInpGFwaE2_6I3ELgccZ4hvoOOXdB6LMMdVb3BFUbo07FJ4onMHEcEzDsxowAJmjnGXDqLZFll7c13y6LLfYezkVvBt90V1o5SkakTS-o5orgqi7KFhcyc6IOINQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creando tu primer web App con Gradio asistido con IA",
+     "duracion": "0001-01-01T00:04:34Z",
+     "token": "Q9PDQj_JGeKm-WErY8aE7IFD4BXTWUp197-YgEZDKgwKjQDRrHzyqKofMh6j7LZgpgF5z3fP202zrXCORwHftkaaD_9gQBSjsAwVWbmRdCJf6x-Fbos6Dn1F0uEh3-PvogjQduV5TniNcc3A0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Integrando un modelo de machine learning con gradio",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "O6YwP1fS9jANBuYshcdC6T1ndUavQj-GUJ42PUOa_KyF4BYBrscouGuz8zPfKp-dLlK2DKU0uap_E7mR60xm_fY5L6OPcQCHZc0MLwROy4UaRwzmZmkMNOCyhKndiWVWDLKkhr9GZOa-Xr-Q0Q",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Creando cuenta de Hugging Face y probando primer space",
+     "duracion": "0001-01-01T00:05:55Z",
+     "token": "SiLBnjwga-g3_4m-EmTLPodkE1MEX8Rn0SPCozqltjHX16et7lHzcCMYAAoW65Jci8-codjteDAg6ySHXILvXQupkp8FzyRJkTqh9uRu-_TkgtneB1Bbgdoq981X7k1g1RBpjDUWwqSrRU4sjA",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Publicando proyecto final en Hugging Face",
+     "duracion": "0001-01-01T00:05:46Z",
+     "token": "nGTaxuzEkjdH2UIfDXCtKE3BIHW2AP5pot92yt0EktPcsCu5JfxEcAw9nXMATbaZUQqOnLI864g5pFKPUYF9HL8kAkvTzQky9e8gNAkVE36eWlDc-jjz0Yi9EBjNukDpadwtdGdgyW6o75G7AQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "a9qQ2cTnmkqgfnHkjb3lJi--L9XtoQpvXOLBHSzgzLXL_XAWWTX2rmzIlhboFi2q5sDT9OaI7yT7pP6oWbd_SAabe39euE0O5lyOHiFQqdOKEQOtwBxDF25zycvUg_LAk7Ky2N9S-C2i9zFV6A",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-09-16T13:51:40.578881Z"
+}

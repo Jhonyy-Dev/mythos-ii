@@ -1,0 +1,337 @@
+{
+ "slug": "pwa",
+ "nombre": "Tu primera Progressive Web App (PWA)",
+ "id": 390,
+ "imagen": "084a20f8-e327-47ce-a073-1df1f90e4a74.jpg",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción a las PWA",
+   "descripcion": "Abordaremos el funcionamiento de las PWA y como debemos implementarlas en nuestras apps.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "Vnrpcw2KSiajb6sNz9OJj1bcGtvOb0KtDDypR75M282S76BRcJL_rSJOFRIlTrEiORtjdLkiv8ZQkMpLSSbMIx9mHsJfFqfbeurtmRVRnSuGo7sWQd08Gsd6el4rMpOVC7Nx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalaciones necesarias",
+     "duracion": "0001-01-01T00:02:12Z",
+     "token": "A3tZAXBSu5yQDNVpiyX6JDkQGilAAMnH7g0LjK-HvKGMNFti2E3nuj4iMxPocKXfkoOS1ZUDeof1h0aj2NlYncDk0iOw1FPEy_aMYUJIr9s112k_mWx6yPlcwwAMN7K7ywDV",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Fundamentos de las aplicaciones web progresivas",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "n5ai1f8SGc-h-MXixjI2VEoHAEl7ylJGy4qG05Tfey0g48M6mKjHXHen06vtAxev-OXyb511HQg4geWi3_sw4qFtbMyAHOZsr-H_GXExQIov2No_ozwflAP9cWLFPcf9f4rM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Creando el proyecto aplicando el concepto Mobile First con Material Design Lite. (Parte 1)",
+     "duracion": "0001-01-01T00:24:34Z",
+     "token": "B4AU8gMBI-8SmqlEbqksuSdYFNwJyKQ7ReCzYUWoyD2My7YV3SDpfItTbhRIO0Fb8iKZMxOpRsksrR80t26bh6gdgZYz0Bfog9QQjLUaSX4LkxmnbsSawQGYZ7r5Xx5qn7qn",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Creando el proyecto aplicando el concepto Mobile First con Material Design Lite. (Parte 2)",
+     "duracion": "0001-01-01T00:24:25Z",
+     "token": "yRyVceVkqTcGAggTBg-cyeiQ2t5GQBaX209HfTZbhHwzIiSrKo9hc7H9LR11jX0oKVPoA7m1BIm_aOoSFftPqTE_b78_mMIzcfYKjuNbrLMNNMgike_pXDWM59mqxBYYpsA6",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Conectando con github y deployando con github pages",
+     "duracion": "0001-01-01T00:12:15Z",
+     "token": "i43CQ6sNGA1S0HSaViKpAEXNmrxGZWJ-PqfVbMIRW1ahnA2hnNF2KqlVHekKr0O1VxxDX6Hm00Ek_Z_I95G2M6EKAGoi99oqk-gcP4U9GJPKzH-3xL8Z85NpQR8vobH8SNWO",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Web App Manifest",
+   "descripcion": "Personalizaremos la presencia de tu app en el home screen.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Fundamentos de un app manifest",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "euJ5PjS6ILh-pOi-YjPKsdsxpq1Vn8i-eCAms1BsazAFwyG7pY5uDG7z9bq_oPMkq4N09B0UeMbB7CTOjV4YWZMVWSkF4BL8lWBteeuDDqw7-lvKen82oyHZGv9BRoFMp1Fw",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Atributos de un app manifest",
+     "duracion": "0001-01-01T00:05:17Z",
+     "token": "GaskxekOXLnKJgk4sDHxc8NhsmmS8fECw1rPWBm-EjRbtDTbENyxn9u3-YpTuSpGCxJ4-lJwBNoO83HTPr9SqFp1h4W83jrxH0MQp3EuijDCNDX2ftUL9bMQRIcOFwJHht6s",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Estrategias de implementar nuestra web app manifest",
+     "duracion": "0001-01-01T00:06:47Z",
+     "token": "KHFXPa7AgUcACHlFzmzc2C3xF8_Q-loZaUiU6GSe33nMN6UDGEIQN7KF7y9n8tlJVqp835-nwTVGktcHg6_vt8rZZwtYoguM6Lz0FrMvwDsrtb0TjNU1bsnG6OJ7VPvS7lJy",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Implementando el app manifest en nuestra aplicación. (Parte 1)",
+     "duracion": "0001-01-01T00:14:27Z",
+     "token": "WWF_0ceXjhYaJGHt7nDsaoIS9oarjtwP7e4NBgHGNKCaA2liOEZeuyUx6xx7q5VmHQlM_wBKZsahpWGvqNl-OgToonyXGwWbxScYEk5VxLSbOivJMKd3bsbP9fK1PbhQ2bx-",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Implementando el app manifest en nuestra aplicación. (Parte 2)",
+     "duracion": "0001-01-01T00:13:11Z",
+     "token": "gNximO4xYWSP6Pmx6sVbNfI6uATc1icZyWdnShBbhclHmyyDUxsWBUOv6GEMIj1PVcPk-l1ianDzf6uankWpXaIffxZYIx3rEnrhOm-xxAFATiLKDXE5vG0e5dxU2WSihRe9",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Deployando en github pages y adicionando PWACompact",
+     "duracion": "0001-01-01T00:22:01Z",
+     "token": "FmXXCWkIypnYbE3YDkrAtKRtJgNtHEMCRc_i4c81hNmWpjKo97ZNAC-cMu4laDq4f9h_N03sI4mSrWo797QJFM0VHFJYx3aeJrMUfG6Z9T4c02VvM0lZ3oa6LqMPC9b5E_MQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Service Worker",
+   "descripcion": "Comprenderemos el poder que tiene el service worker como proxy de nuestra aplicación.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Fundamentos del Service Worker",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "C61ZiXjOUf7qLpV9f9MoKZNeVGFp0ELD1XaM5r4EumSkC0BsMsxL5ZGR2FpxXvjOBRI8ZmQ4r1GGhk9xEuur5DJNYs46z_iop7zjF72DBohvPL2BnEBvlqyzMJg9LQITT15D",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Instalando mi primer Service Worker",
+     "duracion": "0001-01-01T00:08:09Z",
+     "token": "zhMTy8NRlgnHK_A8Q5OwN_nTjoYpY4QjwfHPQZfppiAR5rXUjtCYP_G3ZQ9m3k7QHcQQEoUSWpH63hgKCJGCe994wpAF4J-rGwj-qFEi0l1xS41ztTsIdDr5rGArChEmqvbI",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Ciclo de vida de un Service Worker. (Parte 1)",
+     "duracion": "0001-01-01T00:22:20Z",
+     "token": "G57g9ExtLWh5Ev_W20NDRMdGrHy00DVdPzSNJEn5hrC7C4DoUhgdP2jfjMr_XKb2ojY-VlSwb-hkJfzSOvEfQOVbwNHZFlkPxBSrYIqjOcYli2AG1kGHONnk4-aeJBAC9bHj",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Ciclo de vida de un Service Worker. (Parte 2)",
+     "duracion": "0001-01-01T00:20:59Z",
+     "token": "cQJqFK6sMK9UimSM1oAiDOs7uzGsCbJf9w8Uk_A1lmDHQAUYu9CjyAb3tSvEFK4Wej8UJOvuQ3_hFLaOzJ7QT75RD4A6D9yfKQfVLEYgq1j0dOuEe4YITaiOp-ZOX4Kpo7U9",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Cache y el modo Offline",
+   "descripcion": "Conoceremos estrategias para que tu app funcione sin conexión.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Fundamentos y estrategias de caché",
+     "duracion": "0001-01-01T00:12:14Z",
+     "token": "gjl-RHtEbFXo0zTP2DNQL_i6x8mLefDYPHsah2ewkv-0hXf01RhHflDqWuFifPrRYsKFCie0ucfZWGnof4L0j0CMxwejxEoyy12DyAS0h1AmoSYj5lgyFqddRxqC-2QPxu1a",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Instalando nuestro primer caché",
+     "duracion": "0001-01-01T00:15:44Z",
+     "token": "TTEPscC6O9SkelPEcNnbNR6xfLtuf-S7kgiyr0FXTHezqh39Z2AXHFRR9Coq1IQtxJpp6dIEuPDl7I0OhJxVS07LB2pkvL7nfC7h31BNdsdDpbehiF4uyMyliQPQTZb5su9T",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Estrategia: Sólo caché",
+     "duracion": "0001-01-01T00:10:49Z",
+     "token": "kuyfOxretNtofwf27yypoze4xD40oTUL5IV98RT3dETr6z4FZuw3Vj9khgtxjYTyDgw3sVdKVPYyMbBBwl4ogckphWGMQLK1JLdHH9YHl7lC2rZagjIKlc1cLvYX4FA3HfH5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Estrategia: Sólo Red",
+     "duracion": "0001-01-01T00:03:05Z",
+     "token": "UrA7S3Q-RxwcU9Jzi-QYDcPso639ybeomnU00Oga47gG5snONcdKRZB3p9Ovm33BRtfUjTzHVzhYZrn40EWWaS1BraB4Uqr8uzcahWG1Hw7rHmL1L1W6HKsj4Lve2xxeLFrn",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Estrategia: Caché recurriendo a la red",
+     "duracion": "0001-01-01T00:07:23Z",
+     "token": "4uwyHnujEPSgGIGtpXufQ5yM7_tWfFLN73aZ5_N4xNXr-sb6xG4oAq27_CU1NYGIW-YLw0_QCYQM2WDnsLEpNm5UUf9TDqOKmq26-kyCiAM2RsoP_hwmwyKGRKskRNugEPa5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Estrategia: Red recurriendo al caché",
+     "duracion": "0001-01-01T00:08:59Z",
+     "token": "jD-YqdSkPPRc7zBC94IFxm6xWeWcM0mk5-LY6INvkj7r5f58o53YYQnpXPmBscPIZsZ1CGfcwVDUntzlK8k1zlcoP7ebLJmEwx2V438vfzLzC_WaRnvg4ZhWBqo0WGg6Zzqz",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Estrategia: Caché luego red",
+     "duracion": "0001-01-01T00:09:28Z",
+     "token": "93LwFjdKS6PlnVBSQ0qFcmAxPG-Jr-gM5e-1ADsFfhDDv40nRPanR6oIBSrr_KTkT6OWEjHIUDOf457W3zj2t3QO6ir9K4CHQYRaJ29MZBqQaAzxAmytj40SBV0bk7fCzA42",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Caché dinámico y optimización",
+     "duracion": "0001-01-01T00:12:09Z",
+     "token": "WyBdC2QY7wLSI6aufwNtvIJ8iG3yBQzEEFw3KlhdW9v8OVRdcGEmumwzYqwe_oXsivirnTlevbH_8Y7WaRsslmXrPtyYvyuC80oWRIw2ocCPdKqo9itFDg-ut6yGGmvuXzkY",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "Almacenamiento",
+   "descripcion": "Aprenderemos el manejo dentro del navegador.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Configurando Firebase",
+     "duracion": "0001-01-01T00:21:47Z",
+     "token": "xTJ0PRf6e1hnsc0NTVwEQYuO837ekk9x_PViCBa9NZie34-yQbotPWoBYaDDh7eg3F54xl6ladfA8IhWPIcNNn6Rsw522eJFJiqM1UQyMlxtoUw8DrO6zwnaSFOTSp19eYuA",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Preparando a Postme para almacenar datos. (Parte 1)",
+     "duracion": "0001-01-01T00:16:57Z",
+     "token": "h7GjXiKKShi5H5w8i9F5KKRA8URJXfT_kbFbYh-lGHE59zNL8RG68iwusKrNvYiRLgU3ZQoi7HrnxJlJKn7k-jrSQGruLdDzv1z9Ea3oUbpitYcO4qqVxybKgkNhJn0ypnFo",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Preparando a Postme para almacenar datos. (Parte 2)",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "gR6Ej2GHreUMm-BCr8DTX14wT8sfoaGH7Y3b476REe4aCkJipMQN4wteGfs8iVrHujI4poZ_-t9uqRk91EmFvNsWdclMV_2vTx2QO0S1-D8B1vxoYUCytVe-_hBkDRKN971c",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Introducción a las bases de datos en navegadores",
+     "duracion": "0001-01-01T00:07:13Z",
+     "token": "Au3SU3LmYzX-_v4WlBn5XbNe4wE1o1AqhzQweksSqocMBnG-FoXoqxKL9AXoIYDxs6ZHNFhQUwx2AzEAFJue3hvQdCfPBtMJJ_t7bzHzLYo-VWlHg-V20uP46FppoTecI8P0",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 60,
+   "titulo": "Implementación de las librerías y apps mas utilizadas",
+   "descripcion": "Usaremos Firestore la ultima base de datos de Firebase que permite trabajar de manera offline, pouchDB y indexedDB.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - IndexedDB. (Parte 1)",
+     "duracion": "0001-01-01T00:14:59Z",
+     "token": "5TxqJyMCSh8iOX__2IvJPTlGQTQmyVMcQESh_wNHqL-gC4BomfE7YISJ4wYfpEd-pfRTUBiRB4M3AKWlZkSoS1bCB8_NnGdkw7FnyNCxa2qROdyxQVNVzRdYzpd13_1vOPIA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - IndexedDB. (Parte 2)",
+     "duracion": "0001-01-01T00:12:58Z",
+     "token": "vmZ7XcuN2d6VoMUj-xDXIhGgK-_AgbjOT-KooCmrkrcqaCKL2e7kic2HcEpk9PWbm2vx04gus_uoCgHsq5h0yr0IwVRRzIhSLfvXzsNhx2KEFxiQCcJmLPTfMbA1-AI3TKy_",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Firestore. (Parte 1)",
+     "duracion": "0001-01-01T00:13:41Z",
+     "token": "8MYkyzPh_amSgXqYhOOjpDA-s68PKylodpdGtqcjTaz3wjerZbUdiuVatT-7LfbawevD8SdjwsVxbut3bLeL7zYsZZUlaDLTsODpCeW58oHRsn6scJ4JYSPjEiT0b0aWzwcA",
+     "vivo": true
+    },
+    {
+     "titulo": "6.4 - Firestore. (Parte 2)",
+     "duracion": "0001-01-01T00:15:28Z",
+     "token": "1JSaO5siosv-S8uOSo2NRBYpK-LUFkcxdgaeRTh_BspQPUbLgx0GtS0wi0l0cb-ayOEPr8-Ey6pKhekQDRKvPyxqgbumDdCyvOAz7YfDN-p4S1QhyGmo1pNQlK8IQt6hps_j",
+     "vivo": true
+    },
+    {
+     "titulo": "6.5 - Firestore. (Parte 3)",
+     "duracion": "0001-01-01T00:15:12Z",
+     "token": "fhfMFiUfRe8Z0zpn_D2YA_mQJN2QjdDUxG7NzLEQ4vzbfAKH8jHf8eC8BCVlxU_FSCyA7ZFrnCq9jB6WDrRw1XllalOjq5YtMAkxO1geBaXPTolthMRR2t_qMHCO5TfvnfKK",
+     "vivo": true
+    },
+    {
+     "titulo": "6.6 - Pouchdb",
+     "duracion": "0001-01-01T00:12:55Z",
+     "token": "F25OBNsNRcfbXWxd7JBiFFERxwl0rbLTr7bQtMU5XOkZ7cPODFVAudTLF_gIll4hqqYaxd6BXUpz-sSzHYatsZwOMXZAQPQsS3NvKi0vUwquu7F5qMxS1o3Ni9Z9VvVxpQI5",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 70,
+   "titulo": "Sync",
+   "descripcion": "Conoceremos métodos de sincronización para cuando tu app recupere conexión a internet.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "7.1 - Configurando PouchDB en Postme",
+     "duracion": "0001-01-01T00:13:37Z",
+     "token": "LpZa7LSUoEg-y3E8kP6a1HT8JJ3hVv6CDspk4OZdbRNjh8iJo-QQz5jlrak_30xrbY8Ew7vgZ8-6PNxO2UFa6SaU03pVTl2e20kSqP4DlkYOYdegTT2LE6xM-B1kTjG1cyz3",
+     "vivo": true
+    },
+    {
+     "titulo": "7.2 - Sincronizando con pouchDB",
+     "duracion": "0001-01-01T00:26:23Z",
+     "token": "8VWKekYd-heEdnXWRR_aVSJVIEO2vXwBVZKUk-o5DlWuI8slYifUbsGhe2uy3Y3jmh_1Ps3roXM3_ZAxJphrdm5VUT_4DQiO8pxjI-6nFSMeHPg8we1_H2cgrxU5yyjUESjr",
+     "vivo": true
+    },
+    {
+     "titulo": "7.3 - Background Sync. (Parte 1)",
+     "duracion": "0001-01-01T00:17:17Z",
+     "token": "koIp8gAry6yyCNr972fiSFBDBpz-jlrNGi97yHn__NE0m3SyRFP0GaALh9hViR5AMP5EZWfjVpyR3hrRxBMFeWLR107nxJVCQJR6AK-DR0BP6rHNP1YdiNRLSUusjLwW_oTd",
+     "vivo": true
+    },
+    {
+     "titulo": "7.4 - Background Sync. (Parte 2)",
+     "duracion": "0001-01-01T00:07:57Z",
+     "token": "FOBqXRvpGLedrzUj91e4LIR8ulwsZCUohvJqqyO_t6D0yUMdxi2jTnOxFILvqQq43-FEIFYq2Vm4iGLXvyijFO8NuFMwXAaj7ieeJl9JhPRQ35T6lhfMGLZKzi93tvx7faXR",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 80,
+   "titulo": "Notificaciones web push y características nativas del dispositivo",
+   "descripcion": "Aprenderemos el uso de las notificaciones cuando nuestra app se encuentre activa o este cerrada.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "8.1 - Notificaciones solo en el navegador",
+     "duracion": "0001-01-01T00:19:13Z",
+     "token": "yDYIcPSB6tMvZvqlCuvHkcP2fqYkDPv85EN7HYl3v4J2Ku-450X7ysMTRMP9_cAO6eS8N7Umm9rDfqNbhohOHkB4axV5tEsyu20zyA_7npPfESjjVMUNok1szOpVA10sQw6b",
+     "vivo": true
+    },
+    {
+     "titulo": "8.2 - Notificación click y close en el service worker",
+     "duracion": "0001-01-01T00:06:42Z",
+     "token": "uX440qrj4rGxmzpPcNA5CWaNKwAjbKaSpGEyBuzQJ4KGgC0mzSW307Ol3VaOeR3GuQi0Lo28G7d2sUZSsdP98P0yJCX1_vee5pf-_2sk7nociTxYfNzj_Jvx8DOg3Z0qYiQO",
+     "vivo": true
+    },
+    {
+     "titulo": "8.3 - Deployando en github pages y web push. (Parte 1)",
+     "duracion": "0001-01-01T00:14:04Z",
+     "token": "Y_KTdq5ce4ti0usemw294fEf7nja8aXbKCA4kpo-B4s7nIu2Fn17XEerlJ0tlGSXP7RhB3mvJGkyp3A5yMhZ9dS6Cuwx1t1Zx8sTLWEt7ksShNWw7bkZFjf-GviXSM-qCYFw",
+     "vivo": true
+    },
+    {
+     "titulo": "8.4 - Deployando en github pages y web push. (Parte 2)",
+     "duracion": "0001-01-01T00:17:37Z",
+     "token": "LrRDdK9IjPSmyof12yctzAlyLGIPPlJlx1mt2k8p12olYavb1_UNeJ4oi6rSdB6OBL_pMn2Da1IG6jT4kLThZN5dJ6k1RU7oLFaZjogJL7cvkdn4rYHGi1PKx5WEH-X1i6MB",
+     "vivo": true
+    },
+    {
+     "titulo": "8.5 - Deployando en github pages y web push. (Parte 3)",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "1utd1LsUeS_WUi2ugm8eY-JWYfdHQ1tgf0hkOY1xWfJ-mjBZjnmbgrRuR553Ci2CcoRMpeie8VwPHLe-MyehPSFKaKyXdEA5FPxpZHoUA0NpSmCdmgqAm0VtRESCrseU1Ntg",
+     "vivo": true
+    },
+    {
+     "titulo": "8.6 - Capacidades y despedida",
+     "duracion": "0001-01-01T00:07:18Z",
+     "token": "_YKL-UnV2iUSQ8TSXSgXwj3QvKY7aKrkantj-Fa0gXsSpEsPhiEF1CJRYJZfjX5RpODBU8jqIz6yq1HbUMKJ6HhfUDvPhUIJ2t4Eivxmcld7eFxW7MbySjvO475aCMORZK_N",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-09-25T09:27:16.585468Z"
+}

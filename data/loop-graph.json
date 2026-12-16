@@ -1,0 +1,273 @@
+{
+ "slug": "loop-graph",
+ "nombre": "Graph y Loop Engineering",
+ "id": 10436,
+ "imagen": "dab540af-4049-435c-b9b9-476d32c4ae64.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "De prompt a todo un sistema: La base del Graph & Loop Engineering",
+   "descripcion": "Por qué pedir features o issues a un agente paso a paso no escala. Diferencia entre prompt, contexto, loop y grafo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - El problema: prompt a prompt no escala",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.2 - La escalera: prompt, contexto, loop y grafo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.3 - Las seis primitivas del sistema",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.4 - Diagnostica un flujo prompt-only",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.5- El contrato del Blueprint",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "1.6 - Criterio de éxito y límites",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Conectores: cómo el agente se comunica con todos los elementos",
+   "descripcion": "Diseñar y configurar el alcance del agente (issues, PRs, CI, chat, docs) para que pueda leer trabajo real y actuar.",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Qué es un conector y por qué MCP",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.2 - Inventario del entorno de desarrollo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.3 - Permisos, alcance y riesgo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.4 - El contrato de lectura y escritura",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.5 - Arma el mapa de conectores",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "2.6 - Criterio: el loop ya puede actuar",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Skills: los mismos pasos para que el agente no invente nada",
+   "descripcion": "Empaquetar convenciones, criterios y procedimientos en skills y rules reutilizables, para que cada ciclo no redescubra el repo desde cero.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Intent debt: el agente empieza en frío",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.2 - El estándar SKILL.md",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.3 - Descripción vs instrucciones",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.4 - El catálogo mínimo del proyecto",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.5 - Skill, plugin e instrucción de sesión",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "3.6 - Criterio: un skill que no se reexplica",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Subagentes: delegar, especializar y verificar",
+   "descripcion": "Separar quien hace el cambio de quien lo aprueba. Cada quién con su responsabilidad asignada.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - El maker no puede ser el checker",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.2 - Roles: explorar, implementar, verificar",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.3 - Conectar skills con subagentes",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.4 - Herramientas y permisos por rol",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.5 - Aislamiento y costo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "4.6 - El roster del Blueprint",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Ingeniería de loops: iterar hasta una condición verificable",
+   "descripcion": "Diseñar el ciclo externo. Que el loop cierre bien y no se quede girando.",
+   "semana": 5,
+   "temas": [
+    {
+     "titulo": "5.1 - Loop interno vs loop externo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.2 - Trigger, frame, run, verify, record, stop",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.3 - La condición de parada",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.4 - Estado externo: el modelo olvida",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.5 - Automatizaciones y triage",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "5.6 - El runbook del loop",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "Ingeniería de grafos: orquestar y escalar el software a petición",
+   "descripcion": "Armar el grafo (nodos, handoffs, estado compartido, fallos) para que una feature o un issue nuevo entre al sistema y recorra el camino correcto, en paralelo y con gobernanza.",
+   "semana": 6,
+   "temas": [
+    {
+     "titulo": "6.1 - Cuándo un loop ya no basta",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.2 - Nodos, aristas y estado compartido",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.3 - Handoffs y ruteo por tipo de trabajo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.4 - Fallos, reintento y escalamiento a humano",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.5 - Observabilidad del grafo",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    },
+    {
+     "titulo": "6.6 - Cierra el Blueprint y opera a petición",
+     "duracion": "0001-01-01T00:00:00Z",
+     "token": null,
+     "vivo": false
+    }
+   ]
+  }
+ ],
+ "creado": "2026-08-21T13:11:06.600471Z"
+}

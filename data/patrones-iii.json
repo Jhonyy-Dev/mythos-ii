@@ -1,0 +1,143 @@
+{
+ "slug": "patrones-iii",
+ "nombre": "Patrones de diseño - Comportamiento",
+ "id": 63,
+ "imagen": "3ebc9e71-549f-48d9-b572-c423e1b60c92.jpg",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Observer y memento",
+   "descripcion": " ",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "1.1 - Introducción",
+     "duracion": "0001-01-01T00:03:37Z",
+     "token": "Ut_DY-OZVPNVrA25XNx42egayKcCfM8MtELJHO54006xYEgXdcE--YOLrmITYLAd7z1DXNdTg2TlDO6Uep3GaX2NYn7V8CW7LDro96EC0uKiR5bJsVpmI1KetREU3tTAIPudohAnvB60jXc8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Memento",
+     "duracion": "0001-01-01T00:03:00Z",
+     "token": "tAcxw7AFVnMsxVEu9J0yyPMlwUt7c075AMuLx6tMIzzswDR6o_nijTKM3SNLV8ek-jMh08bJd4i5nTvZa6fzcJpg7bJ35xDAp-bJqztP1SSIONBHo-LBzQLBokbvivDtBsjyz651Z9baqfdx",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Practica memento",
+     "duracion": "0001-01-01T00:16:40Z",
+     "token": "-KXeaTyfV_ruIfJYOSYJVVE-KKiIprrMupf4cnLkSwFkZm1wKYTwmvRbcbsJmUGy7UEolQ8IZN_4Z1G2pI4tBGXzrujQyK0LsDWsCYFkmqVkpduRFJAKSLLD9MATc_mGrS5zW_3raoUOce4D",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 -    Teoría observador",
+     "duracion": "0001-01-01T00:04:08Z",
+     "token": "D6XjFWJamU7aC9jQVT9J8deOta5hDltARMM6mZ9CfeEkn92n39AncIQPYduRlINHtJKPVlA_uqgznJXxNrGM7We8rHmwTt34rjCuz9h90CUakfMTY2YJybSrpJDrWc3XJEJNFDsYhqAO5z6G",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Práctica observador",
+     "duracion": "0001-01-01T00:16:59Z",
+     "token": "5WvPkdYuDSDTe684EfKYjk9QfUmqHgHSMnCIsEZtglW5khN3ShlFGEonOug7t5WaJ4FNycXWlzZfDeq5n43TFp5Qrq7gclayaH5u7nXJSKWTdlWtc7vYeG7DkGhrOWbzDYi2XDdX-D9YIfwo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Template y Responsability chain",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Teoría template",
+     "duracion": "0001-01-01T00:07:30Z",
+     "token": "fuD6WfIXLIZW42jICSDaOtDv9fq33fdZrdb3RDvuzL8HNYwTpdjQXsRVps7V20yNdpGNa7B0vEjjkcAr-xzHWdBjX49kTrMWBykR2KsIsE0FdrXjjTlkNG1yE4syYZAaWaQgeui5xGqXCp41",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Práctica template",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "3OX1kPuEs4CH0h8hO0DQs6SMAL95GePSkeI_goVZomlPhFqzuQJZoVEj9AXHNyxYxkI1iLTJAXwJCtiE76sJodWH6Pae12RBk0lI9NOwJzM1GFaB7m_FQFIawSe_sgn1wvcubsZQBBczyqqi",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Práctica template II",
+     "duracion": "0001-01-01T00:08:49Z",
+     "token": "ppLvp2AcLlHVN3zLHdvhbsT4yxA1exlMx8h3VKr2Uuu0MLNe97bGHqHOr73hqWCQR8zbnxlLeNJghPsJvFPRt9KFLkPstrkza07cT38JbxEQFAudx6OiyYtYMx4i8s6-KFz16OiCr1sJFQ5Z",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Teoría cadena de responsabilidad",
+     "duracion": "0001-01-01T00:05:23Z",
+     "token": "t_OAj9NaWbA6SlrSIDzqcG67Xtndfxji9tbVm6Bh9cra55FZMGE6QRqizK8LSmrwYft84-EMWSy6nGGCvMrpbie3AcLP9IpWG6HSNUppxQDxn8ggQxkhuoZVl2AU7kPCcnYAm97Mub4HBNsc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Práctica cadena de responsabilidad",
+     "duracion": "0001-01-01T00:12:10Z",
+     "token": "IWSyL1ixnVMUKh1zHvstUIk6r5ikShBVjpyBdTrUHHw693fmn4AdUx_FEEDS0Fw18M_0YktJ_rXizXQnScO78pFD9VtmcaOqpBcPyH27km9v5Jdbv6kNvqcdmCt9SJnvGTxPavIGMPOtKvbs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Iterator",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Teoría iterator",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "QSSPhlJcNguSS5Fw4RmvNwllHuw8PxELquOFt8wgpkAAGgtjBhnYUwMr-YZEPgpRZJ53z2Jie9OqDQQeEidK4zvX3-LmE2oWGSBLEPzIAY2vVjLV8X2ytbhh0veMdV-V7I7MHidbq8YXFTm4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Práctica iterator",
+     "duracion": "0001-01-01T00:12:52Z",
+     "token": "36wEScu8hAvWkpRqDWmOfS04VUvnX71f8pwd11H7XgDL8W8pO56DwILvc7tr0XgZ2NIWotcAoPhRGq57xHWKdANRvFQMfBHs5WVIjSuJQSRH4Uj57aDrSz1VV8qMnx4j0T2BwPWlHsM2RI2z",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Práctica iterator II",
+     "duracion": "0001-01-01T00:18:06Z",
+     "token": "Szk0Q6JjraHtzoyNauo9XlN-cVQXEnZeGm25yxJJLUxlGgbVOhXsK9UQl5d6jL-CLA3Ma3pqUlC_OERKVPuK0seC8Y0BE_hy6dUeFe5vUc7SFftGocsnBIAif10NqD6W5RF799I0dKStUe06",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "State",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Teoría state",
+     "duracion": "0001-01-01T00:04:54Z",
+     "token": "lQiVR7tjxqFotEfFXqJdx_d1eFV3wgq7ERKXXit8jqXXQHwoT0BL8HVe6RkMVaxqaCAvZVnvJsInubFZlnzQj-6cSoQ8pHXjYdKiJ1YyDn7bIkbr9A6Qq8MCNDVE-0vgNjbdwuk6RILw9EI9",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Práctica state",
+     "duracion": "0001-01-01T00:09:00Z",
+     "token": "5HB80ZUukkUpLYEr8MyTIaCtvTD2Suix2XyMlbBt-L8Z8Mcj1ezCwDjjkOcf8Q0vYQAOFqbZ_Uay_OfkqxNHJDGXRHAda6PtPHANMRhEopLpXdkvG7YJIrIWDwsX_hEONqnmnW0t6SfNvdKd",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Práctica state II",
+     "duracion": "0001-01-01T00:06:58Z",
+     "token": "rU5yiTT9mqlREqLHINd4Ou3se3ktHkcyu5g5s3eRKuDAmYBtnPoqu89WfNceFN0QGwy-j0oozqFOVnKcl1E_ow1QyVsn5hRnZr1Ry6_y8dt4UrtFvJzuB_NnBxoCqUblIP8CX_nV-vGby8GM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Detalles finales",
+     "duracion": "0001-01-01T00:03:38Z",
+     "token": "u9ndZOfHBy2tTHBCa_Fw4v_o7JNxkBmVUYutQ26C6z7zGPMgoQZnOlE5uFJ6wGPsek27BxoYxrUwI3mAcuoLe96wU0wgvqpqSYx4saXlLTgBtwd3oHF9uweR9lxZDQaZjfiWcZoXnA7MwZ4Z",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-08-03T11:13:21.735884Z"
+}

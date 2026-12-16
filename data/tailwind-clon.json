@@ -1,0 +1,203 @@
+{
+ "slug": "tailwind-clon",
+ "nombre": "Crea un clon de Spotify con Tailwind",
+ "id": 4429,
+ "imagen": "90f34110-863f-429e-ae13-6ab9c45fa1dc.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Creación del proyecto y maquetación de estructura básica",
+   "descripcion": "Inicialización del proyecto, instalación de dependencias y maquetación de la estructura general de la app.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Instalación del entorno de desarrollo.",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "3BrnBn4UgnI4DeFcLMZATZi5-eFyyp0GfQJNcRuTh8Yqc6Ndy3n8PsV7TwuVAvEImkjWBQIPDjLUST_HhlWq6aNUKBF1OrWsf8hoIisCzq0J0qKHr8m_Wf1s-kgc8SCCylfzOjn9zmYn-TfZwQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Inicialización del proyecto",
+     "duracion": "0001-01-01T00:13:58Z",
+     "token": "AYm82-A-fERb4WQrs62eSBCNmww8cAt2SlWoqJ9w-48SQ9opSCQXPwx2MDlI9zmbziOyXaMu8MwqFpXf4poYZBdOISIvLHrdaC0XN8weF6NMY5_UfEA5d_Ayaax1Db9w187IIwLms2vg4lidAQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Estructura del layout base",
+     "duracion": "0001-01-01T00:16:06Z",
+     "token": "hnJXFqXkQE5YvkNun62gb1DLE-JiHxqmjEP6In242D4LLBZybYPWB0te_v5F1e1NTXPQ5gqJHuNb5G70OOvwA4-XDfds2rB-QbtigPU3RPH7faZcs4yjgFa_Hq7aoRNsWJwXr5xTVcsKRCg6iA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Uso de fuentes de Google Fonts",
+     "duracion": "0001-01-01T00:04:59Z",
+     "token": "ZdUmzExzS7-iDucln33YyikGTV9Hz0C4bYL0QpPflhkGFd9s8B_i7QzvyEZo30CfF7xJkZjAXN9L8rl7KFtWEAsFixFIbL0-9pmxIlRAzrIixuZNVIUtfa68SJlX8z5MR-G1CJGDriHNJOnzng",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Barra de navegación lateral I",
+     "duracion": "0001-01-01T00:19:51Z",
+     "token": "L4oQoxq7UR-fq3crdZcpgWMfG9JAtrdnBSQ7nNQS17NpA1nV-uzNKnWfT8D4OE-8n2iBVJ1zlRxP8ftHRGYNFXTiSnjJjh4uwIN5s-LI0XH-ycEpOHMYyhi1bfblJsv5PJqXOWPVaOKRst_LfQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Barra de navegación lateral II",
+     "duracion": "0001-01-01T00:17:02Z",
+     "token": "XMFC1nBYrrHdgiN4Ubn7q_GK-fA0kADiEciCItswsInFoM7AoIcsjy18YGxA_41rMtiH66IpLTBkB9Bgvp0xJQt-yD3xHUD3jai8jMwDpa2TYZrRmEfq_oXobXdo1PVSGWudJ_jDJTmfRec6kQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Maquetación de elementos y secciones principales ",
+   "descripcion": "Maquetación de barra de reproducción y contenido principal",
+   "semana": 2,
+   "temas": [
+    {
+     "titulo": "2.1 - Barra de reproducción I",
+     "duracion": "0001-01-01T00:16:18Z",
+     "token": "aKb4ICM4tX1JxGQDZY4EkAwe7h4ou_vritEIXZLArklR1j0r2lpstfaNBGDBcIsNs-E-RhIddD-3WMrwj8zMG3WktwDY8pmF4bkONdUKJCpPAsjM9j7Bg4qSuZK1ydomBzQw7KrLBm_D28jQ1w",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Barra de reproducción II",
+     "duracion": "0001-01-01T00:16:55Z",
+     "token": "EBxfo6ySBEp8uZs9SnCmTKzcPp42GwqU2QmzSB2nxfyHQM6X1h2NrtkfrOC67IBPX7-1zDpSlcBKyQk-O8CNAVINxkbDKOvb2iTm7Fnn4OqO3uI1a7KnDKRCjBw7zZvrw7hW2IP1r5dXY8cjQA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Barra central de contenido I",
+     "duracion": "0001-01-01T00:16:17Z",
+     "token": "1_s6aFE7Zj30LirhEP1EXSOlWeK_2WRlNALLFQYMDno2xRjtPUDLRSW8zbfUstSaWls6bzbiLI1StOTZ5zyfJjM7aEyfxhMmWpBkr3JAeiHwN1NOAyzBW_gDTfSUcZoqhvCC_rtd3nFx82tFoQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Barra central de contenido II",
+     "duracion": "0001-01-01T00:16:17Z",
+     "token": "tJFrmrgaMi2ocerdFun3sMKmtoJCtoHGulrGIslaXUEpx_KzhnWxnG4Mnl4pJf_KkWqQy5I8N5CM0mkqdlSpyApRcewIPt4Fn_b6Az8iIoGh0TP-fj5-cvrHNRBQSe2px8tETa_K-MSIknC7BA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Barra de navegación horizontal",
+     "duracion": "0001-01-01T00:17:30Z",
+     "token": "uKy3_qMzlFCwmXaotrHm6e6XooylpYCZNEYg-787YG_lAVlU6yqy5YxTRdsRPdh_7fbHDxK_fvKSXh-lV5PKTFfJfZ0DHwODoORtPwym1JvS63i1kjnrD_0k044DkXMv5lZyELnI42k5X0Aq9g",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Técnicas de extracción de componentes ",
+   "descripcion": "Aprenderemos algunas técnicas de extracción de componentes para reducir la cantidad de código evitando la duplicación del mismo.",
+   "semana": 3,
+   "temas": [
+    {
+     "titulo": "3.1 - Creación de colores predefinidos",
+     "duracion": "0001-01-01T00:18:41Z",
+     "token": "1YPWtRDMseVl67aLsYFdwQnSNBzo5yV97zOQXuP31cTqapHY88YyuUn3mQyltT6A1tXH9eKwXLUA51jOIhBR-4BlypXUp88bgA_QEGmeEr4ltFfj_3YQFTKX254urgdXwWInkrAc1DBmCDgN0A",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Creación de componentes con CSS puro: Botón",
+     "duracion": "0001-01-01T00:10:09Z",
+     "token": "f9SBxEvfz5Eiyc2AmRBvVQVo8oYmI7MHdG0tv3-_iS0mTjU6qoF1zBGVyFh-gOecEhAgTnVb4UTcHaWOoHuqNyIJMa1nUDU_k47HUl0zF5_GaJ7aA_GlgloH_QtBJ6KPBgDdSU8p5REp1SWfIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Creación de componentes con Vue: Artista/Lista/Album",
+     "duracion": "0001-01-01T00:15:33Z",
+     "token": "NP8OKJq37e3bHiJMCpCVpD4HnBI-B0t5i9BQ3OPspRm9RUtQgaClUz6dEAAFPl7gfbDfqatukFZPYYFoExPjmoaT1xsb0QLs_4Y0ZPF8pTskc90FeTcZvHULszowj-abspW4MOrdXcisXZq0Ag",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Creación de componentes con Vue: Dropdown I",
+     "duracion": "0001-01-01T00:14:52Z",
+     "token": "ncrO-Aa5rbIwDXQw_xeABsohJObjSf1LSwXA9NwYojrOZGEs60_QnBLS-dNhvPxB3jiQsDGwLsuLFUTIlRIXpEyz0KK0hCuEodGku5NcsMVrzmheWDE8S9lIqhl3VyHPjwUPMf5PNs3i1asj5Q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de componentes con Vue: Dropdown II",
+     "duracion": "0001-01-01T00:08:08Z",
+     "token": "AT9D_eGbgx2RE8bNh4gdvqrtCQqds2usnaF7iuOjYSy_r0UGjgjN5KFGYVXofxxgxejwxo6_DH168JolxVb-cKOAuExQ5XytDQ_3a2tkY_Vd8bfUuBo-ZEaKoQ1mNYrVS82XTHtIdiCrwcnhnA",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Creación de componentes con Vue: Dropdown III",
+     "duracion": "0001-01-01T00:11:23Z",
+     "token": "7WL7JAClegxKJOkBlMW2kq9wtokw3UYIv5u7Ug5x2owItNulvHN3TSbuEghF_OhzqVAZfzXDWa1C-n_z5Cetcg7WcxtHAzYL9JxEuilT9PBscFAI157sB6PdIR9Q7CZKV-k6jTlDYHSnVpsnIQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Creación de componentes con Vue: Dropdown IV",
+     "duracion": "0001-01-01T00:20:48Z",
+     "token": "xlJSoRmgG8s4n3zKGquuIDZc89Z9pjWHcHE_dTPqWec1ibFB5oCcidIBgoRPPMdUbmQMbuWNfKE8WitsiNBHnDTcG_RHy-a36ORYEQcLtXZzPhCUh2vPwDEKzfCKY0oblxBLgZNbENF9Y_BWOg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Creación de componentes con Vue: Like",
+     "duracion": "0001-01-01T00:10:44Z",
+     "token": "g_2OlVCyMNzhJtxdfnK7mrK8ZmI-46yzdr2A_iCz4NZL-M4bNzw_4Y4UuhH5KFDiX-HLo0gPiIa_Fes4CbcP3GJeu1HQ0ovVuX9fIK-PGEYCWvI6A-D-T189Y4ugznA_7YaBkBf4I2lzOuwE7w",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - Creación de componentes con Vue: Home page",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "FSDHcbnpNtczwq6DnRljryHMWYqWTjNVFepAbkGICAyZA6rKjyVX_Ip_A6QYMhoZFQv_67GYqGMaghnUzSdeAS3iG9TtfYktuG-Mdt_hxm5wneWfyRW3MaNqBtwoZ8PLtz0zuisG3Euk7JF6kg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Maquetación de páginas internas",
+   "descripcion": "Daremos uso a los componentes creados en el módulo anterior para maquetar algunas de las páginas internas de la app.",
+   "semana": 4,
+   "temas": [
+    {
+     "titulo": "4.1 - Página de búsqueda I",
+     "duracion": "0001-01-01T00:20:32Z",
+     "token": "nvbdd-xThPxdsjbVJsWKseQDWwv9C2Us_nPiTW7vEwMXa-E7CsOhfKc4XzsEleYyfiT63VePSY5ZNk14laxJdYMGlGfqqswzQy3PnOWaupg68nAOiUe9eUBJiWmn1iELH0Hd5rWYypdw4RTEBg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Página de búsqueda II",
+     "duracion": "0001-01-01T00:14:51Z",
+     "token": "o958v31nV2B6nqiZ6xNEG7pK7LhNt-WcShu3mmjf6tvner4bVY-gwR5q-FmtnVlT81lD0P5pCYYudAyL0RVR4vAaopTlg3FWqv_yqoGm3vK1GD3hyFQsxj6QWjn4p7jUzDlS3pw3sRu29XdiOw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Página de búsqueda III",
+     "duracion": "0001-01-01T00:16:35Z",
+     "token": "GP0BpZ5rzu4Pr4qc1GfFno6uVlOqO3XwwrZX7OCA10IivZHq93sWOcBtd7tfWJ9M7UxrElM61H-8sa_fbzITKOLhhKS4Tu76Etrl-JLySN97-IvUhS5qsGUw5vIc4MSMstxnKt_DLGfVjsG6Pg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Página Lista de reproducción I",
+     "duracion": "0001-01-01T00:18:53Z",
+     "token": "Ygik2FY8WM50cF-xmIlxlOtLVoiZNyw840tTyRAoWzv5mrVIj-PAKy-IzKyNsrTpHT8EK4ToKttVu3d9wUukFb_Ki4exD_WbWAV_K79tzwHlnVYuokMO_g1_b_JHAi1izAigAW9_cfPDFtelqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 . Página Lista de reproducción II",
+     "duracion": "0001-01-01T00:16:01Z",
+     "token": "nhvB_OLEHeQ6i_UZUchLgdb-1I15FNgT2Yu3LKvLRoh7UXPb-VsmK3FKOUgELGUo7JUQ_hQUO-ZMQdAldL8zbtF2AK4UkNc82sDeuhPPnpy-WzfNvn2_mQeEi4qPfBQ5fZRqACMqFc3XC6pejQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Página Lista de reproducción III",
+     "duracion": "0001-01-01T00:13:57Z",
+     "token": "w-l3mVFmqgbLEYJ1kKlCnCj2ltdgk2Ac1pav5mSVt3_zV65bXJcOaaMFZLwnzFdd8hw0lDVjAyLqYvBxgjfUymiBA-E_mCECd1LSt2XFkt7Hmq5vMfCxEGLStl3EHjUaSvldyDqR-pK0hMFgVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Ajustes finales",
+     "duracion": "0001-01-01T00:19:32Z",
+     "token": "MvYLrUW5GzAGkamjgYAB064dGlQIVJIRTa1v164LZtTZhaNH8AwzYLwcOzuCMQ38xQ70bGw7KDkMNyX1Pd2bjxrV8L2EX6jp8k51SiZIs3JToiBnPvs6p0JQ1fGkJRKrOxZaNITDOAGvidPrnw",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-04-20T13:03:03.177263Z"
+}

@@ -1,0 +1,265 @@
+{
+ "slug": "ddd",
+ "nombre": "Domain Driven Design (DDD)",
+ "id": 5254,
+ "imagen": "4f55c006-21c4-4b91-b1ce-8ba4d5721874.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "¿Qué es el Domain Driven Design?",
+   "descripcion": "En este módulo se explicarán qué es el DDD, se ilustra su importancia y se explica el diseño estratégico",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Invitación al curso",
+     "duracion": "0001-01-01T00:05:57Z",
+     "token": "sF7731pY3CVcQy5InUsQfz0L0imtAL3A4Grh_Gw2M_kE5ErxSXBu2xfx8PvjNy9jAenl74ah4IkwryIatob-mnttqd-7RUV5HQc1XfSjJ8EWSkvfG5dmo5Hz7lb2HuuF0S8j",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Arquitecturas convencionales",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "DXKWILt25QEHg-drsgU19tRt21T0MkZarLNGzezxdCwdPgMnVvowgGuIdED2EMmG1DbtD9vhQwx2LyXrASW14TkluLL6Xe9f6CWrczcFPqdEIJza6uWUpb2WNiwahkGL6S7V",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - ¿Qué es el Domain Driven Design?",
+     "duracion": "0001-01-01T00:07:08Z",
+     "token": "FBIZuthMwZqebKyCgd1v4zMGx7kgm3pjM-GehZaRFiR3Xg4WfXeAPQDPMEyZkRVbpP1MBc94I30RFF54Z1VECx6UwgebuIGk_UB3yI8Fuw4DfEW1V9NTNOfBDROV9bfIFFq0",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Presentación del proyecto final",
+     "duracion": "0001-01-01T00:05:12Z",
+     "token": "qX9_uHubdrRhBtu3WGFiF5BCt-KUU9PzhxZX1Cxk9orZ9JGqMcBXzVmwoxa-wK0mAwWGEqUiD223S55d6KzBiUTmzsas5RzwnfKcmdHNLPsekp1FxSHWSj_bhHNDfpRj5zhh",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Diseño Estratégico",
+     "duracion": "0001-01-01T00:02:59Z",
+     "token": "kR7mERvNKrCvfUwCVMwiYXLlwnY5thxsUWjfwtomuJzHNY6BVc0uK3g5TT8EsZho4ODloCUY2pL0vWVvvFXMFJr90Wm2wJklqH-VYAA4HcKxUK5R1kUwlfCFjXEeDTihE5uA",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Ubiquitous language y planteamiento del proyecto",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "ooja-6aVrlB27VzenKKOrZntQxijq6iAgpVYBkgvB99zX6Nuvxd4fZVCdYGGp19i5gRIfLGnudkfxUYV-n4oD0y3E8XybvCyL-f2fEus5UR5zoGeQkk3hxaiPl4mw-lgbaI3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 -  EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:26Z",
+     "token": "y_xmgGqd4kvLk3-CFApQAOCPDzSjNWpq9ks01_YdeBOPow3a2pQjSv-4ry6hgNI2jgtUquTDqI-D6ttySHDYJMJhHIHHP4ZMtgkuzQpowOJth0xBsI42KKrrhtEOR9gKop7r",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Diseño Estratégico en DDD",
+   "descripcion": "En este módulo se explican los componentes del diseño estratégico en DDD con aplicaciones en el proyecto del curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Bounded context ",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "BAkAS4O0tnBdDiRhDVFIkznN37s4QZd9cMdsiiK_FFMukucOGO_bzTa61Iw1e7Y8J1cJ0eeNHuLNhBWlgUg5WnTOyL0T0XEhDhsCGUVPRDqwuRQV37J4IZabNnt2Rgbx8j4H",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Subdominios",
+     "duracion": "0001-01-01T00:07:58Z",
+     "token": "gJ8uVtg34BAUvDjko3Ptjd3x9IGfU0EwOeMjYvXsSJstrwgsvicUbP7N3yaobY8UzVbLOsIQT0ka4roqrmsbTQVSMyhtpZV_d7Gbi8LGsZRMaMpVo7NEnsKzykBL0BHs_kpn",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Context Map",
+     "duracion": "0001-01-01T00:07:55Z",
+     "token": "MISZDQoyMS5bbxm5AnW_dmRg1djthwl20F3YyUtVHCAQ9N817RfEhljRwq_v6_QB3lrCUXbRGQwhIhpJ6rg71UZlq4aHhMiBCbWiA0PV_YM3hG_PjugjVwz6eiKVSvT0vSdV",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Tipos de Mapeo",
+     "duracion": "0001-01-01T00:10:34Z",
+     "token": "MEPAjEwZqXURyTDZYlsmhcBWoHJ0G95qNRR-tbrWOqqpm5pQCBS6_d2tYVG7BcKQNbwL418g1V-cyhGwiIp2DbVpOLVHi3nWM_o_pZFiF1cVxnqpce8x9Rx-zjCFBHr9Kken",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Tipos de Mapeo: Shared Kernel",
+     "duracion": "0001-01-01T00:06:39Z",
+     "token": "StOWA8M_iFvXzz5KWZUT5xjxdsLpK_GlxLR9FARN6C_dl46uU1Q9x35dB_QFjgktLHe-gUJbG52spQVGXzWmWVqDzyTiOhHhROxjcv4nEK7tU7wSGFWkw9D4f_-gwywnSQL7",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Tipos de Mapeo: Cliente - proveedor",
+     "duracion": "0001-01-01T00:06:54Z",
+     "token": "sJyRQ2pLU_w-pa4ScZI358zJIw-UlAoTpwM3sR5NT6TXsmTjY0rrBwIuh_8vRddastwQLgi0-zaG80GvxPhvbhM7T-GclZ7HMJ-KFy9Y1oWw9fbIhta2MbSzcLrh_PphvIOm",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:18Z",
+     "token": "X9gC03eA7O3lf1JnESaoygGjgUEPq-RzdrLas1Lx0VVpKTPGCDV32BvyN2cx4PJvr26xdra37zTAJAS3hzIVPxI7OJzF19NYd3XULNaKCUyunF-NlYMvS9wnSZEDkdaNey9l",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Mapeos del diseño Estratégico y Diseño táctico en DDD",
+   "descripcion": "En este módulo se explica el resto de tipos de mapeo en el diseño estratégico, con aplicaciones en el proyecto y se explica el diseño táctico  en DDD.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 -  Tipos de Mapeo: Anti corruption layer",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "_XGE444wVEHuQKNnyUf7WTsewZG-D5oPQ_URNtcZY5cL4T8FU6aKilSwhtPgIX07s7KzG5P7rMjI9j6gNd2r0RGVKKhVoiGFFFXR8TFa_KjhYQ9jACz_gtspRjF3S_WMkczo",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tipos de Mapeo: Open host",
+     "duracion": "0001-01-01T00:07:06Z",
+     "token": "W97CFh34sizaexYTheCHj1tk6PrQYk48-E6Vn903KaDnb7L9ehP3aGTDPlkNpNdeHGy1tcS2eUtAgeVEc8DWQD0Kv4zNy8CCxXj7qY5KY_zsiyzkd2wFTm2eaXE2Bu0tVmol",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Tipos de Mapeo: Separate ways",
+     "duracion": "0001-01-01T00:04:11Z",
+     "token": "obYBqPapLVB7_hqaF_l1C5A3NXHQ2DEICe7KXx2M-aP6gpQu-2pLZoVka_qlcaZ53tnH0ANH0ZQX0JylC9EvWVxlBGDv-FNcmalDnCRr_k2UR62oselsSTZ82fUznVI30n2q",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Diseño táctico y Model-driven design",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "emCC04hgJ3b4r0NV3KrcekY9wrwypsSbBNRcbOz8rOwMTVk4Ap333kuIbbyEOD-MwD-par3qzBBmfhTHoA_Lyc1d-36xHAgfeIZ-xjsN4G5pspI6Y-4t-_tP9V2Rj2tOSD6U",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Entity y Value Object",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "tHtW8LnIVrFT4gM0Y3_0CpmzCuL8pu3VjR9Tb0rbrqUXlUFjIdXjF2VX-4ovV6dE5FlHGEmqf7mKvQ5Ais4kK4e3dUSJgxO5aDT1zQnz0pLKfVMwesBymGrGDKgpDZrMkFcS",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Aggregates",
+     "duracion": "0001-01-01T00:08:01Z",
+     "token": "Pi0n5myq5cOFU8wOR59KWPF3lxp7bvkTXofl2pWy1tRl61Ht0Th4WKnLPMiTI67Q4Tsrj8BTewJtKuh98gBaB9tqZRD65x6i4pRVMLEXu_S7h05cfvzUsd2SMgO2GTI60YYt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Servicios",
+     "duracion": "0001-01-01T00:07:48Z",
+     "token": "dYd3rcBWZIb4EM4QTa6JXVJflcoXU9JC0thuKgdFrlvdt1how-Xqb8lEyjU8wmHkiUZQ0V1GoU8caqZhZZkP_jmbHhf0VJJIiwGXxIM5Hv3bQlHdItPyumoZelnIBr2huqUN",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - Repositorios y Domain Events",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "6TdnoHljeHVHf0NGyKQ1W7DkV8WbCXI5eb_kDWdX232dLubrNAOjTfgbe360mLuQEONtUVkl8yAr9DybI3NRQtd5pXAd61mGwrA2Sqhn9VuV1gj3zB8Midb_qJKLXTeD4sMP",
+     "vivo": true
+    },
+    {
+     "titulo": "3.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "WjIQ6mWFMEbermmeTUQiG2r_dphgnlKg6sr9-MOKUSLqN4btHyAtBOKkI8zQ9EPzBt6xWUwW0an4v4MV2F2n-Zzic4oYLSP5FMUXndyoJLRf_-PzO4_lY4xQOqQTieDwyPly",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Diseño táctico en el proyecto",
+   "descripcion": "En este módulo se explica el diseño táctico  en DDD y sus componentes con aplicaciones en el proyecto.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Scaffolding y handlers pate 1",
+     "duracion": "0001-01-01T00:09:22Z",
+     "token": "WS57ZcvsTyQSbkFthLSQnUM3JPxml0CaKzlvaTVy_DLWEzJ3JW5n7YR-QQTDER0tKGsZtxYto4a6Xrc6LtqIMqqWu1-9pQeIJqhaUTW76eXehnT7PY4k2lBid4Gvc84NSJvT",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Scaffolding y handlers parte 2",
+     "duracion": "0001-01-01T00:08:18Z",
+     "token": "Y8BYbcXBncFXK-IP4bWKFQ0errC_kX65sJ4rYUUYc0GX6VZ8zBxt5zt5fZBcFNnj2f-4piDxQxeKNQn7NBa9J6ihfZS1DaLRqZpRjIm26G1TthB6owSuXmQdeQS3MNG8zLWr",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Capas de la arquitectura parte 1",
+     "duracion": "0001-01-01T00:10:02Z",
+     "token": "Kb852MtBVdz_tfVyd9j2t8GYFOVjBJ8WO0jgHAewZjndBW0YpPfC3qpFgrJsiV0gosIC2x2Pz7m1TahZMRg_ERar0MdEWpb_M2d3jasGQysPnCJs9qx3xfQLUpt1sA3GiHWi",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Capas de la arquitectura parte 2",
+     "duracion": "0001-01-01T00:05:10Z",
+     "token": "pirAbl_sDmUXTuQaJgRGHQqsWlGvJnFcbNi7F1DC_U4Kxng36h7Lcbbwe_lBwBb2bW3548btRnVRw_nmX4WDU-QhssOdgQQmqX_Ni7GrIPP2G-PygGwtY839QplI7-cxkQRu",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Testing pate 1",
+     "duracion": "0001-01-01T00:08:58Z",
+     "token": "G8Mp1BGSDjKEKXxiiUz2ZQR7VBcYBk9jCwtyaLIoEjN317ulSWJ9xhVDyS_vXje_Ix1oQe0hRrke1lAwHqPySFvnjS7iFEcZzsTP9okulSbm7VpL74tAULqgJ0MM9LjK1Puc",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Testing pate 2",
+     "duracion": "0001-01-01T00:07:40Z",
+     "token": "Dr_8tX6uyGMOVA0v_YUYgj9IUYuwP9Qx4Yhw-wG2AIjD04kyqs6UdUzyRdkt48sDYgZEK8UA3vUxLVYlU4UlxVIrrypZCF_o2U9QzAcdXGE8eZXgQAoNZ1w4AeTP3iNA0wye",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz Repaso del módulo",
+     "duracion": "0001-01-01T00:04:07Z",
+     "token": "RjKqDZx2-c36EXWqLPQLscwbL0GKTg6LC9w8VU8x3ruZGEDOysIu8dscrKBpyxrWUALzJjxyP5Gv0QjVBCBTfaDmZQhtUhOTKRe28hcRpdP2LBP9p8MOAmFVJG7ysJVmlYcb",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 50,
+   "titulo": "CQRS (Command Query Responsibility Segregation)",
+   "descripcion": "En este módulo se explica qué es CQRS y cuándo usarlo.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - ¿Qué es CQRS?",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "Ofxyr8s1yG5PkHu5jWv_R9h-eJl7pEaOzj5UMNIM2C8FB6e9bJrsrGPdln82uWeRXSyix3mWhL4xJMXED_GIp-n2yMnelMPuS1yIwFNZb3lDZiev8Khz7FgpZe2sy-58IhY5",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Ejemplo lectura y escritura con CQRS",
+     "duracion": "0001-01-01T00:11:56Z",
+     "token": "yeWKO7oNp_5lAfqwPrES35eq-wCd1Y462wxBQ3QlnnuaurmBG2JX9zxqhggZCNeGQwiJLZ8dvimYH1S5unR-4Ne4iAGGbIW06bo7O4K1QSTNxBIWpKChweHcqeUaMKvDbKZh",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Métodos de sincronización",
+     "duracion": "0001-01-01T00:07:14Z",
+     "token": "tq60G3xSmFEkYRXtm8G5AZJhm6ayt1ghRAu8X7VPMWZEner0E0gnk4_q6zDI0KtSe4nczEZkXe-c762zRinzRBMtVaRhS2Ndl9P8U2D0Zqi4CBouxOuVLPmd71t7WrRQsccb",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Pros y contras de CQRS",
+     "duracion": "0001-01-01T00:06:12Z",
+     "token": "zpbBLOk2FJFx--1-KQli1hb0Vwifan9lNO8VhIdwpBpAzsTl0qH-tjPkWUQ1u54xY9BAbiffLk8G4jvu9LyEW2C-wMDsEkEFoVC_va-dyOxjp0VpjRFh5VTnkV3Zw7dhOewc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - CQRS en Proyecto",
+     "duracion": "0001-01-01T00:09:38Z",
+     "token": "4Nc7CClYf366DTAxpNnZ0hT2k2yf6UTqibiHiAnEUP72W7FUVX_gkTie7x6tgEyVoSuFOzC5i0VnBIY0zyX38AS15vawNk9iEmj21IJ5QqAIlVRWZjiccMvvURmm5CdRj2Tb",
+     "vivo": true
+    },
+    {
+     "titulo": "5.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:03:16Z",
+     "token": "Z94gSArK9pOIqypmF9VFSiEV56L_UX5wjH_qWE0k7yiP9MnfPBpGbUmGJWndsKxp7ySpc9QnUMe-a2NPaOVgJx936WBRdUvV57WCAiDqLTbmPK-6klo6YIOzexouDNNnMSAd",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2023-11-15T12:44:02.363559Z"
+}

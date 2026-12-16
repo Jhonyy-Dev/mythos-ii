@@ -1,0 +1,159 @@
+{
+ "slug": "react-formularios",
+ "nombre": "Formularios con React",
+ "id": 1624,
+ "imagen": "bea68093-bc25-4492-8244-b9c2a1b31e26.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Estructura",
+   "descripcion": "Conoceremos la base de los componentes controlados y no controlados en los formularios",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación",
+     "duracion": "0001-01-01T00:01:13Z",
+     "token": "oY-9o8x2InHuqYjsL1-zrfs7paEH26ZpgUMuUYSe0anSYiIzzCjBDAUGsKT2mbyhdJS5itcTxuiqAlqqdc9qSBNwLJtICb2iTXXnN5Z1zDxw44QRP-37o5scmPWYfTwYFiI6_TdKU_ID_VYqRJGaeBg",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - JSX en campos de formularios",
+     "duracion": "0001-01-01T00:20:20Z",
+     "token": "eWfq60Dro1LRwL89qQr9Td6Jt2G7XGzKIeHhHmKbqb5eejo3fwAO1hgUDHRWqTLnrBpXtR3s7Vg2UDl6mOVNG3JvPlqF1oZOufX9l0FyRbnEajqbmovJLEkwI8M49-rcywBmbOOUhjav_BaCcHO06PE",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Eventos en React",
+     "duracion": "0001-01-01T00:12:27Z",
+     "token": "kzGDVkt0mq2fxHS_zElFTBLKe5lyTh_-kbidcv-GjSokEa-oj7gDPfTKVXgy30W03put4sqP_teJEVogh1TDSwIY9LCwhc1Aam6w9VK1XmqNaqSkC1TGbZE07kqMaZPx7ldTSrET3LSv24-F8w_5DhI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Uso del estado en eventos",
+     "duracion": "0001-01-01T00:05:44Z",
+     "token": "hx54WjwFF0gDB1jiqrasg14dhj0QsNoCCGyjS906wMnulY2nr9jk1X9q8o7F6ejdkU6hEcKUu8WZCy7NmGyay-9KTfjpV5o05soiRbHqHF7UJFuG6SzlBsn4t7WujmAgf5P4kHnjVJkcDb9329_VNOM",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Componentes controlados y no controlados",
+     "duracion": "0001-01-01T00:10:38Z",
+     "token": "PSwRz7y2d_5kJDsyaiSTo-F1f-qLIFMASrexDlF7wLO_Gbfg81mgZyJKLD8FxSlFWwKozS2cTT9EkNQTL4lvx1DBv_XZOpJ4upz1GzZXEEYF1uKXdwX7Jf8fXzIZI284Vsj9jD4QRI5NGAhhO4t57aU",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Ejercicio Login",
+     "duracion": "0001-01-01T00:16:45Z",
+     "token": "dD59n_9plOTPti81DW45uVZ7TaZ9o8EwbGXaPmxjqSf0kHcba_xKv7ie_u_KMwIWGYbFUJd_VSpOk7GT-jN8crJEyakREuxL9taQl_paBQpVL5pCa2gZODQf1NEq7NzPFb4zuGJEuKXcQmtQ4yv4yNQ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Transformando componentes controlados",
+     "duracion": "0001-01-01T00:06:09Z",
+     "token": "yCyvtco4VjIrdJr2HwaUhskqAFt9t3n1DgxRCT9iuhRRJXEAl1bU2ex1r33tF07xvarVwf2Wuwrpu5DbUQiFIevK6lcoE3bTwr1WiBk_IWSydvzNpvS-ykpTf5RMLkucfZWi83FI6swTdtQrPy2R8nQ",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Componentes reutilizables y hooks",
+   "descripcion": "Reutilizar componentes y funcionalidad hará que tus formularios se vean más limpios",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Componentes reutilizables",
+     "duracion": "0001-01-01T00:09:06Z",
+     "token": "czewKlDVOBt1rPust85whQ-wvhepUT7Do5kB4jkNp31W8ZJogMgTaZR3xIDy6oMu209VFlUkW4JFeAZyoYlXTZLnjCe-wvdDrTh2rP-GnU03vinxU9yH1JZ4QcXFQWdC8bKIfjhXskzyciVvRewI_DA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Componentes estáticos",
+     "duracion": "0001-01-01T00:03:50Z",
+     "token": "NrXeBrh1pPFOCgn9T1r4vcgiiMe_cBXYyGnA-6BvbrgSWZ09AjQ8A9WazVlyP0kUSgEMDMdRSIQUEqqL8zPqCObhyYO1Zqs0H752kzPHEeIrrpMFEc8dtnDT2AhwOwfaKnY-d4GpNzofZWUQ7krBvyM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Componentes con hijos y contenido ",
+     "duracion": "0001-01-01T00:08:19Z",
+     "token": "wS63-DKqWATCr2NH0aMlKV8OmukvhsnS0K_UUydBt9NnykLvV8Qyr2GExSBY-84HHEQ5q2VGe_Q6qYk4QX1T7B9ox2u6KfyaX79xAnfsVNQvqCV4hTQnyS15Pk_bUuUIrPqU1EsBeqY4e27JwXQD3o4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Custom hooks para formularios",
+     "duracion": "0001-01-01T00:09:56Z",
+     "token": "0uKDMyDhKthFWSFjaHRgUCq3MKMSBcQQ1bAdXRwoXLV8lY44uO4CFNErZqlFM6VcUyLI2ndKJx3oKKYOctywpxsKvimz0ZwMARoCFg4j8mH7s9cjle1FF3cKe3C0YIorAYFyxe4L7GwQ1uU6uk5lXD8",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - React hook form",
+     "duracion": "0001-01-01T00:10:23Z",
+     "token": "8fFjQPDjmYxMV4Ji9ZK200YqD2se_B8WtISz9B9Y3pFuC_vvfFzl6b1ETv11GbI0VCsNpUGofKSM43pgxgEd88kXyZJ6Td0AHco227EA03FBve-p62Fgq1ngZGs6aF8s0xfrYECHgF7Nfj_Koi_g18g",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6- Validación de campos",
+     "duracion": "0001-01-01T00:10:07Z",
+     "token": "K_FwtOo8uGUES9cmxF8-N4MZmOoQ3cSJprR2DCUEZXME49rNOntU94Bx6nG4LDPJpWz_h5Fmw3z8YJqGeSRbWZKsjIpRDugMVCrNM3vXZPRRQ5ko84M8vH9GJifEdua7_kkOiponfZtnY8Xf8TasR0o",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Validación y manejo de errores",
+     "duracion": "0001-01-01T00:05:50Z",
+     "token": "3Vuw_Wy65y6UWexcjtvbiUJfvVmYV7DO8GWW77oBb1HjsBB3S4uTuIqpUtoOQcBTeXunp6iOEI9G1Kk9XQFCzGu7zi7afIXTy6a73eSYxisN5Kw0T2NRKF7uHyZ6ap_HjLVmUux-1bPMeJk4ThLg74c",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Fetch API y librerías adicionales",
+   "descripcion": "Una vez que un formulario se llena y se envía, la información debe ser almacenada en una Base de datos por medio de una API",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - JSON server y componentes adicionales",
+     "duracion": "0001-01-01T00:14:26Z",
+     "token": "dJRKrjA5BvM8Y5MN7zJUWdURr2y-0BC6dRiahP0HHMueFF7vD1WwXEdXqbiR_9SFOUd3lRv4OiwkTvNFZZCWeRCD2HwdVxDWAO-gZx2Pb10gDQkackcTaHSZwtixlMPCrpUVn4cTKPTKn9pUIbpNiGE",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Componente select",
+     "duracion": "0001-01-01T00:08:40Z",
+     "token": "Sk4FisBQXhUX7Lde924aF2LaQSUxVK8LaBrKbUZ9VbiD-acAVCO_g_77hp_SA1VKON5Fr16BQ6Im8BGdGBnGN0s9Q7hQ4T_qph8hhL70hkUbEjb-yAquXVZ3U05BOwlE9VJ_ijQ_aWXJGzr4CbDbku4",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Componente field para el checkbox",
+     "duracion": "0001-01-01T00:04:01Z",
+     "token": "0wSNgmUb043Dh4H83TubikAiU2mzjLsa88muLxbrbiPKUg2j9J9BvaRBkD3Em8mWt-Yj8LXx6zCPhXqHrUBMXLiCI-cX-hcxr3CX4Eb8fe2c9kJxfJiwEYsrGrkqMuzUUdsuA4lkt0C6THTw_CDF0nc",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Envío de formulario",
+     "duracion": "0001-01-01T00:06:01Z",
+     "token": "MI3nRsuwPxAbXwPsXGJKZEQBILi9tww4a79d-bwuN7LuYBkidbU9J7sIkfBhBCRssy5Qq-dkzt4ohIBElewrVsDMccew3xP9Opo_qW-ZGehgMuZii19Zzmsfe-qkRj41TllYd2g8CihtteZTJOFXFks",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Fetch y método POST",
+     "duracion": "0001-01-01T00:10:31Z",
+     "token": "poVBb8USdtCDeFGIwnfH4iQlXnitSZLxvi3G7QmpQO6F-fM6UE63Bhj8NuCvcUszXoaCW-2mA-NXZFJ69r9Brp7zBXiiM0GFDuwDNHwiRG-FuvW3o5NwxG0wt5yqgRIZs0nawU5D4UzcUxxKj500Am0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Fetch y método GET PATCH PUT ",
+     "duracion": "0001-01-01T00:15:54Z",
+     "token": "WBy2hEQL1IufCl3F2g3-GntsdcultDsSBybMqgYDcQW1XAvuCe8Ao_eCUvU4m8muWW2b_g3SRAz1LVLioTFCbE_HRKcn3jC7PATkeGor2UamvdtTK5TJYto13UGSM78A-Xw6jEXs3Jb4aI_85E5LiiQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Librerías adicionales para formularios",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "_1bZ2j4q942LGeAnyfTafq_c9bBEBCw4SFaN3vsCL5kTTj-2gj4QRUlGCup6tTzwc356WqzOOveb-MJ2Je_xQmnGdzbUjJrjh5leMlkEWmOh4yxlMqIV4ystt60t2PRO-D0llGF_7SVpXyfOfD8P0aQ",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2021-08-18T19:17:33.028535Z"
+}

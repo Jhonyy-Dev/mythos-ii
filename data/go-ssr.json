@@ -1,0 +1,197 @@
+{
+ "slug": "go-ssr",
+ "nombre": "Server Side Render con Go",
+ "id": 391,
+ "imagen": "e737f2e3-92b3-400e-8d82-1b19e0277012.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Introducción",
+   "descripcion": "Aprenderás los conceptos básicos del SSR y comenzarás a utilizar el motor de plantillas de Go.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Invitación al curso",
+     "duracion": "0001-01-01T00:00:26Z",
+     "token": "OAp2RkWukGzPsKkeSi7dBWlMPFWQ4U3xIQDTpcnM6Flv9b0uqJXv1NgUKW55gvoO-H4CHbhLW48CPEs-6fqZrKI8VHdvuMYbdcpSKgpMjdBzpYHrIYCExZ_Sj_AfChh2-XtRdX6D",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es y por qué es importante?",
+     "duracion": "0001-01-01T00:06:52Z",
+     "token": "Wh4ReWJ8atfa1C7nNq1IUUQoA4CZn04exBetKFXxl89mYiWgCuTMpZdFsH3Q3rqFfqkx1wjW8bfKS6_thZWV4PWIMgwsOjboomFYUcBsHPtyBMKUyN55iGv3y3HkjRkqvoFCb1O3",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - El paquete text/template: New, Parse y Execute",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "E42Mgn4Z_Sj7aZIchg-2lLEb8igcFvGeEVSXgzoZwNDGJHYt4yDxa1Zmt_iLpb0zRagHEmBw8OoYnr9zV0ArJVpfWohR6L4BDJ0Vs--nu28inqmp_66hTK0AqCONFeHko7MRFGoD",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Enviar datos al template",
+     "duracion": "0001-01-01T00:09:32Z",
+     "token": "9lmk9eb9Gi6yqCi3Kgi68xyzBurmIjytij6N1QWTBYbVIfCpVKX906lgeAWAGKVkQMFAXh1WeliNp1d74riKRaqZ11Y9LaEssFCX9Z2CsP5kRBWOiR8Ag8To6SQKGVj8Loo1Vz2i",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Enviar métodos al template",
+     "duracion": "0001-01-01T00:10:28Z",
+     "token": "qeWpphptjkbOBs94x40m3jX5cJB0I3xCgA1bf6PWVJHiA5EWAJ2PLH9cjzQ7zdKuLQVn0O7nZ4IdDcV1ZJAUN458FaEP40HyxjbDBnMNg9GYC4ueA_Y7AYFH4CyHH-w3UBCaqUYN",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Eliminar espacios vacíos",
+     "duracion": "0001-01-01T00:05:43Z",
+     "token": "tWImuflv-bxXsassAAr_cgyrWVZZP9k90vFljTw5vSb5l6V3cNccwT3Mh9ZuPOO5aWDYpeyYKkWbqmWqZuUdCQxnHbENp5eczQUorhqx3PFp6Krwequ48EpS_ASPO4oqcCliiRCu",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Lógica y estructuras de control",
+   "descripcion": "Utilizarás condicionales y estructuras de control para renderizar información dependiendo de los valores enviados a la plantilla.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Variables",
+     "duracion": "0001-01-01T00:06:26Z",
+     "token": "kx9ZsKhjtLAWWvN8Wj23UXbPz7l3-YIzeIaqtA16l65EkI0_D1Nu72EDvnyi-IAtvkR4HbkALE6QSZ0I6zvXHI36gB24fkBj5W4n4Jw3rmJe7uxtt9axBp1J8FH40FQALVZUZHz0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Keywords de comparación (eq, ne, lt, le, gt, ge)",
+     "duracion": "0001-01-01T00:05:11Z",
+     "token": "pEkgAA_55xVNDKai7sUsnHMcSv8Ge-Y36pddeVbEYBRpp48IKW9nWHMjk2764atuKUQZdzEB6WULj7QkVtAAS1UMifjseOeu4rAZcjkhE2twl5MPAd1mzzNCRekNlSivhlmjgCST",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Condicionales If, else if, else",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "AT0x-jWpAWH_86dE7kZhfcpcdgJbKZq5Ra9M_S6s7ZYX26_39K3XxGQQT97EDjILUVy6_txjTetZXn42-9MayQ4hXAYZQ7rr_herGPOX_iD-7Z-0qvAa1vhCh-rIH2C9r60mHd9x",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Recorrer slices",
+     "duracion": "0001-01-01T00:07:24Z",
+     "token": "7Mh3s44AUUNhIZIY2mNNB5ShcHGjMNLfXgvUcXctc3J1OTWCqLaGrj-ib0trRpb8Q3O0zN-s7nLxRKSLK0GDm157DAR7idUFQABtMD8aIfMN-QdM7FQRm0NJoQ-j2R36DtEoHciA",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Enviando funciones a nuestros templates",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "wU59btNoIZzRYBxhcbqMZKFwwqQlZU-b75Cr58568yr56xwKlht-PJNuE7Xx6xvRWGslZtBDlg759kdLKXTe1PTo5TeVvDoWbYN3yT1GEgggRFd1u7tf_6UjnNR1KGGDr0zflzHV",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Archivos y Nesting templates",
+   "descripcion": "Sabrás cómo separar las plantillas en partes para luego anidarlas de acuerdo a las necesidades del producto final.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Cargando archivos templates individuales",
+     "duracion": "0001-01-01T00:06:37Z",
+     "token": "0SNjvIfq1aYc2XCKale3Ky75rXICOENScrgO1lM2ZIiK6VLZRAs5z0KKhc9ArMHDKYWjk3V6H3SrBsN-1M1vBT0uBsJLUHZdMIPyjwVRA07akovxK6aj8WpRPKDDiywNo6y80WlO",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Cargando archivos templates en grupo. (Parte 1)",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "N4P9DaipV-yVNtt_C4O5oCls4ZMOrq3IAzWizeghS54-Hl5g0GK_Mt-A6hbpMFlnU91bdYF0wz1K5zejMJNEWKzaC_qMagwEXy1QLxaHNoIavjNt2p7vt0HyI0lpp2hzDXLiibA7",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cargando archivos templates en grupo. (Parte 2)",
+     "duracion": "0001-01-01T00:02:52Z",
+     "token": "nHTIcx2qkXnyIDnbsDI1lrhcQcYsSv7kna6kLIO2kSuyJ8npenIPTLLme-S0nSWXbf9bgHBJ-88crCscdGUd8XsvLHbxEdGErxDjOUtp-dxZLjPOWDCgPY3RB2obcYKPQ-iJEpHt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Haciendo Nesting de templates",
+     "duracion": "0001-01-01T00:10:14Z",
+     "token": "RcYFFSkAB_xXgLaFFXdNpjnll0xB7_XFjer5YN_nBvt8P2tFl93KT7yhTSJ_CEP2xix1U5bNp8oQ3KikVjTNi_Pkuklnivi4-LbO6Rr5han9PK2Bzk37Ho_IwFpIOUW69ALF4Ibt",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Server Side Rendering",
+   "descripcion": "Aquí aprenderás a renderizar una web con la información de los cursos. Verás dos tipos de páginas: una donde se verá una grilla de cursos y otra donde se verá el curso específico seleccionado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Introducción",
+     "duracion": "0001-01-01T00:01:37Z",
+     "token": "QJ5T79v_5-YuaEXnnY_BKbItD0U95ZGQslP9lxL7WJyNM-IqBU-t1mqG_xunRIc0dnsIZWZBmEdDyYYJNgYtuRM-2J3lxzq4FxXGV9bW40kbh8USe1eiyfQybKyJ18In7CQ-R8D5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Creando los datos a renderizar",
+     "duracion": "0001-01-01T00:06:56Z",
+     "token": "7jymxr7UY4ZgAoSGnm4mbzYN0Fezq4ka1inmirCpJmKIBNpNavMt4qfixd2U2JJGUCfh324qGFvEYE0I17Bp7GgyCeAVe9h9kHgAFOw97aT__H2YBZXPg5gtTx1lspxEyGRTo3uf",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Template wrapper",
+     "duracion": "0001-01-01T00:06:23Z",
+     "token": "P4ceH7io-Iktetbz7Yk9hTPdsL2IUmyd6cQ_ld9-m7-fbp0h1HfFnqy0Hi9-0MWNvH4zUaoIc-P9G35QTiXnWPh_BanPmoXmDtw-X-cLIXwRu2kxC9QNDQiuK9-3k24zJEAUWa92",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Template navegación",
+     "duracion": "0001-01-01T00:03:04Z",
+     "token": "9G7IUjsbcJvVGsVttWD_Q-feGek9K7hvGpkLvJloAN5uG52p-csACOY4oh-tivqMl-7DcFwDfaXe8IHx5BVC70YKSlrXLRalLHeszF7fcYoTM82iT6iCkw6eXe-A8EVoqHl4WFGw",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Template de grid de cursos",
+     "duracion": "0001-01-01T00:08:34Z",
+     "token": "xmiMn1ylbb2wUvr8FfgIWvYhZG-R1-nkW5SjdNDRtxWpfvu0NpInZYISV4V0TApj8vW_4XAdKN2KQk1ngdonEcPJWNYAN04pLgz8cwQoM9vbTQdEV4iGNVqll7XOZigwC4e208PS",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Template de página de curso",
+     "duracion": "0001-01-01T00:04:18Z",
+     "token": "S7J_1MFXCzvO9GbJMNdJpneVYEqfqpm5yNQFuczuvuc9shjU7JmqnZkTY3dZ3jkelDjgpY2U5n0dA-AVbHMyoTT9rn6nMIpXm2-yyxNRCDk9N6s8-uAUnY38z41cu8gKI1VSTXMJ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Template de página de curso",
+     "duracion": "0001-01-01T00:07:10Z",
+     "token": "uRLgNO29Iqx8Z_l1CctQ3NU7aBkuRdVwslwkmXsFC_walP8GSU06PELS79aHh1FNE5CK1qg92VgBwcySwtY9dD7XH049IvJznddU-ur3lQelb7zxlZ4Yq79jOucxhw6mZ1RY3EiB",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Renderizando grid de cursos",
+     "duracion": "0001-01-01T00:07:51Z",
+     "token": "36235Sk4svrIcyHpN4Zy20xtrrDVqxdMMxELQCKEFO8ozaP6HYQbMy5IsOhtP8BsvrltGPpxAujk2crPBDMlluM4gU-4iy-XV8GVVsEm5cSFC4TcaOAQgbreU6rIX4xOCInc4FDq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.9 - Renderizando página de curso",
+     "duracion": "0001-01-01T00:05:03Z",
+     "token": "tYB8Fw2kx14DZ_Wp6oBAIzeJ7p-Jb29cmL9S_b9Z65j375w-R4sZXKGD7oGku1RzQ6ZiQV1iQ-HyOalyMKoysLhgaBj1UGT07ViOeQGE3iH8RNNbHR_ZLPKSX3TOh_b9YZeLP_hU",
+     "vivo": true
+    },
+    {
+     "titulo": "4.10 - Creando un middleware",
+     "duracion": "0001-01-01T00:06:11Z",
+     "token": "jDNl_-CCmp8LrWuXZ8v_1DnMLAysQAsmtVi1FpvW_lQnCDiOSaA5U7Q8ifQgfsAL1pydQBxA5_gq5dD8QXPAeDmyYHv5Oe7GXbn0aiGoUhaGfLdzAYXu_ndGzEVf-P6VPafMB0ve",
+     "vivo": true
+    },
+    {
+     "titulo": "4.11 - Consejos finales y despedida",
+     "duracion": "0001-01-01T00:03:05Z",
+     "token": "AF9W_As7zY8fos_awjoAiYWCF5M9aw8Vw1k1kHLFgexkdgZFDhqepTrZmq-S58wQotx3JFZ7qmnrnnC-6I2BPmWhbUUExSn-9sf-swuKCQk9eaaTsfcim1jgK8uwAogfX_ipjP_6",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2020-10-01T14:49:03.872887Z"
+}

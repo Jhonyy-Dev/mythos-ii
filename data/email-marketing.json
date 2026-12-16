@@ -1,0 +1,155 @@
+{
+ "slug": "email-marketing",
+ "nombre": "Email marketing: ¿Cómo vender más con el correo electrónico?",
+ "id": 2713,
+ "imagen": "6cb350bd-1e3d-4971-91c7-bd78dd093270.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Los 3 tipos de estrategias de emails que necesita tu negocio (online u offline)",
+   "descripcion": "Cada estrategia de email marketing exige un tipo de correos diferente. En este primer módulo comprenderás las tipologías que existen, sus diferencias y cuándo utilizar cada una de ellas.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida al curso",
+     "duracion": "0001-01-01T00:03:49Z",
+     "token": "522QlcDjCD9Fwj4n77Xr2w8MPNujW01UBLhRet-wuSIs1hSNb1TWVh_kS0bpgRA0Ti6ZcWx07mFYGpZdnNK3zHrflHogyg7mJj83BeL3Vt-0D30z5LzY_biDoyMl1GxCIzzCY8Wnx3IQdWVNvGKY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Newsletter",
+     "duracion": "0001-01-01T00:14:58Z",
+     "token": "CFnET_9XIXkDvWGw4mNbflXF7GBWdYQwt3eila6HNQe4fnd5PPMpT74upJ9Wrp-srsTuBPe1SivOlgk8Y5X_oHurgGov8gl6iBik4FlnYm5Eq8TOSAIvuWpdut8rwdtadVADTXkXFg1QHY6TWn9w",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Lead Secuences",
+     "duracion": "0001-01-01T00:17:06Z",
+     "token": "0eyNHgF-WxaIT1pnJmfNpHPK_bpIV03qd5IuSyNCDjybJJ0tyVee1XJZsgHE9wiPd3_b79edpdirECertPZdyoVedYdUQpT1vNZNTH2C8ilR7MP54oQWwiVRP4Vlrh_V6rxiZf8ITrHrIGummCpC",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Secuencias de Venta",
+     "duracion": "0001-01-01T00:12:20Z",
+     "token": "EQ-MLbXN54EBt8aAACXb4ho2bzl6fC0VacDG3t6oakBEh9FSdQ8Ytg8mk9apJ4OhVrrHlH26o6_oFhwa1nUakPT-EUc0uAx3axjDwob0vduHedw4mAFQMCvT-2uBcioYhNBBcqQ7w-fXtYgRvdxS",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Emails de recuperación",
+     "duracion": "0001-01-01T00:03:27Z",
+     "token": "ZU2-FepUqHrKLd_-YAmUqCNb7c6Eqt6qcI7VImE9zpGflsyR4qKTkEKzNTCO6wjqz3upIBK_M07B8efOTPf5VX94sKc-6knt9ugPqIM6AbdHj4gSNBSl72813nuA9sR7RgpNeeXJOPEA6Iw1ydHS",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Cómo combinar los ingredientes para redactar un email TOP",
+   "descripcion": "Descubre cómo puedes combinar los ingredientes necesarios para redactar un email TOP y conseguir resultados que maximicen las posibilidades de tu mensaje.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Introducción",
+     "duracion": "0001-01-01T00:02:06Z",
+     "token": "yhLRDHaoE5xHzUkVjbiAhw2mwa-Yj2f20Z2o70bktn9F6cmhUhYKwRciHJRuqBSL4wtQH68ovszIshnEREeGF699DsH113rsH0O4tp8dgpDzGSoG9PUi6iqwe21fo3pD457Huh55DrpWLkyZ1csk",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Estrategias de Storytelling para plantear el contexto",
+     "duracion": "0001-01-01T00:16:28Z",
+     "token": "SZtG4lzzilAbj6A3Jn4wIiXHoPE-_X-LVvqX7f2izNklZau_qTq-tfmjvQJ0QAcv7C4W38B9UbOLhADkGY-kCBT_Y5ErKfuYD8n-0KHKXD4vdhEgnGKu5jsLHsVcspnawX-yiSgwzUj8VJacUMfL",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Sistemas de presentación de valor para persuadir a tu cliente",
+     "duracion": "0001-01-01T00:11:21Z",
+     "token": "m8t1KAo8RZGbZ-L4F2O5BPecTVpoeHEC4mKCD8WLU6IlHbK7NeUylzBBOU8ptiMKson58l3NAl-EpQZ-V2ef2PVakOOKgqV8xy8EzUmY0NlaGTWP3mu1ALlClzQqJxqCDBOFkzZnURxtvlbdmq3y",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - El poder de la moraleja y el símil para concluir un correo",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "_ZqV4ExrUAX91n2H7cf0r-ZwQo5tkJkIpr2Mbj3v21PKJ5DS-nlRtwo-t6wWbyAxfBCeRDcVpb1cA8iCE-yZZJNjhwcVb2gPLzULrRboJtmU-Afgs3mV2DtjD399ebIcXU0zmrRF0SYYoPRbV-MM",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Cómo planificar de manera estratégica los contenidos de cualquier secuencia",
+   "descripcion": "El email marketing no es como las multiplicaciones: aquí el orden de los factores sí que altera el producto. Comprende e interioriza la manera de deslizarte por la mente de tu potencial cliente.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - El método para canalizar el entusiasmo de tu cliente tras el primer impacto",
+     "duracion": "0001-01-01T00:10:19Z",
+     "token": "01TFf7Dit7bdZHq0ogJPdWcOj81QOw7lm222WFL7von5z_AA3-vcoEKHG5P0pgafV_CtInN45i_q5Ty6UCb5PjDUgZd9K09UWeZVng85DBAAKRIEz82jApe7EUCzEjvbdADXPsgLcu79-8RZSlRb",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - El sistema para gestionar clientes que se han enfriado: ¿Podemos recuperarlos?",
+     "duracion": "0001-01-01T00:16:14Z",
+     "token": "p4JgoEmeXFlj2N69l6jdweNuUAnaSjtGYt1DRCB-M7IIxnFTdhmJpT0NqEO6ppu6GbNLnZFJJKJd4LDU5F7coI82zZVBoyF9g-NQiL-d0xmska6hryZVR51c63Iq1cpoYlxFnN8f-VHM3vnOIZz6",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Cómo trabajar la autoridad para posicionarte en su mente como la única opción",
+     "duracion": "0001-01-01T00:04:27Z",
+     "token": "DO2YggU1za79xHcp9enAAiOXn0ZzDWJMBiUFHpLr-e-nsUQp0F7_smOxRG7RK1h8TCW50qBEoQwmAO5m-X3WXst7myDlpTha9QmTqdpo1o_-RFX07sk7nGNlZL_cOcumnO6yGsEzy5OEwrt_slXM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - El camino para despertar la intención de compra de un cliente que parece perdido",
+     "duracion": "0001-01-01T00:12:18Z",
+     "token": "do-DoRVyoUTQaYevKLxHqDGQc4bqzRMCOTSJJFRDJxAFgUHAqWxmIVQBcLAYL1Ol3rw2nv6w0rKkkwS04Ge6pVGgOWfYJlSPXIJ3kWW1RrI76UK-iqgcyEG3O539Y8XHsvnjCSKB-AygZnF9BI78",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Las 4 mejores herramientas de email marketing para arrancar con tu estrategia",
+   "descripcion": "Conoceremos en profundidad todas las oportunidades que nos ofrecen 4 de las opciones más interesantes del mercado.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 -  MailerLite",
+     "duracion": "0001-01-01T00:15:26Z",
+     "token": "5PGeljhK2TQ2lPkEfJOsMPFme9WHDoMy2xH0eUeUnKoHmxh-iu-ov-5BLHwE8nOslQXATqSAe3dvATnh19RNKlF1j5xBCRNQnafw-XdIrb9YAojJaqifuXHMqVttCVF7yoV2pNnTbMhb7s34m9vb",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 -  Active Campaing",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "uf_oHgfxt2zfI59jzup4UuJ5G_QmSjznP9MtzyyXui5If6n3jPXFnACtqa_OcaLNoYyPME7tEvgQUalFIs9ol9fCDRyAKSqUjqDR-J056iibZeP_EwizdkP4fvf4BvoMtp4kgX8rXb7iLD22GEm7",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Get Response",
+     "duracion": "0001-01-01T00:11:27Z",
+     "token": "skDGz0IEPmNdIRF-qGpi7-O0O_CgSxSgIOV3tEU7pBNF9-H-u1xvnopM2OK5BNi4V76hXpMC6oTvxJjAtANdg2VRIh55eMJ7CD2sMFozGHNsVdx55gd-l-SJEclK-xR-xDUkVuJGHYRm2B13LoFu",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Mailchimp",
+     "duracion": "0001-01-01T00:09:01Z",
+     "token": "S6mjAYVWHAsYw5k4wMD-MafhtYPGN_YWzUbgzXQcRgMg8hGXDUzPKY1ivMeiz9GSzROp6BJTSxsgwN0MSNH3xj3Udr13b8C3UPxufiGxr6iNG4aM0vhJSXqc1x5R-9mKFuH98SFkMiXvxP6_rnFS",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Cómo trabajar el asunto de tus correos",
+     "duracion": "0001-01-01T00:10:18Z",
+     "token": "Ho1bR-Cr9jvmB70fcqetdek7YlqW5LpzL0zKVcYQhb6H1C93u9VUNQyo-B9ZC_eaSRA1g3y41ZBOzZqYiFnXuaMplru57r6AXL7fZvqaJYjlB7CMJ2byifOVP21uAXdHEXOAxnSVsQFlQgOxMNl4",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Cómo cerciorarte de que tus textos son adecuados",
+     "duracion": "0001-01-01T00:03:29Z",
+     "token": "iEdpZQFqQIbc4zu4eyMsxwESOJzbNoI55Q-efyTttvK_TVMCyjpOVspfb8pYHvkYroNTwzAZLkJ7sspTmJgKt8eBdV8gyo3DLU0WBDaeuz_zZWTziTxzhRCQtqzDRXs1cnOQfNX0_P891TvVtW1-",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-03-14T18:51:45.089907Z"
+}

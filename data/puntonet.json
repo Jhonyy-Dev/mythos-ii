@@ -1,0 +1,197 @@
+{
+ "slug": "puntonet",
+ "nombre": ".NET desde cero (2026)",
+ "id": 9445,
+ "imagen": "ea21e09c-eaf6-4624-aeff-384129b2638a.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": ".NET 10",
+   "descripcion": "Configurarás tu entorno de desarrollo profesional, dominarás la línea de comandos dotnet CLI, crearás tu primer proyecto en .NET 10, aprenderás peer programming con IA usando Claude Code, y conocerás las nuevas características de C# 14",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida y configuración del entorno en .NET 10",
+     "duracion": "0001-01-01T00:10:01Z",
+     "token": "msY_2loYYVtjPT1MgTPfwGPLwoTVHPfDYCeVPnAFipSBUOuJOqn0PeL6bFwdAJD7mr1xtv1gbhTXXrl72m--I81vpoaVWax75UJsdVEiVQG7-XaPwtHqYRqRgghWt3KM54VSDI6mGouc",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Instalación y Validación de Entornos con Claude Code ",
+     "duracion": "0001-01-01T00:04:26Z",
+     "token": "n6vCxKr4IbF4SG_gkpj0lUgy0nG9zcuSXMfwY-QLNcM6K11T0KqJh2GkdCn-qJH4PPLXARMn91RFeK-nYlMPSWCe-MO7m7yL_os7dIUOCh-PFSXaZhRlyAUMEADs1RpJ9itRVnqbFnPw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - NET 10 y la linea de comandos dotnet (CLI)",
+     "duracion": "0001-01-01T00:09:51Z",
+     "token": "9EZeh2pePuRhQxvJsSV7NLInxrasK1JXjBLDwy-xcRYEEbBjl68CuZL7QCJf_uWOoSdcNcT6FulVOrlG67nZ70Fsit4Fo_zw3xmklWVR_jD6dEpFyAy9HvWrOcWUQaGg4S8GK_XsqDIJ",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 -  Linea de comandos dotnet (CLI)",
+     "duracion": "0001-01-01T00:08:24Z",
+     "token": "IFXUVOoQhNR7QO5pxueUufdunu7h2CR-nL7N2QSKbEdJZGCTJZZHq-hkPmxWGM5I3ZboriGudp2fCT5gFMMDhP_W8jOWNIZCDnZ_oZri58FZshy79PdCu633VCb77HKxQpk3eL0oK5GT",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Pair Programming con Claude Code",
+     "duracion": "0001-01-01T00:10:42Z",
+     "token": "0L1iWPKWF0nOFjo_HXdESPclWJUyNnKh0E5ceWYLFfyx5YPIqXDByEQjgG8olzv1mtLhI94vOpdEteOpxMR0uH3wKCb_w6MTrB3JN-EDb5XaUcqXmzU9dpwRG8AfhVVseNL9vzcVaBcX",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6  - C# 14: Nuevas Características",
+     "duracion": "0001-01-01T00:08:22Z",
+     "token": "3utCFNZTr4ao2aU9nqSsrHXXm6P37CwhjwK4wMuX2hgRbsYiTPcITZSBx-ZbYqEX6t4U4J7gg5AGh4PWr9DtwtzNAgIBsdgpjsKqHTmgcCDuWNJGRYFS2wy3c4fB-iI72c83Hquzoghw",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "ycPJKKl2FRmJxxdgYzUn8FSVOpfATI7aZ-yXxbfWyxSxPIAycV2gI8uXNpSL0dmRfYD6MazTkXbRalmUjS69amxh6FHaU0r7XEx4zFEr4hHu2RQvi3byehVZa-h2elBxALXqZ8q3ne_6",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Minimal APIS",
+   "descripcion": "Construirás una API REST completa usando Minimal APIs de .NET 10. Aprenderás a crear endpoints CRUD, implementar DTOs y mappers, configurar middlewares y filters, agregar validación y manejo de errores, y documentar con OpenAPI 3.1",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Minimal APIs y su arquitectura",
+     "duracion": "0001-01-01T00:10:46Z",
+     "token": "_rRKqxPX6-s5utFHwnA1vs1IGkdwrkJwUMOxgzZGXxB_DVNUpVN8vpVGLGld8IaYiyKwd6Y_AAg4t6vlC0eiU94sInxVJitiN56R0mjPcsasprqbq0vC6wHY8EibMxqQjTEUnhY0Dkkl",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - CRUD Completo: Endpoints, DTOs y Mappers",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "iUz0t_N1EGuPT-4FqQxIs5P_Gs1Vo8hZQOc5buuU0BYe4FciXNj7CQVEvvHLCsWlLjYjR6ShnufJnWHmySclhRkdRIpd-ubIVVHALOkcg4RQfOveRGs2UomDz754xJCmrjep6p9Nx8QY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 -  Middleware's y Endpoint filters",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "FoVbzdMiZB3qGw76fAgAiVA5jPOr5AYPx2myCHhgeuwF02kbR4PDqaehmUIaKEx-eDBagYUBGmbZF4FewMSSGUdAvURHnI4fJQZkulqeciTMmn3Saj9MsVdJVzpin2plP7FMv-lN2qiM",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Validación, manejo de errores, y OpenAPI 3.1",
+     "duracion": "0001-01-01T00:09:10Z",
+     "token": "Bb95qIw-db198YV0ck-HxsHsW_2sFTpVseampOU7NC4OUtBnNgFZ30EKnt1gyLXfw4tIRrMkYnAhGzKsreuKj3UZyfV0jSL7sXCGgU59RuSyTu_mc1ZmeoMc7X4RepyQq4gUn9co1dez",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Revisión y demo del flujo completo",
+     "duracion": "0001-01-01T00:06:10Z",
+     "token": "xCQt5c292pHe5OcJ8orrQmukt6vxCEiA8ELJEqTp7ActGnwJsaSFN10UsO83u0UMuRKlUTGFcSqvg3ridQXFwNOGhZkNgKBJgNK1Xo5eoDs-zCBKcpA7aZyopFwdM-ERyoVsdGpMpSed",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:32Z",
+     "token": "Rg7kfNSO0JDuBslT9oIe73OMlO0F5yr9a2-bZpdv1i5y0ZX2dg-j6joLu1gnit2a3GtPfTr4gobzfKWpEUXE1X-f1Tv9Zxgw2E3zBtP__KZGSDx5_g1ik5L9xsqtZa0m4LSG8vTgWVy3",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Blazor SSR",
+   "descripcion": "Crearás una aplicación web interactiva con Blazor. Aprenderás los diferentes render modes, construirás componentes reutilizables con routing, implementarás comunicación en tiempo real con SignalR, consumirás tu API, y tendrás una aplicación completamente funcional",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Render modes e interactividad en Blazor con .NET 10",
+     "duracion": "0001-01-01T00:10:22Z",
+     "token": "o9_CNkWcGcooMSuTiRgOHXF8yeF1lL83TQDZPTDFgLuQSsqnRLQA9hTmv59rwdnRQE5jFUlV8ohJHD_I4TZBMlJLKUyMcDs37alV6JSjlbkobGBoxlwk0RrHnE8tyb_8ZLcUzpqIhEWg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Componentes y Routing ",
+     "duracion": "0001-01-01T00:10:56Z",
+     "token": "MLHr0PZWP8OX-kDzTtwifXbqEKBBsM1RBoH22X_SPEyiEp1pENAFxNakG_KL82hRR2VL7o9HbfukWxX2SwvdfkGJtbJY2ODWmRF7kEAk7sqZm290qH-e228GJIPrHoZ95JzxToUoQGys",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Streaming Rendering y SignalR",
+     "duracion": "0001-01-01T00:10:11Z",
+     "token": "GUG-EabG1Zm4032fSsTb3xv5mduF7Lq233rXHk_7A5AhmvYSkTp7-LUtxQfSalzrzcuc_b8iMRBOmkbJhHSV3pocLDU3vF3nv4S7SWKyqSVE8krtdeB8sTZhlrFBgRt87tvtn5eMfVGl",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Consumir APIs REST desde blazor",
+     "duracion": "0001-01-01T00:07:49Z",
+     "token": "3qHzcctLJM4jETta0a_ygLNHPIihN3RoQTIab-s1a225gXylmFf41urbBF8-DUHtWBUrfpQl6itJD7IYt3rMKUAll8xx3TSfG3EGDRMeeSQD6F5iPmwL8bmJikso0s8_4v2C0ktI7j2K",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Revisión y demo del flujo completo",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "oPkbOXVm7x8p03yvgThtSqd7LtU0knUEwfJPInzt1JDGQqNxEg6RGOJLmQwCyhPJqXIElyzyn_5McOPfxrVu820Zkrf15siXv7KFP4b4VV4N5lmZ6k3NVRN8z52ENTL66_h0zPqYv6kO",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:07:43Z",
+     "token": "H-g1-MVwTYLCD7e-xw4djv1JET97d7CXywkI1WlICNI9T_P9_Y_d-BE8H7MeBwLRbjDU4DQzoLo23vQfpqXsiW8LTdVDVamz90BeJhmovBEDVqoYy92mgA9l3cn6eaD7ywjI6QmmInHg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Entity Framework Core 10",
+   "descripcion": "Implementarás acceso a datos con Entity Framework Core 10. Configurarás el DbContext, crearás entidades y migrations, implementarás operaciones CRUD con repositories, trabajarás con relaciones entre entidades, y optimizarás consultas para tu aplicación",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Configuracion inicial de EF Core 10 y DbContext",
+     "duracion": "0001-01-01T00:10:04Z",
+     "token": "0t3a12D-iKM5su4HZ50OJaCt34q_1q8i_znDz85iA_WRQVSUQJQzUYkvTPapObv_gAVGNvGotGVhy_wkzu-MY-Bh7HJyegFRDwC-JVWxE4gRF2veambcOeqKFBOEMFDK8T67wmxgxz_w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Estructura de Datos para Aplicaciones de Chat",
+     "duracion": "0001-01-01T00:03:59Z",
+     "token": "1FtMkswwjGjdNkAaDWJb1AQ0nlAMwB5b0QDg3ytbqEarIpFK6UKPxUFaWhZZuCx7hc0CMqkIrpuzBFUQgyP8xnywSld0HYkN0uyguYnnBT_TvGkoYtdwswXpyR8vQFZ58EsbnBo1AWTX",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Modelos, Entities y Migrations",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "MtP6WEg7nwz6E7XfFM54gPNV508lDc8GUEe37OWo-hLFT5SanfAF-IwxnJArtMJ-mXzDutb7ALAAbnhoC6D_FWDQImxkL6OJbjK7_LU_Z3ip_K8yVm6jEyQLFeo0KuQiKePawRqQuk7j",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - CRUD Operations y Repositories",
+     "duracion": "0001-01-01T00:08:25Z",
+     "token": "DNk4Zo8OxkoM-ry0lWZHmpr9KEzULYjC9hrFYaboE2Dv9AOASuuuLEAmHwNVbUio_i52EBDtbRHlW6qh5iOEfkBXZK_WziObdKNm_BlwmaIh9CQIr_ZrlNqrK8wm4oGboq9cs-qFhdkG",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Relaciones y consultas Avanzadas",
+     "duracion": "0001-01-01T00:07:15Z",
+     "token": "OQCgINar30eTJxCjeKOyDr_U_G9mwvaiwvViXLn3Synou53dqgk8LLK1kpzu2f31qfoSLctgHSk-XrR38Ry-MvXSrXbWYHUaG58bqrFVZZZqhX-jrha1hUq_tKjHCmscQ2rBOC4o9ggq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 - Revisión y demo del flujo completo ",
+     "duracion": "0001-01-01T00:08:48Z",
+     "token": "oj0PYFwMTWvqpOBJCyoLD93d2j84kwNssLmp80HhQc0toRrtDOCq4sY4Xcb8NbzkP7GPDOKhI5_-PweadKMtNpjSl8BTa4YItCio_3glm_t9lLo478kX19fQcSTZ8klhSt8Nv6gGOWmu",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:08:05Z",
+     "token": "Xs8cydknlVjc0A_Ekre5INA7s9_bWcNEvpH9T4LfyzbSHLERTyZSbaw8F8FzuNapoZ8Qid0orxGZonGR8Xz77sQ_guYNnf9TAdiRsagUj-UJRRrAjDbqm9Z-oOvQw5KT9bpXE0x73ZNW",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2026-01-28T12:40:40.67081Z"
+}

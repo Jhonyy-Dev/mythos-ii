@@ -1,0 +1,261 @@
+{
+ "slug": "flexbox-grid",
+ "nombre": "Flexbox y Grid",
+ "id": 71,
+ "imagen": "869ae7a8-767c-4d9c-a5c6-3b078e78ad77.png",
+ "clases": [
+  {
+   "orden": 1,
+   "titulo": "Flex container",
+   "descripcion": " ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - ¿Qué es flexbox?",
+     "duracion": "0001-01-01T00:06:28Z",
+     "token": "tUTOxthoFq325R_CiiX-DD3yu5NnJ-33w5-DguoxmixlcZzf6WTvGSAibBySqQJAUC5qaensHjahcRvNQ_XMCNpbR_Bw9CPWViu7tfyWhbZLRzDKJAsaA9g87P7gqIwUoCifz2O3cVm3iTXO",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Soporte de los navegadores a flexbox",
+     "duracion": "0001-01-01T00:06:17Z",
+     "token": "Br6MdjgwnC-9m2LnHX_NKxzrfQksQMRZZWy2RSeY3oVfC28UPHQucUvrRtXSNxvshH8fYZtWSGObFo6WYIWH00aMwLrIhrYDIRE8GZF_KkGkDQMS14l2uJGc1hCk2f1WHuXZQVzFU10EXLJz",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Main axis y cross axis",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "sr-qiPp23XtoF6km32oyPzJeoVFCu0Sd42JnJlo0eaaHM3K_-O3YDo38r24WWXZ79IptyqT15OstIVXEOpVGkH1yFLgx8LfHkHHWOEewE9F6ZB0R1HynWHH6jGKSDpavBwqmbZJ5LHkssYzW",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Flujo de flexbox",
+     "duracion": "0001-01-01T00:11:25Z",
+     "token": "gNeIyE254Mm3o-fHOCvDxWzUtiSs1LrO61UZxGZHZqmIyI7GCt3ZlnUa7KBfoPM3sdAo5xzTp4HXsyGo_RMjdAMy1jTRkLiZslE7xFAnSmE8-JJEkU68_7k9E1oAQZ4QRrhiS9sELpHW1z-L",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Alineación en flexbox",
+     "duracion": "0001-01-01T00:15:15Z",
+     "token": "N3sPDtbszEJWwqRFXvnrVRqyglYqDby5g0QWeR4cAepzCl9ZjJdKjfX93R4CI0UUvUZS_WaBRQhV5Viym2o09LFh_0QBcIbG4ojFMj3mAlPOcMcXRDo-D7gYtW9ru4BrsqKv0LdNmjd-OF1j",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 2,
+   "titulo": "Flex items ",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Flex items",
+     "duracion": "0001-01-01T00:12:26Z",
+     "token": "qhaCdcswvakIT2Kli3g9aqbCBCKWhfMlMRNc0gIWvJhNJN-3O-nkdlRfoK5BIs2MNNu-OLya4UY90-s929wijtPgpalkW1l9BNQ1R7pRrmr5Zl_sm27mKtLxbgE_8sAhV2cvzGAe1b3q97DB",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Propiedad flex-grow",
+     "duracion": "0001-01-01T00:14:06Z",
+     "token": "2ng5hSnPd5qjOxYg3aY9JgUkgNLrco_e28lSTqOyZAtjV4n5IFK6jvmrFWgpSvzWKioGhZzrBoYMHWkiQzr04xtbq2AK3MxuHXSxAZ_yqktV1ER3C5lMnxX6Se90DznFDMS07coJDzo7R-Wc",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Propiedad flex-shrink",
+     "duracion": "0001-01-01T00:04:29Z",
+     "token": "nyhuvssz7b5KevCtK9YcW2SuYMty8MXVngRvERSrCly9boGm1BfT55LV7XJu6aCCKo7ulNls3vLf7fYiBOhCtNP1lOWtawMhIXWuJocOfsGWDmdsnJ9QouVDM1nKWPK2r-DMdjG8d3UOvUd4",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Propiedad flex-basis",
+     "duracion": "0001-01-01T00:07:47Z",
+     "token": "rTtlDNNlXHIOvH4NquIIoQaPpCTAjwBJTrjwZbL2HyzWywlLNpXgiiaWhP4gUUAdytBwGRyu_qbQdkS6sNM_xhCdb_1wMc4Ly8HVnNq4wopJ75r-fEkmc1KjrixzRlxuaEF_XKacc8o7unSN",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Propiedad flex",
+     "duracion": "0001-01-01T00:02:57Z",
+     "token": "wCRt8Jl7Lkrt3mh7qv2UrNnhoBRqkDcv-Psa6eqFSQUiujEbpFihQA4q9y9Jm-R-ejXWdWyGAUA-dZ1ZZggVGWB8oTsvrhQmKthdTrQzc5F8PZAUAomDljfaYjTAHRon6I8UIKKJYtagnRVr",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Propiedad align-self",
+     "duracion": "0001-01-01T00:02:49Z",
+     "token": "pIhsUdwBEN_esWW9cX2NRgADxxO5zkd1dJaKJro-D44t-YcGj-_ZLRS64mEZH6r6UskvqeQaggTK4zWO4RGK7z7Z7IAxNa8qtWz6TGbSRV8CxKYv2bFOa_SMTa_xceuvusQlS8xsweKOHUIY",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Propiedad order",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "6uKOcEb87fEHW8etsvHhRiPFma-WaZ43WnyQqmOkDjeEiM6440wIqk3impI3McfNPR5cq2L0qq-e9TzJTIYC7kRKNLa5ykTIFXRucJGd87AztJrndgiIZQCuQBiiXfliJhICiJQp1JmwW9OD",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 3,
+   "titulo": "Problemas resueltos con flexbox",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Centrado absoluto",
+     "duracion": "0001-01-01T00:12:36Z",
+     "token": "ru3cC1saPE45K9mLn5FPyhhMGUm0RUMs4y7wJyjvJ9udbmVC5T72Z02RKMrIZP-JkyFdnyLOg33s54Dq-I-nHEqHA7oxLPqYXBqPsJWNBIuenUmoBcWNgkGk4I8nh46mLPpKLiqjMj9_aIUR",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Menu responsive",
+     "duracion": "0001-01-01T00:08:37Z",
+     "token": "HR20pZ7xttzEPruyQ2_La1zgEAtFyWk3JIP2NyaXr-U27WUcSySdpZTGfyXy-La-EPcpYAFrzv_cDkyYXmdS_WO3sW3PeYQMmDcj55AaaGIOdgH8FlTM8jzykEx7EITqgLkaRPzLokImZf7O",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Banner animado",
+     "duracion": "0001-01-01T00:07:41Z",
+     "token": "i5dJeANyfJ3PLP95-qmTRprp6e0MFZL0afO9HlKXwZMiv-4j5JDQWqsQlI6hsWfOg5jCM1ts2kYxpx4pnEjT7EvlGKw3OB6244fPWSL5XDow89DmmN6mDrIVHI24cRih-uJlV7PfPOry6iuT",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Solucionar elementos aplastados",
+     "duracion": "0001-01-01T00:08:10Z",
+     "token": "87taN0P28CTlAFP0YY8FssRHn-EOXo2_pDznJOmC7yY4-4bBi2DqQ1S_8fyV2QWOkKi8nG6JAUyP5fwae8L0YUhJoZgZRj-jbtGC2csxol-qP8Oc99oMBhtruO_pwDNWyUrxmiIVfKmMpdhg",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Tarjeta de usuario",
+     "duracion": "0001-01-01T00:04:28Z",
+     "token": "wBJOmJlYR9RDtQxhdD7oAWIOdk4Ma4uYplM7_VkDmHektDWUJuutTdC5g6UsadUy37-dQ7XdbemIB69858znW0zDcUHGRQZEnRa3nP7P3Z6DGydz5mWRUFbdiSdc-9omcXNWiK-N8crRTIs8",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - Layout responsive",
+     "duracion": "0001-01-01T00:06:57Z",
+     "token": "MPT-e7K6R_dYrqOONmapfTUiw66DnEUWf1ySFjnnGyiJIwg-bNmaSk83hFY9m5l_zmsJ9_lrA9d9niqBtF8TM-MU6rKPg_kGOPm3cfiHlzj1-VcQjoblfasKa1V30t_yyvjdS-wFGAgAILXl",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 4,
+   "titulo": "Grid container",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Qué es CSS Grid?",
+     "duracion": "0001-01-01T00:06:20Z",
+     "token": "hzNLMqucOtvswXIlH39Ip_zRvCStaB2ld6gzzbiu5sRSprp8udqB-iX-FZAqwR-X4rX9E7E878CE-qEB-8oIV3jVHJq7A_0KbNqF63Xo6MAKtd4WRke_TGo6uo7K6aTdAiBy25frZTLVxiBt",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Terminología y elementos de CSS Grid",
+     "duracion": "0001-01-01T00:11:20Z",
+     "token": "hCEGaE6MlY58iOaCNP4-nRHgpcjhI2E9EoBn0m0MfqoCuVRloFzUOkgdhtXkYgJVEZpozEWTuflKi0-V-CAH5RxCOn5ydnAf6MDc16BupFHAwej2JfRt-z1EjsVq9Uy1u0LPlrtPrBXNUj_6",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Inspeccionar elementos de CSS Grid",
+     "duracion": "0001-01-01T00:03:45Z",
+     "token": "eAhAkP8efGBS_h2GrUqF7dCfKhfzIMqShMJqDrimdLC88qUJ9aXQFdlbpF3oKykqd5Z5IHkVJtj0AfmuLLVsDSOMKHbGWtWNlJbxQAUTdD5gYjcF6eFWqYw5vLnulv3bLFEoGVOtVkb53-AQ",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Definir tracks (filas y columnas)",
+     "duracion": "0001-01-01T00:05:14Z",
+     "token": "HMXcAZELu0m_OApQxNiuVAh5rHyUX21bRExRDnYc_2umwL50vrIL8_8l33qoY3_dlJkFgN32SpgZcH1GAC-p-412CMJBo1OeAYV43AEmPLPLYCKhFaSKRUyPYYnGLi3HFGCIsz0wzu62P1wn",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Propiedad grid-gap y unidad fr",
+     "duracion": "0001-01-01T00:06:44Z",
+     "token": "6Flwt2IiNWgWe5SbhcWflHfPrB5bfzViMh8APfGNoSApQMtf3juPoR83gm0u8tfapu-mp9v_v5UiUfHuuUJ1B8-jUTJM4FHr_IfunDnmKh3n9VxCHa124ehjlwv3IsADPqlNL6LvG4TR0-y1",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6  - Posicionar grid-items",
+     "duracion": "0001-01-01T00:10:36Z",
+     "token": "uFmkS2W7H-qaiqzg6m3HgEONOT9Y5MNqVtlxHSDkDQKKaOMzJ3pGJmR6UcGiM3MIyI1HF4k5OqDCfSN2g39duuxTCWvgZ_iFaW9dcY9IUa1gP-TpufwOSQFEgqcMBtrCNvUH8yyleZ5bMxWh",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Propiedades grid-column y grid-row",
+     "duracion": "0001-01-01T00:03:22Z",
+     "token": "-6NKRJiEOjTLecu8OTZdNw9zuD-MyEItvYlrJheJstPCLAz4K_-33tZWMZhC0oQXYrjYQwoklak9qREx4zUTAjJeQA3DMW5IcHW-UmSvauPm_WDkTiIz3poJxAXQumfzCfq8T2CHqNd5Ocwp",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - Funcion repeat() y creación de layout",
+     "duracion": "0001-01-01T00:08:42Z",
+     "token": "1F5DuboXOcj1_j6O4T19kWeAqyJ_rnMaonXtYkoF-oqyWwkSGCVoSliKh7VkH8be84K2s2myqWceSO7lZGxKgl5Iq4Z5rhkSeTCDnKanWMQepuj9YCay5_x1GK122TJ3Dftd7tqZMcUDInKa",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 5,
+   "titulo": "Grid items",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "5.1 - Tracks flexibles con fr",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "NQb5BmRQaIXrcFV91XFjQ68u5qqOOy9LJuI6CiPqqlSBHMUg5APA9codSz_lkcD5wg_LW1xaTa6oJdC6hMvqrcN8nDFRaukSFjqJw0EiiLJDZpLuH4JKt7XVjHD-BPW9Bb-jNuARalhnqaS5",
+     "vivo": true
+    },
+    {
+     "titulo": "5.2 - Tracks flexibles con min-content, max-content y fit-content() ",
+     "duracion": "0001-01-01T00:05:30Z",
+     "token": "Hb5osyo-a5oo3JFXRASFrLvxh_RHh54JFdZJSLXLeHfQQno82nMZFh8LNq13-BAp_tzofpyZ9fZQFgzYKg5bbXixGoDuKCKiKfM-VwvohAOgssEfjuCNlSJga1n1IxKoA1i3d2k4JY2wecTc",
+     "vivo": true
+    },
+    {
+     "titulo": "5.3 - Tracks flexibles con minmax(), auto-fit y auto-fill",
+     "duracion": "0001-01-01T00:06:45Z",
+     "token": "S2oDE1_fMsT2vgCAwkCvolLzdyAfqoOw12Jy-hI2zt4bKKxoEBHo7MkTLX74AyjwZQtKaybp5y9jAGox1N4y7vXp5TEbdMPxvYk84PQsnuKfuhd6NK7KXOdFVZgQ4QQGYPoHJxpcTxJDx66L",
+     "vivo": true
+    },
+    {
+     "titulo": "5.4 - Utilizar areas",
+     "duracion": "0001-01-01T00:09:41Z",
+     "token": "XBc-9hXV9jGyXpHxNW97VIVvt6hf6uBcW2yKGW1-6iJBFmSUYbkBPIkRWLd9QI2sIjYqaw4h4fA0mjADVdEDyeE3Xmkrr9vGIphOf1zXzNxCDseQTrn3ZbgKOuTXSmOGDyH_zyzVDJDol9n6",
+     "vivo": true
+    },
+    {
+     "titulo": "5.5 - Galería de fotos con css grid",
+     "duracion": "0001-01-01T00:11:13Z",
+     "token": "ZtOctj-OBlLQCK0PgvkcIn9EvLuQjOwzqosl9z7-8DpLl1-Y3Q0Wl109QhT-TqziL8XYfdmHPg_2RRFOTG5bqGIukSCwh1vpxA29aCO5veKWiEUguCDhWdorJYNEhdQO828srQ_ELSgFT-kg",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 6,
+   "titulo": "CSS grid a fondo",
+   "descripcion": "",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "6.1 - Alinear items",
+     "duracion": "0001-01-01T00:09:20Z",
+     "token": "gzmObAZMIsW5_vy5lFHn8-JBfqlS2iIUTb791iJU39bE_cx204pxvwS_2H9IhWlw8pL7mJnCY3Tlm_Jl9iYFxuoaDe5dYJCuQISqJgsVdy8Edh4ZYJKVOGwR90XzARriIQo5LlKv__j1nKth",
+     "vivo": true
+    },
+    {
+     "titulo": "6.2 - Alinear tracks",
+     "duracion": "0001-01-01T00:07:34Z",
+     "token": "IdakHlmofCNtX98-EUXnIqDAyowLkptamKPWbQeqzfR-iSObNPKruV-RyLN-yj2fRPZCgw1nP9KUy2oWKBeGwYlroK8GmKXzd1CTmGXqDzmo-JQr0itdvUU0BSTcCqF0tYpb0-fok1h1UBvh",
+     "vivo": true
+    },
+    {
+     "titulo": "6.3 - Grid placement",
+     "duracion": "0001-01-01T00:16:54Z",
+     "token": "UZouIwncSyNMtxxKr0LbGH5R83XN2_zoMGm_KEQtvgX7RoBmoP0jAOjjTfTXYspbK64nobt7oJK6oPFKR3D9lOwUYreJGI29mC-ctsjOiDhaNMBwRdkdzpRPwaMN7GtoN5WwbDUAY4CbL12p",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2018-06-25T11:39:22.890536Z"
+}

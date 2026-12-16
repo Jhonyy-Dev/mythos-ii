@@ -1,0 +1,239 @@
+{
+ "slug": "azure",
+ "nombre": "Microsoft Azure desde cero",
+ "id": 8489,
+ "imagen": "c67a90f2-bdfc-40ce-9f47-df37d5a813e6.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Despegando hacia la nube: Introducción a Azure ",
+   "descripcion": "Este módulo introduce los fundamentos de la computación en la nube y de Microsoft Azure. Los estudiantes conocerán los beneficios y tipos de servicios en la nube, explorarán el Portal de Azure mediante una actividad práctica y establecerán una base sólida para el resto del curso.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Bienvenida",
+     "duracion": "0001-01-01T00:03:48Z",
+     "token": "Oc-xvxO_Yq_a7tHXc7Bk0V3UxycP0sNWxG2c75_crFLzvTJeo8-eHOrvcYdC43ZrsVOMC5kRka2XJBk7Csq8DGaZXe_6LDmr8a_18vfqPXSbvo-QlJ-UwZ_AlJBGKOq1nCMD0hF8",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - ¿Qué es la nube y qué hace especial a Azure?",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "EY3RSGgQZeqJbzl8iyUuvTVoGruYWo6LGlRH7p3NGy2fI8BqdSpdx8k2FtBW5PBOahMEJrtsITXkcLzLqhVCvTPqyC8k9dN0HTlIpxdGLCRluT-wCc0evX96I2xD_uLPo5PYebUp",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Modelos de servicio (IaaS, Paas, SaaS)",
+     "duracion": "0001-01-01T00:10:15Z",
+     "token": "VYUYdF0dnkp_hUlylfW5ceRcIGGzEB6CyB2-esCdUbQoxtTly0Y11MP2TRUQC8fTs2yb0caWqk5OrbmhK1Kx9r8txEeSHuv3tl4Doxc9UewChAIQcLxw3FJS_k-4K9Q-tnujfJBR",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Crea tu cuenta gratuita de Azure (con créditos)",
+     "duracion": "0001-01-01T00:08:39Z",
+     "token": "ewAiVc1gKcb1iVIKATibD7C2JRkoAAuqn-6emhzNuGMitzLjVU-Ut2cXIr8jsi21qC95St9vGpmX5PKg-Z7FnxiPhsnSto8vMqvJCm37Quf53HjQgkAQ16ziFdlOF_Y5JZvGS3Ub",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Explora el portal de Azure",
+     "duracion": "0001-01-01T00:05:38Z",
+     "token": "jwQtGJQwsqvZmfQ9-FeLPN8ac8AVSIrpzan7ZxXV4g5KMi4cLDOLwZAYUPJmjNYj-2JeMPeh1_rQU7aFrwdxbMFU8fSXz3jH_Bu-CrJ75Vd40ZoSQABEjkCoWEaEAgyBi6oCppDK",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Comparación de herramientas en Azure",
+     "duracion": "0001-01-01T00:07:22Z",
+     "token": "RK-7hCnE1Ny0ilRyXa3wZ3oJs_ma_HEuhgzpFkvW5GFP_oHLxWuV3lnexF33kboEw1uGTn7FNSs_gai3M_01SnTZTDxSgPAAet7mKJZwgAUlxvj92drM0Ins5HnOx_apxnvO2t59",
+     "vivo": true
+    },
+    {
+     "titulo": "1.7 - Usa la IA para crear tu primer recurso",
+     "duracion": "0001-01-01T00:06:31Z",
+     "token": "J4LRUWpyR1KYGtsI3Tt3KV9xa7iCeRTTrnMjHaRYqLw8xK7SRLFUEMIZGAUFm933Y6REj0qFDvCvqfza_5lGZYBpSxHBHPTSNIrnGm3q7ab9NGwznlCywMNxIHcmyyIztKIB75lf",
+     "vivo": true
+    },
+    {
+     "titulo": "1.8 - Configurando tu primer recurso en Azure",
+     "duracion": "0001-01-01T00:08:07Z",
+     "token": "EA4jEa47esqXeki-auIl_r0StkrEgH8g-DY1ipBQmNWuC6e-3oLrRMSFtev2q4B1vnLNayyb0NGDPckhKGtA1yK4EAy-eOvObeX2PeNgWLPL3KVUBph1b6MeuBG0QY4LblMS2sNF",
+     "vivo": true
+    },
+    {
+     "titulo": "1.9 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:43Z",
+     "token": "jSU-fRRxcAyN4ImjzUmTwoUcOyOAuXXlO3OzRE_aOIy8mzilyggQyx99YZnT0TeBsJgA8bwJUlHQyZuHwY2y3R8KbJJ8AaHK8ipwkjcqis4TBIVPuDJjcZEq6SDp90Sl-wwMEYdz",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Construyendo en la nube: servicios de procesamiento y de red en Azure ",
+   "descripcion": "Este módulo explica cómo la arquitectura de Azure permite crear y gestionar recursos. Se estudiarán los servicios de cómputo (como contenedores, máquinas virtuales y funciones) y de redes (como redes virtuales, VPN Gateway y DNS), junto con su propósito dentro de Azure.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Arquitectura de Azure",
+     "duracion": "0001-01-01T00:07:07Z",
+     "token": "8S28JKRVE1mBF7-xtWir5sKsbJ3PEyCosm5t1T8zRIRHVSCXvBc9jkdHc6V5V6ZT-BIhBZrHyyiqjegMi0YL3iHi4NXCqR_aGFPW8FCn95GsPtArb_2_SgCS-Ue_WURg5jsDZI12",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - ¿Con qué hacemos cómputo en Azure?",
+     "duracion": "0001-01-01T00:10:21Z",
+     "token": "idpLN5SsbB2MhbJYFFzYaUwfu3qI3-ELWcy5io8tDNUN14YPKoYhsqQtd4O4gM8Cg1N9TC5J8YpQzXhRgg4MCdRprLXfY_r16ygceWqHlkQjGxB_UQ2PMfw-bGpX0rH1b5QSmHd0",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando una máquina virtual en Azure ",
+     "duracion": "0001-01-01T00:10:27Z",
+     "token": "dKP9YMKVgWmNpvUZq7YQB90VXSi5iI2vL22d9YKT6P2-rabbrMHe-7ekrpMc7A5wMXmRsI9NUJlGy8PyPBXWN_wXZO-IbgJ1yFQ9zSLCECx-PJzQur4LKNJkHIaNRMzEXVVhM0QC",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Comprobando la máquina virtual y recursos asociados",
+     "duracion": "0001-01-01T00:02:27Z",
+     "token": "BGUuxzvs8Wv6iBVE4hcm6nD6DqTT_e7kCN8YplynRp8hqKit3FKoLWBqUBYlmaCwJ3qNC7-N-6ifBxrYy4-l8sL5Xyxr0Lma_lJsL_vaKuqxGIC2ycdADdZ7DJSJuPnC7AhHUrD1",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Servicios de red en Azure",
+     "duracion": "0001-01-01T00:05:01Z",
+     "token": "xReUDuGGbhFkVJdBIOv6_6y5ZaorkOnwTND8NHnZmPuVF_g_c5GkRNrPLJO8SpBaQGAaZyNsgmd09iEm5SNKv3iwdk97IHZtVTMIGrZ3JniicVT2pGkvgELg32FWDOfMCZSTCcVx",
+     "vivo": true
+    },
+    {
+     "titulo": "2.6 - Configurando la red para tu máquina virtual",
+     "duracion": "0001-01-01T00:09:58Z",
+     "token": "g33xrIzE_dmQm_v40Ou7R6YLEpNBkGxY67yeRWDmP0sWmwD7GO73-mP9pymle22xDBUwXfx_3oABysQIbLSwNX90K0etxAOs69W7jHyA2JqGXjz-8d11e7j7HmCQlwwhmCqFvsgz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.7 - Comprobando servidor web en la máquina virtual",
+     "duracion": "0001-01-01T00:02:37Z",
+     "token": "FBAPd3g1R0ZZ6DWIGs4CFZmpVZFAFBbHvRB4ifde1rCnAWM5cMq3HxSsDzfF9pmvMB1RRC-QqAGurso-JWsDk-LlQcJAgvTzPV8MEhrXjL6QBH5p2YKLqowSOTUOwf9hOTKELNGz",
+     "vivo": true
+    },
+    {
+     "titulo": "2.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:18Z",
+     "token": "Iu9hTAifu3BRNhFeRJ7Qe-E_KfZcn-M4zHUL-hQJfdQe9DlMSX5uayN72KW4oQysuJOEUgGcqZm_Torc9sy4YMfU-40_afte18gFcLOIdb5nmj9O_VPB9zTSFE2Yjxk7iHpo5FJT",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Guardando datos en la nube: Almacenamiento, BD y Seguridad en Azure ",
+   "descripcion": "Este módulo aborda los servicios de almacenamiento, bases de datos y directorio en Azure. Se compararán niveles de almacenamiento, bases de datos relacionales, y se explicarán servicios de identidad como Microsoft Entra ID, autenticación y control de acceso (RBAC).",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Cuentas de almacenamiento en Azure",
+     "duracion": "0001-01-01T00:07:02Z",
+     "token": "gNMI4W0FexrHVslqExjkk-xY2Sp4Qy5989ZIiCTJYAMWsRCVKZNdqgXmwsihreDFogKbV7tmvp2hEqMKrXTtQQUcZWq2W-UbbXbLNjAlN2W3ZteIWaIP6GTg5BRsampXKC0aIXHX",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Tipos de datos y formatos en Azure",
+     "duracion": "0001-01-01T00:05:35Z",
+     "token": "i3-71MuXJyHznAaJASEJcLuarSunh-SUvHkXv8hjcIcjfAVXDb5wBHwEMXG0dI8syh9LKXIfSVeR-OYYdhUZq5LH64CsExptkkD93sbuqknY1JSsXcmhItC3vNwEh5GHpTBGlQqQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Practiquemos con un Blob Storage en Azure ",
+     "duracion": "0001-01-01T00:10:58Z",
+     "token": "o8RDOPQVL3FLrTEfZkzGVjdqddZk78XeVtF-p7_q-BmQSpVI5UZMbyoiS-YGmpd5dOuBV59f2VeU9zTdEGYZZ3tcVpXwCq02ngaUqfkvqBCTIIq63oV55W9RVDf2BwkLbH2eOZJn",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Practiquemos configurando un Azure SQL Database",
+     "duracion": "0001-01-01T00:07:39Z",
+     "token": "yYRSc2jIJxXCrNjrCRWtc1kaLJ7eB5wb050JvZmz6HGX06IibOCM5DRM6YZE5gBOsok4wP8MHSumKMapsBZ2KjtgpF2HWIs3VsQrYwok-2y4_WR9GMaQti7xZS_AhosTPE5bArq_",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Control de acceso e Identidad en Azure",
+     "duracion": "0001-01-01T00:07:20Z",
+     "token": "rd4hATZDD6rSgfEyPEFVB7jz-_BoQg6ZPeGl2xXZsxK63gm6iUTSvo7zLicP2lsAjPajgLpmnD-NZ-vPGm-hzy41Q8CEl4XgXxeopQWbwiJkSicavxS7JkiebRwWQ_8mSln5p-vt",
+     "vivo": true
+    },
+    {
+     "titulo": "3.6 - ¿Cómo me puede ayudar la IA a establecer la seguridad?",
+     "duracion": "0001-01-01T00:07:17Z",
+     "token": "LaPwEopxKXwuzPvS9uGr9q76KXO4RmhQM7ctVR7IUzldjV87kw1TR3pV3x5aN8TYhNh_vVDd9_printAa2KpB2SP5LOb-qs2tBOnKc4YaSLXQqLK5RyO9MWhxCG325BKojcEiwnG",
+     "vivo": true
+    },
+    {
+     "titulo": "3.7 - Resolviendo errores de acceso con roles y permisos",
+     "duracion": "0001-01-01T00:05:40Z",
+     "token": "yTl8zHgQPEqpZ8QtkRW0NT9HP4UQEuDwArmjdUIPOpvqdyfzugEvDTxFjPx-QvKCC72TPfyhMqxGzgzfLBQQT5z03IbOZ1S7r9YqD3HqkT47YPS4oUk4il-RDiIPGX9-a2nkTEGU",
+     "vivo": true
+    },
+    {
+     "titulo": "3.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:06:14Z",
+     "token": "x5OMzGfs5H36G3S0pi7z5ysCTOXJxMSueFKe30HB5nXfcWzHfoVjOHk3zd06u7yXNBKXDoe67Y1zk_7bAyXflQTMUiCoP62dNgT77HhIRpVfzxI4-QtiKt1WSuOJU-3btDZYbYFv",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Administración, Gobernanza e Inteligencia Artificial en Azure",
+   "descripcion": "Este módulo se enfoca en la administración, gobernanza y cumplimiento en Azure. Se estudiarán herramientas como la calculadora de precios, TCO, Azure Cost Management, Policy y Microsoft Purview para optimizar costos y asegurar el cumplimiento en la nube. ",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - ¿Cómo calcular los costos en Azure?: ",
+     "duracion": "0001-01-01T00:08:41Z",
+     "token": "R9VOJYJtgKnYyt2wKc4AtCeY3Rkhot4PVM3DvoUitCWl-mqkCfuSEZxKIVBpB7s74EEcSTplL-S60sbh7f-g_ZIdMsd1Qru9sRL5mukAd0xejFrAomBfzSOPW4GKn_KVdnyuX4t5",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Usando la calculadora TCO de Azure",
+     "duracion": "0001-01-01T00:06:02Z",
+     "token": "ejOV0W50usXbmFBOxSvevPpoFQf6Vhoumhz0mrfmE9AqJv2WCrndEwcJ1NaWjPUikQELt4nP0GB0lpuwLb_5XLRArnslJnmUh80Y_jT5H07wBlb2GCk6289nCns2MYzQdXnKhcZV",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Gestiona Gobernanza y Cumplimiento en Azure",
+     "duracion": "0001-01-01T00:06:48Z",
+     "token": "iCcWttxiWp34QdWKkfqGBKZSb5ii3g_EjMpdQu41M3SYQBdWSTCCDyNGDiv4ydE1FazmUkWQ0PO-ijNcv64rGlvNlIvLGPDxGAZkE0lKKXMSDPOV_K_ACyt0Ja4sSQcnzbeYFXlg",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Ejercicio práctico de gobernanza",
+     "duracion": "0001-01-01T00:05:28Z",
+     "token": "OnvLW2WH828dde-BZAPI3A1L-maUeNRb19hwLnSxejqrpDV8WTARy3MWJR75utov2dvyzqXtMhrO2FSXKM_bhsWInR40Ez8wfAz5Tc7U9-I_pzyJDDt95bu4BeNOZ8hw8rSwyXwf",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Administra y supervisa tus servicios para optimizar los recursos en Azure",
+     "duracion": "0001-01-01T00:06:53Z",
+     "token": "yucXymRUaQU2f4Tc-KCzOyVzqmE3ruyf_Jlmf-j9XAsfp5WadX-UOmQm8LW94_R8kZtYANXA4-qxvhN3lSlhOtDkGpihp8K3preHk1QaEp2VHFL6zkJAAfnIQg99YxbLaxchErRq",
+     "vivo": true
+    },
+    {
+     "titulo": "4.6 -  ¡Ponle Inteligencia! Servicios Smart en Azure",
+     "duracion": "0001-01-01T00:09:50Z",
+     "token": "2K1Hef_fEsvaggf3uae0GzRTP3DWv6ZqKp5Nz67_5R3EweRbZ7WjmJ_LLbSI_V9f7sDiItmaU1AHxUwK-xlc4dbwS19QepT7I46tB-a8QLsS7NokMmiLQ_0DpRwbX_xB7bxWAWJK",
+     "vivo": true
+    },
+    {
+     "titulo": "4.7 - Explorando modelos de IA en Azure con IA",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "7NXRCyrGGcKMFXMhmp-NjBLintlDr-0CGZSztc63S0NGWO8iOkCUSYsWv62uihsRjzAwiT0RobsvoFJB0dtujD1Ev8dyhwPysQ78Gyg_WpkYb8GH4jOyoeXjaGE_dRHNM7BFugFM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.8 - EDquiz: Repaso del módulo",
+     "duracion": "0001-01-01T00:05:24Z",
+     "token": "OpXWNEmwJArKnxxDZGcOnWa19CM4rHU6oFNtYYPgoLGvo6rtuzXSn6ekJmsfbPNE5yljzpioKTJMjlKjXbki-bBc-l4IYDZbR8r7xsNMXPcLi0-Nd9G4rTtg9CW8HS-xh1K1yuwC",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2025-07-09T14:33:01.90923Z"
+}

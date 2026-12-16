@@ -1,0 +1,167 @@
+{
+ "slug": "apis-nodejs",
+ "nombre": "Creación de API REST con Node.js",
+ "id": 3406,
+ "imagen": "2a9110bb-f14e-45f7-a6e5-6caecd8267d6.png",
+ "clases": [
+  {
+   "orden": 10,
+   "titulo": "Creación de una API Rest con Módulos Built-in de Node JS",
+   "descripcion": "En este módulo estaremos creando una API sin utilizar ningún Framework, para entender los conceptos fundamentales de Node JS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "1.1 - Presentación y bienvenida al curso",
+     "duracion": "0001-01-01T00:02:29Z",
+     "token": "4tYJekdqAW7_sC-ZxPu6GrruguuZF4X-Ogw7zczAiC7hX8ey3dC8BGEn-HEtItxpqdK6hj8JOGdldsTju9oLSSibRfuwqUnv1mYrwXGwGw8uUE7j7gWhSlOM_Fw11oGpIP1BfzC_Bbo2njs",
+     "vivo": true
+    },
+    {
+     "titulo": "1.2 - Creación de un Servidor con Node JS",
+     "duracion": "0001-01-01T00:12:08Z",
+     "token": "uCOzXbwFmhlalbEkj5RUrEEfHt7UiwbRsL4Lw2DTq-fRuC6MG77woYJJMjscJ-jsygCA6s9EJ0jzthnr-RfgCUlTk5DOey5KXSz4aryDq94wjHpX3lm35RH__eHIqOS2XHIlhZgpB1plbAY",
+     "vivo": true
+    },
+    {
+     "titulo": "1.3 - Agregando un controlador de rutas",
+     "duracion": "0001-01-01T00:11:29Z",
+     "token": "pgXqhsSeXmMOcXHftwWsJG7X4gx83auPEwCJs7mVLztDxEs8j_fYTUvUIJc4pl0a0d13sMUsPjicbpr1mUiCNGARUQb0EaC1NP_Bes62amt6FC0bTqZf01MSKK_PupG7QNbpssEbcZ0oNYI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.4 - Generando las Rutas para GET y POST",
+     "duracion": "0001-01-01T00:12:48Z",
+     "token": "-jL1crABhloreYUjA0hKufh0yI1QUq8XGAjXLmrcxW5cla2BMEurii6UnTjd_TNDoRCp2FQGTMHCK6i677fZ0ZYaCaOXeCyb57sL9-4jgzetEwIOehxCoW7Jov6cccfiOLVcYKWC70cXris",
+     "vivo": true
+    },
+    {
+     "titulo": "1.5 - Generando las Rutas para PUT y DELETE",
+     "duracion": "0001-01-01T00:17:17Z",
+     "token": "N3ed46Rvi7NYUtO1xIARkxBXFdnBvcX8XkOWP5PNeNjFayaMl59FYkpiQBzcAOzXg-JiQCmGUArFQVMlDnHakiRgCp-ooAlL2odEz3GHQFRS3uSpArhoEruSalKWeJJKtrami5h_7cWsqjI",
+     "vivo": true
+    },
+    {
+     "titulo": "1.6 - Probando nuestras Rutas con Postman",
+     "duracion": "0001-01-01T00:15:30Z",
+     "token": "X-gevrHubXQn7iGiDO1ccuqlT49SmKy_hnORsmIoTN91kt8lzKl2UMG3Mu0FW2NXR8uePgAaOs8xtP61axX_3WS11foBQC5AMmhg7TH77jb-xdNd10du5bH55ZlamyPCaI9FFZm9xbrUCXo",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 20,
+   "titulo": "Integrando Express JS a nuestra API",
+   "descripcion": "En este módulo estaremos creando la API integrando un Framework (Express JS) a nuestra proyecto con Node JS.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "2.1 - Dependencias a usar y contexto",
+     "duracion": "0001-01-01T00:09:59Z",
+     "token": "avieVxWfO9v1jjYKvclg_pvKSYqp_o9zNJOP__qL0Eo7O-yPdd84T9GlM0e5ZvMJ-gc7BCubnZsK_JvjE05sf4uG-ECwnRjnXiWYAm2GujEX6DD16CYXQUYZBX2MteU5Y7tqPeJMyn88ehQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.2 - Agregando configuraciones de Express",
+     "duracion": "0001-01-01T00:11:35Z",
+     "token": "LnaMjwzdWCzk8bewtoSXuf4KE3otA18ED4YsinN4vb9mt9c5v2ToyXyqmNErVf38SDVZa1Eis79Qzu1WruC5_Vw6Esq1k2F8fWH9g2Mri6YiFgT4W55WG7bHdQ5aVPu466Z81ZV3q-7MXLs",
+     "vivo": true
+    },
+    {
+     "titulo": "2.3 - Creando nuestro primer Endpoint",
+     "duracion": "0001-01-01T00:10:26Z",
+     "token": "JeBVd65mVTSpXEs_ZBpIa3zt57pHc2t62M-B1KFXTdNRv-2F6zhdxG_1dn_gXXVKch5tcq6d0CLH5rshJlQe4Q2j9PK-EiPybXny44aBcQ-2cofRwJifwkoGEQjWGQdfL2d2OMe9fb0Bu2I",
+     "vivo": true
+    },
+    {
+     "titulo": "2.4 - Generando un controlador de Rutas Express",
+     "duracion": "0001-01-01T00:09:19Z",
+     "token": "ATOKZZILgJwBC2NbQIyDKNmVJoSeEfhOBpfXyYCoZ3bDZ_ytSoUu96XrrrC8Dc2J1XhXvFb0XUwzoeYR9rVwO9DknEAs78CJEocjmi1crkwiMtQxhZsWJqiVEVx251DF70Es_LVfxfbx1rQ",
+     "vivo": true
+    },
+    {
+     "titulo": "2.5 - Instalación y autenticación JSON Web Tokens (JWT)",
+     "duracion": "0001-01-01T00:06:03Z",
+     "token": "e577MoZczUd0zBlHcco0h2FoyODUcn6eoPvmMzghsBEen6RZKVHlkFfzmzKOwXlEtuD36i2Q1Kjz2TOLcapr4W13u7FcPEo7AR4Fv26TvFqi7jj_jA8ihEm2nAw50kCBn7VygfKaMT2uPcs",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 30,
+   "titulo": "Configurando JWT y agregando MongoDB",
+   "descripcion": "En este módulo vamos a preparar y a configurar la API con JWT y finalizaremos agregando MongoDB.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "3.1 - Generando el Endpoint de autenticación para JWT",
+     "duracion": "0001-01-01T00:15:12Z",
+     "token": "yfmGj-rlwWAbcxsFuLTto6ehPUlwsxinEgu7ZZQL4pr92EyLOq-MWalM4RE6EcIVl20on0MjlRAxuUEgsl-1oUwwwM5EmaN5piMQIl7JzNB_65GwTpWHNB8gkMa7kBmImd-NqC4CG1NkjVQ",
+     "vivo": true
+    },
+    {
+     "titulo": "3.2 - Agregando el Middleware para JWT",
+     "duracion": "0001-01-01T00:09:24Z",
+     "token": "6YookQqQbGCLGBwXzJt5u2D8P0bWOD1hlFTg1zLn3nNxS-bCHWTATVDSy9hwueBIAC4qFdwfktJAbAY57R4dtGwOBVVhvBdiKzuFWJJME4TkL1HyC3QueEk8zpP3g5XXX7N2ISq0-e3KVJ0",
+     "vivo": true
+    },
+    {
+     "titulo": "3.3 - Generando el Endpoint de validación para JWT",
+     "duracion": "0001-01-01T00:12:54Z",
+     "token": "Fiib9Y-u75ELl-KgFGIzrbCiXmgyU9coYzuz6wkZGS4Leh9GNac539gd7Fhg_9J-PuFWjkkXCwxRdp1L8hnZDf_H_WQzvaMBtcX9f0IwlRJYdsMQvt2HJkp-VEJVSCzJj5gZeOkB4ew7eZs",
+     "vivo": true
+    },
+    {
+     "titulo": "3.4 - Configuración de las base de datos en MongoDB",
+     "duracion": "0001-01-01T00:11:59Z",
+     "token": "opssYgIXGWom1GnVQZbSlCGFbJ7rwdeQnkeh0uH1dHuzOdvoXgl2m13lZAa44CG4ni8TJ68a0_h6x29o42x9bVY2CySyJb6tMZHrpzDm_JRRIZenglFIBqxGS5mb0hEiuruWIgIng-9SzSM",
+     "vivo": true
+    },
+    {
+     "titulo": "3.5 - Creación de nuestros Schemas",
+     "duracion": "0001-01-01T00:06:35Z",
+     "token": "OvmEVGRcynXCYmncJOEHUgTXrqR0wtW8xkvY1absu1eonBXLBs9b0sj_ocrDiHI5Rzj-3MwZAtzZpe1TMD1ZYPTXxS-mcV8M7S8c3W52eNTbC544o8sOaus8UXBDBTxhPvhrt8WhfFxDbo4",
+     "vivo": true
+    }
+   ]
+  },
+  {
+   "orden": 40,
+   "titulo": "Creación y prueba de los endpoint",
+   "descripcion": "En este módulo final crearemos los distintos Endpoints de nuestra API y vamos a hacerlos funcionar probandolos utilizando Postman.",
+   "semana": 1,
+   "temas": [
+    {
+     "titulo": "4.1 - Endpoint de creación (Método HTTP POST)",
+     "duracion": "0001-01-01T00:17:12Z",
+     "token": "0DDSBZ8vml8ioMhjti7VoI8U3MJD5JoL744qahVzH4DPyz9OJGO36V2Q3rn7oLp7wrBVBUL6VsLypBWNVrwVQDIBC8GpafgshdlQL5EliV2eSLIQEAn5UeQRDQaT-Av9OFGcRJMr56L_RF0",
+     "vivo": true
+    },
+    {
+     "titulo": "4.2 - Endpoint de consulta (Método HTTP GET)",
+     "duracion": "0001-01-01T00:07:53Z",
+     "token": "7XbrdSE_t0YUH65mgGsb0oA52Gpxo4QOAe7Z2n50cz9oBFoNsSoMTcwh75Gvci1AmBv8y71iuc8NwyJXxL5xK7CSEmYoOLcyfD4jn6OOkpRFTmS4DVZ4nvNdNYwiQOKSnn0nXkdtdmvrC_U",
+     "vivo": true
+    },
+    {
+     "titulo": "4.3 - Endpoint de Consulta por ID",
+     "duracion": "0001-01-01T00:15:44Z",
+     "token": "YYaxCuCc73Ii_H8IhHuvnzcAs5njPgl2Wofa1SMvUogV69vc3qYfPxXnLjy75jPPzt-sJaqXl_QFWpv-PQZkSmW9zdl-UssP26VXnAGcaUWHAhtvFAzwIc1AT-CI-0GO-eYDsWmtWTYNF0w",
+     "vivo": true
+    },
+    {
+     "titulo": "4.4 - Endpoint de actualización (Método HTTP PUT)",
+     "duracion": "0001-01-01T00:09:21Z",
+     "token": "SzXUNZJ5AjCFoWBV4rq8RcWBtTeUFffomFIjsq2VLA4i5vPGlm8jNG5aoJFrx-Yr27UCI9_dkDcuU04py7mTTEEd5IsoHeBfiLHZ4ThHuoW8-oPjvv4S44pBflLwM2oCBqUGHlSokaco3HM",
+     "vivo": true
+    },
+    {
+     "titulo": "4.5 - Endpoint de eliminación (Método HTTP DELETE)",
+     "duracion": "0001-01-01T00:09:48Z",
+     "token": "U-R4mDddyTPLpK1U1GuEeoRQbtv4vyS55jVeg3ilKILcMN0n6HCI5YvDVJtB6-ug13zh-VfrQ175xCVyzXnqGuTyFgzRqVgggY7HDJ7nlbpaKrvB7RZjOB6OIM270ELxDtE97lPyvGdC4Lo",
+     "vivo": true
+    }
+   ]
+  }
+ ],
+ "creado": "2022-09-13T10:23:26.914375Z"
+}

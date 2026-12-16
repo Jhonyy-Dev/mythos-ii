@@ -15,55 +15,55 @@
      "titulo": "1.1 - Bienvenida e introducción",
      "slug": "01",
      "duracion": "0001-01-01T00:07:52Z",
-     "token": "demo:appsheet"
+     "token": "media:JacM0-OtMVgihuqvBR8wAkIYho_nJNw0aKCpq6mJhr1mykzNphyevy55uLW6LDuh6kc9L4W87y0duyNZFljoTABdz4DeDX-1gqT_YZaaGO1TYhLnDk9Kmo_ngBQd_3VkOaAoxrdgz_ZF"
     },
     {
      "titulo": "1.2 - Estructura de la fuente de datos en Sheets",
      "slug": "02",
      "duracion": "0001-01-01T00:09:26Z",
-     "token": null
+     "token": "media:PgkFROSSclamZnAzZlEAUSZfRId2tAhs_C_0UcbIttNUx7aQsFzEUVf67lLrttnIp6J9VIE70h_c4kgfo3-JjZvgqYAuHnt5AKbuq0Ai_nmBCK1D2InVriXmIcQhwuabroNeGHRhn42L"
     },
     {
      "titulo": "1.3 - Conectando Sheets a AppSheet y tipos de datos",
      "slug": "03",
      "duracion": "0001-01-01T00:10:34Z",
-     "token": "vimeo:1230002019"
+     "token": "media:gu7Dxq29Nl0QQbvRs8AORpQYtK2IIEn6I2zLiZgP2nR_rU3Wtpk8xLD0XfPVp6V3HFs5VQ-oP7JDxV7KojDoRtp-ukdwrEldqsKUMreBKzvvFCs_IGborbBToEz8jeCOH-aPMxASfik0"
     },
     {
      "titulo": "1.4 - Configuración del formulario de registro: Fecha y hora",
      "slug": "04",
      "duracion": "0001-01-01T00:05:50Z",
-     "token": null
+     "token": "media:2CXKImIH8PRyzrqclvfdZvmS55UUa559n864wlGKvAtmEvqDp-Zn8sRvhL5Owv0nuCRYKaCfcC3ToitXY51kDlH8T0l0JSJ_Bh0nxDhW4n0qgE4Dk3QivXFpmFTHd-Lm8ijTW4lgbD0H"
     },
     {
      "titulo": "1.5 - Configuración del formulario de registro: Campos",
      "slug": "05",
      "duracion": "0001-01-01T00:06:29Z",
-     "token": null
+     "token": "media:_YsYSlMTP9NgVXZS0VCBJaTG93Ioauprd3HBhQu_ehzdUyE2ipCtSxgaFF5Pzn1d02VsCgkS6Y4GNn3jo-hA5_xeh8u976hsazoigP6FCVi4e-hc2vV-p8FpdGl6cDm9TcqcDGfB7uuB"
     },
     {
      "titulo": "1.6 - Listas desplegables y captura de imágenes",
      "slug": "06",
      "duracion": "0001-01-01T00:10:25Z",
-     "token": null
+     "token": "media:y5bcGLUpHVl31oIo8-zyNLfIKguVxxdB_srnehlCpyBjVl_HPRTfJ9C9Q4Mfpvo2WET9XjEOpptjx474ButrEDNcUd68rTwOjuNyuZ_9MCrSQlwM0Ydg4V_wr0v0ENXihDHTYM2Br_i3"
     },
     {
      "titulo": "1.7 - Personalización de la vista del historial: Estilos",
      "slug": "07",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": null
+     "token": "media:i4_0s8ZZqpAf-c03VZxV1zpM0-3AczrRDNylJTsUmALpCiN7g3Vb79Qd5e9YgHhQtq0-9uVDpaKhwFsjfRSt3Ndx132HRNIywpjJYS7-gX9a5ZR6FJuHJigX7QwljlmYKoadXp84WrG6"
     },
     {
      "titulo": "1.8 - Personalización de la vista del historial: Validación",
      "slug": "08",
      "duracion": "0001-01-01T00:04:08Z",
-     "token": null
+     "token": "media:t5yD90CocYsVTPRJpe2rGTXptb3nx6ZKmkGiUAbkbbl7MU8VMALT8aF9Cba1am7YyiOYz88_hMKQLHPW_K7PPUPxXSlTxqieVAm-jmnQcW_d5WSt1kE4MxKLn0k870HCH0fR_pEWOcDJ"
     },
     {
      "titulo": "1.9 - EDquiz: Repaso del módulo",
      "slug": "09",
      "duracion": "0001-01-01T00:06:59Z",
-     "token": null
+     "token": "media:_UEzofHbBqL7wRHaXtzvyEK-MXOmjo7gdKa_Z3NUDU1qDeFGDOuwmCVZS1JsnGlaLENHlXtseA9bEyZ0rcVzS1Z4jbtrPrrOSTDYzAwcEoW9mt3IDHSZH5tuhFGYAf6Z1W4n9cwb5d6z"
     }
    ]
   },
@@ -78,55 +78,55 @@
      "titulo": "2.1 - Fórmulas básicas para calcular saldos y totales: Columnas virtuales",
      "slug": "01",
      "duracion": "0001-01-01T00:09:04Z",
-     "token": null
+     "token": "media:-5YYJeGXPQrBH8AxqkCat0dEi73C9xTrB4TlvRU2FiX6jXhwPn46B2SOGjo-ARD1gWmhW8u6vj-IZamE7UXBDVOI3hLTRB7eQjBxsj2NLDO20fI6ekP3Da_gb-HbPsWhTCu-D_eefuOD"
     },
     {
      "titulo": "2.2 - Fórmulas básicas para calcular saldos y totales: Ingresos",
      "slug": "02",
      "duracion": "0001-01-01T00:05:32Z",
-     "token": null
+     "token": "media:h4imyQVJgZjVYXLsebUmthEUHrUWMl-6WBFlNRkHGVTsJRdns1bgnPdLsujRDMN5MkNIrO0Yin2CuUBEL9yDmTCPqQD0bc7pu-NM2TEer44Up9KC4-kwCGCSpOZJtdwNV0duprigx4BJ"
     },
     {
      "titulo": "2.3 - Agrupación y filtrado de gastos por categorías o mes",
      "slug": "03",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": null
+     "token": "media:oJNz11RrMI-8jO4SXGkryHlIEiKKfd5jmjdLi27fY1xKm5FGXOwbO0yKapOC2VwN8RdauXfngEODPDcvgPrnjaXhj_CJijGK7lzEhk5dzQmjUm5pMerbNa2fYdsWM7m4bt-a8-4nhX_X"
     },
     {
      "titulo": "2.4 - Creación de un gráfico sencillo de gastos",
      "slug": "04",
      "duracion": "0001-01-01T00:10:50Z",
-     "token": null
+     "token": "media:9xOkbWgLRXxt-lpS9ni95fr42x7GtUb6pACibXUg-fF9aqI0d1ssAXGvrFJq4pnUbX6qdm8FJhInzVEfH7f3Bc8VjfDh44DgPNwv9QSGZWP-YzuOq6rFVBrENVpny5KKN15x6GG1VN32"
     },
     {
      "titulo": "2.5 - Personalización visual de la aplicación: Branding y tema",
      "slug": "05",
      "duracion": "0001-01-01T00:08:05Z",
-     "token": null
+     "token": "media:PAN6GfVXJMqrlIcXTc8sXI7rh_yyWzO_XC2p5A9DmA51OOpuTmFY26b8WyxHuyi6dhWqfeJgZtDlBPhxgvLdXHACSDRH9Fu5vtfTqQZixQQ7W0fljaBd9UccgMnyHfUfpFb-dLz-w332"
     },
     {
      "titulo": "2.6 - Personalización visual de la aplicación: Logo",
      "slug": "06",
      "duracion": "0001-01-01T00:05:22Z",
-     "token": null
+     "token": "media:HPpyzgV7pAQEBTlR-p8PhmG8Ns6YPJ2P08YrOvAz9Jo1CEgnzr1NpG9oZF9Dqgb-pB4hALbNrI7rQ6mfANyKychEM5AwOUxHTGmbt8rES3o1Ae0Ym4HX9qTuCaLGOiDt0AJ3YJOijojl"
     },
     {
      "titulo": "2.7 - Instalación y configuración en tu teléfono",
      "slug": "07",
      "duracion": "0001-01-01T00:07:56Z",
-     "token": null
+     "token": "media:_3yEB8PL6PEwpOkqpyyED_1QM9gdbf_gSPIsPyM3alylHfg-ytr7nYGjk4iJb_nsw9r-8s3NGeAUQxhnfLvKcJBGQjWDH8Stlfz-uQOkm6yHa47MfYKT-aWwjIdznJ2ygEUbTopEeQNe"
     },
     {
      "titulo": "2.8 - Registro completo de operaciones y prueba de uso real",
      "slug": "08",
      "duracion": "0001-01-01T00:08:22Z",
-     "token": null
+     "token": "media:cAwtDmx-ABgjSIj2b33pJdswliNTP9aCx8QxiKAOATWHGGIIGJMSFY7u6pXUFoi13M8rCbIQbZAAfp0NN91Q82b0m_d0iXWBQ_ZtzTDZB0NvMmCI09Q12wX7YtCiZkg-9nuTWCkk1Js8"
     },
     {
      "titulo": "2.9 - EDquiz: Repaso del módulo",
      "slug": "09",
      "duracion": "0001-01-01T00:04:57Z",
-     "token": null
+     "token": "media:vtOAdHl4nE06D54SuN5Y3T4TVxSELfZkm1htgSG0Fy0mbqqcybO2qyKB64mrhTtPVnbwCA3W1CzvtImPbyaQTjkotz5dEAmdZklum-KylWOjJiG6SKhfEXX5s0XRux-LjYw9sfcTjZlS"
     }
    ]
   }

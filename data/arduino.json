@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Introducción al curso",
      "duracion": "0001-01-01T00:01:35Z",
-     "token": "RcVDtMY4VqtSfQdP2ybYFM_xyo65WjGjv_uIBziNUkFzJSkeXKOxYVhDeUDOHoeYPZBBq7C5RK94vj0KgXVEewMUbBGYUieU4Mw-Wdyyy3pGIk8Ugjie09LilwtpVCW_7A6tx-DvUA",
+     "token": "media:xP6aVE8_ydn5nBu5bw-YWe90VhXqCi506Dx5_4jBk4s8DZjBH0E-irEA8cNufZQ2lOt2zFybFNJstPZJvzc3ULgdrEhR1b6-Pk0FHajPTZ03yiT8AQ6WB4Ch2nMW6QLENmUAmF5t3A",
      "vivo": true
     },
     {
      "titulo": "1.2 - Qué es Arduino?",
      "duracion": "0001-01-01T00:16:38Z",
-     "token": "rItvrtJSsG0cf-7uod5p2GBq5bxQLU0lyjlaMS69x7sqooWjfxqsrJEKokHq3J6I_AURP290Y8nPQdIOPBItIm6a8Nj4paGHd5SVkCyvClVHJ8OoS2bVdPR3btE9t4iqkYKVjxpwZw",
+     "token": "media:gvpTYKvV3K8r-GtYTWMuO84v7hC3hSKFg7eThWaRNymPnQ4rNKxIZY9nQDBslcywNu-wQpt2ha2g_gtfzcR7XncHZo-auX3eBdWDM71CK_cZ7MfhZ5iBprEoqhg8oh2gSvvvLaIleg",
      "vivo": true
     },
     {
      "titulo": "1.3 - Microprocesador vs Microcontrolador",
      "duracion": "0001-01-01T00:14:25Z",
-     "token": "kB8M6KdunGTa2BpbQf1Nvr8thYJWS2Ir-JXcdc6HChdDE12XD5DD6HHH1NIaoXO-bpupgGZrC00djz6cZV85en0J8z58FnB_btDctRQmBbixbhMHyFxTsrfNUTD7NhUK2xKBsxrQxg",
+     "token": "media:iDvmyJN1siuNx3CCCQvkraIsJkETIrnXicM1V77N96yVHG_9Ze5eEYDnPZv8EyBki0QLh7BH-sILJH6DlqJBnTkHPMH1BeRjjuGbrTaerpeso5rdn-FcZ5JPiJUv5M1ZlkF9bfeFQg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Descripción de Hardware. (Parte 1)",
      "duracion": "0001-01-01T00:13:59Z",
-     "token": "d8YcNSLUqLtKHrYMvcHbzvCYH1oKrn_A2OxNtjRrLXG1bXeQwpBJs4JuYoUnASDYvr2DJNqiUyXzMj0qRZpKPEc1Yw7r95sMur9E9cGX-hBuavL0DFctv9oYOyY85ErO684ZJUjLbw",
+     "token": "media:UpYRu83SNLUFv2dujcJRMMrkNAQ1EMZSPPXvuI6PnCPTBq6NI3iXSyvKwuulu700Op51P0TgntK4BuafFfDs-NDWTNFSlbKcj6fi7OOIXz3mv93KJVYOEF1z5M-Dv4cCK3sW-ljsSg",
      "vivo": true
     },
     {
      "titulo": "1.5 - Descripción del Hardware. (Parte 2)",
      "duracion": "0001-01-01T00:14:47Z",
-     "token": "GfSFYhbBQyHIf_7tzFLWtSpa6jmhma6XoZiJCG46QRhVpuSCP_9NjR6dhgHuKaoi0EbtngUA2DHcAM7fw8CIKL5IhFqmAbxT5Ecp6MC1Nb5GgNwjhAZbNWAZbwTBHZ-6Bc5ZOJWT7A",
+     "token": "media:SR_dtNHjglFa-mGvHMjrZWCYUarA20T4mWfDzTQoi2yqxz1SXKyfE8NQKKoTEpRBHiucBV20No8xaEwXgf83eWEOhxC9I0brB-1pNDAhqr4Vq31YWNQTDNdk6lOt862zHn4OPgMv7Q",
      "vivo": true
     },
     {
      "titulo": "1.6 - Tipos de tarjetas de desarrollo",
      "duracion": "0001-01-01T00:14:12Z",
-     "token": "ZarO8gnp1SeFQ-6DUln24y_vW3QLBKr0IRbVb8LrZIu25gqPke0l4iKeGqdzy4ut_D1Qn-HLOgeOoHiwernhwtX832jIeOYV39dv3265FgHQ3p5r_GhQh4A6m263xej4rNkHi8bQWQ",
+     "token": "media:TfCEWoUHjViSSbPqnoOlgG4J7rdFf62VBvtpRQXWKlHhZz8W3r7KmURV_JIK9d1NUm285jhGqvKRbrrKFFFEX-gZhl3EOdSpbQhHiOL75djUaejOl2SHKLpUp8GSExNDrPlpIZpC8Q",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Cómo instalar Arduino IDE en Linux (tips a tener en cuenta)",
      "duracion": "0001-01-01T00:09:30Z",
-     "token": "G-wCLll6CCpoitIOe10WNDbI1Cwbx4jzBcvcBc2IweZzbiFSfjRaCTjT-6iZnaBvD0p9VN5U1kAotiogrlEmqVa-5Ndt4VI5xXOGXEuMRtRjUqqofJvjB4GutDm0HPsrOEvcqvvYDA",
+     "token": "media:mwvkU8s_P6RsaVd7dXJVRcUhekBdupatOrkWw2v3TCUvb-tIxK0JajsELe9-ntvzWyR-FmnOzkGEHDF4vPnVnjUzXe14AAuGH3h3nOyn9_oFBej1v2LGZtOszgZvI9GQOoHbiGJVmg",
      "vivo": true
     },
     {
      "titulo": "2.2 - Entorno de Desarrollo Arduino Web Editor",
      "duracion": "0001-01-01T00:10:05Z",
-     "token": "GoniPaZaPrE3R6jNU8KjD9HiM12R9ZmrCnDVaVB3sDV2HM_JpZVpqsoHKeqqpdcQCcF8cJpZLeuWgGhQQ1qXPCYOVwikrgGl62JiRyqW3pNyNsQGSlw34uK8vfReIWKkmV7SyNfOpQ",
+     "token": "media:FLnArqJNmXNCnQaS1V1x3D96LnuRoCuh9ELSQXI0S-hBoCKjqgTSxFbAMAtcEs_gV4Y6LtM2SlIxj7cdmcnOGz-vAxTmmBE62zWofcI4AUtDPm1bmUxgUxGqeDmJXoL_d4AK-08j-g",
      "vivo": true
     },
     {
      "titulo": "2.3 - Entorno de desarrollo con Tinkercad",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "7HZ1scHRs3RK_f2E6eSAmSFwlHQKZ-J0-lxsZ2PXd-patp3h6e8SH1hlUcYFgAwJWxjtBrhGFvfoG3yfAHAUYvjfCgd1XVyEpRI15KuhRPlBt30-9LuUg0F6RIra0D3ovDTP-QdDag",
+     "token": "media:2hucGXOIjfWpKXO4G82yAGcfs6-VdI6yew1kVDXVxzAIccQD_vtW_c73IOVJnMtS6-qfPoahNdo2ZJ-vZoBxyWTt968iysRKGBDfFmKR0U3RiokLpOTZ0bIZEZKEdtty5VKfS9uxCA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Arduino en VSCode - Trabaja de forma profesional",
      "duracion": "0001-01-01T00:14:16Z",
-     "token": "GzTfBsCh_7ggoOXr35uD9H-DhPX3JG9vmqKInl5qu8hBwy8-Bifo03b2FLRbIM79Z5t3VWmqz0Su2InQCRGhjimSXjDI_1dUXs1NI6iM9_B9CJQYupXqUI5XdsxK1dyKA4DQqReomg",
+     "token": "media:Q2h-7yIU0eRnq0QvsgKWwYXDhBnYhxaZ7cO8UL-QfCaCr8ZYgudFelmhdadWDhJiJlZNML2ScwctthExqjMJXKn50JcPGJrGk23IOZDXaVy25Xrdm9_k-AdypNXYcWyLGOAnvcfnSw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Instalación Arduino IDE y descripción del Sketch. (Parte 1)",
      "duracion": "0001-01-01T00:14:10Z",
-     "token": "VWhz8uj4bBQyMwpbHxoMADxypUaacjJTjF-W1tcTOYz_rV16xaMo8vS8p9239Ahwgx3wezes7hFrkpknlWeD3EdcAJ4XKmwHlxYSrNiNeLCm1Wn_3bzTTai_UstUx-pRyOKrpNphEQ",
+     "token": "media:NDgxNDy6uFHHugUhHaYMi0oLZw58fYa_TG77iKVuuY6Ucc7tCqXf9Z0GpeAL0o6RWzLAFFjI2QwzekcogZuJRCTO_wbrw5bP3RTP40glv5XZVx-p46EgF3kBmj6p-Fnl3x_D4_7rcQ",
      "vivo": true
     },
     {
      "titulo": "2.6 - Instalación Arduino IDE y descripción del Sketch. (Parte 2)",
      "duracion": "0001-01-01T00:10:34Z",
-     "token": "TkHZz0Tws_rFAe79JCKdwmzR3hLFoTuasx2fuTwosCu3yNbEL9vAX2jdzINpeOAM-Dx5fUHJtQxw1KYtsFVJ-yrG9DvHyP67MNFWIUY93Jrd_ml-JcDpyUaT_BfZqVP5KLK75mfFCQ",
+     "token": "media:U_zknbSZ_QdhCXSsOBO4y1W5ljU4UuFiCtTzIRHVEg-40ZovmNvfgsqm_S6JVgfiachHCXDInsmiSoFC5LaSMLOfCD3dXCmJDTXJrGH7LLvmihsPF-8sckcfR6WtiTWqPdJWbTX5NQ",
      "vivo": true
     }
    ]
@@ -101,67 +101,67 @@
     {
      "titulo": "3.1 - Introducción a la sintaxis del lenguaje",
      "duracion": "0001-01-01T00:16:01Z",
-     "token": "ssFdKDFoDVroLOSskuI8uLNo1_HC0SgLm7qpRUX9AT6bwg-tLmXrnntV8So0WB6W4BxAr4rKOxusaoIYjQUhMNlqYWA4TM_MBHhJW4SzBQo1MkTg_iRIypdZ65TEUehzeBSdrhRbXQ",
+     "token": "media:hdIlymIc0oS52Fuy7xnYirQbqlUmavoF6E8QtzBxZ28zSfA5bS_25ZOAKYjt5vc2vrmHYMr5-N2duU21JmneDA72gTgbQpR0C9sPNmDnz0zq1H-8TPvAYOjaNvioH0fMN3eD93Ypmg",
      "vivo": true
     },
     {
      "titulo": "3.2 - ¿Qué son las variables  y como las usa Arduino?",
      "duracion": "0001-01-01T00:14:10Z",
-     "token": "9TrVcYrHZDYMXw4alozK5KFaPQRQoCg9pdNCnn9QFwqd6USZxrBTxzEb3b1VU_u53l3YgfExHFe6hJnuBg1KrMn57udcDgnX-lNp3ED6Gec8YFc1CYDEAoWuR8u60DhrjU4lHsEViQ",
+     "token": "media:X4lEscbYOG5Gr2zHKoSHJOzQqcszDOu14K2bbqzmgnXdhq3ZQhF4R3iZ8a8n5O8s32LxzUjg-PmG-Ce2D1-XZnRxqtw7grxXqSPOg2piZQHzwRekCeCsuU7T9KuBJNtzvYOFkZZwWw",
      "vivo": true
     },
     {
      "titulo": "3.3 - Tipos de variables en arduino ",
      "duracion": "0001-01-01T00:18:19Z",
-     "token": "fZD2TKcVKUA2luQ3Smuxi7O9CYmr30swuT7YzqvGWGyfXXsGHZqilKc-xhAA5_Me66qmHDlAKEk2hLcad7HEEDEFSnEPvRJjayOGAs9QlRWktUJBCUl9RIETF3L-8OssqNqmAQu5OA",
+     "token": "media:jOccXr61R6o8TRypzh_XDQU9KlvDSSSjoBmzNgGygD1BdvwhxLsfc3kBq7ALwE9ctBtNETKR046etoYk04xyxwALHWdjvFG49HfoKiKzyOGWM5tb9rmJmSPM8RDcW1Whb7BMt4qRJw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Estructura de un programa en arduino",
      "duracion": "0001-01-01T00:08:47Z",
-     "token": "qpZNupQP0ZVhO-PpCIO3laDm-K4rIlxbITudA0q-bAcjTpNLAiXKdxqdoE955qe8hhvRhjOUxsV0us2gPA-axsCpgB4dJff0RecwDXiTQ2nwjDqsar3NstyAMlbFTiv7Ol69uvdOUQ",
+     "token": "media:MAAOlcTEQ5YzEgYAMeAxTK4PaBM_q9yNIMABye7WwhaNIOYhkyKzDZ4WR2a83h5UORRGJ2gjlEaj_HS6jHwMt02aDvYSm1p99wCghtdXxhJ7BFP2vt8C4YzkUxqLYAQelE2X2mecdA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Manejando salidas digitales en el arduino",
      "duracion": "0001-01-01T00:12:51Z",
-     "token": "niEAMXulk4sYjI6pUspZ4lU91FLgaKJyk5z7fkvVSXlsQDsD0yaMxr4_SgJPRwv5TlrNmtJbItpBUMdEHKe8zyz85437N_a9XbQGmEpOtKvZY13GuNVYxu7FoGKuBmRBjrIinOLURQ",
+     "token": "media:VFMP9dMQlxrI5wMVexWh-3_m0xdKS3f8jatpsUg14FrZyoODRpwxaANgjzgmLA_P_kFmOh2q1MINDiHdcBFrJ6UD2-mWPefc3mfzelaq72BsnIOBqHe4VeSfQoPgWitJk5W5uUPOiQ",
      "vivo": true
     },
     {
      "titulo": "3.6 - Alcance de las variables",
      "duracion": "0001-01-01T00:14:45Z",
-     "token": "GjbPnhUeOvLGCbgI117dN1VgDZY8Av1267shUG1OeoV0T5xZXC2FwCNpCYDkkIiwWCFZMkAtj4MH8nhD6Qae-ZGSC7xEOVBkh5si4FF1A7HxNnG9o2QkIZ6-Vmdi0jomwWJ6C2b3gw",
+     "token": "media:g-wBPWTzInkygzw6T5tv3ju2hAd0H0lEEgVBTlD-Y4-CF5pWhUQ4jxqfqpIS0optJkcCP5t37WsskvN0J7azHL1kBXJ3NM9mm35kj6H61nnfrBUrQ3raQrmLwCUe4eYke_CYQHwfSA",
      "vivo": true
     },
     {
      "titulo": "3.7 - Salidas análogas",
      "duracion": "0001-01-01T00:25:52Z",
-     "token": "v-nq8TXdYN_AELKZ9OFqpTAU4vuE9-7SEKaIvU6fpPt6IYUG00WWF9LWlxIfLEJRBItKOk56avJWivhDqdbycAib_1dcR9h_Somic6irVFJBn5Umzx-su5WCEDVADN23Fszh3fHrPg",
+     "token": "media:PP6c255VHe1SXuqYPU5B9a98bESnJ1Nk7wG0jX5ZZAE5uoKpGTi0-YafNGbFkruX1iW_9ruBezXgubQ23TbTY0ZROEINVqshqFMzUHy6TGUQJzLvwx3YR9KxDsTKzEv9lt3c76Uz4Q",
      "vivo": true
     },
     {
      "titulo": "3.8 - Entendiendo el monitor serial",
      "duracion": "0001-01-01T00:13:49Z",
-     "token": "HtY5IFj_axJDLgGaWXljUcY7L71zRNi_7qsALwgJuTu2G5bq1p8gKwluhMrcTw-XcPzgI1J7jG9L1c_UE8kTjeu0zloWqc6Kre8vkTFz3zEfMccwtX3ttj9YPqWgdjVDlkWDSoJJ8Q",
+     "token": "media:aUD-C7hyUV_yLyuxGPqWxb2pwqHZX1eZvfYbGEfFOiaGjpuhX3YZfTUZAv2cGq_KyxOGC-Vie_5FdycjQmFl6jFO3v7Ksq6WiGRhor3Hjd4_V-ybPmY24GOAVjiG9mk58n_tiGKJ7g",
      "vivo": true
     },
     {
      "titulo": "3.9 - Manejando entradas digitales en arduino",
      "duracion": "0001-01-01T00:11:11Z",
-     "token": "PwUhzsqZXynt6_XCt7dj8171h8vMdNwqD68T8uGBvAniX758ZMXkvRtynowc-bN3KZCntTCnFrANFa2qJgvMJFSyh1Il2DDTY90KizVEcxR3EwegNyDDIz3vfxgjFvmuZ3leJIC0TQ",
+     "token": "media:Qkx-kQ_572sbwPwKS3r-SnerLCsPDwVlma-O-t7JyK_D70P0YTSwwmvlCW8ApejoNy4LHYcvDuuSwJhMhnE4VkeF68Qt-NE-EQ7TfxgXeR5DEh9hZ7Z2WHa2F2ryxMCSU-gbsTKcMA",
      "vivo": true
     },
     {
      "titulo": "3.10 - Manejando entradas análogas en arduino",
      "duracion": "0001-01-01T00:20:38Z",
-     "token": "Iysq9wq1KWBS5JjdoxO3qvHl7I-LbrmEE9BFNGYwY6KKdJPtWFL_oGfsXXd0m4N2GQtrmpUWTpll5jFOUCIpqqL0v6G92qklzw71rSNfrCpI6ytbaCEY6xzns8liCtTy76kyAnPmTg",
+     "token": "media:H3l9oLHvn32bThPX-B7r9dyUAbho88F9hgMgGh0o7T546OcGUenF3Gix_-Kw2j4dSlsQXPl-V_Estk7jMY8tEi8WDfeVAIJ1oS5POYJHgwOynjLg_bCtpEDuQ4FFep-tU-4osKBDaw",
      "vivo": true
     },
     {
      "titulo": "3.11 - Reto de programación 1 realizar efecto de luces led",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "Ub4Ta7pcWjGDDVFz0Qg29PoRT-IPkfVxDAtDixEEMwaIPFPepWzgRTn4wXy7zBPrW3TdfWkCS_SJVQoUA75hecd-tSLNYFM9N5QkFLk70omgkwjeAzBM07U94dq2mKD2QKe218dJcw",
+     "token": "media:cvUTuubBBUEvH1JCKFO8U1G9J1Zp6YDOrYjmE6kOF2EwVPnHqH1TVsoakxJZVVRyYN0MhTxEY-6CQkxzs0HY-XIilEwxTG-ZF9D0Hm5AWq3S0p6CI2PZM-UAAuwof6cEZ9gfFm3G_A",
      "vivo": true
     }
    ]
@@ -175,43 +175,43 @@
     {
      "titulo": "4.1 - Operadores de comparación",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": "2QxLyQ59VgMD0__SCdD2vuW0QTELyYqnXQxcLs5hTubPRL8iuwdhFOa_PNPhqxquGbDagcW0Mat-dGODolvI7utXKoF7ftoFJXMOdb36FBVJlqrISvJLbdvgfkI0jOkzZOsRHsmftA",
+     "token": "media:s5QmV4m5PDubnMY0MW02i6kodvVDoLyr7hUqka1UhHsTAAtBQzwiyiRY3_jYYAUWbHPy7To6Op1awbrLiQlCFc3aX8BUzFLpcLKHxcoRYKXPEf55mFh_4qR1KS97awFqWG1M2RUJdg",
      "vivo": true
     },
     {
      "titulo": "4.2 - Condicional IF",
      "duracion": "0001-01-01T00:14:09Z",
-     "token": "OnbqkJ9V41xKrMlU-RiXJgwfD_dCZx5M5gTiBH45c0CrNNYbc9U-LSxX_eNPSJ4_zaT3lQN_wRRcw-d657o8ypUgzw5PCxAq6TTLLNBoO7LpgVModfGsyh-T4xQ2i2tmayje9NpDug",
+     "token": "media:LT0VRZIWhUsVEa2MljsCaeQxNSNurdZXXOf4YpvV_lyQizusmwTik8Qav-7SZext6yr2wPxf6xgvQk2_fdopW6mZ6vTC5KWWOBbSwECujh5XHkosGqKp9-5KyZgRfe8c83X7g_KF1Q",
      "vivo": true
     },
     {
      "titulo": "4.3 - Condicional IF y comparadores lógicos",
      "duracion": "0001-01-01T00:16:02Z",
-     "token": "BnwPk1WaL3MHyhxQ5Ehim9HqVMwZwMw3wTVJ3JyPuf0o9rLJHGlINjbNl9lK2mWLDlEkMzkhMuDBN1FzYr2Wyha_o7KXTv8YhWyNr2_lKceIdy7L1TwGmNOPsJi4HmJ9nBeY6gtdfA",
+     "token": "media:g4OePFwkbsrBkNsR30P_Th4w4NIPdVrQTcummJ97G1AXl33ONvvrYbhDOUyY2d3VLtpLXyeiYK_7CInziU0mZBFGtk4eqVKU1kmQal646ItZgPFo3zF0Z2C5_EgGGCORycq0vPQHfA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Reto de programación 2 - Control el brillo del LED usando Operadores de comparación y condicional IF",
      "duracion": "0001-01-01T00:01:40Z",
-     "token": "_ygFMpsZz7fZZgVp998IUPJo9yDD3Sd-kDYyIERpo8Fz9AGOQFlcv4TdxgiZ2-9bK9FdsU4Br8fdukEOUgegNki5isPJAzjVpno8pFtBM5yu8oLGuk44sjQ_-AiNWHvjdcf9S4hHCg",
+     "token": "media:zkNPOuOBNHsJiKlc0BvoSTDW1tOUpotlDgD2Ltm9vIB_Zv_NeScMxoHfmD2pxyI8-u038l3Vw3kXGwXiNrHUUqExqZduVT5vjuKj0qiXNUiWjATzaG7yRFLHgNny_T1zzsGvp4VXcA",
      "vivo": true
     },
     {
      "titulo": "4.5 - Ciclos FOR",
      "duracion": "0001-01-01T00:21:02Z",
-     "token": "uEyunW22xTMKkJJaQ91-LeXNXQkiBXnzKiZVMLLDKaXLxZaqAc4311niMoCsSycxpgpokVBmHg6USts1RMcSb3xL_WuRKkTUDLImJXFinLxSMonj7sZ3et_ULnSDteFY1eqoYyRikg",
+     "token": "media:pqwokQOwLxlc8woaPBvXXm-kMaRF82yUhQue03yXzBLoORBsjTLPlqFTmJPI6VBm9Ai7VaPxhopKuAR-TJlZ1DT-2AH_cQG4kkPVxFe4KjEHSJx6qjZPZ_JemU2tedGAnuegd-b-Eg",
      "vivo": true
     },
     {
      "titulo": "4.6 - Reto de programación 3 - Lectura del valor de un potenciometro (valor análogo) y encender un LED solo cuando se supere un valor umbral",
      "duracion": "0001-01-01T00:02:22Z",
-     "token": "8O8NZ6Gbs2pQG-hjj-phS535vLzmmpkS9nJpMvbCEnWgmWD1DVmSOZe2fQsAje75e4D8W6iVab4JemQw0u3J_ZKNtrcqJ3pbQIaYns8nmZamdeqfLNDUXe_3Vr5ZdU5uiHpclVNoWw",
+     "token": "media:GaS-pbIcboc9xrpCx7pbhMkn-_dy4BBbb_8xD8WPqcmSnScWTfLC0RTsd-8fAt4NdvCkUa50rbLhUzpuLzVi6NFp_GwIIO5K4pWljnx-_sH3U-Zx11pem1r5iL5nHiiLewcFQDei3A",
      "vivo": true
     },
     {
      "titulo": "4.7 - Estructura SWITCH CASE ",
      "duracion": "0001-01-01T00:07:24Z",
-     "token": "IXNlz0Yik_0v6TrhzlGYA6e84SaBQD7nRIODLbjGICSvxi3jGUztwZcBHRKw92GZbtkTHq0J2lGiK4ccrRHe6eJ5hmetBXXmm9GU_8HX0IVc5LBNkTTNCTqkA2aGyplINEzpLifMZw",
+     "token": "media:CRV_myxWtZRAM9sRPQ1HezbTnIUf5iV9CBlm_oWhJxote6uMxjp0H5XPBdD40tFrBIJ5jwriWiGHA8J93ch7caN9Y9l7LMzTuR0CGm70XRG5Xlvu5Id1yMd0EHpaPnbCPZXFoNdbDQ",
      "vivo": true
     }
    ]
@@ -225,37 +225,37 @@
     {
      "titulo": "5.1 - Función MAP()",
      "duracion": "0001-01-01T00:18:48Z",
-     "token": "q6SkpZOwoX1cFi60gXNlcuKVH5LmwKF8uPpTgG_gg-f4WicfVQ-XAKnDqqVm94b5b-J7yvuSEEYvSh04y8PvZSzGkDbeCOfWuNhFKbnzIgaF-jCFFsIiPivTOf-LZES9whAk1-rDEQ",
+     "token": "media:sZwNdCbfdJjDw2F3XLgpgcBz6mQ7teBall8IHnWASrpI-yPnXqz31rMEuRELHl_KtBRs_ntstTcKt8ny2CrjFOxeYqcUCSndWmcbN-_U5n1jswJmlz2w8QHdtS47Ep2bXJQuVm_MYw",
      "vivo": true
     },
     {
      "titulo": "5.2 -Ejercicio de programación aplicando for switch case map",
      "duracion": "0001-01-01T00:12:44Z",
-     "token": "mJIHhPbEPJV3ZzymXT6iznO1IcN8nMnCdX1t2CGspII7-eZPPuFuSVt_pSB5nvnFgZzRu-_xQaQqD6yWwRYDD9QK2UpchcV4RoBlNuJgvGisFHsmjeqTakTB-571NXLMVTIWRafe3A",
+     "token": "media:INkJUPEqJHbuFODy7rKMIfanVi3eXN2773t_amCpswF9C46BL7kxi2ScWdlmG3VjxLzs4DjeItnkHtDm8xJmQeL0RHdA8thcDQY2CCbOJCOp0Z6OumlkWR0gAyt7kVTc18ar9mJLiw",
      "vivo": true
     },
     {
      "titulo": "5.3 - Librería SERIAL ",
      "duracion": "0001-01-01T00:12:36Z",
-     "token": "n8hK1esHawvyJpqWlnyR-RuW64uHO4mBIFQHURf2fDboG8A1Hqcx5jlput9ghgIVN15Wj198tXbKBFoxJ0yElznNnjfMRpve2QLdbZ4U1Sa-yCpGus5jQ_OVWLUempcWDFTn477n5A",
+     "token": "media:WVeAulHewQreFAHUvELyBoiWlh46SQz8CQ96F5dBf6N2j-t3JNz9ydXZlTrYtTp2eAqFxZVu6EpJS-Jv5GkANli0d0IpoImWaTnA4eu-I4XPXzFprbNWP8UHUTHGUvNzP8wuj_6DNw",
      "vivo": true
     },
     {
      "titulo": "5.4 - Enviando datos Seriales al Arduino",
      "duracion": "0001-01-01T00:13:18Z",
-     "token": "je7RPFqESdFFkLWrZ7T65O8MePXP042WOe5HNDmE3niivLDmxBjQD3kcg43i5rxoE38sywK0OiRXDOl5qL593iRWDhcv7k8OuxMf982mbX5BF95iagwSwvTUW9go3WNJwDe-TeGfig",
+     "token": "media:zQw3jM4AW0kYmHo7zEOKfog1cKDGTaOEZKjFP0cn34PQhOs-7gXiKbmTHmPXWIqRcb5LsARj3OHGpyhZHG80hjTu7BkqYvZT1qXKoVYpq6Dgj1HgEnqmzRvh5ldmKc63R-K7Xr-d4w",
      "vivo": true
     },
     {
      "titulo": "5.5 -  Ciclo WHILE ",
      "duracion": "0001-01-01T00:12:21Z",
-     "token": "SDvs3eKs9oUBTcawSTwG8eJdKRPCnckyg5yM_YKEmeyD1SwplYhdXwtqOfARJ4kOkNq3iNZyHZicX8Qcg8JeO2SyNiYLhYE9cZTDxEDI75jxGCaLtgd9wXwfAXQRIz-CZzXVoASHtw",
+     "token": "media:zAbRapoWruAhK2s6V62qArjWIShTzAlis2nhhvToJZGssbd8uXZ11cJccWD4K8adBp4dk_cujDCvjzz_8PkIt5invUo4vDZBIYdZqd0S4OyqAX0YjTXWf4H7a1JJ-mSA-HGY4_7zQQ",
      "vivo": true
     },
     {
      "titulo": "5.6 - Reto de programación 4 - Mantener encendido el LED mientras se mueve un potenciómetro ",
      "duracion": "0001-01-01T00:01:28Z",
-     "token": "LgcaTHD9LuI3p3-Ew_SvpsBYgfKsWWifANV2KguYzsON9ojLhfyZhjUy8-4U7CvMc81AIxHGIRTVecZhlameg57wckau0vvkom6bw4eijmkQUPIJh1QPmKrOSctVajL3N_WAKFE9fQ",
+     "token": "media:NFrVwJ1nqeiqk7skwDoQ3wOYV9CMovE0A0yRyhgWmiaeYovgoQIoF-aE-3KR-naS-epBxIez_VZlPSIcz3HbiMUYG0iUP2u574LRcTd9AjKih1PThE1TJds25DS5ZXX2Ecq5j1SjNg",
      "vivo": true
     }
    ]
@@ -269,61 +269,61 @@
     {
      "titulo": "6.1 - Introducción a las librerías",
      "duracion": "0001-01-01T00:12:56Z",
-     "token": "B_JoC0VASq3NViIiUwqAwGB-WMTrlmj99iLc4I3hFCCLO7bFn6ZxWl_4unhx06oAQdcG9AJNzqcqmwqr9656buQTO5B4Jfj-GapXOSkA3XpM7LDlxSVqiJkgZ1HDhQSqqCqsDkWtLg",
+     "token": "media:IXnKaUP-1hl-X9ETeqNrqK3lY5tYegQkdHjE3_hr9lWXZyhiydo9SlEejYbiwPZg2_VljHWcsiSio4eKCuQGVWaAQk5v41oN3saH2lk2AVMYvRQfyyeGVmOhAoxURFh-AxWKO1igvA",
      "vivo": true
     },
     {
      "titulo": "6.2 - Instalación de librerías en el IDE Arduino",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "JrZaahVWnzzrc3q-GT6DIdL1BJz9WJyDdGTAQt-2GLbjkQ1-n4sGeYeW4x54P_jdmwDaiTXvGuzxJ1vCJ6Ib6-adpvrd-c-NkiZoZ7eUg8eWzLPx0KkSlYSOqgtFRWRuMso-9k0S9w",
+     "token": "media:SYkQnC-sGjIwGVXMYOpx3Cp2bh6_7p0rA4O81lA_j4echujx6htQttEvlWERSQirRxbOUOA9kEkcN-XC-q3o6yXJ4-nmmlLiGOtBeevIAYvBF6CQ_GLYmZfmccbDnOrrJ7blCgaN7Q",
      "vivo": true
     },
     {
      "titulo": "6.3 - Instalación de librerías en VSCode",
      "duracion": "0001-01-01T00:08:45Z",
-     "token": "io1R6s6rMqzbOxlTrXB9aRiv7kNVd8Ybbq635mdbQOhlZv03lyTfrlX1RrN-dPNSVpQzUHBUXH8fhgvSJ5vl8j0elcf6mg_Hb-cNbw_viycUQtJ87E0_vQBuEX8fs7Pi6i669KnqCw",
+     "token": "media:O6R7Dy6yJZO2Q2jKZMmQLizeFICFUa6yOuFpS0iP_HtZl4Kuto3HbIzbWLyDZVxe9rCflqrFDQ2KTIrX8hgMpsoOUBeuyyKHAD71-JTshzRzfH6zKLCAE2b6yAN0pBfvlgB96BfYWg",
      "vivo": true
     },
     {
      "titulo": "6.4 - Recomendaciones al escoger librerías",
      "duracion": "0001-01-01T00:13:39Z",
-     "token": "NzrprhFhy6ev-egRz1_rcfN8YS_NLAflOWzkjO5ULnK1amt_NC6xWajhNbg1w_Nm6HOpW_ut_TPe7XkqfXy10iPVeeICLjab0ANm7IV0sqcS85Xmia1J-CrVDft_qDgIaxdT8gKhsw",
+     "token": "media:CslXpkFNccPetG_PMvUtm3odkEcQlEDegbQtxjCzOYIP12A3oIX7ZixuYXKezfEMbD4cK0ub2_EVPMBXshJ3RDhj83DKhcLpOkyj616m5d3Cj2Zj6hqFihE6vb1-Z6w-Ck_pTgJz_Q",
      "vivo": true
     },
     {
      "titulo": "6.5 - Introducción a Programación Orientada a Objetos en Arduino.",
      "duracion": "0001-01-01T00:20:59Z",
-     "token": "qUq9DSfZGSzeAMYPXXM_M9czfMbAE_OvbcmTbQDaYniWHDlMpaat6vFvUGfqNUFg5Ctlk9D1OgNOZ0yRZZ5RANYW4-UgwDAB7t8SoeR3NCO-9VkxsoK0xblNyZbbrTz_i3tq7EafGw",
+     "token": "media:El_Ojjw7VLDFmTXC0rVkxaHou7udNI-lEasyt-bw5eIa3yTxWoIRObh08oHM0hZ6Y06Ac4CZtFWRtcP-T6jDdxZ77QXvOOoU-s2JXqIonlOwkJpzADSGei99bu3pgimnhruHBX4ZHw",
      "vivo": true
     },
     {
      "titulo": "6.6 - Descripción de las librerías en Arduino",
      "duracion": "0001-01-01T00:09:16Z",
-     "token": "lL_sFTnDEYpAXAnnPFTn4joOjnypLa-FVdAy3-HnvIQOzUgweZmhXD7Ytsp_ufSRNFFVh3KSnvFw-FBAysYObgZyv9sZPdCgX-BsVOIWFQrt1GHSJob2rYxWbVJ7HhteW7NhKkV9ow",
+     "token": "media:P7cfo_44QmN1VmARB8QH7jM19nLtwKKBa-fI_ARlYH6-Oqn7pe1cMtCaJDfGqJG_w8LRP3_MJIGP6iKg7mt3wtW76zBA_kNGbHq3dwFimKD6GR0AjHruJyqleQ-qwTwFxlmCEQ2VRg",
      "vivo": true
     },
     {
      "titulo": "6.7 - Paso a paso en el desarrollo de un proyecto",
      "duracion": "0001-01-01T00:12:31Z",
-     "token": "zEvdg32u1CtBIESVwcAwSvWPKe3KWHiKkmivY_6QS_DZ62ibGX2-ya1wt8clnv4wno39lRLLuz6oXahIznfP0ILda2ClBDW9qemlBMAHo_s8ZvR4tZxE0kb0dh-crNSblaHMSHKIhg",
+     "token": "media:VuEH3refMf4hQ8pP0_R1Ec4t9RzK7TOgaQIF5pKUuOX3o8N8LOSrLihOVi0wwaUjG-RuNFRCSK74WXZdoPVcmb7X4Ty5-mn59K5H3g9Fp1sogYDiBEneu5RIjESzz9rZWjqmQP54IQ",
      "vivo": true
     },
     {
      "titulo": "6.8 - Desarrollo del código en el proyecto. (Parte 1)",
      "duracion": "0001-01-01T00:17:15Z",
-     "token": "VAn0FX0EGLCful98zm_4RcKsqlzMF-AaPYuwnx-uOTXa10UqfdnzBEmPCMydBBXzm05Bouu3K4ubEqC7Rq0LGs3exQqnQq13Q72U6zj2-uM792lcCN2xecu37131twHjGRBvQvaDwg",
+     "token": "media:9tAyQ-Yx-3sR3wqJglsWfKTfRwEDHlSXVK_cbEJvRKqkon0STtWPzixdxNyHIMSDqMaVbh0UB2Hrqvi87rFfkklqPUzIAjKxAwAwnXA1gUuh4IzkwhsUi5l03KqK4-oJgHLU6YJoAQ",
      "vivo": true
     },
     {
      "titulo": "6.9 - Desarrollo del código en el proyecto. (Parte 2)",
      "duracion": "0001-01-01T00:07:21Z",
-     "token": "L0Prjzq7gNSM1IZZHKyUr5bPa6vWJOxFL-F2iB4oxjBvK6oXNL-zGP9cJ35e06o5tZIn0wgBaHmukAjg-sJH-WULZUIJGKZcPJZ2s2Dq9klMK6i5q2zxO961VQrjXAflefeBfR8FFg",
+     "token": "media:aSL4ODv3C6p1y0-NmJfy099v-wCFldcBCPb3HOlyhmIsIAjhQZgP6n0uLjEGRGl43_0Gnlw_PAbYBD8BA7zWndx-QmeOle7RF46Y3mJhxpgMM-fuO-VjSibI9DbN5Prigbq_sfdJww",
      "vivo": true
     },
     {
      "titulo": "6.10 - Reto de programación 5 - Realizar un contador binario",
      "duracion": "0001-01-01T00:02:04Z",
-     "token": "ToXHLyCN3VKcVmCHTy3dLDgw2t8Xn_Qj_qoEZp5draBqdsndSSDNUjo9jPzYrurHZ0rPsM-58-Zob3Ei7Y2iHkmM3azVw55cMjJUrcEUm-KoBcVHihvmiziySU1SIXvfgUpE0ruABw",
+     "token": "media:XWFkFNV8P30DEF52vhf-ftV2xg3GSNuLb-eSE7ehgLijCQUNdIRKR27NAJ4IHsbFKUcFr2rOlWkteu1kzOZmKscm4dSWYKtLTboo1ZWr9cIybcbGSasRsG8a56xqm31VPB3C1SD3gQ",
      "vivo": true
     }
    ]
@@ -337,25 +337,25 @@
     {
      "titulo": "7.1 - Introducción a los Arrays",
      "duracion": "0001-01-01T00:18:54Z",
-     "token": "7CsHW9PoFvHe3sm8oshs0gGDtibmUM7m3w-x3gjmJ24PBOo56zSTcdDEfDWTnW5y3w_Y5Jgknft12_1f2Ruvlwau7K5IEPw-_lega_jOBp4dOFnSIAefxNDcxIaT7T0ajTROxY1i0g",
+     "token": "media:r3lCghmur8EJvFjeim0sa4ZoRO1vqT4Jy0hvfOvwxf3UujzToshborNwzyI7VX2yU8TvG_JwjQq35kTr5VrUsIsODSSlz_oSpbx3H1LnvI7ZBv7V2vg9hjkZv7mqW6sWhJBiiR1IHQ",
      "vivo": true
     },
     {
      "titulo": "7.2 - Ejemplo de código con Arrays",
      "duracion": "0001-01-01T00:08:47Z",
-     "token": "yk7dFe2_1bqZ1OGSiqwdC3UQBIfvgvA3tJln8PTk9GBNUL97ZdouV7sIibU9ma5-dW68LtgcxK4dKVL2HJ84bb_Muo8pGRB7FZT-Bp1Gx8I9n0zk-kWM7OY9-xBM9eKtmg9FXbjghg",
+     "token": "media:NfgrYi3kTZIgRU8BvUkYNFhGZaQureKMSEFDrtfm07Y88szggAUvzombVD0sD8wftamhT2CZe-KgsIaP4ufQevknnrrCRK0kOeekVEaFjOD1v8BcMDtZmCqWueMxV6Hkfd1UmVK0kw",
      "vivo": true
     },
     {
      "titulo": "7.3 - Arrays y ciclos FOR",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "SwRKrR0CRdajLTwlolbcFU51KjPi5a8HUS1X-ToG-gxEcsBDzvn5BUDILQN2E1arwz7JcW_8qEYfQyO3WZ-QaRIBHpJoUJwvcMfHxc63o6f1moDknXG0S0dapyo-0ZILF9nlUFf8Ng",
+     "token": "media:_FfOAsuzdgPvtJe9xIGhw5pfG7UBYjFLj2G3l3gkN3cljUmf5xudqJxCz0yY9YJrHKz16JgNJW9jtEsbhzPS38zdAfk2GTJ05wepwzwHmM6b-diBhbTUzL2OqdaZoNz1n0-5QiT57g",
      "vivo": true
     },
     {
      "titulo": "7.4 - Reto de programación 6 - Lectura del valor de un potenciometro (valor análogo) y almacenarlo en un array (10 posiciones) - imprimir el valor promedio de las 10 mediciones en el monitor serial",
      "duracion": "0001-01-01T00:03:01Z",
-     "token": "EV1QX4jKdWYfcGpnsOadTA85ATVya9_oWbAu_Pv2eoswO9ZQ2Tm-fDbEt5uoiWAukyD1bmHbHybEXD9AlbgyMAFCFI6rovL1Jn6uH3RO9v_55n6Um1awK_yGN8-_NU1M87OPP2jjvg",
+     "token": "media:hROKMkgHaKDpdpAss_VxErz4KBXUEz9vU1iNnvp2-SbErGa17eDa6pV1owypgjXz5qizF9KxsoTaeB22zy_fLGLKAsxmvRpWuen-eIt91yNLg2On_Zyq5pzuZLXAbNZK3rmcMCWjvw",
      "vivo": true
     }
    ]
@@ -369,43 +369,43 @@
     {
      "titulo": "8.1 - Introducción a las funciones",
      "duracion": "0001-01-01T00:16:49Z",
-     "token": "lGjdlJfXdyaIRwmR7Bfet4jFOicKlBX0PZnvzlJ_3iso-bjmtAtjLr5ukJYI1cUemLPzIJt7PhYl4sWHejLWt5aE7_cEbxtMmhkEucOym5v0l7GEbjy35AWhy9hr5mpGH07_YUgg_Q",
+     "token": "media:DtXbX0_Jr79PFiorjjpGghVD-oAdmHQjFE5if_JexMVXr2DKVD0Z46F6xSxOjMIHQ9zsitrilpaXpmoZhHlPPyWgNavK7_S1_RdaO3DCYXq6QU4HIAvUcRmjjQx8bvs9liZqxFdbBA",
      "vivo": true
     },
     {
      "titulo": "8.2 - Ejemplo de código usando funciones I. (Parte 1)",
      "duracion": "0001-01-01T00:12:48Z",
-     "token": "hVAQPstFOOLKUP97tZM4Weut2PXuCuQr7YCCdiMZuJwWC-8s_0sSKUJwzDdKFpm5QF0Z-U4GFaNK_5ziXHlkvLnxmYMe0AsAWqHGRza7YtRMxJ2_Wl4UYzD7_WDZTzd93QrCKgnOhA",
+     "token": "media:LTuNTz5U4fHMrF7TD9M4tcQ2yPQ3LPOfZBolnF4FCk4yt0DePsg7XEmPfGog1ertPTC547EVQ7XHfpLGndFpdqRV3B-DpLfz87CvBVjv8yP_KKSyYhZnmoUcxtunrGDVsJWxNR7lmg",
      "vivo": true
     },
     {
      "titulo": "8.3 - Ejemplo de código usando funciones I. (Parte 2) ",
      "duracion": "0001-01-01T00:12:16Z",
-     "token": "VDUdDi_aY3Hk_dyt-Q4C14lR_NWeQANa0OOu0cdf-cTRd9xIqVoUPUp3d9am2QPdVOybvv1nGn2syb1LpaXEGsliN2a89DxSP37T-SZhiXnTBZD6bZ2xF4wt6qO1jMxENNCo0KuqmA",
+     "token": "media:a7bwBc60o1UPSL8mHkJWk2t0EnkvtqcRlGmbaYAWhfwoFufFoHhX6PrbVpBjuAmVJUzG4StdzdGpkHs8W1N0GMG6eR--uy_3OVJJpXF_ObLlBJKbjDhYVfosgZUheD5bb_jJeRUlJg",
      "vivo": true
     },
     {
      "titulo": "8.4 - Variables en las funciones y prototipado de funciones",
      "duracion": "0001-01-01T00:08:26Z",
-     "token": "J3Ho4I6WjKdk-kh1jbdXvC14ToV2IRVRC6n8U8Gon0E2YKqqfcS2HpNjInfcX9UD5qGrlBq5P_3fKqpQ1EbyM_BechSkfTpUhEXo9wEiSDAGXV6R0Xj3LjJCICRCUMEF7VORVvrrhQ",
+     "token": "media:c_54UBYFmi11MIMQ9aJsLIv3Y0NnnlnTN7juufWG_3MgKLSIxQq-860wng8l8fPUWpnvJS7k3Mf67MGlMet60YWgta4JFSnT9uhd0QpCI_xZEWglxUwR1uTsAQBWJ9Dkm-Q0VeZygQ",
      "vivo": true
     },
     {
      "titulo": "8.5 - Ejemplo de código usando funciones II",
      "duracion": "0001-01-01T00:17:44Z",
-     "token": "_Si1smWqfWwSmVO93C3d0xMubLFHbqQzSceOUR76G1RjYYh6EvS3XL0LHzjHBcgP9vu3TNn_4lQFZlJZlZVhuZCMeS9tmU_c5Xq6ea8G-h7Nct_Rbkg66GPxw1BE3U-eSSdkZ34fjQ",
+     "token": "media:JPzQrtipLk2erFkmZJXG-jEEjNH08AuCY-wUU1xuqBqNy0iaCKfYCz-hF73SxGCACvS5ThyUgZdR59fYhlXrpDBhlfpgsA1CdA60fg2z61J0iu6sNRj-DKVpg_OEV2pjMo57XFnxIg",
      "vivo": true
     },
     {
      "titulo": "8.6 - Ejemplo de código usando funciones III",
      "duracion": "0001-01-01T00:10:55Z",
-     "token": "Zlo48KpvrSVfE1QiKTztfT_nWetnmiQh8XNaUpM133pcirqrkzgDA4NbK7bbVNfA1j6_TsECUluIfZy12VFoqbGCoSy_n2h1WKp7BJJMrdBTKEXrutnGurEFh7OEFs-o0xXIUq7YGA",
+     "token": "media:6iv1E-C0KctY6THrTZkQSesy4I6jFg-_NkvmQaUXWr19Fe6B2e3lRApQQBcz_2ea10ptNDn2xcUJbs1WzFPz_AqD0GHiXyZLlRmQu5I9vScsjQGq-33K_2lQJWwQQcqf1CVQzU4opQ",
      "vivo": true
     },
     {
      "titulo": "8.7 - Ejemplo de código usando funciones IV",
      "duracion": "0001-01-01T00:16:26Z",
-     "token": "ZO8wkxx29swI-66yqyFKuhZurj6WyrqotqgsNibcpMEDtANI4UmjNEj81kRMrEKlKhj5BbaEUr170hWmoJHwg9mat4YrPUd5YcVn9eb_C1ceizZIFepyzd2GEa71OAdS5qFclZrTMQ",
+     "token": "media:nNmpk-TnFsfMD_MMpvllcVBb-MU6ZtrHlz8WUKrtMIWrEjsgxosun08ojGPMXOi7igEJCvMN3QPzrR2zUe0ayxG1W_nlm4UObYjHPcx1GusdobLZLeUofRkiHc3A3WIMHPeC3Ir92A",
      "vivo": true
     }
    ]
@@ -419,53 +419,54 @@
     {
      "titulo": "9.1 - Introducción a las Clases en Arduino (OOP). (Parte 1)",
      "duracion": "0001-01-01T00:19:20Z",
-     "token": "YFdYGq9i1qVBdxbvhWO_nChKgQCLN6r-Rq8V7EoBjnVFfSFfFZN1Twl__oTmGxsNAERUEyNsIB31cBxGMYtx8dR1jAOor7_Kc-xP9k0x_JfVAuA-UDtlDZFZhL7UM_Prmp8qORnyug",
+     "token": "media:0M1fWUN1NCtCRVrZtq6wMD5uERb-P3EB2rHfGDy8zNBzMhSyszt-6Fgjr2cl13WTV7GlwwLeyzDb1A0oqmiINSwavu8IMpiCd1MCooyp1hLkPIEEz2hScnP6pInYzY31rphmbxLidQ",
      "vivo": true
     },
     {
      "titulo": "9.2 - Introducción a las Clases en Arduino (OOP). (Parte 2)  ",
      "duracion": "0001-01-01T00:14:54Z",
-     "token": "DZczs9wYdnLdEwMR1PNw2wHOYP73mRT90YMJjOK2ox7D6wjLKhJ5EINK8aXAIx5UZvtTbLq9wkLEEf4nBuV32ud3xKjqQ5DOZB45mvlM-Z8GWH1KcrdkPhVnRTmwhnlzj64HPXgpyw",
+     "token": "media:GO0KVQou8Dsfp7jB91K4LehCKjsZfvBl2KrS6Dn_7WkqdNA9ovs27NjLNsr_8_0Bpsnvuslno2bp550CWFVxAH1AgJhxcudwkpP0mZ_7GhATsUa-tfGmmpZYkaJDFvjwpLZ7-Axv4w",
      "vivo": true
     },
     {
      "titulo": "9.3 - Ejemplo de código implementando clases. (Parte 1)",
      "duracion": "0001-01-01T00:19:08Z",
-     "token": "Q2Nsxj4BOGgek7cHC_I9GgreM5hiSGJJbzbGYipp3AO3g5Y5kWPaGlNsKCBUxI1suo5NoM6Aym5ekzaQkkg0iYK6sLTgVeRsROAK9W4n9nSTem57ioCP7HQbq9pp8t7jTlZ5m9i67A",
+     "token": "media:tMozWO-DoxyjHr9UPEXMQB_4HoBNuc6YMwRkEzYVFX7bZpTLcGyEWqHSQYR36R3yyLZ7tLlNS6uT7OHn8ImgvxTZN1X3PqwwiG4CWBMzfNyBXUwTsAmGkp4dpQrbR4lnTdImfz3voA",
      "vivo": true
     },
     {
      "titulo": "9.4 - Ejemplo de código implementando clases. (Parte 2) ",
      "duracion": "0001-01-01T00:14:01Z",
-     "token": "t1dc5lN1yUtOQb4csBTgwatKlX3bVfy-1I6UsKemBTK0M5qY94hiNzf5rJSC_du_b7XFPOScjzaAlpakjFvN7QngPSjKIQV7P_xM0gbFtp9p7nU13bnX2ZtJND2elV9HoKftyJxdAA",
+     "token": "media:Fvgh0VnecN__5vcKcpmTUed6Yzj_l8U3ios4zpf_S3U7bt1cX0Hw7MxTolbtLWj2qKaBhYKO8ZAF3wq1wTEHpO5nD7SvHIGKM1A4H94-Az4Ak0XkGMQrdrNAy69sdX4F50cXXDF3Sw",
      "vivo": true
     },
     {
      "titulo": "9.5 - Creando nuestra propia librería en Arduino. (Parte 1) ",
      "duracion": "0001-01-01T00:13:37Z",
-     "token": "tfJGCA_D8XEuN7SemFaeeKH4CkYkxevdOM9eh11a4EI6bjYOqe6tYJ5USlAdkytjTdkiLaeXXrvr1fcb2o3glmaUrleqJWzKQClh_KhvcFSpRIM-b-g8KA0sZ2IXY9nfg6nC6gHI-Q",
+     "token": "media:PV9Gt9rAjP7atuZfDpeKBWFsytj85oheQa7PwVBVitsvWsEFab0WgDkztLlf7a5D4gUb_0cOooJVzWvNKN7as1cQGF5N8IglsmQuk1jHuSfehTM6tejNQ5E7eukZot0P5x6GmKvuCQ",
      "vivo": true
     },
     {
      "titulo": "9.6 - Creando nuestra propia librería en Arduino. (Parte 2)",
      "duracion": "0001-01-01T00:07:59Z",
-     "token": "J8i1cR9tMNJhcI-l_jnc47aiIZ-pHsgYywP-r8v7U1Xh1urkp8sIuZVRi50PeJtIw44fZdXkbfI9szolf8Oh3pYgYJXVXOgcpL0ZBlSbT89k4gh5SP2lAG2spAddCy6uwdqLoyvQww",
+     "token": "media:Yr_Eo89gppVA0a7mCD4rOsvBwm8kLvm1Pmtd8Dgy7pd8HM7Xj2DzcIH00m9CkssfE9alYeyHuBC1cb7_ElhQLM-qaxOMrZAqdfSc0hs27-aosK0i7e-l9neMPe6_E3Xg-FJrClacIQ",
      "vivo": true
     },
     {
      "titulo": "9.7 - Reto de Programación 7 - Realizar un reloj digital que visualice segundos y minutos en el monitor serial",
      "duracion": "0001-01-01T00:02:28Z",
-     "token": "25GiEI-QJWUxU_6bYBLgRqv2S208-7CAsdbI3PwPkemSLfZdCD1uAYJq0eiH_Lk-qXufnbAp0D0JgltnkUrZ8dv97kMKoyLFxuKSuW0dNpaSFtvCUGY-BaZ1OtjON8YvQbDKwedDLA",
+     "token": "media:7ZYBCLQMubswynPT3bNXu2WYL4ss70NHeyC360ICNPtNxHZz0JsAZmPscF1nH4s-w9DayJ6V5TGY9qhcu3crKkRZih35_uiJd8fySstOZoHJAGTEA7cQokpzIRQFkQkVbLPub78Mbw",
      "vivo": true
     },
     {
      "titulo": "9.8 - Despedida",
      "duracion": "0001-01-01T00:01:03Z",
-     "token": "5fYQuCsrlzuecNtuIWzJQkAZ58apK7fCU2iae31YTjDQZZuu1iRA87Kv0dpGlqkkzob8e4VyUOPiJHqC0G81oooXTqURFWzjuCe0BqLtKDW00ven8IrVGAZhA9xBlth2dhbR-8id9Q",
+     "token": "media:ezdEGIG3HnAkiVXr7rEU7u_ws90VnEeBhZ5jBpl7cVxA6mr6LJ3LG2UIKWPoNG_rkr1jkPwSNMKSP0aFJ9yIsB-FOB2IzsGrvNLailSm7l8LXq5e4tZNU7MREkZyLWFcgLDp1fYDHA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2020-11-10T16:29:28.806617Z"
+ "creado": "2020-11-10T16:29:28.806617Z",
+ "pendiente": false
 }

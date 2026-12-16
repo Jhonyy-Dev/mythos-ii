@@ -13,55 +13,55 @@
     {
      "titulo": "1.1 - ¿Qué es el Prompt engineering?",
      "duracion": "0001-01-01T00:04:06Z",
-     "token": "5kLSpKShWm5yC8D1fscJooI6DQZXKzHeGzA9iJbym10Vm6dVPhlUMOlVfoaWLm1OFt8NbP3Q5gGfTosXRxNLiLlaLn0DO1CrR8K39bAjCD2eGdouL7CcVdJKGIhZEoIWwDiTQjcuecc",
+     "token": "media:v1qtPFrLdkRy2tJvSZ2Mk85EKZhujtzByPqcm-ZwlIdUD06f09jCL4UfJbtc40Xinzo6yrYUwEufAXbTyFa9Wb10lP1maiVQ17EERe8sBm7siiGcY75Zqnyn_ITtyUNmBtxbuiS4v7E",
      "vivo": true
     },
     {
      "titulo": "1.2 -  El \"loop\" de la IA",
      "duracion": "0001-01-01T00:08:30Z",
-     "token": "iiYYxMdAZAkxeTUTRfYNaXuEsbu-GuwozusP0uGnA6JhgJu_9yBI_J8imTavdilHvxs91W-O6kjtqGHN4WhJTmVfmmDljAgRuOrGkMFXn9YNOO77CAi-VetaxQ_mK_pEgmvVr8P1AP8",
+     "token": "media:4z40qsImvwu9pGHrctbtI24incacq6QtLFK8e4QAR1h9R-2-H9CB6s3GCfQSB2hIq9LS_pPBqdFypzcUwtEIIECUR_7TRVtyHvdra60pPJ_xEq6WM3cBxStL_0UFGNO_AWN-UKOzlmA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Pasos para usar la IA",
      "duracion": "0001-01-01T00:03:05Z",
-     "token": "P_b0sW22p3vt2D8--Bg6lO59PQltSg705A_vmETYN4syQQDDRL0jqSv5jEIVKMc9vxoMGAxP4H4lyEBVIhgFJ8KXvy5TzzQHdym9yfDBfL-iEDNOl4cga4dlViKo1ZfCOxKjx5X7T4o",
+     "token": "media:nsn6U9q8kfKJH2ZlB6eWLmv_Uu5NBpKxGDqct8EUHS9udAVLnnoaJ5KaDN0LUlr5kDctxVAa4A3ywYmx7qJ6RgRfNQXu0cUDiW-PF7NCzpDQnSARss9cVaJ-H8aG-k89PfoWWTn-mrE",
      "vivo": true
     },
     {
      "titulo": "1.4 - ¿Cómo funcionan los LLM?",
      "duracion": "0001-01-01T00:05:15Z",
-     "token": "FDIfKPNz08Ockrv7YkEB_J-THt5XKGLhpVp4h423PyXnrlGM_L0MfkKkijqbpqYhGOr1UVNUm6DTk8I0dznCMn5IASiF-MC0HlmT0Uf9HU_UTy2cjCwASgOogGZVTaMZrLat6n5bmr4",
+     "token": "media:0pjT0gTJMIBafzD_VZwayWq-sHiN8Xpb_vmuDqsfKtvlsaaxoFWEMjN8akdeD-mX7ma0nCgZ9VBwQA1tg5HZP0r4q3MCxzwA5Wd32O5DPEYdYG173_CjkuTWJfyzmq3F7i93AjwJkrE",
      "vivo": true
     },
     {
      "titulo": "1.5 - Técnicas de comunicación efectiva ",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "npTIESXH5DFZrCrH5SEvwX7HEIRWORl0cEGAqVKD6wKU0Xj1BgrHhQKJydOu4gP18nW9a9RES7YwmQK7jkVFiMsPBx31WX4SIVZRgV_TSbKwNB4GZvUvTA4CiHSYbjAJv13Dut8Xx0o",
+     "token": "media:szLeA00azxyiDXHEQVe-wLJ3RH-QztyJrc8wfjx13rTwGtYBq2vqvRY5yaMzDIrnP75KDwZjhV9I23kpuoaHCEs85jWII92nNGnwX0dfWkzpmTY3NmKg2N84aKE7gM1rr0uEUPcO-Fo",
      "vivo": true
     },
     {
      "titulo": "1.6 - La pieza maestra del prompting ",
      "duracion": "0001-01-01T00:03:57Z",
-     "token": "D-ncRzy51INNkwHyTnbj-qtlGif9flwJu_DVp6D4jEa9dIFSKNVCjmfufkECqIEO7CuucT5mb8F4T1vRbdA070OWvyOR2ZPWo-3gXiT-90f_jx44UiedxKefGP5tbiCGw42Wwmqmxbc",
+     "token": "media:7pNPfOgFXXuA_1MlcOrv_MHq9VY0jeLSd3TdJAGijwM3CiKGccAEbrsNG0KXXMiAbmlQOw3e9fYvxrvR721N5dgKuD4ywh3X-AyDhP1pkE85265yGE6pJOq-sVqkIfmRrYoSSc6GfVU",
      "vivo": true
     },
     {
      "titulo": "1.7 - Estructura básica de un buen prompt",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "t_WUT99Cb85Ut5FFzoQXM-SlMRjqBCrWwIy8n0OMt7TaiOp5diN2mZAhHsjqEBoywteDHoDFQw6Lc26sy3ZC40b1YXHZuZet7E0liUqYHlYcO-SO1yELzoacNvj3y9oRPqECD1GWBfM",
+     "token": "media:-AVECdTbEMWwVNhMykQkM7NBxWgAU0P93Kwf-0e0AenK3b5NdvZcxzfjm0vB2HL1XLWyqJRr9yF1-Y0RBSS4uO0efzqlUvnk7GA1fQwfpPCeAMbgWAUYiAkr4_J3gqF7b6nAeQhRCbQ",
      "vivo": true
     },
     {
      "titulo": "1.8 - User prompts y system prompts",
      "duracion": "0001-01-01T00:05:28Z",
-     "token": "oMUNpCsiZwnKf5MQJ24KFhTMNw2aIwYeN6i6UNyLrocYcVO-t43g5d3zoC5mNrNSaErAUmKDpMHo8K6fdibAOsqifyjGUtmJN5bHUIgPP304Kv8HawVu0Cv70kzrIrHkjr3vtfFTGZM",
+     "token": "media:1Lv2TMKarhiyJ4WkSxTKyEPAvUmdRg6ix-Gml7tbvTCGNa34izzBKz-blX15Jlto1ahPe99Xc-PiyMm7w2oNNh-savZcycKRL91HPvXBMJhkRjPVt1ZGqk1sfaNQ6yZCk_1aGG5ih0s",
      "vivo": true
     },
     {
      "titulo": "1.9 - Ajuste del input (tarea y contexto) y del output (formato)",
      "duracion": "0001-01-01T00:02:10Z",
-     "token": "Zv7b7EPreE7in_xgbGNrw-Pf0BnsTeGab0QorF66GIgSoLq2aBbXpI2kDtT31xq5iv_ya95j1G6Ir86y2Xu0QWxbzvxGNcH1cKQfY2E3Tr2pcjCMGuV_4Alr9Ie9uH8FVnaWcFIe6dg",
+     "token": "media:LDnphMjDv1Efb5SxOxsQtuBDwO81VJ5ZbfJ9wBxWYJ6XhysX72fO01sfD-24giWW2LPrMSCmF1Lj9Nxrg6MV5kxrCIhW_AEQpAwJZi4hJKYN7BGM7X7fFP0VPeJXQ1uoUVSChly_aXs",
      "vivo": true
     }
    ]
@@ -75,55 +75,55 @@
     {
      "titulo": "2.1 - Ajuste del input y ajuste del output",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": "qR6S0iNx24WSkD93G3xnP4QZ-9aP6whv_Eug4RreQ042stfuzHZ8QFYIdvEW4u_iUEDoK0rVwXA6GylTcKRy2LOuApc45urqkUhuvv697i6oVDtNnD7TIfx83r2_4gAvniPHBy6fN7Y",
+     "token": "media:wq1vBN0fcDWyh6adVfwbCI0YV7bE7mp54C-b61S4oaWQY82urf4z3t31Vgjl8BHVN2rdez6Wreg8FxiyTWbr3-I-mbV_QK1RGE7uwdx5yYw9kj87bN4DoF-jYl3g5gD7NUHTGfS1hfQ",
      "vivo": true
     },
     {
      "titulo": "2.2 - Ajuste del input con la iteracion",
      "duracion": "0001-01-01T00:07:59Z",
-     "token": "n07x02y90q0iptX6-5tNDYAiQg507yZmjfi93mTITsgshCB4YZVUfE4dg0makLONNfN2lJ63x-nMe-sxZUonXw3nq8f87Hrs6W3Kjhw9gg7kWMwkDzEIz4-HQH4asE63Rsmkmq6vXZM",
+     "token": "media:0xKQp6BM-H_BWzv_jp35_aygEiZGHPepSp8jIdZReYp_FRlNZnFF3-GSPV5uJz39wHc9iVt6SKCTxfbW9QzHK9bK8Gf9JxrYcBwpsk_307u_cZkEOvtPWuyqgVvh6sirmjOEVCKIjBY",
      "vivo": true
     },
     {
      "titulo": "2.3 - Ventajas de la iteracion",
      "duracion": "0001-01-01T00:03:33Z",
-     "token": "y_RaKGSqaEhCmKVuI4Yc9MA08DLSSrNyFMO_8tJ82Xy4udG4-cJ2sRtUwnqrYQjPRyj8rheySQGYeTcvUvS5VMs90nGCEa5oouAVAFp7SVgU03ct1B3TLQZSmWCO69wXuVfGGK9fXAQ",
+     "token": "media:HdAYWAxwrQQ6zhcyEZj_sjlpw2x4333Olc57whyIuDzvxAwTj9fQZ4PUwQLRbq-_o-UAiQPs3moAp_TfRUMIfwIC7J6rW6-1WyZk5EVeseja2vEU2TxO_RV96XQ-ghH2l4REntlWWqg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Buenas practicas con la iteracion",
      "duracion": "0001-01-01T00:06:22Z",
-     "token": "9AcRXSkwThqS9JyDoT-mrwI9NbUmT4TfdeN0ZoWGJiAmipMuspl9xcnS5Yu-qcl8hDHbQY1f-8qvJ87hcQ2w4jIF49_yDJlklm6u9Wa07kBTmN-_P0CS8hoSA6rHWMi_ClT-nZ1Jp0Q",
+     "token": "media:MMECxtSvIHNlDfTVuGxRYHVtpwuGC93jQ3osg2fvly2okJzwfXvmyEGl8eC36cdDQX_2R0AvQqJBbKSsTPz26_QipzZf7FRd42akV0h4jxbR1zLdTy9YUW4IO-57OamXoGPB7bWXi6E",
      "vivo": true
     },
     {
      "titulo": "2.5 - Manejo del contexto",
      "duracion": "0001-01-01T00:04:23Z",
-     "token": "BX88uVYs-SyIsYnS91ikuBg4MTjkrUU5w8gMzVCEs1Qcdp8YJfADMQnBTVEQ0z8RtkPGAsIrCQvohIqKeTg5UFJA0B5OaTPzCc0Gvb5xPOgyO0ZQgT-t8iUJqDI0o4JEQy72uaRzE2I",
+     "token": "media:M-Dvmq99ajZj9BQ27-nU25s1zFqqSdxLmc7mLGjolN5-UsJ4hJTmJ-JMUbbVTrMBomDqNetpeuOTa10seFCNblx9v9Cba0bqj-lOIVC9iSG5dqg-epV5JAoAuWrFcCUZnu14P-pMh_M",
      "vivo": true
     },
     {
      "titulo": "2.6 - Formas de enviar el contexto",
      "duracion": "0001-01-01T00:08:58Z",
-     "token": "2csTWTRfr49_xsBv_bvpdkAiBxUW11vVBM_TcejKEEKHpEdKuHlDnQnAIWdgnEOrOuuQ_jWRrLP70e7mYBP1o7hMM3rCc1Wx9zfiBgzIs_ceS_vOSDcKvs0gKrT6bAgdaeKfWc489k4",
+     "token": "media:76eYgFfUtEBn3bVWC4kfJNuUhSCGu8OHUjaCRWDn9eynmRdq4cPcFtxOt2oOrhZcjyWsDGFVZtKqjHpIlMcQzgsIxp20SdYwaIxvnM_lQ0G8SinDDm167f8AaE25tGbZFGncbCezaIQ",
      "vivo": true
     },
     {
      "titulo": "2.7 - Buenas practicas en el uso del contexto",
      "duracion": "0001-01-01T00:02:50Z",
-     "token": "OVQz2K2_jQ50lRt5idR9O2X1Ff5iXWjc2-1fWl0azolU0S2nQ9zDIk8_ZvO9hF9jUJX4YjTCqQRN5_liiMIz-m8NZ6pgYqDLpZiaNLeKz_dqrxxih_OavO_CaE3cmkCUTTBF0N9groo",
+     "token": "media:9ifVi7C32mVqFZ2u86fBGiM-Zvu2mAduuG9nMKkB1WylrPF6hInRzMg6yqUp0lSPrvqxckFrKABRwEBDiMJfYbfQewVtDidsiSdl996oUGtmdZ5envGcbwHT_gb5Tk1M5kLeWyyOLic",
      "vivo": true
     },
     {
      "titulo": "2.8 - Apps que manejan el contexto - Notion",
      "duracion": "0001-01-01T00:06:29Z",
-     "token": "s-T7Q2YcnHocdENvXr6HokkQaxpwqtR3yNMvESSlKTI1O3q_BgF9xjhufx6833q3N7TmOzF6ap8N3wV1KCY8fW_NYHfEDTdfLgmR-U8RlGAA9dvuQMgzfLcpxB8lkMGbY4_xHE5vGQI",
+     "token": "media:QLQGLoVIwv2PcKK-MqQLVp7SumlkgDhz_Sw8caO2Ru5B5NHAUdppsk90vNRtWeVUgdgNHwqCGjOPENfe7SdAZnYwqhYsfLqNfgWAjE_RUzZiDFe87B4Bi8adxxOQIOunpp41a8ufjM4",
      "vivo": true
     },
     {
      "titulo": "2.9 - Apps que manejan el contexto - Navegadores",
      "duracion": "0001-01-01T00:05:19Z",
-     "token": "rfTLGvuzXrloH6XlkTkAVcSz6htylhe31cWWUjhSV0j2icU2yGgPpI28n00R_ZdYhcBp66GPMB2Zg8IOAJ_gZO-oeAtY-Sgc6vYU2c8Humc0JANUWflSmIiLgyuFMME2T40Jv13vbkg",
+     "token": "media:GzgEtVrG4JuyDIrdvgDHs3GDGSGuOOSdRdI3E__2xfQ-QYTcLbOahH3ssG5pD60hOix7gN3y8mWXSRYhqkQ7U8yZo2Wv8h4aqkX7GOWbIPRCLE6WkKogy3-SOB_N3qhkTwg-XsQVxH0",
      "vivo": true
     }
    ]
@@ -137,43 +137,43 @@
     {
      "titulo": "3.1 - Ajuste del output",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": "qUlFt3YAo6QEzrM1nYLJAzXl0WXs2HP8ErIybi5t_yvXvC1p2kCKc4ylQ22M_bgUw7tldmtQzxGmlzGtoB5ZtBzGNCHAumeHLhdYINfGo5_I5GCS5ub7HEggKjDCPAc_phinxntIu2c",
+     "token": "media:z3rwdwYlAix_-c1nTowEqaUn75H-4w12BA_7ehLsoKMUHP_Z9DQcqYFUktEWqrhbyCampouxhXunbHOJiVcnnAnk2J_6VNAI2dgpb2he1rqCWgdwo3Jny1TjRyFKIpi_UJPTmBiVGZ8",
      "vivo": true
     },
     {
      "titulo": "3.2 - Formato de salida",
      "duracion": "0001-01-01T00:10:14Z",
-     "token": "ZSK3-8KVL6Th8ETpk-MO3UJpo9MelOKX7udP34w8jrT2c_FSdEw_RrDA3RclV06qA8iKb7M5Mr3cozUoqafJ8AbGPgdFcgaRIDq1cE2xxWbzRmLURtrSx6V6lYfMf0NY1dXmSQrX-Ok",
+     "token": "media:Aq7WaW1uoCv9Sfs93AI0-ReSklUF6d-SeQ1BsU137AE8nV0KMgSJF5dILVq4S586jkVjgQ2P1itUKmSnDBaCHBLUUhns6QE7XxywLBHDEN_QqwVc6pzxxjBqH-c6yixBxQTQ3r2m5ks",
      "vivo": true
     },
     {
      "titulo": "3.3 - Uso de roles",
      "duracion": "0001-01-01T00:10:14Z",
-     "token": "bj1HR6fukjmELgejq8bmdUpN1CRBeJtPy_RlvFJMUDgOTK8e_--mHR0j9ZouUitcJLk4YEjoxx9HGj4TdioMhG3d47acyfg1fAYAcZI4VScd0JDaB5-i5fOX3x4X2lrsolaOiWO-GA4",
+     "token": "media:cSkJLqMkdpRGrJxW0IDmnOQKPm0H9Qq01XaA5WkiZHGXgOjFO7smWdM4ta28YAMDMjhJZGbsZoD5z4wfggGsjduEbU76N2Scj7-kg-_p-kk0YHLYh04wkOQbuBcGPRA0IpYBSSdrguU",
      "vivo": true
     },
     {
      "titulo": "3.4 - Uso de estilos",
      "duracion": "0001-01-01T00:06:42Z",
-     "token": "ipBDHxrIpInhB8QAaDTUr6ax_eUonU4Rl62FfPUPmiRzdMxx-sXNzQZmpReWxQAJRAUecQmhABHNCSobAOd_RoUmeEiLrp4lLeX2eZZYbkfZULdEBzCQ6n-Dvnee6RQjndKBmTDnU1M",
+     "token": "media:IQ3mNYqUmOVN36PnlYnAkhS0JfUejHZh5WFsEoI9KLl6q5ILnH6wUwf8m_bnm-xkqwvBD7o0IvvE32_j5l5XRFxvQpCsTvEZVivOxf8eoq3KgdFh8uNDpQ32gGSYCk-NYBkdme_T9pI",
      "vivo": true
     },
     {
      "titulo": "3.5 - Restricciones y reglas",
      "duracion": "0001-01-01T00:03:20Z",
-     "token": "xPQU7wmtZXydm_L_Xvmxs5-Ktlq2_1wMGHVaR-lqa154Ec3-0uzfDbsmmywOix7nHLno3_ZTorvH4VTRwrGQMCND3gHBEQT75CWCgGCMa8E0sA3EEjvbg8b907CJPZ56L38_khxCswQ",
+     "token": "media:QWsbOXnjT8U0G5Q4eM8EwJtuWpOVjfzxoHezSpxr9dyTCJNwtB25QYRixx-OQ9JXC4f-y1TkDwyPSD5TTNYjQ3Yb49rbLJVQAFyqItGM17eBXp6-Q7MUE_nPqT26cecmYloNC8leQks",
      "vivo": true
     },
     {
      "titulo": "3.6 - Uso de ejemplos (One shot y Few shot)",
      "duracion": "0001-01-01T00:05:12Z",
-     "token": "BGZ-G4Wc5Lsa3kDl7StThVEkmk5m8MiZd_dLUJzSTLRqGH8M6S4J2RaEue5jC7oro29kDOXaziSZ5obshT9kXIMiR8mldfzIdmYwthnNRh3GaSHWOdOy_pxg-551uu4VYLzIhsAJBEU",
+     "token": "media:RB1_OtWCMYbL7PLL0sWqhKZRx4a7z0JvqaGheY_1IX2ZhKcK5k3VrLa9cTMaUMD2QyIYDe_ddjR_jJqnWG_zSMmcETOnbkkh1XxIsQD_2sKJ55AO0NMLEN87ou_lvyIFCh8JUP_lNzc",
      "vivo": true
     },
     {
      "titulo": "3.7 - Taller: ¿Cómo crear tu propio estilo de escritura?",
      "duracion": "0001-01-01T00:10:04Z",
-     "token": "oNbfAQb1lde1uFL25YIrdxMpKBNn-RgVYRs-tv9iPvZtfIJGkagy-56fAzAK3NaI3_2gPp3a-PuFWwS7lAjscqGlYAb6QbP1hPuB5V--jelcQSPZ7VC8Xde0ag9UpAmv7mICVRm62f4",
+     "token": "media:ljuqZoJeI4LMk1I_M195HHXZAIqS6zhnoIrS78cVx2zyxuWZkCf-aq1hAQj4G-lTehE2bsUJtLeMwhSCCFWz6X_1vt-blz5nK3OaV4GyP8Oiorz-s4xKIdvHKm7gxRyoagP07cvnpGQ",
      "vivo": true
     }
    ]
@@ -187,35 +187,36 @@
     {
      "titulo": "4.1 - ¿Cómo estructurar un prompt complejo?",
      "duracion": "0001-01-01T00:08:33Z",
-     "token": "I6GQQSM-8HLy8eP-CBkvCe6dxi0SSWjSu5nozvpLk9CHUX2jv_kGymuz8WbSaHnB2z_ClHIknx2zaxE8De38hIzmHdHLrD3-FyHW3e1D10TIjnyD9t26jX36b2NvuoUB5NJ6kFFRqLA",
+     "token": "media:bvvh2EzCir7_eQsM7xKcmT0pJw19PYWb0rlBJuMlZfaV5cMwHjwfIMux4od4yXIc54plJnM7i7mLkkjsZ5mnBLkK17NW9Mv52Uu40KQZbC4Vp9gKoPyEDdOUOLEprScmERybauW5pcg",
      "vivo": true
     },
     {
      "titulo": "4.2 -  ¿Cómo reutilizar tus prompts?",
      "duracion": "0001-01-01T00:05:26Z",
-     "token": "hmKAQZOZg4cSiTwSyjXnV4u5cCWSpk4YS5T3-LKyLfuV12fy9S_t6Y7P7PwJORzwX363iLuqVMK6Kuy9CghAuwMqGd2r7MPIi_BY22wYOmah5ntT0lv1t3yTCfVdq9xanP4o8CcjuE8",
+     "token": "media:11NF5WwhcuiitHg078EqocLWqPD-1ES_ZNTiS1YMheRd1pMl2uMvA3-pSNdMaoj-Nc9DDO8ykzqZ9lxcnLU8CwnfPXhdhrvGgvil0eG97K97vEO9GkL8tQrtTazw9u-dXfz0ufD499o",
      "vivo": true
     },
     {
      "titulo": "4.3 - Prompts para crear imágenes",
      "duracion": "0001-01-01T00:08:24Z",
-     "token": "h_J0EfwnPO4e8h5RGXhKw7Cp-e3p_w7ltgLdO0DgZipew61WemJsWIrSYMiWzcj8SElJonz_-J_ZqMuQ-NySSisflM4T_maIZyoUtxPtDdh5bbSVCOwCjjhGMl1iR6ezCuHuUJnak20",
+     "token": "media:OyHKDNs69-OZi3U9qxrjtBghwVkTAQntBjcGnmAJMLpC7ymn_AgGz9vuOXMNm-rHNxPHhWLQOce4IiJaA80iCm1IYEgxZCpBH4Xucto-Iv0lDJnqrnzUsDTMa-co101kvuejJOxHza8",
      "vivo": true
     },
     {
      "titulo": "4.4 - Tips y buenas prácticas",
      "duracion": "0001-01-01T00:05:46Z",
-     "token": "9c09GGUAXa7bZHMr4nfarG9lF6ec7V4XNOXTTZaKDDaed6klfuaAcEKWe_rSskZKaL89CvsRrjcJztXYE8Chv_7-M8cOhgjINxcSmt556efbWc9M5W3mQX2h12x9ClZbGSRUrlNe5Dc",
+     "token": "media:NLDvGcTDpBgiI36Q68_jGLBmqb3RM11QUneZfq47x_jxNvrj2iztt1osoory6pOHghHJcGWqLI1F6NQ2W8qoB5-9XiNIVsIeVyQKnhQI6FfgcuUIMVAzwHz93pOfmxpQCxbXBajLMn0",
      "vivo": true
     },
     {
      "titulo": "4.5 - Recursos y plantillas",
      "duracion": "0001-01-01T00:04:55Z",
-     "token": "B6_uH44rrXe3J2Q5Z6OY21YezrMJDROxMIXT5YkZ-RELmi7BaljDLK2U-IHXKe7JWZq4aPJViK5G9OoB05R0Ug3opS8GCMcIwyN7d0e6w9-XMUy4-pqPoxdSld36OYQWpgWenMPIS6s",
+     "token": "media:9Ja6ekhCQ2djf-R7HA_KI9Qk80faT4ACzrLQ8p09dsMVngCAU_sWymXcAhHuYnGi4IoCKqji0d1nJoCew8PFESI0PyHj4Dns-6eG9QfRbraxP7ZebKovYpnMhqIfqRxm9sGlsd9G0hw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-09-29T12:02:47.014203Z"
+ "creado": "2025-09-29T12:02:47.014203Z",
+ "pendiente": false
 }

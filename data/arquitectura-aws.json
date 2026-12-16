@@ -13,67 +13,67 @@
     {
      "titulo": "1.1 - Bienvenida al taller",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "YKp9kZ-9S15dx7XE2S31s7KEcrP8LblXELEq4Tew3CTXyb38Ggu9yZNT4H27Z_5k_uGzq1EUWjIzkEvCdsgc-dcJsAOXqEGHHcG1kZsiKh_hpBus6jHsz6P6bbe09R5lDvrJ3nZadQRWyVtdha5kLw",
+     "token": "media:uGX7KTV987kcSe0_mc0C3vbBfXwpyz9ob6dN0E2c26jT7WnppEI6PzK57pRkMPNPoKbK4TdXTUSAFB5x_z-APuLqSg2au8cLonxnoa_WGm-o6Tk36hLGaYCYBNSTufWnw8LPmPVkDR5dbJwywPVF0w",
      "vivo": true
     },
     {
      "titulo": "1.2 - Definiendo la capa networking (Parte 1)",
      "duracion": "0001-01-01T00:22:34Z",
-     "token": "afRw0GJKAniDDy2v6_FimQfDHA5akFQpN5X47YT5yuZ-FTIp6KxolAu-aF-p7fO9Qv3ci3t5a0c2rAxi00yBhfDvLEFVIZlECBs0pV2bHmHjLttYGHnQu9tLgZtIWOWOH3S8wd8S20DW2qdkirv_Lw",
+     "token": "media:bTC4lpfqdWD9Vh51DEbzlh8gWpEjBamlfPThg4ahUX2hIXFB8Umh6qhwj7DykJ60wFlLDvFPXHaN8ln-qVC_VILWAi1JEbKyRdFb25mAnP69jtyaTiRvoZ1Di6ixdUL8N0NuTSFMVO7TKpxGEYCLXw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Definiendo la capa networking (Parte 2)",
      "duracion": "0001-01-01T00:12:47Z",
-     "token": "ar8wzAJZUh3xEarAwJiu7gwmAh1V_NCegP_vkYCdtailnsi4HJd4JvUTZ0erPtInGVXtCVES84jpVeACL3YTlwCeHd4TcrGXdof4tG9ev4wHyaYpa6amPvBnzJi50uHOgmcYGr8w1DAgBI3nfh4drA",
+     "token": "media:HbIqMsyuuz123PKxRqEOFLs4XgTrtsyJFt87ihxWuQAfuX7OGvmEZwVQBsB8fkPURKfnjetHJXbPyKpBlIwlqAaOYFrMzSrDERwtb9P679VX4Qh-CnQFFFN6_UGmY7Ifjpa9W8Knv-qGeF8AZj3n4A",
      "vivo": true
     },
     {
      "titulo": "1.4 -  Solicitud de la VPC por Default ",
      "duracion": "0001-01-01T00:01:37Z",
-     "token": "3ZaUdWPf6w5X3eRqY1u_pviyn20S_AxGqLjF92EelqTyDF-PiPOTnEdWiKH-RzAFsIsRLFNyh85s5nCLCIGoqpZfkS7bxhOX8uUtsPbv7lIjfXYNQq4UDvjXI151fBbK-HZoJXcRAQcR0ksu00VsyA",
+     "token": "media:Yg9W4x__hfXTaEByvRh_bC8FLabdZcRZTfKvShTXQiO61fUaZQ5ssPw8sNnzHPVjO_a-SbV0rn5n9ZU_Um82uJjs_UymjJAboH-8AYhWOp5Tme0VfWCnF-mYT4hT7wrIOUIIpy3EsCOzIwiZ-IgEqg",
      "vivo": true
     },
     {
      "titulo": "1.5 - Despliegue de una VPC desde cero (Parte 1) ",
      "duracion": "0001-01-01T00:18:30Z",
-     "token": "lmPIx9lQUNFP23qgEwZqc-0Rp8HHis9I4n9me6zOgCh88hyHg9YUp0i0M2A18V0YtAmYgfbb6LZ-WrpkhHrTu0q1Yc9zscVC1RdNU87McKM8xD1CVle5B8cnahpviGeHPeMf07Bz0c6so0lGeUlDZQ",
+     "token": "media:jB6gt2r_Ej409pWpN8keZ_33hMrGkmVaf3CUGuHXqg176GivpG5_2v8MIXsO_s3u2d_sydffyECbg-gR2RDqkhuKDNZa5cQ6KUwztEf2XBSUFAUBaizmqC-dBjAfroRI2yjpqsROgEtIbrbBUU04ag",
      "vivo": true
     },
     {
      "titulo": "1.6 - Despliegue de una VPC desde cero (Parte 2) ",
      "duracion": "0001-01-01T00:22:40Z",
-     "token": "WFOod4nrIoPem3TONsH4760lkreCf2UvIG8TRsGFD0xOZhGp-H5M82F_SEeNlHBNim1eVe7nnrSAndq8Be9UVVo8aF80wm1YFhHCf1o5Ig2MZhXnu0K57wewcofI4UEN-t8raR1fZDIPW7PhCDtQng",
+     "token": "media:GVXiyRsbgso5bvthZ8MkP4VDrelPq8wrXHR8Bul2IzcS5QU19ibhS2rcMHYN4BhSjdAJo3kJ_1y0IX0qHnl6-36PhSmT1Nf9SSfekVLoFHnS0q_nODizl4GYhurBykVoIQNuvOQZeG7ExksOG-darQ",
      "vivo": true
     },
     {
      "titulo": "1.7 - Despliegue de una VPC desde cero (Parte 3) ",
      "duracion": "0001-01-01T00:07:30Z",
-     "token": "Bkh-FVSA1ZDOyKmBv42f8cM4ePQXSQXw1RAzcWNKRuj57rhxzZJwjHaI3xTXQeltIIJNERXLaF-IcIskbzukXPUHIqD7OoQscrtYW-jJP3OXKWinjFC__PVVr1mY98TeVzx-Q8POdmLtq8728U2FkQ",
+     "token": "media:lQAmDmAWVbWpukZV3GfrHHaokAtQHKEFC_9jypoFMj2s731c6rl2gqnanGigShap5tGQK50MmOXwH5vMouTjNa1SPIXb_TCQ4US30QT2VzVqnMSvU7pTL-pE6GJoiJIWj-uqJGmmk7PhWPMbAZgxKg",
      "vivo": true
     },
     {
      "titulo": "1.8 - Creación de un Nat Instance (Parte 1)",
      "duracion": "0001-01-01T00:33:59Z",
-     "token": "Jskah2K-TY8g7zg3ALCzLLwDcosF2_r3yoF-zoG1jdU1ohR1VuEeeIHl-DB5EvqJiN2-vNp74we7FSwUlRd4AnA_vU045JmA4xHR8TWaHEI2EvEXPns1BRod2t6ynqpWw8XvNaQgXWB3LcoqLj_zkA",
+     "token": "media:HtsnCxqzqRWo3NUJAB1IyLP66BeInxOHCrzauGOp41fwmOdlv1Y607Jmerd9CNv_74P7C2KmkdcEuNLRII3SUj0ibnR69eiVSMlLdRZkucFAC_ylhIz8ZgeS6eDFSEy6oO96fvWl2suddUb6wIVMTg",
      "vivo": true
     },
     {
      "titulo": "1.9 - Creación de un Nat Instance (Parte 2)",
      "duracion": "0001-01-01T00:14:23Z",
-     "token": "zQRvlSjFP2lxKNiaUCiAbT_wPGcgymNNd7jg01AAbFQUs8oIFeim7FH0soHk7n-Uquy-W4Urx9XfleyV0Mg-aFnphuOUxVTV5iJmPZyXOCW7FpcHE4iT4AU5euIOpT83N5CxQBMSXnRuWTAxbupv4w",
+     "token": "media:L8jTgYbQptIXEhtUjkxlGUAx-2S_26cGnY44fhQ6oVTv_o3EVam6BVTTU_-0k41YEmvB88QWLt4snXb92Lq3kJ2FKh7pIqEgf0e4WlC3yLtkPjk1NZ6NL-nDFPmYO1x0XLbwcHzQEEFOCDUF1cL4WA",
      "vivo": true
     },
     {
      "titulo": "1.10 - Creación de un Nat Gateway (Parte 1)",
      "duracion": "0001-01-01T00:09:14Z",
-     "token": "ovu9DBfOAr3haBYYtU2CmwBgHAyeVNLe-SrTDxKQyu7FqziyrEzVuR_Hx5dy40hvNV_7-SKmWOA8u4cVwlox9TjDHtY4rpoCZ1cijO1AL5iyi_wxr9dCSi8oz3HEtcD0OJfbtmrilEMsxDtuCDijWw",
+     "token": "media:QaaEJQkvyOVOD_-MH7kImiLTkC_VCxTcg8V9MHUfR9YeWbAIfK1jGe9Qtmdyd0ACHk4jC5A8XriwPqt7PvXsMlTwmYb0Uub_2QnQGGhgaQ_VYAt_Rkj8d-uDD_La9VlsyvqID5NO__b1sh6C771c_A",
      "vivo": true
     },
     {
      "titulo": "1.11 - Creación de un Nat Gateway (Parte 2)",
      "duracion": "0001-01-01T00:15:14Z",
-     "token": "yjchCbwsu0aFXWVg_rkVyDDIco1ayVo22RnwW1EtwW4hscpU9aZ2PBRIxHS9S2iks_JUeN2mVbvkdAq7BZUMcO_gkcpWzK1wfsKbx2DO1gV-ktrNcpozN95ZIKu0g-ArdOWsDM7kpXEYz6MIc0jsQA",
+     "token": "media:eo-PRs0UAlxeo444D_yjSgCK8PvdvdA3lKD9g4gZ5U2QSmO6WyNO1bTVgMgMdW5F9624EtslkDuZL-SbbrfLed8Pn822hU3431weyueOPB0-jkZAedJkzaj8ft-258IBaNte_05S6AJnZti5Q3eWng",
      "vivo": true
     }
    ]
@@ -87,25 +87,25 @@
     {
      "titulo": "2.1 - Access Key ID y Secret Access Key",
      "duracion": "0001-01-01T00:07:28Z",
-     "token": "SkyZKR5RhWkHNApN4btL7CKtOSzYi5CLma3z88OFurWjbMJ-A_gMOMnC_JshnU5ZcMRbnRDkjagmkQ29csJHAFlQyelOoVvT97i7NXB5JNNVOAGNwqJ6unQRPI3pgCvKkJwUC08YyQg1SdcZQepZAw",
+     "token": "media:SAA_zWE3sJdCO1lL4Zfqp9yOdxoU1g6aDCXD9idBKlU-ft8AvqLAchBzrbL42jR2AoHH1uYz791U2myjoIucmrhYI5c-MoNdzyFAzCj7bA1UsDfjNcCsDKb6psk_7JgW-MKQ6xm_q9X2A5lsGdralA",
      "vivo": true
     },
     {
      "titulo": "2.2 - Instalación y configuración del AWS CLIv2 en Windows",
      "duracion": "0001-01-01T00:05:21Z",
-     "token": "gwiuVCD1BmjAHqvAxxymAP1FoY44y5lasMMj3mATtsGGBdhpLnthfnbQpa6eA9G0BgHHsI7ZlQl_CqKIkAf6RLacxEsG89K8gg7-UFonZ0L-aolHqYUHUJrhr0V1sKk01z_J23ARlymoRvu5lpHqOw",
+     "token": "media:RCGsUrMJqySuMvUtIfJxWPvQdwJ-PhyUQTgMgGNhzIVX3xsIpbEULzGXT9c9j0aEazgdRxJw9QvppHSy28vtioFXuIAp1GEVARaHrM-_FE5CMcojzJEWq9l5iHeANwm5ZBDa0t9tttnKPZ96iLbfGA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Instalación y configuración del AWS CLIv2 en Linux",
      "duracion": "0001-01-01T00:07:15Z",
-     "token": "5vnvpOSPMVmbYZf5j6QYeotXT8m6duC8SjApezQDoDC7d1Q6kCd3Y4KeDp_2aESHxOXk_AlNgiaI396R-d_gH8vACZQCZjadw8D84F6VoKeJYbX5K4y5a2B6itT9Aw_8a5UY0Wi9ui4YMemTWa4U_A",
+     "token": "media:W6b_kjTdl9IHyz0mNw8te3NqV6m0YoXqOTY5NmNaAwa2HkwAAWWXBHcALEJ5y0-DxMk6rjse1ZdNTIrTjCMrl3L5gJWR3CJTQxTTRABTmNGz8Iq-YLYL0mDxzypd2VfECg8YsPdiylzYZGc_aLiyXg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Explorando comandos del AWS CLIv2",
      "duracion": "0001-01-01T00:17:53Z",
-     "token": "_ueu6Ly-K1Af2Y3UOSK--fu0lWb7LCEhY8CojRXAcN0O-1B-DOIcM1Yozb8cv5A1sPJC96wYR87DcM6udAwogLyAiLkNU1S_YDe1IkPe49MgpQ1tA7-zTqW2HUqrtkxOROzzIVOwt9uCcmXyLCq4Eg",
+     "token": "media:px83FJjzthBvIEPGvnUinRJH5ZYqyCA6x7_JRrLzFldadv1uhLHBWmb2jTP4PQRI7JRpeRuabTtYk32Srm8DBnCMa927D0hm1XgEzphbgZNefa3-b412Ez41J9voGKSdXOkOMaS_rkkVvWpkFB7oEw",
      "vivo": true
     }
    ]
@@ -119,31 +119,31 @@
     {
      "titulo": "3.1 - Creación de un bucket S3 (Parte 1)",
      "duracion": "0001-01-01T00:15:50Z",
-     "token": "WPCWLOsPOHS7QySvYKTMHcQLaJjTI6CaF_NWWRcrn70KniH9fmnjo30Is0WO4oTRB6IcbP3iCeWxUX10joPQ_81jN4ww9FYyAMHd12MjAvF55YKSBOU8S_5gkbbwbWtL5-GSvq2AFfToGNOGXVjWNg",
+     "token": "media:RIOdvWjQmP4zmP2wD_Tmb1-Vf_YhDBfBJOXTGM-7Y9v_SkVsyeKjxETEFvlSmZpgOxPG46793cVqhHu5tJNrqPQ8FqsdOxltcpdOmKjTtplAQVF5ygViL6a6Rke7IfeOuzIRpZXgjHciYSBxEGMFig",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creación de un bucket S3 (Parte 2) ",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "VRgbskBtxMd3FEqneTsGre3UCh_Ws6loosJkaXEGAh4CO_JijpNLxzs3mJ7Vmv3gv8qS1BGkrnDCxjj2dH19gG41AIrYkXPYo8XKxhQ262nJA4wzEAPmapDwgnvxVBvCX5QSulxHiXieZP7EmxBZqQ",
+     "token": "media:nKl-SHiTg0yAygYNmu3Ze7ICpTEGd3_teJchS87FL7L2mfmLsvWp9ebCZ5gFHHpaHNBUlGox8RV2y_h2d3fMK5m3PUAHmusffltS-4DpnvoIxysSmR3vYD6uSyd2woDQW7VPDklP55-BYzLbljedGw",
      "vivo": true
     },
     {
      "titulo": "3.3 - Carga de Objetos (Parte 1) ",
      "duracion": "0001-01-01T00:17:18Z",
-     "token": "OzwPXX3xBekdXqmTwBXiQJGR_zzPMsvE_yPGwNpZDG9qmnxqy61Q7eK_knp6DOoBKrMTg4c8lQ1hpXUMZmm-eobaG_DG-18QZuwtOeHvRZ8nq-8Np8xZ7hZd-4uhK1-pr008v-on0VQyk7-GQBMqhg",
+     "token": "media:1MStv3Ig8POjYVGt6kU7YmC2AoojsCWMY7iZgl-_BPE9XEzUt8LwesL1P2W2Rf3PsmCLQ968Ei1sFsBhZHBIEV2aZKRG745ycb6Zhl5P9YYZhJkS-fC56CqAEO26WdZ24gncQXWuttwW-87m7USbeQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Carga de objetos (Parte 2) ",
      "duracion": "0001-01-01T00:18:45Z",
-     "token": "NH9dE2ZtPza9wRTT4UI59MqdaHrT7r4I_wpTbFw6mr8SSfWxRtfs-Vx-x7943clyjmZBMT0rJ4mY-zJ-m2GTBqHeatTTQNDWnwKTcn5gFlVnD2LMESm5lPUYHSo12iRQAhHLBGPoob0MjaVu5jnUkg",
+     "token": "media:TIPKP2CU335bJ83FnVmxxsS9bPBDxgE78y2WH7kJwEfIpToLbtm_RPfEUt-Vk0E1b3I8blROnB7VgZ7KsX_WHJrT6vaFhqYYnfvjwY7H1LOiuEjPEO7TQ90IgyTONm_UGi3i0ckzR3hbndgDcsbubw",
      "vivo": true
     },
     {
      "titulo": "3.5 - Carga de objetos (Parte 3) ",
      "duracion": "0001-01-01T00:18:35Z",
-     "token": "sC0sjhneabqqXgF7aE-kqRL7ob7dIyTrsFJFnZXDylgirTBH0z1WO0TfbYvVscnacbPwq3SVcmdDiRUZhgwvMUyo2EeZwQ2kYeGGXeaohYRjhx4Bh1AHfKSHhm7bqWiuDoB1RuxELLeXksoehVUQsQ",
+     "token": "media:snutWVVXRQpCMYYNUqqdTVHZdGcgXyAELi3_RtoPXAEWAmQglK3yxMoy8mtItm4Hns5uaruaE9UPZBtlUtiy_ltLhmQTBDoVGhoThPpvwHpusahd9d9lvGQ14hzK5kc7mNLUFmGXLq6qJ2BfU2ejrQ",
      "vivo": true
     }
    ]
@@ -157,55 +157,55 @@
     {
      "titulo": "4.1 - Creación de un Key pair",
      "duracion": "0001-01-01T00:13:33Z",
-     "token": "bmcBB2754IYMgMPa8VylrVumMWNJxFpHQYQRyCDdIb2FwQRcMLeBSYtChBnuyw9a3Xt_fNAX1URaTqLdgZLlMc3c_AbPrH6gdD8fcXEW-N6hA0PGJYp64GjTg68264KFcRGgo6kEMHFmcr_YSMN12Q",
+     "token": "media:dkFu9Tp3bQlz4-sje54z0iGXCFl_DKIPxI026uYzLshWYVgS_c7uHWVZhayoYwvq5yeF4gHM82n03rn-LswrxiJvEwmaK4LN8Yjb92gHiVPugGee1RzqEqmrz1VK4XARzZVbvnxNMf2Yn3xvbeSVjQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creación de un Security Group",
      "duracion": "0001-01-01T00:16:45Z",
-     "token": "8xxxsBfJt9RYwES4mNdjYcxrO_C_WhyDhIphcCV3tq5rdpyNrvIZKRHRbwOsbMsylAenS1enCrxKB7L-nE7JUErsjH2f8ERcXzN_-mkqW_8UHez6YYXEFDto1xz9ko5uEDN91RobIAV1xJUkOVs7bQ",
+     "token": "media:idbRX1dXQZ6O3HHardxiX4hNZlDVG3NxaZSkbhz8U2V_cYa27NlaLB5l9B__fceZknBIIO1ra-IoqJyRSLiI7G3sptbwrCx7xZVw-IDSdKEFNQ6ATq3PcInaL2jbFfltSvzfCWbbZcUhrovEmzj-FA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Creación de una instancia EC2 (Parte 1)",
      "duracion": "0001-01-01T00:15:35Z",
-     "token": "ajyg2layJg4hQOjfgnAgaYPxdG9_PP31O7WSCxpYfH6py8ZKYMl16r3oRBqXwKVjcGnhDjwu-0MWeLyOVbT-vakZNfU8hOMB52wHxNioKlkOHKhs4GXx_aXGLMqlcYZIrVbYV7H1NqT2fNCgBhu4iA",
+     "token": "media:gqKUYjNBVjpG-0TmL3DW0mZgk5_HajGSMaqhN6-g8-dWyj1gC5tN2UHeKoT2KUnu9sNN-NZihazXQL75U0Icx-mK9kuRNFV1YRN4twWz1tuvgDOI4VD3kRjt40dtJB_qqZX_bWx6T6tByTPfdYeqjQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Creación de una instancia EC2 (Parte 2)",
      "duracion": "0001-01-01T00:09:04Z",
-     "token": "7GNKqtRxWX9h-aviHkAOM7kHOlN24IUmJYkN3LkPF0ROR7ZGGPUFuo1LnU4T-UYRpRINYXgeFK06OD8z310Kmvcnz7IZ4HzlnWn_m41tbx3ti0a42PspuixImyQ_3ChVWZLKH4egtIB7AjvLXHrIUQ",
+     "token": "media:uTqP5Qgzo56QJ7Xb8jQhP2mtZKAsRdpovju-CvjeNxSfFeIl8GVSkBBWz1dM0sgRkDUXmoAwwXHoEmwS5xadh4ZOiqoakqDVP5_0q-ReOJYFUQiuf5arixMyQjLwDRZzMUmmh59dY35a68E6MdGmzw",
      "vivo": true
     },
     {
      "titulo": "4.5 - Creación de una instancia EC2 (Parte 3)",
      "duracion": "0001-01-01T00:15:23Z",
-     "token": "vLLHD1YwbArO311EYNgWbnvTU5c499u6dQluaLwv74nAgiqE2u051dBjnuJ5e0lbWgA5UTIXbTZZq5My5G4Zmh2vOUgKJGSGsXGmYCfIsntOWN47CnmhxeqwXsKExMXCysHF8tcwjOS3_yYXmIxzcQ",
+     "token": "media:9N7ME93isanHP6z2zeADLEnWelLTU2RsBdGeZ6xpt4SAhNkzXNi5-UK4mhDo0HCccLZL1mtEPkfm-TfbRUaBw4txSN-4mA3MpI3z79r6hIbGbpzEZ35E0u48nkTDoiqWGZK2YZs5EBSfiQmXN2gX0w",
      "vivo": true
     },
     {
      "titulo": "4.6 - Creación de una instancia EC2 (Parte 4) ",
      "duracion": "0001-01-01T00:16:06Z",
-     "token": "XiGKnyng3WC1-AMKSHsgELvC1vVNkUIk34KPmdYqDO0mUHLimrsGBGsQTYhm0qLMr5z3tFDCDmF1gAD4YsjaYwPy11yBW2ocjjn8fZO3PAAgzWMY-X6FwY2dOcFVHzg7vM01XhweLMpfpPr4bnQuwg",
+     "token": "media:F9WKY3LSkpRjYvg5AItBxF-UwM7z2MnTrocxf3Xiak9_xOsBEPF2MSPZ3yvDNQRjLmb1lIqzzS1MXC6d-k2ajjMi6jOPlXIdRXqZ5biOveIp475BVQ7yy7CAFOA0G0xtDLq06glpbzL8pfiFEKi0uA",
      "vivo": true
     },
     {
      "titulo": "4.7 - Creación y montado de un volumen EBS ",
      "duracion": "0001-01-01T00:21:52Z",
-     "token": "TBYdyCu7sWVQbsYDfcYj4urEEN-Q4f6BrGvD1RegnS7FH7VVenZpm92w1QaI40sVGsOJAQyDTrTsNmvP6OaDdHDzG8Vfzt7VOrnoJzNEJWXstmoyvOrkbjj46rH-fkpsIBYQJmzf_hEviPg5GQOlZw",
+     "token": "media:NVeLzikx71Ax_dFF0lYgUWb52Mc3diO2ismUYGGPMnZIubZYTZtI4_OVIMsCsisl4monfB9j2udYCpxd3Y9Wtvxsa8oReGjpVkveujA8WiPYhymKwdAfS7EcL_UDNPHsSLcLdSQAH8oIFPAkzs_-SQ",
      "vivo": true
     },
     {
      "titulo": "4.8 - Respaldo y restore de una instancia EC2",
      "duracion": "0001-01-01T00:16:28Z",
-     "token": "RQ4uoRZEcpOVaYUoq3ce3Hj6BCMh2cymnU0oVzNwAjNGMK080AXw_ocDlh6L4II0Yoq_JiipRHn4doUb1ItqSIC7iCs-o5O0IIA5FVk3bvKNDJHo9ZHxec5OoEiTS98UoWEA7zRInyR9gDc1uwEJ3A",
+     "token": "media:p9S05ynCl_2o5Bhdbmp7Aq_itkubzFDNXUArapqtxPLnhnKFDZFVtsCHjjUIX8uyE__A7weZeEztgbfcsWMRtn3fbVCY81yeE66-vdCj4M2OhjyFfViUoQPZj1Qr8jIvQkp7swoM-4OCKyMj58exuw",
      "vivo": true
     },
     {
      "titulo": "4.9 - Respaldo y restore de una instancia EC2 (Parte 2)",
      "duracion": "0001-01-01T00:14:21Z",
-     "token": "tQ7Xp48aNm9MOHlqCXYta6U0xZxsvjR3rVmovyZ8GnTZPBC_PT0F5GsEvsa6rH-nWhiQHkvD3meIxw_YZGIoWu3w48eK4GN360_lckiI5g5_CVu8h-Jcn7yERtU2DFONoBTwIHuEzb3iFSCv229rUA",
+     "token": "media:xjgnPElwTtguy1W3Ns7kDNYVUtc94AIRqQDHl0S3N2ar0dn8ONvM_JziDtaGabKgrS4hqMfVP74L8H81dKTMtnEoZSdyP2chgwbBCPsIe_UrsYynp6gzB3YA5ZB-1T_ICtzYTDm6UKAa6dFulvsilw",
      "vivo": true
     }
    ]
@@ -219,31 +219,31 @@
     {
      "titulo": "5.1 - Creación de Hosted Zone público y record set (Parte 1)",
      "duracion": "0001-01-01T00:25:51Z",
-     "token": "AAxFEbkKlDSD96QwEw_hrvlpEnGVNPZ3AQviDmsbZ8hUTu6sD6tTT6Pbl_B2Cur86v5uECwjui-i6gro3aV8Rh_Lnx30ADJZs5KFKTfe2uWOF1OXA5xPegkpiB55wRPmwMOnZgP6J-yEcjmGo-Tsjg",
+     "token": "media:71V3kpFO8b9zkr8ZDLbUSfxSXui4pb2oxH3w2r4aD8KQCTTEkxHMCvf6-48Kyh29e-gwumOnF9JZcoPzYHlhEE5nsLennc6Xk3jWI4yPlyO0B3FrMCerp1S_XOwHiDEZogkU8lywiSYncwjwxmwapQ",
      "vivo": true
     },
     {
      "titulo": "5.2 - Creación de Hosted Zone público y record set (Parte 2) ",
      "duracion": "0001-01-01T00:16:23Z",
-     "token": "UuviO6jml0LNP9rSvsTSyUGkCaEhxt62XZOPNVLZneSgc9OqQyAupSFoD1lBhN2ricphIDzi1vILv7ZsFUDxWqnf7oUoezW8N8DUszbw5ex0RwLFdj4863ih7PpTWyd6sy-8d-mIg3ADkYY1_avRcg",
+     "token": "media:ZvhEF8yrtJLV2B-RSGkSXZp57hTprEfdkiX1RXMf6WoDFq8tkgVD-NzyR-iS_IxatuhOgs1VN8DdKsklgcSDQ06gS-4JU2MDJa4PyLrRUWBlaC3aQ4OjMFMmr1cwx4ouq29y3Wp3_nVnStkNDKGsQg",
      "vivo": true
     },
     {
      "titulo": "5.3 - Creación de Hosted Zone privado ",
      "duracion": "0001-01-01T00:05:31Z",
-     "token": "vMF8t4KbapF-UlchUsjTxWG4ZZQ3_-PARvHIe521vKCowh3KL7Umj55gjD9OJmMis6ubkGE-1A_fWWds1kP7YT19IN25g9C-QeOW8c-CuSqbB_jsI_IcumnK11ba7IcOiTVCNpjsy9oajKPlLO2jdg",
+     "token": "media:WzmqAyZCPU-3RqwlpzcJdDTrPNxeZl6WLQwoO6fR51o85nG_GgPtr-LM992PserkSqIAaPBYJKufOb5QMzvaH2iKBl3iDZuQguiH2vzSfNkFs7XYct-8RZDCoDqYdYTMi1YLtNq7aBqG6wNoIFAzQA",
      "vivo": true
     },
     {
      "titulo": "5.4 - Creación de failover routing policy ",
      "duracion": "0001-01-01T00:25:37Z",
-     "token": "SYa9a6TW_OPPaq9XjSr__iLRvvOVN5aDOJButg4tvZY3TXebLIihtLaudH0FbPMGXK0b3kVMqTTmQDCMJPTYjWpdUK0nSCSkO43jH2Yje6Cu4-rOnicg4a2f02jEJtdREVE9UWx2pchXWS-ncdz1lA",
+     "token": "media:ZIOGBUHQlSaESZC-fUmMQ6r7mnJivMX0U8NfuD6dLpvm2weVyvWU76pYWmwfvi8Fk3XV0gjl1cq-8s5zW75MKSYOL2zSFpMes1WTampVMff3YT0QxrfscE2z1hD_kvsF2G71qIqiY7VcIcazmJ5z6w",
      "vivo": true
     },
     {
      "titulo": "5.5 - Pruebas de conmutación por error",
      "duracion": "0001-01-01T00:07:29Z",
-     "token": "tyddp8Gzqsaoif7ZA24CqAapIN4l5kYX8jm5w8MG1695GoQbel5Evph8TMoVx92nI2i4v-W1KQCGOV31ixr6ZbaE5ijjB86xC49DqNYlu1lfHZTVenGCiF9kw3wsOz5q5ngD7hWBBcmD5zz9biJslg",
+     "token": "media:k2t3HaJuhFpNWQVwbp3kHr1wOnmDsrwLM7KSsWM_JNvgn3_SlKRbbQD02niLB59jK-4aDCFlEQ-zXGAV25TqCvGZl5c545zPsvYwGO6HYnoFrLxqsP1kuxrD7E4oV_rWk-i2P6R_apNPTLwqDBe28Q",
      "vivo": true
     }
    ]
@@ -257,49 +257,49 @@
     {
      "titulo": "6.1 - Creación de un Launch Configuration ",
      "duracion": "0001-01-01T00:08:32Z",
-     "token": "RwgOjvpTskICiFOCW7NWJrJrZ7GaiZCnR0m6Baggk5yJ2rT0_aV6vHtvsuV37a6UFsGBGsy5Fw_kdBk9hO8DIUlDU2XepSSGCiGCJoR_cmhpxKEWon45Tq5j05Uso4-HyFSAx7BWAnDZt4T03iqR_Q",
+     "token": "media:IQVwWiap3OLIBBajabnIV8LwrhwBSoVYf-IaQNtU6FLoTQtwMJbj-4wEQZX7hVE2C25yGNmd5NVe1TqDND7PB4p28v1oW6zAJEGI9WjGONxJ4Ksh4kXQj_CIEcsZANmhiZe4hO-ZfoGl9yhkzp2VeA",
      "vivo": true
     },
     {
      "titulo": "6.2 - Creación de un Launch Template",
      "duracion": "0001-01-01T00:20:28Z",
-     "token": "CiS1wEoWDRRN7gztyU2lUifIC_OpUuqzX9Z94rnb7JQVKEOo6u7krG0rtOaln_S-OR1ezdMCVgIcwJunIbguD_MBGX8NORNjrYd2OFyuvSQxxGCIyvuHOwXkJ1Q7GIjZySP9x3wztg9yg45jomDi-A",
+     "token": "media:-E6SEtHXuudD6z-zMVkEuwbqpdB2ubyQiYsLh6b6dFKV5PPIatv_xLxIpPpzflo0y2NdajpPETBLAcNurY8WqCxA_GkvKdADWuH54WsS2bLgUTAUqKIsB0b4v24lpQO8E6FEItM9rXkjZFcox__CkA",
      "vivo": true
     },
     {
      "titulo": "6.3 - Creación de un AutoScaling Group",
      "duracion": "0001-01-01T00:15:37Z",
-     "token": "Q1nWfpxZxaI0kZGuDxKIMVHztDA7eYvZSZDRnqAEvWOvGExYfd6LlFH1XcHEWc3mByxChCjo6BCRRolX3RCUnLAP_-KSEna6-DjC2bwE9DY_5BGP4GvYjTywWxJ8tHqv8kXpFznCMWCDON11WD86cA",
+     "token": "media:54JSog0qw9uMH8uqSRCtTV4r7VS4wl5717wmzn_AVGkcEWqd2M4DNL7w_rCXy1Ybd8-LLnowRH14H7AyXwMxYT1ZqbNFEQ7Skhc6rUvd4IYzLfRqkbL1pL3lz6wcMQWf8KdekxscADs1xNBlEyUsCA",
      "vivo": true
     },
     {
      "titulo": "6.4 - Probando la escalabilidad",
      "duracion": "0001-01-01T00:20:19Z",
-     "token": "_891Q-TGoxsqn_z810uZNv3Dx6Fxo0h3cFG6CBhExrJ8VlIT4YgmU3k8Tv4rXKyTc_OUldr14jnqflwbpUameX-vRDtf4m0Xm9k1xsBfren7wQaeckQcJk8y2S1VJejbIOs7ysU0GluewrJMJM6ALw",
+     "token": "media:CvwfFwqTOzgWu6y313F_sVfD7l7uUKqLyi_kNPOccjktDCOJnDZvoDRegeURjqS96TYCHzUzdZsW2bYK7Urw6xBMy6yLMfXM7ZCuHwssTe_nF2cL7evs01YTttOus3o9DV2D6vdvln0bZWGWzy_DFQ",
      "vivo": true
     },
     {
      "titulo": "6.5 - Creación de un Application Load Balancer",
      "duracion": "0001-01-01T00:06:22Z",
-     "token": "Eck6tolHkqtLfNuDEUx1jaCTPv0MnA13ZRNa08SdVK1nxfdIHyTckR70GdDCfmnzeCKE1k5M7s7HtWf7Gxd0HN9a94VnvvnSHLnp1BEIyEyThdXDNt1DHn3WxWQVWncCYjS3KZPWPkTaGGv6lcCfZg",
+     "token": "media:16Z5JGg67pSsMCTdxOKnRORFEtlGzCqwQLiT-SOycIk7ll-Mj0c3v1Sr-tgg9UTDgdVz5c2uRSDcrCxmUGF1eo7C04aX-FpUwJA-xQ5mcn3WSdW8yT5m38JYgGaSv40yEyoGzAqSBq0AHZRnY7gXtg",
      "vivo": true
     },
     {
      "titulo": "6.6 - Probando la alta disponibilidad (Parte 1)",
      "duracion": "0001-01-01T00:16:33Z",
-     "token": "nzSjYSCdIcvfOhWVf37WqojOjeiwfz3PLGFqY25KoCMJni40pxku0bDo_dhARgZAu8qbj9WOzeX8kUGWgSFQwkN6hOZ7K5boL3hkOxLCFTYPL5vrgZUMZZvv3o3j1K73F7k-seSL_qpjq4BOb06NMg",
+     "token": "media:l6HBTc3p1vHsQ1I2UW5-SFB8OetbUge2b4ome7z9QO8OUUJFNC-pUIOnuBzmJk-rw352bm-fxRyhJzOSueYXwaHSqTXoyMSdD8AXhZe0KpDTZKGM2CiBB9CpKqnLgFdsbUub4YQJpyA1tG3OKc747A",
      "vivo": true
     },
     {
      "titulo": "6.7 - Probando la alta disponibilidad (Parte 2)",
      "duracion": "0001-01-01T00:11:41Z",
-     "token": "x-4gZ63k8MduoPYcXSEfbsjFmci_D2bA5Rle5JtkzmIbtOpojtvXUx9PZlJRpTjPLTau77GqAYgE_4vBnez-p9MCWmaqAGDbq8V96T8uGrWMX66AUZMFQ4saL2g2qVZcDO2Mg5ZH9weZRqSNV6esCg",
+     "token": "media:-doVvhU8eR3xvrYMsLLzSRXRL8-Zf2mMq_LbLSSYoVhlKZ_4NWuV-NVdW62N5lpy5iHDlN10cITsPqpmoBYUq0Wcb_FE-HbPlz0fbe7GHZb7A-QPX1FppLu9TtzPNeJC20bC5FaozlmjYgM_HRyk-Q",
      "vivo": true
     },
     {
      "titulo": "6.8 - Aplicando escalabilidad y alta disponibilidad a nuestro sitio web",
      "duracion": "0001-01-01T00:04:35Z",
-     "token": "tk1XjMIHbtVbbh_TN4ijy6NwTLOTM6hEmRufktATOzRAMFI0GRLI_0ATs3YKbBrXno8h3kejLaBUwX6TJCM2gSZc-3hE7aVB2cNVElWhQDsPVtQ4Zjw1wACuEBYZsxkbFVV9KP9mHOYRb0xsuvrEsA",
+     "token": "media:PbY2H_4RHld9Uzq8vkjmu0cbIhz0QuV8KwwzaMX_-xeBnb7CUs-rFJwi26uWNAukJQJFnuf3uupRC2n_MpU5DKbTIHUzADMuvxUovPaQ9berXME8vgNG2PmHEiI0-KMfza0R6kpV7Qns2uo2mhh33w",
      "vivo": true
     }
    ]
@@ -313,59 +313,60 @@
     {
      "titulo": "7.1 - Creación de un tópico SNS",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "urCfCIv9xj6FW5XjV8SlGolAKPqTKA8X1hJqHXRPFOwphMgUDH5nbSdDlBNzPxY5O3WNXJLGGTEiyWj9ofcG-Ph_g5zsEksPdeUrY360h7X6XQ1nkNLJINpBc9VZW-otQuG0mTsSypfXQ1y65HsuBg",
+     "token": "media:6P3dVNI-W3GMV8QcF3SkjbCVtjF0Ip3od26XMdYgFRMDIJjeboYrgGgTdLEVv6pnLgjoavA2P8ShdhD5DOPhQJvo7aIzFqNAeDStXRsA38-pyG54d9gSLWc1RHEGJero12-f7cmPc7hWTO5v_mdzgA",
      "vivo": true
     },
     {
      "titulo": "7.2 - Creación de métricas en CloudWatch",
      "duracion": "0001-01-01T00:19:18Z",
-     "token": "rdFy0v5F1rSF3a-Qo3sgMt5RTi8GO5Aekn6ZmI2RixGNRZfRa8i8DzpkG3ujQs40sZsbN9QVJKC83kkyZYBTlCXHIfNoygwal__mBAhDdx85p3NDKuTbrzxoUV4eNH_9-3sx54Vt_Og_mnioFO_43Q",
+     "token": "media:ffDPz593Y7dxt_upr9-5eoSWWYVdGTaTcXFanm5kVY0Q9TKhEoOgh-iYJ6HC3ZHi7_BfxtRlc5h1FLRJ8KMBBP5HX6-2nC5mszuBHJAwVlPGx3kRaamAsiI41wXFIO8-KQf-g2yCU3W5jsNBJl1sIg",
      "vivo": true
     },
     {
      "titulo": "7.3 - Creación de alarmas en CloudWatch",
      "duracion": "0001-01-01T00:11:59Z",
-     "token": "8mRdG82M0QToTirEW2ZGMeTq56bEdLYZFqMBin8_RT1T0UTInbgotS__q37PrjVbVy9wg39Eo5YZdXeqW4P_McwnELVMrjl6_Dw_SXMOFTDS9MttzsQpQuBvNQgmGO_KDtgTHnRBfvjbif9vY5o77Q",
+     "token": "media:UvwfsDfM5m8pn7MCRuhaE7UToQS9kITfAO8o7DZAZJAnhhGY_xoNrdCsxLYSJCrbkIfdW-7-Pzz879NMVif-6v9I6tHbZyCL8vfIC7cG7mlKqh2LZYW2vgTXwJHtadF1lxXHn9X8UjLBq9IwezALIg",
      "vivo": true
     },
     {
      "titulo": "7.4 - Creación de eventos en CloudWatch",
      "duracion": "0001-01-01T00:14:34Z",
-     "token": "YlOFUh7Vhc3GjEfq59OZC6x7cQInRWYRJSAxIIM9DH3gr_Uq6MomrVL3Tz3LWafZGKdi0UOED6qTlmUA3G27RSY2VXNlVzJHDlPnlVme5tX1_9NlbCzDx3iNJtrB9OPak6KR3-x8L1VOZS-iHCMofg",
+     "token": "media:qs7AY9puEP0-s8pBvosf5-vQxsZaFVibUrhPZmaZfrx2QOi5ol2mVGSjjZ1JZrvDdp6qEsLfXirt4E_WoZ7aJaT7nJIUnpLFdOavppUa1jptcHKZX82PnA3ewbVvnnewM6WazLmvHXst872nGnZT6Q",
      "vivo": true
     },
     {
      "titulo": "7.5 - Creación de un dashboard en CloudWatch",
      "duracion": "0001-01-01T00:16:14Z",
-     "token": "xJyR0LSMoG3zHKh4XhFWF9iJWqA1gZBrlh59yFZpaqzck5N1rWTfm0ue30SgANa6TzzCFWKbSJjCcb9Zu-n-vzH28jG2wK66wqJcx7fqsKEEQWP7UGqiXWOG3H8nKdyTZ7xk6FMhAIthJAfnfIBeXQ",
+     "token": "media:4JAtLJJj7LmS9IlLEuA8RQxe2VxuvQT779DLn_WpMRQ6pYCdvFZn8dxCSjsSFgrg1tYwH2Zj9fdecc3hJJBIQKsnUNcXo7X_fFEMSgdCaQa4CxJdLWRZhf5BisAV54ZT5C1fuqHFj-3bg0cQ4IFp1Q",
      "vivo": true
     },
     {
      "titulo": "7.6 - Analizando el historial de eventos en CloudTrail (Parte 1)",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "0jlvK-rcD5DuYCvXfXoqv9vJPaNz_9Xx2hd4tlPh31c9l88V6ijdw2vtp203lxa1ZM4u6hx5_1x6qGWeDWsCh-c6BVcQcJKOJmwHE1ceFsWNn2m3JchjGARY8siA1iSZnVOxAbVkkbKitkYNpZ9fWA",
+     "token": "media:3Qu6HeRt1Oo1UJyTkUWpOoaW662ev3M8wvuWeSAihkObfTbiZtaAcPYvaPWKn2bo_clKXMjxeASn1G1kJplLPQksXrdrP4H1cN2GZOOYVkjhDUXv67CRtEXex0urueqH1UR0uY2SSFv3YWXuHzOWRg",
      "vivo": true
     },
     {
      "titulo": "7.7 - Analizando el historial de eventos en CloudTrail (Parte 2) ",
      "duracion": "0001-01-01T00:15:44Z",
-     "token": "OklsBB3MqKY-irxHgbStMdkvjehlNp_38q9ZD7kruE-Do5GyfuKazxloEDRvl8gdRAYOJvSHNvGkCIYU6gNUDhQa_fTlJZ_D7Ir9DmTISsBaiuYpo_YW99dhjHZz0wNnox-ry_Toq54vrOu69ECrIg",
+     "token": "media:owzfYNO2Hskp0SrhYUiNku-GCt-INbNMxNl8xrEI_EtRJJ9UjG2UzyJCHduC3ELeT2fdwN8-Kma93cGiVeMNo_3SeUYU9Q0uQPFVfa6lPDHoGtoNz5uRNAyW18y-4KsrOXWdl5FPtGY2195HbAeyOg",
      "vivo": true
     },
     {
      "titulo": "7.8 - Analizando el historial de eventos en CloudTrail (Parte 3)",
      "duracion": "0001-01-01T00:12:35Z",
-     "token": "AZS5-FaofAgTo5RliIxNpTfztgcFxTl1Dd9zZ1YxBz1cVpvbR_lmxphbfKLckRiVzMQgV6np5i9grF3kwHwT-BtzfnLzrbuW3N7DSg1wlbWDAMJ-KzZDgiNZQRpbyTKvpxZB3zbYIhvkoPTiw-uM-A",
+     "token": "media:uLZe7BqfkZOGg2RX8_5rjX1v2tWcohlOjPR2_Z2mrolurHBbAu3fU2NGrQpIVBkz1HkQxO8b76s6WGIJKk2hVXFa_TcWslbFNYmogB0dHXOEXWU9mBoYQkq2IYQix-MMDlHyffelXgV-TgNoJ8uT-Q",
      "vivo": true
     },
     {
      "titulo": "7.9 - Conclusiones del taller y despedida",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "C-h9dnzgaOF5JqlpXtp0gB0MofQyssWgnwwsrqYd-g5tWVB7vVyBT74udrgmB8Iq-Pw2aAzTFvw7MtczR35G9qdiFhEhz927aHzWCbLkSLqpqsc9oxnDDRyZqiAGpvzzBEpTN7Vnl0l-Aj815Vn-Iw",
+     "token": "media:jkGiRPsf2gchu5ihh93gw-44yDY4zZRJCVZ4SMgE0C80ZV7RN_1aZP9gLiF6j1E3d2npTUYlDxZHIK-btfHx0E4VTbzMLdbUNKIHFZy4ysDmxyX6xZevDst80Nh6fUKXypUsj1aGI1hhH0ymsRfphA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2020-11-25T10:47:55.415888Z"
+ "creado": "2020-11-25T10:47:55.415888Z",
+ "pendiente": false
 }

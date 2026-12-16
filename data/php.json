@@ -13,67 +13,67 @@
     {
      "titulo": "1.1 - Instalación de PHP",
      "duracion": "0001-01-01T00:11:23Z",
-     "token": "nrLFMWdS08PCopD_jVgA49WwUSJKSCGA48xW40aAOVAk5wZg-X8zfXhzdJodmsrHQ5jS7ypaH1lEMZJc66M015T7reonmQtpR_fXDOamWd4KZUWB7tfeQYMW6TtrWTSTUgyN",
+     "token": "media:F_dE1Owcf3shIkwoy38YXIZFGzPKKm22FVGpot_Y3ZsvdSiXKVouq4lKnQdgcakQoLp-VAUwDZf_WTxXigVq0Cn71od1L0D-UBn7srPURi2wdibvnMuw7JbsANK7E77JOZVD",
      "vivo": true
     },
     {
      "titulo": "1.2 - Instalación del editor de código",
      "duracion": "0001-01-01T00:06:46Z",
-     "token": "QviIwom8Vfc8ut0uyzYCsEI0am8wn-QIu-5SU2WzduWmsRSBPt2o8QX98IutvpHsRy_g7EAEgZtZ0n3wbqsGW6fFTWdqa5rc7clzci8F9mhrxGHrJA8momasGa1Gbu0reKXL",
+     "token": "media:kN_DJyKWxHqaRgA4h57mIubOGv-fQ1gthz7cJ8p8w-g59DBwDRPKpjZIG0wqUK3PPuhZJVAPtQ-5IXzESZGJ43MMfKbtlS3m8508jA4-muAKc2mPNfUiBw5JRSKQoLHPRkcp",
      "vivo": true
     },
     {
      "titulo": "1.3 - Arrancar un servidor web de desarrollo",
      "duracion": "0001-01-01T00:06:29Z",
-     "token": "11I6LxprvoDcqFFXuw9mv1_n-QgcDDvnJORyuzpe1Ffg0kGTbl0sO5j8H7Y-h20eVUw25AytuVjboZX82YSSoJxTIviegLSYk0KK0asD27AEPr7shed7ZbAE9NVGq5q5T26P",
+     "token": "media:QZD-iQIpp1fu_dQEGOTiENIPY3lI1iC8yHcjVSqd-8tXi6Yyvmcq-gq32MFdn_Pfw4swdIFLOgpfXzfh_Z79Ork9xYcEj8OzoxrLNKnJnaZ4SD_aDEVRkckAf63aPKP2rIRL",
      "vivo": true
     },
     {
      "titulo": "1.4 - Tipos de datos y variables",
      "duracion": "0001-01-01T00:07:15Z",
-     "token": "O3DCkmgj9rwe8OXqPzAxKcEcl0aNdk3niBdimWxXXgchTE2KguBdyfCflPfwBUNXFUw_JTBLOwKjNGerv447IYVD34rFsbij1BhKuTJ4E4Z-H6m4WW6YhLTtus5NQIlzl93y",
+     "token": "media:x6zdjEOtlU7iCDQ_JFIttOPG8gBBplJihfWnFRcIlL4byBJK92T4PGxmWSo01-45MUIhbmPKFBprqyRW1JQHptYwkS_Ayep6EIpEvwKnqL3Tbt8OP0wXk2wR72TKDj5srqdW",
      "vivo": true
     },
     {
      "titulo": "1.5 - Estructuras condicionales",
      "duracion": "0001-01-01T00:06:08Z",
-     "token": "cwNn-1f2UV39zBkgYrdwjSBl9Z-3AlSrVj8_iKWGhmPLnXUPP9cFmo92Y9bN9blmJepyFhk2kA8psHADsOF1JBAnvaGm3kmxIhkDO1lWePbTLUgwA5WALJ898uPYvKxuygcz",
+     "token": "media:zQSXEIcBYhRdk0UojqkTX6hYZKV1gzDy-MJDS2In8ORSiYUkuxgOEQfWnDEEKHtZM3-S68usWUISaXacIGcOF4qQM-MJJebvmHB04-NwhrSPWkfEw9BHcIRXn8-M5q7M1ab9",
      "vivo": true
     },
     {
      "titulo": "1.6 - Arrays",
      "duracion": "0001-01-01T00:12:55Z",
-     "token": "6vZUC7dUWjsljwXpJHVGquNMplkKlkahKW2qMNSoVjnOn7ZTDg6WJUqzBX5-nx2TvABeHsc-CRvZSa6aOyO5LMbRNpPsgtCj7laNeBaJvU-ZqvimN9k3c6z5tjnhTGdsdZHy",
+     "token": "media:2C_aAq_vlt_1zftHInSugvMQK5xArWtB7UUiEuMwX4qEwOC9tSo6jMKIKVivbYLXXMZWKVsGwTXBYM156VOZRSXZElKpEggGB5J5TdRX0C-0srvlQe362pNmXwW0p232xkVY",
      "vivo": true
     },
     {
      "titulo": "1.7 - Ciclos repetitivos",
      "duracion": "0001-01-01T00:15:34Z",
-     "token": "R0behvt9H4tyZdUX9Bi7Q56IU-EtKtPgKh8ggJydicyw0gh474H4PMjWHRFsuJcG5zdE8Sd7WqLR4PRTbhV78Y3Q_WsnpRcXQCFVFdjR1RN_pLXM_0hApEzbLEqlwH15n625",
+     "token": "media:lcJXbtyb4EVgCyewQtnYHEga2kBVhubeAz04bIAJbzNW9orVDyCBLqQfP1FPv_wQx9PLuRTKrDig-h25qTwW5EnYJigXpRqsRFX44IxZVQl4uz3d8dsdCxLVUayLVh5M_CP0",
      "vivo": true
     },
     {
      "titulo": "1.8 - Funciones",
      "duracion": "0001-01-01T00:03:51Z",
-     "token": "K5UT0S4xxzUD5oksA70lxx78Yf_vnWc57w-cTSr-0-zy5xHwAnDOV1uTlY-nlllsnNaexuyRIdTXqT7tyFvPJM89mSCdeuLTUODwtMyo6fLgtpCqYCreN7of1vQvUaZD20e8",
+     "token": "media:quv4tXP3N7t6wi-5m9GIgSJX7oepK_txg4qy6V_HoksjMmGFHphoSmGOxt4hWa1C2o3_9k3maH6ICk_K4qRNoLWyjqYWwXQh6SY-yULu4wRUPPcDf-G8mqDQpGywJjvTh8Cv",
      "vivo": true
     },
     {
      "titulo": "1.9 - Funciones para filtrar arrays",
      "duracion": "0001-01-01T00:08:49Z",
-     "token": "POItOH-6bJtsVSGILrxM9Ndgde9NNiEJfQ1M0nxSLEZTmzoeRsjMd6v1yq6uH05H0bwI-mPjEJblvv-RjqhczQ3jH1lbqo_ibyQ_KXuKfvnTQ0iNi5cmeP2-6OwN1CdfLVUk",
+     "token": "media:FhTIThDbAqwRrQ1LZm-DQ9EvRuiDTSq0NhfNntyLtix5ppmwQ-u_rqCtB63kijLqMuSt_sNGjn9fGeW0gxcp8ZFKsKSqjL8dgVewaoRPL_n2Sa-5qgDY3_fh2g_ne8WE7bGj",
      "vivo": true
     },
     {
      "titulo": "1.10 - PHP y HTML juntos",
      "duracion": "0001-01-01T00:09:58Z",
-     "token": "nOIPxkOojg66rXLL-AZiKPrw39rE6VWljlAX_R3iTvj4Jr4FEji6ciMJJp2IhPqASox_rnHAtc9y8PGuarGMetb2sfY72SfS8bKK-NgtfwPQkLkzVEGvjzUtXHnnVNmMi5oV",
+     "token": "media:r0EaJlwe27oVPnANDmSm63OARWxYXx8av0Gfskm4x5CshHB7NhZGSTbwFMvTzTYELclMqMB93KnQcxwfiW2HnVnwdShfkEhwPQHCH22TpZUfT2oQB-wL_4VvOpWxpieFq-kP",
      "vivo": true
     },
     {
      "titulo": "1.11 - Separación de responsabilidades",
      "duracion": "0001-01-01T00:05:55Z",
-     "token": "KTygWrOQwULtqE_uG67XkqvztqokHX2k9KruHG_LO8YIghbwWYmXCnhaAnd709V0lHiPFGKjSsAhfJe8lJw7VFU_Mg3VvBYh39TcwGaPFOKspPkniCidCfZyDrgxCYGfPUIf",
+     "token": "media:uhUtdY6O_Qj5RhoQSBFFWMyaziMLqAtKpTdOLYb6UDAhzOab8qA4PsPu4LtahSSMUHNjNsXjLFR59BuWh-A7kUwjpK4zJZFlze4eXV5N7PUifyPmK-5q4KVgx4CgI1TfxALO",
      "vivo": true
     }
    ]
@@ -87,31 +87,31 @@
     {
      "titulo": "2.1 - Creación de clases e instanciación de objetos",
      "duracion": "0001-01-01T00:15:43Z",
-     "token": "DI8omyRoqxbD7nCwpPCOUEwsvwSncQQTmLHWtUWYEDVp5YGpxLSs1UM0UqvOBHr7e5jcFi8ftGKu33AWY1UrYBEQQAg-SplrprL5oigOgzJG5QRYjQCrjam4yLPriSkW4qtK",
+     "token": "media:N0a-D1G-ut8me0V1PZWer8k3oEM0eSZIaSZQ16XLiw3fYgGCqYTcX1ebxS7boaD_QubryiV-m5GCH60WrwzB-SQoRfNfzLlIrIzYrMy09DlscoksyCCQnsX-TUEQrBTV2kYV",
      "vivo": true
     },
     {
      "titulo": "2.2 - Named parameters y Constructor Property Promotion",
      "duracion": "0001-01-01T00:07:01Z",
-     "token": "iIhrMGJRy9VB0h7RGQYFyZVUP1r5iu4uE8YaeXJYaTKQyf-K8uBaA5F7WWanv0P1fF6BpCV3grpOVXGij85PEypkWhzgN1VO3St7CnQmcVldsGucGcKoRdMQMxqSkNChox4M",
+     "token": "media:qe3sozl1TPjLpJ-uqswOQfJDKecGjzNo8SIGDZUYTlrtjPUacPErscHeCF_1YkwmIdp0bTVQMQ9VttAcWMGo7YlcPDu0YuoGNJuzsh6px94FcPcVidTG-j7JHLl4cpWRTqk1",
      "vivo": true
     },
     {
      "titulo": "2.3 - Herencia",
      "duracion": "0001-01-01T00:10:55Z",
-     "token": "RwO8hfs-_kcx_XLBkUsW1mbXak4DhWGLQUAkpuOAfOfBuUEjmwU5rxrq4VgjgY87RjUYUYk199c2B7PgOfH0HrMdFkGJU9DCuMPb0f0PPU0KY0759oT-2sAw3H5r-VNlWAOO",
+     "token": "media:g-R8WuJr8GC8HY8qotOy19wQwiaqR0NnjudGUwdmNx0y-u7vxZiIdthFHofQGpeCHnckQTDLIVKIp8h4LTe3eEZLzgkAb3RN1opeADk015UpYp8HWpsstprc9Pu1lNTQMfmD",
      "vivo": true
     },
     {
      "titulo": "2.4 - Reflection API",
      "duracion": "0001-01-01T00:17:37Z",
-     "token": "lSMPaqCIkVEDFAY5-tRmF1cQdZ8XE-Hs9p_wbaA7GB17gIj3O7q2oc7hoY90zSMb4Wti4IgXu5Wb3wQSIhwEbErgNOTNDzNu8XW3IqDRR7r3avqZAgcmwI1dWvhjSgZ2P6MC",
+     "token": "media:R16BDb18XFynatWUkcuyeG2oqaOrCf1oyOrf4DjKYs4ONAIesOH9Cg8YYZ-Grjq5I_Z5A0u6VScQveUDqKinUf2S6pX6NjdrlobKO3inp-5SuZWt55gTFKju50SKWKjjZoFC",
      "vivo": true
     },
     {
      "titulo": "2.5 - Enums",
      "duracion": "0001-01-01T00:10:11Z",
-     "token": "ikZqe3dxKyaSGrs4-VHD9YDfQucarnPB5itCcjHpBzqbjyeP66ev4MKKp7UTXHQREFhSQnbCudYNdR5ALnCl-eK5VokSnnJeU1pGJ0xoFAWa8OasafWnt26Ke7dKLa6Co4qM",
+     "token": "media:mJGDpbkJVsuAFf7MaL60Dnic3vpOtGKBR8rPjik8EzDz7oXqmeWs8b0rzLMPPJlkX-hmIWtFa0pLl30bjK5wsgK6B09-89Z2lHsivPpUU9vxUe104t8UgrqgufIDfP4K5OeD",
      "vivo": true
     }
    ]
@@ -125,55 +125,55 @@
     {
      "titulo": "3.1 - Instalación de  MySql en Windows",
      "duracion": "0001-01-01T00:07:15Z",
-     "token": "ZtP5k5UnVTzUcNDzaQZRWtGVUVu7NMCLkSlFDu44WmKjXpheNi38lZbLmw83bQCWq9NRWYtZ-5ufPDvSxeuUawRp9Mnl26SXoldlYg0sklKM-WeO50l3xIPHo-jFn-7n4SDv",
+     "token": "media:zV5sRoWno0-hT7iQ9qCfKnEX2MoiEOuYBKzNhvccohBy8yF7hQipvXbZ6HGC5sH8Jj8kw7RzfSYVPbRv7HUmfD8jB2unLWO_CqQa32Wq9Z7kBEoRsKEqvLNWmSrL0WJNL756",
      "vivo": true
     },
     {
      "titulo": "3.2 - Instalación de  MySql en Mac",
      "duracion": "0001-01-01T00:04:55Z",
-     "token": "0W-WYybrGi4LoElEg98sYh23q2_eBfSDszqdgF5v9reWNqCuaLtq-Iv4XYsVgLqXo2Lk_M7Z8weMxj0lRz96NM6VoVGBnLoVn1MLEfO8bL6L8Bt96fQ4CXvS-CBHaMnYLxeZ",
+     "token": "media:dhEpHOGND6HZ7BlcavPyrFbxvW0xXqSO4Dqyeyekoop-xD1UU9eqVwQMupZ8S1cOF-UtNDlkaV7Hh7-Kpe6p7Wjg9jfihPs3w9SI1WwySMLYc3itj8cWGFx1D_CJQsCHFLqX",
      "vivo": true
     },
     {
      "titulo": "3.3 - Instalación de  MySql en Linux (Ubuntu)",
      "duracion": "0001-01-01T00:07:23Z",
-     "token": "tVphuzWcGn_N7r3PqIpYyyGTnpSyc3xuVPzzu6zBpn9tkprjNsuBMBw7YthK8je-pzy9Kpt5QvoVEiv0Fy8zUgyGLp3vqM609QbPX-4C24l6-00m4utQOO2ZUhjpjVWPoCfi",
+     "token": "media:inKRS3GnbsTjRBX8ZOO-_nvqWS2vJEzhBUAk7QKhNPidP-ixa7N8eOHNdu8SeQ7TtQJr9K_tsEmH2Q_BcEclSPwpATcQPGeg_CgqKK1IXaMs4lghMi9abUStJg5kudYrKe0n",
      "vivo": true
     },
     {
      "titulo": "3.4 - Conexión con BD usando PDO",
      "duracion": "0001-01-01T00:15:35Z",
-     "token": "n-fpsdxpQ9yGL9OSKvOqgjQ3HnDQ3sTdfxjfRgj2FFTnSxDY1kGbfXr_0lL85CywQF8qjPIC08ma6yIz3wCQmQ2KsJDOZXam4arFMQVt_yJMxXsadqUz5O7R9jERl3LylqU8",
+     "token": "media:OyeS6J1vaonETYsnssf6BrKzM9Y4Zpgso8UIRO8Q9g8vF4_DG0qU3B0oIgFIWs9hGWsf9B2DDSoQX_Ga4nMnwhI-5hzy_tsMHrI_HQnQBRy0bmv2d-kLZpj0IP-TZN71208f",
      "vivo": true
     },
     {
      "titulo": "3.5 - Creación de clases reutilizables para conectar con BD",
      "duracion": "0001-01-01T00:16:21Z",
-     "token": "ZrmrKMDsHdCawS9Dh_4XZk8BvdmGGEVYmLB-veQ-jX0vQ5vbv_W5fwvpYXV-zUnCtcrxX_SDMuL0xv0lT5SSgtVYep68ccaka13gIlfI8NW448tWQ-LG4no4oNZu3-4bK1At",
+     "token": "media:PAm2_xlmYX6AI3EXdJLboim6CsYh0LFDDJcmYINfYr6l23yrqt7oF4HjYqQidMgK799VeRMJzo_MEJvbQ3cMnSqgSif4IFfTJVgcA-BrFxpGIQHRd9AbpgvjFJd3eJHp9uq9",
      "vivo": true
     },
     {
      "titulo": "3.6 - Archivos dedicados para configuración",
      "duracion": "0001-01-01T00:06:58Z",
-     "token": "byo6mMXgbZ80H-4WUHIcS-fOvdpmzlsaVmULv7-rDAt9l4pnX4wqUhWfKyAbC1VIBMDLVnoHJy29GqFuQcdRs97AxDrDE8oLBDe9oH5FeRDZy8GlcvqJeT4TZl45IRTIliUI",
+     "token": "media:FFsXxDq7bdr2OsS-CN8-DUMsT4_2Mk8cQxguaH34EqwHVe90u3TOKlZ2ByXbIXD26bDgoaGCCnQJuNQw4tNJC0eVpJ5pK9EOa4ni6pfiuFoGHXDAYI76rlnazaPLiRTfG-vh",
      "vivo": true
     },
     {
      "titulo": "3.7 - Creación de registros",
      "duracion": "0001-01-01T00:15:16Z",
-     "token": "rK6DQ9KFjIDovi_oOaY_csBmV8VzBL3sl0mJtAJhSz0EfCo6mitdJEtuJsxgGgE_PTMSc82hSOU5_n85KIqaIv401DiRXmV2-NZt_I1YZHmqtXVtn3Yl3F6uNv4uT97qmRae",
+     "token": "media:sAmzyftU70gorpV84bxJtwmVatsfs9SscuiGoGH-bSmsLwgTUoyYFut8TCrc6VBCAiu6GkkGmXcha9-AAO46004H0tteKqmsVJ1BdAxl6_PgZ7xNBC86L70g4iKU1WSGjpH2",
      "vivo": true
     },
     {
      "titulo": "3.8 - Actualización de registros",
      "duracion": "0001-01-01T00:13:47Z",
-     "token": "jIjxB3o8CvJf7_FdEL9jBDcnIm9Wx_iCIw-hEWZOWsvGF-Mx2DS1UlaPjjoD1RRREt13ylaUuC2rmKabNbpWsOSomhnxg7F3KLuIFekNjEVZuIf7MYdIJvvODUJDQD_aT1Wk",
+     "token": "media:cTh6vgrBd_M8M_ZaVJii2O9jMf2sc4_n6OZeJ5RZtS3Xvwz-dPHgnMidsGUD8_A5Y8kFfXUO3QVcKc81C_O-RxtVBnmem3bkXKiKBYsxDnxpm2TKMYFaUxNIDNRJ4nT4e-yW",
      "vivo": true
     },
     {
      "titulo": "3.9 - Eliminación de registros",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": "haj7as9xaeKXruVKM6weDxU0gFnvMuP9ZLc-7naw-WykevOxBo5_FMjCRT1j0K4MxCxxbB0JbENBNWBbu58cRjSp7E76w5cKpQ6VN6tFMn7wfw8hiuKK-9zICCw_ItlQL9M7",
+     "token": "media:swQkXox3aaLiH8uxM3FAPLvZoe30_nUGda8DPM5eK8r6gZUNhMzwbesmACQoNLCR-mvhRvoGAgZlKg1AYP34qr0JAteqj2uVnAdvdtRrCKC-cFMgh8vZq_6u-Wg_ulm6AI4o",
      "vivo": true
     }
    ]
@@ -187,67 +187,67 @@
     {
      "titulo": "4.1 - Reestructuración del proyecto",
      "duracion": "0001-01-01T00:10:20Z",
-     "token": "F0hTCkmzbplpQ3-R2u_5hb9GwcYoxXA57DvKww0mk785NDfVRLdWDWaa4y0Scvsuebn-e3nDuH1B-Y8-wz44TNUz4Wxqr5e-KkEa4iaedhGshfdS6DK-j4U9opYJRQO9N9hD",
+     "token": "media:6knYckSIpbXtfSwtsZWfn2CHEK7LQM-xx0TLpM8MM7tFm2FliyvlKYVbTADfJOwSEao_0n5_vwI1iU_cZuhdXJ8xtiH3sCBKRDwZ2qjWQtKlc-kmg1iYzWH1lGpKJ4PuTD1I",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creación de un ruteador básico: ruta - controlador",
      "duracion": "0001-01-01T00:18:01Z",
-     "token": "PNxVU87SzShu1GCysZKoiLSrV1xV4NgbMB4vZ1O-NyZ3hXQmHY3qcN1GfcuNVj9GLuTuYuOltZ2Jx2UO0xSDQdIIvdH8wQJJ9WbNvztFvVlNOCQfBw_aWsMw0wUlLm6T4bmG",
+     "token": "media:1p433YHTVH7uboxhThsQup_jyJvkvq5-MxHI6xCwitvONvtCLFwjOGq7Nr4ISeag_G7HbqgNhdZZO9EEusZ5tHaEsBkauTqgHy4fkF8ahXvT6a-pobXBORDhy8ThDTW82cKI",
      "vivo": true
     },
     {
      "titulo": "4.3 - Bloques reutilizables de HTML",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "RLAUoUJkPfLPD5Sj2MBXVKNPCCzWmDvXuce49fBjPWheJ0nZ5gh4EK4WLYp7pBTQKZjGho5retBxGbOQM5txYPWQgvCRTbleM8LNvPfsa0uaO5zxTx_Uhf-nGpJIG_d5usQj",
+     "token": "media:RZi73xGNpS7pMhi6enMbGDbkUPlEagSYTDfw4OVW9KHuHBciLToekuxg2BCpQdpIlT8czS3MiWE8EHVm9kPOrX9Zoc6P9cDdJtzejsTcPLjOCnhhpCk5FFJsszLOwIakOtYL",
      "vivo": true
     },
     {
      "titulo": "4.4 - Inyección de dependencias",
      "duracion": "0001-01-01T00:10:31Z",
-     "token": "ciNg6VMLvmR4W9b4nTyE9n-LulbHiQQgBr24uLFAU5fC8Ne4E65WbiJd4lpQ8lqB4zdWy-KAtt8W21fU1dfLB5m1mA-XIz4XGE28viJOLE669Jqc_TKNL5Ygy6maMH9tcMYP",
+     "token": "media:v9-vahtNrZUoSMDQKf6eMCm_k7T5I2qOI5ZUJ2DGQygjGBj4pqTQt-vfUkCr6XJlJ4zHAGdKckPyU8Ym2Opj6RlLu8ve2HyzQtD8YbPbRLVvA6umYTZmGXbyRt_IXjJs_yDQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Modelos I: Creación de registros",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "v5yENsRqhN5zpxG9-oDaFhLL6Rn_5Ul5CkmIzgi5Odf_20rgo_Gvafge_Knt1aJ8JwS6jftetpH_zLGpQpL7MEbdl6IWqzI95EDo6Va4n27TIhW-dlfsXW3hIw-LA432WwUb",
+     "token": "media:bawOUdIMhdHzCTzVUBIomc0NarKexJwetezYBs4UkfFwM65TLI55D7Olanlt3Qdz1QAAVXsEOw4XdgEpD0sjGDy2bY7gXw4hy9CSnmwdO52sM5hftXbZiw9kUP3GebsRHtr8",
      "vivo": true
     },
     {
      "titulo": "4.6 - Modelos II: Actualización y eliminación",
      "duracion": "0001-01-01T00:14:53Z",
-     "token": "5NycAtmRIsZWzLuPJgVBXK_9Nf_wwfgrKGqKhyX48B-O-8qOFAqVElgsZbMI8sNyELJHgB7QgUBKpPrb5ht3mSn22xvIQG5rQr-wvqKqbWgSoQWZ_dDaIfOVNUDZdLHTq0As",
+     "token": "media:qJON9kwnRfq51xzxWzHsl5qNfg5I1HRqzCjQvekgbAnKSh4gSSqThehUU2sFJFb2dUol8Z6j6RmrisPDxW8LF_k4o51DZ6yUxhBiULa8dgk0u78MV_QMtTqwNBy37Knue9aN",
      "vivo": true
     },
     {
      "titulo": "4.7 - Modelos III: Recuperación de registros",
      "duracion": "0001-01-01T00:07:20Z",
-     "token": "rtt1hp1rg4NljWP9imWHLR3Ys9ev6icXx25UYSYJSERhSICOHc8DpUH_MN7T8cj1nt9gENIjRmY5TQZhJURj6I5xqseuCHQ6cX8TGrIMBtjezcYGpwG0s2viEWkcN8DMtscH",
+     "token": "media:Hvm_MRCeH-LUCcdYLQyvFnbt94A8muxVA9HzDzVi2op-tHkI_0MWWa01YNOBmXUIfLndBQOsxhVWsjUC9oyJEe6Ab1wlDnWtZP3aXkyR7NzDTWVfY3WIF01CHZt4nKdtZjtS",
      "vivo": true
     },
     {
      "titulo": "4.8 - Métodos mágicos en PHP",
      "duracion": "0001-01-01T00:08:38Z",
-     "token": "oc_tXYNHtTKli7F0dxHLcNh_aFGXEP5BMq8LMxPBf3xSiUL_tmo8-VN8W0kb06XaRMJHU_OPD7Mr1GNmxl4tAs5xhUwATtpQwgzwfU-IGFWuczeUftah9dOYNKylEJB2n4yc",
+     "token": "media:-0SjEC8bzDCNpDZO1bq232_jDWUamC5z_xoSHR0VbzTEuk1N62ydqoyNLafwF1UIpYx_H4ezAruIbaXlHLJt0W9aWYdIzyFOwt3MHbWcE6THPmRviuo8W5Rmo1l4ikNuCn8b",
      "vivo": true
     },
     {
      "titulo": "4.9 - Manejo de sesiones y encriptación de contraseñas",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "ZX2IOfjJe9pCIm4CMKBsdc1nQNqkvbngw3TjNLazPLS2oR7ntLeaiIlfNFaeNNdB9oZQ88PxXj98K62pv5RLnyyGSV_jZRl7xRtBMdikwMggRrzlEhreJYYc42ROBj7Nj_8A",
+     "token": "media:cGdtwZAyVld8qVzcosSlQK8Yyl9Bbsi5cE4NDpKhadX5eWfT7jQGqUNqq4hCk_3F4LQyOnwDNDwbYTc73nCWEuYjpsAIWsumcHC1FF3MDvL07HXhytA6xGxqMHXYuBDIiW7U",
      "vivo": true
     },
     {
      "titulo": "4.10 - Modelo y tabla de usuarios",
      "duracion": "0001-01-01T00:10:28Z",
-     "token": "wBiZ6m82ZhIAe_U4kfMqcu5PZ8AbX61xEhDEhiVou8Sjd0MCM5taQwybuVS2vWsMNBh8uadQDIsNsSay1LbVN7ahWMX09CXd2vLlbbQrb34jJY3H720XAWe_RxCObuCZTuOH",
+     "token": "media:5ECldvL0KZUBddHBnZ6RIP5gTj--FMRJTIsIX-juvE73ei9QDoSnFg6Ft4159CKBP2RmLVQazntQLljwvGB_lLzVMDfRh2-IcukoH21rqMPQ9m8DLdVfRgJYoLgplPFzrNR4",
      "vivo": true
     },
     {
      "titulo": "4.11 - Sistema de inicio de sesión",
      "duracion": "0001-01-01T00:18:55Z",
-     "token": "GsoZ_OROBIGbGprRPRZIIhZ45Fu9OCF88pm-QqR9KNLBnhwD5ZuTvDhi1X-GvgchCmmMZg8qCevBxrC7W6kw9iA8_GvndZtroWBe2mvAOxMc3hwBdwNHwWv2-ETurIxbBsz5",
+     "token": "media:UmiG5iV_Oh9CB2Jo0AJr-S6oZruAERki7gxP1Wz9yOySNCKpT0D3gY72TY4Lz_zTyd0PNTLhAGJUwDVWNFByaWYDF6YUHpBurITKPNK41bBEddYiW6Qc9N_-cTGXzSIS3OPR",
      "vivo": true
     }
    ]
@@ -261,49 +261,49 @@
     {
      "titulo": "5.1 - Instalación de Composer",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "wmx07BASePq42k12Jsc3mMnfpzL2h8qYeQTX9KEVHFxKHSglaZqWQjIbukCspmgVui9LPLRUf_W_vNz2Rc6Jj1wdSE9Qe05ybztMqKlL4o1WhmIWojs43GHARbOrNFEMd0ZU",
+     "token": "media:bKw5J75Fd5eN70ciWb9bQOvQXe9ZXp4yJ-wrjHLWpUTgeiP2-8y1TbPcFMse--Kto0Ni6h1nHe5qhDlcjzpDuX4ZZR4uUhDmq82xqcmft4tSjx8UHTUHx7Qc-7dLM1F_xGWg",
      "vivo": true
     },
     {
      "titulo": "5.2 - Autoloading con Composer",
      "duracion": "0001-01-01T00:08:10Z",
-     "token": "RpE8EO-Aj3hm5KQYOzzDC9dPk71fUjOJcIiFpf6YZcmoc346RfMDjJHoKsIPckqhhea-k7gKcCY6XRFLTOl1uBgsXnETIMqTrJs7uy1Zdtx2EeEFLX1EszUYMecJcY1rxXPt",
+     "token": "media:PKH4AHMTETSItuss2W_KJKYKaHXevUMx0uXTTv4DRRAQx_3LCgjzOQWRPz55BVvoQ0bBCxdPck62j4jzEaSosO42VpLHMuKwR7crgwVxfqVeDRymd3DJTW9-UJvQeb71fPD6",
      "vivo": true
     },
     {
      "titulo": "5.3 - Refactorizando controladores a clases I",
      "duracion": "0001-01-01T00:13:19Z",
-     "token": "99nKVxYCfj0H8Y6eU2dSgYvJOX5zz92xngRaFHKzra1sPvJRper67_LAu7QjZHlwmZJX1ljU2pNNsmZvCRCJJUDyRop-bUZRVJhP6mx6yiWE2bhBFsOVp8oVrqCSrQJOScdc",
+     "token": "media:b4jZeztxbTwje1pB_dtgYpOT-3_POhjbcJJsirGHCtR4tEYklROVsjBOP8EUqSBF1kXDPEwtxXgC3HpKr757C5mM2AuHuM9JeYSPOWs--Ir6x3G7eJaoVGHke7x0l-vevw1v",
      "vivo": true
     },
     {
      "titulo": "5.4 - Refactorizando controladores a clases II",
      "duracion": "0001-01-01T00:10:07Z",
-     "token": "EnySQFjFTOMyJMR65SCpfPjgZaTxgSeH8yGGQ3xp1gsl3FR0afGV5O3O-Qdwp1G76wJXOy2hGXNpCpzxyNBNpljyIYAELA7-Trh7hZ1jqiivYn2ZRroDOAZXaFaVV4tX-p6i",
+     "token": "media:x4B6ARQMDCiziApqiVt7HLHek2O5Th2X5OX__jkVxZIHBO7viMI4fOyR7H52iFArCtyx-3ZAXc7XGEEiGM4w8YreAAkMnCLk3mT18bT-lvrm0BFacOMxHVUIat599PXaMCIj",
      "vivo": true
     },
     {
      "titulo": "5.5 - Uso de Namespaces",
      "duracion": "0001-01-01T00:17:47Z",
-     "token": "_PoTgkGp5dBsdyGFPSv1fSVdYWOWBY3GG5FLAPxCYyUl4slhapgXK5icXfu87WlfYKxAnhX2jLSbedT8WueJPbOmazlEfZNwYamwAgudSd7Me2sbKoTOUwT_Z_DkBbI9S3gQ",
+     "token": "media:PyxtcEpudDBwXedA56_0OGlnewz_ZBilLc5FTWA94GhBXBlubcgSSD0fEh8v1r4iUDmW3pF8fXQGYcu-OvdBFE8uBZ1W7wMggD-_MKyjFFL7aACEEZxHQRcZ24ChMOnxzBOD",
      "vivo": true
     },
     {
      "titulo": "5.6 - Instalación de dependencias con Composer",
      "duracion": "0001-01-01T00:12:05Z",
-     "token": "EB3fpp9slO9YMd3cJFZkP6QyjLjzW92rGisBaMeH-yRmgD2dTnK5zz33235TMpfFhC8eccEnGc9DYsfFsAEe3h_qQpejkQjUqmJqCxHFKCd7MLIVyjvY8nqtmXbuGZ3oO7DP",
+     "token": "media:dCGj1ARWfz5xyyhk5iLfkpxXz-k9ZRd5R7RmcwUTaV8bdcMI4Qc0PYWPdVnUag-AifkPcczg7tX20Ez-wSDMPOlm4oK_tUnJXAIPWYJF5MAv959Sksmi-VrOtoIopoiHf26S",
      "vivo": true
     },
     {
      "titulo": "5.7 - No “reinventes la rueda”, utiliza dependencias de terceros",
      "duracion": "0001-01-01T00:12:17Z",
-     "token": "Uea5WdxpXGDBBDXiGioY7u0jmuxoMxbRm8pmNmCAlM2GG7JRXKRnhTG8319OWN9_faM-RqGY7gv_zI4np4SJFBlKu5AStcXCaw7CvoVNAN2ISFLB7fgCaE13FLFOChKuyhsD",
+     "token": "media:nnUofLol3T0szztUxn2qDWy75g0wZit0KcTJ6hk2LjEwe-FIpuEs7ZbXPiDsi_X8vKi9twtLYfpoyWW1b4mVgHsYeC4fw7O1_SbExTSiqxHM11ng9qvCK8BZ_Eyz9gZzgQN7",
      "vivo": true
     },
     {
      "titulo": "5.8 - Iluminate database",
      "duracion": "0001-01-01T00:17:31Z",
-     "token": "mCcmukPmsekCeP-wlcBtktkAVRWp6MY4jWOEA9PwkTaRCI7xYtxqAPGNelaNS2HmefyhV7robU_ngHgcCDpKINr17WSG_LA7jjAOIPO04EKmrRZhGd5NQLTXmQMD7Gl8W1sI",
+     "token": "media:QPufFJ4U4bcGdalSi_jGg3dbeW_xZJLDh2gohiyvBc6Yy_Id3TEb3FcVLn6orRKXguBEHdlYMSM0f4lp47H9mtRojwGEi-M94_VK4Vnm2LLmBQh0ch58bUULUbS_Ct46tX5p",
      "vivo": true
     }
    ]
@@ -317,71 +317,72 @@
     {
      "titulo": "6.1 - Estructura inicial del proyecto",
      "duracion": "0001-01-01T00:05:19Z",
-     "token": "BkaMf7dSTsLM5boswZS9bVis5ioeWWIBuutpha-qwzLLXIilOEI0bb5U7_Qxc0ZDIlTKQ8O8QsDFPSFrS9LGiv5C7Gmqs6MMkKlReav5-q_Ju6OEygytPxnSIDgvsWecANG9",
+     "token": "media:rU2Ab0aYy5ymFeBkZxnaGsBeIiWP8iG_DZETp6zqzfvPG927nr3BWkV-5WSC9DxTjiAKdX4ZxeukTO37xQQVz9ojKVUMeUq4sbcDCzM-yT1GLQGEU-4wnFzBADCEor1-_nfx",
      "vivo": true
     },
     {
      "titulo": "6.2 - Introducción al uso del SimpleHtmlDom",
      "duracion": "0001-01-01T00:09:24Z",
-     "token": "EsKd_qpSbaYQswOSWxkPw2mRu7Rm2WXT6Q1tmOCh9-bSWukp_xDqlJgkEWaEaf4iXDVwX3AJsjgukapTQHjDmsW6nMhV_Hmy9q8QesqiYZCrirLEhlQGssa0J9J2i-cv3RUH",
+     "token": "media:QyDeEpQdMvOwq2XyBuimb2AwRTWzvECxLL410zx4ENiE_O-4Mn0UdW5-x0JuNruW1-SBMjIIAalaKw9m6auUOEvVRVbDH0Xu-PgbPaM2dwA1yBqwcvOnfYheMrxhpGMLdC6V",
      "vivo": true
     },
     {
      "titulo": "6.3 - Extracción de información con SimpleHtmlDom",
      "duracion": "0001-01-01T00:13:31Z",
-     "token": "38IQyK5c68pJYljRihwiknjgAEebZA8l4jbR58zYmT9vC8GEv007CxIUJDCurJdBIPVCsYhy4i8a8LOFpRESPZfJx2-KS-lTZYP0fKJTtyIK1MoMuXwA5ppfqIDC0IGNFPFE",
+     "token": "media:anqDV_188a9ECWdhHsn4GDRwPMjp7bib5jzX3Bx_qbgtazL8u5LYCxHkvUnlKJAPa8j9qgXQOEbdmjPcufz5mhVdNvmfjaQux2QitnEV90sVlwEl3oi-XHL-iFYucd1iXjHf",
      "vivo": true
     },
     {
      "titulo": "6.4 - Presentación de resultados",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": "z0p36j2BLZAqCExixxw2BpxUp2kgCzBip5lZp_FJs-lrMGK9VPlU-T2iyh78SSjpF9ipwwyx_-nH839zolp8nL8PqHw_AaPNytK3cXRB-0L51jolnvHc53xxo9zHxUxeNORu",
+     "token": "media:IzB_0LtZaE4wwHHG96pSA-Yivxc9dEXzJ8AOlpA-Ml7VugFgcULyU9I21kg6k0CBmZZ5MB8XgRrPDqQG35Mh0rDMkd3EpcwcAtKHXefKW1tfkacl3iLOy5PU3KLke_Yh9SJ_",
      "vivo": true
     },
     {
      "titulo": "6.5 - Construcción de Amazon Scraper",
      "duracion": "0001-01-01T00:16:01Z",
-     "token": "vCedV1A85wWN-GJlcuQ4dN46_i2jRPpIDu4ZDz8qw_Ce2s72udgkK-jTYzuhm_Z3_URg3VqePq7140GtKv7k2AD7DizQQimNaYused5kcZqooxxq2v2F4FJRWq9xRlBz4Wbs",
+     "token": "media:YIL0UvqzDpkLGcYPCOqkLStfT3-0rhCBxeCIkdUNZMIyU7k3HUbyJrbqxPyCEhp6Mg-WF0Yflw7yYQPjUqV6gtg5te3x0dwpKH6o9K7re-Vbz42QXtjgD9upuCZkOxLZhag6",
      "vivo": true
     },
     {
      "titulo": "6.6 - Construcción de Ebay Scraper",
      "duracion": "0001-01-01T00:14:58Z",
-     "token": "JbfW_HgPBwvRd2YZ46jtjO5bSh0fUK7u_WmE0T5e16NbaR8DsrLm9ZeV116y0Wgm10gQL3dQwXy_TZFpf8HhfqTMBf6QjKgSEf7eHcUszhY5mFFAvK3TipCJqnZHOnq2jvS9",
+     "token": "media:PmpSO27UZa103jKlCsljfWUhs4fvqLUKSo87pXgQxN18fwU54u19JmukFJ7y3nb4Dfj_hlY00JXd3oIiHHig2IlsCfmvhXeMnxEiR5-sDohwrwzaJLcYus-uC6cllswAMC4L",
      "vivo": true
     },
     {
      "titulo": "6.7 - Formulario de búsqueda",
      "duracion": "0001-01-01T00:16:27Z",
-     "token": "unBNFiTHbb8kvSYDlsgWV765nHWPtyUyZKuDMNNX3QLtYFLw-4FUYF_fsDXue3tqK4RVnNAfntLhRMqG3Xxt866UWP7dMamOlUogRlVYxM6dTOPicIOoUX_LTZ_IbIJGxQtV",
+     "token": "media:SAHyOk6E5zSvuXTDtodnn_6QVXVUjTVF8iIFhw55PCDd7AAsaIe3vmJiSVuwFlrE8RYF_ZMwzA6Y1FOV7nHpuzipIuhmvbQNK2-vbHEHabk_QE9o0j3G94Gd0-tPtIdocics",
      "vivo": true
     },
     {
      "titulo": "6.8 - Helper para obtener parámetros de requests",
      "duracion": "0001-01-01T00:04:05Z",
-     "token": "cfUZzOEW_F9jqnzyTwd5DDmHII7jm_j_xZWN6VefTBVsT04eySqSjuQFkikT60M2p6eHiZOxZ-Xg0_Wyx9HU0SWCO1ZfzkwfEGVDEGKdwdltMXzWI6Jdgyp7plhCfq1RAMjD",
+     "token": "media:lutOmGA3B23oR4dczrqvOaUMTLr_hh73AYgaRsXmjYG-AingC81_M81qFvm-Bob7u03mJjQAiT3wf4gcWiaKgh2IL133FS9o6QQg5x-KbMkhpGDyl4FTKmsE9qiUl1X3NB5m",
      "vivo": true
     },
     {
      "titulo": "6.9 - Almacenamiento de búsquedas",
      "duracion": "0001-01-01T00:14:55Z",
-     "token": "nhfvzDUZt2N90OilFqGIAd49zXsvut-sd-7cVeAK1Fzlq7Ld34v9wIcZ2JrSLvP5rDOKTHx2fe8WjZQ2cgsHbjjfvqT9h-k0DME5OZEisix6aMNBrZdyw75redvmLIhDxUTu",
+     "token": "media:rokDgdSis9riTrqt8m_hitwV_lmpDiOtBUeu4dVo84TIFJNzNrCWz1xoOBkZBrihio8FzH8qeaaifX4-VZKzIm8dvZx4qFOLGwmcOTohYCVXUFi4mQu5P1dKgdUKJBXtPowK",
      "vivo": true
     },
     {
      "titulo": "6.10 - Borrado de búsquedas",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "lvW6jMbyRbHxCTTaWGRnQiJr5Vc9cDoKmFaEAz7veoxrzxP9of7h5oE9Mpdtm_9Xy8rHITE_ZIUzUIJU3rl17TpQjJfckxWZodspkapYihK77kd3Q4A9OvTv5-sS_D5FML-P",
+     "token": "media:KpoWbl07dGbJPsn6sNFAW9-CK9Ih--YkjpPCFp7aPsFFDzMzxlwGbAQi1hZ0nBl5aWTZIsLCQzM-lXSVQ_ioN61qX9sI9XgJAAI_GBEdXwP5ApwZWMMmFZ76M76SFSMYur1S",
      "vivo": true
     },
     {
      "titulo": "6.11 - ¿Qué aprender después?",
      "duracion": "0001-01-01T00:04:51Z",
-     "token": "WCSju5rXthCg-Ze9q52r9jNdiCwMFmHZivDX75HzMlPRXV-cQxr1kUiZ4nh-QaEOaibuRhUE5A6chigcvllgmxeOU8IQAFKL2mW-twBPvz1CbeXY5q0h8W0_twQmuhdw1i0l",
+     "token": "media:JOFZLO8H54OKMloWhcrCwV0Yz0Y8JmAHSBGn2hJBcoPBhKPE5AqRuXQ2g_fmAO1-qq1_8D4h9YlBz_RqOSY0y6sagtLqdEhq6hgGFWkKeHIzpr2Yn_MAb7mhb8MYxS1OZPv-",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-09-27T21:15:54.919196Z"
+ "creado": "2022-09-27T21:15:54.919196Z",
+ "pendiente": false
 }

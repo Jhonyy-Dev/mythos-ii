@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:03:47Z",
-     "token": "QxMDhbTofUoH-erNQZNZ_Z3NNY5-BbKB0EBI91qKeModlzfQSOQvvAaMSgnQBE2IV31hdq4k-q64eeI9QOU991-Q-UVtmMqxKcRa3XvW7v3Ne_w4GMjaDqYgrE28w6Gdtynf6lql6EFDlA",
+     "token": "media:wCzn4F05ckPv5Myfhi1zVFZXmplFjxrv6FWYockiZY6IYireQSj0GLSmFm-WVWaqblhsdOQjhCSscvUtSpd8PYKWqo_Yob9gqLwIfVy3So2Kv_1-NZhKMYnpYjiI1v_7_F0Cec5yAw43uA",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Kubernetes? ",
      "duracion": "0001-01-01T00:07:11Z",
-     "token": "8ko2RTEStpVO3LvTL9LikG_goKRx6E4-r-LHT7RCbtIPNBmxgJKyhrmNEeDjXIJE6HdfmTTClBClbl_PDyamkkgLJkwfOdC9ydW1KIj4OmoSR_l8dMnYPsoO2FeSXsRxIxaBmorrqLLsyQ",
+     "token": "media:N5PHUuBQ5wFO87n3dJjPmfYLa-51UvNki5tRs9rCe8yg9QCppHGX8p4ldYZB18h_myGNqT8FbCcVUQhcB2Fq0URRviep5GUakczmyDwuYUunPRZ4Qs8gnp_SwBBZvHq2VNgjD3lmz7btug",
      "vivo": true
     },
     {
      "titulo": "1.3 - Repaso sobre Contenedores",
      "duracion": "0001-01-01T00:07:44Z",
-     "token": "8RSjIY65IPQF5mnqR6QJiIZZFiuK_Ja49Jf4qoMW3UBzzVUVJYUfYHfvA1BJiAII2TLSuwFzUk1eumCUAM6JoKNchLgwXh1Is7arYFpndAHxtxkD-LwSEbanOAiGc75wVzdFFZQB0qBymA",
+     "token": "media:QBO5QkVbxPw0_85XvgL1NGSVeMN1ZqC674SjS4PyvS1w3rqXjCtj-c2cUhQHjFGL0vi73BlhrKu-riRxwO7Kreok2WLhdpeRqVos_HJZNc2XSUqgE9FR_1zwj85jEOzhMpmUFVZ8K6puoA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Arquitectura de Kubernetes",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "B-ZSsppB4vKySCQIbWHA56JgoWjRwmw-UaZHbvm6MYY9ozuzY4UC4KIe-BYObL3BRQLFWiAx6kvdiZUCF8dqusAav2lW2LxHpwGW_2M4XzBWqqjuNxHLK4oXblMgAaKAnpMv9Aj-T5-84A",
+     "token": "media:5TSROtN3LSEBaS8SqscRk7zFViDxMM9SgKCyY-GTjYuO-ebXYzI8tLuibPZ0m6xPiDPmYO0q1JtjE3fuLf8PMFMxFLIJpP7RUCkabNFgh9omF5qRyWSPiqQDSF7zvhAJVe5ch2EJR058gA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Instalamos Kubernetes",
      "duracion": "0001-01-01T00:05:48Z",
-     "token": "8EZVCVvv7rHCvAnIi9PVnb66T6sBl4IGQKfeRyAcPhLehlS1HEWdrmgKxXm8hHNPonyLjmgebs0TOKVvq4oAv3KmgmUURbHAu7BgWKU9iuqfxQDCDGNrXybmTGV13FOHY5XVZ0u1Cyu2uA",
+     "token": "media:Laowayd7DmDVahC6NJnvqqxenXR2piDRz-Uaclvj17A5W3XwTeXVIiK5G2xTT-fWH_jNUY-5-I2gehikTOQc4KC1wB_9VnkqGqgv1Bzg3AjtaaEfJws871jgkHTk9WinEsLclwXQtCN-Ag",
      "vivo": true
     },
     {
      "titulo": "1.6 - Demo: Vistazo al proyecto final",
      "duracion": "0001-01-01T00:03:45Z",
-     "token": "ZINaJmD1At0VTccWfQ0MXAHVsHKgU5jDO75SZwVcnzlTPPSHAhnBlj5Wd_3II3vkwgazZ8qvKX1ljoAy1HsglaIB8S-oDJq25kIPlZoWDXABk0zloO7u6OOSUDqbBzrk6WMYvW7DT1rTjA",
+     "token": "media:_SxQbGDTUFFkBa-RzcnheojBcaUElpbRSt20cJfMF-2lZGbVf5wbmaGtx1KoCw5nCYdleN85ujQwOFYyclQDK-kk7BgpgtKanaQqaogrq2cNccm8np8MYmnSMoTMLKt2JBsf4rn0tpvEVg",
      "vivo": true
     },
     {
      "titulo": "1.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:22Z",
-     "token": "fCghJUJEvpfMUJ12EahPMHFDFgfhWi495UAWwdn9CVe6gHA_aJ8OoE6h29xRCUs6j0zmxKKcHEYksXqsigthWu8QYTmHoHyDgg-J7DGNICYmWUJcz1NwbfjWYcdryuHyuEEkg7CUWKlFng",
+     "token": "media:XIufbrU18Es-yTm_d6D0QN1WRF6Bkv9d27JLvxSfxOJcFa_gpUmdF7sJFjjt1QqMcdoIYLlY2h87Qq7AtS8rDOII2V7xfHl3Lh8NVl9E5VjFvji8hhbyvXmtUvKTl-r8mSmRi5LEzJu5PA",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - Creamos nuestro primer cluster",
      "duracion": "0001-01-01T00:17:31Z",
-     "token": "vpkSi88CBkbVooT6EEJx1YsBAXpTkXO1_vbfG7MkkD7RTN-nF0rVufcnLur_rRUP-zC9zI72Y96ZgbyjF8ztfrFtaoYT4byYWUzBEQVotcQziwb71eLvwXlYxaH8pZLWfh2wusdByi1Cqw",
+     "token": "media:QvvIJw3qqMBJ88zClLeVLqdhVUH_VdIZUwZBPCudxnOERAhQbAF_Mo5GClt2N66nNvp7blFE-PtB6czkyRR1UftQUrWFQBpD6Z7ugCplCuKkWxL4zS4MXkVAkZFJJ7tjeYAGxlrr5lPR-Q",
      "vivo": true
     },
     {
      "titulo": "2.2- Analizamos opciones de configuración del cluster",
      "duracion": "0001-01-01T00:10:39Z",
-     "token": "5GKIF2JRtjCBD2CPaSgR2fzy-KEigNLTfVPshdSrjHOUATIp0ZdyyxnZ6lakbPtYVQp2XgTdtCSZ_TcHzi6k9_N7Ksdpd06e4T1_laigi5JIFzJKtx-LD4mScyM2PB_Qwtz3Xo6Mt3zewA",
+     "token": "media:Aphzap2mfwjnzh7UUBqAY1qsj11F4RrokY5Ob-JtoLiNs_PyYcXBYQNUiZUZhiypKvxRi1ir5rKueOezeOIwrkilXVuLZgmCKGnUEhZzDDPjOTVIR76cP-eNaUkZhS8RcrUED9Ju94R_0g",
      "vivo": true
     },
     {
      "titulo": "2.3 - Accediendo al cluster con kubectl",
      "duracion": "0001-01-01T00:15:55Z",
-     "token": "0Pkx5_gORFbYC93FaZvj9WlvL3Rorz5KJ-uKCSk3AI-MlOSYo_5AJeNKNC2wenZlrcTcDgpLtPwbVivf-_2adYpa04k8y09z9-1NB5MVNu-0u9rRy0VQCUgCgAmdj4xoAxgclfSS9PPkpQ",
+     "token": "media:yAntWTijqf8VGDZt-RkcGMCPgpQnmSFWE2xGUmTsFrVXdiJelpnwxwXjXmoUxxyOFe-yIoD_Io8hhMJriAJQaHukgvHbb371FU9QlFguhY98GaNl3Nu6I3w1ZyTYQ0Vb8ZnVsd6dZ9pXAg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Namespaces",
      "duracion": "0001-01-01T00:08:36Z",
-     "token": "PcVliPU_lKMsFUJN264bAbGhOsTpUWmk0MOuUtHXzfKlEMh07-NNm7xVV82qrR5MmQuqmmyQFt2ACiKsWJ8gHHFF86LZTpcmJ44dXsfqzyXIWrwWoSBGJlJ3WU6eL3Ma9lwk4UQ5ShlxMw",
+     "token": "media:_ocyuv_klir5mOpg50SJtoaNbohSba6J3NhIaWgBnp_LHCbu9cVV9EkZS-9AqpRI5TLrRtT-Vk4E-rIB_1cKBQhoTsu_ucvNKXpMBDPCDA0O8fbBg4U_jbnHvvVctIiQu6I6t3zERnfDNw",
      "vivo": true
     },
     {
      "titulo": "2.5 -  Inicializamos nuestro primer contenedor",
      "duracion": "0001-01-01T00:03:31Z",
-     "token": "DUm-M8Ezs18ow8rkkfcC4_aD96ohXxXIq7lXiHpnJ6d3xDh10QsLrhfLz-lgYdX_klgEJCbJ5EdSDz9KdWQcCEUQxwqxojSPZS8iAglDPPInpngtvsp7_tkKryjch1_SiDpssptKA0rmOA",
+     "token": "media:aa2VUfwCe_re7rF14LOf0-bafRITHDVpipsZhjjfcc4NwMCPbmtC6XcSv3rUCB-DLVIy5ZkbeuLRMmxHAaCecHZ6mmipVpqfCgpUSkNea9v-aBMHTxAcrmn4SwRLjG31qGgO37-lTWba0g",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:30Z",
-     "token": "1boFxugFwwHHHewhktJ3ZCsYo0LSfN7lGeMA-R8lSVZuM5Zm2yTXVmosuHJwCQpONrEwDQC2sfMiRMojg3EQ3QFxoXkHh0y58Kejf9OS4RoRi_jmJoT4RCakaDqAFhoofZr0bcFhVWMXuA",
+     "token": "media:0ftvwOAVvxDlpqQvwyAf3kziituZ_4Te5Sm_kSvzEJqr-UJE6OUaOhvtDj2kq0fPs8fT6djHyQBju4ibAsCnddXUFPXB6F72mMqcHrhLFsyx6N6lThzc7klVoeDPmFcwcdeviKZvUEpaUQ",
      "vivo": true
     }
    ]
@@ -107,37 +107,37 @@
     {
      "titulo": "3.1 - ¿Qué son los Pods? ",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "3BFCAan_Lva5wJnG8G87K3veWT8EE18EyqY5bTw2E1cTh-ZDsg-3jSkKqWHRanai1PJZKhWbWEEYgm3-1XfxZlYdW59V6iYYzMT7h3K5p5F9PQMcLj6JWBhIQQ8v_lUzvSd7WiyKUU-cQA",
+     "token": "media:vybvWDtusrEMPJ1-vJfPgJypPCgjZHRCNwWEjuIVkHMMzwBdjNR8DPm39GhWAvlJqLP89KV92JOVb3b-3XX8wV_Oftr68hsWnCpAFXDztapHvNJdk5ZVvbFoEmGX-fWQoPix6uZXDl7WzQ",
      "vivo": true
     },
     {
      "titulo": "3.2 - Correr mi primer pod",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "Xu6zY-RdMqfRFffNRulQ-X8bQY0xuv7fj0PWTvoFxWQREZwvu9syqAjkW6Qf6aa_fZNiRbJY5LFLMWCjv_lXPDCGBdEZbc1qLgCCc2WjYidnzbM0ggq4mSm5kdYaL6ZzzYhuaxRODarYRA",
+     "token": "media:z31ilKUUSUsXhc0dWVdn5bj0nrEliw4xNV5SCZ-xpHPjUV1MnMevr0vwRm-sHApqN2TQl8bbQLJmHsU5-wnWiIgjn6cL0rD2-Ficl-MNyWgy6Oxopo1_NEbYBtk8ROmDct2DmaG95APixA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Configuraciones en los pods",
      "duracion": "0001-01-01T00:15:07Z",
-     "token": "yIkr-_C9YNuw7pAaAurz25jgc3clwcZPFK5_yYPrnm2X2HRb3xgSMyFBgKlGQJJg4spRk2yNhwth1QNoxZUapwgdFIquUw8XF03HQsfKQVldB6IL0nvmgn_4mmH4yHgHwgHyq-SDee0eQg",
+     "token": "media:zudaZxhg7R8MduXdSlJCjXe2pbc7Xh6EqOd9ZjTp_F3eRxl6SUbNM4cTd3iTDopDIAjozM8CwfiSk80EX4gHEnJXXfTrzwviKS9_PvWhEt-Ut-YRc9iVP-4-CmxiXsUtsX3Urj0OvrdCng",
      "vivo": true
     },
     {
      "titulo": "3.4 - Ejecutar y depurar comandos dentro de los pods",
      "duracion": "0001-01-01T00:14:01Z",
-     "token": "WyoX-XTdvQDpHeVxXlYUMH9jGZQLKLj5qyw_7Qegzma7WV_Z7eGzogz5qv0-vzmiWvqgzh9cqqXBL0hnTn50JPfAmp-mTXYt41isnKad472Hm4bGnfBS5CTomdZkQrmfK_0IBXkJ3hNJyQ",
+     "token": "media:C4UsphBeXHc6E9cMoS2YlhM8H3htkbT0Z1Ow7AQtCNrrMv8VZOjyXDi7OkrX2RfW8yMWXbhhir1TpUaZ37CYJ67AjFTp3MuK9Ll76up5PBpKFgiiIaui5eS9eKWZy6HDuMXn8jpJw9yzaw",
      "vivo": true
     },
     {
      "titulo": "3.5 - Manifiesto para los pods",
      "duracion": "0001-01-01T00:15:19Z",
-     "token": "M2KHv13ncZqltxMU0HZFb8D1sBTcvuhXeyCEeqd5Ow0BitOpneCgZgqQEltYyN8TuXWfAnLLc26fQzYY9Q17xiKLwwtuU6wkib1SaQleNUpxGhD4g19cEVRsHytxGn-Xbogp4TrPlCFmTA",
+     "token": "media:J5p2NTAp1IugU90DpQ7Pj4YD2jakbLP_JGd7DcANjTsFYH46mNZNCPrN02PqlX3BJbQMBI7jcSxOpIx8bxrCdFEcSjc2BwTRqRqyOfSW7KrqD5ILdoF_NRvehv8co29EbU0MfSVHXJnZ8w",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:30Z",
-     "token": "nZodlkXiOJYHljdhuIfKKGOZiV4W-HTOXdNxkSFWgnDy5yZ96KCguDarPdwoM13CeBu11sRyzA1QY3Cet8IxpxIP2vArgkmpEZYdFjjvmCaaZGl_Qvl5fZ_xrLf7MRGzKEdUyTEXPGRplQ",
+     "token": "media:qpgQIJPIStslbMefkXv-h3CE11Sy6LnlwGctieZF2krA2XLmYMO1jBK5CDxWT_0unSqZkbvsVqDdfP43qdwX4U6CbzcmUZA6nQRcGCuIy2np-YHPsNETKyfHpet3XDAdR1zdY2NKIF2jxg",
      "vivo": true
     }
    ]
@@ -151,37 +151,37 @@
     {
      "titulo": "4.1 - ¿Qué son los Deployments?",
      "duracion": "0001-01-01T00:04:25Z",
-     "token": "GBtbmRQn57P_N2nwIu_Vmov8HFAsytXw2TE7P_cRm189LiraN3_f83VBVRgrIl9oFJ8u5L2q2hXFkA2mzX108iuatFqMnnN3u4gsqa4kLg4dhPZpu-zWAmFk01g5GcejlFNShm0Cxm5dGg",
+     "token": "media:IqRxlwVVABfJ4UZSp3lRcSZJ8aKJcGQlxglaP7lzMoysXB1L_NHYJON5KVwXcQNOvdwKyehDH-CMvh4y4_1vK2Dcs_3Xrn-u-wnxWlydYiPcZ1ePQ4suLZjMPw68ACmGCVsDVulv8VhnMQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Correr mi primer Deployment",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "GksStrU28dsCZ5fyadyauBL9QpY3xvyY7VtCYgIMEz3XQPSgSAtLH5qAdwRA7FhLDetQkcTf0eqMfCFAYUTyjYgD4GtqzeMrHBuo_Kxq4N3vh49hBaiZhInFlOGXx91hy7Rz35nXOioNJA",
+     "token": "media:g7Hyzm5XdDgYfd7b_861DckKraUBxwmvEvvAdty6ATqOZTm1P1qP1Jt6T7B9f4HBcEtFftx1XgcV17zy-rZ0LuRv3SCr1g4KT546p_bwC6P5sas3XjBpHIG3476Vvu1bD3kLIPTG_vgtkA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Escalando pods",
      "duracion": "0001-01-01T00:09:32Z",
-     "token": "SoNi0K29zu28u15AkjPmmnhdp_B7NNXkOr5fHNh9UETyaOoirkD4WR2cEp7bZ1vaQVVI3lN_Q5UcYtYEX2OmBIzszsaCvP_nsntcX4wn0jcS77C_4hWBVXhTAo7dGm13-bMZDe5o55GuFg",
+     "token": "media:BOGbiXgaLIz3GepLCW6mLlctHAlErWoSzHgI8ka5ZFY7Zgu330CEwX1FXZFWue8Fc83vWU4co3JfPD2Frd8Vy5fAyVTKyPKsU2inN_Ls84Tj6FbirnYlXxYCmLBB_HWr1nhyejUsZItnRw",
      "vivo": true
     },
     {
      "titulo": "4.4 - Etiquetado",
      "duracion": "0001-01-01T00:16:46Z",
-     "token": "McLd0caf-f7oecPOlIG2nt1g3zkj9U3fHx8fPcJ-xKnXRcHUIfr82KdksdEgMf_E5rJCVfO7d4l3W4_vCIQpenE8ws6sK7ZODAJDYTdClHpYO3NZPpS001N6Zrdj9ivkuJnUwSyoXT0uRw",
+     "token": "media:sUxcHrxLAHS9aKRtFB8a0gGyuJA2DNGec4tnIwGhtu0Yv4ejGKQzHoVWpys5GsiqvAFQ_mOHF9LQCJGu_FJ96jfi94Up1Oo7KjU6lk8RbGIWqmHf1C3-e3uqn705gMBWfJmrscw-75SjgQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Manifiesto para los Deployments",
      "duracion": "0001-01-01T00:17:46Z",
-     "token": "71lsZIrcCQO9315_QHWXt0Ev60DOzOgcqo0tU8Z5lLfWSk8XA9NS8CuTts6bs6fnnK4y5H5-AcureO_W7da2teUit6Cceo46n2h4a4vbVBoz0tT_NVkYn_gvAl-6QmpED-UJv-DpSOvnfQ",
+     "token": "media:HVyoJodYyFncmINVx6uaH7meswzAYs1UJus5OuhhptngHbcMjg9Q05YJyjfEL_P-GmQK_Fk4o_lbIJf8neaa5rdcoSe-OhoaFPoIxqFJpnZ2DAy76LPPvn6_0SoSX9TlIxXcdAA8imHk9Q",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:30Z",
-     "token": "SmJARNCr_fEbOgShzH4fjbvjvGgCqo-0AoOvmUypeivBWEsGFz7s0K0sB6WsiTHNWaMJL2APBkZJqmGqRH4uXBKUPu8YL1heXvXzKKnbtW-5W00zsQERAiGwu0K7uRHeAMt6VKzRdfqP-g",
+     "token": "media:cT4DF0yNx_DKdr1RCmFjrlo7geuYvKceMW89CjLp46tHodGO310DnbkSdWX3hwwQnphFK5Xm80TWjcOd3PDKSYWWmZxh6lt-kosHFsILdOF0A-qzHXJ0loNUQ0eUPL_X4rVg4aU2aR-ZUw",
      "vivo": true
     }
    ]
@@ -195,37 +195,37 @@
     {
      "titulo": "5.1 - ¿Cómo funcionan las redes dentro del cluster? ",
      "duracion": "0001-01-01T00:10:23Z",
-     "token": "sPaG7ifKIsg4-5RxmpMygp3FzzORANtSiqN7IVCmAiOH4wLqBTCS9_M1_I9QW1vNF4Waa9dA_wcqPZmU9XAbWmNZm5U72mpvAkvyxXnAmyuTK4WLmV4omo6PdJPLyGh1JTQ41gxv_zRA3w",
+     "token": "media:bjbD8pTKHuytIaNiFiid2MSE1hB3KBFgElH5-MIvbFbQfkIclCxLKnET36QUYsgBiI4XtNpwvgMRK6dveC4CZowbiwClpUqhYHR4lqKVKg2Td9T7xLCQKijk-ZYsAp-9Sn6EAg_rC7o97g",
      "vivo": true
     },
     {
      "titulo": "5.2 - Exponemos un contenedor",
      "duracion": "0001-01-01T00:18:20Z",
-     "token": "vFjjmff4b2HGuVQzesewXe8ep75A-JzaQcjHUvwTRXzjRxqhboiODSbH8GiR5j0LyFOLYtd_eXzodlGUV5oHkqEV-LHG4uQH9V91QaCb7MZpk9UcegIVZgs3CyA2QGaye7k70Fij-NC2ZA",
+     "token": "media:3mY2fL8xOqviM0x0ryHlzs5Uasm1kLq9E9Nl9_qrngoCdBtmEqBfP2G14JRxOXdKnvm2OJtkNSwzHLcnYsONYSwqqXoI41BLTi3hn8VQ2pcO-EbLuin_yaAnDpVdg-CQQtasVD1QTliQRg",
      "vivo": true
     },
     {
      "titulo": "5.3 - Manifiesto para los Servicios",
      "duracion": "0001-01-01T00:17:16Z",
-     "token": "zhoOopj9dlZd7zJVGz9XToJgMY4jt1PYjedaZDI0iGxI_LghNWNIGJDC1BuVQLvw4QIt7-v9MtK67sbj7Jf0ylJQpVp27RHKtjAE61Yc3PpjOjmHKtKGPuMlIYg_GEM0-im3sNh2EwjUCw",
+     "token": "media:W_Zx0b5cHQ8BewTdnRCTZwy39dXmIuUvILx6kbgOtQU5CDVgsCvBjM44-ARc4K8gBc01D4I09w_oITIgdAQ2EkQ-hXFPcs_mDR7zb3CWUkhJ3uiPZc-xaf3qA8PWZmfi6L1UwCgWaJwT4g",
      "vivo": true
     },
     {
      "titulo": "5.4 - Introducción a Ingress",
      "duracion": "0001-01-01T00:09:58Z",
-     "token": "ZhZzG-CfC7-ks-qnng2kcpgp_QNkErLrYbviVs8bMD0kfmVVwKYdOYPbx-NzAMllm22zFW0BB9Cxhp3FD4gsSfKMCuwYoM5jDS9O0j6AHRG2XvxDvcq9SVFHqf6yIRZzkMhsgpZIbq7HFg",
+     "token": "media:ipRi7ht_Gvee7m06rifo23eJrOHn4U1SfB32MVuN-hhOJfYmiC720h_t6Fxd0AbkGhi3KL_juKRPU6e3ycx07jiC9S0rz6Th5tl5At77HTaZA3pYJTywl9NyJpHVypHDQRuFnYQvS9DXnA",
      "vivo": true
     },
     {
      "titulo": "5.5 - Exponiendo contenedores con Ingress",
      "duracion": "0001-01-01T00:17:59Z",
-     "token": "RVYnv1LVat8icaQm8AXwykFHZdTlDFQJE2WQkX9AzYoCv2a3dNJSB83ayIbFCvtIqq0x5tLSMU7939QCsxMHxU93ztNKT9Mw7W1RrJsHhGZyaI483-U4zo8Rbc33PCeg-zvdmg-npAONsA",
+     "token": "media:Ka_mEcL0Ja7VforEW1gT9MF6I5rwPhfhUOttmCxOdq7C18w6omiN-q5euqaLHWgteuZIbnlVK9SL6LsdGo1ZpYCLlbNP4j609NykWyKu6MQcO7UBZm1uvvnhKBVyDM0FYetd6OkRt7s_Wg",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:24Z",
-     "token": "sM9eJbtA-PeaLBwwaer-5flOKE10fel7yYtJikZhqdMQJ3-PWU4ozyRoxc-rbJyStUsjkFq2lPGJ1kKkTBkGOgnEfyGWEOHQ1PFL6mT9m_1YOfaV5qvieB0CQUYZQP5XD8gGYNI3IbzE4Q",
+     "token": "media:1uxUa9pPsXM75JJ1d51LQVqnmblP4-IyMZ82USM5XlSPbhIJfwB03BlKMavjWNID5lJLHBcWkfY7zo5yEsfrZ_g8f1_nHI7EzAirinQS6iNO3_MzWAalDH6KU2_-KHomB4WiNcSj88rJeQ",
      "vivo": true
     }
    ]
@@ -239,43 +239,43 @@
     {
      "titulo": "6.1 - Uso de Volúmenes dentro de los Pods",
      "duracion": "0001-01-01T00:18:35Z",
-     "token": "Nb8-rEi4BYq_sWWkA7_34cTBpVM_PNCte6KnrFF34XNCbKGfXOYGl-9E02Ye8ucsVzjo_42FK-hs3Aja8Ql1mpIeywB4MkG4FMeQBevCiAUB9lOqeVSRdfGlrZBwsoFXTPIkTbNDJ73D5A",
+     "token": "media:rFrsLjiWKLt0VGcP53e-ct6y4XqZky4jegHBROvYAQuiMU2Oo06XuuE7s6YkF3g9gsdzhwJkQWqiegXpgi3CNjaQY0Sd9d67a--ZPA6icgR1GbZdJsNdCFTdN9KrYKUaIT7G3ozUZ7xCNw",
      "vivo": true
     },
     {
      "titulo": "6.2 - ¿Qué son los ConfigMaps en Kubernetes?",
      "duracion": "0001-01-01T00:06:59Z",
-     "token": "9rDhqfZorXbP43R0XyWQmA172H9r8r9ZZUAjD28-0KKv5Y4ptc2-iUvvhPlCdvfQu0kaOjWOKtlbPSktXqaeJhX1Mwf5fCrsRjtO54M0WyDw80U4RKOFyCDLWGdHG7BwpO8SEknbFbyC9w",
+     "token": "media:nC8T61k-MUWjneyHg4VYwxOO_b5A4z4GcF0gxt9Q9UrKrmvf9hYQRh0KG9bNPpiIAINN0Opi02BrcV3YVTk7jlVSjTKBeuOFDk0UQoNU1GZIEOgObgrkrMDm2vlVI0Ek-pHRMNaLdsli6Q",
      "vivo": true
     },
     {
      "titulo": "6.3 - ¿Qué son los Secrets en Kubernetes?",
      "duracion": "0001-01-01T00:10:18Z",
-     "token": "TEhSIkmIS9a5xjt2iLTNwwpJfSbK7D1Yrbg7BmXkavxMPk5mk186rQCCO7dkjRW4w8MzhH_iAqy7ex76uEsVJ110goX2JH_3_IWhukkfTnnruT3XkuzL_fe_5JhS4-L2oJiGD8lv3ho7ag",
+     "token": "media:6Iib3WzdlGo3BX7DVJy8YKGYdaDWUAPTDEWFATo30poY6u-SD2G3WdrNcWUsRliWq3Y_SKguBMo_1CXXhSUEHzsRPi_KkpQN-H1UAsIPrugJwFbBbyM8pNZ2Xzi1CI_Vr3DPgBfQV-8PmA",
      "vivo": true
     },
     {
      "titulo": "6.4 - Implementación de ConfigMaps y Secrets en Deployments",
      "duracion": "0001-01-01T00:13:29Z",
-     "token": "e9IJ56wChDiNfIBYkeRvHrcAGz_3v-EVDEkq0415v9jofjb12Aaj33E-SCkqnrBmJCzvstkfYINiGfarfhiqbuKnvsS-tsq92xjdiGDbokQfNxXCxYIaPYpOJ0lzHiiWSQ2mIEv2UDt_eA",
+     "token": "media:9V1jK26qzeaLAb1BgIE9PztCZ_3nneN9Be8XgKWZvvs41ySWk-sAnkWiSkOAr6iaJgubeqFAGFgwDkfl_CFD4se5goxu1ANZ-WLOo6NdPXjIi_vJ4xByq_YQFKVMDQTtu-92MsYWUnfxNg",
      "vivo": true
     },
     {
      "titulo": "6.5 - Recursos de memoria y CPU dentro de los pods",
      "duracion": "0001-01-01T00:17:46Z",
-     "token": "fYrdrsgeuxYY4pzK8FsNVTYFh9THe15dKnEXThISqKjDhckdIAKLsoYOZAEsO09e3c_kKRvam5nrq4ZBEbBDs8qsm6rfMog9OsVLRukVYtlvKghityStSnv7qNXZ4H76igrtrD_30ghyxw",
+     "token": "media:BdRoaRtQmBhRplg60w1UJJOvj0GL-QeByyYMlNXtFWelRVIKAS7pvSYfMGAeZrOyd7Vs5ythsVK92dfUnXHWqqzAqSeSliqz3Qf-PdZ0caLczDlm8_Iu3gCj-FS9R-WZEbCuOXB67QR_fA",
      "vivo": true
     },
     {
      "titulo": "6.6 - Introducción a los Probes en Kubernetes",
      "duracion": "0001-01-01T00:16:04Z",
-     "token": "mjleRHCCITnhlE6JnhxqH35eijljqmMh84UuxTrp2ozuymef5W_OhFzC7_5wWDCdZWDGo_lNIXqTLf04Uy4wlfltbktWd-rTI2cZkpCM_znO_xYVSdXmJCICImZefxTOEFaRHKBQnszDlA",
+     "token": "media:XbTYDjenvWxant7N4oUR-yf03OQw3XDRo3drXYI3KLozfGLuVrU5C4Hc86mJK6ftMV_hiRR7y-uKkAc93hSaKN9SHieGN1UuEuOnikQCRfC8f30JiWW19mCVSYyg4URoB1arpaXxao6Y-g",
      "vivo": true
     },
     {
      "titulo": "6.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:27Z",
-     "token": "ykeiPth7_IXYdqFS1MRBH3nTNB6zlmX0MK4nKwfhTh80GFMKw1g9HRy2QnniboPvQRlJeAao76QMBGIqC3qqjGtfvpbBEp3VwuPdNCkPqKd9H8NDkVWFWseFN3tchti0QVsC2uGBCp4jjw",
+     "token": "media:gS_ftSC22xU3YAsrv4JM7yDl3BJd4QBp4ieMybA0bX46j2PcNmIi-zYFN39kiCyC_-2SUEw2tk0HAqiSsUVd-pQAOYhtk4T-uoFvFEmJxAztdYmbK43it6T-QOIZr6kmahPKVZxWDGcFig",
      "vivo": true
     }
    ]
@@ -289,47 +289,48 @@
     {
      "titulo": "7.1 - Diseño del proyecto",
      "duracion": "0001-01-01T00:11:43Z",
-     "token": "1e5FCMeePheXMOzUy00ipYVB_IzP1UUX9QpwuwlC_kgCdqb7f9NMshYKp3aCM1tDLSTMZW73Lr5Lmg6XzBB99CCOPplpLL3cI6eiwklcXki4lt9gT5iuoIXOscMwv2puqy0rIwxcR1_Q6w",
+     "token": "media:CdJgQtuiyhc4aB3uXBLlsIucYvp52Kknl8vYpZ2Cgy78AetNDCYtpUrWMl8X3PMYqgxCmDprCmVZRoTHeNHmnKbKdsSfED6uZIQoDMpNDm52vGO7drJlh2qnQlLVHRx9qA3w1DB5uSca-A",
      "vivo": true
     },
     {
      "titulo": "7.2 - Preparación del proyecto",
      "duracion": "0001-01-01T00:15:53Z",
-     "token": "DmukHNfzgbLbrYM-r65KZFtM6-NoGPV1uxBRB9uKz9IK6i0cvYdVLidyaKl9GJDgs-peXM7rEX-37i9Gg_Rx9yEu30ow8lVYU9g4CNnrcSKWiBPo8feD_SDKjS3ul0B_PHTSWIqU-j__rw",
+     "token": "media:9jOUCM1nv9J1CcQJ9wYGqGX6jaWXhDZg-Pl5kpej7OqBMdRojOhnhNyyR2ePesN8wvsKtC_XkFfBIxh17YGZbDxeFU2l04zFVMNFiBvb5RJkyVodyhEDKIrRMfCqB8DPwA7vGK0pdUUDHA",
      "vivo": true
     },
     {
      "titulo": "7.3 - Integración al proyecto",
      "duracion": "0001-01-01T00:18:20Z",
-     "token": "EPMOu0NbtnpzYACEN-lRer1RJLW4gNG53thJ2G7N-PzKtjIoMx51NbqjG8rnF9Hndub4LtG6OPOc4AQMeducHtNoLRkg0oZenObaBvMedkN0w4eo9-cdUrYL7FCIIX6FyzhmIVf0lUBGFA",
+     "token": "media:8n68GjCsLvH6gdjdhxAcveGUdCtBG-6jdenvoldhi0cNu1Osf4yuiOh9AZYJs50Q3ycIEmtZ3AvCGUcaGuq02WfIZBQoAMEwoq4l_nDOXEQ0iFBG6TXEkna2DGeKGWMaeNqB6DnIDJzQuA",
      "vivo": true
     },
     {
      "titulo": "7.4 - Optimización de la configuración del proyecto",
      "duracion": "0001-01-01T00:21:23Z",
-     "token": "YzPuLOJQKUMr940iBKGR9AAQCgffWzCql8T-MQenrhmizq0y2JBRbmmmqwDx5K_e9RjRUOfduVs_aKjOy3e1bZC3RSEZALYg__uNPjEZC2mjpYysJqL1IeWgzDy4c-r4tAqecq6CKcB9Kw",
+     "token": "media:2fEyiPaa7OL4WRFmhiDojqxYDjVaCmC73Tfvjml66xtzrnq_lQbTrRVOuXb0-bUTqdp3qmN8Mv6sFfu89AoOyF-_QdaM59KVJ1CRnTMk51hqVjNln1saqJ5i0cKHbeKkuDlPQv71DvkINw",
      "vivo": true
     },
     {
      "titulo": "7.5 - Recursos adicionales",
      "duracion": "0001-01-01T00:10:03Z",
-     "token": "9-PLQAFI4S-eCInsFQMHS7dx-452LVMENxijLC4EfRoNln0mh3ee53-U4AfXb9lXSXS0SDMGfptddZdGAU3R9HmSANeYU-FlNgT1SThTCoB-fDR5BiUqFHGtKHFfiBEgZ_yHGoVX5x13rw",
+     "token": "media:gDyGmMKBAutLrQjgrH9JvyPWG9wNx7HVbtmJxpcTdmleUjdvTSIvcxOanJ0mAyyweMQndTAX6Sv8NYuSuU2YQK68ihff3EXkiOhWv_oW2qLNQoIErRnqcNu49mouNGHaFZdEeafA54NrtA",
      "vivo": true
     },
     {
      "titulo": "7.6 - Recomendaciones, consejos y despedida",
      "duracion": "0001-01-01T00:03:41Z",
-     "token": "oa9kGwqO5l-Xgq0wq5_7dQGuvHBN17s-4ks479qQNq3O6IMVRD6zTmrwm89IT3CiV0LcedPXHO-NjsCAvF2DKWBY0ojHnF7mA-cbLQsOLxexbxExq8-3s9yIew0mx8_FtqjZkBFzAKg6Gg",
+     "token": "media:mWdk3qInWTPIHlfn1G3kDkPDB8s853ypKMDo_nXZ01uZGC9N9wNMwevkpfpc_jij_K5-QXq3f7aOa1OV1rtjKAqfDz01SP5NniTs6ZgYTyLcY65ne009broy8RNFhJCWlHv6OhRntr-mOg",
      "vivo": true
     },
     {
      "titulo": "7.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:56Z",
-     "token": "HytvI9Q7KF35ng06mHov32gAnUkyJhPZ9ll1KBqZSaDVhw71go2mwJRHpAtaq9qyNt2HlZLPU2UGi98ache44GvrJM_1ylm7Uuoc0iFszoA6wOKBa22TBN5vNLTjLEMWmwWR7pYzyfUkLA",
+     "token": "media:OJxjIDamLMtxpyzOEx8IgwfOOPAvHE71HHqUHipPrFM_UZfdJAb3ikI04Fne3UNz71VkViAW-DWdBk_OUEfOfHSUJt4BE89V7BT4bUjgcDo7jMNxWHS1M_O7mgAPNGjI9JpNAa30fPQ9Nw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-07-09T14:29:39.04688Z"
+ "creado": "2024-07-09T14:29:39.04688Z",
+ "pendiente": false
 }

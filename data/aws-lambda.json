@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenida e introducción al curso",
      "duracion": "0001-01-01T00:03:27Z",
-     "token": "LlhtTTK_jXEjjzSrYAv3t0f4FjZEMfWkTMSdDBYtPOZZ5ScrQDoDGTx_0OuIbmIlbeP3Vqeo3GAIum8ShGf8k5RE_VqZYPtD-g52ob0AbETHD9DDgZ9L1U5d6N0RkEo5mXWTfPe1OFCbkQ",
+     "token": "media:sXmABtZeTOA9zMVviaODVyhPli_3ldiXcZeo_wH_1e_zdnbJx9RF93qNaRuryU2R_2LB55bWbFiraZqdwuZWOBPSa9Ppa7Y2ofZQ7LYf86IjsO9BekNV0gOY-449Km7rEVb6lSD4O5SiHA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Introducción al mundo Serverless y a AWS Lambda",
      "duracion": "0001-01-01T00:16:16Z",
-     "token": "-_75ppU6hyvb7omosOQw-gEKAGZ6s3pgRWQDxMErYNL2VEXZzENUSATlOfZZoIKsUGLVDmXjKBl3jv9vREZtikshDBG3JpfKni0elD0HaFG4-HJ0DPg0BlzQ7PJDZAPokNgSSqrKkMbzag",
+     "token": "media:x3Mu9u2FkRwfnDCKAOhmNcBripUii5hxR__nG4euVhAK3g7JTpim8TYi_nIFPmZw8NBtzSObTNnGc2W_ij2kH3F0KSUhYQhmYAu7BC0CHKPXtIVdyA91A6hyrb_ePvoTtxWQm2WAI3ceiA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Crea tu primera función AWS Lambda",
      "duracion": "0001-01-01T00:31:45Z",
-     "token": "GEOM13TlP9PHnO-H0aMshiRhVP3dUGXyWfBXAB_vMgHsT4Xbrz3z85rLWjzncw9cUDrnz9XtJUyTeQLC8kZzOFf-TVcZ50QR_W9HK7LYZVlbY-9z-l22IMC3hI-xL9wdgolYF-B-1NuJUA",
+     "token": "media:qo_auIga9nWPdTsOk_XMRWlarMBmJ7atj1mufQoHr000ej75Fvd8rIeKkUdXplutAU0TjkzayyYg8Ud3uFKYjs3BejAUZMijYENxERisaYyDqtOrSP7iTq-6IG-YSpz9N0BY0btwxTkcHw",
      "vivo": true
     },
     {
      "titulo": "1.4 - Invocaciones síncronas de tu función Lambda",
      "duracion": "0001-01-01T00:04:16Z",
-     "token": "V0Yb1EZoy4ZaR4uIS0Lz40H2K1P6eKbb_oueM-vf5OEGxYWUSKLNxkmVYtgVRsXJJXm5Tg7DlaXPSa4HPx6PJQV0AqHBdEjadTWsgROVOMHr4gx5c6LyapTrReq53eysKTJa_bzcU-KfnQ",
+     "token": "media:vBBwPXNtWGaC-8vERu9ZyQi1Gvt7E1_p0XYhEvltHUjQqMmOtvcUxGLhjUP646gkNHFw2DjM11RNCEiOcBZlUWrNHigyj3LchOt8lpJaNsdtDxoLNVLzsjlc51eb6VPr2yQXf_e71zXCWQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Lambda como target de un balanceador de aplicación (ALB)",
      "duracion": "0001-01-01T00:18:18Z",
-     "token": "XgQ-wcn-18vdsyZ971gFVT_J1xayB22kk6Y7BEPEo55XfsOmxyfXGIi-ZhbjVgN5urpHk_ql9tC6aLO4LMGPhjuEX7BYdz3vEhLUlrxi1DLxo7Hsd7TU5Sh-cQty3mhLTLnHsU-KjaPx3Q",
+     "token": "media:hBdmDDMDwDOsi5XxQ9tDZPq1j1OC87MSudUBb8xlkP0bE1Lr34wQk8agFXRIdWJl9sIEG5O1JMoe-HgzwrYuDp7e08vH96roj74pznGOp6Qsh0wqwZMe24HpuYSjWBE5dPT7F2VBlzPQiA",
      "vivo": true
     },
     {
      "titulo": "1.6 - Invocaciones asíncronas de tu función Lambda",
      "duracion": "0001-01-01T00:07:03Z",
-     "token": "j29v0bL7k0dfFdKsRgeqPeFeZTWzl9BD1jBxehvLmSnzgL8udaO9VdAODvVxmFi_K5REFUd0fFV2j4fNsrLeVLjMSOHOG1-eJA_-Qk5MySibiqMzX1WvMuWJRM_jVgvoHrF2f4OYBAR2Ng",
+     "token": "media:WbYUDrcVT4ekHXj2240t5R8dEVHDTUQS4KhrJjz4f4cbTyek6x32TN5GVp5Uq-bpbacT_LmxAHA7w245LtJnftuP-1w35spRaCtsCyNx_FAuAFzVrH_csYAuTDUadF_4-4za4jORkjN4ug",
      "vivo": true
     },
     {
      "titulo": "1.7 -  Configurar DLQ en SQS para invocaciones asíncronas",
      "duracion": "0001-01-01T00:17:52Z",
-     "token": "Ay6hEYI_qsCTQO0ZPNZ1zEUj17-p4fBd9vV_2qotgdPRYgBiz4H3NRUoWryYqfvp8sjesIxcwLrnxhz7X5T0zIakV10cFq_UMAKq4yRV0u2ICugEAqChaxl5UwLBq6Mnjn_yTX6UcFF59w",
+     "token": "media:3LrLXjojDPm_3kZuWmfw9XZvnJyyGpQ-CtWdGcAL_nupKpJ1pXvEsTrDAmUU7yUUNX3VaoL1fAnrRUiXvhqL6W605EYbhjnKMGXxIGmpWQKMjkMWFOi9yfzTQoe0m9A5aS9bQkSDKssxHg",
      "vivo": true
     },
     {
      "titulo": "1.8 - Como usar Lambda y Cloudwatch EventBrigde",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "2MiaXzKe_5tkrHZaxaCVJyXpOeG_6YUHeo9hkv9S-tgw7LZhK2BNnc78kjzfDC4npAXXaIiePYbSaLsfQpDGp7AcnSKLzth7OxnKmVfFLGRoXR3YR2WPhZFw9HFmBXP0YYpHH78IuxF1Gg",
+     "token": "media:Cv2Wiq6KG2fg62XagiUsXHbUy0g9-hRt_HrUio8wyhWNQv6AhPxu3XkOT99-X3ClQ4C4cQskHtFhaM8MAHvN-ilc94ETW3JkMrPDRHd2oFe0ZfwsQlUc529nDXRLTOZmvJrx69GeFfVo1w",
      "vivo": true
     }
    ]
@@ -69,43 +69,43 @@
     {
      "titulo": "2.1 - Cómo usar Lambda y S3 Event Notifications",
      "duracion": "0001-01-01T00:13:45Z",
-     "token": "ceezTnb0CKybOgwdO7EsRS8gpjwovckhVV9L9MZ2SX0-ow-Ms5UGstzD8RpsqryyQS4-HLwxIUuHP7bWGzeibfrAFJOcSA0dfNmqMTRcVJsI7tWRWOjtqCp4xS31pHCL9YbFMVhLSx7_Kg",
+     "token": "media:ntgA1Vn6J2-RVOYhfKEhUNAihD4Mutgu8vVTH08hX_zUA0yQB6X1Nzj6jOwFpmioWz8BTwl062cTeqkp2fHid3A_CSw-bsbKdOtr0JsvYgDRK-ucObA3DA6tUoGJPnsHDUKwCCOxvyA8CA",
      "vivo": true
     },
     {
      "titulo": "2.2 - Lambda Event Source Mapping 1",
      "duracion": "0001-01-01T00:22:31Z",
-     "token": "bxI5C34SHss8t07epaYA7as1zsSETemx4-QOvcfRM91iY_DL1oYtjGsdNXC5BQbefVDufz2gTzFkId4_EGQP-Y-rv1OVxnV2kCKRBUSQ4Y-cB1kaVABBdcm3pEfuCMk4sNhmrsdySAZudQ",
+     "token": "media:JKCvdorZD-5Ceky_t4QZd0_wKAEkVfxKdcaiTWj1pz-TglXqknwNEqgocGhhVmEXYLncEgO1OPfYih_23XFsSrR2YTlEbkBgazH1G9rf98r3GYHyBzcXt7Fa018kp2iNUx6tGP4h7647MQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Lambda Event Source Mapping 2",
      "duracion": "0001-01-01T00:05:53Z",
-     "token": "Xn2A2jtd3KyTP9boaO_xoieART2d0mAhQANqpzzPfDNWYDTn4fmBCcZL9HIhSp0mp259OrQ01R6lzoYLnvlNIiQyClDycDwvaIJz9WVjqKU_n7MKuAeIsIM4ft3X6Ejv3UDgTynqPu2Uxw",
+     "token": "media:dgTB9uffH9H5BCe4Lz9vZdeTwtLLzLPmvLYz1biFV7ZwB-5XnKxhhLlJHEdoGGpTosMuQWv-qwARTfmDR5Mc2USbywjpzgC-8EqFNgTInmLFl9JL9AkGOp8vtngmGbrHnplSLiVxQeiyDg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Lambda Destinations",
      "duracion": "0001-01-01T00:26:03Z",
-     "token": "1kTOFXEaFgVgLQJnDTtG88YMwCcGE5mseEcgoDl762up62_a7j7sAJb7gIu8zFckbMc8dqWZJYqOAId5xGX_5z55RJZqNQkQ8pHPw4AsBkLjHOXxCg10z7brgxYzUDcInvVXtQgXdYYhzw",
+     "token": "media:SJrQkKwBam1UTS6SptNMngmF9mw76TI2ZcW8yOnA08_hJwq2lr0tmcPsfvy-Iib9U9bGgGBH0yAbYf5eIlpDMIbT59easrdtmmMBWAzyKaC-tdFL2pqaOj8x9I-huD_OLZ2QRaIJSZ2ZAw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Cómo gestionar los permisos IAM en tu función lambda",
      "duracion": "0001-01-01T00:10:23Z",
-     "token": "-JU6s3Xz1p_YQ0LZZTgST9A-XJnKveNICihz4f63xKRSAk2qhXZu0CkLvA4EkFW8co0Evo4UwruB6Q6I_S0W2Jq5ltkjSdxQLBAYFZWjJXoG5b9EA37tAI9WHQleMKjLsJ2Oda-akU2qAw",
+     "token": "media:ogm4IvLvZObozssHiFZdcmKx8a1RJpDBwA-gNz3CPSxEdMHAbnx7fzSD0SBmsu9_gygOSKoIxPxV07CHCq0ZgauFIkukXDunCNOOFqTtq-Iv4nx_qOxWtR8kjEByc15OIEw_dtbbqq7D0w",
      "vivo": true
     },
     {
      "titulo": "2.6 - Variables de entorno en Lambda",
      "duracion": "0001-01-01T00:10:10Z",
-     "token": "HCUhLk5aQndvDVUMHe33IBZZC1Ebl5vh-DHyHyGpy6YAF9TGQwTn84QzvXGcj4AyS-q2P_DJknclMQ0IIv5A9gf6DITWcLweM3AzRnBJDO47vrCnBZSLMt3bSOHsfYtRd3INE3leK8butQ",
+     "token": "media:J1und8kmp8vzdBNT_YZJzq-BvdDNT-KTKoVtd4lNg8COwpW2uTLjZ0Y0AY2809o8FKrWPUP3K2Sv_lzFzUiQxrOpOtxukzyTpnC9T7XIXYgVHgq2WzaWu9kAy-UkhMfM8M66rTvdouNXAQ",
      "vivo": true
     },
     {
      "titulo": "2.7 - Introducción a X-Ray y cómo monitorear tu función lambda",
      "duracion": "0001-01-01T00:16:52Z",
-     "token": "IOMbYhWymEKywDk_BjuxMAD-pdyehDA0qGhvRx0UCVfArpztjxVCGGpyYcO8UozUXD7KFjkmsg18cGem6jLD3q9XrneZTmC6FFJRt6FjnTcKVendGJZ_IO7m0usoWXwO0660u7Po5nNO6w",
+     "token": "media:hm9TesGoBcGWDrLfq13CgFHc1mqI3WfwHpyqxMwx8z6WlgUPzamECU-yVrpgSJIowRLhLQJi3PNBK7hwJB_PUZQ6O6oiMzEcRUR6v8JdoBR7_4tWYTeWccBbOvCbSa-0zdXxUHYQHtWKDw",
      "vivo": true
     }
    ]
@@ -119,43 +119,43 @@
     {
      "titulo": "3.1 - Ejecuta tu función Lambda dentro de una VPC",
      "duracion": "0001-01-01T00:18:34Z",
-     "token": "wVP-Eqk1zmgeRnKTRlscTEcjnWbrFaQsg_ghv-LHQgMHQnQzx1WMxZJEBOeJwgnlOo_5KnE8TkixCDZExP1NOLeCH0e1aRE22K0N3ugnP5ISAjAjU3TwZ0A06AGw7hr_c1zAkbyp6m-79A",
+     "token": "media:PdkOGCiQP4FnFcagdM-EHn3gtm_Li7NX9PbyftjPMTFJwx6ftSuMWsB_uaEt5Pb1Y2K3eheSedSdv6jM60T4KYbFiJ85BONsr8r6nR4PdiK5L28fURmAv3Lv4S9XldwmR_z_naonIksESA",
      "vivo": true
     },
     {
      "titulo": "3.2 - Cómo mejorar el rendimiento de ejecución de tu función lambda",
      "duracion": "0001-01-01T00:16:53Z",
-     "token": "umzsDiy_Dbg6wSUVtZIrN2csuKmtUH36Ft_bIuxpWzX78GmupY3ehpy1Q9t6tSbX8qlHdAMVaKpdttCqobPL3fA7RRzJYUKNcbtsx91rgynLaMNMBafJEPIS2qNG-1-IXJSyiYBQUyoKCQ",
+     "token": "media:BQOLMyhDAIIJ82trru9K674THb_nYfbntftR4TD3z-2j79HlaNcIXhg7Sr30Fcsnt06zwr3T_HbXMED78J4vq0YH_Pq4_62ubORQE6XW8pXmWsOJ9NU3Vja4r1Y5PIMJ5DE_GUq0TNvCmA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Concurrencia en Lambda",
      "duracion": "0001-01-01T00:19:19Z",
-     "token": "MFv1SxhiPGQ3HopErKZiAw_49IkkTsW3XvY7SbCjT2RAg618ITv-lseiNgr9pu83pUKnwUZM5TR_BFFJScioXLQzY2kuHGPn1X6ycq20A_g4nUN_Db7g6xFSQ_Y8QH1lDmOOZSTBbDDIFA",
+     "token": "media:5NQDIehpuf08oiKD8tMevK3_JoRpbd7vmg5FedrPz7XUyG5rrmxEsiWZoPl0TBhVlPtmBVVje-ClWzjMTiztlnNgSNtPFR4S5qcMCa_f5K_mavMG-b5bDHQ68eD7YAjilmH9GVEZHyQbJg",
      "vivo": true
     },
     {
      "titulo": "3.4 - Cómo manejar las dependencias externas a tu función lambda",
      "duracion": "0001-01-01T00:02:41Z",
-     "token": "Du4-tH46Fyl6fRilc5r2SOT2d_PJHOZNibiREy46riPEhtyfHGG9jYHliMhwAxDKg17g8eKWVw64s2kLCHQd7GXOhcgQcSh64fUCORbO5DCeHxX1nGc2D-QfnTprPj6mGgagK2uTrxzJSg",
+     "token": "media:TxFn5MTojZRkQE9EhL_ab_JBceL7Ghka6KKd58VwFfLoYpb0tiuyb1G9s5LIhEDk3JQRrUbGpECFpy9X_xvaitTjbaRTsFk-HqOuwNHcppYnooNqR4WSBItcnPCZUdiF_T1pkT45feJYWA",
      "vivo": true
     },
     {
      "titulo": "3.5 - ¿Qué es Lambda Layer?",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "qCwtvdbhVPLmqHIqPP2jno5iuM5-opKGqxekq0Yt0YruBULhSLOB7pcgWQa5UF7k7rQFxYjkuH-qfThBPAeOyNl6sLg2HJB0RE9ztqHKHmYbWe_0K8TPDMAW6vndxSTPUkGrGbSyVc97kA",
+     "token": "media:2GzklTfs-hTk48kglju2tvogsBdqZWHxApJqgpk7uWPmQgJpHqJ3VPwbT_O-zMIU2BWno0vknY3JyylAoG1_xhlEG3UnM9RMUDYYWdutxbvIcC3D_UgKpZErHZbNC2sS3yE_2lyb2zJd0Q",
      "vivo": true
     },
     {
      "titulo": "3.6 - ¿Qué es Lambda Container Images?",
      "duracion": "0001-01-01T00:05:37Z",
-     "token": "li-pdjgT-HqdrT-Vhne2deswm7HUsf3WRZYqCLXpqzJFbEQK0FKqfPDd8_xqZMEwsRyEoqBrL9Qh3CpsLYs8nMQtGVbLX3qLxwtrkOjC7WouM9Z1O_R8f4Se9-9WngNTT33f9ZbJhxAqag",
+     "token": "media:W6Cvhrp6tRl2rlX_Bih7cl5BGNR3zH5aWoOFoeDDyAG4IllUrd8DWrXg9x4ucdBClGLPZX8AtuD7LQL9Dge1PlcQ6oKlOsEeg-9fv-2nWsUl6s-P__9Oq4mNsL84D2YF8zXqyhhQQoQNlQ",
      "vivo": true
     },
     {
      "titulo": "3.7 - Manejar Versiones y Alias en tu función Lambda",
      "duracion": "0001-01-01T00:08:33Z",
-     "token": "egxp7rLm3URqt4BffrgNyktzf93DdDEXES6gzEKYJ1VaYjLNlkjnOScpy47DYjF2io-ZSoID7qvWjDhlscOZAn_3e-9SCChebz3tjE59_UQwvYPNUbMYJbohgDcjtapfGTPicWrhNbdLBA",
+     "token": "media:J0CVtFd6G3eLjBhdNyvjNctixY_rDxAzKVT3NllA-n5Ixly3_GQPqGm_XvZv4f6uRltg6OZPeN674idDdO3nRfeDcVCGJqhud6PEAiERGP7a_grAq5kJDVwcd8KBuSOa-xdpWp0WMebOKw",
      "vivo": true
     }
    ]
@@ -169,43 +169,43 @@
     {
      "titulo": "4.1 - Crea tu primera API Rest con API Gateway (Parte 1)",
      "duracion": "0001-01-01T00:14:17Z",
-     "token": "sU1kVkqMTZJxANTgNW29bbNXERYbCIpm1_cG4j79Hx27vz0bEd8Dgykl0buRFE_8LwOROEQJ0rS1Dk1XMlOus47o0nlacXDnsLyyZPCK7-0qCPxK7xwm8LcjCYHl81IAC9qwD_K_aauL0w",
+     "token": "media:YnqxX5Mq-OivIjLz1_5r3a0BqtHoH8IK3soYBltcHkuw8ADmworjCkUkj6fKb7IvfkUQkcz2oOT1HjGzuHv_uSmhflyTgKxCUBHk4pYWQM1UJCfai4zqgbOWjf7qdoYBJsZ_P07eEbV3Tw",
      "vivo": true
     },
     {
      "titulo": "4.2 - Crea tu primera API Rest con API Gateway (Parte 2)",
      "duracion": "0001-01-01T00:17:44Z",
-     "token": "l5OiQoC6ERcz_1FRhFYWqBtkDArQ2cHw1X-7f3miN8A7WXpfgP9M2kqDaVJmlAAoW1Fj9lOjjTEZB1mtnJK1A0KVHFdAhqC5BO0UstlJewH6sOp-caL16bMqjQT5kbY67JChKNtWo6DWCw",
+     "token": "media:62l5mk0xVKEQWn9e94pmqwgPyoiNDjR_oz-7aGMgu2dv9j-3zQIMrMCNVSr02wvq3P-UHxgerarQwcBGXw1gdChVSwjRXw9OLSWsmQ-vuiTq34ifEHuvgLa4uzzzUq2kaQgjt_EROEY-MA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Maneja los estados y despliegues en tu API Gateway (Parte 1)",
      "duracion": "0001-01-01T00:16:58Z",
-     "token": "fAoJEycrQq3JBIpU0YjeFequzhPjGw30n47m_DSMfwu0XkF6DoPA3dk0lS5KBcOUC8TVuMLT3v8IomuFaj0KtBRb-gqnFm0CMhX3PNGRFY1RPCUpIAwjygCTTFwMQliGVlH31NZ--byntQ",
+     "token": "media:ReHFp0eqj-nIT1yZFWovkBbrytsfmoJuNnsMSIgl_P0b9ehrUsCjxQHwwZDoNP8h8_h0YWfU2U83J8Ord6gElWpCsXNTGYB0F6xgMM1vCStP3R1t4m3l7EQDqwPTZuTnW86x0JxUizY5TA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Maneja los estados y despliegues en tu API Gateway (Parte2)",
      "duracion": "0001-01-01T00:19:21Z",
-     "token": "NEqeEDCo7Y25dCAed_W4wPCmM3JNcI0QWYRVf4PnDmbAlgR7esocEoEUSo5Xd-bCvpR5gKrbjSxqrH6bNZEXz5DXAC3phQ_xpsOB2F--4ReAiSCFqzZwDguXlgwtMcvS9fMkyaAE9_rL6A",
+     "token": "media:MJh8oa_nmJSPwSmDIsepwMp67cTXt4Ftrjv5Yqx9MErxuqfYlzdSTwR5It_P5pUkuAf19xgdlUHCpTToY2Qr8v7uLTApdaYR0j2rKG-6NoHf0dtzqZSOqHWk-DRTBjRRMus_FK8hbFZnqQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Despliegues Canarios en API Gateway",
      "duracion": "0001-01-01T00:14:38Z",
-     "token": "yqGmWP9QzfPXnk3-eFSVqso1G3qfEiWAWJVEtPAghzRERC8n4ToBtuVKXakEzTGjZVrc_9dBQDEJ_RR1disAnL6xFS-EB-J8JEPFUzWpxnJJWZPVRnEmH1M3f28ONUw2ERn9xd_ynUfcbA",
+     "token": "media:9_mbMo9et8gI83zO1Fr-OWolFM6YJ0FJ81M66DKyxJk7cGcSiNTKAywTahbuqDvF2VnsLcs_p4MuhC7ZFwJm5k-jRkzqXbD7UI3bUZePd-p4Vzh-V_GipTh0cYb-g_llj7lTfWMOov4abw",
      "vivo": true
     },
     {
      "titulo": "4.6 - Tipos de integración y Mappings con API Gateway ",
      "duracion": "0001-01-01T00:10:22Z",
-     "token": "Tac5FRezf8JyQUfMzarHxqBgjrZ9fIfbSteQvPpjpL_ZDGmauYxD1GsJJOEPKzE0Kq9pu-5RLyv5KxieWyyO361q-yywCnmJ8noOQ64y4ynRtf7QTL8f7CjzI2V1RIrHP_NGNSeWNonTng",
+     "token": "media:hDzCSPRMfJoVnTGBKNkCKadjRI4iFF4O2O7JAKc420mqsQawwqDJcCpTTVLpOZm3rNhnzoP5XRbOPIUxWWD2sMb8Tno6cWPbjSB_VyP_1P2_K25UOKQAQ0TqfA7X5bNKWH1vMWtnL1_SQQ",
      "vivo": true
     },
     {
      "titulo": "4.7 - API Gateway Swagger & OPEN API 3.0",
      "duracion": "0001-01-01T00:06:31Z",
-     "token": "yVP9Dn8jq2vHdpHS6qPaIvROW7kE65FujBDfiQbC95cl-xhxabusSWjn_fcnxnpThRkXFJnf_6Bpq3NymHJEXcauexkscZ789nNFOxJtW2neMcLAeFZ_1nwZ4G1VBopa6lSDrjT_G1t7iQ",
+     "token": "media:d5U8vLCBnm4ZU6dCmsXyut41z2LNQj5DGmjJcdfuiV219pzSnbTb79dywcPv7I6ZYRlR8RDUKPaLckwTbGGYQeePL9_AWx66DM1NLSwTUH7hInU6ZKFRf9deXJnNZTNAKMhPpTKrJtIFmQ",
      "vivo": true
     }
    ]
@@ -219,53 +219,54 @@
     {
      "titulo": "5.1 - Caché en API Gateway",
      "duracion": "0001-01-01T00:08:25Z",
-     "token": "WnQN7jnInRxsXXoqvo57Rvh4ykzrv5gsxCJwxGYOw0U9xvzy6g1P6JaKYr5PQat-_HM9Nzoglf9_zc6R2zTGj9h1kP0Eiv-B_94o1-gjGoR43neE6DAAUjs7_xmqfGgznLC9-lYRl8opvA",
+     "token": "media:ufBUHS9dKk2z3tWfP8MewtuXhvlMI6lNYddUCXUWJ0xEyAxB2JagQKUB4rWgNT57Dt2kO550HjX06ohlVDuJ_a8k0N6Ecu-AYRAVNAtcU--ZU9QMK9Lp_n7zYk5g3YOrswumxpUCah58OQ",
      "vivo": true
     },
     {
      "titulo": "5.2 - Planes de uso y API Keys",
      "duracion": "0001-01-01T00:15:32Z",
-     "token": "_luUJCYzy1vrePXs0HYKLm138vQfpYQwxiLMLrLybnzvBluh1mp_SfkhqXUP7yylgBJrOkZu5JgCvpvNBt2evzRNGYlmEZo27TRogbW3KZlbd--Hh3F_jgLH2PM9Ut3eM_TX9XMZSFvS_w",
+     "token": "media:9YNz8mAVKTwZ-AWFO6erEy-JN3-CAiLmcX-tQWrPcOtFxp8tSVoCZjp3hFBPUYnf5m_AV10ITGVrXm7ekN66HVaiar7kqCN8Kr93-hBkqiQ4c7JA7KBQr-PBt39CxR0thGy3oi24nOJbxw",
      "vivo": true
     },
     {
      "titulo": "5.3 - Monitoreo, registro y rastreo en API Gateway",
      "duracion": "0001-01-01T00:13:57Z",
-     "token": "4N1l7PBC0bowxE2K-LnS4buD0aq-xHZ26xdUBMihWWwVBqKr-iD1P-7fWE88b1yt5Hp4OQmEMF08CDOiAq0DYUVslR_ToIl1YSUXY-ub8IiAwqV-gSGAvFXk-V8KnBG7OND8YVxodhLnUg",
+     "token": "media:JpNPfSKs9LhpbfvdyNiqGHRCc-Y7kgCRkAew1M4BtDivJsEdeUHMEBgWiTpL5PqeTnT5ruhv_flBY8T17z4U2beg1hkBoZuyTzFH39_ZBqYEipbRPMidFT-61qqKbS_1QTxmUjmylvr75g",
      "vivo": true
     },
     {
      "titulo": "5.4 - CORS en API Gateway",
      "duracion": "0001-01-01T00:15:02Z",
-     "token": "eC5u6GZnALHm718keHJjic4sOLnTwyGYqrGaaHPkVPMOOPYEGI9ttas7Ha2xNLSyEObORXkB_3UlYqjloQndETXWE2x2Kt-orpHULE76FTq5V2JrzJUyeNAY9nYHqIc5x9xcApEBeGOiZg",
+     "token": "media:NG5gPANmb1cHUI5sQCCFlntZQfoipF48CVGu_G2DftKjioo2NLX19LtVCC0yJDj93iW-WNPCe2NFmszRmgd4QDnuY75UQwuwjOT7Y6TQBBFdJmER42xU8lfLYpjThwotVlqLbLB8DltzSw",
      "vivo": true
     },
     {
      "titulo": "5.5 - Autenticación y Autorización en API Gateway",
      "duracion": "0001-01-01T00:06:39Z",
-     "token": "Ld9Cmbe-OVvDt33e1nfP9NAV3sRxHEKGW5N8nLbwG6HTYowQPtnPdd8hT7U3IJ3H_Zl2lnKf2Rc8EM8sOsp3Nu9M0l4mD_1RzO9k30P1SD8Cs5feQLTWJx38t7jx3nUiEWbYA0hbGxIDjw",
+     "token": "media:l4T-weOAmPx0H-bWx2EOa8EXITtLGlaQrFgxRhbIhYCHo4B0kSCa6vuoAPpH5m-LMsc0OF_ZUEppngXM2qk4ZtJ8jXIA916stJjDqNLQ6etQvt-HLcsg3m1Q5JdA97-exBSa_qpxzLAL4g",
      "vivo": true
     },
     {
      "titulo": "5.6 - REST API vs HTTP API",
      "duracion": "0001-01-01T00:02:27Z",
-     "token": "uEsctacLXVblMRmFX8C_WhlJxAoylLFE_-Ju3pNvet0aZPWg1vlvyKlJDJWNVv1zPCz-__1_9Kt5HGVRk8u3qPkF9DnXtr-npBfNpccIXasJ7ntWREy9a-Im6nI6GeEor0t9IrQWG5tkdQ",
+     "token": "media:7SpxfHo3Yl6YLbbBW8kJaPzBGiBL9nlnnqopu5m0nZ9W7wnLhg0h_bEyvFQV6YsiykNLegm96JRhRP5nCVnudi_o-H_jlT-ZRSI4pT_Ju--lbmBDjNXZVltIWPnHM9deMardQEnGU95GqA",
      "vivo": true
     },
     {
      "titulo": "5.7 - Websocket API",
      "duracion": "0001-01-01T00:30:59Z",
-     "token": "mSeah8m3E1q7fLCV6sZfniua4In432XrxByiviheIQjt35RvYVOoTBliYF0mBhng_2Cz_lgzYhriSUQMWqIlMpCrbBSoNLyojDqCz9Nqoh5q7mtPBuwKqlgApeTqwSgNq6oO5GrcvVRa8Q",
+     "token": "media:AW9dfO9BYx3Q1E-Yts9GmGFe-GKy2TJr6FWoy6EKugfYfiBBPIxWGv9NIbRymh0hZLIWwRL3e2CdENefBNTG3uDBPtw5BJ9_fCcLpBU9qhb4NFyLMC3-9UoyiuKTbT1MrO3XlB_HsWnhFg",
      "vivo": true
     },
     {
      "titulo": "5.8 - Despedida del curso",
      "duracion": "0001-01-01T00:01:23Z",
-     "token": "V8RliUjKNe27ioOT9gRE-W3LzzRZaUEK6uOLvyvIhlLvYpcjOt8LPUZkJrF8bKeMR2KYuKY8iL-q0j3KoFjO3-9cqXOJw_3SPM-gdKFttfHZvAiDRX5dmAiMPV72AaNJSuxlmjeeUcDClQ",
+     "token": "media:NNVZyX7rLY_9JfCU3-uf_Cbj50nseoW6GingvY2cjKoxULNNsp6lOFyq0nWz15Y0016Yc2FgA7RErE1dG9J3MRa5zeFXYx-KbFhbsXqJ0stYYhR6zJhAQ3cjv8q_4I3nWAFQoBdTujvnbA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-07-15T16:06:51.102023Z"
+ "creado": "2021-07-15T16:06:51.102023Z",
+ "pendiente": false
 }

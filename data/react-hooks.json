@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida al proyecto",
      "duracion": "0001-01-01T00:01:45Z",
-     "token": "dlu0goF5fuVQzMwwOfprNQU-NaqJl3SkT-XPBLda5hVMJr954IXb0r2xv4Gm12GYk3CRqcr3qhObrRJEIPMqZbLnISmfBuw1PKg64wrlWqp-Os8SdBehr5KlT10atsfXBRSebuSbagXeHm8",
+     "token": "media:Bpw8Gzmvcvu6ymnqPI2vFgKw6clZ3UMrqgzA2GoHb53gfdEaTW4eoGtusReR_xNF9qWZvcNhERNMWfcS8XafvtrS4fLYtbj4wJNYji4EKdBx_0Ibp-Gwr4BGLBgqzNyaYW_-BHLo473rIRU",
      "vivo": true
     },
     {
      "titulo": "1.2 -  Instalación de herramientas",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": "iFDHdv-56WHSuwA3pZV8IpM3PCcGKvCZIl-0kRiYQx_nNf38_nuD5-uCoekcHgvqevAKDvyoP5hyyd1Drx1eKOMJlvZJlM0fRYGKH_mM-DPzVNjHSj7SshXmV1v-CdbfA-fEDLhE8HaqTNY",
+     "token": "media:45bqvDS8qJoLB3JQBw3uQnkfBLPiDI6aEs1nuw2hrs41azI5BF2lIcQjVY-4KH-LnTP4UZ6Gb-D-R7HgrrJhxXQy1Kpa21OwbOheIwWgQ7Zg2dZH3YuclzRMgowaTl8ljTdWT1ak12lUtEw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Vitejs con typescript",
      "duracion": "0001-01-01T00:07:47Z",
-     "token": "yu4jj45fdNj8RGkrWSo6xU5afmGVWihS4Tf4kKA8CyRe0n00gzYdqal5BSn-ajGKkKSRxV_YXPJFp1NPP-0TZvEp3iTWp9GrSxihW4JQDlllrIt046I-NJXxlahfmUZ9_8gdYy7qGrYkrfc",
+     "token": "media:2gCePvrtQHy5JRQHsWUtPnqF84kKhyGqIYfmDzRJyTph38UJBirJhEDZKBF96pqh4Oq8-CB9JBP788h6WH5-7zq2VR747v5-tj8AqW1eYcd6--nzfusRKbLDlsEhs2qGEB7FwDEtw9AMSrA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Qué son los hooks",
      "duracion": "0001-01-01T00:02:44Z",
-     "token": "fnAOt218gLSAPQ7a2rXJYU-WxyaGmnC_KHWChd9eWBb90Tv8IYgihBnS-tYIopON4umJj7TFtX8fuN8B3wnDCHelx6qubPhiJfyFkfmBEveEvkDKysKiEBis-A2SjJqQaLcgVj4OtnPJe3g",
+     "token": "media:mxZNnnB-DPfe-SXdCXV6wHfZY3H16gbmrZixoWwi5tk4_wqOM4c7-NDJ4i9kuK8Wb9qfxwAziB49VOBTuVV42rSY6cql6_TQ1ZlojQAMovQhPBIshwYugNXwFKxXqqFx8FnLIejKgNV_kQU",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ventajas y desventajas de usar hooks",
      "duracion": "0001-01-01T00:02:41Z",
-     "token": "xzYTElcCSaA9mzvGbA8d-e7jnADRptNA0tI_p-wtgZHWldxbHm_D15FrB68jKuodD9RD1T9x4n3qcR4Djq_nOrEVACGwcZKENyfBhY9o51BbwNBednuAM3sJOs634eL-UuT1WJyXPJpG1JQ",
+     "token": "media:iaalJ957OC-09-ni6dNnjb3hZGCw17dkqEicp1GOcnBaNAntBpgZ-jCAupQ9wCzQFdK4dKOGbLEw4mUjKHBDy5auOZ1z5mNf3RxjrI-3aDYDAQjEhiHjCuuxLq8-BQVzWcs-kyMEx8cb3gM",
      "vivo": true
     },
     {
      "titulo": "1.6 - UseState ejemplo sencillo",
      "duracion": "0001-01-01T00:15:49Z",
-     "token": "JyhTeIdawE5Yozmjcj9n5Tq5FlBMe2MQhFWccVamls1DtKoFqwBSFb0_io6WJTqGeHg7llQmQEX14vYRLgpAQIh5SJ_yUDeCAVr4Tzbvel2LpJ9U220uhiCWIVIHMJEawnlziZIhCvAVQ_g",
+     "token": "media:Gy__wVMluOxjyUpWHaQMsFi55_uBiKaqnixr14TOa7CFQ-g9puQTG79XSszGV2Elo31sPY4N45GXU9oa7HTTCwP9ROHHMkdhwsYfCBuKFiDRTKSQyZNxtxcQ-7H5ogbm9JfwcmyWRxB-5h4",
      "vivo": true
     },
     {
      "titulo": "1.7 - UseState ejemplo complejo",
      "duracion": "0001-01-01T00:04:34Z",
-     "token": "GB5nHaYDw3O_juxz9LOjcLMAbFUT6zROwOBaxxxBfwgbC2HFP0DrRiN7r13Zr0Vq7tZTzNFZcWzhrf4ZLBGngQhCHKew700CRfXLcTi-XZwuMQ8WrAB-CqiQoT2c2BZBw6ogE83Ef5OwKsE",
+     "token": "media:leClg8lJ-_JepIhVTkN4eCaECSrkv1af4HidYXmEtg9PEJTLZkm8ilnoEepPxAwKNGEDcOqRuYIirN-O41bdiDfXiWSUhO9ZYHZGMCHigEbKU_mO4YCu4jnL6YTD2-48BnJeMqvDJdtYLlY",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - Cosas que no sabias, Sincronismo y seteo para el useState",
      "duracion": "0001-01-01T00:12:28Z",
-     "token": "rPyADdqHFni6MhwD_OlU_XPmJgy8ZjWMddHXlaAoHH4nR2hVPd0HjDBrAZ_MnZe8PKRcTTLpuaT52lGPNx905K2U4zBIcwSsuJc04NoJOupf7SnM37z4jAxKjZwiEBRt9l4uW_h_-DEUXS0",
+     "token": "media:o0sGb7V5__n1pmaYFQf97TvmqyzybBZIdWN22WRZhpy3ll-2OOW_LeNWdSZnMk43lp7QPI3dEiTLAq4dQ2jIPBkdHdI9SA-97PeRUgvnMnkqowxbm6DBfd9coqY8Xwi9k-1xM2dpcxPe3nU",
      "vivo": true
     },
     {
      "titulo": "2.2- Ciclo de vida con UseEffect",
      "duracion": "0001-01-01T00:06:16Z",
-     "token": "e-EwbzjWEmB7B8xiDlCsDZOzXmb7SFpT_p0sCchjnyJcu2JGdnO9e6UEvHx7JmY5K0FwsL7Afb4-bWXYl8r0O1dosi2xxolj0X3UXL06llB9FWrflw__ckgVvv-_KZSNUhVA1tPbeFBf_v4",
+     "token": "media:G2C-QVNclpO8xeiJ68vijrSIMapxkZhJhR9eiepd1l9gZa_a50_J0A7cQatGYW3odHu2BZOhoB2BPX5MhEupECefsfD_3f0kcbO9TA9kOYb-YYVPIq7s8-24zL_kFNh76lsyOMoRXBpAiSQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Limpieza con UseEffect",
      "duracion": "0001-01-01T00:12:16Z",
-     "token": "nJV8FAXcmgSllqXSDSTL_fw8lJmTcjMv_HXZR5tiBn50J7yzel6MIEGH5JhTmoNlTkbWpbgA8vY-hPPoV1aV1V0aKNNTb5gkCRJD51x-Yh24Bh5xPthLPfLIublUmXvJ5hNSu--cICC2HUw",
+     "token": "media:8m5arFJsDTr9t64vhmFeocxS1UyD2O3qfxundjMNqtLmgk66Wl-OrLsyUeNbYzFXUYVM6PzfX00bsgnZ7fVOVT4HV8yWauUTW_ZcciyJFROUsYyS8KCC7t38K7k6aQ6O4zVLTj7AMJouCMc",
      "vivo": true
     },
     {
      "titulo": "2.4 - Cuidado con el UseEffect",
      "duracion": "0001-01-01T00:07:09Z",
-     "token": "K3EJgZQyhJsihDYOiGiaVYbnbCDeXUWUBa53dFXgYs2ZLJHmuQXPs1TTLvmgKF8bq6TmGLR4TIjLjkILSIqDXWQKJ5zVzG7rM4QpbjMkBY1RcQBbjcyXr2PI0EAPmMiHDQPED74vzz70P6A",
+     "token": "media:dysrRZeMIjL8MhSqp2_MojMcGT0wdwwbnCCmEW8HPp5kzQR0NJNZ2aVIa58YmCWh4R3HnZF1ScETTfS32P0jpv4b09NN8iJ7n0LesBaFJW4YLn7cf8t0ojZ7_6JdG4OAqvFuxnrAoRilcQM",
      "vivo": true
     },
     {
      "titulo": "2.5 - UseLayoutEffect y UseRef",
      "duracion": "0001-01-01T00:09:23Z",
-     "token": "c_ECQYtMJRnpcLlQBmOmcY6FJ4iXi-Z9Kdb-eGf-TyjjyCLO34VPGhrBCuGywOrYNgUuQuxicii_LKN0H7VlGvlcNS-o3_y36QK45eK31tsGd0TOj8m4ENF7bRJExQMFQaw0NYcIemLXq14",
+     "token": "media:iKY39FBG5mpPW_jPCm1AxEBYV-29JU-yTDys6ZrDuaLu_6Fk9r61NdRs-8gFyY6ZL0YVLEIUaAkl7fFhUW9k7eDeyCzTS3KfbEO12cihat0L2JtblmJClvyMEf1Aucud6NiGR0Eo7x6b2eY",
      "vivo": true
     },
     {
      "titulo": "2.6 - Iniciando con Memo, useMemo y useCallback",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "5uiknx0rLSyuZQBio9K23p3Xk230OA6ArmR-vBs7KBR_NwpKmH-gbpwy8Q1kQE5dO6j5ZLgWRmRrYMa4vRIyIwysLX4m4XGhJXejR9vR6xHbPARDm0Y-7So5-sGiss1sVDvSpytHjl4kmV8",
+     "token": "media:rsvlnppzD5k9CqdsPWRaLPSJ9m65sVB_jiNRgJXaIz11UZFyFyPeI-zBTAo40sgG3JmWTkgSZnqB7YBGhG3rkQjazCNfw8HFasVxasFsr2lp_eRGYS_tmTxAqD-jlVSgqq85MleMkwt8oo8",
      "vivo": true
     }
    ]
@@ -107,53 +107,54 @@
     {
      "titulo": "3.1 - Memo",
      "duracion": "0001-01-01T00:15:08Z",
-     "token": "eLe6wuOchRrWM2jei3vYsdp3Z8bn9QaHKVH1AM_ZXHJiInDpJSwFZLcj7Dub63EJknVpAclFfvM8zq5fE_gCKWjKN9goG7-XWlsRYEhbRyjtTjlqDc4fMBYbwEA92CHHbad9zcFCwvqst74",
+     "token": "media:G-CSaCV9j1pwmJuAXPXVQq84bPbSsBGtYmvbbqLAsFLfPLdyAil0AdNihBX3vma6tm1JXoP7hXtrXsQez4vxfVFETb5cG71AMCiz8KLABlYGGOKnzTb9aJtMiea9gPpWRX8CK9oZaNXY4E0",
      "vivo": true
     },
     {
      "titulo": "3.2 - UseCallback",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "dr3eigyNWr-jv39wvrXxoQ1wu22wudzBflkUDPR2qwjkLL4UkN-d6Fg8dksrZTbYFWiu5yrtW64-cpInJGTAacwqr9rBb111B_eDlsWBuAMPQnlpaKgfIiihMeVwf9bkbjcG1s83y4zaTrw",
+     "token": "media:Km9MSuyYp7th7xAVWRZcwyX5fap-oYjcQRALdzADyrrBhH48ea9SSbQhcbbC3w1fjtTaqJF4yH1aD3zZA-gnBUVCLEfb5j6vTFFrwuugQQgrcr7yzzZtYPoDnv93DCbcGJBnZKn-ZWQ27SY",
      "vivo": true
     },
     {
      "titulo": "3.3 - Parametros para el UseCallback",
      "duracion": "0001-01-01T00:05:59Z",
-     "token": "e1EOWgAVcqcyE4rcalLGflyLIt2YAeJeoSGcmtuAI45zgYV-GL4joN_u9CNGhGeet_ImeqWJ48q8saWlscA1ihb8KYULA-CJKp_BY4YDJrpFWYtBJZ5NGWdvcZ6qnbrTAWLboWRhWg7B_TI",
+     "token": "media:Eo1ym1eutyCndFzKr9PegG2Lwyj_PG1aP0MbAba62pA8bGfdGmd_vFkru0mbxwLo1BCEYVJWnuA8a6gUn_NsD9PiBD9h9MeUoRYOMlXTbskDtKhoaw4N8asO8JmAEacFuzky3eMhTiXm2Rs",
      "vivo": true
     },
     {
      "titulo": "3.4 - UseMemo",
      "duracion": "0001-01-01T00:09:14Z",
-     "token": "t8tWxF1UOkAgdRrn8XbdcPCa4iOHSKIk6_uRlV4KQWWhAkOqO5ZjhDow_kXLk2DDq86ismSyNXibRM3zmP6BP4OM_mtubBAFud1HoIw7kDfNzQUzh9pPHGdiuU6ddaAjdWYxDpWYeG1t5Aw",
+     "token": "media:BA3c37c7gpY3nuCNslpSAFHTKcc18D1yT0-_bPXpZ3i2ytlU4Re3SypwWyIoDjRE1ZQ25J-YuGYk2o1wmwxw25ezhK1I8rN6YbN7Y15_qqbs98oq-L45JYnaNDJf95HMmoCknW5rESkSZlY",
      "vivo": true
     },
     {
      "titulo": "3.5 - UseContext y createContext",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "2INeXKth5OP4HOOcR9ShG_B8Ss0JHJPc4DPwDzFPJN727Q5kIjegch86aEhLywlh76-Fn8_qAWjCa1CTFBG_xPPa9OqkWuYtqwj59_HtOUIQySfyq-IfhEHxxuJ8QNyxNcDx7kKFQeNRAW8",
+     "token": "media:7zv9-ghlY5NDLUPRKI_npzQExYYab0mtKsu9sJIDbEu-e2chsNhsDeY1fSfMbv2RnvHW-HajmxBKkjPWNYdw_Z8cht28DjHPGZ7Jo99e-erqFEXODjV0AahCDQLkXs1AW_o56y23nxgwc6g",
      "vivo": true
     },
     {
      "titulo": "3.6 - Creando nuestro primer customHook - useFetch",
      "duracion": "0001-01-01T00:11:41Z",
-     "token": "Nwy7lnhw75_AV7tMelGL6XFq_p0q6XslIg9QIiVZjqLt7QupbP-Bq4pBMEmzkr8Fgbmj5gXEGqMm7ari3zpoT805pAq1ScA_fD1UiJt-eF2AaZ9W2l1Wop4zd60ve52EbqBHlfIrMDLnTNI",
+     "token": "media:ua-xbOIEkvdDxk9XgsJaJSP09i7HiLNWzYSdn5zL0T9d0-lE-n0Z3AV-uCXn6yTqO9Cg_LR82aEq9QLu4Jg-sn4o-L8k16nYNOxqetwRBlCVyHPmKVzGuk3NO_ak9-EFUERDk9dzosTXaCM",
      "vivo": true
     },
     {
      "titulo": "3.7 - CustomHook useForm y librerias de terceros que podemos utilizar",
      "duracion": "0001-01-01T00:01:58Z",
-     "token": "g0wQ02yFL1ARehXQd6BYSYYEHzAxfLFxaYyajWMaVdlvAZvMQsfbwVEJ6UU0iCeuXdLpWiqta6WiwgmNUsdv4dg7-d_DO8AI3V42h_WoYAnc6xsCH75KmIZ3bJzTRMj0geGFPA104ULewR4",
+     "token": "media:ifmZaWNbu4AoJody9lmvdWayc1X7JQTBX1q5G1860dSP32jgVwpKiiRDoHM-ENfG3eUfil4vbBE2cQEkxLJUk_c2aCJZi6q22ZNB3WzpStixIskBtn2T5jpYIAoi93MZbwa9W-uy1gPjThY",
      "vivo": true
     },
     {
      "titulo": "3.8 - Despedida",
      "duracion": "0001-01-01T00:00:45Z",
-     "token": "q91vIX2dsz39e5QIWJgOGZzyDT8gCiB53dUlJ5UnUfXZr3-AgSvf7Ztrps2RUmNmtnM38l0lHNEBsyNKw-TgOy2vGagUql5-IAqxN3LekK2x5YDxO2ygQIWd-fLD2p1yGN3pvicMlE-ejMk",
+     "token": "media:3C8er3dRSsMNZzIbCN2MxrkynGGU7PDSxG7ZenWJXpDTjvPpz18m7OlIqalViO3rQ68KGjQYEbTtWICQYA8k9m33eH0Yh7QA0ixEfe9NATZPgir0UdMEql0KEZxaxB470dsuFPppOHtfvJ4",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-04-05T18:24:32.852812Z"
+ "creado": "2022-04-05T18:24:32.852812Z",
+ "pendiente": false
 }

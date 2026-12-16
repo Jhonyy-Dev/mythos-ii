@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - ¿Qué es la programación reactiva y porque usarla?",
      "duracion": "0001-01-01T00:03:52Z",
-     "token": "eXAASCAOs5sFompIEqNkFFi22JTQw74Iz4Uro0jqUcn0zryn2Irx70o58SjJhV6hABfLzAzK1HIPCDKhnwRht_nfgjupErphKtBnoOEnSCD7S1RKiFZQfIRPWfbRby8G0B7GLGWbeotfZKMs0NhGeFWT-3a5",
+     "token": "media:J3hhjtjoNnyLUq7AnEUdZv6bn25t5ADz-pH5XCFrDDPcPrypwKZ-XkNH33LzUGR7V7qq_R_wbd2YuwDLX08LVK_Wq5kuoTRv_Zz4UJq00BX_W38m3jC3XOvde7khECJgYZAUB8KZHtkvdiLBh9VczDYlAwMF",
      "vivo": true
     },
     {
      "titulo": "1.2 - Preparación de entorno de trabajo",
      "duracion": "0001-01-01T00:10:04Z",
-     "token": "UTZvdqzS_9RTCfnebbnQzLgWNfkAs6_lfYf-uguWRvOAEwtYiz6s6z-WPbXypWUmvy9ZZ4TNOoMExgCry8_U9pCNWWHeDeTG5hqTebhWVyJrX8wmi1Nb1TDQTLjtT1yASddvEPZ8JzrEzhX2qUfNsF2JSSxA",
+     "token": "media:VO9HDwnmca-vJrrhmDeYmx_uH7_MRKmIArF2DT1Ayq1sul7OFAeEyvyn-v9llTCfE-wAr-itSPcUpYchoUwq-N6lQHPlXEDy-tKwrJ5CVzwetbwaMHOwzxroIJM2wn876dw92FTOC_4DXCbgphfDV3WNYh0L",
      "vivo": true
     },
     {
      "titulo": "1.3 - Conociendo la terminología",
      "duracion": "0001-01-01T00:16:11Z",
-     "token": "YvoGbhyKB8nGwdo7I_z-swapj4j7ZlWlENOXcd8Bwt_38scP6qiAVT2SVJGkYxa_loYi-QNM_DwPQQtbIjfCJbw4k9v2XfmXYQFYRfRLXwFmu_k9kjEKhb8EHnYUDY8rGvOQteNFhwZn4BzqMcehmNZYQ8vs",
+     "token": "media:YQ9WR8LFE0WpbPbVPLdlO6PSW4aZNFkQqN9bc1OaiVIXwkZlPpixNdlCXLVWQUtUcru5K2-Gae0PiBIw7klMgyKr9Y2gQogMxnwkkFP74GesrHxiVAdxUGOpn0OG01LY-9pOovtg20y4s0A-T9v4DvSb0-f9",
      "vivo": true
     },
     {
      "titulo": "1.4 - Ejemplo sin RxJS y con RxJS (Parte 1)",
      "duracion": "0001-01-01T00:11:56Z",
-     "token": "Mtt0tL20d1Xk2VvLZVNsqsaj9SUh4TqArwxi30ErTxCAky-bpeo-LNSCGicEhjLk1BihxJKUSJh8lRcIrIBJmW6gUf1U4qQ4fRKoco-lk5gUgEgpeB2V2xRd9CrXq0_dF1bsn6hhkwwEZfLJVAybMbjYRrWq",
+     "token": "media:CCuHQ8f5I12jCRWzd6o6_cz975VK7nugRz0QA_5jGagqOkzS4nvgD3SE-wUBfHbaeZrkQUqvDgV8-brW-2N-3v0KCKQipvOA5k5DkJUiwi9L5GqW-GzWOV9Zq3rrqZ2BH6sDyWwsTtwStL9YgkP5WdZy0jxL",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ejemplo sin RxJS y con RxJS (Parte 2)",
      "duracion": "0001-01-01T00:12:52Z",
-     "token": "n_pnwweHU7gMejTY-h2jGSRtVxYK-Y2Z7F8xxgrnBSY9qrD_CmEuulj_o3ix5ZPZcckvbTe3Ct7kYoOL-1ODLtVuksydO-_kvDzn_kotjsc7m7ftKtJMvaTBDmmVtdLFpae63g7MA_vrOUC8oVEnxHelyeXv",
+     "token": "media:8uW1XDifDJtOBE4xiEiUpI3Nz0h14JU85ZM6saPR4dCRgw4IUFo09tfFquy86woDIEtu_HmkHDDbJM3PKOQta-QJ7i672n7SMk4xmYoqQ1I6o6dx6XB1fePIHF2hkIgiEJwDuVOZmVVmMseU2zwGLbNTzXsN",
      "vivo": true
     },
     {
      "titulo": "1.6 - Primer \"Hola Mundo\" con programación reactiva",
      "duracion": "0001-01-01T00:08:33Z",
-     "token": "VM8Ac2lsC0-dxpRHSfhvEO2sWo4t9bm5RljmcmZvFSTiXMTbauBH8HqYBd_mhBsBCh5HiVOoPs50cb_ukujHOzWZkNnb97ae3RYjU32MsuEEZPemTLbim1Qp-uVhcRZHXOUyYthRVmpYQp91Sj1AZoeM6wwB",
+     "token": "media:wmcxdZgejEpSXRkr89SVpaf9FQW1vVjgwDa2XicQne9tngFf_juY3SEPZWu4SbySulsSpMjcZFAPfSA3kV6f9rRcOOpEV0RiThn8vullajvTtMJSXgpQ6upF5qsndcM7XcVPRE8dSTHVi_vw40eAXQTgtnJt",
      "vivo": true
     }
    ]
@@ -57,43 +57,43 @@
     {
      "titulo": "2.1 - Stream Source Observable",
      "duracion": "0001-01-01T00:06:36Z",
-     "token": "vju4KYfWO3CZhDyg2cO0kpBZ81CbWc39V7257aJhw5rYWXJ2IMZ1xLuNAKXd-pDWIdGXIb5PQqFlW7ENCqxSxI563eLCpBoFnt8c4s7Puy1TgkObp0UePyirNfG-pAjzhf74aXqe_dAEDSRaK56ZRgHNd4Om",
+     "token": "media:1ZsRiIYlbkWqU_zhUcTi08oYL9_F3eN9xxYY97c1aqbrK2BufiH4IViErk9C2Os1kR5jfRJydrmpkb-sXPDoLIXktO_dxe0Sc9oOpDF3Y9sbIN9Kqfedwu2WH9VRXO9ojCinycTTiTeMz6kX_A3yQrjns4pi",
      "vivo": true
     },
     {
      "titulo": "2.2 - Stream Subscribe Pipe",
      "duracion": "0001-01-01T00:08:05Z",
-     "token": "vVfJ8k5qcX-vk9iFBfhB_Ldri8jk4ckZLv9kvhab9eE3fN6HHq8A0OznLxnNSaZrAPTRnjphz0xsGT-DWEMJpsWuBU8WwMD-zCj6cVf27GKci9dYlRFzP2T1K6pFbbmTLVHUd1BUaO2eQsVrGfKRPLRgyDyc",
+     "token": "media:RA5CHR9bY4ebBYXvEmG9_MvzaqHM_ofBRu_7Zbp5mGpD8IN825OjY2zvgHisydIj3-hFWc0DpYFU3KAKfvmC3jwpPeecohz68lE1SyMf5KVNhFh18Q80BzjWqwSATVGWk8vOYc6U60K1AGeJuOqFOA6z7Vk6",
      "vivo": true
     },
     {
      "titulo": "2.3 - Stream Subscribe Map",
      "duracion": "0001-01-01T00:03:59Z",
-     "token": "ijPgf8Z9n4yvpOvfQEGz9teKqPs_t7i-n6Wy5Y-R7m29jEx0hAU-XTa88diwqxfgQHKDmkta1zd1mgcZUNp2u3fKltVo7yQnFdXK706b9dJQ4moDYGOugE4Pz6GXeYzIm8-HAQH6NM7F3cWQL1EuJKZh81zS",
+     "token": "media:EbghLBFwpPfY5IZ-hrcGg7I2TJH7zvVo8cuSTb6gYMLf1-L0yN9V91wSb53iF-8W8u2Du9dQ18cEo6qKnRz4ahY_D9p14DWJO2D9rtl4RJJphnWR4NO2mO-FSrb1NBtFER1ZX9lNle-XNr_nfa6waazsAcIf",
      "vivo": true
     },
     {
      "titulo": "2.4 - Stream unSubscribe",
      "duracion": "0001-01-01T00:07:12Z",
-     "token": "RuvWCvl3ZNx5iqjnsc6k2Mytuq5ZS0EISy0boDDXMN7zXQghQiLPIfyRUeJ5eFz5dAD2DAaE6QLlFU7F6R0PCeBl_naTAhOO7ZlLzwY1_ftunAIlr3lWdgCXxOhG747Q70OFHu1SuZb--tSNqgyP1niINpRo",
+     "token": "media:5YmFjg6jJexQdSfBZ02GEQ4FA9xDBzcO_UGS1kQvA0XlleIv2eg5H6Sbxt_OKDQx20Qa8hezJ61IyBg0cFPxA2OMkDQLJp49zW0mBx1XCAzwrUHLPrEwjSoQG0FLyMiyE3OO4xHDrXpAsGSs4SMbhcmdj6RE",
      "vivo": true
     },
     {
      "titulo": "2.5 - Observable y Observer",
      "duracion": "0001-01-01T00:06:51Z",
-     "token": "OVOlSIINs08L8WgiCaxY3q5-vUDUyTf1E4mjIuC62iC0J3POkjSR58QV3K8S0wJMvFJmOQZgwLRUfrbzdoxePYEsfutd81Z65XhB5qBd3SyAi2YqFRHCQUPlDEvbjK3ngM1w0SI9Dyzc8xDPJWYmf6UfrW2x",
+     "token": "media:RE5GWFjTbbKs9In232L3zjmIb-EMIvbIPy0JYoRwtSPem0F1nfo8Jb7TYSYi155wBCWi-YHKQp_m2kHNnFr-wEtyNEz_uELFNpqG8BJl2EhLE3ya7kCGey08GsDIttfNz_Ho-4ADXR6TrE0p9qBq0014uyZx",
      "vivo": true
     },
     {
      "titulo": "2.6 - Subject",
      "duracion": "0001-01-01T00:05:32Z",
-     "token": "cVdlV-77XRBFfBbEZF4_QlQLh-WIpmyZ_QDLLTywsSqz1Q9rUH0gkyvVj_I-CkDP_DewXyVfLSYtypN-dnHt9PjCUVni1p7ZzmXqaNSdwyd9lYV1ZAgeG7VxfzfFkt17NmhiYq2TcvbxCeuhUwxnIaQEBMTO",
+     "token": "media:TrjBmlvjA-NmELzpBTjQOFjYp9df06xCD24p1499QoWb36In90pxDd39bdATA4SK0C-OO0dawQxj2zAc_fvPKAF2gJyrGIfwL4lWacVv2Qnxw2slWTZafQsYpw1voe6c-RgBOK0GTIxDAuV0ZmZZmagwC32T",
      "vivo": true
     },
     {
      "titulo": "2.7 - ¿Qué es un BehaviorSubject?",
      "duracion": "0001-01-01T00:04:30Z",
-     "token": "BTXAC0ksIAxNmCDDa7TDkuq22WsLtBNHLlwLF0Y9nIfTaE-YvcPz4Gtitmb4Zu7CDKsRKPgmRmp11iuTcdt_4r4GMpqvx6SSaVcDE_44PsG-8g0roAAwuEExOHmNh5tS2oAGwCFZBDQWgyGpN2kswMXGu4um",
+     "token": "media:IyO1eJpyA0kjqhd62Oiwae1Lpl9iU0APnjqyMpA9etuJXv2H80A8f3TIm4-2PvEamteSKCElfIlzdkh8tbR93Li5t7hMj4ttbmC75hT1Pqp3dkQCk3IcnSHy6mDJl8Td9ZFF6jfsi_Vu18Vi6b18ynymUjcE",
      "vivo": true
     }
    ]
@@ -107,31 +107,31 @@
     {
      "titulo": "3.1 - ¿Qué es un operador?",
      "duracion": "0001-01-01T00:09:29Z",
-     "token": "wpJOo2kCD7chF8YVecH_Gj3WQtlxTYSOnK9PB89-I1FpBxsD1Tys_1n134uGoazy8sKbLimDoObLSCuZ5kiNNqqwGh8cp7b2w9IE5JTPF-u1kI2Ffb2OAKQVjq4ZpTnBv_8tEeZQ_02AooyQfjDiaWkyrJbO",
+     "token": "media:lGxAj-ENnQFc7vS4rUdtk0dehfKDCBhCPaBDO7XWJw7swjgdXaiB6TlHal-OGTFOPYqBfrVo7xGaFyFKp_lnRqs_53UKjZhhLLJQrk5tn9gXuWc7gvzTEMmnRLh32ckLA152uEC9dh9vhgBpnsNVlPHsQKd8",
      "vivo": true
     },
     {
      "titulo": "3.2 - Operadores de creación: from, of, fromEvent",
      "duracion": "0001-01-01T00:04:52Z",
-     "token": "owxbvKneUj5l4tgNWAMQ4iv5toZlWPzdTFrtfKb-36vBDXesrTpO7wMm64dECN2wsJEwuByAhVtasEOsf_Mv4vrsGXQt3pjY7ucEFlcIcchs2Cu64e8UZpTV6x_W_VsTLHruZXNHOz75U-A22L8Nmm3YOMw8",
+     "token": "media:32ZS3eJ2TRYkGJ5YEjh1eYajYLTSN_TGq2PwaoMCPchYBqVUQtLf_R1mYuU_2ZOVBK3hdOTbavV6CEtgBR50V2n-FyeJlrVIZd5LIUYT0xDaJSqmUuXNJrc4D0PYsVj4XTZuLpLVpJTygTYm-FHqusxMdK_r",
      "vivo": true
     },
     {
      "titulo": "3.3 - Operadores de transformacion: map, mergeMap",
      "duracion": "0001-01-01T00:05:38Z",
-     "token": "y8aPSWzdIiOuMOBzp-XTBzjOt62GCHu7PFx_eIEwgIU5YLTdJcdNaqfJ7-l8vKBX8E4RTQ3NC5jttomVkgkdmUyLWAT5ZF3fInQiTBFK6jnJcwG-HX6F8PW9qjYx6-1KhhU6rRbCCuY1jpNbXehEwhIXM1qV",
+     "token": "media:DmZGxpK2GE-BRcAv8q8xvobteAeBe0eaFf5fILAcOU7aaGbqyS9d3UgFtg0voFFHUJa6vgtTygdgnIaLUEWIcS15hiORG8jMEmQ3yK-cW9zC46kYSZMZIqoeMfGWwSK5rd4adgI_Wb0PH77vuJ6bVGg1QLYo",
      "vivo": true
     },
     {
      "titulo": "3.4 - Operadores de filtrado: take, filter, debunce, distinctUntilChanged",
      "duracion": "0001-01-01T00:11:30Z",
-     "token": "u6jXcazBkfAkfFtQcNoFZ3rCNtoL_66HHA3tDaXgmYReUdjPLtxBeCqTG_veWsrvV4-RrJSOksGQXNG3gx2fgZFfFNRfxOGcmwbT4Ws8fQwIrRyv0Ee91ol0VfnWj2ns4tJLvAN7A0yp9itN4HKv3mGWoIga",
+     "token": "media:G2S8CIZKUVq65mUxCG006neTbrKLpmiiklGGWmF-JOZ8dmeQNf-X9fTUtjvVQrfxF3dkO6OwMwnF1-_SuuXLreVu5aQ6y8YWZBYC5VLOeHc-U30xUSFbePScZdhmgVk5crNpNkaPCsyPCKTmAz2Pte54xr-q",
      "vivo": true
     },
     {
      "titulo": "3.5 - Operadores utiles: delay, toPromise, repeat",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "IzsNVbVY3fgJRuNZOUJBVZSs5Nxcm6LO4-5LpKjBL7GJRN1p7rXGw0k6-evq86D2a25IRL4T7zzBCD-VyFPMs5Trn9WWKxR3GUt57o44TGRiTFB6z7xr6KlDOWFwCQeRuxCWwCzMg4CVObsBIu0dUqoTfEPP",
+     "token": "media:Pj18XtNcDmB3H8CoRzuOBlMBhlsNB1DF17DTXIVtjEl3DqC3Ps1uKDFi02_rQLmuBq-QLeero6r7VHQMVi_FPuKR8mXXvEUuRww6X7kthGfT-RStnYCeyrR2higWkOmbqSeJwzTmsSRV3guIOAHhZixVpEC6",
      "vivo": true
     }
    ]
@@ -145,35 +145,36 @@
     {
      "titulo": "4.1 - Highlight",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "EiVlE1dIH9q2vOswnME8BfDkhU7P1Y75Dd-UMIEINNCR_BZUt_xfrJhIBc8OvnHr4msAFkIkjVg3X5Bv0PibLivXdOg5XGRUIiyy8BQbx17_pyXAINu4UcPh_S8t9CUeFvYdNzPWZh4aKeMqgHsGtcR5mFSg",
+     "token": "media:5kK7VY_-zt-QMM34fY8fXT7cgMbFqKnq6o6IRykHkLFgXIN7R4SfuC9HaqAk69VCmF1m5BtFIvxsG9o4yMI7WcMMrAyOnNCcctHLc9K1QnBRWsHHV6cl5T3TdqpBXmKcKFIHRWIYAU9JFkTGRK7ALYIf2ENE",
      "vivo": true
     },
     {
      "titulo": "4.2 - Colors",
      "duracion": "0001-01-01T00:11:50Z",
-     "token": "5iIDTsprQvP8CnV7BsMe_JKdPp6ZGThNjiO8CXqcHcshFR06z2AjOcULERpVqtf5B30H1pi-xdRCo3Les8IDRX-P-akeFqnLZuUamCR1NsODU9OeVhWluaax0L_RoKIveVc7qjqxLXGaisTM14cMVkYZj4NK",
+     "token": "media:9x95q4wmiy6LMIFjJ5Qukb_J6ZWI3QSF1BGFoDC6H4PYQnROMKaNDHxVxhYW9Bx_nnrQq7tEMqOECD2gqw0-5CdrPSLFn9W0S15i3TgmZF4NywiIWpT5TTam1Ur5PLhFggf0eUq3xWwn-reOLEuEKjAmDQgB",
      "vivo": true
     },
     {
      "titulo": "4.3 - Click color",
      "duracion": "0001-01-01T00:13:39Z",
-     "token": "rRXiKWZoLz23nyGbgMUYjzjUViaUgEBQC4SshUoLGjThB1Q9DrXGHeNMzS-UKlNGy1vSVIbkYiPyqSRAF_RCcOQQo2YLp3HHuoR8lcxqY7-jVg1wAnhVC9h5xvHHoYLug4lH99kNDQwPfBSBpobDk6s5kmK9",
+     "token": "media:1dG7q0MxtoAcGMuNDpoAjXm_ibhaXiBvRPF12X1dJSmOQ0lZNYWLeq2hMXFwV4pVze17jZsfurvI53YFsbVThNi5DJVAS4_dhbnPnJ1Sn-i302hClFqeVQrdLw_RshXOJMSrwW00kM4XGHto9hYWJOZwNQdH",
      "vivo": true
     },
     {
      "titulo": "4.4 - Change image",
      "duracion": "0001-01-01T00:05:31Z",
-     "token": "uskAfutdVCSv8099dnD3aUbsb5JKY7N0hfqWq43NAOKloKKJK3FDzOOJbEex5ejrqKGgSESAuqUcRnCw2suqXnHRV-Ix4uKBGtcPofSTDXazXNgsiocEsEPkIjFOodXjcm2nBoXrkFuoqcOACUNIpp9KNmpF",
+     "token": "media:vRbWCeFI8Q8h5slnGBxLrNB4IuESaqLnpBZEr6jqgLWOA4VB5a_FhpCPd6fJrNv5o4vVHaQi3BG9NvpbKn5PxNeW1VSyVUZzm12B0C5tLRFlzzeR-1icr1PH83_7UacjTMBHFTI5_t0I4dcRNA7ngFmGWReH",
      "vivo": true
     },
     {
      "titulo": "4.5 - Build deploy",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "Mu137Gn0CUfns9rQb1JjXdShIHDH2hNlnXTQ3SZfhHay6h5U52TT61-oR6NRUT3AjW2dRnMPbIaEUEZp6xooWtN5UxhWRyYP8ZDN6LmRgc1WckTQlVLo7KOAarsWQlovjFLTKwStCa3IWLODv0Si_rmpRuWv",
+     "token": "media:QzfOYsWtn24ipuDUd2wot7blXNx1-oI97RrnW9FgPJPLp7F73nx7jXifSHhx1EOWQhpKzsA4e0cGHE8PzHZ2PE_3h_ASvZUXNp9ktEGNT5MCR5HHdksHc30pR8bFNgNK93BHq_SqEJlyZv2JDZsn9HGtxEwA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-03-09T18:30:42.286928Z"
+ "creado": "2022-03-09T18:30:42.286928Z",
+ "pendiente": false
 }

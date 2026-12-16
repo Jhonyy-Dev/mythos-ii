@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Introducción a RAG y su propósito ",
      "duracion": "0001-01-01T00:14:38Z",
-     "token": "5A1pZARJ7bEjLhXpA7ojaMuSXy_QqcB0vKKZUuIoM3GjavnuvAGIfB_vc4l_yX8m2KjELX6HaPU-lUS7UfWoHhbeuhuy1jM63VIws7Kx48JBZCyPgfhdimuC2LeaDJtF27ZefQ",
+     "token": "media:q55tIWW1WavFAmcx7PGFh1j3KFSEjk4VtRNvSjs5nl6KLErEVF0yfeO5bGugsX-Dk6Z2KpTJKJtRZ6A7RdKz-LQ-LPZo_jonoccZi7K-AO8SoEcMoONbOwZiE8fXs5dpd1-vmw",
      "vivo": true
     },
     {
      "titulo": "1.2 - EL flujo de trabajo con RAG",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "uMrP6o9-lULL3_Kg1tbpgrPNfNEsSl2YR5fqRKtMFtHVqR1pnTU8-X8c5dsF1zeZ3QnYsCAlMeR9yRRpcVPIYzRlcS2DerTqq3_Z_dMFeDfZiz4taAl4s0qwzKRIUeIDQalAaw",
+     "token": "media:9MxHsFRQE7FepZoJisFmIEfX31qFkskPEOAf94lgDfbvIZL6jou-Ck6M4b3uEDKPTDeCWtNbiNCa_VVTCAljJYW-i8ad3uTcr5HxbuQElQRQpjrEbuWtUnrlEwxYc3cY8CvCWQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - ¿Qué son los vectores y por qué se usan en IA?",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "XTj31NsZh1IEy8C1B5sQFELC_uZN4owwgpCCnLPim1T2Hx97L680wc5X9elDg_yJnj-SSG-F6d7gs5VENqJKyDPgcvRRWvUPI8c_kmwmgihJoN2lCSSVPJMAbDBukGEt7nEJkQ",
+     "token": "media:IpfrYgJKV9NE8LVWuglkGKZz-SgQRRnYEe_-4diD9GVH10-z5RgMnwkty2IptV08xIi4PEQCx4o9hIiGzELr0rOPIcCK7zhRN6eq_Rp2w0iiZIOhg8vm-HQ5ag5sP3WYrHgRPA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Bases de datos vectoriales: concepto y casos de uso",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "Tw_VUNmCSOpj258mnilTQrHKay-hcJChQQTL4E-jDpnKIRFLoAzZ54eV1JJS_1bJhbKczGIU1kgjF-rvaOsDkwpa1VSRZr5mFbpcVCwA3dX8DCILfOT3vJjKGKxEVg_H5WKjUQ",
+     "token": "media:5niyUJu4_Ntkl5Da7OwCSBysqtdOJnkMhgtgI4r6Kbh5WrlwDLNRz5ZyJHTXjUiP6d_Ow_qhngKlRPf5Dog69yL_QO901PmTcb_DAyT1hmu-6g7txOFaZoGwD_w9WfrxTsqOvQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Similitud del Coseno: ¿Cómo se mide la similitud? ",
      "duracion": "0001-01-01T00:09:24Z",
-     "token": "PKqv59UgLHsZR0LjvcvCoWBFU2mR5BcPVwQYVZHfRhl_O-IUrsVLQbV0fvtlYPZJd_ecMjJUE_IK4PM7iNaBKUHyAB2VHDprxkDpTczqpyGMiZUbBZsnyhgRxBbKJhBDQbM7uA",
+     "token": "media:lUOdGB1MoRAA6J9nCksxJ1VX6T44a1gqER32WYMGCFZcMctCeilCmloUgocFs7-8zITiC9nYEMgG2QircpBjuxiWwix9JAjf1tquK_7Uw5jcRz-o_HBu5k-xkFTWgjflY3OEsg",
      "vivo": true
     }
    ]
@@ -51,25 +51,25 @@
     {
      "titulo": "2.1 - ¿Qué son los embeddings y cómo se generan?",
      "duracion": "0001-01-01T00:14:11Z",
-     "token": "tYUEqLHMbewUopG4rNGwxirbU5K7PBEcDgSMfo_iyyVigJx-eMDr2Di3ukU2irYwV8XfKxAon5Sfeteap4TNoMBb18hxwKW-MxGWw9bDbSR2wxCBVPvGexErw1YX60GaKGLOJQ",
+     "token": "media:BVcAvONXIm-556eQR_2JnFX-xiE1oN_Qcdi5XKpDZr_lSnAMmZGaiALjPTFErF0ILcGiH1h5Qu0bYFLBpIDoxTPYNirUbGkDaJM7-usw4XVsb_u8RRF9HGuabRTjijyFhMDLew",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creando y almacenando embeddings",
      "duracion": "0001-01-01T00:10:17Z",
-     "token": "tZQimWXNrIkRpwyNpKImnAJNivYcRXhz-BMwfskF58nUwWD5mxOKpT1m6wco0cV19daQqCX38Nf_VHXBYXOg98j8SuXI8GIPjH0-DsG63WWivf5PZffAt7zRH7ptds6QWB5elQ",
+     "token": "media:ph97bvv330x6IPh_gLwes5WDeYzNRpH3SnyKQDlmQUJoH--gtVWacxABCUh_3WhWYR0rMXSz1EGBCqWE0PHTYB-3ROyOe1qT0kC-LS9KUeqLl6PD1KJbDW4BWHI-69dEGfeNOQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Introducción a la búsqueda semántica",
      "duracion": "0001-01-01T00:15:06Z",
-     "token": "-hq0TY_0X5P2A26JrUy5yDVzni-G2TVWCtKCa-W_ZuQoTHyMy5N3NDoprDm4iBdNLatvSBJRj5Mxui5ux0Iay0lgtuWPdgqbKLW9Q9H1RqRg4V4dPvFbOS99_cC5omfwiKwkHA",
+     "token": "media:a-WyyW1sfLkaElpRL7oKu-Fk-Huz-I6xpaDmirg4W9bDQVkefA-0E9uy4pcWzUL-0KfSrWF6ow300fvFV7O6BIA5_TXnQsKSAAW5y-ijhBMnK_TGATfE9YUs7Imb6fRB0nZeig",
      "vivo": true
     },
     {
      "titulo": "2.4 - Implementando búsquedas semánticas en Supabase",
      "duracion": "0001-01-01T00:14:27Z",
-     "token": "3fsyqNysrp9impU_7gQuUr82tMElso22zAE0j8RWTFc2J1mQDDyDIm7oMrQaR8BU1LCBEd0vJfNwtk6p4Is_0s4hj7_Ah38lxOgMCSpV_y6nmQKhUnXsyO801RUQQaToIWSvng",
+     "token": "media:lGoIbrsCZU_5u1Uf2ERxbF5aHQZnzhY-IUs4ypYI75aBAeemB8-8VrXfY_jmMLdmF_wWtCUMo4vnO_GFEGG4EXMRI96eF3jdfz5QCGB04mF5FZc-WrXnw6B8EaT4s-nHJhoRIA",
      "vivo": true
     }
    ]
@@ -83,29 +83,30 @@
     {
      "titulo": "3.1 - Cómo enviar contexto a un LLM",
      "duracion": "0001-01-01T00:09:43Z",
-     "token": "RWgU5Kqa9dNJgPQ8nHkMrGRMC1scD_OB2StkXpHFATAID4DNqCGRH2NTDAKwuX6tU2UemKnYGVLOD9iFi10wQNPPNcknTm9q_2hqt0IyRgYaUf9l4oHml5AuNNnBPv2tJ3HU2Q",
+     "token": "media:jyEvtbveFNVqcJOX2SWnsPAfrKVPbZl5dFmLMSz4pQTb7KSl0h4Yp09n-HrPpmXmWBeaKn-lw-nphm2RBAuaCE9Z3QVvEye2eGjn2nNcX4wtYtRO_Y9QxsxM9Mzk4yMIEURKOA",
      "vivo": true
     },
     {
      "titulo": "3.2 - Integración RAG y LLM",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "TBVkpgAVOz4bjyMgialXgLEL1Vpi9zbaf73PW3IpzLEDBxNXTr5oqrEnRz05ACv3bQMmDJ6ehb0rXhoLhQYZc416NA6Olk3EJRSP8U2VdxFkOeRubFrF0KhZZ39yxv-LVJtDzA",
+     "token": "media:Hu32BeQbg6eA3Q2EYzq6N_SyKL8qPLcg5sFXx2aA9lkF1CZeHaUxYugNLTqWYz_vCBnaXvFNsQB0DXfeNOQY5Gvn1i9F3HuQ3QEsUWK2s6T7g8PIihPM1F3wCo9eElyA8tP3uA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Function calling para búsquedas semánticas",
      "duracion": "0001-01-01T00:12:22Z",
-     "token": "UfnJAE_sw2fErh9_k0c_WQ2qrc5enS6NUHiCkU_wD7fdWFNpCz0EL2yjbOW_9o2KvSsORvF53OsbN96zQ2gK7UGyzHzkX0KwWT3mub_h8h0qBlLKOAjyCec8oarzXxZJiE04-g",
+     "token": "media:DmHO2Pqx45ft5Y9o5Kn7oj8I7z7qm17_bppSHZzAoRut85DEDoUwsRFnQxR-1zgAcqduD9H5xfuJ5SOFWuwBmUTNvjb3Kh134wdHr2UGRy5MK9_YXHEK_lI6PqHXkPF95s-J8A",
      "vivo": true
     },
     {
      "titulo": "3.4 - Mejores prácticas y problemas comunes en RAG",
      "duracion": "0001-01-01T00:10:10Z",
-     "token": "8t2B8NMtLiCpsGOq9SrWVcqk9wAjdVIc3NIdjRm8arA0zM_v13TZbWBY9sP5-ZIUSR4vSPJ-mqRFU6vHu6USAgQ_5LW8cpE2zM5ZujteEeeV-wV0OvatKrEnfhLEndnc2jYmZA",
+     "token": "media:lPRvFv0wVGKvSzJqWuJuuxat4EQ1zNFkjyhGUv5P7HxZgpXftNUmDrmHPkTTfgTzsMW2PdqSEiMsUQpvRRRUa3z5yOQmXSlT28MJAgljUyHdNCgQQz4ykhZCyHPh49z3dV4UDw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-06-09T13:32:07.107019Z"
+ "creado": "2025-06-09T13:32:07.107019Z",
+ "pendiente": false
 }

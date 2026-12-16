@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - ¿Qué es una neurona artificial?",
      "duracion": "0001-01-01T00:09:06Z",
-     "token": "agHn6FeLT6eaFsmEg0pbsa4KYW5kokMB--YpKP3QQ3pYn072RHndBgkk3hWUXC4jvSNHql8gEhs1RwDZVuitcCIt5xB2Q9qurN-pRRakeD1j-zR0yhS3aaSQk3Q-1yeP7ngFwfvz2e2NjQ",
+     "token": "media:rZSSwbinH7rQFjSersgGF4OBb-ClB60QQI3yeJhDaki5pRB8VoeoOHZxta10vc3xAJOIwnF_YQnmOr9s9shk_h6z5YL4PkdpighAl8w9frYwmqUIRbMq_7aMbEayYzm-ZkfB9B-Ya6Yy2g",
      "vivo": true
     },
     {
      "titulo": "1.2 - La función de activación",
      "duracion": "0001-01-01T00:14:47Z",
-     "token": "j2d9uxaF7J7wHXuGSuoP44eM2mjsw3YCsjcJID-dg5BIG_1AesVaUd4L17u-cw3LBvVwKxnInDhIDEYH9G31V3L8w9mMTrgsmV37R1zAHEtcxBxjDt239X42HncXfbmfvXg_VvZC2YX11A",
+     "token": "media:ER3urrYvjYxUvtlYWIcpWNrKGPGyNbXlb3rKjE9Xk9KMWzbyr1gTM9Lbww68niCWy5LDi3He4jmMlekK1OE9-NrprnYocPySWNxpLTHSUzEcJ9b6ifhA3LzhIWqGLvE48AYrDdTojJzeZA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Aprendizaje en redes neuronales",
      "duracion": "0001-01-01T00:14:32Z",
-     "token": "nTzShmK2Imoq6FGasD4AbP73HQoE5uu5UPATi-vjby0Koe8r8Q9Th_N-hZyMWMINhiGgbWfGOztIogu1pGrBUjruxt9IvP19NpZSmzomugXqUuvg8RAYbNKuA0noKrnEbqsoBhyPbXfZIg",
+     "token": "media:CwHce9TsEFKU4zAI4qcYhj-_XNlCJzJkXBIbpEHiGqysp8xqJ84JCSz5Gz8mena3GEWMOL-bmd5rXnrFT71XKQCwY9i9dOlHGyvEuxRstQP9eyvdLvjBUJaTfcTqndrqg67Fr9XoWDxGAA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Redes neuronales de aprendizaje profundo",
      "duracion": "0001-01-01T00:09:52Z",
-     "token": "4WJzh6cTVm-Ua3R77yK8rO8bRCL0mkAXnALLXWJTR6vXyYslbsXB3sd8B9uzKdyZVBQLf-a0WpZLpcmMDlwVeFmriBSCUr276-oOYJ2iTiB2d_DiTv_1raSGa4DkvxQKXOl7ZGXx-k0OJA",
+     "token": "media:iEBMrNariAkSdd60vsLETamxKrenNzXLTP5iQ4LE_Up8_1DTAi6ia6dTf4I_e62Yw5eMztYk0C2RQXeo9A6TUkNLSquMGuYkS58X6Dq7s4nFUa78TwOyBZ_jZyBJ_YDc15R6HMzW2rts0Q",
      "vivo": true
     },
     {
      "titulo": "1.5 - Problemas que se pueden resolver con redes neuronales",
      "duracion": "0001-01-01T00:11:52Z",
-     "token": "1mdf_1wNOGeDnKbGyBNuoBVMAwvTecM-Pw0XrHYjKD6nEY9aIQ2XerQDrcye5qCL0E58SbZMZV1MYmn5AlUf466uvVHoA_vZzrZz_DRv6NNLILe8QKMckc3yFcKGFNm2l9TiXg6CJcwpog",
+     "token": "media:H-gFpOzrjTwzj-yw-Hu4jZHV0OK9PngweWStdDOdKktbfkFJ6nSWleY8mxKxmUZRT3NrQNOHq_VLNX2QA-Oa-kOSDikA1QaoF6e5lVJI8imdYqjknEDzeEwMKcp3ev5nWXtr_oXyovgU3g",
      "vivo": true
     },
     {
      "titulo": "1.6 - Ejemplos y ejercicios con predicciones en problemas reales",
      "duracion": "0001-01-01T00:05:24Z",
-     "token": "eK4ZhRdEr-6L48O0KtiABI_nd3HBEmRCFEWkboEGb1px4XI9nO0bHDcZgAz7cSita2Hz1n6CnK6b8HebDHnbWpS1dkG8xEgBoLVEUMCpJ0nynMH5byJCt7fa9sdcgcC1GQ-muKhg9SUTTw",
+     "token": "media:71kgxJhY-eKcYLG-G64k_SDx-aw1DHnry2MsENrXDEuakiqBroOZig03xe4GN6pIcfcwd0KvEsHESh5VskXBEkldScXVAmdwecEiLgmYevRWV3uSJVkm0mxigzD1ncgRFgsCOe9aXPKZ9A",
      "vivo": true
     }
    ]
@@ -57,31 +57,31 @@
     {
      "titulo": "2.1 - Instalación de python y Anaconda, conocimiento del entorno",
      "duracion": "0001-01-01T00:07:35Z",
-     "token": "2GFKsQ2inKvqKHFKgvyDOL_fH_7cHxIUBqzYksDP4QtypOmxByolmvoSqQaSuBxSsPqsatVmIGkCEDtqRb1RM-4EuxsA2Db0IhGJMniIXwr0Gjf2KGy43EL_Vkvd-CB45KvCB7iN7rBViw",
+     "token": "media:0CRvo2npDanV6Qt5o4bkx02UZinH8ba6d-oHwCyHiWipcjYcYeGfiZmxwYE4rmVtfYsv2jAqw3LyhYdC_f4jwEOdWe5kV05AbFCiToMZtoamS6fNFtORFsaTwecKmGIPs-ef441dlshKlQ",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creación de un espacio virtual para instalar tensorflow, theano y keras",
      "duracion": "0001-01-01T00:07:03Z",
-     "token": "2A7o4xDrph3-UuovDoDs_x22Jb1Kb3mSSQu6nelPwCHC_IpzuC_SN8tVM9FdRx8ivIEYBSn2Ho-TDl53tBAjQNXtweShiv926vg_Qp-w6myHAB2aeNOpH6zeOu8sRiyyfJyhYV5Bbz3RSQ",
+     "token": "media:8Vi5H7eSlxeYD6tcjwOwGseNINxA4pZDczlsWum8hbQmFW1rzuBEXilGoQqCcvJtmY5YItSjPJavgZViusEISVTPLBiazRW1XQRfQFX-29WZIkrGvW6nC24H5IMZYYCRIycbBvlAgkLs8Q",
      "vivo": true
     },
     {
      "titulo": "2.3 - Conocimiento del IDE Spyder para programación con python",
      "duracion": "0001-01-01T00:14:50Z",
-     "token": "yuudzG6k0XXB60vhcGk0H0m9IVubrKMJL2EHVislzMyrd6ZFexTPvK6fZ3LI9hTRfEVwSQnQ0X6YPlsOGlbFZtX5rJWVQByNpo3Lwk_HtWGC7IH7_rEdZdzlUBCapuaI_--IpIYj_CqtfA",
+     "token": "media:lWjK1RPxxvOf1Jhly0sSLuLhbzb9RVnYeFpzkB9Oe_hIs1-hIfVTtOc16ePxm5oFszVeXF49d6azOl9D3JemqDvJihUDdXKfBQSjc3fhpRxArjQ8YjEoeeX54tIlQnm6Jd2Jhk0CZaWHfA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Repaso general de python",
      "duracion": "0001-01-01T00:17:24Z",
-     "token": "0kcPmt1Cqf7EhLzWKpEqHPbWGdhzO92j_nBM4j5ZW56Je6aiWfAgTJMZn3D2TVPLXcY-fWrRySgYzzMs1oUv8JEazwh_FDLn3O7TJg6zK672LMPYNsq0RGHqv80MT4SxbRfySIfRdowx5g",
+     "token": "media:d9UWkRY3YO-tQMKh0Ga8QpeILcB4CArZCMFGD-eXdb3O2lgvZ5DAqRuoETo0Soic66pNbRIN9TcGvR7uyV0Hr_LAoiDP3ts1J7CUxTXand06JJsn7iKfvujE3YPn5z-eB8GnMK8RxI-Hyg",
      "vivo": true
     },
     {
      "titulo": "2.5 - Datos y operaciones con tensores, variables, constantes y tipos datos de tensorflow",
      "duracion": "0001-01-01T00:22:56Z",
-     "token": "fToAEHnfSxPZq1sOuxvAks_U-PPXLeRIijiZsh7Fvnx9L8UXzUP2a-hW-86asPlR4nHdHE5WSe8aWvLC0JjEFi0o_DLrJzepISkOUOzJnu2ftPebVb9FE_q58cJGB1OB7gEkDx_0fLHvOg",
+     "token": "media:lQ9gpjBUtK3LfRSIMibSgydT5jDzsULMuqxdWppkiC9DfqvcSjD_C2IAZvM7T5vWaeradp6_cQfk_KfSIFi1fnJ_VFqFJ9R051o_WRejGe160EKNWAMszyc15ehQBHyPLGGkpaXsHSma5g",
      "vivo": true
     }
    ]
@@ -95,31 +95,31 @@
     {
      "titulo": "3.1 - Planteamiento del problema de clasificación",
      "duracion": "0001-01-01T00:04:43Z",
-     "token": "cdmg6zXCff_-CUO3I01wwJzw15P9IgciKy09wgQ8cfDpBFDfYAvp8UJXG6tf-YSn-eKNNdJVCYBV4CfVf4oKdq85FyXvkDYz0EEt89du6l8HqkG36OcvNxi1JUmLKl31UC91vbHGTmYb_g",
+     "token": "media:cjcv71iJb-KQ1rRmnL5peswv0IN2nu78lTbM6FOiGV-DelaOnk-bIoN16yU8grHfM3BrwV1DgXN8KZgBh0jwmfbJM03pJE6pRUV2a9WaHTL0nAJ42u7icYNZ9Dz26X_uS4GDGgBa8_z4Kw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Diseño de la arquitectura de red y codificación en python con tensorflow",
      "duracion": "0001-01-01T00:18:29Z",
-     "token": "ELgHCLpT5gVUXYy79KjJ5UF6Axf14c2MyjXmNScmHViH7aOQHzS3HkrevirJ_68J1wD31xt13HScR9aSJPVjQS0Ht5g4eV16BRDMrYny9wXOwnW-OKcEB9t2z4K_pVKE6Ry-4YxojhDmsg",
+     "token": "media:3gScLmiM8iG_nxX_N3KnoJbuGPb45KmdW0HLtQiVm6gJDA6QG5eEd6cVhD-ZWU5dJ2NraI99K7pAGH2k18lKTYUCxxWQknvE9Sto8oQLf2jETvSswcyLR2SPxf4eOx6hTy6tV_5ilToq1g",
      "vivo": true
     },
     {
      "titulo": "3.3 - Compilación y entrenamiento de la red neuronal",
      "duracion": "0001-01-01T00:12:14Z",
-     "token": "x6Sg3_-im7JQJllvnwQSKElAMH6fOwEAKS9y6CFw-YzeTN24Xm_knS0r1rypCJ1tRQf-wPFFkbawfc6qr0v1IZoBNX4IwWN-LS8Isg6jsqUSMbASB8g9Lb_VNLRQgrWcxZcNXYz485Dnag",
+     "token": "media:UU2c-m9p4pNDmzM3LYl4gGsq-D7-G8MEVis3TvdbuXX0E9NjHJvTZskOFoewQlGePLnqFMXwh-8rfZ0fEEEOCJdkBmdaybQmBDsTMjzTz9ZOlFqajtwoiMlzl8OvJVNBKOxMfwsv4d8hSQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Validación y medición de la eficiencia de la red",
      "duracion": "0001-01-01T00:09:34Z",
-     "token": "t0JksLRdBltRbgM2roOWUUWJ4qkciZMbzlePc_EbMDKMmI9dWfhJz7p5qrF3XTZo8cRmmoWyaqF0rRVaZD1-E1Sj51GblRBNnE7395yrkEGVk5awALLys_1soV-7OXrBTcy62ukzarXkww",
+     "token": "media:w7Fe65F5RaDq52ZMa2W5gc7yt75eDKdnVbqrEObU4Z_Ot58M9cpAoOLM5r321vZlkUfWP-c_YrTgR-_E24sEA9jukgfLrR2_NFHLupMDwSoNRmpAWEuJaCOhvlDyW4u-6rzTVm6k_zpQaw",
      "vivo": true
     },
     {
      "titulo": "3.5 - La matriz de confusión",
      "duracion": "0001-01-01T00:07:06Z",
-     "token": "2BroKfp_kEKJajz8f_tt23HHbYtDX862GyTFmMsoJvp54OATEOoJrtZ3LJq9KuSYjZ4mFR-P1n2cAtAUVB331uSp3pJgV3_Ya4J-sWKTjfvJFEVjyYoQFP5R8Cj3qR32AvuJdxLjahW-xg",
+     "token": "media:kOuMVKYiZH08vr3P1EFDECzAgc9Mzk1fKw0I-HqemoJGzeLsc76uG48eddtuP_OamCd98vzVJymWDpimwaZIn-oMq7iRbvO3wG8n7onyt8r8XILLH5n6deKqXVMzfpElc3CCpd3USVgnow",
      "vivo": true
     }
    ]
@@ -133,31 +133,31 @@
     {
      "titulo": "4.1 - Función de pérdida",
      "duracion": "0001-01-01T00:07:26Z",
-     "token": "MaAHrAoq14AhMA-AJV_CQpQXdivi0Sa08u-8LBTdrqQtzTnyZuu5U1gk68zXSRzq_-PmFGKtbEcD_jpPpt-fGXBEQxj1v14VYjGmfTAXwGJs4QoYkqANLBSHIpd7XE8aRji0xK_64xmmgw",
+     "token": "media:hHL_L1tXnKBYxD8SvGXic9LeN3JElWM516sDR1T60hvEU_zWCX3yuaOB_CDIWmuI6KOp5kP63j2GiJQTvsX2yaBg2wk1cnnYZgQX4J_0cTev4OjKUOevcCCURgJWzTwXHtKESHvWtGP4Cw",
      "vivo": true
     },
     {
      "titulo": "4.2 - Función de optimización",
      "duracion": "0001-01-01T00:11:54Z",
-     "token": "YlcobsbpwhPvp4Rq2dvG9mPXkZPqK0Dp9ac3DcnTqAMQcxpom0a8-4lyu1xxCZRJ3DzmAZvPuAET3AgOzZYQPrTl4fUPLQphzWXuWQPWY-MOZdTr-NvK_NjsIPfSj3Uuk4jwsTGGS81Qkw",
+     "token": "media:pg3y1O1Yj6ay6Rq5-dESKG2ZmqihvSom5kf9mNW8M8MAvSmVpHg44X8Hp4SdY2XHIf1yKU1BzQyPHTqcZLTAy3vBgffGhzeN-ddoQzJF4aNUkYnMMng4LQyuvNbos77Jx9CVtNqyNWVk7w",
      "vivo": true
     },
     {
      "titulo": "4.3 - Ajustes en el desempeño de la red neuronal (performance tunning)",
      "duracion": "0001-01-01T00:14:23Z",
-     "token": "I-RZA4MdlavZ8AbdmLj4faJ8Rnm1XUXUWWubZ7ShgS7Y3KO0313mTJlfIT3RyhgSvvCQ7AxMEtlwON5eMFA0MLoMRKhlVsfVgMmkMobmiGSBbf2U4FgrvCz3NtZ1pCoGGesHtpFHOcD-7w",
+     "token": "media:0xMO_AfqgMHZGg6Q3SRvvL20BcVxEE8TR0sXr0iB77TH5iEu1Cc3XxZQpuviE28ePGD0wC-3WOWwsLboYh3jZEu4ZTK3Fk8zBiHCvPOtYWhJ316CId8DHWr-bUxwdTrs7sM9t4uDMbE2NA",
      "vivo": true
     },
     {
      "titulo": "4.4 - ¿Qué es el sobre ajuste (Overfitting) y como afrontarlo?",
      "duracion": "0001-01-01T00:12:08Z",
-     "token": "gSC77R7eFQbt8GzDjMZqTNv8DMwNPY7kGWU0SK0Qk8JHh5yvx7E6KXLLgDcurAQor2rI-T2NqExLsej2J-Yl0NPvSqwTf1t4rxlNjSCfhbnyryksqgjut4ZIvKKzjc78U_5Eqa-R3mcj_Q",
+     "token": "media:559kWbLYeCXhkY8N6y_7rSAXetR1pio_PqUYg_CQB9U9Z9t5g1MlMFyhuGfAThDW4mN1VenfqMTYMr_SzBsICUHwSIWt1XzZMV-naqFu9t3WPeNu2oBIFvlWGGXGH31rjzr4JBt70_YGqA",
      "vivo": true
     },
     {
      "titulo": "4.5 - Generalización y regularización del modelo",
      "duracion": "0001-01-01T00:21:04Z",
-     "token": "otzpHbrQOiKu2cCA3xRjlwIY2BSwT9LYxD0zodMXGJo0W9ebP5Q2N05GWVxpDbebYciUxVR8wPW2C9qMMFW7kMHmIBeNtYRw5HSSzEVsdsbznRCe3cQs6wKDkElz-WPMqgfVOK2J7XVblg",
+     "token": "media:4rX7Sf5PRX5c-WZOjCnRdcCq82vS331Hw1kInCxnFbeuOil7N4EJxziCdJ3lbEaBKOAY2DrGWTmQl9RjfY-YgucqKqM5kH5YVvSX6nsdCdFG6ZTfZFT26e8vZ3H-v-mnD5MiMblj7Nd8iQ",
      "vivo": true
     }
    ]
@@ -171,41 +171,42 @@
     {
      "titulo": "5.1 - ¿Qué es una red neuronal convolucional?",
      "duracion": "0001-01-01T00:16:02Z",
-     "token": "t7U_z6erD4jvxL1iYMoMf7JVhoynlTSDw8znZZngW3fRjDSVUl1CKy-oCgeyvw-fYfrHk_uL4MSkcxRHCGUxqmPjJIQEKcDs5aT12SmTOrGwj04BXVxuCRuFUAJVxbGqZznaIeEBZHrDCA",
+     "token": "media:cwUn47tnRp0ncFMhc0jd6MAuvOqlhUt0O0vHccPs0UgChXIUDu69uTJgImbAX4M_2wNQufvZsIRZXIPLd6ZUaCqy2Th7G7Ni9jR7LG3s03gUVcVt_Z8hfDKNFWlMsN7bpVvMIZuRfebiRw",
      "vivo": true
     },
     {
      "titulo": "5.2 - Descarga de imágenes y preprocesamiento de datos",
      "duracion": "0001-01-01T00:16:27Z",
-     "token": "5GnkN0tfwJlKeR5zCeST-dcpnnSY_YCO85DmnFIWXFLOjALvjd3Udc9mv8lu8x7z89gHyNqixV8wqWYpi1ZsocqHUcUkya1B-8Te2Rtz3RRjWPoCl_sZ-rvZ1mCU1KVDnvZLD3WU97_m_g",
+     "token": "media:n7CjU1ZePN4lkuT4F-f1ssRy4n7Dd6xisAnyC85j-_ZvCnuxe97A31Cb5szZ3EwHNn0LWeZpyLzqPuTTDPhxT9oOFFOiWD2hS0GyfowtMJsRhvDfwz4HGR66bm7dp9qd2pJPcQMhaBKJww",
      "vivo": true
     },
     {
      "titulo": "5.3 - Construcción de la red neuronal para clasificación de imágenes",
      "duracion": "0001-01-01T00:11:38Z",
-     "token": "H4tucfNS1E88YHWjQgETqBCRKS85Wku3xDnhEOoCkcID64FyA9OSraksoxuHUJ0gge6GQDKIUh58TUkeCl1ta-KWfCI4_wx3_s-ZXgbhecrhkxjiloWuMyfELnpRAM-K2cG--uzqz3r5Ug",
+     "token": "media:yhiVN8wQ0kLbM2r4hDEMc58pHOit87rB28nnQfgg7v_GNH5Fhg69chb_03PC_O4_ZfgJcTwYPM_UNsD8T1No-WHVvvuMUWDcz8GSTU3t6TAP20JHOEuPZmH2sECEHudu3J47RyMUhp86ww",
      "vivo": true
     },
     {
      "titulo": "5.4 - Compilación, pruebas y ajustes del modelo",
      "duracion": "0001-01-01T00:18:41Z",
-     "token": "yQ_rLJepb5A2RHp34QE2tVJ0Oh2MytqCFADuz4H7ZvJ7fdZpLcvTbXASq-l9qevmI8OvZ2trwx2f8eOfikJ4DMvs9sWi4b-mrVQ8OHx_aovQOEC_1txdhkEecMgxKp8kTRpMe2sJNlHJig",
+     "token": "media:cx4yy-kFXmo1zTy1iGLnHgLznryS0DQB3JJPwwhUQP0tiRBz1bHfK72mYUKeM9vDhSnJJJKr_ASo3kGvB4FSgqQrL64wjl6O_NZvS-erDkGuJSrds6Rt9I9I1ODPx5BR0MWKZasWae3-9Q",
      "vivo": true
     },
     {
      "titulo": "5.5 - Visualización de las características aprendidas",
      "duracion": "0001-01-01T00:15:11Z",
-     "token": "ETIS6qFVCtVAJRUle3uMN_rkc3bVVvYRTdBmE392R6Qy3QEoLCHIbSlFzeGpBYYSTPwnmOI0tAj0_oFH99JzYNP_3TFhyLeRXQk9o12fEdNJwC29Zt2SGvtiJs_2YcChHQrT2dN2mnG02A",
+     "token": "media:4bRu0bilhWzdEjQjSnL_CKjhsaOaOnVLRXnbmiaRdD5CVfdqDGxWVlCniTu-elN6v67E-EGNMdgIsvHz9BD1CTDTy5DXhL5PfakfHa-7eE9BAwtxp9ZEAgLC8qjXKUbZBpEIrUno3d373w",
      "vivo": true
     },
     {
      "titulo": "5.6 - Conclusiones y trabajos futuros con Tensorflow",
      "duracion": "0001-01-01T00:08:08Z",
-     "token": "3Kp_9CWQ21-QNagk8T-cJoTiThp0HB0WbN4zsC0Met93RZ7asXcq45w8dojIjUJE8XVXLVlZYglz8xTuNa2IY3uhCQvoDytCKJMw9NsTCyDIXN6D3ryj7hPJg0a13syjthDx-8GkayuWpQ",
+     "token": "media:UqxxX1hcmRhHioC_YKf25ORjCzGoJJx7SX05_VPE0pb8No2-pwBINlk3ingNJZkX372L-KqYL2579bScLk1-cZXQ82k3KT0g7rueeYpgKw8XfrZniq9UnlrWGz4oYwC0EhQbqhNwYCA17g",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-09-09T20:00:11.766395Z"
+ "creado": "2021-09-09T20:00:11.766395Z",
+ "pendiente": false
 }

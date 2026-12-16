@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Presentación y requisitos",
      "duracion": "0001-01-01T00:04:02Z",
-     "token": "zAKy2j5bgEXXBa04ATcAhZKiGhcF3HEh61ynHiQcIC8B0lGy-t-9VVa43HJZO768aNgQm5kYBqLeqssJPtI_mNUZKMbev63k7qhC_moZ9cTvEHQ7u7MjFlTv7GpiUCoVYamlKt7sEqniu-3k",
+     "token": "media:T8HMxCBQ2TYph-AS1ALEGhQbhNORKhh504qkvdos8Mkv_AsU6t_-Oa1YLeYtOWbarjMExQ7hBqjvTF8qN-AI_XX3j3MqJ6PZc7ZK0vE9-clrEdhICCo_kjl1hATwZKMzjWvFOAM7NUHz9W4p",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Devops?",
      "duracion": "0001-01-01T00:14:22Z",
-     "token": "ag2udilyMk2rHlPsOjwzGByCJOypuEvbvfqGR0ZKsv5BekKCqAs5WYP7SdqIYhloQRY2TgFv4-0BIQiLSxh4fIqthmc0Qxvwx93lwLC7KxP6m96F3SLjFT8nVbLbtq81da-gow7xFzU0o88p",
+     "token": "media:XabFvPCNqC7h11mBamPPuPTR9X6XtR4mk4BUJp_8LAhh1EbNOBfFFSEU3IeVZZ5xu7guxmsFC6TOZ1xlwgLflfpuif08nPQFVF5baf5gAbGvtCVmKUWSfYySKRYmBp0T8DTkJl37I8vknCeQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - ¿Qué es Azure Devops?",
      "duracion": "0001-01-01T00:06:56Z",
-     "token": "baUwU6ChlrrG6fYKXip_MvK8TJca5-78sNYPWd_i_MP5n6TuSZbCNqPYJU_qboFL8TRJ49hy690f08m24uIaMBuneF2zwBCdLPk8maKKZv_IoQ_p1ZwJw7hic1Rq64JJqktoKsdcx6XmG1yV",
+     "token": "media:VjcWyqqn_N7K_w-LG80g_xZgdM66Wm2pguM9mLbOXLmcQI982oppBr332CaAG9eOug3kfhBeyeT7pU666HHGRB8Vo_OKTFg10bCg_NRkBp9pZHU6xIEPRglccrI69Ip9RAknzKRxG_HUHn_m",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación de cuenta en Azure devops ",
      "duracion": "0001-01-01T00:04:23Z",
-     "token": "-UepJhWBOchC4WDgz4TK-y5kqbitjreNConGlvz4hyyE_hdxlCt8no4X9uRakDbe_1ifa4TzKgNzwzA6Z7GjtRQEZOMQ6o6KQSrO9M8cJ6MVGjlCeHvqic9x5v7w_wWFy5_wUE-YK7naa-lj",
+     "token": "media:YY5fic2yCMf8f0L8tUk88NmYmWDC1XkAQlzuqHyWH_QnapZPYMQ6DD3AR4IDWd_8aVDUFLAgvyxoynwvXRqbWPlmM1uRa_ry-n5i-RcAmhd8b2G-5J2PGHWpxY_3TbvN5qowx7So2d0QJQ6c",
      "vivo": true
     },
     {
      "titulo": "1.5 - Portal de Azure devops",
      "duracion": "0001-01-01T00:05:35Z",
-     "token": "tLwDPMM0yrZ-TVGawOrTtscdq582GY8qF8QKlQRTa-K82wKaDXi9oHRf4NVltXVaFh5dj8CF3Rxs9PDn0clpkegrSMxexMhR4bIvIWjw3B6dVXLHXwIdBeueyoresjyrP0L2AD5X3tNFIhD3",
+     "token": "media:rbGXqU4K8lMZmiLFphFYnEN-4KJY1fvkai5kKCThKXO0Z_m8SV_I9SZNxihssbfA7YSBi3IR0VWUi0Fkw63keatw7NdT53eJGgAb9nYQRVmGlp0y8ghEbPdAwZwHOIBGzzvRCvcLdhnH3DFz",
      "vivo": true
     }
    ]
@@ -51,31 +51,31 @@
     {
      "titulo": "2.1 - Creación de una organización",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "-DwfkUPcXsjpX7bOP6OCq93ILtm8RbMppBu4THVEKyNLhJdoVPpFhCVqgE1zSNqXYf8DI7ICVk5pkVsFdE3ajTokgA2KulfGawP_5F2ClV8tbXLVBtmxbiOpLLxz25sq4WekA6uwtpgdaW8N",
+     "token": "media:l3WfJueQ1kn5MEGByeCJMIRjQcE7aOGT-9zYphXevPcGhgExfRg3fDf_paay-F2pffw14cPIjh96aN3BQIxQRk_FzKbdT9LYozNNICMwSJq0kMYhn1vPdi5orzoRCTWF5ShxNyTH9S_o_ku-",
      "vivo": true
     },
     {
      "titulo": "2.2 - Configuración de organización y equipo",
      "duracion": "0001-01-01T00:10:17Z",
-     "token": "YsZ46PbPxtySeCnitnmh4z2uadhu9IB1_c9RO6CTXaIwc5Dpk2mnjy9tz0OF64tSiOEaegutROXhyeFvy2FZ-YkGuSs0CfU7_OfFwXq-06gI_31G7gf-nyBxgCImjYtDv0DAXfMHpIB0izhX",
+     "token": "media:LdXyzqWetVqj1JptojyqUqb_8SYzmPrB3crI2qWlmFmkX7mkatQZp17qSrRO5qPZvYk-V1oA1X1PpVdvjLhyhvfR3PjDFSUA3ee9dGctkP20uQq-PvS7AXyXQpnRNIdsuUjBMNysIEqEHhD9",
      "vivo": true
     },
     {
      "titulo": "2.3 - Configuración de seguridad en Organizaciones",
      "duracion": "0001-01-01T00:10:05Z",
-     "token": "Ggc1905NGq1Ry1taDXCJlejwpQIM8RDv49vR6nTOET2ytgxhYimXymzCr7W-v8TtgQUIacdx2CI9-e8KjgtkAViVo4u7mWJnlUzCEqZsbZbJ_t0qVrrdC4c7tiZla8k15pivXS5f8rz-jKzc",
+     "token": "media:fyJZQn5M5cjD6bHpzfMbK43mnxHLu5K3OQ9OxLfSqvb0FRKWPeJUUKddvKsJz9O5lWJhC6nmC4AsbdpgUU5G2KLVr_9afvkWa79nJo5GWCkOOdBniEufr8ibzCCGYadw-dPGrZSw5kn8TtuU",
      "vivo": true
     },
     {
      "titulo": "2.4 - Summary, Dashboards y Wiki",
      "duracion": "0001-01-01T00:10:55Z",
-     "token": "kG6wuP0Cx9kVVTLg3SlwDDIAGwpzgoCNboLu3IvuC8t4yITVaNgidILI8V3I_1EsN0A2beMu3weRI4YXXGL000ulvN9jN3p6NVAtQnpktFMwaHSeDloa2sCfMeFBGiW_aofDwrCiumKh481w",
+     "token": "media:jxppvRcFio4gzL_9Tab9-ERjcQFYHlppj_fVxYNRy0U4I9lwwvaDLw2lGeVvXOAIZi0J6KTyrNieiBf3IGXha0YYKLdj-S_4wNV9K0nHCYiz7GlHyhae3G6qvc6u1Iu30zE3wBUqLJ8yuS_O",
      "vivo": true
     },
     {
      "titulo": "2.5 - Configuración de proyecto",
      "duracion": "0001-01-01T00:08:02Z",
-     "token": "o2f9YlodCKTbqFNSTwHMVop-lEUoeWksK6F4hgTmUt5CjRPYCmMmMcNnkToIDIiW3EB2nqJHaviqlj96l5p1Rx9_OJvGcAQY379MA5MprB78HK7sqDj3gZFuw0Q1o_hzUF8fwO2Nx5j8_geO",
+     "token": "media:yMspBRmVdnYlAkTJKDmGWjtpAeG_n7miz9baR0N_26Hd9k9bT5X6q9eu2Zm-TB_CBdnlr17_LVMaTK0Ab8ASMuaYA4t-diONJs0UOKzLCl5xWblWuDUyiyFGvwcUFGRZUNFIxWlaS6aHM1Kh",
      "vivo": true
     }
    ]
@@ -89,31 +89,31 @@
     {
      "titulo": "3.1 - Configuración y Creación de backlog",
      "duracion": "0001-01-01T00:07:55Z",
-     "token": "HJkPJkcMMzuSxoNMqae8lnMfmzvkFXso7t1H5RVDJ7Q-h4BlSJXqMLm_9OX9r4VLYlaXGOlQpbxeU3v_OvD-zvuMKB2HEx1ENLRN_C10bS7NJehYjFh-geNq2icQ5es0nWvQdd8UJXokCCAm",
+     "token": "media:9uSv1cNuW2IFwL4AHhknVQlEYBYejmNDWLrY45mcrjSRE40gzW6w7LYK2RFoL47Uid4c2NR7R6f9k04SpG1AgLnQkHfsm8AuxniodDMpmQ798mRQiUckyz_JwaybjyxeqyuIJtkjeTzKsueo",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creación y Configuración de Sprints",
      "duracion": "0001-01-01T00:03:44Z",
-     "token": "-tpqCYr45y1OEBym2iWw0_orzxIWXagYrmALYCKfwMk-qYKT_ABNth9KjbXQDBQkCLJZAdFiBREv-zFcsg4any6kP8Qt2CxqCg44eLrOzq2lrVtFUnq62alg9xcQ5Wm2P-3PIDwm-zYSfqVM",
+     "token": "media:vs8qmj9y2X7IHT9jUMKuZC3Exf7eazvDxTXa2DfM8D8r0SglfjgRYEO5Ra1eoc8dekjEQbScpEe0cn0E6oX2m1mCmDJBqjHNUaNiGVuO3i8tbHU9r6zfU9TtmXRZ6SxgzLXjGTpHK7OYmVHi",
      "vivo": true
     },
     {
      "titulo": "3.3 - Creación y asignación de tickets",
      "duracion": "0001-01-01T00:11:34Z",
-     "token": "7wMoHSxrUYJj6fRvNRSwKGbJpeEGQ44TiHxMfcbEq-71GJpTbdizIxsJA26m4ngjnJRL8AxsX9q9IT3xfWF2c1CfxQtlHup1gZeaUFojNscyFUv0G6Fh1b4Mo3XhlCqXDrhhOTZ0BP9cfzWV",
+     "token": "media:P-3Eb7AVAzFnulC3Q5-lh25tY11dfycXfwaqej4OJyarfmvFHhtRAh6SLXxZQjaQttnNrfogKVb1v4ipZh13pVqmUgNutJKajljZsh3xGjOVL6gWJ93Tr8C-DFFds38PVV6VoaEGxhTvD-Ie",
      "vivo": true
     },
     {
      "titulo": "3.4 - Creación de Queries",
      "duracion": "0001-01-01T00:06:40Z",
-     "token": "EP8sUkGYCxGi4VhJ1QgBOCQadJRj6cEL_ikDZsnq_AN0Xu8Md-eDxLRW9YUqsyNcsz9l0_54RLkExwZnYjNH_rMNvRmjET_6K4vYRMYXFWzRyA02S0y-j4VMbFyRaHxOR9CIgczI2YzrG_xS",
+     "token": "media:tezru6IFahn2OtxVFhQ8MI4eCWg3wf1giAWdTTblgmdhhOwke0n43pG9v9oYCRn2cCGxmBlxjSSqUKAny6308ZweglXwIevMwDpxb46TcSkl1y_5LvJ_L-Db1Q33mIGSYI87JDStiiB44hNj",
      "vivo": true
     },
     {
      "titulo": "3.5 - Configuración de delivery plan",
      "duracion": "0001-01-01T00:05:41Z",
-     "token": "tL9n0TVetXEFdCA3cQ74Z0T2ut01kMHKmESnFzf3EU4wkem9YHwbdrKesyR7vKLeugw9-k2M1lNqvjSwt3HNHJdsibEYhnZ-p_lsUHChlS6Crk91VanX7ITb3pEzcfRJk85FZInncEUTTDdO",
+     "token": "media:mdj3iSnEAiE-_7bIqDeu6O6fb1pHLsPdasWRD9B-MrVDcrNFA0ys8fou5OnC80U3-0zfgzQaOT7Gcy-yJwueNtCRyKdXMA2X-IwuZmuF1UzAnd3f6DzoOJYaXU-dtehNEUwlhR6sox5ihdOv",
      "vivo": true
     }
    ]
@@ -127,31 +127,31 @@
     {
      "titulo": "4.1 - Creación de repositorios",
      "duracion": "0001-01-01T00:07:29Z",
-     "token": "E7ct75Bs8vcmHxLslr8Kx1QV_KX0QQL3lcCI63y5E8SHQT4DSajZBrSCkdNIIq-3V1EDPDtf6LJLObHV_Ih1kJzWMSes7KzTPzw0H0zjB03VFKIO4GgjsOL71-_WPtvZKj-xoiiABI91zaT8",
+     "token": "media:Czpz947hD2JBmH2zGzdBAbD0n1BDMEgmOIgPq6Xxe7itvXmHkyxziNNNLbKi3JdjMQZ6-wN0eszfA4A0_i9alOWiiRj02aZbjabhrViTLNIEOPRbKJgCBGIANmupvWxKuriASoP-qlRS8nQR",
      "vivo": true
     },
     {
      "titulo": "4.2 - Importación de repositorios",
      "duracion": "0001-01-01T00:03:03Z",
-     "token": "t-eBV-nh8ztJLyB5Ttd7Os29GzOdqaIIlwoO5rR8LDEtNQTEpnIL6zjU_ur7aLgOOWqAJUZt7lAO8K61aNCFr1R098hdn9yGFszPE0a-OiFwQ6r3GK2lsbLOvqgQ98EaQPYdqibCRJoXztx_",
+     "token": "media:QjlZdkjg6tmgevJQQQkbKRxizs1PDsBWhOoUjdGKWsfdsonnvjI4Hqxi2BbUpb5QDjNpbrZzVCPRJA9qJcTVkYkhkYo2WWv9TvS-_-E6zQfgTDCKXNAhIB79tvXICCEyoZapoNxwz0iHx9Bk",
      "vivo": true
     },
     {
      "titulo": "4.3 - Funcionalidades dentro del portal",
      "duracion": "0001-01-01T00:07:24Z",
-     "token": "PC4VM4Nlk5STHZxGBIg27FSHgQ0ii02zK_ys-qSIitUZqlw06PvW6Y_vWf44QkXPtVCup9CY22mAKbTbzXiCbVHY7HrXhyMRyJJ6bAuZ3nlCYFIc_kKFDCzU77QiJI2mKQAqyQ4m_aqpSSJt",
+     "token": "media:2Q97KMq4Qobmaq0hdysrnJP_Um4d8ix-jn-jHPvI87spmHKGJC6bJDmPx9YQ0NhB5iFNl44S7yMIfjt5oMjd59gJIv__jjw7ioSZXBcv6t4jxuGiSdDhQhPunJ9XInUhVRpRKlHQibmgt34i",
      "vivo": true
     },
     {
      "titulo": "4.4 - Clonación y sincronización",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "xEG2A0NhlFmczeI0bS4eb1CttbCd2xySBRk_V2fb3FAi2puHZrCWQDCGwbLlvm0cVEQYnhf-HENUVlpNuGVV-NG-CmVwV95CoJgq-tzkDbSP5RzJk5Ap0lnNriO4Xq0NkoCPDGQiH-dWNh-o",
+     "token": "media:r1iCwseugzec5fZg9DJZUBmO3nsNRIKeaAtNppBeGnPhv2KSjYbGGnk--CUmpnWF5ZlfrX_zlaJrSoG_GeYOJuYwzvTh5hak35AUAvH3gq2BmTQEnyRFGLvu0KQrx1ztmedxwf8cSUVef5AO",
      "vivo": true
     },
     {
      "titulo": "4.5 - Manejo de ramas y pull requests",
      "duracion": "0001-01-01T00:13:05Z",
-     "token": "POY4kCwaIUmxxc_-onfeWtADhycRdtjEC0ngenPwYXahpDoRi-x0xl54TXIE8JlJs1gg-jA0X5Z1aADEhRv-iJZHiJvqri-yENtDc2fv2OKq9AaMUDUdAH2d5gIWb_xc378s0UXGwTRDp8TP",
+     "token": "media:igmc0qbZbLy__J9_G2GRCABDut5fGpaueBB1Gvmx-vmAy6QeUk2MmoQnSXp29V38bmoOA8Ea2nQHI1z_yaUQ6bVka8WkvFr8phv_EAbcnyS91PFNWvA1yHQIMLBgkGYFmBzfpKp3cWmaXlrC",
      "vivo": true
     }
    ]
@@ -165,53 +165,54 @@
     {
      "titulo": "5.1 - Creación de pipelines",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "VzJt0uVR4SlLcUf1OiZrgOPgih7MnuVcspp3PLN9X6zygyLHDMQtu_G0m2lX3A2dnR0NoqNEG2Ok4uUXtyls-eXHjMwKWyh_2DNG3UuleNYjlHH5IAW6tNIKNRdOhEGgVd9nmIGjRodXLKOf",
+     "token": "media:I-Y_Gj9epKYmv0L0O3UAGdEimW3lNna0xx2BZtmJwK110vpkgJYvuzsi-ATuSPLBrqvqSW7IOA7JpltsTvIMMYqsU2g4VQsc8vDZ4gyLx_ob9EPriG0LYoGSC9Tk24yIosEvzqY8fAYptfcx",
      "vivo": true
     },
     {
      "titulo": "5.2 - Manejo de Variables",
      "duracion": "0001-01-01T00:03:53Z",
-     "token": "K6gBATLjjdgPHbIoyBnMX9HVxldmU-G61i2wDfPArL3XJohRsa4dJy71wCkZoR1jEKmw7vfwCfF80pFhnpV7TjfW3kRhUIC1qD_MLtK6xk05eSPmwwI94B8_ZNcosaIDyhi-0OdhNAdfsh2j",
+     "token": "media:4B1DOF68HUBRMpum2vi1Csyk0_uY_MgVAAE0jDWjpBZWw6WwngFlY1A7AqBncOPo_SDs8yKYYBpOSx4cpQ6_wtwxr9mS7IOGa7drVoszS4SVeY58xRhzciEhCkHGMNeNg1KjCFxe_C1XeCjC",
      "vivo": true
     },
     {
      "titulo": "5.3 - Triggers e Integración continua",
      "duracion": "0001-01-01T00:08:35Z",
-     "token": "O3iD4XPwcADBn_lg1mObxpclDeiuuFZ5yuuqvVS5zPWeqSwKaYM1YmFfNWBNwwEpTNqG1xNPDemDabhjE1wN71GiHc3qChfSkL2-ECTMKpHmMpq88s9TpANfinepp4vGSX2sY3zElnRyHFDD",
+     "token": "media:P8fB4gGw92khlOBbsJEytZ-h4KjYbyA9EcUqxi8FSjXu67SH2-Ww_CjQy-5s1eE723oiTLvrG_wtUWx87hmYYVaklF3IoZrbCehgwHw1pIhrSwfO52QIcJa8AR19zlmIPhb3QpyrL6g_iuX_",
      "vivo": true
     },
     {
      "titulo": "5.4 - Creación de Releases 1",
      "duracion": "0001-01-01T00:10:42Z",
-     "token": "0i0roCzlTzXOTx95nnG5BHIgaYSIvO8OJGQDV3eCxxjn5cicdWRXilfocXE_NH3jnood45o350efKgvGjlXefummO4DDffK1lFyWb0jWoaIA6VjU6eqjoUSMJKoL9hK75SVWiwIdKevA3az5",
+     "token": "media:Gch3TDFxLMehk18u47lL545d4hqAura5h6i-bkajqk-hymQfTE1pGDM4yzQ8xsOpd_R52ylIjptmxosvyMUq9Z098OVJLceSfZM_U02vkOSarroRZ1GGiPPXh5St7RIPuwg9qRw7StlbPrEp",
      "vivo": true
     },
     {
      "titulo": "5.5 - Creación de Release 2",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": "0cYVj6GS6dkAUpt1BzPM93Ob_44vGRakDzNvh0WDQmGtUVC0rX_Xgn8EqOBiRknhoFm9UxY-hlxinlvbmM3sYYvmNZqJJVka0GbqXuGh5yr3wqVOLLeVwrS8jxvh8_HPsN-pjGfFiu2EViOc",
+     "token": "media:dNXHVDH9uXgCI-K8-d5bd5csGtOFvcUKQQs19XVjaYI1DAl9sJdGt-wIOw0yO8sOKenLbaE7pjL-Tt2rp7ce8S6Xo8uN9Qviux-eQXJJ1-7cK1M4hvjj6fv6ZxBdv05ew1FRIHVDf7GYNoca",
      "vivo": true
     },
     {
      "titulo": "5.6 - Azure Devops Market",
      "duracion": "0001-01-01T00:05:46Z",
-     "token": "ao6aNM4xGLtSU1Uyx2bnBvUt4zwlv17ZvOl9odCezbVAFxNKx1TwPalFin_3htWZRg_FIL1UGVnuj51vSXxzF8Xt_DGUbZmCvyIEnd5RMFY-vTwHzxLC9OKaGh_ANGzm8ZL_5ErGAcPu97Kv",
+     "token": "media:4MnQvwYh5XoRRyOwxXQOXlrR8k6_hVEUoC-hfKoyXllnfJPcRu6WZnZSkmdHK6ll8m-LAGw4aUlcaSrTkwUZ5-n6yQmsRvOUewGEEjBNAeqhnaAZpd3651DZSjwFObEydXn9WQMOxi0X8BgL",
      "vivo": true
     },
     {
      "titulo": "5.7 - Test plans y Artifacts",
      "duracion": "0001-01-01T00:11:17Z",
-     "token": "ceoCRqkNWn6rm8sxUBqu5nyA4VhnNSHH3snTJcDtITOVfhXdl2QzEmMBU_IURjkcTgjPMuBXH1fSnWfHuzY44IGfN2w3KHBs9LAwqbfaUF7jL1NcpF7FqoMv59oUyFWMwakTUDTibz1XVh1l",
+     "token": "media:Egc1Lj61qVAurcAiYGrDC2QlAMgFg6Y4lP-q3S8W7T7FQaqzdAd7vMhoIiI8ZPXNYlv1id4gjricwVV0Fo1pZJY4N96yDdwTAqQC9LodlATP5T4r0vpt-NrAvKKnhKypB_kx7jIyyXGULzpQ",
      "vivo": true
     },
     {
      "titulo": "5.8 - Cierre",
      "duracion": "0001-01-01T00:02:46Z",
-     "token": "9Q68JOEOCoU1-0suiUG0P8mlX9mVX7G3Fv6GgRkWslHSlaGP_FkXzqD2ygJpbTfcaqZaQLwTXw8PzSbcwhyAuAwO1I6DrYEjN3egMFkXROgFqG_syo4M3ejpKrc_543FoSOnmfWa7YXWLePd",
+     "token": "media:ZyWJrAU7urwNS6i9qmqc4V8ZdPaqTif4nCy-BC2nBc92Tn1xAwFJemeOewJA9AIpFbBqLdDCKmpc3YCCMqNFww5rUTmtyt-AcPHZw5SUkkaWI_tkxSKVwaQzeQOVZyTLJdc7M9alm67kp1bz",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-07-28T09:35:16.385024Z"
+ "creado": "2021-07-28T09:35:16.385024Z",
+ "pendiente": false
 }

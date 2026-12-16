@@ -15,37 +15,37 @@
      "titulo": "1.1 - Bienvenida y qué veremos en el curso",
      "slug": "01",
      "duracion": "0001-01-01T00:07:41Z",
-     "token": "demo:chatgpt-sites"
+     "token": "media:SMWSlPSj-3bYkVo-WIP9O84OAcBYTdoigo99qV85qd2CJGXW6AiFowzm_y65Zlg48kdXS1_zdilRc5W7aViBdLvn9fNkLELMVSeUeUXxI4mls4NDp-qflwm-AGHdCWTe_LmgxszU1kjV-qWeIjE"
     },
     {
      "titulo": "1.2 - Qué es ChatGPT Sites",
      "slug": "02",
      "duracion": "0001-01-01T00:07:42Z",
-     "token": null
+     "token": "media:zBPkwyoM1WA1l69bWrMurGSyDEvV54K0zFLgpEAHpVEQD4XwzGFP3ZMcgHowU7JSL-_xuiTKKccVC3zTYI60bolwix3YiMBELNLjbpccoEIS7e5zlo4Q1Ao0boArYt6e7pjqIP4kmapsu-69Vhc"
     },
     {
      "titulo": "1.3 - Creación de primer ejemplo (sitio web básico)",
      "slug": "03",
      "duracion": "0001-01-01T00:10:24Z",
-     "token": null
+     "token": "media:BOi4A1cP5XWLqOVdSNfx_wmVRP6GJw_EeJg0sjlY5MCVPOO6aLwp1Q5_47_o1XibVUY862UVSTA9z9KnkGw7bIm6fq5BF01BMzSpJmvZeEdxSzJXVjupVfzs069mLaPP82PiyvYY4NZ-QREy0gc"
     },
     {
      "titulo": "1.4 - Creación de skills para diseño de páginas",
      "slug": "04",
      "duracion": "0001-01-01T00:03:43Z",
-     "token": null
+     "token": "media:2XMsgb7AxHDWqGfootKnhrmag4rRV5dn2GsDSiH32NDbgM88Lfdcn11lGcmUiVtqr7Ce6RGTNDZ_vdhOB9Z1CV9J9XjEHDK2ArieaKdkEEBL60zhvjSHX7l2kspjwfl1zWYdLmLDu4dPc60GRQE"
     },
     {
      "titulo": "1.5 - Publicacion de sitio web, dominios personalizado y analíticas",
      "slug": "05",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": null
+     "token": "media:p_n9imGek6pLmlwAGZosJBzAMEZO3hCNmGV8yjfPgbPAaq6KxJDSd4eMqxw45e_5Gk5FTtXOkyt9w8WJGky0K1qLCyUzKVs84dWl_pn6L_R17AnVCc4H61nNvPBikFI_7B57X12gvHVCpWoJjTA"
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "slug": "06",
      "duracion": "0001-01-01T00:04:02Z",
-     "token": null
+     "token": "media:0ybgEMiva4ZAtGKDCNuxmgCTuLUu1LKk2hJCvtS9-bCLv3Rymliuj8aLOaA-EmyNCopiLWQBgAZODN580yXIdjb7cBlW9n6UPRU7zmWbzKZu-SSF-ujRt3MakNJlMr-MujqvmEx2lkQ9pFpUESM"
     }
    ]
   },
@@ -60,37 +60,37 @@
      "titulo": "2.1 - Crea las primeras interfaces de tu app usando skills",
      "slug": "01",
      "duracion": "0001-01-01T00:07:59Z",
-     "token": null
+     "token": "media:AqdYGCtiMy-VwIUVK46Cx_7of79-jjlaw5d7Ddj-tp-PrUmF66zPyPwi2fwPbGR1NEXhjt1eSZxDA1pxaO3KatKXhTcaf1VBzZ-3LmbqdtAZM9q9u1zwcERThB6hIu0z7A8X61kB1FVU_8X0Q50"
     },
     {
      "titulo": "2.2 - Creación de usuarios (registro, login y reservas)",
      "slug": "02",
      "duracion": "0001-01-01T00:06:37Z",
-     "token": null
+     "token": "media:V1F4RBXtW-jNjg66zIp0xIvsZ8nbBfJ_xx0DkyleVd-5Th27gDxBdxi05KSwbijf0VGKiNyIpTIseWxQ4hYTW0uX0x9JlQW8A-b8U1ZX5MYqiDK3cimlGGDY-xqynVw9zSrXgxOXlpxZV161Bmo"
     },
     {
      "titulo": "2.3 - Creación de panel de administración, lista de reservas y gestión de estados",
      "slug": "03",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": null
+     "token": "media:st4rh26r4rFM03_DjakeRAo9Q5lQvsdWSMyK0YFBrZpbIGW3HIVBaJSuVlh8czEw7HiakcWWuKwPdEJlAHWI8-gWGbbRkO-oxWjhvK6ft5LXuHj-EsRjFYnOzgg8eTW0nCQ-3G_dJCD5qrJe0Dk"
     },
     {
      "titulo": "2.4 - Envío de notificaciones de reservas",
      "slug": "04",
      "duracion": "0001-01-01T00:07:09Z",
-     "token": null
+     "token": "media:-075mKfA2RcwCuOm4uDD1j90zEkFKcLpIBEVUqzHOnwe6_l148FOrQEQeJajTmyfDVkRsiPBRc5v4hh5LjDLrJu79-Au-rHF-XHr0pZ2chIUlsKYxKDzGmM5Zzm0chlXNleu1ChEq50HGbNcGgU"
     },
     {
      "titulo": "2.5 - Lanza tu app: publicación, pruebas y próximos pasos",
      "slug": "05",
      "duracion": "0001-01-01T00:05:15Z",
-     "token": null
+     "token": "media:MzalIuDUiCvHjXF_q_5pA77Zwbmfai-W8cj8PqPEBes-MCmU3wmPUQ1-kxmgCfVVeI1RsSsYMfTb8XL1KZujh84MdGzc4V_nWZTZa8mltFO1TYK4ebKq6fG1afyxnsgUaO8sgvRdNJnGGbVwvpA"
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "slug": "06",
      "duracion": "0001-01-01T00:05:57Z",
-     "token": null
+     "token": "media:HkV3a-DHuMHVqRug-Mva9cyIhBD3ubpPSmvYLt1jmdJ4epMsGbCREcUVO5ykzxsYZhSZ4ecopje-xG4IjNQ9GZpBjY3aXbAY5yI6Yephnd-MEIOnmaV9vjyWH7LIlyiU6omAa9z48TnaRRUuJm4"
     }
    ]
   }

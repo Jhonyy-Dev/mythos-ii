@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida al curso e introducción",
      "duracion": "0001-01-01T00:05:58Z",
-     "token": "7Dki2zOrDRssnTy3MrbtBn_9vLxOV7ISQnpUaAMNQhe99TAeZK_kgyP1UVGFfmv2qzjJeMnziS_9QP7Kv9lDFvkzLsSawO3KP0JnGN0nEK61Qd3bDVOXTmc7FoYjZly5w1mywSX-nBHW9ewc",
+     "token": "media:L5M1pRyVjkwRpwyottHiUGuszbHAO6y8uFAo0XoiDkPeSocZe5HlrD8xS-5lSYM-JPPRohrjz6vPD_7roT6O0fLao1eXexxnEnnZ4dxVV85l1DvwBQCMMFsExabhy02lsQUsOj9qQsgAwmYJ",
      "vivo": true
     },
     {
      "titulo": "1.2 - Manejo de  CI/CD (Continuous Integration y Continuous Delivery/Deployment)",
      "duracion": "0001-01-01T00:07:47Z",
-     "token": "PTKYjKVJXOf6fBmwBplRSTOVO9USd8aIuBxnhC9_0zDBglgEa8cMPc54FD_azUKggMzabRpAWT-Cz1orc41cnKUg6c8gq4fFebhXLv7QchJ76r5gfJ3CSwmP44qUx6IPKKeK2KJHRireCQjQ",
+     "token": "media:SsW2tFweDZUPNzqbVM_yq3GA6tr3IMlv9XvWsGJicdCwHdsyNE5jSJmlm5vwsEsOMhXJuKo6fHBfHQn7FT55QgpkC-qyUyAUA97rkBYFJ25Qo-3zpn7tcPbFAve_BazIOJA-9xtGd7bWhlbk",
      "vivo": true
     },
     {
      "titulo": "1.3 - Manejo de Azure DevOps",
      "duracion": "0001-01-01T00:07:16Z",
-     "token": "doLlaBJ6lyLeEANcmqI4ZzNh0ioQRk9aoxPIf3g5inii44f5fVvHwmxlCpleSNDsNbfF_aVFLpxuU7gJADbCqL-tG37q92G7lLa5S-2q39MfDL2YJcvAb1LRB6T8rMaYsuu8jbH0ADcL2cqC",
+     "token": "media:5mVUh6TIWERxj-eyWfC_TdG1qUugJddLIvMbmW0xHtZQRs27MCaGrcabPyRkuAiB1n-nkw_iFEfuIw_GGs-j2_SA_vpBxfi5m-Ka54CsyeZJw4T4s-i44R3R_REah_APsJVGyLQHuSaf8dnb",
      "vivo": true
     },
     {
      "titulo": "1.4 - Setting Up Environment",
      "duracion": "0001-01-01T00:09:11Z",
-     "token": "m9YKzMHVfSjIO2iS-qru624YRZr1AACoGD-EzD2s_klLL0OYT1sKXS04INgabbSIyR60qCaT7IBGMtb6X4YOsWQYbZuJXa-tXlgU-sbRDiJ48s-IpHqARhNZfVg0aEviDHgJg1bXVDR3-4uZ",
+     "token": "media:f916JNrpBJFbBhqCYwi3285hKMjkTirhVRe3RdcaJmptkRtBgGg1gniLyJq3oiatE0WdXDLf-naXSP0Bm7ENMuZrPtEGKL6axcvuPMt2CTTk3eu_1GPGgTUxt2OMVway3B1e4N43AnF0IvfJ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Demo pipelines: .NET, Web, Mobile, DB y Kubernetes",
      "duracion": "0001-01-01T00:18:50Z",
-     "token": "OBcidfy5l7PwLLCbgszWmWcyOxFwgclL-L0LpE2XJFE9kM8lxoNRoKtE1hw8afrVto4y2i76qNCORzaB7H1Ly13ods2M-01WAuRLJsjTm0K5cLsWKAnjO5yXYTh1XdtA3tDQE63IOHOy1Hqm",
+     "token": "media:VjnaV97sV0rqkOTxj_EVaWb_ajlYRVJJ7BDnwi4yyykk7o6MZOzWTfTSNPFKo-g6Fosi5HIxlAvjjZu3jt2lA4VTuTetYZ19j9Eq2uIvRuE_6GXwGUQCm6KN8zGuQ2Zc06GXntom8yicNF5-",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:27Z",
-     "token": "DrhcCxT3SbwmWcaomWzBRQFAPujO0_gbhdqoyoaZRqEcUyTzAyEuw-VS3eKWb1gEOlnGu486OBRgW2xS1gCe9hFUKwE_vNIBlXGFalW1YBz44neUwhppaf7nhu3jiRSld3QXFYzghdNzNvmi",
+     "token": "media:1x6MtlanAATbsXZmUHEV6pnAXKSPYINIPrGtd-8bGtVQTvCMsKK4yn5SzJygEor1XmDXVx-vFZuJtYODI-7h5YcduApFWTKITcB-IIFgSYeqczpw_hHjeuc8oGzZ618Pbkrm7dKCyBsvLY0y",
      "vivo": true
     }
    ]
@@ -57,43 +57,43 @@
     {
      "titulo": "2.1 - Manejo de STAGES",
      "duracion": "0001-01-01T00:20:29Z",
-     "token": "g_4MAnFoPF8r5HieD7kgyzxOeOxHvwxUm2owogodk-CigqhcaBzullPhZXniqW9pINnPIw7blbGFcftNkR_LpMtlLVV1Fd26Waz4D11-NfOD4L0cTQUl9l4MszRKDexZ7cFAePAUDoCOdQ_x",
+     "token": "media:SwFFdATuhFq-7n5P7SYBv6YIKapWgpujpfTGS15WIICmZnwyYOQ7W5znaxurrRQWdKU-ftG5b_k6CF4fKwyMX9_aMlx3tmzBKE7J2FeITVWLdvHNkPN-pOgjPjlbMxl9f8b6zUnYD_cqVDY5",
      "vivo": true
     },
     {
      "titulo": "2.2 - Manejo de JOBS",
      "duracion": "0001-01-01T00:12:38Z",
-     "token": "KeXQgpmq1xNgah6Ko4XoBJnXdTxPki5iGKX19RxPOIMQbOZ2YN9kgBvGwyR7svQI0xleuQb21QO_8V_Qs4eEq9XDPnCbW0imkcnc9Wh6agVcZV0n8uJAHPxcZSh2nYzFQFnrOzGs2k_m5Tnc",
+     "token": "media:gl6FcQJkF8Klle1Pl2W1sx6ZQbY_EMObf7hiLhwyj-FrhZ9ONJw_T5JtV2dTFWPmKUPfiPGwea9k1f4wmzG0TnE1WQ23EyS6nCcN8Qlymg2u4TynGJ85QbA3vRdGBHELu1SN_cQUCfcGuOxN",
      "vivo": true
     },
     {
      "titulo": "2.3 - Manejo de STEPS",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "HJ8lZfPmIZxc2iNEBpaQTEVcq2LSkgcAywAx2ZdD0CEOn5JGHv10yq9_c_kDSo_4TLylF5kX5GylRyKpgZy43MIEbFGQW1EQuZtnl0sKxA7XLg4Xce4VVOX-R8vy2Tq4eMkplhbWUwBpov9K",
+     "token": "media:CVmPp8dTPXZgdiwVzQeYQOyH-LdZ2xi1zjsHLasIgomfqilfMmOg2FKf2lcSruuBfHQQvW_D953QkI6_Ymy6zgBC-Pio92cLBwMj-8euGxLJUyi_6pokr30TGjwJIWObdfqdjvjPUUQF_3LU",
      "vivo": true
     },
     {
      "titulo": "2.4 - Dependencias para Stages y Jobs",
      "duracion": "0001-01-01T00:14:08Z",
-     "token": "ddfQ_DFyhB9gzEDC45MkVp4d273AjxYi_kq7JIrcAleNP8YjBs99ggGA-oWeE9Cs4WAKgFhaLaZm4itrbm6kjR0xDpi8wJAS9a7xqxX2ubzIo25NZeTQYlG5rbuB26Utvg5jlyQK0uW2F4Hn",
+     "token": "media:b4u3c4nackDDBSKHtwEZxJaVUojVNz89hKwQiksCx8dO0Y70zeMKFx5SdFIm0eEecllAaZBjm7MRTiXVPy0UlNgodqqrVArOtbCMoxdThjprqdu49S6F_Z4VEww8ZtBkfe--43U0cn0b476r",
      "vivo": true
     },
     {
      "titulo": "2.5 - Dependencias para Azure DevOps Pipeline (Parte 1)",
      "duracion": "0001-01-01T00:13:26Z",
-     "token": "XDoGZwyt0_N8hn3FKLSzM50osQQvtF9JivdY11jGRUKG68uJjnZKjwEIqZZ8duOF9qFCxFp5JBb1DoI83gI3ADhi9KGPNGjbQSYwmnQLVjLGTPWUS6zEwsMA6yv4jKqZBdAYs56f-ybwnnmp",
+     "token": "media:Tj6y6-jG9rqWnmS6deq0gLCjFeSw9VGLr27QB43nm3xXvwZmPFyktiXae2_bOyAnUrIwQDBS0-DlDCkpxNxsi8bpA2LCfhTa_FWT3118M9gN9bdIwslzRWLWWmkxdqQkofngHCwrJA6AXJkV",
      "vivo": true
     },
     {
      "titulo": "2.6 - Dependencias para Azure DevOps Pipeline (Parte 2)",
      "duracion": "0001-01-01T00:17:50Z",
-     "token": "Vb-exFsVy14t1VuUDyhg4q4m_7xQ6HUF9xWUGrEoSquUR7gIMZUiFjsmT80ySPLV6O7dJW49m5PgzpvLrI5LOSeVxJHJ6FqjNmv4xFc6M6JOt74ua44j42oKSDTeT51xDOI9-4u6KvlXvdf6",
+     "token": "media:n8m5WAhX4EcRG1e8dyD68wmrA4B8Slp_S5eUaml2UDhSe76DMsjpdGOq6DIjl4CpdfNgjxcn7AkTLxcI7Obs7UR75NtAFXcRRAU4XcT5TCkok8L0PRoUlTKySJUgqVDSNMRy32GkB_wnxTv9",
      "vivo": true
     },
     {
      "titulo": "2.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:35Z",
-     "token": "m08JUk5bW8WqDOQz8qM_02cXlbpa3eoTTvS5AgcVbPRFMuSxoeoXAWUgn5K_eqHs45Gg6xADONx8zkikeEMU7yPkvQXc2DFigDOmvi29-MJjqqj1aYZFmn7Ji9Kd_HzgxwcFieHnL8dqn6R7",
+     "token": "media:6ibmFTjOGWIoxxYNGIqhdMwLUo2d7djoVrg2iMEmYytFGUwGti8XNLzJaP6SRCL9KDAQIQ7uayFsgIargaYE32ctsks-5YOxC6U6RcNvXb7Vzw8dgR_Kneb8yU3tEtRdSdubkqHMeZDVLEZi",
      "vivo": true
     }
    ]
@@ -107,43 +107,43 @@
     {
      "titulo": "3.1 - Introducción y aplicaciones .NET Core App",
      "duracion": "0001-01-01T00:16:36Z",
-     "token": "Rv6-YvMemqUM7GSBJYqq6KSyquD6Eiy6npqOp5RPW4WF6089fIZ8Cm6x7F1Eyr3BJQef6lJqIvVWzkY6nii_rkJ0prcXjMvxcUyAibqEN3AvlEpItMqS61Ebbsp8l-tiGLVpIXnOVDLwVqxl",
+     "token": "media:-mUdNHC5XMeiRu8OrFeiPfD7-ZUimRnjQJbCYaAprVAInSiXHaCHFB2ZFiRrWZu1DwENesYQvYDWl1y3zBL3-RHqYEROoSeBNXbOyxmfFeEiljVY8VFStWaNuqO2ET42Bo4pyJGH5wGapDYN",
      "vivo": true
     },
     {
      "titulo": "3.2 - CI/CD Pipeline para .NET Core",
      "duracion": "0001-01-01T00:17:34Z",
-     "token": "2vMo_nXDPPO0XbXDuQet5_vknqrwLrRazC8K5R1oNG9VXODDc3OtJFFWOXLmhFuhJc6B35nHxZOSdOALaLHvlNqQ3j4xnQX9oPyXBEgjCzmp744uY4VRwfd35MtAdJFMgMBqP_fZDpRRmeRb",
+     "token": "media:Ic3bPhXGEoX5eXY3HtwPWrH95E9goGWLhAvQIow__rZngTXGPbycmrWpV0qTz-icc7bxbqGDHryEkWIlA9cR5kjsludrjTwh4w_jgSxO4LSEtzwHR9WqMAnysHKFYLXqENkJM1DcUc-NPFtZ",
      "vivo": true
     },
     {
      "titulo": "3.3 - CI/CD Pipeline, creación y configuración YAML File (Parte 1)",
      "duracion": "0001-01-01T00:15:34Z",
-     "token": "2CN6Y4p3XfoZC1mQ42zwa6kCowb5b2wGEKhaRchQELrJTQdLF4vO58GYL5U_Vz9c8ZNq2LZSuSNUKgOGE6YVI1jWTBWGr-R5N8NezUelersgwH1c6RwM8npAcfKLbGFfQ0moYwYhu4d5XnZI",
+     "token": "media:moyrZ77davIpk_W1wbp9jEuzz1JLXe_W6zZqdOGYz9td1xRzDnP8CiO8e7cw_xDAzJqIFErShcNsLsWw7Zao0AxwQ73-FYPAvvaCkXybMSoJO6Rpp06P1AHUcLmdJyKIN7pAzvobV6c78I2x",
      "vivo": true
     },
     {
      "titulo": "3.4 - CI/CD Pipeline, creación y configuración YAML File (Parte 2)",
      "duracion": "0001-01-01T00:16:03Z",
-     "token": "EZduTooD3lEufBynAc2xztYlIpTft9PeYDyJsgh2sOdlofjgrmqfAfblfIaJuXxtZwtYGe503ssBZpcCL2gtomZVk-WriF-8hvIFZkfFYDBBdblNt9UiQ_IaIgleuG9uab4BsHaS-uk3aRyO",
+     "token": "media:pOSEYpCN4wyRsKLdvd2_ihclpHn4PkxOpusQsw6BWn3G0PSLMN52JqsUbbwiIcIRzeLCYhlcdqjYTq8LyYVRZlVWzeaxdGNQmyMYNHne0N_6HRMsc3RgfDOlcSqWx11h3rCLdoq4mRHNOqiv",
      "vivo": true
     },
     {
      "titulo": "3.5 - CI/CD Code Quality Analysis(Sonar Cloud) y WhiteSource Bolt",
      "duracion": "0001-01-01T00:21:03Z",
-     "token": "x6lo_IMfXEgtbvz8tWHQjn0EMBsyUwcfLTqeRirvqqnHG8r6ndlSS1oKrHy0aclYLU0U7Y1XWWMcx7nrPklkNCSJ9T1u8MicCaiDuA2hCK0KLzn_Twjcj_tohNegDji0fYZTD8dLBRpnuTVy",
+     "token": "media:sSBE9_ir668elPHuqx1g1VdEN75ApiejWF-50q6SCXQiwpijJy81p7c6oLhBTo5y8PpA6Sj24GrN11Eehwq8_SA40CTsOYzbh3Cl-czTRc5dkF7rCQ3l1C5CPx6NbX_xqJWln6EsFk62NJSd",
      "vivo": true
     },
     {
      "titulo": "3.6 - CI/CD Corriendo el Pipeline",
      "duracion": "0001-01-01T00:12:21Z",
-     "token": "bttFhHulIflR2GguOwhCh7h6JL-ID016rgTIstNXNfE5Yo2wBPMKOdCJP8GYhFr1iTgag50-7i_tTXAq6LpVUZpBHMwgs94Uvqk1stYtxfYFJJN3Qt4zmv6r39fyD6P54jI8h0npmR_BhJ2b",
+     "token": "media:8F8mULCSuQf_ag7MQqW3R6kd1sUKJZZSqfbASWIVDe1GuCulGvcAqXVCB8vBmBtRAEY507XHPbUoEl5Bc6xnLm8nrW8EcaTXZQcqeUqyBhHt_4k2dsjjKJGdTQsaTbrY5RzCKAdW-23O2M4Y",
      "vivo": true
     },
     {
      "titulo": "3.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:30Z",
-     "token": "wO34sUNyGWiK7u5bxPGPfIp7-B8bYX0gwhx8-2qB7cEC6lK9IzjsPPBygtY-A-90JyqhTnuA31qTWzoP9w8I7Zhjuv3g-4vF1Tpc_hi9eOKjS-mMOkEkxwORTbaZLS8CJe7npXLankJHyT8Y",
+     "token": "media:ekPXLfYwGnV_0y9yg4VOzFQGz8CXeglCzIP8sti8891JDqzlVgBC0L_K4IK37LiWzvMfe4Le24DAG4FYmhVc0hGuSr2R3nVQ29KhzhHxF8bo8aJvZt3Yjs4iw6awDenm5nq2XVqRkIH264pd",
      "vivo": true
     }
    ]
@@ -157,37 +157,37 @@
     {
      "titulo": "4.1 - Introducción y aplicaciones Web App",
      "duracion": "0001-01-01T00:19:45Z",
-     "token": "2dGlBZkAR2bK0FA9z9WWFK78kOaz-em5HUcHAOK_WDgwZNmp4BL_ajpWDLQ6h7MtNqWrty1xZ5hTBMRs1pyqoV6acrU5mLmqWPGEyj_Gnev9ky-3R7BCMQvBzCuoQS7VKrNVS_7UH9dztkNA",
+     "token": "media:S51bDXzF2Rd_8TNbaylXh90o8LfvzBQT7uKg-V85p3Bwz6fDi7Kb3X4Z7LzAkMxmu-U5PhyUnNz5Z4T_9IMqaceDn-1KPfmoNkkV8XUcx69nh6Zfty-LR_px2Nbj92wzFNa0Wr_gsPAzy_-a",
      "vivo": true
     },
     {
      "titulo": "4.2 - CI/CD Pipeline para Web Apps Básico y completo",
      "duracion": "0001-01-01T00:12:25Z",
-     "token": "41PLzanwUgnfKsb4FE6LzDQ41OusUnVkLQKCdOgZHTbH5dgpD7HRSUeB1uViVcpszUZ62igCHdnuIEiNL9NKgnU4QEszxF8JIUxq2BLh6aY9CMkSEkTHpbW_fi-g4abbXp3i-JaibwVufB10",
+     "token": "media:qMXfjw14WlDHOxVjTJ9Fup0KChD0GOHbKrL1C9cXahoCUlZzzIc1jtfIiNYNrQvH3rJoCRwqJqvB7Sd5Uj-x4nSWV0QANedeUuj3oV_Jv5avaaPDi_BK1enLWLzK9hAofC19Xd8fdk5UsQU1",
      "vivo": true
     },
     {
      "titulo": "4.3 - CI/CD Pipeline creación y configuración YAML File",
      "duracion": "0001-01-01T00:20:27Z",
-     "token": "JpiA2eossHsKTTYhpbRngD4xeygF4sIdGD-RiVoheVFP2CH69dleX1Dn4k-3rE3BRaW2myiJmnJdeVyqXmhrzCnfrI_27AOrqlDl1CS1P7QS7L3f_Ddc5MtLJfxEIyeWSJRo-9nqI5lurRxz",
+     "token": "media:esNHQe40NniFzcnrJBY7GyXc_UAtyQiyuQD1LzSY8vSZB_EWV5LxBAt8PFzWVcCaSAqVYhUICdYKlUcRASCZgF_j0REywHkLFRmicnMQqidzXTKlY_uhrzjaZnD-xZCfguSiagTT6LFKI5KM",
      "vivo": true
     },
     {
      "titulo": "4.4 - CI/CD Pipeline avanzado",
      "duracion": "0001-01-01T00:17:21Z",
-     "token": "RE-jL9bRGlHnRJOOEddRV45Pzqh37-zAVDfOZo5WrxRxa4kWNddi147EDcFDFi7KpAuIN1vn6sDZTkJrCqFUZKvfJKQ7aCrFdPmAO9Btcv6nztFNAGVQ6GKyqCWmUbcHWxKEU9R-43iCeUEc",
+     "token": "media:f30_iAEzWoOc7VNEn4ZOUxgUQgOOJcwAOKLxd7H1nNP3TmTf8hDWaTM3mE4rDaKKT-SWItzT67J3FhK9iRuMhGBLcpooZUDrtIdPB8OXIcexbTA2MJ7luL7t14ez2izCC5MlXYUrngiRBe9q",
      "vivo": true
     },
     {
      "titulo": "4.5 - CI/CD Corriendo el Pipeline",
      "duracion": "0001-01-01T00:10:50Z",
-     "token": "itHIgoqxGVRGhq4_TqeNVw8Z8J3fYfRuLHx5ocryeeEnPvJxkO8NfgqzfOKztMhS1snaTPj-3LM1mBwxFEmQUdzdDIcjmzO5ARWLQMwLS_s8GKchpSgqOmORpKupC_J0CDF0COveZlaxVoCq",
+     "token": "media:6bg1Hap80DcAt1oFI86AE9W37ysJSqrH3jBfTTpdBmwlN1egr3A4hvYDS61w0WfasSEsNPZxyVHGQ_U3XetHRiwlrHGyMNqT0ilryeU8K7U_6e9o8szJtKsVATvp8joWW0TE_F9fjUrjidHk",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:50Z",
-     "token": "j7Dq9UtFVQz1ZnNyS0B3-4nXc2R43evBpbK0j4XHXo3EevtjenNP16k-A-4M9TcBSxzeqROkriC4jNN0OBQp8YYUcGy_xkgdbNHHhMRuurYPGpKhMTfwb0vMIlhMomNppyokO81Zm0dC1TAl",
+     "token": "media:b8wSkscqJbNY4kAysqQseAMpUV0oDsIj-Geb7H48a3Wjjs_SGqxv_0tHWbWQLcUhnzhmgX_vOSuvPn-neMAcGUJDLGUxJUv7wZ5M3hotnT8eQrQ1Ni5aEKenu-vfUCirGN5xcuOvNEEPBWbz",
      "vivo": true
     }
    ]
@@ -201,37 +201,37 @@
     {
      "titulo": "5.1 - Introducción y aplicaciones Xamarin Forms",
      "duracion": "0001-01-01T00:16:20Z",
-     "token": "yMRQnl0LJdoIfNkIHfBwjZbDE8Od-1IN1kyK1RP-PwQDwfvn952yDdgMUJHPlvWKNl3sEfdLUIwoTWE62XsKfrjJfWO7JhlyzlvDZBmc4tXpNg2AKRxTpN1Oi7muZ9otxUAjStibu04cNqOL",
+     "token": "media:OUNX3OFOoieUOVwUSSryGl_Dag8hJwm1uuSHj6MXKQoGPJhVvfOhgIvse6TcBt-LupBUAqN8Kq9DMQuk-ltJR1Z4OwaXUrC_unRC1dEjWsjWJZnvtrjfIKG_cxCpzle39pfQQGcKUACbsHAq",
      "vivo": true
     },
     {
      "titulo": "5.2 - CI/CD Pipeline para Xamarin Forms Apps",
      "duracion": "0001-01-01T00:07:36Z",
-     "token": "T8SvNCQydBIwxlcQ_WBw9itzl0h4ZSUT-aY1Dbg2vnXmw6z-XvSCp3j-eMhxpPapCTxwAMKLJ0jPfK0xqDbLYMMIN6JrbdgtjzKpRDLGvBFOSzANv5VsaWDHS-ueq9E4z2PgS9Jp4oWJ2BkO",
+     "token": "media:mnACwfkFYhIlrnb1Mbf8YeOJMXWqvghxGbyhq54vCFGmEfsziHnTtRRVPaaEhi09tdcSmC9gVb6YrPayWr7pxY8Mq4WkZHoKseEiMZ5TatFUP98TMJWRUa7pgVqcqzyxwddof3jnIodAEz4v",
      "vivo": true
     },
     {
      "titulo": "5.3 - CI/CD Pipeline creación y configuración YAML File",
      "duracion": "0001-01-01T00:23:09Z",
-     "token": "gIaM5kz2SVQUBS-bAEy5Sqptb_669ziSG5wjzBK-gqqBGQReYg25tnd-9jdjaeegkS4FmRo4tk-TCIDAXQuoawcUYGAGhoR3YuxpQ93y7E0NpO0FpCS7qw4aHMTpGTPVyQEBay4PsSJ7CWic",
+     "token": "media:43nE2LjK-oclksFcoD6ltEuzWSOP-a1UZ4xn-ZdezugEyj16t6mOSppxi4wZJe52w_jcXuYXh76Kz6-Uh6WfVwlo09y2OsdOwtYW-GORn56qzNu3fxknDf6zC4a5xmfFP4qYLZCE6MrDll3y",
      "vivo": true
     },
     {
      "titulo": "5.4 - CI/CD Code Quality Analysis (Sonar Cloud)",
      "duracion": "0001-01-01T00:08:11Z",
-     "token": "8Fd4OiXA0vSNMRMsnNQlOTPBt9FFZwaA0sK48N4cjVdZbxvS1rlU5w5goJIhgXBXgOH9weKwndXSifmwEQlNo5CJhtnPOquAlm8_lL9eQz438p60uD0eS6EJO_b68xPftKwbVYzYkovIUXv4",
+     "token": "media:PGxAcul0NmCydZOJHJPEpF2n7uvmh5olo-CxJdyrYf_eBMlBriAlAZPkqxzs9Fi8hd2zt-Y_hgszjazp6JhzVOeSpYYS95o7cVLoPZEMIKlzsyHhbq6CSMfdbAijIMu2ypbCb7u6StkRosjL",
      "vivo": true
     },
     {
      "titulo": "5.5 - CI/CD Corriendo el Pipeline",
      "duracion": "0001-01-01T00:12:21Z",
-     "token": "eIeTSbr0fyjVO3Ee2m4U0aZ6W9TTnx6hFm8agtL95vnwT5HyXWSg_1Z16k67L4kppxVm_ETvjizVoFDGlg4Y0NFJaNKqzuUmoLHIxNiwX-Any9OKMsssWb2mqTui22sjXr37e_xKYkeOnwWU",
+     "token": "media:Wim3077W9pdCm9WT2532ymOSuAv25af5sukwnGLXpxfVtuncVVvU2PyASHEBru0Cdi9hnUUM221R6uEeklfAQgvnjPT_23oZyt1yyXkj7SIq9aPPk9GFsupejDHaFCGlO0nGYZvy9tF4W53S",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:12Z",
-     "token": "u_5SkCzMOOM1etin0sasZ1kUxHJsfixTTctPWo8dY-G67ysBdzU6_dKf7sV52lpAUZzPAe335cbuyPUoZfOzr_L0gh9UXc16dANuqwkxLubvfMJV4cKVSN___IowyQ9boTSzvKtT9Pf03o8v",
+     "token": "media:gsqjcYjwkrw6bMRP4KbokaPsII-RcZowQ2-4tZp3S42oAKSKeHQi98SUmiOEL1KYj-syrJsHTXwsIzPS7n49nQ3ufXiQJ96ZYtr5Cx1808xRVOFqCDdimJ6nuVYDTuj2eyqi582pui1x3P7M",
      "vivo": true
     }
    ]
@@ -245,37 +245,37 @@
     {
      "titulo": "6.1 - Introducción y creación de base de datos SQL Server en Azure",
      "duracion": "0001-01-01T00:19:39Z",
-     "token": "ABQ_WgqLOmSujFhzq-1hinWduzzNeDLK7NwoG_o-k0di94JNel-JwDGbAFG6-tqwQND_jSU5_S8jHt8zMUY-0uFFUH3Mgat63y9iekWcXN1oYqtVXeOibLHkGJ6uGvLQZGnzxad1SGHmavgw",
+     "token": "media:fmaGTNHnkS7wBo1udNZF-bhQi8NLvnWP8e8WjsLADNLuT9iJwTA1inFGgm4YgtarPiFLh6ZTp8BzgsAQ0LQSXgK1yjFG8P2WLR75T-eW6QJQJ5mmoQ4woVBV6FVv0xJ42Tg2STw7KE_mSJRa",
      "vivo": true
     },
     {
      "titulo": "6.2 - CI/CD Pipeline para SQL Server",
      "duracion": "0001-01-01T00:14:02Z",
-     "token": "UT0rZkVJOVE5fVd6i8oSIdC9QQLhubgm5_uZhBRYojlcT-9GK-13CZbMRpCCmzHEDg3UWj5exfjdYxDayu_nk_ShI9geIiPXbCzwn_oo7bZKAgzvBj6Hg6PzEI39CdUf1OeHG7hQddKT-E13",
+     "token": "media:HswAHSzvMD_5lWYlR0QbOnsN8p1osgjlut2q-1sDCYQhHn_knXzcYJatR0KDbPC3aWVnQcnQw2p71MP0uOVMaurjleAoF7FR3oG9wpuq9z7TY3d7RvaMqYKZUWbp4SQYqcUiUgG7iH97jF4t",
      "vivo": true
     },
     {
      "titulo": "6.3 - CI/CD Pipeline creación y configuración YAML File",
      "duracion": "0001-01-01T00:18:18Z",
-     "token": "thFR_YGnYx3VSN58MHBD5tfS3yIsU4U24zaKYaBZ7Lu5ckfduo5ygXYgrusA-RLlHzzkwuwF3FTjarHw-FRqZ8mZLP-xaurnJTVkpvPoOjeWsTZwouA0Wnoqu4dCuwheGM11759ZU-U9Pcau",
+     "token": "media:sd51zc4YdpHMvLIHU5Z6pE_G0U4Uz0RO8l1wA0u6GjvHy2lw3La4IPfx5aM_Q5l82XSSX9tCWE2qJCyvGY04bX7E4x2RJvr2jNc3TmJCgyTve8Tyebew_2lAvycfhM_fcBuSN_HjPlRIfXjY",
      "vivo": true
     },
     {
      "titulo": "6.4 - CI/CD Deployando Schemas ",
      "duracion": "0001-01-01T00:08:51Z",
-     "token": "H2rpzHBerSZphDaW3lvDZxTdHc36kkdMpHnQjDaoe2I2MIF7qpC3o-lslhdZ7H8py982_OXqrj2e5UIfFl3f4FbQG9U0hHNqO2iDwP2ko2DJWU5zCaACNjn8Cg6JQJSJxFGaGHALx7OUABNh",
+     "token": "media:8duPy3pXPgMLrmFJSaNPUPtN_Rrebao-8iwsu7sN6aNpH-srtLg1KIKU__HzVeVGSFZClGGo_Shz27b9oUsoiu_-u7WsseylUyFn1Pt3I74XecG7vOKCZqSTk2vsARUJBb4u1ZeeRSO7W4yC",
      "vivo": true
     },
     {
      "titulo": "6.5 - CI/CD Corriendo el Pipeline",
      "duracion": "0001-01-01T00:09:37Z",
-     "token": "Etsfi6EcSTdjdoQV7tevdJS-CyIT-ilyUkxOTZNAEFZAZZ5-dCGmb3eqdq-qdMIUp9fDFW_oKLxcWZ5KyBKbATVhRCeKTZNrFWxglfMeAOSXkkzo7DpHoJjDkiirpg_95r__2Ziv7XMKcrt-",
+     "token": "media:1Vgs8FyAr7UeM-TAsCLFpQssDEnSUX_QVbGPm-7F2AZVRICnMS6tvGhLOp57NRutP3YyP1e9pv7eXcw5r6SCLlBVGW8nGPuckklxuUuvZHNRhTa-WSxTy09J5ZwK_gbYcikc0eEhFYTWsMZZ",
      "vivo": true
     },
     {
      "titulo": "6.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:47Z",
-     "token": "ddrumox_CXqOvA_MxuB8H3E3O6mGBYfx7vvFUkLAeZWK3qGV8QoIY6rTtUOT9VGyvIWbnTowlvi-Rl57cEwxW4Svo1NqiowYsZ7wM5ThTWNzTtfFWJRSyZoSLKi55W_FUa08n-ie7kLPkQvb",
+     "token": "media:uCwUi2KWgCYEz3bRS_OYfSBQbOBHI0ieLwrAkLRxlBnfX1VgYc9PakZYTZDr6HPytGVWCcj-EtymP7RD5Fy8BuJFbBjYVZFdtLv9MZ_XsoljbGfyeJCytf9x5jmdx6WdhjiSf8rXB_3h0Cjl",
      "vivo": true
     }
    ]
@@ -289,41 +289,42 @@
     {
      "titulo": "7.1 - Introducción a Docker y Kubernetes",
      "duracion": "0001-01-01T00:13:50Z",
-     "token": "nxCS3j22NvEBkr_bAiY6Uz_iFmmtThpjXoxuvPLnq17YYugaFWwwy2Pesbyf0K7etN5JGyhTmbAJz5zs9RlrbDn5e_g3MvndyzRrvdccBJyUr_QlcmxrprfbpZvJX2jtK_SGbrdOwiYElfou",
+     "token": "media:Dcz1N_QKUeTLkxWEB90u-e_ZVV1iPqBU4NH3ttpeWhCU8Ron0hI6yuGPTciL9tciCvY9J8YLm9Pg56-DTy5QQ7vGhoWe3yJKnCc358q6XCIgOsXOtod-af-cJKkZ7kjL-bp66YY1dulKvU5Z",
      "vivo": true
     },
     {
      "titulo": "7.2 - Creando Kubernetes cluster en Azure (AKS)",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "ksbH3fFExfFDeT1bXUdkFbwmoKBGg7Mq8-7V6btyftedDma51QtRRCtago5SJ0uJdjNTiCFv89loga9qCI4OqPPSh6uMQ1YCKfm7Hdybzju_dexWnoKMv9KZYmodJKXgxqUIO45E7uwJhAcx",
+     "token": "media:HCPsSiYKK_6lKYESv4Tz2Yjm3o-Rxb97WZV6TBkeMfDBVl91g-uzlgWVyv3Sy6XfQNTpxPhS--zUwfnjYVKPERXq4qPyP8nOJTuXRwUQW4ea9KjEe3eqmkdr360wEHOBmNNQCZU94f0Zinvv",
      "vivo": true
     },
     {
      "titulo": "7.3 - CI/CD Pipeline creación y configuración YAML File",
      "duracion": "0001-01-01T00:13:49Z",
-     "token": "rXHkaSapqBjaY0lHBZpLanrlyfPt7wZS7mL8pAdAWchzuF5enRR7aBQg9m0ts5gb1xvNfU9gJY5MFWTKKy6NeQaFJaPNaTYVqcu2nLaFLplnmlM15vQ8n4vI8PO8HE2fefPYrxpVZkZsBo5S",
+     "token": "media:pqc8x5y-sx2rnWuitG1aMBCa1fBKtjR0jotLoLKXw_oGFkWS-NoZxbm0EbYPnQNd5v-TUtYe9pdaaX4KBB288KCVn9dYLqIVSJjQ6wFYsOg-ZfdScfUXN4ug7kweFVG3B9SbeUkzE0pL_KW5",
      "vivo": true
     },
     {
      "titulo": "7.4 - CI/CD Pipeline avanzado",
      "duracion": "0001-01-01T00:12:57Z",
-     "token": "kYb4Az0jut7cbf1vIDWyQH_Z9x7FBF2DPXfw2-j1nSzNd4L2m1YN1qv2LgnIPCHP1Ry1UyzFKZzUGyh5oViJhWqOqjpUMRPZEMzmFshVYdiDrx2IlZv5hanvAIciQpu9S8BOdlXTTlzWzPU3",
+     "token": "media:TfvTaORuUBEEHemlV-KbBc7N0cGuMv-Lj0i5uDN02DNeTIK8Soq0GO0-f-8pJk1hAZyjg8OOHElLOL5znbT1WGtJ6ZrmfZGxQclg-nXN5C7iijSS9WMmO9pE5j7pLKtqV83Keh908EYXmPOn",
      "vivo": true
     },
     {
      "titulo": "7.5 - CI/CD Corriendo el Pipeline",
      "duracion": "0001-01-01T00:06:46Z",
-     "token": "7KBiTYN8pOdAkuq0sfz2AMeUQQ1I77WdCTj-yduTIoEni58rW5JgKdL78-whcA7A5xbBDIELZmh7-akEZ2G_MxxyV6TPCCR7_WKyDRACl-xlUawZGYuSO_rYX0tiXq0xgIu3Wq9yMg7L5fMM",
+     "token": "media:EYeSDPpDAjST1rR4_85OKznroWpSJ_n3owC2GSjgPxW0WKMLUFvPLxuUgLvEum423s5BlvaP-B03UK0w3_oFTQxwxl7AoO6c77tkSJD53-vx4fmup78TasIliAUh7OjRP30iYeZKwdpkvCbv",
      "vivo": true
     },
     {
      "titulo": "7.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:12Z",
-     "token": "TAACd9tTBhx1yK1RnxUhseFzht__mISFKARY1TSKxMu10_aZhzsWttE5nA_KH5PbaperEw_gdYi0EYRHOBnWUT-4uXGZH2HchUuAuzxvhkIGRQQwsnNyDJLYBYuFQYI0BJ2BWpzP6X5nvQoe",
+     "token": "media:Jb_fHgdR2ZcSWCE6KomGCzN-mVpl-aHRgiI7STdR-sRcVDA-dcTIBzrFHntRiuyksGsO1ZiLX90JXxgTFg7E9K53EFtfUt9C2xmPpvqo_C2sBBPBvBu86IF3NT-W7IMCKQVN1O1h4Rvw85Ud",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-10-16T17:01:41.690279Z"
+ "creado": "2024-10-16T17:01:41.690279Z",
+ "pendiente": false
 }

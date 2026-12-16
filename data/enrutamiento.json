@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:00:50Z",
-     "token": "3laKlsaBny1HfOevXsK6UkTutN3dmCbw2dT4B6gXYHtITSFMOw4mT5biX-3RBcG53hObuVel-PKxThYyeCSiPgndNV5Wo91Z8AL6d_nUsbICqzHA7TUR_KF4OAGJXXbT6ag3EY0Z38Ao4JDAJA",
+     "token": "media:qinVXYoGI5loB2_Fr38lwzz0ibm2G95iCRKFNp3e9C3BdKdUjNyCWOBQtkMI1sMB0LK17DKg-WifEwxxmBJRHIP-x0xttp9I-2T0yWtEUc61Nf7jDVET7VOZGNnDhGcJF8gjF8Ki_QRwhBOg8w",
      "vivo": true
     },
     {
      "titulo": "1.2 - Introducción y prerrequistos",
      "duracion": "0001-01-01T00:02:11Z",
-     "token": "l6W4TOzznRZ7KNnYKrxyuu9lcs6E2UhVDNfqMo-AIVfRBvY9Tg9vi7x6z2OxuGK0pWCNOHjs2Av1zUHYawuLgiHW6YMsjWX2i3SOCZgv-6d3o-h4GgUObbspEM72yNK4jPTBz3uy_qrRqxuwAA",
+     "token": "media:vl-M_kGcRBKxJopZGf2WLy8kG6cn98AKSkmC4Pa773jBOyWwguBu7GoaRIz7qHyz8ioBGcdaRwsTl9sza3tIvSW6R0953z7lEs2_UFoAIBv5BTz3Gcgh_GvxUzXp82IEOKhS6xWITEsqahei_Q",
      "vivo": true
     },
     {
      "titulo": "1.3 - Funciones de un router",
      "duracion": "0001-01-01T00:07:34Z",
-     "token": "-MohbjlGgn5ZWx8rLko_kfRhD25BZ1hHkZRQXdW2nBtKQGhyRPG-ewFB9gX_An5YNjjBGj-K4LF-ufGVMopIMv5FONf-TS3W8tKrKyiIYQT3bRxDOx2TjEzgGqmh9VI6II3zXmqCWEhiOSPLUA",
+     "token": "media:hH8PeGUpLBYFgk39vaD9MbfZyA7xyjScL-T0KDKES8aJkBEcEObjHoCsFb7HoJNdGgiV3zkuY7gu4MsLnUQw09d24qGt0aXqFysjp0sNfuNCCkke0mj8GORN8BalBSoK6aPiTxbJhYE8S6ddOA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Tabla de enrutamiento ",
      "duracion": "0001-01-01T00:14:32Z",
-     "token": "LorYMM0uNPc0vnM4WSGP1hv-WoAOXQ1mH6bGhXHtFN0OlT2MG_CzyVQNz2e_s8ZZpw_eR1QvRsz5bChn7zu-Xb6FdLxgCJLcCL9fbrE3Jt_DIDUAkGA1MezsMRL_UIa-bZkJ7stXFX7oMQb9fw",
+     "token": "media:l2Z9TZgyOOh230OjvGLG-3ZZ-V0zQo2kg41HOhdMcHtT5f6Fg_707J3Nza3tohb94QnQWqCLAbl90pJSdjGGs1I2YJlNwLoP0SfVy8DrqDVoEannriKAw5pfK2eKnRn2eJx-1_EYZzE47UIzGA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Configuración basica de un router",
      "duracion": "0001-01-01T00:10:26Z",
-     "token": "9yMjXjwP45aRB-IC29MzuZM-Y5WF7da6QNDatl5WEsYT9UDK6527kUx489w92w74u2PrRhOmjBWr7E-4kbrOuMA4hPg-fMHYBbENeRsBRhexWbuLZjZ_PtKh2PBwkf4o1xeQfof2gXYRVjFIaA",
+     "token": "media:TFRhE3rJV27b3TFfz781RVNbPW2UTgm3E7Tko-Jl4LYhF1Xd4pw2jtoWx8hP8ij2vSve2Am4eDTTYF6IYQWamHq38Ht_GEyGbk4GW2VBB9rxC5rkBwGvZiuAJr0DwufGyWUEEpb205Ky3y0h1w",
      "vivo": true
     },
     {
      "titulo": "1.6 - Enrutamiento entre VLANs: Pruebas y conectividad",
      "duracion": "0001-01-01T00:14:01Z",
-     "token": "aiXqd24nhJNANjYHQDzFyuyWWwZHMbpWNAE3ilNjLScQwBMv23E58HTPJ_Xc7Ju1vMOvl_zU86f7TnLe4Q_ypKaafBNzteDzVpJvoHQVfda-btExZ-1Jz4X5URtnvFVTXFGTLt_MM3uTf3mEAw",
+     "token": "media:tUMV9jOEb8rZPx12FJW6l0jM9u-5tk-5uOc56Bc6sHVseR3gTWJa1nr1PHVmOvyGUWWTLU4iTF-vRVmn3aX0FgnlcnNIilOa3qVzQxp7ERgg77v1t-Sf4BDe9WP1Sb-6qEtXqJ9P0_QEY4ESSw",
      "vivo": true
     },
     {
      "titulo": "1.7 - Enrutamiento entre VLANs:  Con switch capa 3",
      "duracion": "0001-01-01T00:13:14Z",
-     "token": "w8KItg302t7rorphcyPZnCKV12OtVvkNx8xfYYzxcodxHIcYjpeAgMmzhsuMxBktkz-Ql4stWsSjhTC-4jcUC2xldUEtgDjJ67hkILkclgR94TMK_dZXiH-1BxY7DjeCNuAcyY0xXGC9EwwVzw",
+     "token": "media:7X9IcywheivjZ3aibK_C9EePImrHhxSwvo7WFG25ooWlVVDThiuUwEZFjDlQkLdYsEWBdGm52vGSx2nAAiwAOsAQQsPdKsubI8dlViDLJgMqQWV43COB-b8NwjQ3tUXLm7fSa3b_Z6UeOQlcxg",
      "vivo": true
     },
     {
      "titulo": "1.8 - Simulación VLAN: Configuración inicial en Packet Tracer",
      "duracion": "0001-01-01T00:10:06Z",
-     "token": "ePcmUSrW0GAyq_cXwO9q2muAQiZlMzlorOWri4JScGvZdyJ3_fjdcuCAEBEvEGKOojAU0wBPXJepdJi34YGquMNeiedo21XDLa3Itq2TXRMRsZ9sNfwv2PU1WxVlFGwT6DBIcTq5QP6fB77DtQ",
+     "token": "media:nJcr154LfnqTNzISt-sSksXr19aBl0nMjX00Pxk2CPjbVxITlaScG-TsrlX8NRYf_tr27FL_jtV3h3Nz_1YINpauOvKwISwet8mU6JMyqvo6cmM5HBHy3nKgugsVtCo83rDEcWGHyZiGQJihxQ",
      "vivo": true
     },
     {
      "titulo": "1.9 - Simulación VLAN: Enrutamiento y pruebas de conectividad",
      "duracion": "0001-01-01T00:10:19Z",
-     "token": "t-0fbcvd1AYHdWZ7VvKpl82ZAjaNwyP5iapbszxdWl3N6ejvzLchbqnqhvh4rCT1Fwi9rsuKYK7NlPQ9spSQSF4XZjn8jf-izZNvcjkJisbrC312h01tQ7OGnzsYG58jwLixVTm8HauN6yJcxA",
+     "token": "media:NUum9QCGMT7-EdCmU8lRzLTRygQPD_x1ufkClf2FMLYoYht_OccpfHCYQkOsi5yhUcJYr__z2ug2fhojjVkpQd53NSgndFFDCxQwXqPOBSZs4r7V-8NpSPfY4Y7bKsT-Dhrs_h-1P9laVo1cbw",
      "vivo": true
     },
     {
      "titulo": "1.10 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:09:21Z",
-     "token": "kanLCg8Zu20O6X4ifz7ndVcY3lm-1Z23h9eVOiNKI4jEX3SdWv9BKM-bW2oafbNycemNvT-_5uVvW_iJuYXnM0oX-0NjJVArDZkSN8HXUce6zLzc8oVj8QoTT_XMIC63dH4CWDKFN8nJ3EUbJg",
+     "token": "media:uUIrVLsaZ5w6gTTTPctJC8px6aGz6ESOpzgGkyfdVzvnofMEAHpBzmKeu_lPYWM5PtygZT53PdT9fhGiiQwTW3lTrkbZEkumQbKq5jVnKouYGN3cKVdjMedxkfTPKeNXtvBbUvm3JTpjRUi-kQ",
      "vivo": true
     }
    ]
@@ -81,49 +81,49 @@
     {
      "titulo": "2.1 - Enrutamiento estático: Tipos y sintaxis de rutas",
      "duracion": "0001-01-01T00:16:47Z",
-     "token": "jbJL0sHWfMWC6zNIws53DL9yPvWL3XnA-do99mPdrjqb7pQHf5YRoV7QK7unjEDyLgtvnp3m57lzOc8ZKshFcz-6i6db7qXQLoTTolGbM_On7Z171__x-ufZjvbfRIaJLT68EOdx6cdu1KedBw",
+     "token": "media:PkevJuVqX8lYN5BmmGIoqhFruXzpP_hU6cSbvRifb4BXkAvyptvDew_B3zzDHOcGWHDdRfS6MYJf7-JIP1jnLsnTSvvo1POJO0HWNEDOegyC_OklmQRT-sCKkXyjHoTGmvLhbAaAdwhT8cmziw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Enrutamiento estático: Configuración y verificación práctica",
      "duracion": "0001-01-01T00:16:31Z",
-     "token": "No5COCfMXxCro6dARgP5pW6Gd2P5kH930zrmfiSRKm1CCjCcl664jk7pGSh3ghCk-3Zl_O9YtxGF6n0op5SYxBmYerW5RGkaJ_-L6779sl1iAG_57w6X6E3UOJmFGpz7LWbpb8KrwmcMMDpX9Q",
+     "token": "media:Kk8pzKb9iETqoEOW5kbUsGr6of_cTi71b_sGXNeaMe0_hXP-S096yP8SEry3_5o5PIqmZCGnWMnKs2oa-4fSiIvfEXw4K_WGWqu9iWKFu6axwmUNfjdnRakBzGnwi8-JiwtFlxhfgEQXth0Y7Q",
      "vivo": true
     },
     {
      "titulo": "2.3 - Rutas estáticas en IPv4: Predeterminadas y flotantes",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "s2lf4yHZHCDXxj4eiTZg9I5kp0yWNAM9cLIEYkGsgw4CYORzV4xY0Ox_s5pzQLhqIvoGOoOObH0cI5qsSWiFJKKRVVLSzxwCc84ZxjsvaUpZKiX1XRbN8B8DuQQmAhB-Nt4gzirjRggUBhZHzQ",
+     "token": "media:N2Xaqj6nGTtwgQ5aqc9XxwhIviotvIebIURNifd78ZkAtlR0ZUPMDHTLUyqmOHrRVFaEslZz5SnqcsgQbogUEH4GVusr-bWXAYqsSW7YYBTtEVVzffPX_K_LoX9s1Z-TjVEWvZnZhK2ESCTSqw",
      "vivo": true
     },
     {
      "titulo": "2.4 - Rutas estáticas en IPv4: Resumidas y comandos de verificación",
      "duracion": "0001-01-01T00:11:25Z",
-     "token": "_s5KgyZ0uUc-wHfSy5g8WzrD4zdMOnCTDgqcrNzkGap3Ue-tGwcw-FGRIXNyOaHcPpvJwxahL9HlJ4P3VUv25llsV8xiGrY-8mt-hKf4oarWb4RkFxIqCR-IDwPB5EeIlQKsFR0md4EpqvSKMg",
+     "token": "media:cidSK4fyhlj_FOISIagNLcChq-T5gJFuIRvRSrqykSxzu8PYGNloZshh94ZISLZwMFIFVTBi69_xTT-9j8UPMg2Fb0rHcxLswchFQZmNXjjeVm1ea-mFO9KYGC00Plyd8Pfmmnbom3AXknE7Gw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Configuracion de rutas estaticas en IPv6",
      "duracion": "0001-01-01T00:12:21Z",
-     "token": "j-dfe2ZTm7-XUMal3zGFXFTjyxcwVBuiV6Rk_9JoMosHvj8Pc1vaT29Kc61PjexcoSnqtORvXmBRmi8YQKp89qIya4rQHV8sdsLzyTU9vvRP7vl89iPBxw37fG1sPbuUc0E6SnxDvpCnuTKjtA",
+     "token": "media:Z5LimMg6p6HuWoInT6DNw-E09-VqgLx-EYiiQ7qsb7jKPn9qMCGLnvx1XNkv-kAqJRS6DjOyL16XVuNZsN5s0ShfuQzKuIuZ61l_M_CzAKij8uFrelxwiI3gH1XtQ2ivQVKE84ksngkrDRm7xA",
      "vivo": true
     },
     {
      "titulo": "2.6 - Simulación Packet Tracer: Rutas estáticas y prueba de conectividad",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "gtpjr0CqKvcusc1s51Paq0TOCGzwOPhFidUW9LJQ5jCcWrGotwQZP9ETo9aCX3FH7tJN2zhSJKRdtf4MXmGWOutDysbZF2OyRanaOle60okK4q2pwCDpkKllXJhoKTdnldaq-fVooRNE4QlbRA",
+     "token": "media:QwXfmK4X21YKcJsfVmoK50EZsGLblqx_2e_CP052uAl4k4Ds7-jlyywCxYruw26JRT4iig0GlckeSfg6vR59f_-Fdst50unSqQb3irx1dqGPJ8lgEpthyq_suMDN23S1oJ6qsH72mjwsFsMnIA",
      "vivo": true
     },
     {
      "titulo": "2.7 - Simulación Packet Tracer: Rutas flotantes y resumen de redes",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "e9Z2Ub27jzT5GeHS2fN6c42gwLH1HsQOO2QxVndX5Q4OL7Vi2zMYJuzI6DIQlX7QvbQkiajvHv0LnfxT2B0ZmT259q9Q2Dk6mgrWIyoy19jOzlDIs14hzYakS1ObP8K8OAMRgVfz0wIXJX0mLA",
+     "token": "media:A1Ztw0D69Y4dREbGK06kChSwzqcxWqEc58lq7QluGtYR2q1ACq34ZLxlj-ExjWDT-ywJI7_Ex250VShPkTsnPC9HwuH1yESExPZfbzeJE4g03S62iWO6X34X1tkNxeLfsVl6GqrO7kgK3mZ6Tw",
      "vivo": true
     },
     {
      "titulo": "2.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:12:19Z",
-     "token": "4lZTf9CqmXyDUo8FqRmrBX8zCVXJcc5KCH2gdkVeNOMVDIlWxM002pFZq5e4C0FPgDTbapkaMcV7NfL_f4ywmfG4LCkb2t83y4E-r2zUcpWqo5mOpu7zBeGd1b9gy3tUHYNH1cOLqkK0F69fPQ",
+     "token": "media:UNUMVSLnJeVPbA5JwSUFmneUr9borybKYxfqhhncv4aZJNKVDB9hisoaUS1864jl_f1eZwk9hPcbCRkG49smqyfrwbrao-krzu40Va6RJvkIFeO5O8oSq-pOv5Xnxd2bqQfaOYdnpfzbq4g5CA",
      "vivo": true
     }
    ]
@@ -137,43 +137,43 @@
     {
      "titulo": "3.1 - Protocolos de enrutamiento dinámico: Tipos y funcionamiento",
      "duracion": "0001-01-01T00:10:06Z",
-     "token": "bPS4UvnOWBtoYpz0rMWLmbjk_qpjkQaJif_AEVFk3haolzzONydRU28O6cwN4XLfDdMb05BWQaXedeZMQmT0XC1fp7djUQmoI4CjKA-wFHfUeI4I6dJnrrb9Jc-nNJ2xXoCItc2_5Q2HZ71mBw",
+     "token": "media:teSN4O_sZqHQgadSnWufmStddRmd6J34BgRoP_Y5GU_G1VFVl-A8SCGUesiIoBm3ViCHcSW_nXkCarvsDf_99Be4V2v1a8w_vP2W-y4n2jmsTR27trkIj1xgysRDfgKBxZKxS7-ak0iWfsNXQQ",
      "vivo": true
     },
     {
      "titulo": "3.2 - Protocolos de enrutamiento dinámico: Métrica y comparación",
      "duracion": "0001-01-01T00:17:19Z",
-     "token": "aHHDp2xNu3Rsus3NykzTKEIIGJazkZlWeZUiZfslr-4AqGZq4LoLbN4KjzwiT1wI_0BrRZMF_I730FJCLzaky0ZKrvvrS03bN5EcPGKpU-jgLagDNcP4e9krY67LPCSSIn5XjPUwjWuWh-Gryw",
+     "token": "media:f2MeMNjKD1PfdFHwzCkf54LR2NzVK1St7oW7SsO4l2aklLfve_IMKdGoptVS6P_5CYmcdCW1E2x8-18Zkilvpm31UL2WOOPfbrPwPMqfaieBS4GvwXrZPVEuPIVilXzxW-kH-v5ZqOYczpf5Kg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Protocolo de Información de Enrutamiento (RIP y RIPng)",
      "duracion": "0001-01-01T00:17:12Z",
-     "token": "dyN1OOGmWy0gzAhLDLIjfZw7lfEi48Ic9-AODJ16tOp9e9liAsLjrUdv8LxUj4B9XFxgMR5AObOkFTQGzCxIVgC1EnldfXiScQJEXA1igu-bCmICa28fsoIrQmeHCVKlrePShhJTxKnmtIGEog",
+     "token": "media:ddaMGeIRPUbAKG0M-PFHcmU1d4n1_z2rL0Zlkoi0uqozdHzS23ZW0WzQIVA-tBCYg328fCL-YMdRrs4blXzK3TaMMibBMVZyb6LEg-Qx0HLCmP7hsKubtNHtR6Tl3qNkramwQiyTQAm45H0pTQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Rutas predeterminadas",
      "duracion": "0001-01-01T00:07:37Z",
-     "token": "UhX1Y236IJ2gAPBJYM6k_3ru4TrWwss25k78lPVtWXh-lrUt-a9mn__xGECWLWfIFouv4onLlOtjpTIJV4PkAzLJQJ60x_tBKRh_pdtdT2m_RA1SP1TGnJEU_viCCZPpAXz9WG7sArnfR3R47g",
+     "token": "media:S9htAAxRnWa5IB-Y8H5p7wzxTv3krquivl27HqYfOf56wEiIhDGvByVFKXVjoDrrXpwi-OZFip7uwqBY1_6GeGPlCJGO3PVZuEd1Vm6wficw7DPfjec-9OdYoQTayRAxOO1DfoMSvtJpFw56HQ",
      "vivo": true
     },
     {
      "titulo": "3.5 - Simulación Enrutamiento dinámico: Recalculo de rutas",
      "duracion": "0001-01-01T00:13:41Z",
-     "token": "4Py6HFGbWaNVlwbF05aYbKbQ_Yi8zdP4WMUOZgznn27KsxbBEAYd9jwBJiB4PMblahUtdL1Z9D5Edz1BoUUFgqDkaoy7CPE3b3IHcbkwaJD9NRbwmWqWh2oAdfA9Ai8SgPMAmrUHr_Jp6O06bQ",
+     "token": "media:9YF4EWFg6Oo1WPyaUIvs50oTXxJP45V36wmVOL2pkkNbsJajzXwfWD4cvtLrSPzX9TNKus4jL2L_2u7JrUdwIU3cudmjn1ETvEga_ISx6ZVV5GmgMND3w3sws7kNsZWf-HcmKTSng_iZ1rvD7w",
      "vivo": true
     },
     {
      "titulo": "3.6 - Simulación Enrutamiento dinámico: Ruta por defecto",
      "duracion": "0001-01-01T00:13:32Z",
-     "token": "MaPcLPuNzpDqTFWsoNr5buDGGUUFCgSCWC8jqYCezKvs_gchA7bruOocARKmwsRhiaA5BHH81C5_V3iIUrIkpxebs9EhaAD0IAcysxSWTD_7oPlAkcXrRKJw5ujybXXgH0Wn-FEvWXBaBhbdnA",
+     "token": "media:Lf0dcrnBMrB0ncjIgfX_LAtiJmf_gHjl86gK0-NPov_2XTogM6mC_idcEFyBdiRKZy-6OYx_iVyTVFtVLjSoSqQNqwuHmIPO2XHATYxx554191Mf_MX9l5ex973BEJICisiSPfn5X0vLMMCL7Q",
      "vivo": true
     },
     {
      "titulo": "3.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:02Z",
-     "token": "jzDijZVUmq-KGDg4EAEHQsCT4HiiRAOCbYWJiqrIzLso6XnpUDvZ9o5OA53DYYJyBlTSuKqf5TZAwhJWj6A-upLDTQ0Ez1g40yylrurOlDG36J8dTapsrGxCoEWC4Ea1nWeJj-xlOtzx8CYvYw",
+     "token": "media:_Y1h_b-lbfVnELguwux41BULcMpnrvMJ_wLQAg87lW74BFR0umhwotxBvIerz6RSRvHuOwdjjukChfLiebaVlUiEm1UMzFEDM-LO6KGwr65xb_MVzVIciqLV7012_3gF5V4BOz_-YynG_NOyzA",
      "vivo": true
     }
    ]
@@ -187,53 +187,54 @@
     {
      "titulo": "4.1 - Protocolo OSPF",
      "duracion": "0001-01-01T00:17:04Z",
-     "token": "kaxKArnzAK53gZPY5MZ3Etibx55XSZ3-CRALdOpa5vvKMpIffqPSIKs89Y3vMB6pp0TFOsP0q6NUINp0eF-lLwJ66iUgMRVb8Uq6foXQx7H2MzjxRbKBC6jb6XTAFiYiMevTk80WXMkac98nDQ",
+     "token": "media:Kl7T0tcTJIgzQa0a_WY5GNckMaXJx4C6XFPm49gNGoqEYW2Oy1B0H-tNTpeE82B1I2kwCp_WR2pfPzLz6Et8pJR79nomVIEyQb1CbGAmDkdOZsfjnFQnLAxeLzl1a__IiBSsAyn3pm7z0k3d2A",
      "vivo": true
     },
     {
      "titulo": "4.2 - Componentes de OSPF",
      "duracion": "0001-01-01T00:14:51Z",
-     "token": "8LkTZbraTIripPnofsNhnC-XIio4VSXCg6wWSnxTyIb2eeJQcN83rX4Cf5-mJ-yfjlD__CLs9im_oERwUWqLlrfI2TkF_QXAK2o9KS0H8TCEgEyv0u2lR_2bfdz-ZHUWrl4B9XEvouAzZWVxVw",
+     "token": "media:hwzEFS0j74jt6gJT2IlvCvI_fUAqlNioT797JXV5lhB5P2_wXMThE9KnCFddMIpobu0v5kzdE-oPJVkYo1vZSRfqcsx_geDR88NGLnhLd9nXHpu8NLJ-GVpBVvJThGt2096mM_fpBJiQ5EUqLg",
      "vivo": true
     },
     {
      "titulo": "4.3 - Router ID",
      "duracion": "0001-01-01T00:13:02Z",
-     "token": "wiEpqYVTOz7nFEgXjUv1EmhIGxXPQaNMZAbKXjG-bGVRA0zhGTIrhPancMjX1dnzjk2rCUXx1WZw0ai52pu1MXXF64_jUFUyY7S8-OuYAjThA4ZMJhdtV59nOhMX-hI3vc5u133jSKIzrpKWIA",
+     "token": "media:pdRtq7uQNl24LMth46ElZLb5E0MY7tDSg6WcEiYV-6CfiFsg1WUO4tpejykISstMVObaAUVCwg69nHtq4X7s5C4JpLtXBlZOffRnmUsh6x7SRZ556M2cqWbuRAK62XgvU950tsOlUjr54d07XQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Configuración de OSPFv2 de área única",
      "duracion": "0001-01-01T00:11:26Z",
-     "token": "1jAXiLuN6GObMMCDOUq9JsL8f-FmIFpQw9JvGPSdGhgk2FEKHnKi7tAPsqeTUpGbhnI-CpPAZ2iLxt0gfBWksCO-DpdDjz5X8CITg7fbqJRBhsPO-IQqOeA_wjeyWSu5lsbPLoFm4HUC0J0M9g",
+     "token": "media:y8KoxSn__wR3Qq5XGeWDsIofRLcgYiFgJNPgeGrCwW9WuOQz6vfSAhsFuR_Xhwkyi63aplF3WJDMt0bMqGgyVeVnBFy-L8zeRKuFKdPyJ5p6_Ajys1tdLx1PpYCxKl7RSQSfJOwoJp9BMWtJcg",
      "vivo": true
     },
     {
      "titulo": "4.5 - Interfaces pasivas en OSPF",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "GKwodedeWWZaDtYhM1RZVrbGwm3qNesvSypDAHDKG3i30UYEmn5GRSTz4rkAPiioGVrfOAIex_sTepbq8g2zzjoVKcA3ltEVgCW07v3KMcYHcUfg38XihWpzvAJZK3KThQNmDGgjkZ6OuVYcjA",
+     "token": "media:q5LUH1RCb3fcus_QePtR--dZy-vDiGluXtRefudBxwq0Ty8c4CS0cBNAxuJHg6kaIxi6hMljczyAqwqmRdGXVrWY4l5ZCt-K4kVuIZnD-Y2hEIaQN_BPlkwIvyOVHvv45N5hg_6iYJHtKtXTfA",
      "vivo": true
     },
     {
      "titulo": "4.6 - Simulación OSPF: Configuración inicial y verificación",
      "duracion": "0001-01-01T00:25:22Z",
-     "token": "aVLn11LYTK9Rcdtv4Asq3GryVFL0PVJAh6J4yqrut0awBwHgkIMng3ZcPopFHOk3uetwYzjiM6JB1GIyoUd5jjyawNQ8JyMQT0bAyJUNRH5QRzSNmIQD4AiOE-co3A335SV5YaU-8aeDLg_8sw",
+     "token": "media:piVBWlIMU1BbwhMkwHzjAI2rLa9k6AHlyKIYPjNYTFVpoLbMrGre39WEoJhWM17HtBjZpX8ZHcqhtl5QSGPhZ-W8bG12g_H_bJHBK2f7o9nEE9Iy4AVtmZP4-CgyT_xI74ErKLeh9Rka1jmAsg",
      "vivo": true
     },
     {
      "titulo": "4.7 - Simulación OSPF: Pruebas de conectividad y resumen",
      "duracion": "0001-01-01T00:12:21Z",
-     "token": "B5_t7KX8dL7q_qAQFiIegiKq1_4-pfsQeCYxEvAcf-J8n90SlQmD6z1AeO2W19PYpv6u4m-4CglrpwrUmOmZbOxbtXtQCv_yOtOnbRB7aYmx7jYCR45ukmhP62Q46SGXy7aK-1TW74DBK5tV1g",
+     "token": "media:ImvFdz8wcZK0IKlx7XBxOIBdrA7ysTzmx09Ou6KyTLJ_9Vc9mB_QUP6exR_2IfI5Ow9bbMro4IBnriz95zeTeNnB8Px71sKw0lb3_gR8no-QxaOzgK2zHP2aRb_GyT5VF7jq1dZ_vp8bz_NrKg",
      "vivo": true
     },
     {
      "titulo": "4.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:13:11Z",
-     "token": "-AYmX32e3SpYaZkQGI1ZkdVY2UhLbQziUj_SXq27MVtPIvVlfbKyCCJyvxxcu4zpeJ5YM97nq0S3w9ZqKyBRHkt2J7RtpXKM_EAilmgxmBP5ywKuotKNwaXxyz6VRKZiLI_jGHgcYZKqIS4U_A",
+     "token": "media:lNgVveqvj1phQvewZEX3k-UM00DeBJvI_C7d2jWY9_6bl6aWHprIQJZ-vvdpVjj0mdfEnmZmPUDvXxggdbkhdu5bFwj3s46eiucyYXcA39FAKG7OnwVyull2QNhz06NcBKTpPvj_gmFBV81wSw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-05-06T17:17:28.42111Z"
+ "creado": "2025-05-06T17:17:28.42111Z",
+ "pendiente": false
 }

@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 -  Bienvenida",
      "duracion": "0001-01-01T00:07:48Z",
-     "token": "PZMWhsymqBRuJcT7csQNVgnDdPpm2SsMOhorvnQHXMhhWJ_cb7OW6l3tYGmu-kap7TW_6JWXd8aX4-6_DT0nlIa3DFk3P875QpYpX5uARJHuGpuNbbtWTByYQbxThh8wTj-s4RI6wky2pCsWLXAZ0g",
+     "token": "media:KCidzD2-PJyQeCU2BxkOIrcriwJcPxbKfbgjp_XbKTR5aAW2jfFNX9-pi6-39VbukPMd6WrmesOM5j4eOG3G-dDuqFrUiWQuy2B_NOwavRTWoRie1Kf1tHBZrfGkQCUhmCYgwkkAoqQOkp_gtuIX2A",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Numpy y Pandas y Porque usarlos?",
      "duracion": "0001-01-01T00:04:29Z",
-     "token": "qrKqj-zRH3RnZmGXOBn6rKQtWA86xGWzUmomUGKEYesPBzi4yVJdQb01FyxF73FwOsww4uynKT1Neif1lKuM1Rvbx7J_M0m3ME4QmIBvuQi7K8Flfn8pVS5_tn9aIbz7PXuSoPRywXpX0Ve976hFDw",
+     "token": "media:HKgUYD1Rua33UcaNX_-MaeMLUEJyhrHNwmpud0ONH_40XK787AvbtdlYCltti0PW4kc2BIUY1LWoiqXdfwPDiXwis5y4xYeIvb9DYsWXS3NE_SsWZFyAjHiDkzxNLHN0ulUyCEzDXRswD-dAEFOnoQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalando Numpy y Pandas en un entorno local",
      "duracion": "0001-01-01T00:09:31Z",
-     "token": "yW1xMqo7ZdmlnuVtf57dm7PQwwbquBwd8Qt98t_tmGVKOa0HdNCA7qT2SfioIUrglmb7xbh51zdDYiCQWco0RJx8rEAVlGQPpJsni8X8DRa7ONj-PlCgdrkraBshoiPYt2plB08lt1ZgRHLkEvtLMw",
+     "token": "media:MVtIPjmeANZgVeEoWCIhE_l8QQVSiO5OhwP_txbSvNQwNL5Q6N6udHm8qqxPxx7di7FH_P9wZv_pDU_TA1_oe3pC0czP_y8Pwh5Gf113U4QCbuhJFSEokSyBJxooKp56BcNc1dpURbOeCKm6DnRWdw",
      "vivo": true
     },
     {
      "titulo": "1.4 - Aprendiendo a usar los notebooks en Google Colab",
      "duracion": "0001-01-01T00:08:18Z",
-     "token": "znjQNWIs2wXYvx0L9lrcw0gmZzTmVHSZCEgrNinrp0oAzmN-YOXTo3OIOe3du6yYvIWwFLVCOgL_N2tXW2I-yZWR7VKSsqzIHqjmr6bKEO5b36vBGCgMXSvu-7rR-FitzYk0wcfadeGU7BLw9oCHaw",
+     "token": "media:3-w2XjFjghjpYsXDOxJ3ybqpCeveHTknu6Jky4pPJGxp4l96Iw4RYg4vs4zrhyzMBUN7iBVk4534vGM2cWXDpKZ7yDM0WNXB1E10_po1nhnblE1x2aIn7KtTd4_iFC2znQlxwwHe3oS0IbQIubl7gA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ejemplo practico de uso de Numpy y Pandas",
      "duracion": "0001-01-01T00:10:07Z",
-     "token": "9WyvWavsEOPuqeJot8-UwWwLueW6Z_eA1nJhPlrrt04txqbvtiTJMwnE29FQ-bN7p4S81GNOiEeu_yWAcGbhb3WJMKRuZt0qOE8ZwJk9-wdiGCK09iC_TBM61vM5Ft_DQIWu19rjyoOLrvOFex9QsQ",
+     "token": "media:CaU45MSLPcBbw8O6xwcVcESvHnP6dpn5vnu_LI6of7_CLkHDahCEL7FjHEDbRNXdFny-AA8INFhTumhMmYXlT_pAKy40R3OFmVB0Rfjf3vk3k9T5Jf6eXId_EvSn2IGI_jrBLqwwUYldXqshzXCnoQ",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:38Z",
-     "token": "dF8rI-BIISDQw9WMRClbnTkPTAocnp8YvvxK6_Vau3dHHZ_i_v7nFQKs7n0qmYUOfaYpkpq7A190-NRM83jqYWb7MKyBxXLj34kmKMyl5ZvrXTTVZk0lZe19ZwyJPdJlxXWTXpklAjzfigOi97RhAw",
+     "token": "media:ZVugon4851enY097wpoabpqtzeYcOfiPOQg4Ek1JA3nczoJN37hOzbUWzq6hUq3vsHBv9WoYd6lvCVefEic96kXnyX5Infs34JpMwoH52NopqmHDpWobKCJfo78ItsnTeArSTWC4QtLGGladY1fRvg",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Tipos de Datos en Numpy",
      "duracion": "0001-01-01T00:10:53Z",
-     "token": "QbLwKsYVwIFHCQ6enCKVMkBa2l-ZYRW1NwaGK-yT2xl8hMN_KyeJ8kkg57h_P1D_9ROz_tuwZmSSxL1ulECqOjq66X9euUucZ6b9Me2BVAQnwX4_I3FY_8Z59BoalYL0JQtklMhOY0fSyMgfpBReHA",
+     "token": "media:kRW0xVFQgC0wHWP2x72rx7Gwh0FzT05RK2ywTRyzuAlvDxjiaQxqIXbnTCeyGAokiMxsoMPIcIHGfm_PJttNCgOoONaS-e6OQS5C04q1npG5ZfHGbQosgEmtvfkhrngWsHeJiY4Wz96nAfGVwa80sw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Dimensiones en Numpy",
      "duracion": "0001-01-01T00:05:49Z",
-     "token": "sEPUBc4PTAciIw_pBuB5iTICmBtPaTARlIBJNx_SgrYoqsVRejk_NG8OEsuV-EvtRtViXfVMdc30FxedrJZa7QieK9Kc42HLbRUFRp_WPiVEg3oVQM_VjE_Ug0S3-d993xu39O7pz9H9IRxsR9fsOQ",
+     "token": "media:9KRRtQVEFpRvRKy-2BO8-mnnixd66aIPR-WnE9cpFmFT19tBBJaQ_vMBb4zZCRDagF0KmhoOPgkFpaYNUYQETrc1nCV2mZJaoRSRwCUKqvrnDXBGhfn-HH7O-8-feS4LSGVu8h1QIE5BlGaQQoiw7g",
      "vivo": true
     },
     {
      "titulo": "2.3 - Generación de datos con Numpy",
      "duracion": "0001-01-01T00:05:14Z",
-     "token": "b0n5Tqgve35OxIpPj8pFsZKfcV8b8XlsEMcHlcRxC78u2tsvUdET6XRgkJmJ1jgwUmG7s_3Mcr4lKpo0hj5ipAjxavqjeYqB7RKfdNHBX1B8sY9ZP6Nwxey1a9E3sArkKaZQSQkwl4FLoMbpPv-bxQ",
+     "token": "media:YOWiitf5ebMntYuECwQi660YuQLBfjdX5SGwbT_-QMcilciJLOeqYwkYtGdbPn67qEb39CVqWgq-Tsxu1OJzfpFAf9mEcbO4R9Spi3sJTzIfM1KHLCYGzB4hg5tXH4tSwYetThbDXTnd2ajs0setJw",
      "vivo": true
     },
     {
      "titulo": "2.4 - Funciones mas comunes en Numpy",
      "duracion": "0001-01-01T00:07:29Z",
-     "token": "7I280y1IqFR229BnI1aCqtrjch6BddrzRpAc81_zHZxZn1NtzwHtoZ_v0joGArbhfVo3y62h3NR2F_zbcabWUsZxCeIFgm5KogoZHpfKNmFPUe2dG9Vu5DlQIEtuGyD78uODhLSbO9sOAP35uI6twQ",
+     "token": "media:YNI0X34ghcMCHI-_ctFbtM8QkU2XpSSkWZu3pabQ0msBWbUkBxVGYXaxA3Ui4rSvErwk8LUbX0mmcUMC-6wqt8MVNIwtlgqjnxEOsKowRgfhAK15V97zOYHcW2_YnQIj6kzkRBelWGBhU-mZ0mHoOw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Operaciones y Condicionales en Numpy",
      "duracion": "0001-01-01T00:07:05Z",
-     "token": "DYXafMirYtMPu73ZHA0w7sXX-DEZnLsjo475_yhI_jVHMwWekQinYTrtRMHBGpMmIlIhG1RcAIJ8v4PutF4s4R4aoQMayXE31uNTBqz9LIJxuBHBVWQv07lLPF2b794TwDBZL5JqBaQ8SK4ERZuWWw",
+     "token": "media:heVqfvYg_ai9AGtCPgDc-VQKpMMqFFtCBtiwmSN1WJXd2spBs56uS5D-hjPUeTT4kG2MOr2SK8WqmDNL5xpWJGTYolMdRqrWMHS6M4Vtvl3uQNqkMhMJALHXj_qpXBkojiEqpTe2Vzv9uUe8wpKgFA",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:05Z",
-     "token": "VEaPLZtg-HliaXRk41Pt3Sz2Qt7_LIziWVYxTUTKwR7uU2h-JxHAHK-FyQuevdua919L03AhY5_LrEdXwD0U-aTl7Va3nLvoow03aWwoXaSJtD60GQ6O5uS4Gi5D0yQqNaJrEXqdqlAGIg9wufMZqw",
+     "token": "media:H_TcBJtaibmc9KoWduuL-3Bc1naJ9UmIKWweZgnsrCs5rRslgFV5VAQw7Fe5GE6bWmokG2gW78-hScI_KyWW_rWTjUxQmij87Hlo8bMHmM63WiDf_Q99wTLEX5AW2tMsOerJzXDeO9s4sZKi8yqa-A",
      "vivo": true
     }
    ]
@@ -101,37 +101,37 @@
     {
      "titulo": "3.1 - Pandas Series y Pandas DataFrame",
      "duracion": "0001-01-01T00:09:36Z",
-     "token": "IbIRkrTjFzxibuyY0nQ3m1ZyAHLaNQPdpaKWeBMyRnwMMZg0cJt2qSK55liTpSs-kh_nyOxMnvIhLXNZ2U24syCX2cCxBoryQmsqgq1GOataswc1lFVSWGykKfPeVHaHN_btPfnPN7XwgHVisWUI7w",
+     "token": "media:OK68UD3kNFesyuZTmqd4TwivBBNZ5RTVqTd9ZsSInm3scEy5OsSo8FopuhG02jICJXuutSJONlDH7qsMNTqqWOjOJkdX_B42LqYiBLBwvxHi25xzb0GZsg0lJn1UWG8-i9f3k7_ZcZWiAmLLoEXdQA",
      "vivo": true
     },
     {
      "titulo": "3.2 - Carga de Archivos con Pandas",
      "duracion": "0001-01-01T00:08:12Z",
-     "token": "eBETNlLvfpabf-u0ujyLB4VksY_ii7Gi9sl2cVc-6GN4HG0RaeKpwXQrh_pMdjRs8u2cNQVz09LMfzH98BQfNhnNRQJRkNrW38VhxpFE6wzd8EZv-biL29HBqX-ATJMJDQlvxkS0pCLqHnZU0hZ0Zg",
+     "token": "media:VNYlK9ViidPrZv40e65XzOrKUXwNRXifg_OOHYUyRylzYnE1wIv39IBFpB_7v_yRgIM9I6t44KfnP_6OqhMVN337exNe0oswX_b8QYxbY2OoTePA0UvBWHCirQ0G0GGWk_dKddTxcmcH-ADLDha93g",
      "vivo": true
     },
     {
      "titulo": "3.3 - Manipulación de Datos con DataFrames",
      "duracion": "0001-01-01T00:11:26Z",
-     "token": "7SKUbdwa3BaKzhwpfadwEwIhNqJFFRzFj30_YwSiMAH6UMruBrMhUkv_fMBE-H1a4qHxXYL9_Rf88L7eONf7VmMTwJOXwGo6obiWem0NihUDNjLbFsp96dY-_id5AhFpDwe1GRKYmS5OlbMdEgq-Tw",
+     "token": "media:4wt4rhRrmxIPDmKER6e8RcebQ3SKT7Y5v2mdLJlaaAXlNFS8fd8m-nGKXid8m7hD-jrfu4eobkuowRe_LaFMt19q2HBIJ-vhLg6DROAVW2T26j1_WqCnj4qfKxNsOasCS4Htv5_slDef66qWwrVzPw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Funciones mas comunes en Pandas",
      "duracion": "0001-01-01T00:09:31Z",
-     "token": "B0eymPHR5jF_k438pi4h2s1xH6U4-wdmsGWEaDBW_HqSdAJc5PLvUJ8aXq7-hWgflZ2WF9efIBPqlZp4HwDibAJJUIiiDSpxtq77f6oJXJ0qE4Mul_Bu-28rIhYm7gZ7TyxrCKxGqPM7gwpB9ZfFRA",
+     "token": "media:7ea44bBKaRbqi5_6-PvSmCN66n1ZNI3Vw1-Pb3-CvHs-dVn8FgN9Act49qXuZnHJyKUrspd-g8zB8Il0E24QxCKNC6ivjSfbhejB4knQsYhKx_ERoJlaW7GCeLSX036_OWoAXI3tdNERIEcAU-EMyw",
      "vivo": true
     },
     {
      "titulo": "3.5 - Combinación de DataFrames",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "JlRdwCP3Tu853J3HrcXXjKUXXcrdMKGY42rCbXmVxPbB1s_HU5CmLGN-fWYDhC_8ZDFMlTekDIOUZoKSF80PffzDdkKi8CoNvHqgX1Dp_T63l3D4dCxFTrfV54UTetOJ405Ms0E08plEM3VHlIU8EQ",
+     "token": "media:h_odkrNGUBt157rd1DizdeogwIncRA4s6IinN1YrzVM5amjudB72bzxmV_jmaHrlYghclPB6-IpjjCNfnWIb2WyCzbbGFn0wBdFA77kcys4N6SKSgm2Tf6u5QnD6emmLkhZ4SrxcJxGgA-L-SDyLFg",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:22Z",
-     "token": "Tb0XpXsCpDS8o2nbPtrPQOpcmuU8ytAXFkRW_cMHqjIQ0VC7rMTD02g7XxMU9MQitWqQQGJaX2a1sp25kXwKKbqFso4Kikf0U7gCEmdqO-VsTw43qXxodRKqkbbgG7rND6yVsrvkMCNyOzLwD5eYZA",
+     "token": "media:IYs7W9cdB20V4TvCgndrhS2KC884EwZUfyrbGW4b8kNTnGzJbXuj_HMAgba_HakHhhy-SL49pjiiVQ8SctvFdkXDuAjhlmAGVsEAnlxrCyWHY9C5p8GZIdqt8LfkiuzoO-Tz1lIcxs79xn27mz9AnA",
      "vivo": true
     }
    ]
@@ -145,41 +145,42 @@
     {
      "titulo": "4.1 - Uso de MatplotLib",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "Y4XdyzBIbfNQ3C_I8AtxXh3yznjiLkcEnzHJ_2p07Mo8fMs2Qp7jPgaOfX25u3kPPQxP1mUjBPDSWQjCDWsBcandsvU3pnZeetMwtco2ibTj3zv1w9V9IS2paqzfVpvIWrRywmMxF5s1JcN4gpdzgQ",
+     "token": "media:wgohu7b1ya22zWiuwJz7TyJ98pJer8ehceuKepcs_bYuGin-waUixuw1bbxTOnWwFOtdxoXjJdPzNIMUUGFdrGdtngmb_FBv4w5FUXviq4PMCk8devdNH-n2PfS9zj6iQmhDgwkExA-gbvU4cvTvyg",
      "vivo": true
     },
     {
      "titulo": "4.2 - Tipos de Graficos con MatPlotLib",
      "duracion": "0001-01-01T00:05:36Z",
-     "token": "s4RnPY5dP90IgXrZ7k5GyjSAv3MpnzdlaEq3y-GbjwzQUH0bIZuS0YHNsDQnoRK3zslHK0_bPqnQ4BpsRtoRUFRLjJsSlrRuT0irf-Cn_14Un2nBOGa8RWuicchCM-VmvmMHcR1PZOznvCJGvVP40w",
+     "token": "media:hBJXDoex4IMtz_kwYI3bMQFvaybe_ck_olt7iJ8VshsTe4iW68yIxmUaRIr8CjdawtQfK66guUyt7x1NzWB7nIyonLgvEerqVqRD2H-dn544RM1t6-0QhBCaL3VwAdDPUwZxGVfbLnFdodrUtVobuw",
      "vivo": true
     },
     {
      "titulo": "4.3 - Ejemplo practico de Numpy y MatPlotLib",
      "duracion": "0001-01-01T00:11:27Z",
-     "token": "kFAWS-SJJoPsqnJc0rNC1rQY7f1D8-ihO5OyovK8kcDORwsBI0rE3yV-3_eCd3zUvQX3fhESv3TY7MqmjfANB1DEEoYJFGvDNW7dwrMAX8sQ_rDt75xKSxDthW3WAz5DWDyJ1SoL86CQDtHXq91IIA",
+     "token": "media:bPMAOphK3Sh0LnagJjMhpZV7pXH_D681a7p0M7kviioac8SsChBueMP3U4ZzEuDEQgGeSIwbrvA6fcgGGlil5Db2N0Kq8U0BmMRDBeWr7bB44GetS1gNUVD3tEyd8JLRw80DpJNCSGQaoiLdq2xR9Q",
      "vivo": true
     },
     {
      "titulo": "4.4 - Uso de SeaBorn",
      "duracion": "0001-01-01T00:06:43Z",
-     "token": "jp7WZ-jpRw29TEm8rDKbc0Odbrg9u9dMdyGipQcnzi3ufaCWv6GpN8t-ikibp5_qDa60E4c20gFgPcGqSLqeJGawF-0F2vMV5vLA0cet0Aoq-TF12NK_pbvCmJt88DY84RiC3kuaKd79_e18swGeLA",
+     "token": "media:GKitZ2nFxrGlNFak-BMV5dv91B6lkBj9lTEC6gpbOsnl-CqLtEeXFuBuxXC-YtZOQkQ6fbg7rbDsmUb5zcpeczYRedCYiQf8AKPZtrqsvjs6qN0hlQuVC8XIwIxot1UtoBAfpL1-VKj0waiqbF57FA",
      "vivo": true
     },
     {
      "titulo": "4.5 - Ejemplo practico de Pandas y SeaBorn",
      "duracion": "0001-01-01T00:06:19Z",
-     "token": "9tCWgqIT4TiPIBVcR1XEHu_O8qs9MEOWr11BdKa_MZVMCw6WOxF4OqbCOnaZGMRonWdczbhJl0aGTBHGm4n1yv400ym-waD86h6SEdKednoP_FX98n4uK-_Lu8NTWhSlCA-QjAz2LlcSuyzPIt2Isw",
+     "token": "media:U2JzHiyC4vWBM1IhiuWwXMtfoqmOsCr2KC6ysWFUGluqx9UhyBQwAWs9gtPWBM-fECEn5COUljgtLzZOheGL1p1AIAnacXpCdDbthH0RTxQVO5b4jUyBk1jbMDsaIUfYFjBVHo-oiS6G68sNQNo82A",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:49Z",
-     "token": "VFeSTpfoLSx464XLSZViOtjNNpQQWGUxFF8807nZ3-p4fkzDwqPV6_oPPIxi5zG73cSqYQUGIZ_BJa6Ob_p-ThB2WAUPT8a9IEcKNiUy5MKV0vSfTcUjQroq56-oMd34MWrennZtvm6xKtdXzLtigw",
+     "token": "media:rL6E6FkBYM7ow91b6jIf_0aDw9Vx9cbLWCFSyDQg0WF_JavQBRsf6gGuEZH-q4giBVef6-qNMUx8AIyH6-hW2Gu0-Wwi0u0mf4WylCTAZELpfMdTp3hNxnXHEvLGKLZrJdfrk11ksuwTFQeJG3yg1Q",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-11-06T13:52:30.246351Z"
+ "creado": "2024-11-06T13:52:30.246351Z",
+ "pendiente": false
 }

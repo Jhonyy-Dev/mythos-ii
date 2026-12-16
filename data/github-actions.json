@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:01:25Z",
-     "token": "Ei54QwR1Vxr41pQ07b9dR9qOtjjKsxEbCY8EMaypKIXQraM3HxGOR18SxAaFtF9JK5Kf5f6NPbyuY4fJyNqrwZ1avMhaqmy-3RpFEi2E_o0BTqyvoApVrNlCMGHbRDPq6v1WYqQvGV4vwf-8MTXQ",
+     "token": "media:22i7clYSyTxRcEXQEX5-lB6H8LaSPM8rmT3w-pIBmKC-dJu-9o200ugnZmmej4p781O25T-ATnz84seLglYlpwqaP6QVOKWK2T2Tdg-b2s1L-F5rXufOGJBbVKHnvFUUce9ZV0CWmcDqi0ouwosR",
      "vivo": true
     },
     {
      "titulo": "1.2 - Descubriendo GitHub Actions y sus componentes pricipales",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "qqD8-hN_S0U174V7ceVTyjJVIyxS_KXQ5IjTjOk8yNj-1PDGnHuOuLIcPSOpyxwp-KUBMXAP1ZE9nIe3E4VtLRWwHQ1EgO2UqJDpd6sPe0Vp862XyeFC0xY6oKiMvObOrkeemTx_Src9Uc9N9UJC",
+     "token": "media:uu6QaGB5EW1UJ5IiX0nbbUVE3_yQ1fyS8BR1qmkA6EFXsnzyoNU5MP_PtfHGXkbuxuMRMBmF-JBKcGHSo_Ner5_QwxFA3NFFz_XV9zYhwY0mouqZyiBZpmgqr0_rTPCC0-Pj9MhYtDMv_przhC4Q",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creación de primer workflow",
      "duracion": "0001-01-01T00:05:15Z",
-     "token": "7jgGPFxY9tkq8Ut8fvC7hfGkv44D72wlea2oExQ-Cmk6t65tSjgATW9q43a5Dnk9t_Xbhmv9thsR-YOLMZ3-Vpyuku1kalM1-OzSJaJDigcD_iQw59RT_W8dFC8Zd_qjlOGW0OAanzMKQOerXcLC",
+     "token": "media:kC_icX_E7iMoZFLq26XmFEfj51jGllYZykIH9G7lpI5NJ3xnv23-caDbBo1fYzQOPD8BkX241TvbdG1bTaoLaFe268mRkqh4AfG5tD7QfogeZKJ8SAckH10yNJkn8ouICCDWtl7l5flD6W8fOjsx",
      "vivo": true
     },
     {
      "titulo": "1.4 - Generar un workflow usando IA (Github Copilot)",
      "duracion": "0001-01-01T00:03:19Z",
-     "token": "h7d9iip2uHop6PoCNqBakLkQ8F3TCA_FcatLV-eq0rngiWdAYGPDAYkULisj34cYbSAPpHfzJBJ-RjmSz6LakF4b_l7x0U1EWuUBH69vvZgsqpzQHeBNjYNwPcceNq8VPrhFDk0QvhvL2MybEw7t",
+     "token": "media:1gdUasIcIrP4D1uSkLsYYAhm3UredNPKDtODkXtafd9F3_lfbqtlPVJM_X2kCM4wfi10Xn_SszafXdSmMSHeu4OXi9oAC2dCtAfB4Wu4yTqXZuVxxtSUtvhdilV2ku_LZPLsu8I1RaezmU_Z6auf",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ejecución manual de workflow",
      "duracion": "0001-01-01T00:05:17Z",
-     "token": "HJv6d_i2GNOH_p6joey9hmieFF4Zlh2Xwbz2f5sy8YGAePOttkMa5Dyputl_NlT6FxncLtMD5BA5BcFcaDY9O-w6crEIVfa0cfuBbygwm_WFN3EWKyH1dDCUXwrv-biNjedFE5I4y0G5aQlzUtBm",
+     "token": "media:cf_rC4Rrmi-oc00Msw4qg9L9g5gnYfHpXwmhKfxrcSyb6GeO5urh7UPYjjjFSzO7wFDZluHbHMEToAjyikS6CNkfju3Hn_mMMA0PEohEeLMumjMgA34KMQ-A-ivsqDqxQf6tTKM_iiv_kkT7_t_L",
      "vivo": true
     },
     {
      "titulo": "1.6 - Configuración y uso de Runners",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "bjcdafyoPL0UOSYOYy99MXZ2psnJZ7aQWMI5cHP46Ax3E0d3l85whRjGIaPONPLUxe-SLP1BRh7YrstOR0ILGQUt2KKXSArtj-ekHLUYqtXGynFgmcgylY9EX7wFcLW7onwwYFHktl4hJyeTiM07",
+     "token": "media:m_sc9LRdY4VTjlumBDcJgA_E8XD1Cy3K8uHEXTbKIGaNoa6S3U7cAZ011Ek3OfUJMEF6P1AM2VEFPIv9URPOpRMIikpk8RnUUjab5pc-lZcumwHATkk2CGsu9Xu0MB3kPQFmm8qT9xU_3dvDcQ_G",
      "vivo": true
     },
     {
      "titulo": "1.7 - Creación de plantillas de workflows con IA (Github Copilot)",
      "duracion": "0001-01-01T00:10:35Z",
-     "token": "zrR4VhboKlb_XiZ1-QpKS72R2FiWHSm9JdI4XRZNy4h0UYT29EjWzFukdztxqAc7eKMnTPqgKEdWlMBVyJn8X2kMePdaIPRhJIcxvwbO5h3TKmvTp1FcA28fuDwp7Kaf8ljeUHB1k6OlAOT3tfBF",
+     "token": "media:KvLnq3Sd0kptNvCSOvc-3ObykywrrLMGoKR4OKtcXbJVy0G16DmvMA98rbhBwKtN7iliO1oug_cEAlNYMIT_-gWbs-af7SrK8vrwM8q8qRMsVODaav-TjL-M5VnOcNl18BfPpFtRTCLVk44wQtjZ",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:50Z",
-     "token": "4T0A_5xqqy7jLOktKiVzM2b-zDTB0EFKj8xA3xA9fvKdI7m9bAReaq7rbpZzFjohdXp8wxW13MKQa4782ybze1YBy59mGpoGnCEL4l1taS0dn2-7f_Tx4eahhSFB_m8RcMtZk9cjeLhU6T-i-ipa",
+     "token": "media:8HZISMmPfUYBXHRkUXGT0uCjxmEH1aFawLJlTBZk2tNbaeudLnRiI9iW3yASLxzfqrs4fMf9gV4II8yASR3J-OMU8EKScjX9c9zQRdQ0eb6QtUUWw-jcnYAkSqtKCftZeD46sgO25mzhwoRxsJl5",
      "vivo": true
     }
    ]
@@ -69,49 +69,49 @@
     {
      "titulo": "2.1 - Eventos comunes en GitHub Actions",
      "duracion": "0001-01-01T00:05:57Z",
-     "token": "02j6KqyGDX2kGwUGFkVV2ryqCCig5KZd-q75CeISYo5wwbLg7jDuP61v50BMDVArVTTud8RvzXGNvCEJbMTA4ovimYitJTlz49tZz4QZrLJG4i7CbGaOGEeOHGcY7oZZ5fw430Y1-t-U8G4rdGU5",
+     "token": "media:xzYOcbQ-PxUmLc9Pk8KwcZwRRmIy6lZKuPIKQNs3vkztqZVYKHOeZUfio0Q_FVCmn5Iyfm8jlNAfDpkkbsGCo_k2ar4KWH2IT0DOF6XTd9uV5_WvJ36QIFLFsmBmBZn-tffj0xGzzgBEkb1ME8Ut",
      "vivo": true
     },
     {
      "titulo": "2.2 - Push y Pull request",
      "duracion": "0001-01-01T00:05:27Z",
-     "token": "8e6XnwfI-OEPycc4M2wEtA_OkjabWAbCvfXKZL7W-L7bIH_Xp-NFJvzvAoyKwoNKoIKmh3q8F-e8foiJ56AECDuBoYZXQoeCionvqVR1aBhhWtTSQ7-kYmqPupTjUfqLoSMiTnAiV0Tvy3Frzivx",
+     "token": "media:3sI8fQpjqXgj9oCvWuybmV7QSS9IIASoo6xWojdOb2o18vnmQX7z0_ChKt6wyw2frs_RLFLWUwUSkbRn5rye8fBNnuG5CmtSHJMadFe1ypR217A5gN6jyFrARF92c3rMQKYNZiDrvre12qFQ2miw",
      "vivo": true
     },
     {
      "titulo": "2.3 - Ejecuciones programadas",
      "duracion": "0001-01-01T00:04:28Z",
-     "token": "03gRSTTFujaqwuJseWPlXDHqssLNRQwAAxn7Nt3iY_Ome43iiE6rFZbXL7f7LlfbcqczvRDUY1naKJdvJIasIhscPm5ShqSOg3aY2U35M4F6YUeSSj-5kKibsdJd8ELYKNrH2bKxZGaNuVGfRPDk",
+     "token": "media:qw-h5HQ9bLGcuzEA81_zZwBPhVQCgohhVAwfQj03ODIXq43t3lUrjWNhe4RgKL1aU8YzieoXK4Ph2ki-ZL8H3S378kJZjEgnrAq2E4ZNBWlKLYNf7Zqhj6qCoyoUVqBG-ugamSuo5VlNdE9-rAjI",
      "vivo": true
     },
     {
      "titulo": "2.4 - Filtrado con Ramas",
      "duracion": "0001-01-01T00:07:03Z",
-     "token": "8C8t4p6u3DNWT2BWzvjeE3B02-oawQRY1s-Fx5yosXjMOuQPbcChH35SHJZ5ubKB9IZKAnwOKd3ROiucGu8ER2ZaWIBNXQho-negny9XN_VvOrvTxyuUdGCUnNBPSihsKDYRrv3JtnFrTjwwf4O-",
+     "token": "media:OLwSM7Gdn63hEHbB4KdgmWmv9GQHl_oJH0zuYRrx5igRki4b1noHeFmQabC0cgMm3ZAWBunCAEShAYH00rmBMlEY1nSApxI-fxEeW83jxIrwgdWThRHONKEfgOB31ejsiqO0wEjIAk2ddk5V6ww7",
      "vivo": true
     },
     {
      "titulo": "2.5 - Configuración de múltiples eventos en un workflow",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": "4SXq8fceXQb86_Oqu43nQXSIPgLQNWRh4yO6Fp0e5hnHSGZ-EG9eF4bIxg0HkLeAjjciUUJfkprzpmK8zNOZM6iRqdG23V-nJrGXr_cO5PPr6bKr2BwgyEuLqNfGNdfsadGxbwi82D5BHbM7CpEg",
+     "token": "media:u0Bmagklb46Bd_bU_f1BHu-0wU-3Vp_YH1xzprvOJftmqF1iykSy98HIHHtTW-Wv7eEywf0VGvAbOI7u39V6qYuxE56Iu-FsLz0Zp6pAew8gEDTe1hYtLP-G4nNgd-2alpmmcGPz9JFuCEJlwZP0",
      "vivo": true
     },
     {
      "titulo": "2.6 - Uso de Copilot para sugerir eventos y configuraciones óptimas",
      "duracion": "0001-01-01T00:04:48Z",
-     "token": "cqswKnly-eG4PnUo7HkCOaPEr883F5hsz8KtYBkr0F59CdTQvgfYVbbEGdWGPPQWh-z_NqNxa3oFRsyxVY260UIby7aJo1RFJlnnfD9nAKS3BVbHzh770nHoNztVZKJYxMfjOGwN6_FZqt7TsdaV",
+     "token": "media:o8WTkMYSM60EQdYciI9Kd7h24og_Kj3277h_tJPjMG0RJX6YjyvtNemL6Eobsn9UavYVeEXgwQtewVsHikkOow48Ci2fbxEI4c9iJtkTVswwMQ84vktymChnHYPUAFQkpeuHQ5VWKvafIdqHGKt9",
      "vivo": true
     },
     {
      "titulo": "2.7 - Otros tipos de eventos",
      "duracion": "0001-01-01T00:05:39Z",
-     "token": "SjN_g3fByKIMkxFQIGOLA5nDGldPcS4gCR1LR-i2c4U2hWA71axeD-rQAAOwb0Znk0yx9CM3kehLISTeDXw0h-sT99hf7Z_hy5CVAXtXEA3pHIB7akAc2Ue5HxAKNKPqsz-Or9WZJRuymTzwjGBJ",
+     "token": "media:ZAyljNUeljfhLotp_LtoLD47cb3B9sbTaKQhb8PiRj8gM0iM5baDyiEh08rgSNjvmoQ63sh3oHKfaTXVt_NM13FNmNug31nMBZH0V5OG91R7J3Reo2-lIzS0ElNiQchX7ItkjUlwciBsjQlB6WwZ",
      "vivo": true
     },
     {
      "titulo": "2.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:30Z",
-     "token": "okLfneQm1EjqsZsnV595yfM3vfix6MFwWjNVD0OQpNkcaV8KWFQP4kQl8f2eTsBxvZitHFYeSSQffTudT69oh0VcgWYkzSv7zZqbjVwZ2ZI5ieX2ECaJnygbQnrCdHoxsKW_mdyhXhSN1Quicajn",
+     "token": "media:-C5qND4MMBj_uwf98wYtdLdKAyCKfdXiXiav8aAPgRMBPJRJjR5IPhp7tXmjg53wGtJdEOkFfA8UlQofDdzYoiH5E1JMcUycFcVDr_WR2BE6AXhAFijZ2wElDXHTRtxHaNTj7ikq2ACL6iIs5gJI",
      "vivo": true
     }
    ]
@@ -125,71 +125,72 @@
     {
      "titulo": "3.1 - Ejecución de scripts",
      "duracion": "0001-01-01T00:03:33Z",
-     "token": "de-LIUN1yvWzhUMmC1myR3k5pAUdB8C1puCX8-fOQmYMLgC3wW_t9UPWvyqsgwH8sEbXh_ClkyzZresVKFQHt11z8q3t71VbrQ4ljJVci_uPBuBsROUQJDlhkPqwva2CsFBk5NRDRrd5ObicSuhl",
+     "token": "media:QGruG9D9caMTxj_wxGPhBwEYLt1PAFEi51Nqexw7c3ozqCjB6B0VUx34ZQCVxE4XGV0H82IXmqLQAn5dtP5ycYtCh8vBGlUMm8OZnUBglRhlSZTNNwB-xxrYZs9ieOzR60DaHOXuu6qRQEnDhXU8",
      "vivo": true
     },
     {
      "titulo": "3.2 - Pasar información entre steps en workflows",
      "duracion": "0001-01-01T00:08:21Z",
-     "token": "ejLRPd5v0CBTpu_svn2eady7P0-XSIGTHQUcysRxpqgmn3RmpEaKc2_e3MBB7IwP3BNZoeUGwWuRG2rSVuoV2uI6QKbsTV77WNZn3MiAnFQxMTMpr47V2c6fIfw2vYlbOByz1VjrqXfEX3pzXBna",
+     "token": "media:NQrZPEj1Rq5US-ghlvAjk3NB2ng8We5lEGpxaW8ILsyYfHzRwICWvUdwZJ46MgZDs7SpMHoUa-2h3HRe-sleqbzKFDtYv9oSBlJ7VZ9CB8hJTOxUxiQ7jgtyMkhgOK7ktLrvv2KOWqRL2K87l23e",
      "vivo": true
     },
     {
      "titulo": "3.3 - Ejecución de actions",
      "duracion": "0001-01-01T00:04:42Z",
-     "token": "hbMMNktUwK50Jkr7K41vQ91JZYDYzx755TO7_3KHmZy-CSj9QK5Izxnz58OLa-eqMep4PqmIEXz6M8v2fpgCRmWlE-XUQjHdkIF-POSbM12m8PluQLM8koS1z8w4aYJiqkmTSuAZdO818wFOPng1",
+     "token": "media:fUUu8ULJW-m24QpUwPTNRxv6jUQ2CD_0r-wSIJQprvBkGlj0jLEpXKbkp2R0m5bUHgB6QQH9vwj-2NVDNHefTPXxncjU-EOPK4xuIjtAgEJM2O3EC-II7AvoKhnKv7E-wwxLSaCKS8ewScs9GOya",
      "vivo": true
     },
     {
      "titulo": "3.4 - Creación de Actions locales/personalizadas",
      "duracion": "0001-01-01T00:08:07Z",
-     "token": "SIdNst4tr0UCKQN6jKXQBIOqherR-0zLn_y6vwCAvvCb6u078xze4ZJqXm9sfDPtuPfWyKSX3zJ1rUJd2s0lINvbsRgzDFmzEQI2Z60v8jbew0WZWmhfX2HK6jpFVWgkv0iyKWZoC4AGODzi_fnK",
+     "token": "media:0VEZ-jgOEULCUpsN816VUmHB1o2RBAJv7ZxLBxh0ynrQsjrobxiHQREdoXXPQbjFDrZ7q5nKI_U3VUgohHhHvyCBUpR6fha1ugy-NHhPU1cXBY2VoekCaXEqIIVIexlBqbrCJP13bKk2TPv_QEl6",
      "vivo": true
     },
     {
      "titulo": "3.5 - Creación de variables de entorno",
      "duracion": "0001-01-01T00:04:51Z",
-     "token": "jz7KQYCnWEynn8rAaIoR8XKQ1C0VcaI1GprxVPS1A-PqQ97wDkhkkhz5fFvmyKYGXcfFNz6NKh45h7rtKobWgezQqqGHa9ySWrm83Uv9vFs_7jIHvfLQYj31z4a-sNhBINjYpEMzwbkdLwiiygtP",
+     "token": "media:wKzHQkF_5bzhs7uB2Y9MtqUmH13cevZGYMnnGmMHxcGYe4rTfHxpN4RX5khvYkIPDFV7tgK5l6JyQ-_g-HziOp6oBQlH99SL5PEHhKxz3kNGFx0lK8cJMmSTFF_u2ZFPIJ3sJHk4sHNVb52Shrh8",
      "vivo": true
     },
     {
      "titulo": "3.6 - Variables de entorno por defecto",
      "duracion": "0001-01-01T00:05:14Z",
-     "token": "zlNTrkhtwXDqsc2fTDLglzGtIc0LFhqWM8vt1NXJ1NstA57pCtVgnLIGq1b5C3MUcLjaMvw7cm_j7US64HZYpBkxtVuWWUF-HM99twgCx-sLUQ2JvrBNqyNmpYDybgcATBX1iceh-ana4GI6Kp0s",
+     "token": "media:-ueR7EUv_YXvncyaEvxdqFKsnNsC7XvCVaEkfimR--qkILCsSHZQ4brYo1gUi2vt-l0x83r2r-byTOn0v7AylzlDrvrIKcNNV1UiMOvwjhie4PZPaHg0jcLnp8dV7BDhpXS8KYHOz6PYxOrihNY0",
      "vivo": true
     },
     {
      "titulo": "3.7 - Context",
      "duracion": "0001-01-01T00:02:45Z",
-     "token": "1vPqj3sb87UQorUpoe1vwPDRDjdDhkAufJtGcL-oSf7aRloKNJ2G98KO7FFwLoL7BbD6BNdWYdvXQXt1MPl_91h_pXL2FwyvMnx0roqpW73IHDgMQsbfGq0ETZPMrdY1nQAb9ttT3SWOD1qBhM4r",
+     "token": "media:1ji6Ch2TJffHy1F0Omxd9xi368ohuYl4bosk_lCcViEF3jv_BmOwW9r0D7RtGAkJAD_NQfjMQGDbeBBOl89mCJ2AEX7KrQi9RrULm_OiZPloHhiBepu_NQrY_qmJ5nbN5Avlzo5li3KNxr73wd5c",
      "vivo": true
     },
     {
      "titulo": "1.8 - Secrets",
      "duracion": "0001-01-01T00:03:04Z",
-     "token": "vkv7blyONXonCh_0veznvOSDtSYaEVClTLvaIbEP02TV7KH8XyCMNm28cqIVakCtIQFHMJHTDF5mr8-p6oIDbtQ3qtzBtKDwfxK3hxFWZkMlIz1HH8MAOKjEsKrEegRf2KqlF6IVk8h8AvdTQTRS",
+     "token": "media:D1q0tDb3eredlAHhL7aZmljBxq2OSGyeqL60AP39bwZOAxknXTbnJb_X1gHEKpBaIiX0jmvXMTx7gBMlOyt-PWF2ZDhtsy22WDjjDVPWOivOJ0tAQSAbrwMQB2beg-7-5W3813zs_gyrLiyu2U4M",
      "vivo": true
     },
     {
      "titulo": "1.9 - Revision de Pull Requests con Action “AI Code Reviewer”",
      "duracion": "0001-01-01T00:05:43Z",
-     "token": "Fu8JQab85zp509lnjhAZLirgFe4YYdc-IbyL-31sxHyhhWYFyhYnMRIHYQ_3JwyXe0mc7PnAIV2n0Ip2hSLS4RpizI4cb3xMaVH7TFvuqF0jENiHX7QdZqWHmKN8ctgxXCU5zDze_cGl0BG95AI8",
+     "token": "media:cqZFaKSR4FG_VkpJMMvDHpPy3fztnjIJGTA54JCamHnPSzP_wYvR-BEzs98scvR5bXv0XsaRvHJoQcmgxdKBuI3U52m4rt0Wq0kIfaIMoHZKz6dxGRGxmi3De6xX_vCIRLDXEplditGIJyCsZ2Ov",
      "vivo": true
     },
     {
      "titulo": "1.10 - Finalizacion del curso",
      "duracion": "0001-01-01T00:06:10Z",
-     "token": "Ieo4RXeiND7p0qOffHMZl4u-dWy4bLhcwkwRSNsoHTcE3MdTiQq2ZGLY284ZP50jI6Ym40Zuzmpa8cpzLCH-StSiQWoi_PAB_Ayi1ZELCO10wphAZZxtu_6noY7_rXpwvjORWXvpK_JfHpr_hVfh",
+     "token": "media:9j2KBbAZiTZtGiX65U8xFVTSzx6mMx4vSSVLQAJymoOal1NJruo-V3Y5B2zDd4PjI2kvJ-n7QlyswWLHFtuIlG8N8rTGlTAjvPLujFIedVC8jWhXi6CbZ3ZRP8kC6v2WijiU22EAW7DTIkaSw3Q5",
      "vivo": true
     },
     {
      "titulo": "1.11 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:04Z",
-     "token": "Nok891DtWhimU9fJN-cjoQteykHfeitzYWlSsvje2T8nIIue_imscDGIgvXEdyCA99nRG4tjvm298yQXEPwVihZ0_zufCiu9YXQKpRYL_SDunxVwLhzdJs1k_zbhh5TW2iXrbemSl7l4C5eeuPyT",
+     "token": "media:sgHIXuzFkkdqzH_ipum7HrAYYreECb4Ja7DSQw1YFZ_C58ux6ZTt7y2GC0tcqixWFRBXU-Hjeg8GvjSTrogbYgz0fiVbDcyzFVykdm8yWzxjnj6oKlJ_JjGBjQs6hUkcBy4H4NP99CtP-mxORFiU",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-08-20T12:17:32.258965Z"
+ "creado": "2025-08-20T12:17:32.258965Z",
+ "pendiente": false
 }

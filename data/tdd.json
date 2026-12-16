@@ -13,53 +13,54 @@
     {
      "titulo": "1.1 - Introducción TDD",
      "duracion": "0001-01-01T00:04:52Z",
-     "token": "5B7ZTIqlDV3HaVnsSgEw0z89w73_Aw8xC9u4BiDx-pyrWi4FPyxpy4_-mRIrOFX06qi3zx1K-N8FrQ5yYiTZ18cW1-y699myXtaAvrUhv5D1FXr4PYeYdsUiwmu0sWYE_xk4",
+     "token": "media:b5p72FBUFFUeR-VxXq70nGnieZSlftz0sSSQKEOqf_cWpQA7KyXHSfFessM1KzEwxMJUDSsByFkFjDlI36LDspz_1PXOLsHilz_No2dpUcrBQH5X6rgiFA982JmVllHqZvEF",
      "vivo": true
     },
     {
      "titulo": "1.2 - Ventajas",
      "duracion": "0001-01-01T00:04:41Z",
-     "token": "CIsGkYmbpKLHqjA8vCARDcwvIkoxRcNFMFsTeXWC9iuY9Clv3aj0t_uJrAG6zR9IyjVhJCCnNDtg6DRmP4lqawayjhx5JAeU3sQcdO3tzTtfU1JjvCF5-cOSoX3osKc-vW24",
+     "token": "media:zIQs6oX_78nqN9M8BODIa-B9dmx2CDnGiwACFmIhFUnCrNLwiv1zpB7W57QZ_Z7msAUkq4UKTiIj82F4R-eVrHgGN2aSaGcgTmuW_AL6gRLlUuli5TG8Q2qVxTi9IU26sFmu",
      "vivo": true
     },
     {
      "titulo": "1.3 - Tipos de testing",
      "duracion": "0001-01-01T00:03:32Z",
-     "token": "yEU2TyELkL2c4_-GUokB5C_tIYrh6VJ47kJkBfHIFKR9hjRihNW9_HdIu3_ZUr0bUli4y1F6R_is2gCTGn71nGtTy8Fi2tLTAfJeZkuburTACRdJN1udxdRaNDWLxYCIHbPS",
+     "token": "media:g09hE0pwB6Pc2F1liiStR7ZnDzgH423U6S7qFdyFKaVXh4ElrsQlC21ltAzTW7J1OLEpTUWs7HUTm8_9SykvQtsu9zo-ZrHx8xy0pwudqJOGETVts4AzGr-WO6XzhccWbNQ9",
      "vivo": true
     },
     {
      "titulo": "1.4 - Ciclo de vida TDD",
      "duracion": "0001-01-01T00:04:00Z",
-     "token": "ujG-uU6Q-2c3UVmXsRpqKgWTCAX1lYCm5wTKIDxgJDoGpjKoWvyfNxSrJct9o6QJu-cEy2OXDVlZ_HXI9pS8eEsGX1gL5yYbshLdAoVUJKFkQUM-rl1JwsUVDvP2I3dGMIgR",
+     "token": "media:ylkeUc49ElR8_fn-f4BBSazQNsv2vm07rpYOTIJU6OYZ4PYQ4fY8oO1xHsugKoffCq0w6leBSoujuiHdLm-4kD0U2XxtOPuPbFOWysQdrCQz7fIhrvViQUDm5SONrpu0xr4A",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ciclo RGR",
      "duracion": "0001-01-01T00:03:00Z",
-     "token": "1aEQyVbCyL-gZXXZewHK4lJt9RrmQFunVPbwzmP19Ah2rEJ0pEKL5H14GHIrU_iC9l_z-WKwxPdTzD3N2RATqQ2RnrGO9K_jqDASb8b5Do3YlqJlKBjiUmR9gY_qnC-kTKcC",
+     "token": "media:Q7XdXoPJxsptIbpjJCh9b-tX5jiDGBmbRuxS0cpzixouwblK_-EdG1wuhxPnkOoZ0TXVeDnXvLYmraY4IMAy6sKCvFSvndQwndpeXGtDtXyeumUhMG5iDdWPzK_EVZhdFyR9",
      "vivo": true
     },
     {
      "titulo": "1.6 - Testing con Go",
      "duracion": "0001-01-01T00:09:58Z",
-     "token": "aGXhlq8ZtHodJXWaVTpiwBO5uzFvgWPa5m_bhQIN6fBn3gmIlqPrW0oHOg3kI6nZ_bA_co0AQw46HRNMFp3BTXTB96tCdC3JZCbW-DdXDRV1A4GYUhq9brBPbZiu-Orf8TwO",
+     "token": "media:gxhjgUf-2Z4_jAJ5lQr7HKATtYV5VJX7rYgqtn9Z0N-2z7Yu1dC5CJwW8efZ9k3an2Xk8A4SlLgtv8SxImuVsG-IIvHoNlyb0qYOpIowRvDwvDweQxyJRGlzNUFHWeCC1eks",
      "vivo": true
     },
     {
      "titulo": "1.7 - Demo con Go",
      "duracion": "0001-01-01T00:09:25Z",
-     "token": "BR2ErtV81FZpMLjCwW31ufSMiJr4oAnXTHIhmlnPZJxGt3pwFbkZx19JFiEnhTpFPchf5D1NrfB6Scl1x0EgNZpDrDGBpXNXJF2TvyBI5dpUGqK_0VsCQ38MPdZ40SLQ68JG",
+     "token": "media:FEmECCzzwFB1TylV5S0pRLtAgcJTJlGzpaZRcAWkB95SCFugXbzn79MdUOBqOQqAVKestuVqThNS0JB2Y27bnXzxsYJ39_7d3TS50aUQ89CB7XsoyAOcQK4WbNVT8uy0NWsu",
      "vivo": true
     },
     {
      "titulo": "1.8 - Demo con Javascript",
      "duracion": "0001-01-01T00:08:04Z",
-     "token": "O9iqa8WRYviRP9J5dk-cbvhGvwTq7N1WXEwCNFvcPJg7S10o7hyOvY2exFCrWJN063GypuUyqjwurrAyATpiRwPuLKAbOZlWSh41e_IbORFeQKCua6745zNl3SNI3NlVCqOT",
+     "token": "media:5pSVqzTd-K6a86md8b9d3-KU7TWrlm7_rh5m-T3TSimG8rNGI3FtqfkrQixjlOBdVMnLq6ZP-1QEW0mjJRy2Z6bKk-K8zPuvWyhrjU6JUwy5X3gF6jUAIUHOgggU3T2Qk9Dt",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2018-09-01T12:50:26.525157Z"
+ "creado": "2018-09-01T12:50:26.525157Z",
+ "pendiente": false
 }

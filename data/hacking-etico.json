@@ -13,25 +13,25 @@
     {
      "titulo": "1.1 - Creación del laboratorio ",
      "duracion": "0001-01-01T00:12:35Z",
-     "token": "tAbtmwTS5bjKXIYRwtA4jiUUA76b4z0ggmMWfKYe6oX_N22He9mcRJnT54g025CM5hD02GldjPyYfQquTXrSIPN5JJb_cG29AzuxdqCj8ac0C9Vav8lsodkABOQ1OqQsKJPCOzVaxFfYt6nKvA",
+     "token": "media:EJ67axZuZbNJLIOWz0INMj9M_osRsyE5NbpJ-C8cw6KXSXbX4keb5XMxHjEWtvXRGzhFr0e7Wp3xq44EBLcScFkkT9KvJTIoqiMD_zf7kDCvRc3JYOU2zjMuVZMvJYWvq8Zi9qFxB7dt2Br1NA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Identificación de servicios - nmap",
      "duracion": "0001-01-01T00:19:27Z",
-     "token": "KfAkP24kyMz5hWIOd76NkXq6W0V4G6EqZD_evRLQ8rFz7zhuJbUcQlfn_1BHBMcmi2tpjRCUdUJ7aXb2mq85IHD3LYdDQMwTOw3P7kUFj0dyUe67Yg8vlRWxBPAo3ToMrzEHo0XB3ONhvbnPVw",
+     "token": "media:LVuw52QQKHVIuepqeP1q4Q6gVq5Tjo7M8TeHS4r2ww9PIJVQpupQ5w3uNApRnsGTs-KEw9RtkL9XtkA6uTcucUiOs44nJSbLHTD8BZ0StcS4-KHXtzPZWv8CfKxf8x_bZXR69iomJ5eeOV7Wvg",
      "vivo": true
     },
     {
      "titulo": "1.3 - Reconocimiento HTTP- Dirsearch/Wfuzz",
      "duracion": "0001-01-01T00:16:31Z",
-     "token": "rKOa4O0PAQ_TRAqQ1XFerR2jIJSPs0MoMGfhoIIT2R-yPq8mhrU-02Okbpf93Ajx14sf2BAR0V9f2-s4P2jZeDa5CL788wlV0CFarXpUJSlE3tsqxiM18K3SfJRWlVnN6ZwLNq-K9KkmsTEdLg",
+     "token": "media:NROB8-LvhqQURlZq7bWnEC84ea063EshlRtXbs7Vz0yXsWoTvXoPE9Fjylc9gQQG5-aF7KtTyfxyuSAG8ECAJ_2DXbGpG7zBWoRd5FfsZ6hZDyE2Vl2pJ4djHpPthtFVByun--Ss1ThVHhUwCg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Análisis de resultados ",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "EmKZaGlqbNwYd3tNWV_vrk2g0Zj02tJKFfn2_iT46KriAaW1gCS-nYiagAWuUmFcim2SduwdXnR9J1SNTrsfcZX07MyU7kajO2WP67NvDE6SfK7GFMIjYhZymzpzFVSgG2OSq-Et6ZB39NBK5Q",
+     "token": "media:dQPXuSWBWXn8QB5EHT-8W1v0KKGBO2_tzdtiM8XYKdNZ3-CHxR2R96dc3r99ez-CUU_-aD5ssOb5BMYSpbdNMoV3yRY6MMV4KHW8NW9vakbGjWKxNLxWRvxuiJX_clKmb64yeNq-wrIaAg_4DQ",
      "vivo": true
     }
    ]
@@ -45,25 +45,25 @@
     {
      "titulo": "2.1 - Análisis  de explotación ",
      "duracion": "0001-01-01T00:18:39Z",
-     "token": "4-XZqAgMDsJs_Yvn20YbcGilIH-Tsi2dyu_73ShTqEGggOxK-De8suxtJgjsS9W_M4qd4xzB5lln6s8PY-xUPRBsznSMMScoVn0ccPGmKC-hcEIZmm984ukmbJ_Jc_OJB15fWtW3jQMLPjVStQ",
+     "token": "media:I7oX2GQ7aU-p-EdgiFrFdLbXXl0xzfe0vpaPecg2zykJDmLnO0Qc9oxGMAHsa_i1GQYYgXiiS3I3dZJ152bpU769KNtHeQny787VDnSndyvgcnNt0uWn3wtbX7hsDS0vdVvWJ5Yq1jpTk6xRsw",
      "vivo": true
     },
     {
      "titulo": "2.2 -  Explotación de servicios, ataques de fuerza bruta",
      "duracion": "0001-01-01T00:14:15Z",
-     "token": "DA3sKgciUnI88DXA54wRy0bBsRkbpkUICDQ8aWgW1DCVIrBTB_3uDqu3LLwTi4FMSV6n2ju2U-XtXuYQvnl34wZVu1z1VSjBU2AdgZeH1akn502KtPvet7lJ8UANNZ3rOoN0V4ITN8ViwxLjgw",
+     "token": "media:pNu18thxomtZ0A2rqmXdj19h4FmEozvguntojxne62YXA1YusF5OpqbJUgzTX98gpM1_FpHBRKcGPMwCG4uRLrtsjs-o95hHAWMSxrX8tD8GYWMxbhQZlUmprsNE5m1oiISBudkfiB-SiXkR5Q",
      "vivo": true
     },
     {
      "titulo": "2.3 - Escalar privilegios - Linpeas",
      "duracion": "0001-01-01T00:14:42Z",
-     "token": "vb_Dp7j0PKLuSp_VIEnJ70WKwoO1HmYzEvvfEs-O0pztrPkniRVplftq_MXvYFHBsOr-Sf3RuZ7l3K8cC8UlJVT8_Tio19jVCd85p_XC3MpzyHow15XdzmqC109qNw7twlOqMiBmvc8MZEuoIg",
+     "token": "media:yPtHn_EeOaTD6KmL3BG4p_rsJhdZcef3lEwB4RMRTYQ0YyM1ukJ815NjVZ0-WOw_nLb5LjAF_QefqpvV2T7XuVo1P2ZE7iCD38k2V9l3Tgy2S9jOvICwFXHZWg_vWNTMjLRsMzoTMs72aN37GQ",
      "vivo": true
     },
     {
      "titulo": "2.4 - Post Explotacion con LXD",
      "duracion": "0001-01-01T00:13:50Z",
-     "token": "pt9tq7m01vWkKKnjYrO_eCjlOFugrin0f3foSdgDljpTsxlrz3Vx6S9MyQhClJsyJkHyQYgmpeSg_b22u8fVquiphvpYNaOj3pKR5L1X8Uc1z_98AZdE4MRmZiaQXdL_3bJByHzQtnw7DTNOfw",
+     "token": "media:WQN4LK1_8K3i1Tk30sDYwhhkMkw3qvtp-aGCIrjk8Hlz9xXMbUbMebXXKCwiWb5e_cHOAG7qF57W15_hz-C_sjpSlxokFl8IZBeYZY0SG9Q3sbF1XwuA6OI99iljuyNWax9dYplb7ngi5MA__g",
      "vivo": true
     }
    ]
@@ -77,29 +77,30 @@
     {
      "titulo": "3.1 - Reconocimiento de servicios ",
      "duracion": "0001-01-01T00:14:10Z",
-     "token": "8iyLsMVLTvV0y5FBCSPK6UGoAXHkWue5vonhLvbweS0bmw9SgLiua6RakMmBvVK21LLEItEBdTuvnrxUQiPivkIkpeFdyIDUMqKFTsP1_Ksoj4Der4ovu4OkBvYoApuM7nTnsa-ds6ndJYYKBw",
+     "token": "media:5uyHmc4-2aIBKaMLMHMHoE2Wm5wtlTUgdpTeJueCS84trBdBG48DFf0WddLVopPraHRtAULviC-DIWoSLFKyWh4h_on3QCqh-sz36Gq-zVs5PROstiCfYD-ufIMxGPVHeULXkHi9_J-kMezqbw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Explotación de servicios web (Parte 1)",
      "duracion": "0001-01-01T00:25:08Z",
-     "token": "95dQyJJd1x2oDMtzdXuaol_2nZM52T5GDerybywF0y5PJa8q1t3IG7L_W87R_uzzy0ghj3bLSI_e2x6w-cP-OS5Yxj7GYnym3dAn_ZkrYQjEAgjcw3nTeJtmBaRwYNe7dm4NxWDzpYV6cnSJ8w",
+     "token": "media:Xvew04ZNLwskPX4LB-N4u1Kbp6HSCU-Nt9CzUGMjAcomi6CohZ4itUcf4EEgJpRMa6Ytj-AaZffSSjybuv-Xe7OYwu5Ca88K-hkOQ4FiJjeDoCpkaRKoB0Zkr45Gvhby9oQkndQVal9SZbmjQQ",
      "vivo": true
     },
     {
      "titulo": "3.3 - Explotación de servicios web (Parte 2)",
      "duracion": "0001-01-01T00:14:32Z",
-     "token": "VrD3HSSDJPJ_-qe701X34wj3uTkAyONpWlDPhnnoU6yUCOnwP7F41RHvejYHHbKKT0pOsiGRiPqTdwZIUzxMY7FCaIok44zVN1ml6bCB5HE2pfgJkrAO1KIg6Wwj2WXTwPgWTQ_ojHEOaMMbtA",
+     "token": "media:KsWF0sZwmKlkmD4p_SgBWeVMI6fu913ItISpX2TCVGMmssCPiKCSbSGsbATdH4LKfKTHE0DS7sSOlzzpFCh4IIZIafNX7s1_Z3vnbJY4gkWLiEsnjSWK94UeR-AdUyzKJtdh_uVnf-tSnWL0gg",
      "vivo": true
     },
     {
      "titulo": "3.4 - Post-Explotación de contenedores",
      "duracion": "0001-01-01T00:13:26Z",
-     "token": "3qZ_JLk44wHlmRDKFEfavICdW0WYKLdbhNa4a7KopNJgTvnEWBR7QXhscRI1LJy3X35sYxMYFugN5KPhONzcbhqgNujg-el7HmZmN99VVycupdLu5w_wr_YL38aKWy2Q0H4cXrKZOC_VKWC9_Q",
+     "token": "media:r7q1nEhnoy0KhRrks61ZfuEfE2Z6seJ2P6zLLNouJhErwspinwNMXENqh2oXArRYOfu_71Mn3CTqtLwZY_TGMo8vRhC80zkmvSNHt0PsCtgIZEZonljC2n_QO6WhvbJ5__wVnLCQ0mDorecRpw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-07-26T21:24:41.528763Z"
+ "creado": "2022-07-26T21:24:41.528763Z",
+ "pendiente": false
 }

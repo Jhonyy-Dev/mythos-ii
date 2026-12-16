@@ -13,25 +13,25 @@
     {
      "titulo": "1.1 - Concepto",
      "duracion": "0001-01-01T00:11:54Z",
-     "token": "q2AOrDikvt-FZvNSxKjSwsbCGecvwL3iqLPfM1u6frN7U1kk-6U2VhQn9Cu8F7l4TQi_oJwKM4FqT6C9nLN608YLzAwseYYtruyFDDj1kMUQBuz16vBeifDV10kKDnnNWZnz",
+     "token": "media:LO2pIWOW-e6yVHQMfFnI6ws4m6jtjynhpwzPnEa-FV6qaL-5FbR0Z6gZUvnP9NYGHyio0fnLVKXfmbfPgfLvFEKVLggQ9NSIvmX6DSL04MpvzaBjRbCDvrvZbUHInOmG-UT5",
      "vivo": true
     },
     {
      "titulo": "1.2 - Viewport",
      "duracion": "0001-01-01T00:13:34Z",
-     "token": "CiJLBqiTbcAEe5wizUL4tQndF_PPJcXv-nqsk6R20Q9CDqoshkyoCLTyChYpi7F8pOF9RmV-2K5Ot0rBwSCtR6G7COY04erlS6UmEiRTvETY1Mos-gA8Y6MyG1NlxXWiu6s7",
+     "token": "media:yVwB059Gnpa8nFajAXqZMPiRsLDFyApmBKFnhPnonAdswL1ratIsMiYw1p4IhqICN51AkzgbdEmfJku7cWQs38iIGastqXll4wFb9tf8skayHtOfIHcaJTMYuAVPUC0YziCu",
      "vivo": true
     },
     {
      "titulo": "1.3 - Media Queries",
      "duracion": "0001-01-01T00:14:10Z",
-     "token": "g22xcXAG3UN3WLs5IKqf4zm6nbVwszT_BLVONhoJEsDFCsWBnuzjl9JrnOAJkD10ethkcrLPFgqLMX6uMjhNIJpObPXbUu5x-GrypSae3KsnXe1beNU5gBGgyujpgDvFEPHI",
+     "token": "media:UKdqkgGSAj0Mt7IQ1dwNckcNzzl9gqxEOXG4UicYN0H0iQBOPr2yaST73boUlGyQvEBemjxTwwXLO9ntn89TWmlBozTyL0jxC9vhysjd9x_iCHF2yHCGfXDFYB-kJWhLS0sr",
      "vivo": true
     },
     {
      "titulo": "1.4 - Metodologías",
      "duracion": "0001-01-01T00:05:06Z",
-     "token": "DHaE8hEcfON4s4wma-SSbElrBukMrkjbiFFF6HjDFbFrlzQkFL5ceWelx0gM7ojOPWTDSsl7gHrI9I_5UyFDLLEvtvFJwF2Cz_EfnwY4hId92s2CL8stfXpN5t3Bc6LmHoKB",
+     "token": "media:CY-RURocxCb7oe_TPQpNzzHG9L-bUyro4khjJgrKKmYhZF84FseUzlcAhMGwo2T9-RKUg4Zn187TAV5svL2KAnQpVFbWMBMQphIGnV7zwPyPxXJpP7M-6rjmCX-gEgicjlCd",
      "vivo": true
     }
    ]
@@ -45,43 +45,43 @@
     {
      "titulo": "2.1 - Unidades relativas: Porcentaje",
      "duracion": "0001-01-01T00:04:12Z",
-     "token": "RKdTGdU9HuxQ6SqQQwlHzkO0hxHPFLGNGG3aJaPjgqyDTKAWAB9HppmLgrV8Q8njMd737LVvV_aPPHaOHW7DxnyJtC5bDiZZN1HXZV--wkLZ5njEmqhW3_5fuO79BlH_y8tl",
+     "token": "media:SZ2jRrczfXsI3nZ6jG5k8rUIwZv5YSJEGLpwV3aciVsuilDHfA8RUJGB3fKS0cNKyvkk4ZahUdXxstZ22M-5pt9JAQGafqxgo78Z9x2esaBLO-b74tkIs5FjIMcoFyfBpgo2",
      "vivo": true
     },
     {
      "titulo": "2.2 - Unidades relativas: em y rem",
      "duracion": "0001-01-01T00:14:29Z",
-     "token": "LPey61IwQvs5kFiQjminsXI0SNMV52Rgay9Tavbe-d2oougFMyx9GKpq_XN331DdqoYT-71zYcgwJgGfv-PRlR5hEOUyS3ObEZzAH20hPk-sm-EoEF4MG2Odh4yyX_eLNM2v",
+     "token": "media:_7unMsn55eIqnQk9fC3szEq1WYi8fJNTD_YVho0dHA3WgT6ddwDPU7T3rM1rDfmwcoJFcBPPIn_5H8vR9BEQJwjsXh-WImK04KHzYL9-9qvcN14DaCnpJ6BoQJztrHXo0Qce",
      "vivo": true
     },
     {
      "titulo": "2.3 - Unidades de viewport. (Parte 1)",
      "duracion": "0001-01-01T00:11:33Z",
-     "token": "chmAaUqdf49rAGqWRNs3VOU9A3mv0ja7sHnyLtxQXkG2uIiiGweHtgbUShwpLPo7ghljfj02PC8VlzVSvTs2pFzDOJDsMrThLD-FIx_uxQH2lMNww9-71HYgT71W_hVBiWum",
+     "token": "media:FanM8OjmqRtX6ia-Mdc2cAsgKHQW-AUxaG36hjh-r4kp1trVbP5eYSn-LwLDNsncma1q85P0sAi19VV_Y6JckDwegodJ1D9mgJDvbtLkciV8mbG3ZDlqKt6nGm2YufVvPyV4",
      "vivo": true
     },
     {
      "titulo": "2.4 - Unidades de viewport. (Parte 2)",
      "duracion": "0001-01-01T00:05:04Z",
-     "token": "6RTOARVcdevomOW3F_JdD1xuCfwZ6cde_l-2q6k5COa80FAqgZADSO7dO1Qap4o9FG3ogWKISs-LQyJnMTMHy8FNw3xSWSeK8nttbdjdQUEMCKRaGruUGR6vcvTb2mqASXny",
+     "token": "media:w2vQyd9jXFbCmKYtW-yNdyAJLlyQnGLG8RuD2cbSLPuceThyhuHqN4py2pkEy3pkMQo3BONuINBq-E21q_nsAfvUhhPvbMYmEwTEJ_osRzYdyAUOrozC-KYcC7T3frOpzPu3",
      "vivo": true
     },
     {
      "titulo": "2.5 - Responsive web design flexbox",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "vfSgmmrKWFkTc_-rtGx4UlorzEMxMGBqfPULWqVgpH0zOV-nrp82PppDxvPbWuAkEjRf5spQYFDqo8GnRXS7T7wJZz4GIsP-tdwWX5wtipRm9Ef0D1AjGif2RgNaBvld624A",
+     "token": "media:H8ziMXcOW6oXMXcoGHJg36VjFET5K64m7RFS4WFpslHK2_8GmA21pf315HeJ88q6ll1umxkaTOoc--FT1EvOgD53e7id_1VPma8lUoie5N9ku9O1ASr6IpGaXcuKOkdhJ_U1",
      "vivo": true
     },
     {
      "titulo": "2.6 - Responsive web design css grid",
      "duracion": "0001-01-01T00:05:39Z",
-     "token": "fCkwqMxCipx30d-EhvIimd_pYABJjjJ1QFCfBci0sdXpkUMQRAzV7sdbgpBGqjhIk6BwVSjLku3Xoc3-5uKR1b2EqNCzNXMvaVIJBSCyAQvS0V5NEVDY_xoRvELau5ArONcD",
+     "token": "media:3WNjtNBU0Zw9-_0SErCeOUa7cvMFfsXrTirP9Fn_HyhI6JyLRgzg3IfF6U8r9mQlPaiIxy4I-V3D4DI19aRHXUz89EYzIRdr0jgFKYZ8UEHFDvUJ40cMKdHgxNtnLAMLPBGt",
      "vivo": true
     },
     {
      "titulo": "2.7 - Breakpoints",
      "duracion": "0001-01-01T00:12:37Z",
-     "token": "TW17r5J4MPoGk3JBZ9SQIwzQUZV8ofJmZd84NeMvCogj2iTEJwpOJ3g5tQGb0x4RdMvvMAVNNe0me22mw-p8M6jXxLauA3BI-pqFmhj1FuvvDqZiyAEppNwPqsmzDbSw6llG",
+     "token": "media:knNo4fC3Knh25PpD0vtiwh6jb6qWY6GNULX2gfC-vfozJHKTaSQdj1UdzCgdzcPuqvvgZTp4l5tlQFJ4u308_eVM5Yofgk4MSTdS1tzcQdPtoB6k88HRJeGrNMRgGbn0fjcC",
      "vivo": true
     }
    ]
@@ -95,31 +95,31 @@
     {
      "titulo": "3.1 - Video responsive con css",
      "duracion": "0001-01-01T00:08:30Z",
-     "token": "7R3Sx6k7_0TslfcajDuOQ2k9gL3ulggG8WMrbNsiubK15RmtC7cW05AkMldTSTzKio5IXpWNwH1b4tXhgCxApODAq9cASZNLHveTXAKBVQz9dAq56cbdEQ1zMNl7fCgH6OW4",
+     "token": "media:e68PqFAkkfgx60l7wok3oYxYek_F37PXf6_7gJqiyI8t39BoxmOvuIEkW6VoqhHgxAvyfW59IZxuCwVwkiM8Ojd_PeCWOUIy4OCRM7gg5O1LG3q3cSzDv-03MeknycmTM7Ul",
      "vivo": true
     },
     {
      "titulo": "3.2 - Video responsive con css grid",
      "duracion": "0001-01-01T00:09:34Z",
-     "token": "bPhb0ROA1_F0kJPXlRp9Z47-Eo9blFiHMVWuRVz41Hp7UdcTsaFrmQRQczDz9vaHa2ztnpjr77M8b7s8_2KwJ788nmQLeNhkaMjXwzI7JOcGi32k54FrzPomuS2jxZ7zLQXq",
+     "token": "media:MapbucZjDXy0sj9Y1nQsrO-12KeuPR4qKeyBIvjgIHMhgzjKGhgoTuN60YzJ_F5caxseu5f_i-seQjOPkuTmA-e2bEzlaJTreWKOY1LZVEo175YEMy20FLcTR9J9Nh94S4Ba",
      "vivo": true
     },
     {
      "titulo": "3.3 - Imágenes responsive con css",
      "duracion": "0001-01-01T00:07:13Z",
-     "token": "9ciyVn-Hq9roHqZ7p_VL4BJSJfSHNtUNEeAvh3mI48OdgQyy0lVevd_KKe2iAADSlFjXNStDoQmWAFfBz-l5IcZMplSGjlPZ9gfufJzzFcLxcpHL5X_IEMAunnkTN_iIY0OF",
+     "token": "media:FLe1ujFCIJK_lzles3-e8fhrhfrG5Pp0U6VP8nM1O4O_42bsC9rO6Lf8SsLcw-ql2grHUentysUYk7niqwzjDXGfja-Tf0fMG1bxfq4kPiXKkyiZa11jOM9Bh7fUE1e-wjTA",
      "vivo": true
     },
     {
      "titulo": "3.4 - Imágenes responsive con picture",
      "duracion": "0001-01-01T00:10:38Z",
-     "token": "5fVT8h3xCFCx4PP3cLRe8DenAst-44wRWVyoc0SA-9scLrdyPbWYUCY52V98Pg-jWE-Oz1CtOcFBbKUSXN6a0sbhh5VuXzjN0NrXH3MZjm2FsbH8fEoCg3l0OwRDj0Mvrxwh",
+     "token": "media:FgoQdfKBuGOlpVdjEehdYvt-Qq4GTeIFvY325BLPO9IeBCLgIO0F3QQq8Dm5GLYUBJ2Y3EdUc3FHd9_EyHYYfEpUWhZ_InmPVL-E3_zcvGptULnnHE45SkguwjUOQi9xE8pM",
      "vivo": true
     },
     {
      "titulo": "3.5 - Imágenes responsive con srcset",
      "duracion": "0001-01-01T00:10:01Z",
-     "token": "JzkLjOsbwmTlnmEDAmWFoNgZMjh0RJl1L0o-Xv2DWADEa5SGVECmGjYlSqy0EodRYBgj1LYXsQwe_1BqUaUc718ghWXsHpnYMyHZYh7qVdLXClOTDnVKwmiyrsU9A7Q9pJ6F",
+     "token": "media:gRYut4K7rhGvidH48batDY7CehZeUwz_ig-NdXagpHwFApJZeX625g1WrldUAFnPXs96So5UNeije7ubWfY64Lrdqcqo0rEyBtwSdZlmaxG1bPyBD4Klfyq3Xrb9jNCc-4g0",
      "vivo": true
     }
    ]
@@ -133,31 +133,31 @@
     {
      "titulo": "4.1 - CSSOM",
      "duracion": "0001-01-01T00:08:56Z",
-     "token": "ZYfpr3TY7znLHX7lsB4nnHPLDb85cl-rRGoUtHhGgXk6QGG7bt1L10o-yPPBk1iS8PcP6khGB6BrqUHHuAnlmfvINk_x48tdT38vub-qNVsgyCiV44E3Dp8yEEccmHL-heh5",
+     "token": "media:FBO-dTPNdWfoZcqbM__ck6n_aeeTlEOnKXb04Lr803ym0OLeQ9Ky-TrBtOEimz3MR-Ip2IDjRUNdwIGOWTV-hiYclO6_AE4CCf6zBu3-MhZUcTHyCc0bYEjv-YnIQUDV9cV7",
      "vivo": true
     },
     {
      "titulo": "4.2 - Propiedad style. (Parte 1)",
      "duracion": "0001-01-01T00:09:09Z",
-     "token": "wNahx6As30dozFzoHQs1xrK66bsAQrY_jin2M6tJUnlT_1WYO3cj1cQeGzzaMdhHLRoOO6g_cs8I7jzgnJ6GnSgwDdzvanrmNrPOFDR_iAkz0WHWv0uMAnoy0FTJye1C3dZp",
+     "token": "media:evh6RlBQD4n5PHxjeTc7zLMhpso8F6TIp4bVebUU_XhyuM4BWZUpZUTlzZ5LgR4yqri3kxtwJGPgG7sXwwf6c_uxqfZ7KFsXUyie6qS4FNJh9Omsiv_Sj3etVYubESfGN2gZ",
      "vivo": true
     },
     {
      "titulo": "4.3 - Propiedad style. (Parte  2)",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": "X_7njixUN0sbOxQ5XmNWrc9jY_knkvClCy8Tpn8iceZeC-AHl_ddeIM_S6ArKDrVC7dBYq7ScbJY0B6TnOCVPjDB9d9Cuja8sH8Gh-lKCFjdLuzkHTORnlx0AM58kSKhMgzw",
+     "token": "media:_3sKKhjYu0YJ86OjCP0TfA8NF-khRPhWmLhJicUIJDMSDR2IO_fVOdFSFB1pzwtogIuHQkAQbX7wBJQ0GyRxSTYvvKcx78OFusahW1NUm6Ax_r2agMTgLLw5ij9Swc99G-dD",
      "vivo": true
     },
     {
      "titulo": "4.4 - Trabajando con variables css",
      "duracion": "0001-01-01T00:05:12Z",
-     "token": "X-6Nvf2wFMaDS6mV3fZ3G-UrhSd1RPYzuscLEBVAdnHaMnn3WCuvTG6btCezce4vyWAsOHK9gX92TnuYe2FtAqUUu_GE2Wl7UVgOOoEDfUOrhEsQl2ipw80bh926W3OfQcyO",
+     "token": "media:kM7_sWMhYJYUhFvmEB_vJDG-lahaOANyf9mWcu3Gz80k-pCyY6kPGrOgt9ATVfP5mItuRmffBysIQOKwsyvD9x6-ubBlKPkjMn2IP06CDRrMO5-cNfkDEOy1oXA9iUSldbGH",
      "vivo": true
     },
     {
      "titulo": "4.5 - Media queries con javascript",
      "duracion": "0001-01-01T00:11:43Z",
-     "token": "VqrQTeKJGMjHq7WLP09_2FUzIaHERf_KTE2EJ0VMzfiBmps-ben2Dde53SdnY3n5oDL76Iv77j032L_zOeXbOmzm8z4QKQHpLQ-me6O6UxpJ3oi3_P9qSPXfaR0ruy_nb-6V",
+     "token": "media:jOm8NGtFSXeWqYYZpKJLMLq452TAurDezvpLxExeS4I2CUuws1eMhMlUx6v90Mi6gXF-ae2TtCsFfY-d685GkaBnDaO_PjsDXGP_oAm5hI32uqhRP9RPa1dNBwJAaqmOfjgb",
      "vivo": true
     }
    ]
@@ -171,25 +171,25 @@
     {
      "titulo": "5.1 - Estructura básica",
      "duracion": "0001-01-01T00:08:55Z",
-     "token": "nMJwdQ0Pmxkwyvo1ePPU5OEamWe-bCCyCJIRD68beJ9TI8eQjmJjKK-PgNKTzCvO1lyKtEJ_pIQDEhAzZIiKIeP26iXgoD4CN9bbD5ZbielEMeq9e-EP9YfFu70xm-5-VUb9",
+     "token": "media:CNn4DFyNbKBNde5cDGpqGla7Ri2qdegD7S9yPaP9GfOMEWUWXmUAMRkAzbBVYo6HBb0QTb7GYuGuliPpc2ugiQ_PApXLaaWKuXyFXiAonsJWz5ggTyy7Hts5EM4R6kMoR7sx",
      "vivo": true
     },
     {
      "titulo": "5.2 - Trabajando con el header",
      "duracion": "0001-01-01T00:14:04Z",
-     "token": "7MMeOz_sB1Zq_aavMWXekjbynFkDlNmRTmUV1LU2GOfxMBZOCmSby09m-DIQHfPpM8bwFH87T1t36G2Q3t4IhMfbxFlHUuw_Y2VWNHQAHmf6Co0-p_aabqfhZ1mP5P5lrMOx",
+     "token": "media:X_YojSJA9hJj37tSjtblval_xRmEVV95c9YYuLKDCS25oJoyGDrZxHblZjo5QzURK_GsyvWSsjZJfHFClh8PsodE8iFlNxGzj6XN1POZarAu4biLmopmVKnUc0H_790orcUq",
      "vivo": true
     },
     {
      "titulo": "5.3 - Creando menú hamburguesa. (Parte 1)",
      "duracion": "0001-01-01T00:08:49Z",
-     "token": "zb3mHLnQ3mKDgQchu1VDjU_afIHOki8Ks9YMEzj4nLAS_wbfP5hv4zXoyljDv0p2eZbsmAGhkKCjNtb3iv6DYaw_A8BRuMxyqj3y2wZziZiDjA140okcUPqu67xUsY5B3-rD",
+     "token": "media:RT5h2dC9DqGi05C0g1RhtWeosf3MqYbp7ObW8fYF6F3K5x39jR1iDT85H_RT6FnjTbTfz3y87Gb4tDj3AoDCa-jDiwNX8giLGIdLcCFx_W2WaxoJL8HSAzQi5GaO_itU9_r1",
      "vivo": true
     },
     {
      "titulo": "5.4 - Creando menú hamburguesa. (Parte 2)",
      "duracion": "0001-01-01T00:13:08Z",
-     "token": "9alHCPkFOHq6Cz77ubsNuFj3CW_r43jxaHh039y1vPs_mtqaxFPIlNTX3krxxYLKkxy3efB4VclceciSXU_ojljeaEoYmYsnEwcyceSMuv4IdPEJLy5QSjcHm6z7VIl0ae54",
+     "token": "media:h1gkIiuEeJCAFjEvrV3_AwhDZymraoejjUD2ua3S-2jbtnaiXYHcQB6nkBd8A1JEUG5MBZCqdjPNEAM1P5MNs91JGaZwA-DuzkQU7lrQPKNf0ltiLPIR-zqPhkUZZZQQlbgD",
      "vivo": true
     }
    ]
@@ -203,53 +203,54 @@
     {
      "titulo": "6.1 - Creación del banner. (Parte 1)",
      "duracion": "0001-01-01T00:09:31Z",
-     "token": "7bDqpVYQ8xU4zD_nKhzVW8Dgz3pe9Vc_h1owKVL_D4h1p4rowhErtOFQ4dFkItSht5s7n-h-xXUYtzd8_B_LHVEjr-B1jOVAePt9lfo6EvqqJrhqCe2s_LDzWMldAeH8QURo",
+     "token": "media:zvXsBPdyCFBnqSf4PfypRu80bnNhJ-7c1xz95bj5PbBH6EvHLsTzIC_WD9xRr-LjamRWGkep1wCaqod0gqOaFQlujU8QrYxp-nM9AwlubcVVGjjulcfjxAaekDZjgq4NR1H_",
      "vivo": true
     },
     {
      "titulo": "6.2 - Creación de banner. (Parte 2)",
      "duracion": "0001-01-01T00:06:11Z",
-     "token": "X2H0MtwKj2K08GaQ2wHKRA8Qr_EyP1emiYTwX7tsdRfxBeIKmYWPxh5rMtHbjetVihjFjhJBr8tA9efJXdVdsB-88V4UVGmXAwgrvDVNe_qD9wbdQGEHvHnRuOVR_glVgrQ-",
+     "token": "media:FF2ssIjwfcRpZM51_uzGwqEBLMFfYaZJ7EAjZasQjAyxHgcg7rld2PSfq8Q948iHdnRkeGgIBBQZxQy4tRGcf7Y5mll6jmoAd5MRN_8HSJQZX8ZBIS3y9tHVrS6tqnLO40kR",
      "vivo": true
     },
     {
      "titulo": "6.3 -  Corrección menú hamburguesa",
      "duracion": "0001-01-01T00:03:38Z",
-     "token": "uoGIk-UadjcbcHeftg-7pNDXfVtUX0kvP-EcHaKYMA3aJSWYK715R0KL_EKtFV33OcuhRHhYeuIr-l_FZmrbCgxGLJMUSi8rLwpn3GFsA63ZCoSl95v6NQE2Z9Hxvv6HQqz3",
+     "token": "media:Yb8PNGKBfbgeXjPrxEO218K7NdgQ2b9XZ4hG9K_FOkFmmXfg6SBUj2OHehdj0cu6WF138yWmcRK74S4kYT4IQ_dcnM1d4gSCzyLPNCHa4dV4RVTE554Fb609hPAMHHh2PF8B",
      "vivo": true
     },
     {
      "titulo": "6.4 - Tipografía y variables css",
      "duracion": "0001-01-01T00:10:35Z",
-     "token": "FTOnxHHjvRNzF6LhJkWlDPlr7wA4fIel_Rhvh1kRPBQZbwj2fPMmlOVcoZ-EjF8cFnl13PelgpkS-znchsvdIjy2m1BeWLrgoHh7Bh-bljlTj72LzOBjfO_zEJjnYZM5zLNz",
+     "token": "media:g1sEal_ho8Ho6YSpVCPLT5upoOmmtUPbWHNxyRePVr_joYIdFebH5v9YQNsFXgLQkzklPcdfOo_myzDABRmnucsJVQcR_MfbVrJ0F1EOZVVBMpQaLIIR3jT5mAaaPImm01VE",
      "vivo": true
     },
     {
      "titulo": "6.5 - Creación de cards",
      "duracion": "0001-01-01T00:07:25Z",
-     "token": "7alwVMSGWbllosWP53TjngL6kH-MizE3T-FRdx3qcbUEGv1cENh6sT1XkOOjrg1OdOi4_KUjMuQ0ht0vrRLfWHaSLg2x5YkwaqQ8YEBTQhbmu7pC9W9YOlxsnnum7nl_K-4b",
+     "token": "media:1AlLwXPT6kciyJ8JbKEsQDQNhAHeOvAkcT6SwKAtV_2BQJTPJJDQivPFvRb37K8dmKB6UL6C-CeFruXlGOdLiiDPGWcUOWhc7hlITO4rGpoJakaVTpkaBp0RzCd-TQJVoR4x",
      "vivo": true
     },
     {
      "titulo": "6.6 - Creación de cards contenido",
      "duracion": "0001-01-01T00:11:49Z",
-     "token": "nf1_iu6cFhkTPy5XjiZqhsGna8hjqTw_VC988ymV4Krx3mAeMzcnEWSgR6ZZVJA3gkPndJt7bH9auLSSNZxxQp9eptoiRFjFPTwTYvErpsS4oWMFEFapoponLt71RCaJzqKu",
+     "token": "media:Hd2kvMqhQfNCQ96fVlgGvXapyEVcjV6fYdI9Ty5EdQOuJrgFmZ-NrrCg5RkRKuQN57REyheqqJTDuMNZGmilu5BsgMpiKz0qhX-BSurchPqQ9WhFn0KDjgZuT0Ekq7jaVGDP",
      "vivo": true
     },
     {
      "titulo": "6.7 - Creación de cards detalles finales",
      "duracion": "0001-01-01T00:16:30Z",
-     "token": "1fTpiC_H9DqoDwX-068r3D2h0LTDTeIeDHT77sfTbtOtB-mkQUoRMy60xtpH7g76490Mzvemi4SPIsq5DgrX_8Yu479WhiCRWdeYQdq1dCLkeWvFSjtNydUi01kiX-Bno8sV",
+     "token": "media:aZek6bTvzFaE_5y235akTpoFYatDvaYb_gdadXCpABXnE3qDCh-Y9saY1K2FylbNWIjRfz7dxwcIrsIVe-Z9C0eaVQIT7037gkN91NyjGebP8r0hyUTK3xpBEFrNJQRyzK2J",
      "vivo": true
     },
     {
      "titulo": "6.8 - Detalles finales",
      "duracion": "0001-01-01T00:08:25Z",
-     "token": "nch6EUWfBsdb7wVX_yH09nBxPeE57boAvclqaDVZG-kJVGzsX2g5IIPf94fbFj-VJK-2w4TTxXAohRTqCU-AWUub_rMUrbpc6jLcQIXydgDs4Mwg_EUQ2QU73qa5U5dcrGu0",
+     "token": "media:4N-B8HIbsNyJB-Ej231VmXxBeD8kUFpLSgwKF6SjxuTiYTfsjDqkdpqoaqjKnT3yLKxA8pi43yMXeN3bmCsLvnXbLtQgwWgbtsmZvJu7N2PhFkaIiCOjU8DfeVIxGmKTSpzL",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2018-09-04T11:45:34.946377Z"
+ "creado": "2018-09-04T11:45:34.946377Z",
+ "pendiente": false
 }

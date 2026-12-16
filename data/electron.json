@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Bienvenida al curso de Electron JS",
      "duracion": "0001-01-01T00:03:01Z",
-     "token": "3wUl7KC59o3WR2DN88LyffSDbPVxPUW9GA3BdKdYMpgcQXFIvWxZqwauWi7osAT7YONQR18G6rvtuwKsMzYqIRA1Tbt6F40sDjAzs_tiDHPUwqgpHxeauNbDX1P2aM8hSHaRCgJm6KI",
+     "token": "media:3M188HhCdlZd_buEX_XwEEMRaqrMsbBgxht9828hiwnHO7oMXlA7g3Tt08PEyoG-5ZIVkdG5Fvdz2g9mse1PEZFzi2VxVVJbOjudAaaz-vmailtNthT0eaO_MpiN75XbXcNfJw99kzs",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es y qué puedes hacer con Electron JS?",
      "duracion": "0001-01-01T00:07:37Z",
-     "token": "tYEPu0NFwmmuFfmKO_v_3EpaNzqWDuDeQ2W6Kp2fFMJ-3PkOfaDY7GmuS7tIhd9hpLWabl9aZ3dv9D1t6xb0pQ-Da-7FTRuA5CAidcgVnZB7ihI9lnXQPwuJnS2wd35wED7Hc5K6NHk",
+     "token": "media:bjlOW6ztNevDibNYiXoSajuMcQjnnO7j_tRL72mbyDqEdZANQTRwFkjqWjOlcBT8YqChqR7YiCJUlkRlJLRWQ27iglTII_sa2L3SBevi2q63fQTKVlibMrX1pCB-FfxCkvy3vnbl8wY",
      "vivo": true
     },
     {
      "titulo": "1.3 - Configuración e instalación de Electron",
      "duracion": "0001-01-01T00:08:29Z",
-     "token": "4_ZXJ_9tZT7hAQk1v1vMOtwt19LyrsqvZkWdToS3r0bNvcY6E-ugfIVuzxRVJqKpzBFm4E4qz394k7dYKxo9dqoFG6WazuKvNh8Magh7-W8HLZdnhObYCJ9tJMhXpAhEiO6HuBqtcLs",
+     "token": "media:724zrUwMSdsw4wdNUtwkojxhNs1ZjwT8ey8uEt5X_TbszFqoZ2xReUwGa7hsFjgb-01sv0VueJicSGUeS-BxzOWy6x9rqYYdgagLjCSWChLlPWDMs6aJJnmm33j3f6Wf8WIY84u_7fU",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación del Main Window (ventana principal)",
      "duracion": "0001-01-01T00:14:31Z",
-     "token": "cnZTZ3NJlHP_XIMEfk7twszg8G0pAyeyfjpIEd9_z0BCJ7nzcZP5mLJ0V7h8TufArXMv1Li_1oLAR2c3AELQt54XHdW54vCN_Z37XEkO-Tx9LzS3PVXaUQF1q0RJMdr1E9y0Pg3M008",
+     "token": "media:lRJFv5pvQpYhE7wYnoylp9_ZM-Fbs4KUBEB-HnadFDtx_bS2wgjvU1wV9IXWYn5CC-bTnOJOV40gj5wliTXxXTKG7At0u0OFgVFcGnBQ5VN-_P_7baOnDZAngYGnSCxeRrOh1ffvxBg",
      "vivo": true
     },
     {
      "titulo": "1.5 - Personalización del menú principal",
      "duracion": "0001-01-01T00:14:32Z",
-     "token": "oc1zAFssvfRKdUHMEqqT-QZKsEiU1jDqIu26mffHHDZVGQvybSEA1Xqb_6T42qnPaiuVzn7YAmNBd8NtRctbv0nbJJzKgBXB0By3ufhMAFql-04w0HOujZxhwBkCri1tFX-VzjfisVk",
+     "token": "media:0GJg1CZOjwpGaCBPHmG_JGGHhEIHhJTiOkJp4XLZmvc4di12szZG6QdJGTHnGyWb9PSFD-UvFrtlt7nOdr--YUA02IHuHGLGUE_wiYJO5Q1NTx_wtuOQrBl_H0cjAAGxaUw3NgvYs-A",
      "vivo": true
     }
    ]
@@ -51,37 +51,37 @@
     {
      "titulo": "2.1 - Creación de Home y de la ventana para crear productos",
      "duracion": "0001-01-01T00:12:02Z",
-     "token": "mgRXumlN6QkYrYzYr4xwicNXzkPVbx6uy1VylTj7ZBBb6lrkov7WZaADT6PPZmWqFPMO3z8ufAYVZ1aoym54Wr-PTgS2916NkMc9iZecl-aPK3uWvtuz0MnpQEZWo0ytuwHbnWJhkLk",
+     "token": "media:QXcoAuhwENhd7eLs3PY4U_rRUPUgjBpcHr994swJEdjuwE9ZbTxaGwAZa0H5AIu0E3gb1hoYeKMH-n2CV3itnO70rQRu_HhF4w1N0ktFyU0Bk0gK9xZrwMUZ0bKVBQofO0G0oqSpO24",
      "vivo": true
     },
     {
      "titulo": "2.2 - Agregando Tailwindcss a Electron",
      "duracion": "0001-01-01T00:17:25Z",
-     "token": "9soJIZAS3pxtb2OmffjGWK8WKp79ZYIDjM4-fq-rFOEIuza_fEzv8i3uNp3RjLwW1iFfDoq50kEcsYC1yJxld5eKAw5hsveP3jfkjSV10YfyzmU_H1uuKR5yZrUto-Q1g0y7-7_VFBs",
+     "token": "media:f-34YtDVV57P41AOm_nxUYb3Mh9SH_iNFkFMYcE_Mk-Fk6vNJOgJAMDgkzofIlDxDBzCZi2zNWr2eXt4GMwFSvcrhUX-kWJJmZLdgXQrygVOi8IXHh04zwqjrVTfQxL86ZfQaILguPo",
      "vivo": true
     },
     {
      "titulo": "2.3 - ¿Qué es el Process Model en Electron?",
      "duracion": "0001-01-01T00:16:11Z",
-     "token": "7Rq3QY7dJjjIfbckVZqXD7G311qm21C-bWwt1arxCyYrs6MwEx7bxKMJWaiF-61swQR0vFrJ_n1E5XyIq7xmHTvblRF5Wg63MA4-VwIhDqEn1kT0pExAIJc3XPpPWkag1OWKFW4vMGA",
+     "token": "media:TpVHdZEeOhGrAF1zxGvgF4EEOkYXWvaFzfziKf-pvANbiMLoQbFXmZ3pBbrt5NRNJNkA8ojIqkB9k0Ev9I-DVbTCSz_iwnozjTco-k9gO7k17oDAyAYUgTBNoq3EP6_0BOthy99hSqI",
      "vivo": true
     },
     {
      "titulo": "2.4 - Creación de la ventana para visualizar datos",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "c77tg3iDa2kvKy8m9IVopVRjXce6el-YELVYwy7iubNUpcyZBaVWvup90EHRVVJE22KVsbSK41RRaYt7FdoC4W_QHu1Y32QdLUyclSdE_1DYIYaQ7PLvO0bNm8ui_1fQWwlxDJZS4Hk",
+     "token": "media:YEzIRuCTh2z2jPeajPUiWTW7pus7ImprW4TtZ9eO8JGEJUuVDooo1gy33O7QfNs4fKmZi-eX05tPEIgWT3fbcxQE7Ac_J13IuSiDYfxmzOTMW1Xpcc-hCAxYreWpwd8AfZf71Fe8uwg",
      "vivo": true
     },
     {
      "titulo": "2.5 - Renderer Process - Enviar productos desde otra ventana",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "BJsCFdr2vkrdl24CJ5yv4NqdQNstNRj5dkg8KXQEMBGPsC7HjeiljSgu26zgHHpEfh4b8fzepGySx-F1gv31tirRjFKytgfIOFGluKEX_kbKcP6o-O60OR0hh3BV0ogARI5qCkyRujY",
+     "token": "media:l-b6wDUpPsoQoarhpAaV3m2qestL0SY5qDcPsAwXxh6Hrj_wFDpmH8sBmDOC2uo-tPygfbUYj-4S6J2JMxnpavGwHv1LlmojpUqMsrHUQ2UeG0e-EadHAQhA11iwW8rLl9UuL9rcYT4",
      "vivo": true
     },
     {
      "titulo": "2.6 - Main Process - Recibir los productos  entrantes",
      "duracion": "0001-01-01T00:15:20Z",
-     "token": "Agbo_DTiPVokO7voTY2dhDPDeODVyLVYptuh3fXJfIrMGIcU2vbWdI15iCOtT9SAthsin4DPzvbmfqOK1k788P_BIfv1I9ILdr1dF1z9k7EFSOzj1CTGu1es3gU3J0XHgHdPUuJhIkU",
+     "token": "media:TFu6nf8ulQI-5lOpWb8Di191WpuziB77GhDkyRMfDdAB4XmjZb2YfnXnSs1nbPgC3ano4V22o6TMTJUni5d9D1kiDLHLBXpv8YjKGV3QqKO1Ia-S3b3dmQHqEOAuSBAtOrOD50-v2zc",
      "vivo": true
     }
    ]
@@ -95,37 +95,37 @@
     {
      "titulo": "3.1 - Agregando MongoDB con ElectronJS",
      "duracion": "0001-01-01T00:07:12Z",
-     "token": "t_DcEMt3NUwwLu1VMyKyKqgvFfMi-mfyDcEev9hIe2O3QXPax0kIiQXV5k6RunLYoky_IVn3dljh9jL2fTCqKLll5BzMg5OUY1WqsL2yb2RJ1RjzuD7Rcztzcm05SzZsgxTrXu2WovA",
+     "token": "media:Ouz86yJxv3oCXarQkvDEtySMMM6bblJrfskSExeRGHArxjUeiBhUIV2PMyebcvFwq7ewNPmpDAXwuvMk2T8Ci8WqKAEx_TGpiqCvU_k0YM3gHTharuNusFFNrdYjL4nKoKbc_NhdCFk",
      "vivo": true
     },
     {
      "titulo": "3.2 - Modelo de Productos",
      "duracion": "0001-01-01T00:06:49Z",
-     "token": "9t__mKT0WDkK_kibZeRNovLCgM3jV6Xj9_Tti3BSGM8gZTUIaoV2pbWDT9YVuCarspiV0hdewVjhldCneSP8fNcD_SNz9yd9pJpv8Zu5YG2ECJztUSXubSGYBkMpOM8DA199VBMjuU4",
+     "token": "media:f6Ibizok79jp8QjnovUNFvEGxX5pSE7Zh-yPxLADP0gkVVVmBqU7bp0EeOBMoYrJ-FCKNXGOUbz4WI-QI4_OueywkveD_zb0D5O1bzkjU5ULxSx6v6BPXUraDhBDnHNKnWpoR_TDP18",
      "vivo": true
     },
     {
      "titulo": "3.3 - Procesando los productos hacia la base de datos",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "xJMkc5ICJUy9tFYfqH8PyEZLE5jZ89-UaspnxFJbKDMrblpeESqoZvVaBXIB-w6xNjr4Xo1DpZQ_FDMrAtK1iXtXW1WsGnd-bg9sPMCYYX1Lpm1OBAevh7OpjuuEz90vb0AvMsTIrDs",
+     "token": "media:clGorxJ96kBKz9BiliK1LVYzZKw5YoCvEdsHMGBpkfFL2aXt26EQEXbwTpzvxeaWP_2MzFkPwpH6145wnp39gIuKoV_aX9G385P6dsIa83XFUR2RMKyM24cubKjv7E-nLbDxfPD7TLU",
      "vivo": true
     },
     {
      "titulo": "3.4 - Visualización de todos los productos",
      "duracion": "0001-01-01T00:18:43Z",
-     "token": "gH-s-rZRyOZ9Fq8W_cxHGg96QrSyZbGEYmmVXtkrdw0puXgUpeUp4yY8RZbTAOwBzNk4h24rbgtrJA-IfCJaIvfdR6aeQlk8VBy7nXWbnyShVU7-v7ufYEZnK9Thc3GgJUKkq2TBIeI",
+     "token": "media:9gI2DGa-harCAriHXFPrEbN82IiXMsTVlBWjHmkCFC2MAiwuUnaQ1a-RiM2s0jKMORIqpGLi2QF0Im0sn58smyrQwZisiEwGqie33RwGFOtopGQrSxPLJmS7Zdh8yOmPG7t2HakBrYg",
      "vivo": true
     },
     {
      "titulo": "3.5 - Eliminación de productos",
      "duracion": "0001-01-01T00:10:19Z",
-     "token": "a0rGgz5WVBMF4ZsbhXoNS9JQVKVqvTp8QeD88K58Rc3ScY7vual9iRZbSWSdnfLaRLpn_O0P4RFvDuQ76ZiGZ9ySr6L55CzC47vua0fzngxm4pt2znaJ3uQYUD_Bx-JhQ3hwRXo2DFc",
+     "token": "media:Hc6EpFRcqZeQlSjG0jAlO1jUJqrtWGcVltwGrbFEmd6V1g6hbhmO4tbjRrYtJGO4FNdMhPG6OcOI65yK-rJQ6YFT3crVfYi6NljIqjxv89Dq5Hvm4asXTplpJlA5wA_g773L93UZ4nk",
      "vivo": true
     },
     {
      "titulo": "3.6 - Actualización de datos con IpcRenderer",
      "duracion": "0001-01-01T00:25:31Z",
-     "token": "Yfp5HwsTBibnFUTOFJFeOCIuqeBc1qc1daq4I0HP0cR8Bmp8lH3q0hse4XqMiETO0QlKPdvee1KYcev3gFb6hZz_gOBdSFB6RBeY6IPLOjLa2Y7gQ_HbQCfWwR_J59UtAK8UbuTufK4",
+     "token": "media:-BTz0STSMoOS4nJ1oOpRSIXIZF7Sb07gOxIwi2-c4GRyEAZf23XjubFnellZYO7Xl68vYNYrN-lihmOgdS1cpB7SRKP_AgbWoUkEyegyzylG1YDZlnKgzayTLcTLJdY6e1s6_UpigzQ",
      "vivo": true
     }
    ]
@@ -139,29 +139,30 @@
     {
      "titulo": "4.1 - Cómo cargar archivos estáticos CSS y JavaScript",
      "duracion": "0001-01-01T00:12:26Z",
-     "token": "xn-1vRiwEP37NpuangFadhvwffs-SthEP49aw225ezJonK7qZWRGI-hYKW1yGiLppXiJ1ofYw0jw74XQHq0AoYz-MxfnpESu-Lc9ujPyoA_hlKHCsEQEpokK8uibo3OMhui7syTDi7k",
+     "token": "media:8YyKl05lGGlYFddvW11K-JfMaR56ubcCEnM_ypceN3w53SHi7XHMxGuQuHfAMz7AlfM6ZXrBH18GHPNAuEYXxYEPljFHvROhN6bxRsrGAmH_5iTup0HLGSOHWBQF3uOs_vi8XsrQwPU",
      "vivo": true
     },
     {
      "titulo": "4.2 - Configuraciones para Mac OS, Windows y Linux",
      "duracion": "0001-01-01T00:16:53Z",
-     "token": "R9yOmm2bzccGvujbMh8Udr0ZPy8HGzBOAwbVZ-huoFk1TE2QHkZ7l6HC2jDEEtCRK9vZ4U43_Dc8CpdczGFp2MfS7iSIKHDyQNvECclKSeS-3sqoOYAPxWXUr1ggfGSYl_p3eFRwjHk",
+     "token": "media:yq33JlQ8R7HHLeba6w3mVthgP6s4hZwqi624-j337CNrlF0xCY9XfHZlnqg4eDpBlNJ5qG7-zjF_QM9lqYk6_dP56iP7j5idvAfWuye3uU7AokBGLgNdsWbQ4olReqD4HKK0T1ZFMcs",
      "vivo": true
     },
     {
      "titulo": "4.3 - Notificaciones en el Main Process",
      "duracion": "0001-01-01T00:15:04Z",
-     "token": "taLXOC55cReOFv1WfwbD4eIESgWdaN-p7kDxpnpLYmXlqsP1oImCjvdZYuC5NN9xZTXLPzjfbt4xxlnVwU4htZ3TWLpXh852CfDb2XGqahbezkwO9Qgr2DoCthM45kPHgw3Snex3SCY",
+     "token": "media:ASd5jJLWYQUZ5zZrskrJ1uxMTEnQWcISa_JiJGza92rxnWoDJ3UIQSvRpGkufutxixXwxcu8yPjXnIBYuiiATQ9y7M6eyRrI-XVJ1Bkv0rz_Cy-rGMHwYrPeZqmz2kITpTmax60nHYs",
      "vivo": true
     },
     {
      "titulo": "4.4 - Empaquetado del ejercicio (Electron Packaging)",
      "duracion": "0001-01-01T00:22:41Z",
-     "token": "0KiZaNFfjyykYS6iUGpBFNgBHIftUXdp_JKO2ocbGvvhRnAq2Y3Oadw-Qr9wEw0mG0Z7EOGqPCCqK9NjcHwr_3SNeZXWwCIE0mm6L9hqbS5-9mUs4hKmuH4hkc4DYp-bvqkRosONvCc",
+     "token": "media:av3llWMmHJvxAqpGKMrf7Ok91zO21TYJOj3GRSBMKKDoaj1fQODgcPZqMzCA4beE033u2wDWA4KVxu89TWivMauLN585gLPS_IJ8tXKigT9XTtJiKH7IuLEqLu30LlyyEju1lAF_YIA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-11-21T16:59:26.944438Z"
+ "creado": "2022-11-21T16:59:26.944438Z",
+ "pendiente": false
 }

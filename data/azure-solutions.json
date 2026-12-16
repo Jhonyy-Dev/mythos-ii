@@ -13,55 +13,55 @@
     {
      "titulo": "1.1 - Introducción al curso",
      "duracion": "0001-01-01T00:02:54Z",
-     "token": "CUYwXEUCDgwwkLgwPSdxgiRX22kzph8kBd7h_-eFH-LGfz66Z21AN7sROZdnZf44qYYjj3yKwQRoKucKIDd5CZIBIp5EO8_a3U97AznBqAwZSIUHDhAT8-YZiYOihdDlIQwRSkzwJOZXdTBdtw5E",
+     "token": "media:kcXrTL0rJqfyazXVvEJaP4TFAI4DfuhXg1gksz-gRgP2z3NRH93iA1C1gPW4r6OuSSqV2ZJd79R1qZ_jcyU0XnUTrwE6wNj2klAxW1I2MXbaFQMbHQHXR_6fEIwdj_2XCDSFX5zPqchKvow7wf2j",
      "vivo": true
     },
     {
      "titulo": "1.2 - Introducción a Cosmos DB",
      "duracion": "0001-01-01T00:10:27Z",
-     "token": "EqwHlQegZC5sFvvEXjldT0KXhsN2qT46vfCzheyIG4dXF2cV661EEb7ipEQrZRukPjZIz-rvB5ytWxFDjHwq6idNvfFHyODrrIblDl4W89aTSnuNaiUFVg3UrhC0wvoNsCw9iuA42MMclvbD3t_q",
+     "token": "media:SJ4l2U91boAzZr2KacypIE8FJ5Q3NTi4V55iMv8ukXt9dmlLhT7uTQPt5p7BQFK-fPcvlIw5_tVllKv2Met_fnTrpV1s9obRXpCLdeaCJ-ruIHpTXp284Qcglwv3jbkt6U6WwM0E82hptj4lEK7f",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creando nuestra primera base de datos usando SQL API",
      "duracion": "0001-01-01T00:10:47Z",
-     "token": "F00wyFSEEYY0Ytw8Ka7Qy4aqIrFbfPhtuOVN8gQnf-BF7I5LLwznzydGjSvR2hOLm7VVy3vvHzlZraKzes1iNfelnH1e51fQ4jAtHhITP5GJN8KhnurJX0oC8OV8pJzgiK6v14hMbLzy_ZssRuoe",
+     "token": "media:BloE0S8vWuD6ZEMKmz88ff5R5oyQG3OHc4LZP-4ls-x_mdeqA7unhy8RzvDqzzjiyserQxIwklbgs9zFZLhiBLjeCTa35w5wWxahaTdwt7Cjbt6F-IsiPT1lMRpXc5SP_C-aWu1ZBnPcRhpo3XLS",
      "vivo": true
     },
     {
      "titulo": "1.4 - Costo y particionamiento horizontal",
      "duracion": "0001-01-01T00:14:54Z",
-     "token": "9MuB2zPtJil_UxHuAPeje0fK9-h6bvTrrgrZyAmkb2wCsZZvaHHzVP7yrOz3biLHwxEcifz6S0_M8nuG2a5NlmM_uKINlRLmY-ZFL6du7SgZvXOTXqL44bInFfAE9-d5HUIw-vR2C0JpI7I2y_hx",
+     "token": "media:2iX_4RLWXPBNEJ4zZdV8pqE_c6EOdz_2tiP2oNtWGzcK9vtD807KoCvgGnXO8rHe2-au9ovArmdk3gEbIkWNWm4mrWZZjDrV_F6AR2jUH-dy_goJc8UT9cYDjXciYBkqHd4JXJTxP_-yayA0o5Xc",
      "vivo": true
     },
     {
      "titulo": "1.5 - Distribución global y niveles de consistencia",
      "duracion": "0001-01-01T00:12:08Z",
-     "token": "Cs_IWCXZ7-8I8x1KgSxGt0yy-s0lsG9qV7ItrmY_oTZ9AEdw91xQvGlX9kWktFGsbbHb-Tgoim8kmPH2hNl80u6z6_Gp00epUaD0ZDWbiYY--nqDEnf510Ys_M1nhBXNYnFVpFqvVrIAP-Dnb2FK",
+     "token": "media:eRfN9RIoUXbko7-dFIxbobOtJdWTRzhWFwPZ8FsVnt5Q2vD43SO2gJdO6M1pF7BGMeaLU1WDdVVuMIBhQCOowHRivPKfsm7nCbB54kGFy6j9Iz0hEHhL7ugjcMtt3EKRqNEed3wVoNXOVYBUl2lN",
      "vivo": true
     },
     {
      "titulo": "1.6 - Cosmos DB SDKs",
      "duracion": "0001-01-01T00:10:14Z",
-     "token": "bYsFxjSV1D7BZr0MWMXleeEp2BDR0l8L3i944VqQgm1fhx_jV7AS4MYaWZdJirEAlLF_SVmOJDrFf2fYpSkcJHV1pzPOZoByhhINmDGC84qp5deowVYFofT25uyq809jQ8_ESNfrF1v82Gk6zRbG",
+     "token": "media:VNRoa8OmE_WxbHFfHCPm7SIbolMMKoV4GNgd_fYkTkD87PdEPWBV9eETsXYKrs_M9TnNXHGz2FARt9NAvRdy8Y5GIlfGfgLkVkl6ThyZ-LDd7ggDEkNpFq6Gup09-1RVVyA6DGiJGRxEFWf8i0Tq",
      "vivo": true
     },
     {
      "titulo": "1.7 - Modelando bases de datos NoSql",
      "duracion": "0001-01-01T00:11:52Z",
-     "token": "xu-mDdujS5OiDDsWs4oYGPMvW-Y_zZWXf2pyGpMmz97byKsJiXC4iwyBaLmmMIAO8MBbd3cdvVY0to6rHUBvYcaZC5laVOpZ1-pJfvegSDaRBiprLpplp24ZevSUrG-2F2S-fUHsKpAeHHzhbFhO",
+     "token": "media:kO-sD92csH-vFMtLwKgwuhlN6uvCfpc0m8lxiLirb3MGCvYF3DUHREOF0xGjmrE-T-Hm8ByDqC7NsvekzYE_Yn6Y5sBT55dosf7aksghoIzrQu9oFZoqG7lPieadEZVHFouxSzD0EhPOlSDZHMv7",
      "vivo": true
     },
     {
      "titulo": "1.8 - Realizando consultas a nuestra base de datos",
      "duracion": "0001-01-01T00:11:13Z",
-     "token": "MeTCZ9Oru7fSslvgXVylLnReI1N3s7zympuUhrJgPyetiurc31BM9lBRQy424qGLkgoyamVElXa8wfJvdMCZVz19UxlSp5LcIixEcref-K9Skyjswm60xVO7CllMKQIlNcUCyjOT0eNV_wJj3MTV",
+     "token": "media:GqF5AKHkf2a5WiTj_Tff0NvGdlW3sIEaopAWU44I4OwkJEW3E0uAUSurhkfrtC1r5gMAsp50kF_NCHZso6DSPMESyjxI-Ug8NMo_zKwlKoRUZDwN5asaNb6NBnrMUTDPn2wg3gYoJwPggrn1cJnF",
      "vivo": true
     },
     {
      "titulo": "1.9 - Procedimientos almacenados, triggers y change feed notifications",
      "duracion": "0001-01-01T00:13:33Z",
-     "token": "dqHfkRYa2QhMCVWCQkRuB6eIjMeGLdsS7ju-I_UZxOH-j4X7RwwCCp_9KLKx7y0bdyRGFyc9mh7ywao9PQTNinutMqJcoBTZcWK-EXEWOjDetoZrU1kDfasRiG_6-LTJduDhv8TQIAUxynW4fP6P",
+     "token": "media:QL_cDe9WLl68I-3t_Us_zN4unw05gRVz5_O2s7_iISsCZO2vgb0uYQE67w8CcStsyIaa-MktQDdRdync72KumT09w7HioOl1lfgZDc1bpcB9xXCF0VsImfvFHb74Yv1IsP3FlOFR9rxbYfzi2IMz",
      "vivo": true
     }
    ]
@@ -75,37 +75,37 @@
     {
      "titulo": "2.1 - Introducción a Azure Blob Storage",
      "duracion": "0001-01-01T00:05:37Z",
-     "token": "IJ8Htb5lHX2fHuvxoRes0a7Ra4Dwr_pK6XvZd1WMmO5T-gvvIIJzNeCzhz678FcGqh-eiAGoT8kIvQyXnT7P7n21EFmPWvpwAr3IzRcntr-mdSWjgRbt-p3ieTzctDU591-WM3HWVBrH6hwN8-G3",
+     "token": "media:1CmqhQgI_8L5yABhhl9N3pPO2EOiW6mGCkHQqi5BmkWWJuJIbDfwg_8gjApYJkZitJQ1dgVkkjHmL1hrd5oqJItdLTC3HjDxO8WbBaiGCp_TCTibwaavnRaAHbL72vXnYYHrjp8iZ2RbIg3yLajo",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creando nuestro primer recurso de blob storage",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "-g5CRWCxQCNyMH5lS8SpnLrIiIoKoIwQw68zI6oP7rQm6my4GNfI0nwJfvpUsDyc-QXHildnYj5a1XXqAZyhVp0YmSN5YRD7CeDPV-UV7xji6EWfuceI0z_SI182oN8S5rma8Ra3TYB9Ve3dUOB6",
+     "token": "media:lMAk8Ubw43xfxg1S85w1iYC0zkPNYR3JDMZCv0F1JO-3CFSsvGCev3CpruI6oVSdNkTSJ9uXuJifR8NOPdgeZQLMu2Xj05avMRjbwYj5aB3eqG1FB_z7FnQsZ8pdGY8Ab-l6RBY5HdM2TvAIHJv9",
      "vivo": true
     },
     {
      "titulo": "2.3 - Block blobs, Append blobs y Page blobs",
      "duracion": "0001-01-01T00:03:37Z",
-     "token": "Dtf3y0_pMW9wDlcxFDHP7qmQqroAxnhSpD12Sa4D29VqcpnSITNj_LAkaxQ0Nc4-ICxXlQYEQ6SXXkpALx4lQik3glPxqHxcjQmwtt_kX-m8oKQXxclhKB9H0QKozhmMvKciP_Hy6tteK2xEh0YD",
+     "token": "media:7uWAa6VgRxE_pmMKrC9spKd__Z2-t-0JNMGcvguY-5by5EwmJBMV3OTGi94Ew9w4SDiCXKG186RO0KMlsBTmm4MtvvHeXMmoTshEdGBBf2mtBqf9HdwFNSw24h6_MDQKFwOSxm4z8gM_N5V886ru",
      "vivo": true
     },
     {
      "titulo": "2.4 - Almacenando información en el blob storage (storage explorer, az copy)",
      "duracion": "0001-01-01T00:06:56Z",
-     "token": "EA9ARM1WM-sRgGISuoRrTE5vq7c-pkatgW7OxcPTCEeFvxHhS2TP4RrpWC7NJ889MzaCLq1GYCCjX9npMPNpf82yDdlRe8ZwOWYbjXYKJHTwdcRTVlmaCza98nzoAD4PW9L7R69vGJ9HxT4xKNv7",
+     "token": "media:pHU9DGYKCJsgUX3nj7GcFh3Al-tVE3EO2uf9jO-CAb9OFxorGybpRb9vNniWAya6ClWYBmxIIQXyZt-W14WUcYNBpYV5_9-g2YeajD88U6QCgIMuFTMG6A-g8X1xyeTETMqKDX9NoBoMdvzrePq8",
      "vivo": true
     },
     {
      "titulo": "2.5 - Comunicando nuestra aplicación con el blob storage usando un SDK + Emulador",
      "duracion": "0001-01-01T00:06:16Z",
-     "token": "Le18Khjj6Rvt15e8EOql9S2TNTLL4IE5RdX-tgffB_FJ55OHZNS-vrLKegbfK6SzJfKNqkVttlHvxDgTHn60j1O4WqXUioj4YoKEdvXzBT411gzuukXqBT2h7jqigkzIBF6V9yWBgGHooXKjGTON",
+     "token": "media:KP4NraRfWQtaZBSQdHTxnj5z0YKiL6DJ4dYz4Vi7TFYNJBVrwXNsjG200B-CifALhCYs9NCilGjtHBe-A__zwCOE2dbqx80_34epDRTsS-1L7lttZ_ArQROjPObQeM87Gc-0KI8ck7h1mzeBigt4",
      "vivo": true
     },
     {
      "titulo": "2.6 - Blob storage access tiers (Hot, Cool, Archive)",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "VEP1IK0IRh-DCxlGtDNrJWJNe2ZXYQbgsM9j5X1YlJ-yr2Fx1kP4W--N7drWZytjXJnqDG7imdH0w8bssenicgbw_A3gzEFJLCpUOvfgpeQY4M1ZkKmma8PA6oMK6dSOBMZYglST30n77v8TZ91U",
+     "token": "media:qGT8pUh2vBdrUTVHYtTUBGJR1P5LvBfHLLRTc3ocW1jBgX2FkgrZxUqcBCC-jBRqeJ6Rlsju3dWHirHGWnRdpxnkFuLp3fd-czl-h14le0xRqXsIajtnb3pTPddNFsOL4jjmMB5APNGtJx99q8bv",
      "vivo": true
     }
    ]
@@ -119,37 +119,37 @@
     {
      "titulo": "3.1 - Introducción a Microsoft Identity Platform",
      "duracion": "0001-01-01T00:18:44Z",
-     "token": "18xoWILBiMIxz5T94-Vo8vyewDBRQgonc6jhYjvCX8U1SHWRdGxFYK_2LolHKKdT8BjpQXKmzvG3ZD9k7w4cfeMfX--A5fNmS19Ar7njk7AL48g4VnzkuSg4F38OkWameK67RqJgi0Ao4JNoFRiU",
+     "token": "media:b-nOG2e_5AUdyi2mDugGZG-th61b9skdx6_LVBqPBP6T2UzD0oJfyF8lGeKFyKf2G8HKDigLxKepm8K3Fm0OpqisEeyXV1zKEWCDBLX_XUqfWBZDTH1LS9u7gZLq4e1Ce0x3VK4l0_JvpRmvMwor",
      "vivo": true
     },
     {
      "titulo": "3.2 - Introducción a Azure Active Directory",
      "duracion": "0001-01-01T00:09:11Z",
-     "token": "hcYKca-4uJbJL1TsPJYdH3Ump6Y7wKObCPIZN5y4K44iLUI8sI_PjNr2M-YkY4snsFaVlogF9j15DVXhNDVDhiCEkSPeKnzID58Uzc_funyRpHM29pKSSiEs7Bh8ySmCcoAHiSlG4K3G6ZvPz4FR",
+     "token": "media:pDQkeUjRykhMtm9vTm5zbB74kqAxdTEgFz8i-1h5_7aOwE1fkua3Umz1L8llmrYy2pZJTjD6LTYLta-RsHUTEvSqzvtgwu62eyJtNMW5WggK2Q2eG28ypsmORKx3FAVx6eTYdWjdEx4sfBC3PHqt",
      "vivo": true
     },
     {
      "titulo": "3.3 - Autenticando una aplicación usando el AAD",
      "duracion": "0001-01-01T00:11:53Z",
-     "token": "6zMx-PoDpNPJozNRnlbN16hM-GoeY6kcEuzMlngIxjR6TlS_HZulLJeQJG3KkzIUwV7yJpObpxnyTeBJuvtJWEtv6OZjLAPRrQzL4AIP7djJB0rR1_KL3r6l90kEyqXTDmdGS-illfSj-Dvw7bK5",
+     "token": "media:7ZHwH5777LiymzdFnYabcpwc08ja6-wlXUDl6Vpn7WzWCBnGhs60PcFevAjUrwKi34U1ik_Yx7tdRBVKSW45gtahOpPeueOmC0SAjzCg9GtVMlOZffDLpZGrdW2v579tZPPBJFO7ZINmIo_j5M18",
      "vivo": true
     },
     {
      "titulo": "3.4 - Explorando los Shared Access Signatures (SAS)",
      "duracion": "0001-01-01T00:06:09Z",
-     "token": "mzkKTrPjBn4QflCWdRsD3TQVdYzjGXOX4y2r2A_sv5I1_LA4OaMnnxTcFqftxl024w2qy6OwUOfJeChy6LNucoXJaxPzZbXixcG8maI4tND22xFu7LxTOFW3ni0QQND-bg5bQHB_Yta0nzZnnCQ9",
+     "token": "media:2CQ4f9UdEmCdKdma2_rtw3AYEmkxRHRiIJJq0Sr-ucfXcnJhepjjCI80kHtxRB8kk51yxBFWB94ldWce6x0m6fktjFui2DIZyicDxnjk7zpgN_DLhQX3PTg34pGuDfjH_cYeqTb4bJ_6RkZul0ei",
      "vivo": true
     },
     {
      "titulo": "3.5 - Explorando Role based Access Controls (RBAC)",
      "duracion": "0001-01-01T00:06:05Z",
-     "token": "bqlmDl6X5_p8cFwFZn5wGX3AdyOvqJenWDtEvKWLei47aZEUqmLfHEPeyz1gtOyxHrwYUWz0F_gvz5xNtQKgE3L41rwecssvycR1AOZT5Dv8ZzxRw0-aWhXCrfAo-Q_X1pABG9ajzZwk3bfwDuQh",
+     "token": "media:R9y4phW5a29ipcrHzCS_ZlM87VuwP7aU-tgDsGdIcN6-VnZK6sYND_EvE29zPGSgpQKzKuj9AjcEKaSFoGlS7qT-IsEODZ_ZXByRF7BPtgXat82sPJtDuK_ExvR1VfuxhGKrDDgocKHGrde6qfZ8",
      "vivo": true
     },
     {
      "titulo": "3.6 - Explorando Managed Identities en Azure",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "CUv1BkNCmZfM1KqZPMHBawqPGWOrgyKy8YxPPZ5dYrDyu5fpPccHW57ioyB-cXzzk27vdKDfMS6AF6LOaKqP6GzSNHZucbrqAXuNDHrx6W--c2P6FZ3jxZr2pzcJExVbwZ2xUjzCfA6hYXu3GPMC",
+     "token": "media:yaU8zbmS3U85_osfgJF7c8bfirad9Npvf75XfnbJ0YmUV1CnKp_F0P8rGzvdxaGudKXyzkX-hOhnlHh6efeIYMHk7IxP8NaPv2WX76lt2YffD8gQYM6yqlkQu61pIAqywDtFtA0-26HFBVlzWiYA",
      "vivo": true
     }
    ]
@@ -163,19 +163,19 @@
     {
      "titulo": "4.1 - Introducción a Azure Key Vault",
      "duracion": "0001-01-01T00:07:09Z",
-     "token": "aYMWa4gIGdN12B_kiUcGdZIcNIO2-7u3olvq_0OulRJvw3jt3r5jyUDxObCu85Iuuv8oQWyzdjli6sVCKvNBaNQv5WDVGEp7JP6oBhf0L4cez9r8Q6r63kGIPKsA2hGfdEfgm8gT16RnSn-iSu1l",
+     "token": "media:8Ah_9Q9YAfOyXiWxL_uHq7Y0sR9YQ-6aCjvNkGKoxGDOSWviY-PCiGV7ncDChPpKspzOsPArg7QRAAj6pOeoIaFD9zkIrrzp_4HOuHHfdIQlhY_e5kueP2l2Sw20IRZrY0OkE0aNcwHSX4E-jEX7",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creando mi primer recurso de Azure Key Vault",
      "duracion": "0001-01-01T00:04:57Z",
-     "token": "17_g4TSx-1HLolst2jYP82FJGB-Ir8KQmkpImz-Ugz0LHDU8kUASeXySY8yci3c8gXvVnGOdc-YchYjT_nf_2SQT_1Jxeu_BgRfPStrjAz6Vy2boOzOrqMeQqHGJyUml-rzJK0TOOGEt6y3cSGBs",
+     "token": "media:uawagPba8GZ7KQe9hcC7m3clXCJAV6xfrt66tI3WGKIU_gBmmQMURVuQrerLsrUxAoMhoHbgcreQAUkn9F9ptECeM-aVfm7ZFTYahRRbGyLHyDFZYBuxqERtg5NRrcdw0cD5fxhkIlTKYrbxNMjb",
      "vivo": true
     },
     {
      "titulo": "4.3 - Configurando mi aplicación para usar Azure Key Vault",
      "duracion": "0001-01-01T00:21:57Z",
-     "token": "YUrr-Ps9qaqlN2zJV7ot_8s53Yzxjt-b-LRByXFA1JoQcOsygdSUSnHC0CliVWnQUhhPv8KmTlKc6ofJSQ_t_NQffsZbg_KgdIjGjy16Fhd5l6IjIJjQTzgUZRewYW7MMDa3gjB2k79MdkZ_MIWW",
+     "token": "media:eIsR83Ol8wrgQ4BpnFLWd0C8OTO49ufIEM_yCudTnD-KnHMMJTHkwIt2KBacWcdK-QxtpMs7LRy4c_e4QrgLknUEVx-r7LCX7vbozha318f6AglDXIHcVwXZ6jOnytCO0sUAG5DzGjKV0aH_EWa4",
      "vivo": true
     }
    ]
@@ -189,47 +189,48 @@
     {
      "titulo": "5.1 - Introducción a Azure monitor y Application Insights",
      "duracion": "0001-01-01T00:14:22Z",
-     "token": "SEsha5qW-ZKZWjZOaTig-SjZmdNQuK1Ef7X53TA4pqMuhtKTwAUFcmlrXv68cFbMCVR2GNrlylB5v3W5bz6sW2B1Jm1O1qde7lxWuI1qkFO-xzIkpWv5U7wxYSRZyA2sQZBRH1_JNuGeNFyF-s55",
+     "token": "media:UJXYzO7v6pBxV-KO0JMIS1FZUIx-UDAKGeIsi4H8NnEqsvl1jiroVBzawuSDv_e-U1gayz97yBIAUchz5_ffd-lQ26-JlAUnj2d4wlY2D7NXFUe2wVARxwKTChCjYQGf9fx7EoUrrm74QY4L5OHT",
      "vivo": true
     },
     {
      "titulo": "5.2 - Agregando telemetría a nuestra aplicación con Application Insights",
      "duracion": "0001-01-01T00:13:34Z",
-     "token": "rFaa7Zropzmms7F5D4eSQIbqlP-9luy1j041eHionJvUblMtjXUpl_16yV1iA9Wj0PvPuPDP0N8gD0zV6CNDKxD5zm2dXOdJZlAAcDWPlLnozbvWUb5zByZFjf7S99YHDUTIVvhUqJvq_Fwr7_dD",
+     "token": "media:amucSNbEg1Qw4_tzWMPD3gGp-r615_edU_IRoWFGNW_fCRaJkkDxiqS8jZtdP9riwCFTweKZ7mv2TXHkLWINmZtfl74T50Vb1STvmhhocg1o24zykEhnZiUprOMgbfnXhu8oeFg4HJMjP4UPcLNQ",
      "vivo": true
     },
     {
      "titulo": "5.3 - Introducción a Azure CDN\t",
      "duracion": "0001-01-01T00:11:10Z",
-     "token": "P8TtGc0rksv8khR8NyWbwOUfHlcqtNB_jtoG0LgKutRWq91RRui4N52KMpC9IySK6iUC3l4FHb8cY5byUU_l1B6hyPk0d14Em1eZP1469_L2nJNvhTpTVmyNwR0Yyl1UJ32tSBHkfhgDqhLyk_2l",
+     "token": "media:_rcCD_tk6eAORBz3VWxVolYfZayFxq9_nnzHIFpnJFQzC_v4k3iL8GjAzwrmVWyTLx1H6utxUv42WkHzvr6flujfhEyxPjW466O3-ar9FARA4FFjqY9myZyQQBin3JEE-O-RqSEdKnb7LX8zudug",
      "vivo": true
     },
     {
      "titulo": "5.4 - Azure CDN demo",
      "duracion": "0001-01-01T00:09:14Z",
-     "token": "IucPRryzl9RW1gcnfPtrflZTjoz1n_q9kuWnPX1ljEQDonbcCUK-Ot0YV-V0DWrHBUWkKAwu87JkaHtjda1s9lG2pdh5bdSI14UWvDFaet1QTlmDCiZHq6862ycNUpzo7_N__1HY8tjfmhrOEfEF",
+     "token": "media:1O9okDX3BXKZwj4XNJjSIa_fQ15r7QHFL54iOGk-Ur3bnp-UghXi-ZYE-s1YI_ZW69hHnfs-Pnv2tLaZXAO5drhCHsPQpF0Vd700Iaob88qe86uuWHR4OIXvqPmAQxl_UV7wCLaLl5BECnnzwTYt",
      "vivo": true
     },
     {
      "titulo": "5.5 - Introducción a Azure Redis Cache",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "rSW1JOh-lKWkvAij5c2EqCP73CsF6HNInE2WtXwKYYAjF6B2a6isbGjGKCqaYfd6SxQTDTKmrWqqGwObBb1ZtlzoT02PfcScOlBTJWi25Hem_eIHug08loFnxTOYC368KJQLseCZLmCX3v8g5ogL",
+     "token": "media:7OLD3Enf99kU_srep2fkmpmVOAZ7MF2hVoKKXfybNAtJieejLAjZDMNuyz_N7u4TX7vr4W_paW5VdTM95XjaDNspZpPT62RggoTlCbVkmRgRahSG7ZqvoCUKOoqAjR6gXiNhvR-ewGih90vzg-1r",
      "vivo": true
     },
     {
      "titulo": "5.6 - Azure Redis Cache demo",
      "duracion": "0001-01-01T00:06:21Z",
-     "token": "y98tYy6fEfAJNx_vs5mj_Fo94LnjpK1AmvsOqW8d9VW1KJkOhkv9e4u6MmXI8JV0z89JnMX8yCw2VXbmhduMMoCQ8O0sIPGLP_4M3pTSAuFUh0LzhHytiFVWPT3htfX5IfWt3SX5JuUOtwhrnRCd",
+     "token": "media:XybVDcdhfKmW_KCVMSTudIqgMZuWe6Y_h6QjhXNxdBCuHHusPwZKKqQLb360DGodixErzDhWNCiZ8XWrecAGINKCKa4I1YpATT_ZifdXa4VMruySlhxkGsQANw2NJbBrfSYHo1h0hHxyqps1WYsJ",
      "vivo": true
     },
     {
      "titulo": "5.7 - Cierre del curso",
      "duracion": "0001-01-01T00:01:23Z",
-     "token": "_QNaNSUhF2nvWKqgfRkr2PCQipJSqYLiNeKZzXW4xaliheU88cogoruvUzOHcUJMYw7EZtDKKe6gZylBm_FnNxOtTdpkJvEFhk9UBWIQ-icQrH2ThwZbfcqxWQMwy6BS7HRU85XN8TlNM_DSaJva",
+     "token": "media:Dhiv1IpFh9YvlYk7ExWrTnPEk5WuWP1cV1SP7rXRIyEQ8-nhxkSTyn_Vl-2JMAyGW9He9MDovujtOzN5DPr-NlxSGkHXyGmb-7izd2tv3DciGwfvJ-BG_PjFtzAgxRuToWrJtEfvq-A04NjOFVk8",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-06-03T17:16:42.436333Z"
+ "creado": "2021-06-03T17:16:42.436333Z",
+ "pendiente": false
 }

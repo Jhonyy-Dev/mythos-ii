@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Invitación al curso",
      "duracion": "0001-01-01T00:00:26Z",
-     "token": "OAp2RkWukGzPsKkeSi7dBWlMPFWQ4U3xIQDTpcnM6Flv9b0uqJXv1NgUKW55gvoO-H4CHbhLW48CPEs-6fqZrKI8VHdvuMYbdcpSKgpMjdBzpYHrIYCExZ_Sj_AfChh2-XtRdX6D",
+     "token": "media:2prccpp5lf8TwVfaI6x_xEkp7hOuHGKM70ozDrveCycyH4WBkCtMGNxNVV3iiV6l3cUZmnqtV2xEiodVErCXQUxJA9A9oaRrBzruug3cGMHfCabcqz6XIbyvMrN2Vmunm9CNQ35K",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es y por qué es importante?",
      "duracion": "0001-01-01T00:06:52Z",
-     "token": "Wh4ReWJ8atfa1C7nNq1IUUQoA4CZn04exBetKFXxl89mYiWgCuTMpZdFsH3Q3rqFfqkx1wjW8bfKS6_thZWV4PWIMgwsOjboomFYUcBsHPtyBMKUyN55iGv3y3HkjRkqvoFCb1O3",
+     "token": "media:cLAZl8LeOprPFnsrWQ-3N84_MIaEHQEbLe2ZrRghA3zhT4my4oKoYZbySF7a58hjwiaKWJKOqryJUAndgXalee9FxRUVcW8YdAv7o34e9vajtvYPsas4swpgqNAN1f9iuAcbWoNQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - El paquete text/template: New, Parse y Execute",
      "duracion": "0001-01-01T00:09:20Z",
-     "token": "E42Mgn4Z_Sj7aZIchg-2lLEb8igcFvGeEVSXgzoZwNDGJHYt4yDxa1Zmt_iLpb0zRagHEmBw8OoYnr9zV0ArJVpfWohR6L4BDJ0Vs--nu28inqmp_66hTK0AqCONFeHko7MRFGoD",
+     "token": "media:TGkhOOqBPE8S1t_X2CZIR2fKpC7NJhg0juvoBWgRGiLvrLZ3oq9dYbnCDWQ3rnpPVEv8AVn4Yiqv3QmYWP810AvAu2rfWEPq9lBY_DESap1glyoz4EZRN2IFux_Sf2jLuw9rNLLN",
      "vivo": true
     },
     {
      "titulo": "1.4 - Enviar datos al template",
      "duracion": "0001-01-01T00:09:32Z",
-     "token": "9lmk9eb9Gi6yqCi3Kgi68xyzBurmIjytij6N1QWTBYbVIfCpVKX906lgeAWAGKVkQMFAXh1WeliNp1d74riKRaqZ11Y9LaEssFCX9Z2CsP5kRBWOiR8Ag8To6SQKGVj8Loo1Vz2i",
+     "token": "media:0SHC4XxgotuBvsGT6VjUG-Gi1z4OpPyd273xKFwsrolfgnVMOlKr_hRO0ylH8n4zikLPiQmvh-QnVWeeMvdc7yE8SsZj8q3rk-lb2HWZ_5HYH2jVN-xzqBLpfS6HlWd0Ni3noavQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Enviar métodos al template",
      "duracion": "0001-01-01T00:10:28Z",
-     "token": "qeWpphptjkbOBs94x40m3jX5cJB0I3xCgA1bf6PWVJHiA5EWAJ2PLH9cjzQ7zdKuLQVn0O7nZ4IdDcV1ZJAUN458FaEP40HyxjbDBnMNg9GYC4ueA_Y7AYFH4CyHH-w3UBCaqUYN",
+     "token": "media:YmjbfeXsmUhTNQC9Os2WDwoqb74vr4TG4NC5r9Mx6_rvIjJgt3x7nBuuRZxLOwOe2op2RzwXI-WmUEUVkkFacDdAvDAy88o42A4mV_tBx57iNDyDXDVv02ddj0walbQoWc4RZlmD",
      "vivo": true
     },
     {
      "titulo": "1.6 - Eliminar espacios vacíos",
      "duracion": "0001-01-01T00:05:43Z",
-     "token": "tWImuflv-bxXsassAAr_cgyrWVZZP9k90vFljTw5vSb5l6V3cNccwT3Mh9ZuPOO5aWDYpeyYKkWbqmWqZuUdCQxnHbENp5eczQUorhqx3PFp6Krwequ48EpS_ASPO4oqcCliiRCu",
+     "token": "media:JAJCHdQ2eyK55IKlELmcbk3gb14aBpP2de2eoOVYVSVysrXyLQhMSsvHmLKx9ozjeDlkUPGJHP6NyKdZ44MtDneGv5zfiJWsu_SOjZEZdfOTObenYhpc7aIgEMyo7IFJzqgji9Hy",
      "vivo": true
     }
    ]
@@ -57,31 +57,31 @@
     {
      "titulo": "2.1 - Variables",
      "duracion": "0001-01-01T00:06:26Z",
-     "token": "kx9ZsKhjtLAWWvN8Wj23UXbPz7l3-YIzeIaqtA16l65EkI0_D1Nu72EDvnyi-IAtvkR4HbkALE6QSZ0I6zvXHI36gB24fkBj5W4n4Jw3rmJe7uxtt9axBp1J8FH40FQALVZUZHz0",
+     "token": "media:KTPY4xrc5WjO19iIa0RlU3n9CbCJ2_UORzewIBNlXO0YcXz4WEq2705x77cAouYZ3i6yBGac2QcME2IomIDu_RNivHys18JyUsMQ_uCTbwHsKLffjKQecMB6YuOx7cGmzUvogorz",
      "vivo": true
     },
     {
      "titulo": "2.2 - Keywords de comparación (eq, ne, lt, le, gt, ge)",
      "duracion": "0001-01-01T00:05:11Z",
-     "token": "pEkgAA_55xVNDKai7sUsnHMcSv8Ge-Y36pddeVbEYBRpp48IKW9nWHMjk2764atuKUQZdzEB6WULj7QkVtAAS1UMifjseOeu4rAZcjkhE2twl5MPAd1mzzNCRekNlSivhlmjgCST",
+     "token": "media:4zwCK_OXPXvojg1k2APYlzIs5C2JmVLbhyYydYDlOm2XhRpMGYKJZrUNJWbC9qi6WNmCff1RxnwWNJS5g9diNbN9_u1v9z6kc06xdrYWp1FLbglHs-RS4zHylJn8fjdI1wIPjrsS",
      "vivo": true
     },
     {
      "titulo": "2.3 - Condicionales If, else if, else",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "AT0x-jWpAWH_86dE7kZhfcpcdgJbKZq5Ra9M_S6s7ZYX26_39K3XxGQQT97EDjILUVy6_txjTetZXn42-9MayQ4hXAYZQ7rr_herGPOX_iD-7Z-0qvAa1vhCh-rIH2C9r60mHd9x",
+     "token": "media:QKWOyk73H_oYqZAHxru0FNu3l1zRy_McfWhdPb4WhDIc8kJKCauQknfVzKtqdNpBQqGH1484lXtSkQUAvUX0zh2okytusn71vuKv0LUowf6POjxZwzuDsK_6HjjjsViGAdb6lWFZ",
      "vivo": true
     },
     {
      "titulo": "2.4 - Recorrer slices",
      "duracion": "0001-01-01T00:07:24Z",
-     "token": "7Mh3s44AUUNhIZIY2mNNB5ShcHGjMNLfXgvUcXctc3J1OTWCqLaGrj-ib0trRpb8Q3O0zN-s7nLxRKSLK0GDm157DAR7idUFQABtMD8aIfMN-QdM7FQRm0NJoQ-j2R36DtEoHciA",
+     "token": "media:Pks6IYKMmgG1JU-3bRXQMt7Q6amFTW5z_oqap8I_EMASvokNRElI3QrM5Gvtha87q_OJ27iFKgGCc_9ojTZuV-x4EQql1T4r6Et6zoafOu58X78ySkoEOMUN8axykX-pvzM_Rn3k",
      "vivo": true
     },
     {
      "titulo": "2.5 - Enviando funciones a nuestros templates",
      "duracion": "0001-01-01T00:09:48Z",
-     "token": "wU59btNoIZzRYBxhcbqMZKFwwqQlZU-b75Cr58568yr56xwKlht-PJNuE7Xx6xvRWGslZtBDlg759kdLKXTe1PTo5TeVvDoWbYN3yT1GEgggRFd1u7tf_6UjnNR1KGGDr0zflzHV",
+     "token": "media:738UminCWfmqoS9muV5Lnnw4CmGWNXZk_XvGz58pEMq6__h65tKJv_AncV3mXjLQ5RiqpLHNt_8SZZLyqipKjQPKRtmp5Zg83zSovldTElhkldCMqoEb0qnWd8-v7wrIct9WCP0R",
      "vivo": true
     }
    ]
@@ -95,25 +95,25 @@
     {
      "titulo": "3.1 - Cargando archivos templates individuales",
      "duracion": "0001-01-01T00:06:37Z",
-     "token": "0SNjvIfq1aYc2XCKale3Ky75rXICOENScrgO1lM2ZIiK6VLZRAs5z0KKhc9ArMHDKYWjk3V6H3SrBsN-1M1vBT0uBsJLUHZdMIPyjwVRA07akovxK6aj8WpRPKDDiywNo6y80WlO",
+     "token": "media:LysGnbB_XhumG6ftAnfA2-b7LVwAuAtQpgR-f5LlGd3YdhF0_NwPcUZlyFPZrDPALSW4Iy03BCZCJ21bIlx5jF4iNvp10ROp7hxEh99NVf0A4hEV2_87qOtxLjhkLr5rf0INMTIK",
      "vivo": true
     },
     {
      "titulo": "3.2 - Cargando archivos templates en grupo. (Parte 1)",
      "duracion": "0001-01-01T00:06:32Z",
-     "token": "N4P9DaipV-yVNtt_C4O5oCls4ZMOrq3IAzWizeghS54-Hl5g0GK_Mt-A6hbpMFlnU91bdYF0wz1K5zejMJNEWKzaC_qMagwEXy1QLxaHNoIavjNt2p7vt0HyI0lpp2hzDXLiibA7",
+     "token": "media:WOJFMwpsevEWdtLDoDRgl60dwyfGU_5LYfn0xXUXbcq2yvzvD8S0-rvlFmPK_nRex0C7GPsVHe74JkDyjhbqbosfTTHr81ZG1MBdpL2lie6NReWzR57BvqksWLOCgs1frKLcPjBa",
      "vivo": true
     },
     {
      "titulo": "3.3 - Cargando archivos templates en grupo. (Parte 2)",
      "duracion": "0001-01-01T00:02:52Z",
-     "token": "nHTIcx2qkXnyIDnbsDI1lrhcQcYsSv7kna6kLIO2kSuyJ8npenIPTLLme-S0nSWXbf9bgHBJ-88crCscdGUd8XsvLHbxEdGErxDjOUtp-dxZLjPOWDCgPY3RB2obcYKPQ-iJEpHt",
+     "token": "media:hVvHb4oU2HFLmhuXWbIJfqH-XgrgieFoXdwCFOgUrlpBZ5upFdvhVmKo5bOGkK_1pnXwsu3FOReazj7fHewjUk65EN4LCTxmr32PO6Lx3B22Vzc5yCwt0wZx4yKtiGRowWiUSmJU",
      "vivo": true
     },
     {
      "titulo": "3.4 - Haciendo Nesting de templates",
      "duracion": "0001-01-01T00:10:14Z",
-     "token": "RcYFFSkAB_xXgLaFFXdNpjnll0xB7_XFjer5YN_nBvt8P2tFl93KT7yhTSJ_CEP2xix1U5bNp8oQ3KikVjTNi_Pkuklnivi4-LbO6Rr5han9PK2Bzk37Ho_IwFpIOUW69ALF4Ibt",
+     "token": "media:Kuklah6OG3pom_dg5MVARij9cfi6NsHKeL8f95WDji3RkNm3daY58STUKzN3ZHqmYGuKG2dXBj4yA8ekAu3WKMCHikU7I6stuJ3qRPEFLddnXuF_2diwOvMb7-RRsQ6UnbUXC0nz",
      "vivo": true
     }
    ]
@@ -127,71 +127,72 @@
     {
      "titulo": "4.1 - Introducción",
      "duracion": "0001-01-01T00:01:37Z",
-     "token": "QJ5T79v_5-YuaEXnnY_BKbItD0U95ZGQslP9lxL7WJyNM-IqBU-t1mqG_xunRIc0dnsIZWZBmEdDyYYJNgYtuRM-2J3lxzq4FxXGV9bW40kbh8USe1eiyfQybKyJ18In7CQ-R8D5",
+     "token": "media:KxxX7GPRSIOBUOd9Txh-a1pRn1z6fkvNRH9UfSNIeZEh56tbol4V7cG9rcjsaOhEc7WxcADPFWnfYgLRrMeLk5KDWNAKf9Mel-8v44JlkWc-Oe2OlKLQcZ0GOCSDXY0n6wwkxpwr",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creando los datos a renderizar",
      "duracion": "0001-01-01T00:06:56Z",
-     "token": "7jymxr7UY4ZgAoSGnm4mbzYN0Fezq4ka1inmirCpJmKIBNpNavMt4qfixd2U2JJGUCfh324qGFvEYE0I17Bp7GgyCeAVe9h9kHgAFOw97aT__H2YBZXPg5gtTx1lspxEyGRTo3uf",
+     "token": "media:mYKiXXF41ZfU4JMuzYoYF0MPzbjEGZ8ZptAnbY1aPScIZTqjVGo0D0EsINVKhHjjXs78YmvTjGHKn-8Fo_fU0XvrvwVGRTw-kPDbgzAawflGd6ZCqCXo2JppeLTNWibdW8RSJ68I",
      "vivo": true
     },
     {
      "titulo": "4.3 - Template wrapper",
      "duracion": "0001-01-01T00:06:23Z",
-     "token": "P4ceH7io-Iktetbz7Yk9hTPdsL2IUmyd6cQ_ld9-m7-fbp0h1HfFnqy0Hi9-0MWNvH4zUaoIc-P9G35QTiXnWPh_BanPmoXmDtw-X-cLIXwRu2kxC9QNDQiuK9-3k24zJEAUWa92",
+     "token": "media:pBtcLyDkQcfRnAYxEPt2uktzwJON8P5jlH6eOLd4ugXgHaiSFuW5vC0osyJ3tvw6pQMngjAGkKjam0ZMuJtrkrRibQD9ro7coUkqILiK2XKhxej-CKRWoWXMLwW4DvON3n3QBSQF",
      "vivo": true
     },
     {
      "titulo": "4.4 - Template navegación",
      "duracion": "0001-01-01T00:03:04Z",
-     "token": "9G7IUjsbcJvVGsVttWD_Q-feGek9K7hvGpkLvJloAN5uG52p-csACOY4oh-tivqMl-7DcFwDfaXe8IHx5BVC70YKSlrXLRalLHeszF7fcYoTM82iT6iCkw6eXe-A8EVoqHl4WFGw",
+     "token": "media:VhXuGPyskwrLQzn0F2rteoDqmEzLVtQYbwzPsc8NecG5KsPO_pTHwCg9aju87KY9voaLW7U6_Plr1Nua7wAQl0BvnvDWvJci2gpZe4XusoRJo2Syg8-sL3VYEKZBnUflqVKSHhPf",
      "vivo": true
     },
     {
      "titulo": "4.5 - Template de grid de cursos",
      "duracion": "0001-01-01T00:08:34Z",
-     "token": "xmiMn1ylbb2wUvr8FfgIWvYhZG-R1-nkW5SjdNDRtxWpfvu0NpInZYISV4V0TApj8vW_4XAdKN2KQk1ngdonEcPJWNYAN04pLgz8cwQoM9vbTQdEV4iGNVqll7XOZigwC4e208PS",
+     "token": "media:8lsH0Wt0z9lcflftvT9peTeZnCnB522FANxHOReYheWVW5L6Nn-xGtgct-K5u1krJ6jjNXPY_DLsjO2rCOrVfy8_7I57KA9NLuRHmNoqsKaXci_nu9EquWtEzMrffYbK99UWftFR",
      "vivo": true
     },
     {
      "titulo": "4.6 - Template de página de curso",
      "duracion": "0001-01-01T00:04:18Z",
-     "token": "S7J_1MFXCzvO9GbJMNdJpneVYEqfqpm5yNQFuczuvuc9shjU7JmqnZkTY3dZ3jkelDjgpY2U5n0dA-AVbHMyoTT9rn6nMIpXm2-yyxNRCDk9N6s8-uAUnY38z41cu8gKI1VSTXMJ",
+     "token": "media:PlKy2Fu1LWOD9br49wSUlyEoBrj5mTxPr8PlcD75uixEXY1IS14IOmRAb2nX2pdqjl-cfGHeFDScijnivtYCe8FGR_bKQi-hdSuIDbuBdmRDAM5vXH2KyzIouEQMrT8RBzdYY5gQ",
      "vivo": true
     },
     {
      "titulo": "4.7 - Template de página de curso",
      "duracion": "0001-01-01T00:07:10Z",
-     "token": "uRLgNO29Iqx8Z_l1CctQ3NU7aBkuRdVwslwkmXsFC_walP8GSU06PELS79aHh1FNE5CK1qg92VgBwcySwtY9dD7XH049IvJznddU-ur3lQelb7zxlZ4Yq79jOucxhw6mZ1RY3EiB",
+     "token": "media:MSAXkg-Ig_bPeSmkG5SFdINgFQ8b5o0A52SoMEd9HD7hT-sXo3EO1eSbHLrP7mOCz4l-KYsFAT7rjTZH-FSPuJ8LGJJERUUihOzQsrrlvHmx7g0XrbQ8VQC1cuQwKCKFyBF_T0cQ",
      "vivo": true
     },
     {
      "titulo": "4.8 - Renderizando grid de cursos",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": "36235Sk4svrIcyHpN4Zy20xtrrDVqxdMMxELQCKEFO8ozaP6HYQbMy5IsOhtP8BsvrltGPpxAujk2crPBDMlluM4gU-4iy-XV8GVVsEm5cSFC4TcaOAQgbreU6rIX4xOCInc4FDq",
+     "token": "media:JYhs-XiEH5a-av0WTutZtmW2UG51JFXXHHaz2WYc1s4GjPArO8pv0jcaMpFyPxurwdGXUop6aDQCJbX6-GZhkFxz2CtgaVEAR5bcScuuppRQzCtLzUIYuMoFuyvk7NOQvXmaX698",
      "vivo": true
     },
     {
      "titulo": "4.9 - Renderizando página de curso",
      "duracion": "0001-01-01T00:05:03Z",
-     "token": "tYB8Fw2kx14DZ_Wp6oBAIzeJ7p-Jb29cmL9S_b9Z65j375w-R4sZXKGD7oGku1RzQ6ZiQV1iQ-HyOalyMKoysLhgaBj1UGT07ViOeQGE3iH8RNNbHR_ZLPKSX3TOh_b9YZeLP_hU",
+     "token": "media:gr4dtA6w_8H6KHGHIvSkka7fmUsm0lnLyWudIvlw2GfQVI783-cD4caOjA4FMDJGopUyHljb_EtQ2MDTi8BeFEWmQY_ashsMlirOJP6MoMbcFbnwqQvXgJWcehoybeSgzrpFFPU0",
      "vivo": true
     },
     {
      "titulo": "4.10 - Creando un middleware",
      "duracion": "0001-01-01T00:06:11Z",
-     "token": "jDNl_-CCmp8LrWuXZ8v_1DnMLAysQAsmtVi1FpvW_lQnCDiOSaA5U7Q8ifQgfsAL1pydQBxA5_gq5dD8QXPAeDmyYHv5Oe7GXbn0aiGoUhaGfLdzAYXu_ndGzEVf-P6VPafMB0ve",
+     "token": "media:j9j-TZ6KN7GVSXvlKnwjj1CBmUJMf_S6N_xksFXF9Yx61QkMaJulPh-N-nomy6oI19fcFsIYexsW4LoNMuXfdk2L3ojJ6Tq2qmzrXYi3HA_--uwAkQQ5Z-ZnQky8YFq3baECUHGN",
      "vivo": true
     },
     {
      "titulo": "4.11 - Consejos finales y despedida",
      "duracion": "0001-01-01T00:03:05Z",
-     "token": "AF9W_As7zY8fos_awjoAiYWCF5M9aw8Vw1k1kHLFgexkdgZFDhqepTrZmq-S58wQotx3JFZ7qmnrnnC-6I2BPmWhbUUExSn-9sf-swuKCQk9eaaTsfcim1jgK8uwAogfX_ipjP_6",
+     "token": "media:5AhUSbMYyu3JiPX_Crn04cC_X6BbS7xBOqVc5J8iQ8-hhU4EGvqHIF0fbvTD4tse6fXfK4Bn4TgRyXIRX_63cCuNQiOIS0hy5rb47xiCy6hCVfyxJqrF1VHuIK_6-aZw2nyI92w2",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2020-10-01T14:49:03.872887Z"
+ "creado": "2020-10-01T14:49:03.872887Z",
+ "pendiente": false
 }

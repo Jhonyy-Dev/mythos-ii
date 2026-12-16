@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Introducción al curso Raspberry Pi desde cero",
      "duracion": "0001-01-01T00:02:45Z",
-     "token": "IaAfWMftDKg9fZkK8ySpbmmMZT3b00QoZw9e7SwCDodq5b1lvsfaTvLxHipwUXaJzLyj2bImM7zKRiFOjyQAVt2fNKuIJqA1FRVngY2sWGA5Rgo0Xv85C-vFmWKuHZDunsFhGFF-JNH4",
+     "token": "media:HayUEQy53uM8AtJBq3_Zrn1YvJVmhCNDVIc4jfUqfWY6CoellxceMWLzqvccnGFQKF7TKH9olDLjQ_LG3P52lVMAiSb7SA_Rx429EbYrfBQ88oWcmhTRqDd6W1ASvINYWtdQqpKBNsZh",
      "vivo": true
     },
     {
      "titulo": "1.2 - Qué es Raspberry Pi?",
      "duracion": "0001-01-01T00:07:59Z",
-     "token": "-Y3hDM59KN94Y9jYb_7Xy6nQtzHwvDzX_FceyjJXfrWfDEVmB6wkgMxPot9nz9enT2bWmfZxztJKCqkxqEqwq1m3zxwIh5jSmq_iyaQ-vSRuNgiHqzlO5-T-aP_10ENyeUmNsGTs_1IB",
+     "token": "media:PF37nzZoiycdXb8TPeodksl-JtjsnoZ_UM0oQPpfX5obpy7K_t7KvmRSyWEsLaBJ6ne1J6lAWcgaopAdtpYB4k7cAwr27E4Kr1wM8hktCILVethzQxKGe8fHsDFHmL7yvyHk40fhq-vM",
      "vivo": true
     },
     {
      "titulo": "1.3 - ¿Qué puedo hacer con un Raspberry Pi?",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": "66qybZ4ZLqyCr4oc3o4O4ftlEy6j5fYJSDByFD5HRN9xeRT0FxF7KNElHRfSrKwTbknvcaaxHFNBaWzoSC5CI6jMlTBdLMjwoDfEofbH8tpeyt2ucNjuiLjGI0dRHq-iUrgoHhgzsHTQ",
+     "token": "media:gysMdLJnC_t3hrx61TqySe8XekSfDIZIwp-3pBEb783SkZafhtJ0qJt2drhkSFGWaOBwIFDT4XOhxtCD2JM3f372BYcJQ_lknSl1LIVQsWwLHwjmUFRi9MxNUmYsHhPv0Ji3pD7H0IlY",
      "vivo": true
     },
     {
      "titulo": "1.4 - Diferencia entre las placas Raspberry Pi",
      "duracion": "0001-01-01T00:14:33Z",
-     "token": "0w3nvrwLJq586sdP2hpfnSQ8YAMHO1bhuVyshxtCr_YlgDTyaqX0Y9x1sKRfpmRUIHrZQ8GwjPdWtqJIvow4danaC9g_QRpEp629h2L7KbvE7H5_31Wsriftij2UHziHkrErhb1A5zp3",
+     "token": "media:pwBCd0ynWRGWA3D5GlmEFVOS8sAac7cnEGM6clEX_UECR5XXlTzkRWeFKqtOQ8eAD-mJJ2Ycq5RLgbmGzaeiH4I2y5PLMsWAGeYzpxGjXkpjGBPnm6tjOllNWwXDkWsV7fzokdQ5F8Cr",
      "vivo": true
     },
     {
      "titulo": "1.5 - Descripción del hardware ",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": "ZcrqlQwjzRCLp5pRw00uROr8FRvjMoR9PTtvYF4W49t2sS43shOeDDAblYoy_islBo3hEIHkJye7xZ9WxdGpxBmRjR7H6B-y9Op2EiudxfwQsmvElv6JeTCHCeOP2B7rzOsDUBJda527",
+     "token": "media:-vGafZ4JOk8-hOgxtS9VyvOwes91agEmfZ0L447TOSUONGECajHmLwnjUUVbT4hDo-nMKEeVkXvuhG3YhNy7zxUKEKM78WvaIeGxXcQkOS_Jv5X9SV325TAmCnSBA520IwPkVhBVfrDi",
      "vivo": true
     }
    ]
@@ -51,43 +51,43 @@
     {
      "titulo": "2.1 - Periféricos necesarios para el setup del hardware",
      "duracion": "0001-01-01T00:05:56Z",
-     "token": "2dkk7DM4yJlQ3r_EKl3vps3djZy7f73BsEYGRIGKB25ovmnsBrgT4kisSvjLXmXYQBRL1B-xSbzy_h0pNvxaZEy0zFhBgztcPK7tKrTXT_Urwgp-ZNKeb4t1nw5slbttH0jLuhw9ErQc",
+     "token": "media:z-HucEK4tQPUkZ_UnLVmf2j3sNUCFq39yO5tZsHegqREy5_or5ghyQca9d3vWGHDaIW0dgfL_PJpCUb9tVPmrnBz9LlXH_a7tP0hyxdUAwJE70ADy-ejiK8E8tppPDHrKWOI1boz3BM-",
      "vivo": true
     },
     {
      "titulo": "2.2 - Instalación del sistema operativo Raspbian",
      "duracion": "0001-01-01T00:10:27Z",
-     "token": "c0ZG_H7CGQTz-gt0u7iQGOEofRkW3NweCeCKne-Vgl8wUuTGFyMhleRaxm4bJIUaAiZrr1regkNjGCW1x7m2Def6fLjDad-0zXtZ8pNuDRJwWaJOFenmMch-g10wxuvjkIfqEr-1GDUG",
+     "token": "media:bWvrIOpuqDpGAkDOGm11GP_ul0IO5l2XPIdMjqbeHG8R7apcoxR_79awYR1Mx2mDwd4RVqcSvMRN4cT82YZMuKzOb_zd61Ksd9qK17qqhtl8FMKHebSVOazTrkjbmzQFsp7SdyVuY-6O",
      "vivo": true
     },
     {
      "titulo": "2.3 - ¿Cómo acceder al Raspberry Pi de forma remota?",
      "duracion": "0001-01-01T00:07:02Z",
-     "token": "sInRiZWuYbfTd-eGUzmgrs1UwpewomxSPTJJqJMd2iL2A7n5mN2-myFAEXMV88Hw5sGCUAtAlenEp6H4UQyVHoY1_8Ddd4zb8e_GIK6lViEQA36n_yOYMiWc_Bk0Eb3hU8Y9eXoX2Vs1",
+     "token": "media:vMd-5lVawxoerkD21D_bLPNBxiCNHQl3eW9owH4hcvFtmnmlA8PKwTJyytF2rVghHm_taqC8d16R0PspZE1hzSObMI1PDB0PrFYvSaskoxrLv69X3BFCR9Ry9FLgbs2b20rS-Yztl8Nc",
      "vivo": true
     },
     {
      "titulo": "2.4 - Configuración inicial SSH y VNC",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "_D5e67bZsf79tpfsRnibeWRSGWwNH76DUjmyIoaJMiXplin82zkH--uSXIeaMuzdQtxbnnInJKeH2UKx_LGnxXsHg-QqdD_6fnFAdr087O9JVlNoIXJFkpZxpyxruDbNC90d5GRrWzs3",
+     "token": "media:mMIBR8d9z1alZhHEwsW_YARFyuwmsAqUPGtVTHby9ZgWHRhj-lfhN0GTtaQSHKyIRM0LmIg4yuxeCi2rJyQDGioNx1Tra-ErayZ78o_secw3QOaiOplQuRSBx33wguTUrFfL1R6vhOh_",
      "vivo": true
     },
     {
      "titulo": "2.5 - Conexión SSH con Raspberry Pi (Win-Mac-Linux)",
      "duracion": "0001-01-01T00:09:09Z",
-     "token": "PF3ZpJe8yFCRD9OuzA8iiC0Ezgtclfn4owYIH_DSatd3OJzZnjq8WQ3OSH_imZk97lHZcAm7hrDBMCVPdxwMgXvSG6QBeArqE7OFuTwaElUSvNctIq8TrBfz5VLLbcww8HWzphNzhD10",
+     "token": "media:7GBy7T18RETBMD1v2FkLVkwrqRDvtmEeypvQ3y1xmRAY82RUw7tNskdPPKQUvl0lE42QSOXJBkyYQTBBbhON4z1ksvFPyNZ4gQH7AiLKfic8fD7Diomskmc00gYV1JyGa_yL8R2Ks3OG",
      "vivo": true
     },
     {
      "titulo": "2.6 - Comandos básicos de consola en Linux",
      "duracion": "0001-01-01T00:26:19Z",
-     "token": "05kB-VHuajL2XTltxDtLKXtqd4b-KWakDXpeG-HCvf2NZW8C-LpOnK8oWBCpujx1BaViNRgdPtrRTRp2friHjRnDO317-Zmd68EUiuJ6qJZrJO9ai8DkuZrVIWDe9GXTOKBvkWV0xazu",
+     "token": "media:E3sWwOth_2fIQ2gzDxT0qlv9BQt7FGt7Xb4Uxe_YOb0YOwqsz5RuiJdtgZP2-f2cfsc6bqLS8bAtazwNw1uVXy01NL-j6CxzmCQTnC6iMwtLzpY9uPSsbdPtb3IBcX0ysm64zpeQ5zi8",
      "vivo": true
     },
     {
      "titulo": "2.7 - Conexión VNC con Raspberry Pi",
      "duracion": "0001-01-01T00:13:43Z",
-     "token": "ff6KNfDg_RDkFP6TXIPXRU1m9wDfWvQnHuEoouj4XI590RmzAybZ9X7w0DTA1MwmG_2gDNLkie2Ndfvchyz7Jl45NnenHDifj9LYJDrYlr4XJKXM_APKSnhjmD5omwtLi_enhQ77BWJu",
+     "token": "media:fklbBkbWtGMKesrpKJ9lrzMZo8huprqVNI-doYZoYu4092-EjfnqX3aKeYQXefQEoO5XzB__ISpe5x7eMhW42I6EsDxVsreh5i2q3jMomBMlgQbL9Rv3NFQ_l-08i-avzYJk5-6oerOC",
      "vivo": true
     }
    ]
@@ -101,19 +101,19 @@
     {
      "titulo": "3.1 - Cómo compartir archivos en una red local",
      "duracion": "0001-01-01T00:05:45Z",
-     "token": "8At0gwz2xhupZdybKWDUYn7ZqIIr9UFwe4g1ziTybaChKXIHTKSQM_8BJttN8ecSHvmC55-12cNpPfrcK-zu7J8X6VVX9f5aHzCuazsIlVcRG60phlilmCAD_wiJI-KfNRtulwdaht7t",
+     "token": "media:_Al3W9OYRfRqRnef2cCa326bx15UloTSURrRYyb32iiY6ofwgFV5HpuV3ot2xYnGKegc5KxPefbtfpUXnWJsc7huEtU3gFadnTQjmPME-xfh7X68NcD0YdMcAWyrlywUHgyb9kQmKNDa",
      "vivo": true
     },
     {
      "titulo": "3.2 - Restricciones y permisos de archivos en Linux",
      "duracion": "0001-01-01T00:19:24Z",
-     "token": "nPyj6H4KzsrrC_lmeKzsvtn8lP91bMw-1Rvkm7dMlgrvrvG5EsMkSF2xv8--pxh0Hpz_vwkz5oCJGwUaLyZqdT7XR3hJQgCjWIltUim2WwZ5QN13tEc8yKq6sVWlvTiDYY94lmvgd-Ry",
+     "token": "media:jnavHEmwXj3oTQtCtMvZGoCiWQdp5tG4WoEc8nxwks7BSQ76NEpJDL1jZa2BPoosj9h7OnOyIui3vp6wmi6Nuhk4ofyrZDhirCbFM4AQjL4P7Fj10PVuFGSXqYq2Z84MIO-Q-fSsGpcj",
      "vivo": true
     },
     {
      "titulo": "3.3 - Instalación y configuración del Servidor Samba",
      "duracion": "0001-01-01T00:21:28Z",
-     "token": "VKy7vubkwptYoryzMQtKY4SfY-QQ-gY0eV8SzxKhK6q12cTxVqhB6d8NLJNNxV7wjZt-d-jbDulWwGrBOjTOcKwzMDX8D_1r34A5foly4QWQfSDzCV3jU6UiPSBHj2La91eIU2D0wVIX",
+     "token": "media:NvNo11_3YV1Wui87ZZkVXRZHwue0YXBVnZpampF4jxC7YlEIfrp-suEhXuNICGu2tHRFSdUuuo_ZyM1Exp-FYgdyKjV4EzZ0r2WQTlRusGPH0sD8C8MfJIS7XF5zVULDnzb8zC1Eyach",
      "vivo": true
     }
    ]
@@ -127,37 +127,37 @@
     {
      "titulo": "4.1- IDEs que puedes usar con Raspberry Pi",
      "duracion": "0001-01-01T00:19:59Z",
-     "token": "ZkM2YeKKDdMrA60UVuF43JFZ1SKf0jtEQ3IiTBpUKT8zYc9fhGSv_3ulZHYVcVCAjqDZz8pILdOz4o5moqkTJVcwoqgK82tVkuUIBrOZoujLyR8cXdLBuKotdCQwWJAlAtKnj0fRsWIJ",
+     "token": "media:-yGcvDCgw1kftswXhnLnGno_jz3WQKnN_GV0ng9f3HqiIbGh_t9_T8lnCrBR2KyCJJFD5izvqULGsbNI-OAx5jQHCAWC8yqQ3_6EOkkWZUnc3-d47JRfTZN5ru_huydVjISEkt1xGz5i",
      "vivo": true
     },
     {
      "titulo": "4.2 - Librería GPIOZero (parte 1)",
      "duracion": "0001-01-01T00:17:05Z",
-     "token": "kAPUHavaegSGH9O0SqrD0hID4Dt7LthQuLfL8CcS8ZjS5oCtpNT7-0nCkaeqCWkA73LQtko9mD9Z5-Uo60RdHmlAmZ5iYPL71VqD864So7SsuPOK78MzssfYYHtdAwdQ6MMIPPWluMlo",
+     "token": "media:4343Eh7GRXLMjoihyWqfGxoWSlKdk-WhpgJmWLI3KU6HvQXmea4std4GX4Z3ucz73bqPSyE5etf0By2SStUtt-RHptiijjwalyTIXIl_2JovnaBNKiWWQO3qz6vLPNKVsxxwp8zYD6SF",
      "vivo": true
     },
     {
      "titulo": "4.3 - Librería GPIOZero (parte 2)",
      "duracion": "0001-01-01T00:10:53Z",
-     "token": "YglUinrf5QcU-j-apfrxhAvoNzlJiKo68xAGxsamTosv8JbqwQ6IAD5Ki-8pbLbe_sqSeaPiiPEh6Ba4FYn9W2wKryL7ptK2sHGjNRJxELin3_RqkM3SWu9ThYob898ky7NfGbsMc8m7",
+     "token": "media:o35tR6_9PXPoFUfCVMPP3dAbaYGvNCAEVtZ_iqyKXebXw8SEeBJzy-rnkGCsmM0diqIo-kSqfsdigACA3Q1Xb8YO5f3rKS9AmLJ3CVcHtPx1Yk0JCUc_rGAlm_k4n4lp72xnlO9RbXnh",
      "vivo": true
     },
     {
      "titulo": "4.4 - Instalación Librería GPIOZero",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": "EF4bc2L_kgM3zh54aQ_VdXS4fjpU59kuv_v3kfEC4JYewTxzXc_cwSmCTIJNPeIdBZsmQ17ITTKnVmAuY1XUNxMwKpRA11Z83wfMgiOvBWHXUVu4Q5Cw_71iRDPTfP-GUrMIJx2POsY-",
+     "token": "media:9bKW5fAx3mRpOieo7SRjN0H892kmM1zlf0VOg9k5JmDZgaaeuQww3hOpEKVRSiO6375TleGYXfZmLQgqQW-DtoTaun1vMHae0bj1Gp2I26xFHoP5HnTJCv5F552Mr4IrWZF5CLcfuw_M",
      "vivo": true
     },
     {
      "titulo": "4.5 - GPIO remoto y variables de entorno",
      "duracion": "0001-01-01T00:08:55Z",
-     "token": "AkVk6gmu7xH4ahveKGyh8J7SnCHVOmdzGz4mEmNNn-jUZNEPgZ4kzQGJ4eUwM-sYJ3R57gNzU74RYjwbJ1ETqc4lACE_l1TMS-VEgTXAC4oUgPe7T1nuZ6yi6Ma49V7Y_gcxQRelsGs-",
+     "token": "media:lmaY1k2A6KV-x07YPJDg0QsFIGRy8NCYsDRmwEsfrIJNGyLgTRGaKd3hfaLFnUEyUjb7mdT4xg9qQMjaKu4wAvdxNR4uckh4veL6DiCoXYuZs7hH3vbWVC1eENx9vewa_n42_NgssU68",
      "vivo": true
     },
     {
      "titulo": "4.6 - Como habilitar PIGPIOD en RaspberryPi",
      "duracion": "0001-01-01T00:03:47Z",
-     "token": "1GyccWFa5Ga5uS-A6j18J-dYk3w-Y244UwMPraoq-qCvOqEBi5JqNkDpKAFsyBSCQrjSPGXt9Y7Y3C9XsJ_g4hgwkNH4Ylvr2uWB3nKsHfD79NKMI0EJ5kA7FZH13n9-mkwIPiLge98V",
+     "token": "media:AKExSKLWncS95n62Ue3x_wWDnwnJcOXcywv83qUAt3q9yyR1Q86jQFnQ0D7yQ5movKoY4G0dDPf864xQAVX2UiELXRLKVPe5YKgERNvZJ7uYWnU5_6IoBINlPVgiNV1p3l6wRd_jgfZZ",
      "vivo": true
     }
    ]
@@ -171,31 +171,31 @@
     {
      "titulo": "5.1 - Controlando salidas digitales",
      "duracion": "0001-01-01T00:23:16Z",
-     "token": "K6OCq_OQTcXg_EQuTwk9CVyVZnJ3JBcxwYjrnzPEu1EEqB4EROm2PvbEY8kc558L7PVJrhoMykiK6anEg0BrPTzzZaWzbq2JbJxzWrsBp4FhzqSCoyNqsBKhHEZYNqNjbP_45VWJ6Z3U",
+     "token": "media:DMBKGAdl0GrvtsccVAoQ-pzvuDg9CBUYwRUUMn6et6hoeCtwjZHX-O0nPMGvzJwBMELLctpyHe0tict4wlYeZCCAr8O7Zyp_Ns3booOv1XQA014uFT-K5HmdqKSDyXv_7Zbt5fg224O5",
      "vivo": true
     },
     {
      "titulo": "5.2 - Leyendo entradas digitales",
      "duracion": "0001-01-01T00:12:28Z",
-     "token": "pzEl-fsUniUMLtLV4vOA7R8-J7txuAFsPR34VG4JA1hApRrEfCYcSnXwhvD980xc2RlEUKtaLnUgGRv9ZWLWIcWnQIDSSaEqnijYWX7fqf7_7SiJgLT_hNIvq3tCMtPagO-6wrQpyh5p",
+     "token": "media:BKNZiEOhVDSi3h7KJSzb6j8Ajw1dIpqtOR4QiuakyhOWd6dvma1mDfDidmNcgRGXeA4TWKb-SmAs8beROGTdgEmVZeiXb8kphsbwK6JoVyNpblx9LZhrGf5Z5y4Nc8LXAEPWiaPlltjJ",
      "vivo": true
     },
     {
      "titulo": "5.3 - Pull-Up, Pull-Down y tiempo de rebote",
      "duracion": "0001-01-01T00:20:46Z",
-     "token": "_oY1dRkszpcBcAFr5ch02j1wWzbW_yc2EcW65rZJInW64EQ1Rsv-LnGs4OOKoXHRA-RRIFpZit8PrxWHLIi8aQpOKUg8OFlXcxwZBtAaXF291sPzSZQc9cIfafTuWNBaKjOT9G3-ahlp",
+     "token": "media:P08CyVHruThzBUbE1y4zUqZqPzGqYQi4Kgm2mkOv8EbLX88vkH4M_uzPpep_sdlNXeNONTQ2aH9Xj4uxzex0thaB9wLXIuv6a5bbVQvUF7F-A2ei1fmIkMSiVVLlyMqHKRY4ORfmwxpo",
      "vivo": true
     },
     {
      "titulo": "5.4 - Hold Time en pulsadores",
      "duracion": "0001-01-01T00:12:11Z",
-     "token": "XrwiFupO1DvXl5m9zD2FZXFtFdKlf-IYMH4-H-LkMNn_rqPjeuQw_LjQBOCL1wLmwA2GyakbkDVnlfSXbA3Kfz3JJ2EzYgsyOgJFnl3EUkutADBoU62JRjY64aeKzJqJ2xgpNxL1dpsw",
+     "token": "media:zKCLnmDvzcHzQR3F39Q6Cga6sf5__nEnTacTErstbVqdES_wbosRdhdxaLcnJt56qN8hOb_a13hBOBWJm1n9QjmvtZOqT4sr-0RUUAvvHI-Z9z9Vw4DlmeEHs0SlZBuRrL7f1U3aE5XG",
      "vivo": true
     },
     {
      "titulo": "5.5 - Reto de programación 1 - Juego tiempo de reacción",
      "duracion": "0001-01-01T00:03:32Z",
-     "token": "_C7fmriGQXZ9oZuEx3g-1Sjf6j_JbzScnM-rwSDgec5CHP5w7W_9MbRAr7lYW5bTRMP9KNfFKWwdVuTryklqayCnseqBZVCejW4S_OA6CwmWpwiTm2fBejlMxEDau0JKshsuRCwpKY0m",
+     "token": "media:meG-0GDkArPQnF1XvK_XgX26rVc9ZbIl0_vqElqw3EzX3AqHvurEjFeWeIUEVRRA4uFAheUvFbhKN9pxcqoYkgauja8zGeneXnv1GcHbUzsmiy44TJamlrkiEHuyx-MDUTYj15Of-L9H",
      "vivo": true
     }
    ]
@@ -209,31 +209,31 @@
     {
      "titulo": "6.1 - Fundamentos Sensor de Luz",
      "duracion": "0001-01-01T00:10:17Z",
-     "token": "kNbjZdpnIfemMFpSOnaDQBb4u1rAY9Q4Vf-yqAsx1s_mHQsA_1Ne0S-cHQMvJPoL0NKY-e2xweHhiS6maVrktsTBSI3hdgHjM7j5bSzWNO9CLaxuLAA3vld_VwCGqVogb9ja6zFjJ36S",
+     "token": "media:HKgGOAvfofPtNX4axkmqkXq6bh0bwyKGoW4tV6IMWewoCdhFRIjgAvqB2G_iwmvkmJbuWb5nIW3yQx3Cfc1NojNRi4n3-vXiiPPvQYIZbSMxzosEPxV18MBZsrbW0D5xcICJw0zRwdlH",
      "vivo": true
     },
     {
      "titulo": "6.2 - Raspberry Pi con Sensor de Luz",
      "duracion": "0001-01-01T00:14:18Z",
-     "token": "uwmewKRFP0I2MPvXrXHAPns2PTzX7jzyHROpmACsmK7yla96frBCy4lUyQlwDWCheakU5FMMMP9xNWh4lihq7LXG09TPcVKCWqIDadNPimy7BdUebwGnrZv_dWRtS3kwu-Nx88AO6xRm",
+     "token": "media:cRcqfnccFvWXUaabXxObS0ZfFdCoQp2T5f8vEYgntIgpt7Zb8Eqhg9r5Z1HFxdc44H1oFyggXB5QxvVD9LbDY793ZmkQlf7RL9HEI-dwSiBZ8ij2SzjXk-0oMImcojamPXQqBBzucO8s",
      "vivo": true
     },
     {
      "titulo": "6.3 - Fundamentos Sensor Ultrasónico HC-SR04",
      "duracion": "0001-01-01T00:13:02Z",
-     "token": "usAfLIv2ezkisGzyfMws-KgF-wyK7ZBD-JChE5Fr0JdJXAabV5iV-71mSuLfXr4FxXLiSblxDe-A2AuIymnxfMYVBPJ-zp9Fcj7OTTOUcXQLYSIutzTL8XpdI2JOzajaQUoYVXhV38Z-",
+     "token": "media:ePaWyLk9cNCGlRIVYP17ejd3EoyVGw_SnzImOklg7G_pnFM6wUAmQJoz9QtpuUv3Zp8q8TIoEVmlxgigB2Bobr_FcuSIuY0uGLi2EwC59FRA39KRf3hDiBAqQRRcYApD4y1lVvRFpP9D",
      "vivo": true
     },
     {
      "titulo": "6.4 - Raspberry Pi con Sensor Ultrasónico HC-SR04",
      "duracion": "0001-01-01T00:14:28Z",
-     "token": "RF6WgMDWgHwgj9fmomWzqb5-3SqKcQuBliEQdxSgaK95kI-VDfVENpb4fd0oL0a55OYNlI4tlw7BAj6J8O2U0Tv7dlqN6-9p46YuAnVahamG1p6jasfL64Qvr23nMYEBplhR3xgWMHAQ",
+     "token": "media:CkhWQQtcat2wuSw6ueFUn_rjnfSoLu1dYPyDoOq8Co3okfBmtuFxu0GRTMlfN189Q7Ff85eGuy6taosfj_4P6v_QML2IZH2UdlX6GCEGFOAWC0S4-_MLTrHPahh9WKjv_vyFWvySm1CH",
      "vivo": true
     },
     {
      "titulo": "6.5 - Reto de Programación 2 - Indicador de Distancia con Leds",
      "duracion": "0001-01-01T00:01:56Z",
-     "token": "mw2f-3j6fUTWjGgchUUMbJ8EErZts9fNqKi826B_KMlmBzxF1hAp2eM4wYREnu93Ng0Mdc0mDBX_43-FYhZP64C4Jy-y70mK3KREWDaNreGwFEk5vnPdyykIXt5u58iSfuO5lvodd7oo",
+     "token": "media:BA7Gfpp52PoISQc_JxyDi2Y4JhQas0-ZNMwQm3EI8LfFVJFA2LKyAPcU-J7MjGncGLzDJV9lyZVTGHihOCH6emPaB1Zr_zMIfP1cNeCyb_3KJCbJAqkWMiMGIGEGN-57uvCO_TQMEYSo",
      "vivo": true
     }
    ]
@@ -247,31 +247,31 @@
     {
      "titulo": "7.1 - Fundamentos de los motores DC",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "cnACgGO-uvI8XX_IZnof6xT2ctRxylb64v9D3ImV1O-bHktFOVFl99oFGWXGMOIy3cUYcAmEeNFe5l--HbSW-1NMxwp712vesKPzsZ2vDE6bjGUO7wf6qh9P1ZXSg7Mve1rkbDFiKMHG",
+     "token": "media:nZCU3PDDsg6GUF7s6LpGRWyOi6qeH5aMQb-8Gx6U3v2o-07tDlXVcej4Ez-kg5vYxEC6bn3IEFDudfGbC1R5UXdKxFoaEGOfiw2HfdeyVfsNDtsqS-1tI27c4jqeNYFzryqnEjTHXWU_",
      "vivo": true
     },
     {
      "titulo": "7.2 - Control de giro de un motor DC",
      "duracion": "0001-01-01T00:23:55Z",
-     "token": "_mKUOmUgFjPVO6dw8XkKu28rw9lpK1Wxx_KfH2c-2XRquPwaqiKxChrvCVDc44Yr-Cve6emlwfCG15WjC04WrNWmbgeGxUZVYEAP5F2Nu1HAEvlj25SaqTAenVyp1zXnSinIHj3z-W0w",
+     "token": "media:bY4cfsjPkb526J7t_Sg9XxIwMZoCu1t-0R2L76nEZwOzG7OEM4WMvQ7o_owrQO5i0I4jhVuw-xGD5Wko2m50MdycvYPdlUckrXKNEolSJLMNC6ap_0znLZtJ1O8S86gi-nqtkbgzAlQI",
      "vivo": true
     },
     {
      "titulo": "7.3 - Control de motores DC con Raspberry Pi",
      "duracion": "0001-01-01T00:14:28Z",
-     "token": "mqCnPmJvA_9nyfZyw_kn_mwL-ibkaHB-NcmS5_csg-IUMx26Su-xmw9wxOzs_KixfCY-2g2HZJmub0u0Tz7y8bSdMhSy7TY2ACK_5qBIQTrlJoMWIX1_L79baH78_4do69CEHfD_ia5I",
+     "token": "media:fHcXgGTObfSrkp3LrcqU_WHi6IgrDQEcaRXBEkMHoeNcY6Y_1sxYmelhQtBhh2-pSMz39bP5vPO5b4kQVhVGGYklPWOOKM6eCnpbDK9aBrx2s4Mw6l2gNDMMpM_a_icXQcN_KxaFTjTh",
      "vivo": true
     },
     {
      "titulo": "7.4 - Fundamentos de Servomotores",
      "duracion": "0001-01-01T00:13:23Z",
-     "token": "PrSTd4n2J2PHIewpNA1nSUqsWpPpxLMBEK-SsckFBQoMFVrRqvYFmp2zNsD426qMVztpyxv2NXiEc62WleErOZqoWATTcPCKp2JDarzs7AM47cQl1XzNvoF35VJk3tOHYLfh2GRIvRdc",
+     "token": "media:M_LfhAkjDN713YMcyxgcoUXSLw7Bi7A1yRtt3XMJifmx974lXVrgnJ1l8qyyPbcFRVNK6ggKQ8yaa8hXRQGbfsOgZyVRK62idHzqjH2IMZIaa4neBtvM1omWne31k4MEnaM4iWQxd-yh",
      "vivo": true
     },
     {
      "titulo": "7.5 - Control de Servomotores con Raspberry Pi",
      "duracion": "0001-01-01T00:13:05Z",
-     "token": "n51N5voEdH1CxLzVoP3-YuFIMhvB-LYYxnKmX-Docms5XKhIfNKUlDZ0pzVG8sOUiVCSFd0esK3ifqw5-RWQLdLWcC4y-y_xmgUv10l5BNKXhalCgcxj7sYHDkh_nmnSceYAkPuqT2zw",
+     "token": "media:cMiDLB8lLnKEPRJh1qEz5R6HrJL0lyA_5X91dx3LkFxe3TzZS2aZsw_39jz5DxU0a-8hChAXO5r9Spu4W8QZ9jYV2XdaUPtn7AeTx5Z9Lt23yuWjPI_XKbLnOwnq9J8K5DTd3Xv1fTHA",
      "vivo": true
     }
    ]
@@ -285,41 +285,42 @@
     {
      "titulo": "8.1 - ¿Qué es IOT? y ¿qué tecnologías existen?",
      "duracion": "0001-01-01T00:17:39Z",
-     "token": "C2wXom0Dw4vM4sRwXiFtYqdeu1UUUHQhKOSLa8PedHdBIFujPv_xQ2EiUs8UbSG2aGVOkbxxqB-K4RnS3Maqtpu-YQoW3t0q-BkvyWvDGPv51M7irSICaG9uPuauuaTwtRf4DpjlX348",
+     "token": "media:b2lwHVCTNdXDcsC2Llqwr_8yp2AVylW5hXQrTr3IBcZt8V9lSbfnH6D-h9EqE8swsBTeUbH3I43gIAy4BKEqvwQraHszr2n7tahPa3z0ZQvDVEZtazfHOx_t7Pkmy37SB2_qO2pN4LkK",
      "vivo": true
     },
     {
      "titulo": "8.2 - Cómo configurar servidor IOT",
      "duracion": "0001-01-01T00:12:38Z",
-     "token": "uhAAIkpCB9f8yu8ks11kORphEFBgniwy9Pxt4BQyJFP2lqMa7sJrUbtioyJZ-G45dg1-MupVye23mcYrmK1B6INGwvI8BmHfGVG7thUWMUVxsUMVUHblAO9crMWpLe3UazUyixYjMXB7",
+     "token": "media:t63QcAyHYL40gH0DZvJqFVYjn9L9tDzbyVsLEwwCvhcUW0ey7dE1s5k7eeVw5hZvnSepViMlXj95TGjtYh7xD4GwLgRRkYPUks8UD8zZYCOdvKxSpI07QGdG9-zw6EDbdYuh_3h1TEvR",
      "vivo": true
     },
     {
      "titulo": "8.3 - Enviando datos desde la RaspberryPi a la nube",
      "duracion": "0001-01-01T00:15:12Z",
-     "token": "FIa5TKtLD9uSbT8-C5KBFxapII2X2lWHCCR9tCkdjfnw46socdaSx2Cj6E6_RrCTcXFMVzXOTtHaFx2F1CgKq-P23JTjHwEgzuz-OocFeCOfOHSXijoYTqzN5aU9TGWCaSF33t2KHHMR",
+     "token": "media:YDVAh5a-ESobUoa5TkpgrvgM2pNV9u9Z3Ip-GgYLEB8xAxk9mLKEtYvOZI8FfYQqgHRZtuLXLGfH7-v4UQ9rbvNQpJCP8-ngNsYcqRUqnMk8sJsbu_lJV42oeSZYo-VTslc7np9jZ9ko",
      "vivo": true
     },
     {
      "titulo": "8.4 - Acceso remoto de los pines GPIO de la Raspberry Pi",
      "duracion": "0001-01-01T00:13:50Z",
-     "token": "PYvmWKBejuyikviiSXV2uwaLu-3i81JLgKGSctf1oZBt3f-meB1kjilLwN5_BuEgQ45t2oDUM2IdFkcRxxzYXBKLZcnHIk3LO2qniNmVicMxht7TiG_YCkhYuG_EltOHy8ttlkS84tI3",
+     "token": "media:UOavra3jaVJnE2EK1QqKogTan3dao0Q3i0Sff32wr8YwVSE-PPekSx4kFC0vr_Tw79njBYd3tpQgrzmmnz4vkiO4TEILjr5IA5aJrXaEgiVGcv-Jm5lM98Rs8uez0KHnyVQI_ouw0qQw",
      "vivo": true
     },
     {
      "titulo": "8.5 - Proyecto final",
      "duracion": "0001-01-01T00:01:47Z",
-     "token": "-6LZRoJq4bcdkKqnjCd6wckpCKWiGSq7tKJ7M6FEgzlrn9yYd63LCMPHUKJ0mpwkpnTiES5Aubp6xO55b2Er9l948u7W3N2q-SZutiqc6uiGnHMULyxq38eHI3MSRAsBJ4r_yGEFApcr",
+     "token": "media:t9BkeOSghKoqvMUYMWtoteb6akyndMNEgmDXvvARSYFgWnURNNkZvf-yQqHKKLVAfo7qT-cwFv_x9QB8fB7nrSQ77VPdCDpig1ct9uduM17KsxoKzJAa-7Wi87CVkJskGGOMR3b5WEE_",
      "vivo": true
     },
     {
      "titulo": "8.6 - Despedida - Fin del curso",
      "duracion": "0001-01-01T00:00:55Z",
-     "token": "ewgDBUGIVEdfI1xxkSKqjsLIB68yvtIq-21BdhKc1S9m5Ny4W2aFzwfaLpBnVzkrFIU76SG4rClCOx8dUimvjf-HX0X7KepvIKpS7P7ypU9CB_IezFr97biIjFBwlXLs-j1tQ6s6FzHH",
+     "token": "media:kDkYDjzUMkGeMJvkmmOXp_VT4nEMrdH0kEJDRaNhE8zXz5bf7-d9oo-ZA79zs-vx-Um1Z3SRSGyjcMNwMOwxBoGIv6UhWder5WtVjW0eNfdSWBTHfBF67qJhA-RjqHjIeb2Qm95yy6W0",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-03-15T12:26:30.876931Z"
+ "creado": "2021-03-15T12:26:30.876931Z",
+ "pendiente": false
 }

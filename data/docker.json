@@ -13,55 +13,55 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:03:01Z",
-     "token": "78gGyl6Fkw2YNgq0J0-AFCLZn8hrk2rjxIFaLsxyrNzMl3cK2ZrcBI3IAY_5-5qMswypuhOtOWWE5k6IdVTjdHyH4p_awEQIqufs_KXxI5PX5Nf2zphwf4qaWCU9cHok6uwbU_MS",
+     "token": "media:VW8EkW6SLavgbQrBFJkKqBly8r4J_ivYRXpCrhEp9FpDZMKxBtdYnwtHPkMa3QdxKylqCY-OnzZ4JdJ2jBdM1BI0v6S7TzLMBJb_SeQZSd4o1VAJYlWj4oDm_bgOI9cLolaAQyQu",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Docker? ",
      "duracion": "0001-01-01T00:04:40Z",
-     "token": "CI27ksXWw76WtvVaU-zHyW7UJZosprEE7BGKEy8CV4teTrPkYxEM4CIn6XSHzuCn-a5MTOLZTZb1BztoYN01NMErgD7fbtKNWFFN-wcsSL17Ae-OMNIa3n36mGdBLMuYub3Ogzu_",
+     "token": "media:MqaRVvrGGIM5-bZXdPdwAF5ukqjr-2vN6LCnffpeeJcNVOqJQvk5y-gM1w60T3y12mq9bUENW3KNxc82IzA1cqjvabouMpAHN7JdBFd-jARKcYC9CNEzTova0xkPLyjrGudRttr1",
      "vivo": true
     },
     {
      "titulo": "1.3 - Virtualización y Contenedores",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": "JTuYL2rthjI491wdZf3B9nMalxC5jYCImez_GtYgyFdktpiZ5GkZ2s3TjHADUT8ukWcHRdf2XYu44FFlDV2ir0JwJfIUuSjzwBauDPuxTBjfBQy4pefxkD4HnpYH6B7ikABxGVsh",
+     "token": "media:QEtwXGAZjGYlYG_3VmAKdOfcu0o014zMSIDN8y4eaG9IeFYtSxCBtHtG9b9sVmJmDvitioUvZWv5RCpMJ3UkdhSeK9Nf5-OoqRPSo4sNN88_8kNZZKA61uBs91HZL0mtHdSW2Zm5",
      "vivo": true
     },
     {
      "titulo": "1.4 - Instalación de Docker",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "X1GcWkaEehvu9X3bdqnM3i-ZiPWJI4W6_g3JxE3vH-St93dMtqF5mAPear0d_v8YM7sTZxIJaiF31meAzb2iNYX0YyQwTA1Aku_aDd2hOcSbbK7fizRGwKrIPcOIQuvDNIACjngx",
+     "token": "media:6JKpVmXEzbQ-znT8rMo1MoUNVIhHHOyrIUUI54KbrQAcH5sAdTD8hvbYARaMdjmuWT2zOw0bEaDnUzcqy5NoRK9Pyj4CO7r7N_KJl2J1Hsflc9zhaJ_XE_idPi6q2FlyfAjhfUET",
      "vivo": true
     },
     {
      "titulo": "1.5 - Hola Mundo",
      "duracion": "0001-01-01T00:04:14Z",
-     "token": "ynI4vlTyIbOyxD5fBJ2ron7piV5bclCNbiAj1lLAQCeRN-4H1UO7vCWVp99UdPQRpS-TEJiuOcaFweDPEpdpTFyCW5BnwQWnGlr50loR-jkuTgzsvG5JBD8JlNLl1uFcDYUTHkuq",
+     "token": "media:UpZqOKiDs4kuokVroHaFFBP1M7RKrRxQ7CTmSq4bmYbEhiWfv-ZoyVf6R7e8Z4Qwdaxrvs6qvfxUZZggJC3kozeKERZfH-igFgqofdmAvoVoDu68yoKwU1EYjqajACSB5ikyXXK2",
      "vivo": true
     },
     {
      "titulo": "1.6 - Conceptos sobre los contenedores",
      "duracion": "0001-01-01T00:06:23Z",
-     "token": "94AB7Dt5HCwvfgOgwfdGUwU59N_z2fabAwFTFQUffAff4vnG2LHI17XQhs9ztty2qSBA1Apoq_X4cFNsSoV539bF29wRwGcZY4NgnJySfWu3wlKQk4cz39hxhx3HtjM0BkeNYUKj",
+     "token": "media:ntMk7rikzGZFcvA2lyGOCHDk2YAao_hil2f_0UN2MOqOFIfJmGjdLUpBN4d-xednpnQYBVeU90IrjhgahBWThYA3h5JnqIqBZR3Z4DnrUzv26_tb568R7F0OdRMA-CHcxUw9BvUr",
      "vivo": true
     },
     {
      "titulo": "1.7 - Imágenes en contenedores",
      "duracion": "0001-01-01T00:07:53Z",
-     "token": "2dqkfeltdsUEWRD2zK_GlhCd6y_Ho_UtLmumltiYAPzutdW7EQ_z3G1lwpN-1bodPOCFnuiSr3v5apHgbCwj6Gw3Dz9IiZkyTjA8xehWDZ69dGfa8kcIKp4eRx3hc_RKF640_c5H",
+     "token": "media:tQqet_hhpCJn3fAkJWz6Hvif2ehLtbLr9b6H_i3EwBJrlQhrITwsep0CJ57XHlkSph-pGSYfB7YVWiCqB-tiLcc_1UPhK_EU-fhFvGFreA6dsfzHeosczOYNqFxtTOfi1MUZJlKA",
      "vivo": true
     },
     {
      "titulo": "1.8 - Demo: Vistazo al proyecto final",
      "duracion": "0001-01-01T00:02:21Z",
-     "token": "-7sGDTs1L7MhjgN7750mhP7wbXit8kcvtUadclpnSSLWcTHVEYrCUrT46RiqOzd93uOMGBY7zo1JwydBSCbreSoxRJLsFTv8Ltg2Xyu5_lOrgSpnE75nonLXxlxwuDHCLRd8hNRK",
+     "token": "media:wzkt5S6wsbmk7aayvjcACZMPkd5wZfkqfKXYD2OK9s2vgADLeq7sdrxQCUC5Sgk2V8uReKM51Qc5KkoQrklEC8J2Ygeo9PVcyus6VybK5vVN8ikVJHAv48i14pHtY_K6mvJNbm9N",
      "vivo": true
     },
     {
      "titulo": "1.9 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:20Z",
-     "token": "mI_iAQa8oo-QpA4TW8jkfDJk7Q-SKmoRiDh7kk_ggnLMPpEFlhSRIpbZ2QWMdnh_abZEoHA4bUz5PipzM0JD_ANJQYaulwBZIgPm2J8WzNq51N4LvK3A-4PBrQMmREjap-whp-w5",
+     "token": "media:tWQjkFIWXKCmLwYgFWg-3RYUnBBa6h6qtQaaOuTFTqz0nhMktbWXZkCjh_dpYXQG3dHN1U3EhTl737zf7-vq-ikPbRk9tt3_sEX1TRv3OGu639bBXXYcyGYRzSWpJ7qxJGOxWSmM",
      "vivo": true
     }
    ]
@@ -75,55 +75,55 @@
     {
      "titulo": "2.1 - Procesos en contenedores",
      "duracion": "0001-01-01T00:08:02Z",
-     "token": "fCHNs6GWe8MXg36wDwPYnDQHJ-9CBW7wcIsb_ozckT5c2dMWQe2GQwvbjSzzDxHVCNoJt4z4y3uxXZYp4b1ILJFbsEGwEh2Z0fXTRk6O1tieT8UIt-CGouZDPex_ruzuIGQ44lCP",
+     "token": "media:y3YYpO_vXYx7KUSTew3jA0E0jmPESkDeU4fi2ERXHryyySZkEg8umbDGEOpEH9EZp4rOpiwOJtWZiEfEL-qbTiQGfeZ2rmGk1_bYfymXRz9OZiHE9Uf6MN0c1SbhnVkOMG0AspDs",
      "vivo": true
     },
     {
      "titulo": "2.2 - Procesos y configuración de contenedores",
      "duracion": "0001-01-01T00:11:03Z",
-     "token": "NcLyD0Br8qnDJiU9JRLsBR3Hq3DYqY_CguOmlHIn1-js3ZuSNJ3QF83yfUWhAW1FhjlwIztVBRwcW8LLLMr6bN4raQaAol3B8t_qR7X1Kp22d07kbovzKzDAQLpYmcfqXGwP9LKR",
+     "token": "media:jv9o-OWQSAgFbYfDyeKdy2jWYAsWB6fSMStB2F1tZi47OVNwx5JFmuYYdQEKtBp3ITBDeAMfUxPjxhIwG0uJO3OLD_MH3cBCTeTMw0rEkGNqD2-w5pwgRvl5iy-Dx5_VacpYyKe0",
      "vivo": true
     },
     {
      "titulo": "2.3 - Introducción a las redes",
      "duracion": "0001-01-01T00:04:38Z",
-     "token": "tNRA16URX3deW079yFx3Liu6sK_rq2gCsnhe6XewcbzHJ8gGYS6fFd-5TaZIp3JyUNVwdxrjtPGV8778Nxz6qoaXbEfE5q_A4X1iIgPjP-U9SgUx-26Fy34SmsDvAKolXqW3NhfC",
+     "token": "media:mS9V5GhFJPD8btlcYGrrpICyh_3Yzsa2uuPGrOeS0b7OiskcFHhfawtpEP0CT08lzJraY5CkPr5IdUrwjOFf4EbRws9o99NolgzBuZz5ct0tsTHcr8EJLTD8MRmXlYe7WN7qoOD8",
      "vivo": true
     },
     {
      "titulo": "2.4 - Interactuando con redes (Parte 1)",
      "duracion": "0001-01-01T00:10:39Z",
-     "token": "cyk6XdWc6OGm7TvjUzy_UlnZtNNE83TdLk-uXm_c7ocIekm5pUENQHDaGZkUHt67T4UIwfYQe-hMeS_IU2Gz9v4hr_NDfo6RFJ1eFVB0p9sADGfuYQ58QTjJrtlejXXIAoQ4Cy-0",
+     "token": "media:kPzl4ps9kHH1HJcRysjTViuCagXVF1I4rnfvd-8eUJSbyfZT46yOsGNeoICbzTIkudf9OT-H4kp24-YwT4HRdgcglnHtGB-sR07iS0_-blaE1KdrDHkQUtkxPV6TMyNFwAA332N2",
      "vivo": true
     },
     {
      "titulo": "2.5 - Interactuando con redes (Parte 2)",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": "ikJzE_RpXLMB8-zXjnE-DdShWeM-puLFiajVFPp5ZJ1HllglhT5VZv6MyGvT0n8cGAgzboO78XriPVzHfGllC3p4BIxnyMCyxA9jJnCDXH-NO6tmUDqs_vfh14dbZfWsiKXeFwK9",
+     "token": "media:HwsJvazZOqMV_hMUu2_aN48Lbt6BanA8pweo4tyOyzKKtCqfVai3slasd3hRsf73G0FehYLr589zlrPazra3xW_4qw_d-nc-nnr7Sqer9DqnrFm-FF-k3vJTN-gtmV_It4ooxZPN",
      "vivo": true
     },
     {
      "titulo": "2.6 - Uso de volúmenes",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": "mhC5pVmb14HcBqSbeqHuWDH60gLr4fPM2PyDvf5ZIAHgzzjV-N33ZBqvjTat_XGuFd3R3du1jwMKrhLPB0vmjd0sJmq_Y8AYIAZWjKK1M313nMAc-UiAjXupFw_DplBtvaAY_E52",
+     "token": "media:WKvP7LSXbGcq3YrOERFCa-hiBoma_khCnfJLsUiqCECWU6uF_3MAeDSiOQxGguHOLc1a6KwA--elNVUsduym8qVvwK365v69OvE4SpxO561ujwN6zhFSXlKSePoEmoHhh6dLWVuN",
      "vivo": true
     },
     {
      "titulo": "2.7 - Persistencia de información en volúmenes (Parte 1)",
      "duracion": "0001-01-01T00:12:09Z",
-     "token": "uj_fBpSGzCaBcbvrYXbk5p_HP8s3dr-45GHITfAUA09mW0AvQXNEXLPmzrzcuE-VfTDZtNEdeK-6kLGmEfKHZhxqgHH5i8Ve43gmLerCE0-lT2zQnVAj226ScE58aRmN8Lv51bvk",
+     "token": "media:xV5Tj50VFHsaBvMXpxLxUMyv9yfJ7xEDiW5svZxMqAszXfQffi_hqoNHvDRt9ze-GE8hZUCYnUMeI6TZO4_mlz7mq3HIyrmPjPppUgM59uGztMUpd7RSwdSwMASmTpgNKXaHSwGI",
      "vivo": true
     },
     {
      "titulo": "2.8 - Persistencia de información en volúmenes (Parte 2)",
      "duracion": "0001-01-01T00:10:26Z",
-     "token": "NQJQavWWZHPPbdTcz5671DxvmFGigqdUqbLjyin0i6_FbVcmGA2dFwlM5Ifty8lW9chnNjqnYl-GUXthZmiQAwnLWHs5FgtY1BTF-2OiJVFgi7MKTTqf5xWidIyLA-1K77It1wJe",
+     "token": "media:89uCEg93ZW9D2xekdIT7GJ2iuR8rA78VgDEVA4D6QRTRqCI-LV4iGD2m904AVn7vMYl5lI1uZ3JFfJnvdd5FJ5ZbvXqM0eM4b4FJjr-c-sfVJW8TzZjUUAQnrHBDFvzwiBxUut_C",
      "vivo": true
     },
     {
      "titulo": "2.9 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:40Z",
-     "token": "UXROvi6OqWtV1NFTlosOKDUdAlIxXE-iY9qRF_BNVadfyxC-znhOBwtoilDTGKH-A8w9EVfwhbkYEeEq1Y29FqbOLUcadE00ZPrv9RyBobNvXeYf0j_gDmQPNiEW3__VRDdmO4l0",
+     "token": "media:Y1Ik0nemOOiD7pAvSz3IiIt7G-bXw0gDg-m4UdEellCYoAJ9OnuIsAZOofQLn3qMaWKV853_ssHRpkOclkJ-LsjP1_jf6v4Yst0Zo6SY2UMtatYs7pan7YvdtCaJxeXA_FhwBPNZ",
      "vivo": true
     }
    ]
@@ -137,43 +137,43 @@
     {
      "titulo": "3.1 - Construyendo imágenes con Docker",
      "duracion": "0001-01-01T00:03:34Z",
-     "token": "4cR3boDVjlri7BV9epSAdda2t2F0QO7jVYu0KyJh0ffHVT-x04Lf4fZwu7L2IT-bVGv_XsR86LzKMAW2vLF4u7DJxIX-IkUpj1U9R8aTwT3wS8x9BsS3CHzEUtGHE1vqwsBhMJCP",
+     "token": "media:zTTpDVJVRRhairGJ5PGsu7RQNiS35Ft371B__eYLFxyf01OWlaxmz-Bk637wdWqC5lYIiVwWvcpXM0BZai6bcr2lFpodfdeAAMWyLdO5E1GMlFYQHm22H2xabjCQlxqJQnsyfSUl",
      "vivo": true
     },
     {
      "titulo": "3.2 - Dockerfile (Definición)",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": "T27MgSQNTr1_fP31HrO_O0ADDkgElQpNcMbdH-CRZPhSGooIC4GyI3z5jQsFVD7u1R1tbSjdekFKQtL_gqdp9pFiqBafE0iEASgkAtaRCrkuJKReFCt79z5WxgDs_zUXb_5UcVnd",
+     "token": "media:2r2_aOxsRoyO55n6Xu2-nCRCJSxsEvpzxKlGTJNz_TzmGnnI3NIGL2DPSUjLdySLE-VHlga41FMj4iKyduqT2ZmbKHy2cW5PKaSj3umXcxMW_Ufy88LRU0fFt6HtP6rKxm6AD8wW",
      "vivo": true
     },
     {
      "titulo": "3.3 - Dockerfile: Instrucciones Básicas (Parte 1)",
      "duracion": "0001-01-01T00:08:42Z",
-     "token": "6Oet2eWj-8ryKDdvklKSABR8K7N4S03gMecS5s9-oC1Kr7gR7_KM2N5NoJzrMuFv5wSr3DXq8NMonn-lq8Mkwy1ldDKnZQWeHhyR3IVv8mMdFmbdK9M8f0p_JKfGFs-jm7otZLR2",
+     "token": "media:mpiclxiUshn36wL08pi9qZj6UWD5at6DqM0W_OzsbKE19bb71QMWXxxsmckTZxTsWBr9FIKPHGVo3Q36m1srvd0uv0ELludX_cfTW61cwBCjXEUYXP9TWwcCO24hBsG9ROJJuXym",
      "vivo": true
     },
     {
      "titulo": "3.4 - Dockerfile: Instrucciones Básicas (Parte 2)",
      "duracion": "0001-01-01T00:09:39Z",
-     "token": "Y5vZQxCOyXaSlL7XZwbDTJzx4vGY3yYphWjpsQJseQjbUKyKTHD8VpVnQw0S0qh5lFTSsIfVlJl0QFvrUG3rCZhZ0Kwupulb89SLem8aHSeEktiaD8gZKLyJDE_XPen5c4SYlVh0",
+     "token": "media:kXWrgSeqC7WJWJqir0CklFLT42vSF1cvbhInfsx91GOy1CdN1GyKWpFjaxzavcR2nIiDD0mN5rNpKWXvGnv-LfvGWoMWqPr6zo-RZ-G14FpCkPsPXZ-Vww6GuH0pck_oT1RIzz62",
      "vivo": true
     },
     {
      "titulo": "3.5 - Dockerfile: Instrucciones Básicas (Parte 3)",
      "duracion": "0001-01-01T00:10:53Z",
-     "token": "n1nJjLXfOx-QCiadDMqAHrJoJmMTcPQ5VA9307kIu6YvELZfPPJiUgPoK6nYGtyyhcjVtig__qxEUxBIMr0YyjIyLcRlogt8S-ZEtyOexpA16viS6ZAc90Pnt1Gv0it5w-6I9d3r",
+     "token": "media:V2k4BnkkvwSBD6UXXOK0GUEzYFMqRttCKCCBsrADsEmaDj_vDiqReIuJwjwRO5GXuqLiw1JiDJtnraPleNXX3mtq_HoR0ffP7c__3VthJgedVwikBq8dr8ZvpyPZhfNy7C9Sw4EN",
      "vivo": true
     },
     {
      "titulo": "3.6 - Manejo de Archivos (Parte 1)",
      "duracion": "0001-01-01T00:05:49Z",
-     "token": "NioRAppgpDYX_tY5-gAVuMsYzNLRc5lvg5e2FnIqU01Amp2wQCJgyApwLRRkTRWEaFRCCJp8end9sxPKwt7Id2fJSK_-IZdsfMUJh9BXauPp_o6jBIV-9Abs0jfuHdxYo6PcT-f0",
+     "token": "media:DrgI9G2MdCu2ryhmNgCyxKl_4r1ZbLBXETM3rdgTXecgPYxBmcbsQI-HdLpgvWRknca3L7SYed-vIn3qOWRq4RhxLooDbxBqSXiCjUUAt8_D-HODX9Xbelj2ciuvTzpR2jRT5L2z",
      "vivo": true
     },
     {
      "titulo": "3.7 - Manejo de Archivos (Parte 2)",
      "duracion": "0001-01-01T00:12:06Z",
-     "token": "G1s857Dcgczgj6jzV6X5OLfskLaSzXbr26_BGi1McLE2ztI5d9PfC7KmudQj31LjM-31gPQwFF-wk29JY3lmJPffvbRCDjbsLuKAl2RxgX6j8bLx6GF91Jfh-LZKUuAMbjOrfjdo",
+     "token": "media:zd1vyGPeEAZur3WqrVylYgZH9MCvLN4Tyt_iRARKo7RXkRDUUC6-rdcsSyGmp2-xf_Z3c0D_cZo_G97jhxP5bpQQH3LFI2qdFd65aR4u3J4VAHxUsKdKGvmFlHkLRf5xfSVuLcMC",
      "vivo": true
     }
    ]
@@ -187,37 +187,37 @@
     {
      "titulo": "4.1 - Variables de entorno y argumentos (Parte 1)",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "k8HYA8pNwJh_Mu6QJBxWC80SEfHcSLSc6QoMghPEaP3l_0qLOUUpTxxEgUKim-3O0Z6UTBn7ljcmrrGAtECIKVlieJlLc8bGoKur2EftxT_EuM1QFhV-uAvHXxpx0p9xWidaSMOw",
+     "token": "media:Mg1Xg_V1Ik8ZfN-glPt-zuFf6WZDI9Odw63MChu_BIWZTzHZu9MHUN-JCpvnGfB112k6gidfsJudUoFE6Dv8D4CsDlPz_7U-HG3xVkTcqlAXLLuI8BFJ8DR4ZlDUBgVDdPnAdF8Q",
      "vivo": true
     },
     {
      "titulo": "4.2 - Variables de entorno y argumentos (Parte 2)",
      "duracion": "0001-01-01T00:13:09Z",
-     "token": "dULcihIPzalxwc_1xMr5yXkmlmZD5z1M4PUOR8cb-Z0ZRXL5AKBSQD5QXuXPBMRjR7DwR6qfI6YjIEpibs9fYgRKaISo2AYphJWdYllWapwkTbvm-UQypi_2FM1Fiyrb5A_9QdE0",
+     "token": "media:aibFGfrN8ny-GljO8xZYxRR246xk7NykfWxzPvqLku_37nAfa_P88rTrqGHwwwm8-hYe5roPECWtlSb4K8QEhnX_T583-ZUOcv1bydKuJGco-J0AYpGu0G6wXhtirwHlYmvG5dpG",
      "vivo": true
     },
     {
      "titulo": "4.3 - Dockerignore",
      "duracion": "0001-01-01T00:12:03Z",
-     "token": "djPEXd6101IhV5Q1P14DS-E6UjpaLQwgLlioEM4AvQOIhZPfOTExfFdT8lD1pfOR4Cv6l2UQ4v0gvlFOeBBnWHUoj3SaQZg6wtQEc65oL91b1Jad_iajMGyuhuVTUb43XkLKQMfH",
+     "token": "media:I7l53ehnK8gyz_9nBrcTw6pz_5W8YN6oeZ1QBzvWNrTH5e04aVQUvpBbVKt9nCx7O7V5B_lKmHBYu7l48Djuzq9bGQMglJCK_tNmQPuUKjhZ4qKcgiFlARmIyigIxT5YGmLvLFwY",
      "vivo": true
     },
     {
      "titulo": "4.4 - Publicar imágenes (Parte 1)",
      "duracion": "0001-01-01T00:08:25Z",
-     "token": "SnmdANl244_7hwtV4kbL1uUEcZA_VrVHSqjjN-iZR8bkfy1ygnuaRz_ZOubcq4Pfqd7Z67wxO0bEjOQxcw15hL8Vq4paF3V_tRsuqTICwBu4Mc_NF6xfBaj9xQQeI4pLOyljOepG",
+     "token": "media:qCyl9dl7aptK-owyQ-OGrPFz3InhJy6Ml5nXxAxBtmd_wV4B43uHrLBeM9_rQRuPEQ2Xzq9q89gyl2dEERnVqHJl4QQUroIgSlhHa3jGlqmRZHgnzxCrNnWH6RyoxiUg7uikj_fn",
      "vivo": true
     },
     {
      "titulo": "4.5 - Publicar imágenes (Parte 2)",
      "duracion": "0001-01-01T00:09:26Z",
-     "token": "HcV-ehYOjfj2KtakwFYqdnObyCl9DHYkMCB_ME2r4xeyYcg3cAAysnbIJtYvY0uwER4NO97XtPmsTwghqz5RnZk5rFE9wL26sdQbK9QzQqfel7btiATwg70yg8tJN4UeO-u0dJeJ",
+     "token": "media:o7c8V2GLLBDO3b50rgnKfj6h-uIgNvY-4oY1DldhcNfsFVtB5TE32bRLBWc6IpUpDmCngjdhTw_sQVlJryJfGu78g9VdyBBzdGO-yTjT739JGtjHVw7hBCAQQsVp6mYaLHvVQYvk",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:06Z",
-     "token": "xyelxEQdtm_lyfZkBdkz-izK_98Y_dtdiScoNvYnTKv9-6EzMXS3ACP7mVsUvyECPs-T3jnmP7WJd52PKNLVA1DzsumERap0sIiDbAvGpYGXBjaDilEie6Vb9ruUPv6qkjaw-iuc",
+     "token": "media:JAnWIf1L88387zhTc5yxfXsIVn8K_nqggPxZXQ950AKaTs9OZgCBzZmVCWisGY0sJw4TYI5tj16JlEA5knBFQ2BhJRrLuokneeI7lxRIG3Zie6zU6zamfECo8wVDNRS2Rz9D5RBj",
      "vivo": true
     }
    ]
@@ -231,61 +231,61 @@
     {
      "titulo": "5.1 - Administrando contenedores",
      "duracion": "0001-01-01T00:06:38Z",
-     "token": "x1NTnvjdsjzVAPdZf7jm934_tzDqr8Ys6fnSayNAPqQ-rORF3f3bhxM7tDfNWgUrDFm0bcNednu2BGBQPLT0I8wxicNASGeOMwb1cPuTDYx3LBInF27o3OMPGSTSNPzSq6TiWMVc",
+     "token": "media:tH9DdjDwIdPT528PVjoJg1XjvumhYn3WSCDdQbXkezgGurIC5q_HA33Xu74ukxZddPXJSyJKeE65QUPLx-CNDUihw5-6CX20GqMEvlAjjluGFZ0eEN_Y0sGPSzPjPRdMWDwKkWlc",
      "vivo": true
     },
     {
      "titulo": "5.2 - Docker-compose.yaml (Parte 1)",
      "duracion": "0001-01-01T00:07:08Z",
-     "token": "hOB6ZhVoi6lk7VSxdH-J-povKQax-XOkn0-bmVIRexwIA30LtaiJFLL2Ewj41LpHQ3frOnbV7-mlT0Nbd6Ynt6VXUUxGZU4Xfk91IVBW0Uh2XB0N2zqf_aZEkaPUN4NfAOSUC1Lv",
+     "token": "media:fMiExFItV4Y7NqyAdIcBDvRLNWCVRQJ74E9rpS6y9mCRELlUWO7HEqJc250uYvH_YWV4qHSgdXE1zGnU8GthEFoDzaixQV7zFclrsYD97ycaSFLwPJN5hBOI-MoAQTSJ4ZJ9gGI-",
      "vivo": true
     },
     {
      "titulo": "5.3 - Docker-compose.yaml (Parte 2)",
      "duracion": "0001-01-01T00:12:26Z",
-     "token": "ApEA_5q0nTi6GaUk7xDSmVTC2ASZWhUqc2ORycsyZKUnoZ-R5sS-EqQo3cIn0X5uqOB4nBCOsaGkgXyjMOQb1BlW-K-vS72SNTNA43JNDFTbW4YPT-tSY2zyk0YrfDsskYNzjvgA",
+     "token": "media:n9y68FS0g4huf2k-uVJhQe7QlK6NeBaPqenYHHb915SDrVxth2E3bW-2qpiyAt_gBUGhamO7PazpuW9mhFrJjxlQDyJiq6ZgCh9n2qdxJaj-wQeYDE24IaiYiKitrmfv-yoNLWwS",
      "vivo": true
     },
     {
      "titulo": "5.4 - Servicios (Parte 1)",
      "duracion": "0001-01-01T00:10:03Z",
-     "token": "BsD6bn2WrxJF2esNg0pJADK5VuF47iorTF6XH9JMkz3MvPbbCfUZb5PD6Zmq7kUOjbkEAqlgDiM4F51Z4YngC9Dfc6ghAgPbpacUkKh7pWJRNEnonw9K_P-ExeczvmDUEI2mnUmT",
+     "token": "media:UBmdxpb4DA6cdb2zIVMf_2YFSj5I-5NdXhwGtfXBfB0m74Pa0t2y-ZgXrlU0tnvS8oGMQA8lCYCztkMcXwdts5hdUJb4k6caK7Aluu7uHVTR5o0Hwmc009wg0U-PyoPHfuy9E4fQ",
      "vivo": true
     },
     {
      "titulo": "5.5 - Servicios (Parte 2)",
      "duracion": "0001-01-01T00:12:42Z",
-     "token": "C0JadzuMWpdrzyocwNq5WZkQlJadaX2_MAd68tiBsz7R_tuU9Qq-l57Vn_OsNl2ZVjyLBmHCrWOuEVhA7iqZeKj0OPOuzRnH5I6JKP6zl8K8A4ncqkxaTXOp0UKe2hPSP-tQFhkV",
+     "token": "media:MNZ-SiS9iXSMUluOtBXwm6rStRaosrAIZSA1OzVrY3WvuZJMi-ltl2fIW0-nxivuJioZlqbxKbsF3_k7wR34R6HARYe-kNNgkO9ONmerPraB08JIMZOm_n864d7PPPdNcW4fqViX",
      "vivo": true
     },
     {
      "titulo": "5.6 - Configuración de servicios (Parte 1)",
      "duracion": "0001-01-01T00:04:17Z",
-     "token": "OP9MEbZWoo5F6pYJhc6Rcc1nIx5nsE6qHw5SGqhOVMEPzF16wmRQqKzGfsqb7Ll9aHNcuKqw5a_kvzzEBlZHWKNaImhcYEXxj4KOz_vZMfWTuLFbjJV1ZMvQK4ozmULeX9piCwzt",
+     "token": "media:lxQI4xtwHqolCKP2vDxjH-grvOmzJb8D4FZMLAwwDODflxVVScxaGworUfxDaYvyGZ6ba66ZsnVKBz3wQrs27OHUc6ReEwh-JjbvA5s8TeOFEIVKJIF4feUy94G3sX1pm24qgaVz",
      "vivo": true
     },
     {
      "titulo": "5.7 - Configuración de servicios (Parte 2)",
      "duracion": "0001-01-01T00:13:37Z",
-     "token": "gwtw26QanZTVoW_sy9Ior654MKWmKlq7MTRm2jSvNpIAS4OycVuLNWNkHY2czsdD5BAsE-VYwUThHOUmB4hMiSOB25CuODoHrtFaoo6um8orghO3kFM0TQRuEFSV50V_HesL88W6",
+     "token": "media:D7cTbkAemUs7IHwKBf3VyYhp-RzIc1i8YCvk-cmTbsMkGzvzsxb0mvwCXspf6TLD4ww9PDSolurpK2QOf6fHGu102RG0XlDhwyCEUJAAFwbB3G-PTO70BJ7MiFSzPZ52e7pgwzEC",
      "vivo": true
     },
     {
      "titulo": "5.8 - Volúmenes y Redes (Parte 1)",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "a369AsM5NlJVM51irdz6jmlzOMaIx9FyXkOQSx3XVjFoTHxRqTWP1UzUxYqZOHkf_49WBhXLMzDVhsy8o4OUSqyS5_pfHjcaKYD9fevZOxmPauwMjuCc9cu08r9K4bvAFyqtrkDQ",
+     "token": "media:P13WOTAu8_JMgbQ8IqlTmuVU0qB3kOJLC_RKfyG3VV7MzdcrkwpokoIRJD4vNMVfafHsF4daXrbI_Gr4PEWJJqd9ZVgFBW-Bi-jBStcL4un0sNmszYqRDDZM360LmJQybZYjWFHr",
      "vivo": true
     },
     {
      "titulo": "5.9 - Volúmenes y Redes (Parte 2)",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "6gBS2FGTPv-CnPcZAv77RpnFz3zaWGzJV90jZoQ2xvYY0VtEDP3oI6DkYcomBhoh_kSw_p0pc7EzMhSEOkjsXkHG-CIzVVgsVfuxbCjkCKW-uByWO-4obDT3gbZBTdnmcW1NJ7Gi",
+     "token": "media:zCYHZlrSxyGXxTufiRt6KNnRFXqDY7sC4S7s-6V7Zhk5vRmCQLG5syW_WXcuvIUOx8vuqOhLUGpAusQGs1fWjLiE52W8_ypABki7VEqpRt--xL82M570QnrLGdhvItlu2pvEyEqn",
      "vivo": true
     },
     {
      "titulo": "5.10 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:12Z",
-     "token": "GgMYQWLLaAiNHLlyQtjVd3yvH6KtCJz4ADqmvc0wOruWLHLpQ5yw0fV1Watfz1RvWP65RhI8kWCoA79iYXvYe4D3xXB1U2vU1G4O8oRRX8XOHyH8JrYDGUoxIYFiU5RZrzC1nvM5",
+     "token": "media:asivhYnspfBkMUaEWdltZyafCkvbxPC_PF-eIAGc9HfxWKlVb6bcuvRccKjxTAdkbp6K5m8UuZaoGizfwMtWzbl_VDopATs9MyDlPZVcDlAJj48VrmlJk6DxGQ6JHKkPnZmy3Lns",
      "vivo": true
     }
    ]
@@ -299,65 +299,66 @@
     {
      "titulo": "6.1 - Diseño del proyecto",
      "duracion": "0001-01-01T00:13:19Z",
-     "token": "rq36Q-XxuWmqevI9NO2R85-JgvGedUL4nbQxu9LHy6hYdQkkDu27YPRYtQOXXTr0pWHPehA7MezBNicZjkX8f2Dzl467pXMILheEfDPFpz1yMymZKaNssAm1jUJzp05s2PoZqXqP",
+     "token": "media:uaWdpSQvrgInY9cm3u4DwzuvAvRDkgOIpWQVMIrlOt-A-TfwUIc5KxdsomW3E5BTTShg1Xbg94IH1zWy_BowdUiQhRS0SEL2bs-k9UBNaVbMszPg2Qyek0pjD_k4FdcgifyIxo1v",
      "vivo": true
     },
     {
      "titulo": "6.2 - Preparar ambiente de trabajo y despliegue (Parte 1)",
      "duracion": "0001-01-01T00:05:32Z",
-     "token": "eV82dmr8NxPbYyyuOhzAJWTO2GiTWLpvd-mK4s6t8aHkTvqQms_I5HqsAQfmlT0RQM_dL-IPN8R52EhHAmQ3JO9gg_QSNsKl692v83PJc_0ueK3mIJGF_58FONuObEU_Luc935al",
+     "token": "media:oQ2S7CcAWLNTuJbZOsJevwzROqy9BA0VmIeYPYcLEIR0LELw-HUd5IeDPqS6se8xF2RUzuu7NGmrURPPpAqTdVc6GBcSbd3IYG38bxQLVUcZ06HMPVv44cDavAp0ox30xGQwR-pE",
      "vivo": true
     },
     {
      "titulo": "6.3 - Preparar ambiente de trabajo y despliegue (Parte 2)\t",
      "duracion": "0001-01-01T00:10:48Z",
-     "token": "udENhRD52iZ6mK-SUuJw4KcJODG3h7Rl-gzF72p-ctHjklKmhwbKPQH8pWKjrZQ0LOHXC1cjCOypkV_i3uxHbwf8F424GGIp5IO6d_H3fd5YaSEs80NM1Q24bHm8oIgJJitKKutA",
+     "token": "media:t3xUAdxefKXsRC6HJ6HEoWqslLkVTRwjDpGnOPWLNkLV03BZ9gYj593rhTZpKBqjxqen12Qpgfp4lCZzHWqGpZ9ecK1ZjrJ9ZaLb_Aj54N-JgpOv9lU9TW6pd_hF-2qYTpd8qJ47",
      "vivo": true
     },
     {
      "titulo": "6.4 - Integración al proyecto (Parte 1)",
      "duracion": "0001-01-01T00:07:46Z",
-     "token": "-H5N-CFIABSLPQkz0C26saQxPZQn3jP5b_jOE6La7VYF8LZRMGHMEYhcwn3AKxFiAmFIgMh-WNAZoiadCm0sV8z9ZEwlSQ5zBDu7UvSUObL8wEbsQLSFZ9_GjzM4wQe_uMMC3Be2",
+     "token": "media:oW_PppdF5s-T-mIIrevA1-jd4aIKVrHBQzymtufdBKcVKhUnNQNsUtx01xAsne8J08-aJR1Dzej_U3QZLDNjOONfI8VTobEUZMnMXBEsC0pKnTkzl4OysSnZ-hM5QDeSo-RtlUN1",
      "vivo": true
     },
     {
      "titulo": "6.5 - Integración al proyecto (Parte 2)",
      "duracion": "0001-01-01T00:11:12Z",
-     "token": "jed2F2TqiOgaQ13XeLN81JRqOXfn-4uA2IIcyesFu8oWtcRl2GFKKLMQYnwgAGxO8CjgTwspG6zC7rKPc7nTWbJ_MV2maWzWfjGcA4CCqc52_WCKnKf0w1_FsCa4kJ5jmRnHkAEl",
+     "token": "media:rgrRVz42TvTQS5vTPhOI4Z5KuMRpR_x0HNFozqtgMhL-0TpZAmk0wY6S9_VnHb4HSxUNsgKg60WJIlRv6qLQvVz9_gu8MgTMW17l8u7J4FbhoR1RiLMqiGYo45r1qvjzCHT7cm8Q",
      "vivo": true
     },
     {
      "titulo": "6.6 - Mejora de la configuración del proyecto (Parte 1)",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "6XFKA3v6P0FDS8Plw-n99UrfOtck8b0tjk3PW_tM_-w3cAh-y8oqNuO-QbORIjX0YRO8Cz4QFJxQKVBww0XmwGW0r62wF-FixiyLUJRhPq0FgkwOdmYXAFkAh8yds8opXb58eNow",
+     "token": "media:GfqdMIUKaTJXzoPpmIDCOp-Lc0k5ugrHH_vUKwvMDBz4JQgszIDl0sonLpNHEAlGVmyAT5pG1H4p8XtSNag8aN2kFZ-NyyQ7Eye03RW5NK9PKEx-ODYmsLbGzyuwYQJJVPyOIn27",
      "vivo": true
     },
     {
      "titulo": "6.7 - Mejora de la configuración del proyecto (Parte 2)",
      "duracion": "0001-01-01T00:13:51Z",
-     "token": "h4z2REDUL4zLfaZY4I1qNoEd0JjLqlebBdm5diuupieLdYXjneIOz_6airAt9YxYk79ebSQqyMvCo7eNHU0Mq3n9S_oJeLpJq5eRUviGrm4EID3weozeDJ1B3HALAu6GOIH1HEez",
+     "token": "media:fDW2dGsxGDF_YmA7mbKxj9XO4LS396PLBIEdYjjxgU7to1PyQLjME5HcqyCJBopc5HGhpTJtb9dNWvibW9xXgUr65fYV9D6EQCqSR6mnzpYVksM6SxJcYkmOFR88RHVzkXh6uqp0",
      "vivo": true
     },
     {
      "titulo": "6.8 - Multi-stage Build",
      "duracion": "0001-01-01T00:09:47Z",
-     "token": "-R_o2TohK0njFjSn2auMHan_8y9r1lgaRxyVjP68GvxygUcOlERSN-kH2dYj42E9b_rs0Rypk1nC5uR3Pkc6c9sQ1Do2BpldL2h8RDcy-XJ7uluc8eINA4Kn31eaA4jW6yoRpUVh",
+     "token": "media:OsW1_Dci-qwL6PIXT2DcwKei7qxdbvw9aFv3vUCUA2-DRhASrou6EBileUb4Fsu0kyeTrA16m4nlGEGuscfl1PkwUOR4VeHznRx-Du2C4swUUK4L4g8qMGaiZr8vnw0DzhIKGVR_",
      "vivo": true
     },
     {
      "titulo": "6.9 - Recomendaciones, consejos y despedida",
      "duracion": "0001-01-01T00:13:18Z",
-     "token": "UlaLq3-GZmWX7x6sFsLOKY7izVw3gZxPV2Aq3BTKRWpPCZ1ZS2bMPPQdV5k8WXxJG8ITWsYsmShFFSp8phi9F-z9spKShFQmODaVBQAczvYyJ_8eOo4Kqo95S7tAhR6CXRVyYalX",
+     "token": "media:hxD9kMpAxw52jqWrYLAUAWnNIn4G_scHKUsFAh73FXc0GpBHOUZCB73tf-lYyIM_kaGfSrDD153TUBtnBOodEK9jYi9BvJVx0-NhNdDkxPSf-k4UNywAlxLasfwDkiQQDqf0_P41",
      "vivo": true
     },
     {
      "titulo": "6.10 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:27Z",
-     "token": "u-JdN_wra87kYvvT_aPlSXjIfVl4bM-C9MqWBUCiFrfhJF0ZtDM715QVPoO0TIEiFWwm4oOVU86BuxinhQiJwi0FnLTPq7dnP3JvrbURIuQGIG4B9cr-i6g53QHmoay7EE84V0tZ",
+     "token": "media:HwypyWI9v4ukKXJRdvA1VYGMCWD9brLL4ya0baQJr8hfV3WzqojDkHO-UhxZBJ-7dQM4f-BCtmrvTJkUvGU6JqGpoJrM5cDQ0C1mU7cvBmOt7N2uxQM466hscH4qCphDqcpQsYHX",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-05-24T12:31:03.073466Z"
+ "creado": "2024-05-24T12:31:03.073466Z",
+ "pendiente": false
 }

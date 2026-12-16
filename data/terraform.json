@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 -  Bienvenida",
      "duracion": "0001-01-01T00:05:39Z",
-     "token": "RaVBXHpZBjW4MzF4GH5V1BeBEgPgjqB4PqJsPmgvglflmXtHrLcVxtWTeJrvgDp6M1Ec0fjIGe0rObA9VHPAyHFo6hVNLC3__Ja6GtzvGXQopATQnjwAb3_0aCiruCZ_QKcUNctMIl1v-g",
+     "token": "media:oxoES6ODbjermn82uCp7xs2eaoGQsUCAZKsr-PHKktum_fCE3Ew5DT_qjjsAZ89eUsp228jvSyKEyXsYhAx9y1XHttx4Avvx1aSbAEFShTYB1EmDuvbUyGUaoYfRaIXcFnzuN52pjrReeg",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Terraform?",
      "duracion": "0001-01-01T00:06:59Z",
-     "token": "ylo14364yKlLZ5Xtyv39qOcHx4EKhDI-0k5-3SulrMj8isJwYaoU4qunfiIHkEZeNHSaOin-AvWV7OJUC6QleNHZJ0GwvJmpdIhIVKdzx54KZINu-Bgs0ymAvofsU9aWsk5Kf77dxRtfOg",
+     "token": "media:OgSgc2TYUk01IL3rcHKuckt72IAh8odpC2OeIalmnLvw7jp959qBOth3SLVNtLqd-cTw7qMSLpYSnafXXgiMvMipJcxyKRCANtHLkYzsX2DhsngwtC_ICnyAqnlQTDnPkOQu5VHg0ej3Cw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación y configuración",
      "duracion": "0001-01-01T00:08:16Z",
-     "token": "1S92fz17H2UqntSzP4iyIrACIA2zO-TZ02oNPoPDAu_jnAHBkWekkoIBAXVwvPg5_n84fWYFkN-Yfvs0094Ahf2HZJ9Z39IIhdyz1BABdWqYYTFDMRHyb9xPujFJ80WfqGcFgq7LLtcSxQ",
+     "token": "media:rHAQ0k0G0mlLotGHRxWAIMrGVwYSSRzQKG7lNO3XUBFHhOdrzCsIzJvrCjA4giUos5xfJ0FQvr85GDqDSyJBRMTkR_jurqtA_TnzsvaK55sN4gj8uvXYuvKvo8gxLuzD8z6ZRKpZjg9fcQ",
      "vivo": true
     },
     {
      "titulo": "1.4 - Conceptos básicos",
      "duracion": "0001-01-01T00:07:19Z",
-     "token": "2ZassCBP0zZsmQaU0EBuP12NsNpGE2WfiNMj6MSwON-qgfqyc_ya8hPZEp7KWp-3gZgabLhHAv9Ok64gscZofbai18QtaozJkjs1_WONkAQYUhcfpBQztna5sGHyQqChKyynQkbkHOL5Hg",
+     "token": "media:mLfMFRqw_OwKgElrewNCG2bjyVNmQgHWDQJ12xes4puvl0S3qQpTS5OAuzCSUgDM1dLHc4qUy8Xs21eN8vrqX-KM5Ar36lkOnWTbxjHQUphr2Qss4zeRMOTGQ9nWKq5b46s44Ut5pccx4g",
      "vivo": true
     },
     {
      "titulo": "1.5 - Inicializar proyecto con Terraform",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "DIcFOftEvpsZGTORmSERXl0JJnXac6bJiMAdA-QSJqU_KRdpXIzF05Z43USsAhk7GMrQepDVS-3nVo00Vp9C5QbdSwKOmegWXfeCMFTm6ulHB5qlOu-UgfNlt0ygfv20txRc6_0IjzYPlQ",
+     "token": "media:LZnHNuVw1L5Xdna6CQwZcW3ddLaoy8w5F_fSmgf6vDNyJoMtDDRBBEb6NfeXRk_WAw9KEDxFaFkfHJ7U-UnQJZbhEYbyjDD9sWsgoXlC0E9AxU6cM1pGpHaP198c3-QmErfHoqIPGshFJA",
      "vivo": true
     },
     {
      "titulo": "1.6 - Buenas prácticas y gestión de versiones",
      "duracion": "0001-01-01T00:07:41Z",
-     "token": "wYxqaQuvbamJLdLPTaNo5t9QGvaI9MiBAQ03pzcRmV6XDJJVZqQXDjb3XyD8cBiuAC-EZcJkpYovpnuUlUI7EAfFpaun4e4I8iKaZcPHu9knvdRYSBt2oARxcLlsXbwvepV_ait7VlyzaA",
+     "token": "media:gg-27xzA8bda9H1i9Ia9yAIVJK2_XG9BSKrEIKqklfH-jPmsJs1Jgzqaks0p7J1uYlKvSLv-uHcOefRhgTQ6DC3rrz_RzYMuNcYwq_fLztPtJ_XIe4W95gwuxwtS4joNh59p0lthurtebw",
      "vivo": true
     },
     {
      "titulo": "1.7 - Mi primera infraestructura con Terraform",
      "duracion": "0001-01-01T00:08:18Z",
-     "token": "-3nNvWhG10-mxt5o3ZYEr8KKMXIFNNNH66Cgs5-EnSJ-xOCNNZmn4ZsgubWIPs80VTnV31gf2DOqWuGGd4UaF-vh3Qv6zuiFiruR4GTVi_HRBkivjxdpTShxlx9ZILA-3_Z9vXYx3CSbcQ",
+     "token": "media:3TfFyjlirUYTInx_m7u47ckrKq1SNIPM99Lpah3N9E1fowuEnZNone7tG2qle4YXPLsh1j1gREPS-Zgd_siYwCSmUhoIYKjq3AnmRIyPhpi2nQjP7j87mIFoIU1ueB-wfYdtSIVyUpTPJg",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:25Z",
-     "token": "UBcif06w2QOLZEBh_k0VXd-NOOSf3nNbBvW6Kykm6RhRJx94Cuor_gy6Yqd7xYNKP0e5QhWa9Zu1jdl2-FrNFEjCdfuRAH0dXe7kwKMISZ8yibJcwyc_EWnBuUwaqSwgSczFKjfPpg4D-A",
+     "token": "media:qwC6zQsJIueyKDbnaO9H7pDMSc0LdSlWIEA-8Gno6vk0xuO9GMHh4Hiy7-w6azfW6PlH8LtgYSLBoNaH-IggHD4NDiFoQPQJd9jXcLPcTk4F0w38HBzzHKojgWgRr1DHIKTmrm58OLMcHw",
      "vivo": true
     }
    ]
@@ -69,37 +69,37 @@
     {
      "titulo": "2.1 - Comprendiendo los proveedores",
      "duracion": "0001-01-01T00:11:43Z",
-     "token": "h4ZweZNRoTa_JlEIGSxHXAXaYUXZuHPkCStWJoGJzEs1IQSmFlb8TT_e-DxPdQl5iG-wd00K0MxmsovkxlJqCc3uY6xhSlVxfHClmTj82IMwn5CZgTznDP4WtcW1JisLNhy5Wy9ovXFzhw",
+     "token": "media:AhJZgliCDE8zPLr_WViaaVxtTb0KPEeHaxocop6tI9LdTovVXOPBltRks02H1Kgrs74EgWh-wYSxGEDC_k6ucYpu-V03l7Rs-vo0CJIjHooTOPLpCZ8fg_JgW1TWabuUVC-QXNzJt4xT8Q",
      "vivo": true
     },
     {
      "titulo": "2.2 - Definición y gestión de recursos",
      "duracion": "0001-01-01T00:11:33Z",
-     "token": "J1fdFK5DzCMqaf7Id48NKYMsslA_DAV_p3DQyTw6vezDNWUt5BLciiXwv3IZz_0Al6Q-vHSNZ_FjxnrxadIzgTZ65zZ9ALtueakr_OFZIMbkrIVSbOnv6vR7VhvpX5f9JtzZBSRNU3EsVA",
+     "token": "media:HNM6u0G28l5-a5XUvejnBeFlx3HnQMbCBgZVapY2r0AukeaYhK11aScWH0QBRoOzTJwQLSMm6DZD1_iShSS__ekW5gqM0U9nTrT4mEi_oI_1YgTURhV4Rgy1PXOTrgRsQJaHT1WM_4sMUg",
      "vivo": true
     },
     {
      "titulo": "2.3 - Variables y outputs avanzados",
      "duracion": "0001-01-01T00:15:40Z",
-     "token": "10-bp_gCk4-wlkZTM0G0b7fDUcfdEdug4rLaoK_kaQ8MeP-xcYtTpFAhlXLMaZZcxjfJjB0B4ywLuGATNPuU1orB4y3_BcFVVR5bmz0wi09NEwd4ajc0YLsljIgzTjpMmyGatrqDPu2-ag",
+     "token": "media:QYCW_-yWJkpmF2HSarXUDu247Owo7V5Wg6X8riIWYcLwTLy-T__WHsL_0raP1IEEemO8I8RSIpfDDkubibFLx0ZaqyQJGV7a0XXbavFkaDvdUY_DZxqlJ7wCw2J7-8SS9Visr2Xr_6yW2w",
      "vivo": true
     },
     {
      "titulo": "2.4 - Manejo de dependencias",
      "duracion": "0001-01-01T00:16:45Z",
-     "token": "Gb1EYpYNXARQywUjmFOoAFbAcFs8LMiQ3AI1Th-yHxpPHYOptbRvHRu6JX0zMyHjEfYgzY7WhSNdd_BT2c6qkRoOZZN9AQzPPcaBP9CEP5KY_9FF5coo0sLUVi7rjoGnFSQ-TJX-cBGxxg",
+     "token": "media:fxr5tJERw4lVWP2ryPsNXGHwwsCDJR1W9CB1qB48i7M21ggIVZiY9OGHCniyaKcNom3JZhiO39UrswYhoi_0BTmdfM39yVXT85mYuTCsgFaCx19HgGMdQUpNnCOUc5yHwMAPUH_mB4CQGA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Data Sources en Terraform",
      "duracion": "0001-01-01T00:15:28Z",
-     "token": "kCWCTqsQtQ7X60iL89HphhmjXM88-sv9QNcS1EPM2zT95h3XuElIWjtYnkbQ7UKujfGaIhSbpNw_hAPIZ9s5lmXt99pDeN9mPq1fSF8r-uCchxkBv2JA1wvuVZqwfH7R7e04iQME4KuBcw",
+     "token": "media:YY0eNBU-g8aJNU2MW4c4tFhtTN019rhADfN2If0qrIs9qS9-w-AwG2YPefdj4r6jUXFuoO0fVZM0Y3UVkUeBJtXzRlVyvzgTkG3BGPC1XanKcKDxiCwYb3DWWDD39Za8vq6n2WgxIq1avw",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:27Z",
-     "token": "4IFruToVuVwFFsotVekVdkz9Ckw9f34KRBYAsy5ZkpAn6vDkIKgDVGo6njO1hhHyZqgKR1lJZK7npKIyFMKuAogz9k7fanbl6Y0ovO3_9zMRFpVH-JikS4fmNpniWmi60k0gk_9dXVcChg",
+     "token": "media:3N5CHuNySRwUvrVy43qTXZXEOh_OXCNYIhBPl3zKtpnCwr0hXfpQl54vYrSHRIyqV52jW6aVtT_bJZxGAaLlCZP9Uc6PS0io2OIU2W2DpeahEr_CqHOBzAsRYFwABHNhIMMJRy0EL-UzoA",
      "vivo": true
     }
    ]
@@ -113,37 +113,37 @@
     {
      "titulo": "3.1 - Introducción a los módulos",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "DaWvGhrV8DRNNOTBzWPBjXB6iG1NwhjQI7LJMmYkFgUW6vRK2lNUPNMxvYtaQOuzsb-Fxu9s27YFaszeIHQW09vGU1QcvbKNyDSJfvchbx2ZchgITwMpmEQFSnDw7-yTUt3e4sK0SjjaHQ",
+     "token": "media:_azsTJy8fhYKcRIaNPWKavk1GKqPHTFy8xbK1qEy3Vow_MyDqoigGamhNn0zGOpkxuzBJm9egTp_8bDNWXlg8PPM3i1c2iijib15Q-tboAOhU9NrwqaSwgxr0f3lZu9CpiDH4YniVC_xZg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creación de módulos personalizados",
      "duracion": "0001-01-01T00:11:50Z",
-     "token": "X8c60g8zeuUEejEJLN5SNoxXLu7liHfL1AW87S4s1D51FRa5GXumC6Gy_gon-R8bJVz1r3sVGmoB73PXkAUcTq5M8_QYHZUTn0QQ7EzqTSmIckDkAODtNudRYBueLwJpMJW1p0_thydnKg",
+     "token": "media:X4F0U2DPV3_IeTFqdIX4y4kPTDq1bdkWp-Am3BCT4bIafStL9jdfQp-LPi4AM5uNbBrE-Av-9lhgeCqnWm_PTf5kzXlVd-TGVUXChXunjPh3nwH-d32UFl_ydoYuPwucgsk0yOcZBQAd1Q",
      "vivo": true
     },
     {
      "titulo": "3.3 - Uso de módulos públicos",
      "duracion": "0001-01-01T00:11:35Z",
-     "token": "Y0wsXj-y7vprfA6a3WqSkIK54kR2a6w-dr2a_WrqgkuCTpr3SBdAQlGQyixMqctRCf5wHqY1t0VIi7z0RA97WIfaJYJsbyK3Mke_6wUYVhzYYwua-41Odjkj-RAOd1z4OVmzITKUyvpp-A",
+     "token": "media:519HEXhx3IEJ2eQ_S9YcyFo9euGMM-ITVvtJRvzs8k3DWkjjQfwPMXHvlUYy9sm-hZMdiGE2S8G2ZVYuqqz_n-hkBFWMMR8A3_xCZObtWCCxYHTTEczxiyS_mlRKQEcFWPfkaf1vIetKdw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Versionamiento y actualización de módulos",
      "duracion": "0001-01-01T00:16:35Z",
-     "token": "m3x4AHkH_Wtdd2-3m2jVroMjk-gUvwHo1H1vZD4wGm1qPrd25AWq0XuARvqwBWekiqJVElfWWF-q_uEWBD-wVwqIjp1J8dZZ5_PL7SkJvbUCg_ujDo8GPFFvTrDIqZhabr11dz3ZJ6EskA",
+     "token": "media:1Z8_3E06sdZMGLlJfa5XH7yvimm4Ggh45bqaTu3vnv6vbj2nImDBuf-9vqcmZEdMUgsx3SVvIMewoQGMRWhxzkIGAghSfFfAtSXMM7i0ZHbK7If4wWCfU_KR1smNmEd-994JJMuRZtJDoA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Mejores prácticas con módulos",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "IaPLc2B7B7zlBKqAQJNyVyOSheI4qOTZDO6jLhgMxoTFgm0C3fYdnh8WX2UI5H3ZBoLlsK7x7EVpopqY8Mk_XNDS4r-wlnr2wnAAPt7UdYTyXnSVSYVgVqIIrAIAvj-zXuBU3ixH-JM8Zg",
+     "token": "media:H6c0vOn-oOfLpPWTqkHnM1ypVe421AzUhFiAta_OGKmLST2cSa1v0Qf_akgCqMJAU6OJcoKRMIwy_Hv3qlLL0MBZnLYK6xKJkNC4tSHhw3Tq3RF0tQSbfSlO0gxcdAbd3hnm76fi0VcXpw",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "sdCvDOwQdTdyWkq-w10BRarx9lQ4u5fuRLRCFEs4XUKwZHG_UpgdpmmVVuzOLdpdHBYOBxrrjsF5rg9KP4gQVI6Tsr_pSm3x_QlHydGTLbmbCvi2DacL_hgIBEF6HE5LFHDgBHMRW9V50w",
+     "token": "media:B9rWXkE4J-5vhb5uGSSg7t-J7ftRD0rnOKa-NSPKmEaYMDfoejXUsxWFq5I8pWqVzeTsyIw23tm_8BcOVhzHq98M5JDI7cyu21U6AhhD0bSdrcvVkCiA37B23lZ-bIS9EE3MwG3kmrGwnA",
      "vivo": true
     }
    ]
@@ -157,37 +157,37 @@
     {
      "titulo": "4.1 - El archivo de estado de Terraform",
      "duracion": "0001-01-01T00:07:49Z",
-     "token": "42--GEVYkd5oqjZTxEdYqyyKnuwV5GjR2ARIEfLPgI-Gej5bcbn_VdHPJvZr8pum8S8Bhva_l3iqWsL-qnoFDxFoKoCcGatbs3xFuynX-_r565g8r4cZt73_xxjL85C58p9BIIoI-55FGw",
+     "token": "media:jEWpMTGenmRkmL50DdDHuUcaqOOQ5ZbsGVaaMhtxHWddMCR4fJ_vWNJEEfZ3nsGo90uTeM3Anl50LOx2AuOfRYt-9S_jkVWH9qAx6ghhH1usv4tB9Tow919FAv1D-xP0rphUhVQ38jQy0g",
      "vivo": true
     },
     {
      "titulo": "4.2 - Backends en Terraform",
      "duracion": "0001-01-01T00:10:41Z",
-     "token": "AbnPvLyD-QKc3MtxUtFgr-bM_ndlNlg1yJ5l8mBmya1mHOiqCaNDlK8m1lY79lCHRGSE1eH2eWVF__o82zC1ILoVvG-3WNNRoEJHkPmJzV-OOhZD1lYUjTreL-JA6F_Nfb1idE-wPLZ13w",
+     "token": "media:MCXGx922yrmbxvUBAuD8inW0BbQNeMVIWiJN9uYeHk4dq588ITBuZXin6ySRtGi8Zb5NRHpd8hhaLrnTjmFOUTmeZOPyV-Oj9YBIOj88CISZqIZHZgtqLrGvinF_T0_-FE_I4t2oTd4cbg",
      "vivo": true
     },
     {
      "titulo": "4.3 - Backends remotos",
      "duracion": "0001-01-01T00:13:44Z",
-     "token": "5VFIoiYKthrF-oeoA4MFK26G436RqLJ28bPSIHTDUUX7ISqMaoLhpRcjUrFrJKybnVd5MK3LiZ4kn-d12EroH_c5S4cqecQQbrPrODHZsjloW-FciKDpVFJNKNZtjpZIk6Jc2NuHFRhFag",
+     "token": "media:kLtF1VO5N7yFP8wlMILGELHb1i2NtcSBvcu-L4Hmc93MCUfdsd6w91KZI3ZvTG5qU7uDD1Lt1VzJBjNJNwaH6F2IeOSEvkIIzTT5pcvjicJUTAEPwkZ5HDH24J005zLt0wIO8G1joXrlcA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Migración de backends",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "bDTTLMnS9987Q6ZpUfj4n69NKyau54wLPe64Nlw36Lw8FmwUlAkjdXZvBoAqVRbwykmdXMf7ubR6nq6Jt7h-KveWWcxpPMdPwoMGrqM7Z9nWw-xejOXNS-alznTvH1pc51szrOr1h1wWWQ",
+     "token": "media:w5yqD-NcvZ0HzVWsLiAYcvnmKpTqLEnhygB83wSZyyl6Z1dFNgleIQRcKeHpiaQPxogCnqhdMbiLEWdLirhoKBFu1mvl2U53g8rDIxHnt1OI-mHTTTtnrSz_OBfwKEdcaJDfmrvhNy1fCQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Resolución de conflictos en el estado",
      "duracion": "0001-01-01T00:18:21Z",
-     "token": "T9Qu8Ix9_XiprwSSTp4MB4ltCW4vLM4SjyX3LB102sAFaxJ9U22hTmo5XDqhEbiDsWR0Vg-K8UKaS4Senz-PDHZcmWtM92XSNjzCJPlH02FOqCtJwITqlXObbCJQfP9F41QhXpznoCzJBA",
+     "token": "media:BXc8-i7FUaBlfERzQ9HB7S_MFV-hySr1R17zgxbTQfB4JHMmR_kyHfJU1t9Lo2zxlDcv7_Kn4wSP5qfX1STfBq9Dh9dALAnqtucks4mkb1P25kKGyaY2GWEHaieziTxlxMQwiGNVB8ngIQ",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:43Z",
-     "token": "8xyfTH_hy2iS1bFPp7-VsMuOLWxouQK57nmf1QX-aMRnKw-xVmdcFVrQjyVnLxLdJpPYmBhVJWwNr8rKQIV1vKVM5Z90jJiP20vZmoLgtyTPO1WYhEfqiOQzW_msRVYVRefXpTeihecpqg",
+     "token": "media:f3P5puyn-JgBR9p1UzArh5WM3hUsS9fAhN9DaXUSr39odmtURjEwESnAOnqBqjEV-kuYy7SMbPiLvl_KWR-QUaTk-P4cZtp9GOPsTZcoR9HWpFH5jP2A3hr4IHPdYtPEprGnxANwg0jLxA",
      "vivo": true
     }
    ]
@@ -201,47 +201,48 @@
     {
      "titulo": "5.1 - Automatización con herramientas CI/CD",
      "duracion": "0001-01-01T00:19:56Z",
-     "token": "GXFZ0YqRU08xqZBwPZIsWB0DDwmOUzxmCMPKGnQyCIY8JT6QeSpOohgECnzJ0KcBzO17DgZFslSl8uJqoGUPtVjsiuFFR9uyL_iOg_vYtpGKU3TIBOkdDeGelgnOoBHFjw_4H_eRbSeaRQ",
+     "token": "media:BaFyiD1S5AeNIfzs9aEZj5YLs3JJ8E0TJNv0Z2SNR2gY8LzLzdQMOKXA30fVmLxU1xR91zRSpWFkJ_cygddoEZfSLIr4wBk4h4A-5wFEvADpQ3JcD31CQ9on-7F82_pvCpjEWoCPaaydHA",
      "vivo": true
     },
     {
      "titulo": "5.2 - Terraform y la nube",
      "duracion": "0001-01-01T00:06:06Z",
-     "token": "68HhMvOnMNLZTLtwM6zLPBnhwx5a1wq0CcV2oz-O0vZRci18i_zpo-cj_hu78By_dJtlXX_xGnehQ0-8pkokDaPb4Xl2hyyw4iD1qxjKtJdy5c1rNu3A8WFJDJkaA1dqsfzIGAOxS34OZQ",
+     "token": "media:FSZUu4RDfJydochw3wIlsNvb1qPuaZvGT5ap8k6u7WcrqiEUBU_VyUwnueLeHLvMZyW8o9rtaD5xFB87QDAKfDC4SL8LBhCquITEGJ8kUqPbnHeWWa3kuu1Jd8ZTXXQKXmqTdp0fa-tnEA",
      "vivo": true
     },
     {
      "titulo": "5.3 - Testing de infraestructura con Terraform",
      "duracion": "0001-01-01T00:08:08Z",
-     "token": "Pg6e-Y6PN1sCH3Wp9c7JzouW7IxMqMvXfudPDM1dXDgUIZdM9ApiR2uy5LVaZaUsMTM9CHA0rvah3JUJsplCtvZDA4vpHyzII4ND8VMIC7OpEJzu5coU9FkxaoVAYyBvDkYG5p3PdzDpwQ",
+     "token": "media:08p64KAY9sVdhJDFQXX4Rt1PIvlFzN0EFlvUG7KFfwo3p4aI7hm8IFeVcMoZssaFbhS017i7ox40lhvBErHg7-cafPghu9ZRk44cqYsDHU5cca1vAdNNyzsvtvxg3YkwKzCa554i3Kcqlg",
      "vivo": true
     },
     {
      "titulo": "5.4 - Integración de Terraform con herramientas externas",
      "duracion": "0001-01-01T00:07:18Z",
-     "token": "LNZXA2qj7lUKZ24D025vcy-dFDHBmnw9vHj7sCHgSpG3Ci5Kh_jsORzuo_qsmJjyvCcJd9kyvK0RHClnmlQtUpKNHTAH_41mdoGNU1m6ao4ZoD6eP0pu7IuoctD2tsz62OF3g4PZnrxVIg",
+     "token": "media:U4gI-lZKEvYU_zy4pJU0ZpWvvbmckWzYFefei74GNSmLAmhxZ_EmcNiob-oxqutjjNgQYA8py4_Mfj2daP5ye24Nbg4JZrljMwM_05V0HBKeTbIZksZXh7ZdgPU9FSGwh42s-goFV_Y8IQ",
      "vivo": true
     },
     {
      "titulo": "5.5 - Monitoreo y mejora continua",
      "duracion": "0001-01-01T00:05:20Z",
-     "token": "GJ9jkZBWoOYQdLsSrNR-SLzsc6IOJkcjd1QKIibSAa2CfQiRoTeMp5AMxW3SEcyzcRVBADVIeV39d2vjKQHLaPpdJuGJM-ttajQqRCjjRctt-AQl3B5TLnD1BEmU6jbtSvy0ibw7vEPvsA",
+     "token": "media:LRyuvhSs268-ds6zaN0cKpRLj5UsP5GAeK3HGqdWhQdeHF52DZINh4DawOE_f51SNqJ87EQsAINJm5LFmd9EKrzDRpHSV2XjticM_xmwPNuIfUiIqJ260PY3GKZLHcrW3ZkHBIK1rKVqQw",
      "vivo": true
     },
     {
      "titulo": "5.6 - Recomendaciones, consejos y despedida",
      "duracion": "0001-01-01T00:04:56Z",
-     "token": "zsyXY55yFaHNIZvTaEwpoYu2B3RL5cf87zYlDLlK3dWIHv805TdhWTwOQvH3Uc2G2DxOnFRvWnmQn7TsFkYqefiKe47AsO90CIN5vl-b1_Qrz58f-Vjk6pzB_dO1u6ItS-Zuy7daWZXSeg",
+     "token": "media:-5m6EYsKhOTg4rYO5HGVcK43x0N3IupIqDpR51RDxANonyCnurdB2WkjGRj2eXdZiVcp21IbsPU0GjgDzQ7tC64r7r4Z4dPC1hpCeI9d2PAgKNu9PsIYzyGOiL42Q1m8hXyniS0ZZmm4Nw",
      "vivo": true
     },
     {
      "titulo": "5.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:55Z",
-     "token": "NN8C0rh-VcrSE5L0J1zpcWfZgbJ_EOTvYDVV602IXiiz8ySYRo5fESdaIDvfovT3rpyy8onIugrAuanmZtEzvHkMfZ_EzZjHt3bzIgzGMRbKRiYh8eHJAxuxJGzIBUunU-qZjQFFMnhGIw",
+     "token": "media:a2yuJqv96DlgNVOqQdRfCngE4mhhWzvUzmNBNe8vmKK_9UguVwHaHsexX1uHzU3uGysiyKLCaqzdHvPk6HmL4yEGY6U65pvBtKbzlHLMHmt5z0xNvUcijjmShtfjrHgGzw5AhdP_ebb0GA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-02-18T20:34:43.797876Z"
+ "creado": "2025-02-18T20:34:43.797876Z",
+ "pendiente": false
 }

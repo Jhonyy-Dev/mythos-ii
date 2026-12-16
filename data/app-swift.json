@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:06:41Z",
-     "token": "j_ZRl6NvNdX-6ZQEP-CAuisBi45stT7vFr6vaFTMuNE6oHpn6iMlZb61bdJYmX17cOwuGqBSLY408IF38ZqzEGqwjphB8AYd9sc413aldWn0OhbOqgZt6AFybm9u9OI-PROns54SZkO55A",
+     "token": "media:gup12apqF4Oo2iuToXFKSHBCGWqSwDtw0nVSuoVh8VyAKg0zE0-2-iBLC-fbSyZtfgLW5OeeWuZjjtcRAZChqrsxVzXdOPx6AlybgYCr-Oml2ZmQTPv_BPZMvLdO561OeFnDyakq-_r4fw",
      "vivo": true
     },
     {
      "titulo": "1.2 - Creando el proyecto y configuraciones iniciales",
      "duracion": "0001-01-01T00:11:57Z",
-     "token": "VGl2RlcA6HOYGYzgwXOCkBi5C6eW99HSgVpLR2bTJmV74UsHyl-3TqnuGXO-yjQbI01D72rbiweF8zH12EY5sjT8sD5gYCE_AMgg9yIDCcKQvd64KZ3ORB1UA4M8FhRrqE9vTXB6LrA9CA",
+     "token": "media:lhqSGZhLgjlWCVf6OpEXg4y8cWI9qdbz1T3N3mafkDdrh3fQSwSQ2JeNxRy2N7uXnYfALiO80ojRTqUnxhtOzPY3o2D9L8f25_IYTl6TlUCufWN57m7lPk3sgtMFfK1yje3TwjX8XDGpcQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - Xcode y su conexión básica con VertexAI",
      "duracion": "0001-01-01T00:08:29Z",
-     "token": "oJ39apHGPK_bhAn6QhK6eriyObLBFlQUb9XptbF01DbWoHw2Z4sAARHs1_DrD06qel4-K0FAec_ES9MGaqlLYJrMDDPbUTqrea2olTsHXWqe3CvqN8u6W71p7MFipc9BVBZQ14a3GDbUig",
+     "token": "media:XgT1F7Kqb7aiMbZNMGs9uDrfrYns6pV4KXZgyF3LE6kjVOrY9E4WCC0YjGtFLqFS6qskdYBwKQsA0QcaDPuv5lUB4tz6Xnt5Ctkb9xOIALuYEdVnjtgi2Qt8qYq4SlQoau3BRVerVjEh6A",
      "vivo": true
     },
     {
      "titulo": "1.4 - Uso de CoreData",
      "duracion": "0001-01-01T00:10:25Z",
-     "token": "RfNeWhAxiZlttFGVimcwcgZYVOzClc-FBexfJ0V65NJ6pK_cNaD5iqnUQ8lTtr5RjQTmc1t-jVfFFqjiKBOlR8B2iSzLIP07g4gNYD5p0dX7Nrx3M6VY9f7a7UV5uQCclK2ew3RFKtfZog",
+     "token": "media:MuuW5vm5z8VAr9x2XW33gFHg21aE-F4z-Xl2XOqB0DPJX4OpotF4bWTn0EHDaItrBsdk-cCorrTvhS1GPJ8xqTgJiRErHcR3ITRSfZBB4gPD77W62ac_7lKuOKPh-s5j47s6EUkHWWRVxA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Configuración de Firebase",
      "duracion": "0001-01-01T00:14:08Z",
-     "token": "BCyaMlaZlCua1a33fPpg_LrvgxcR_piVni9p73rhsBsK0VVQtZy-vcegklj6Z3x3lSYKVnjPNIz8Umd45RdDmQBXe66Kr1nY6xa2QkIkT6mpk_oPg_xyAqBJWstGA2IVbWv8yqrv1N6ymg",
+     "token": "media:hA1LYskFniO1-cqbARSEboJg1OtvbWxwv2c-uNF63TVXcFqSXq2Y-Ss5HR7WPk0eQhoTdc1Ij15TgYeLSNAjoqACqMATBKLlVGVqAEKTxHySftOOw1JH9D306BZk7Zf25iUtMH6KoA9FWA",
      "vivo": true
     },
     {
      "titulo": "1.6 - Demo",
      "duracion": "0001-01-01T00:07:50Z",
-     "token": "1EXoAyHXDrksdmTWGHcdJVM0e5qt1dvfNopPhI9D3LIH-_4-dbZfrLSM9mZs9YsMNrXE8mhsJknwKd4nyAfksrULztCznGeT0Zd583W-lYzWfT6SUeub2bwwNVjSljU8o0bXVssuXaPPOA",
+     "token": "media:CI_ZJ4p6VY3-_2M3Bm9iAtqq2CefLYbReXbJAOiWj8CkkeMIkaiPPWMgt2qKdnPF2xQZchEFS0dpMpWGhmHNFdrkP72J58dR7s4yX1fw8g8vyQl5FlSyO9jJDitjfEVn33bXErWlvNv1mQ",
      "vivo": true
     },
     {
      "titulo": "1.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "6n-kk0KYiB5jinpb6EsCPbO744_k-STfpmPV8u-hB-qnaOqer79HsQC8XX5NEmj44h28hzHKu3kpDmk-VtYc3elp_KI3tPt-a3l1pAH2PBclIFUiP_cGgtnb0zvYa_o2VsNMgKG3QwKJow",
+     "token": "media:3VlEO-D5CUfLy838CFvEcPe7svzifbWD7krEmZZTkdo2fjYgpPVVWLFjvZBlSoQpH0XQpeHfuVUCGvhe490vLXDbpb3FxPPrTMDWZAiMVXFzWs44Fm8fmvt7OVqwQ0kEHoXdn0vXlZSF-g",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - Creando la interfaz de búsqueda",
      "duracion": "0001-01-01T00:08:56Z",
-     "token": "356xljw5clF5p9HsEOLRAbR4at-XLOVz6W_474MBSp_RJWOaFMogRsbobWtJ2ykvNxfQ35MUGlcDgMlDI2wgVaroGDSDlnkRUULMi0dEJmTF4j5pY6Fic9hA1mtigNpN-rlzX0nN5wr9Wg",
+     "token": "media:RbRvwxW-MRBHII6x7ODnrWbT3DZ7XIoApimyqUutkzZLeOpa29RoyfSKu-BKXGWYM37EUI7Z83MpD3dHKI2cEj9a0PrXIUFwTKSXJQTA19033PlfUv6_kaGqoyZIHAWx-FQh7u-4NJRk3g",
      "vivo": true
     },
     {
      "titulo": "2.2 - Procesamiento y visualización de reseñas",
      "duracion": "0001-01-01T00:10:26Z",
-     "token": "-FwPOntnp_UJ20mulweCXoJBibZI-0AD3DeWFoP6uhslXQGWlKYzLBUve2VeQTb80Cx1CzRB1iISjXXuXgzoOoI3UzJ-slgJouKEK4JTIUIUxwYVXXGEEh-3Fuhg6TNACvu72ihKvO8K_Q",
+     "token": "media:2GUNugIaM0j3PIOeXHyyr50tCAiG3W4nRreTVZ_CFxXSzqGTXTdLrP_U2vnKOakihKg3LOy_jpA9O_orbEaE2salSFbYj7PDzaXC0egQFYbyLOZeK2m1moSq_X39xwPOHZCROuP4CWBpcg",
      "vivo": true
     },
     {
      "titulo": "2.3 - Guardar reseñas en CoreData",
      "duracion": "0001-01-01T00:10:35Z",
-     "token": "vMDWiZXQ9yS76H0dn8ldXMblu7-kMm8F3kiq0Ebbd_qzacVDP7X_Kn70Dk2vaOzumPGJoYql4Dm4iTiBloYGdPNyY0TNq2O397Ohjvyh-FBaQl4SjxtsE2QkmtD86sCAk6QZQTdknUOXtQ",
+     "token": "media:JxGy9dFO0Vx_AkSovWql5G62nb5RbPiASPsRLTgGe50XvK4RZ-kgCpGhXYbXcVBunIJDz15YIccqYsMROrhXlgo5Gyk6ZSv89bZ5ITD0QioardKXWSoLeDa4oBSINhRXEU0qB4mHRFl9ag",
      "vivo": true
     },
     {
      "titulo": "2.4 - Autenticación con Firebase",
      "duracion": "0001-01-01T00:11:09Z",
-     "token": "MzuL2CWL5zKRDHy74LvizaSYR80Rno9Hk7QUJVixTsAaVHxhd1b2mjJTS1MrIrlxm1Cmy59JRkiEhPnoIl4GRzf_V0ZSqmb8yeTtph4SzQGBFIn1zuGkL2rynyDlLHV-NRSvCizXNepkNw",
+     "token": "media:a0docS-N-35WC6DxLQxczrniUn6j0LhwudqMapCyxRfBwIza4yYMlYPAe1I2Ol8Wecx-4zdFEK2lCFTvcrDrdWvvmMMaJAX52HCjJ1bYU35YCUATkVr6s-ntWxD21es79jsC3V-CupPDsA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Pruebas y manejo de errores",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "TbZ4NuAFfZrxV1T-_IrT8mzCDfZVf4G9oYXfucwXPNJ7uYCSQgmhBHTnRpNiPpBBasz_slgKIihVKgBhHZgr23EB4MYmdqBG5CKWge3kjaezMRBwOLniAbNNj7InnV_TZnRQb-hiCg4Akg",
+     "token": "media:8aGzf2hjYcdBoDsAVxZOVid5aw2kw9czPdoE8Acbj_rn0i9wn9QvLtF6OhHY9VwzOLZygN2u96eyBUTS8uSrQ4cUTls4GjPJDviigQKBHGVKOI4ay9qDqJeL6SLF8wYlemr-HJr8kMQgJw",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:10Z",
-     "token": "1V_YTGednvY1fgAln2F6HDuM7tC6e0w2mt0zLyQfHf8GlWBtiSInKGT60Z8Lsv3IKDS5OYPGN6664pi1aZt1ix9SfiT8O8CSyLzJz_4n9pTnum-GCO5uDuV1Oe3yJ2ijlOJEFOhGGckJoQ",
+     "token": "media:GlXaTBbSLhpp-keuN__HlsJfkapGn-DvXJ5CUPnuYrZehT1sk-f6j85knQx1yHAHG7oB-HgcKvBBGGUMJqPs_fdkUM9wCUJX9c-sM0N4L5zagGgWuXj4QvkTezY2KjxyS5Lgw-T3NqXD7A",
      "vivo": true
     }
    ]
@@ -107,37 +107,37 @@
     {
      "titulo": "3.1 - Navegación avanzada",
      "duracion": "0001-01-01T00:10:37Z",
-     "token": "ma9CBWERvvfZ3RMGVc_Lw4vaVLfIW482mI8uA4TZ6GlY6aoPusEnxA_pUuZW06NnzySBDp8vcmgq_F8zwAqOsMlm_1UEjZrfz9vTdbuDcKTlec-0BaaaMM3-p6FnNUe1b5EcMV70y026RQ",
+     "token": "media:uCv5y-yI4BurHY6DlUsD628m3HU11iHxW31y0KDYnE2GXIUz5dUFXhXP1cnlyY5HP534hhlnmMiFSmN1LkUpI1R8mR__hoTHiSqVKr3dABnQoNBm3LYIQ7xZsNC5HczfowpX4TjuHDlxfg",
      "vivo": true
     },
     {
      "titulo": "3.2 - UI personalizada con SwiftUI",
      "duracion": "0001-01-01T00:16:06Z",
-     "token": "zdQNIDIvnAjQkWja8LgrdHEZVQzvHQOj9u2ZN5IbFH7_il9nMSkC3wfsdMdFr7du4atLfGzjL13Ss7wyDDP8x3jWxG8T0l0JaU6X7vO3XBD3wQXxwHSLB45QaMLqwH_6s5LkDE_daH7ggQ",
+     "token": "media:D77UmIVq1nGH_FzXa9NvN9hv53He67DKFlwj1feT3Dlf_HdoJ_20t6_owVjJd_DmMa4Q8XN0sFMncTDwBI-2C15n3xkUU99m6YT-T9TKYn8-_0U-pk2C0V_6pCxIAol51mgDuzB5Q7LwMg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Filtrado y ordenamiento",
      "duracion": "0001-01-01T00:15:11Z",
-     "token": "z30H2JP-pRKzrPYMqq9Cdic1aRG5zqmH-o7XCTEJ_RXnyZR996WIqk1SM7TSG0ZgGuz17O1itnWxGpqA6pYZOpFxH_BivNLAebt_9ifhgLu02FMRd6uSesqPKoTgfIEdvnw0IoejaswOuw",
+     "token": "media:LIEBgNzBex7d7FDL9idjniu122SIprlCpz-aGSJoHeScQwOVM8y30eE4Dn05WKQfAKt-MlR0iNj6p9yBy6JzRL0Qc46--pdXRZ22P6moj5J3TMM6qklf83COvBiZ8Jh7p-mxEH1jn84TsA",
      "vivo": true
     },
     {
      "titulo": "3.4 - Perfil de usuario",
      "duracion": "0001-01-01T00:12:11Z",
-     "token": "XOvoz--vP0gjm7KxIU2ZNrU2Fox5mJ9T9__IUgilV-uX6gj1Ws1WeCgFMTegJHrKWWDP7VFe6H-cvtZKLo6CuqvF_c320ZwleNtvhb7KztC9KoMYwTfy1_ZAnwJbjYaX8H9JBH93P9tJXw",
+     "token": "media:TEBczQoL-WnWqSvlHiGDNsamq-wBjzFMCt4rb97UnJoqhMSARTKjcYok128100q9KlowUhXGbKkMoDSTZLRSqCDs7mYMd-a6yAH_TurlEY91QyfQaPxTeLfGkdbsecu8dk0tTp_OWVaM2Q",
      "vivo": true
     },
     {
      "titulo": "3.5 - Compartir y exportar",
      "duracion": "0001-01-01T00:14:34Z",
-     "token": "HF9Gn_LQTKmFnqu0PPPdMO7WjPDkUYVbzzc8mKF53DIm7orJnACxFFmEn_GL2vvBwy4UEc-vrJFZxFsywL27TkAY2rng14sxx78oOIqlnULPjrv_kXcg5xXt9s2JIz8gQA_HpxRc_3sAwQ",
+     "token": "media:TVjfT3VleQKPHU5HwQG_vX5AulP31BCDWbtIUwKRbTgEexlD-C2J0tVBlvpxVc_IFpuwUYy7h4xrrxmaLMbRNMSgPPxoS_upyYmdXcocnvo2CqkdudWy4xsuxQMezzFyEBEQMgZM9XtUeQ",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:41Z",
-     "token": "ddWXkdXx4V2SzS3viY8_rYfMVG1WnuEkKJxTh31s7PaL1OjhHJ_xaoEVy5eW0SVQtSGIKcLdBZMzSWF8H2uQ9IvPI_TUPQmTVBytQenglRYGl7pLoAVe940-IN05uoWwj72QnW9cvkE-ig",
+     "token": "media:IS_IURpBCzv9-qkcgYpUqLtrX1TbB7NdzNiAqK-hmYsf3aIV8h-eLI96JOQ1LPF3orpgVRD0Po3uFJmfELcULKgi86nCt3LqhlJ6OU-aRAaVIKUNTlSZiT2M9teTkyZOVCCzcjr_1MbVqA",
      "vivo": true
     }
    ]
@@ -151,37 +151,37 @@
     {
      "titulo": "4.1 - Separación de responsabilidades",
      "duracion": "0001-01-01T00:08:24Z",
-     "token": "2z0h32zo4zVU0D09Epn6xsHqKyJFA6EyFxcPWJ5ywAcClqjZSLET3vlvjN9kJldPRrWkZFgcgmavuLYQ23Yg12coPBUfC0c85ROR-BycasdaqIEgC7h2EuDdpj6ay1CgLf2ePrLO4jOunQ",
+     "token": "media:u11-fhNU-qeQYth1_Wd8wzUv0lDhSG-NuOnDM7d0dgrgv7jf0jVsO4kAn3PpLXcK4N3OKUX8WRcMuN1pMFd2ctzB6k8jhK75c3GGCCvcIucKQ-Cbvval3v8RT33XLGwWfJhJjD85KJIz3Q",
      "vivo": true
     },
     {
      "titulo": "4.2 - Arquitectura MVVM en la práctica",
      "duracion": "0001-01-01T00:11:22Z",
-     "token": "skvlV-VMreNbcIFbwEajf5Ue2Oa7O_oVItQayotAhOVr8uG4sz5r6ha9VglmkJ3rk-OHzsO_LS8HHO7AbqSZV0C2EArTFZI28UGr8gxBpClcSFtAYKN5MgZaX3_3zs4k1eMDbO-4W4z2cg",
+     "token": "media:iAX2DgqEecRi6scJZXfKeEBo7vuJcPRqc11pVfCl54ThL8pPAczWa9fNNE3rNb0gxFELiJCw621Sax0nEEdBQw7GKa5y4k54q5pT4uLgc4H7eS1ncu-CUgaCQX8ZdVjOllx1q1ISlViNrQ",
      "vivo": true
     },
     {
      "titulo": "4.3 - Capa de servicios y API",
      "duracion": "0001-01-01T00:06:45Z",
-     "token": "cvKQnAWXZzq0JgfI8uTjmToupYJ-ubyIecNFBGusTNEixqcRIgmrjj_mkiWkt9Uz97Bz8cnnGSh1E5LJzmsUEZ0apgsuAdKq_x3Rk6n-lkWOQndprnETeE2QlMw21lFREcFHhch_6pK20A",
+     "token": "media:mSTTpiqXcGxuU6kv287HQ7-mcURZIgq6c1C0ZpqtDXLnngzvrKJMxhkyJsF0QltNWosr6pw9TJef7XxwFKoppVVQ9Z0IoF2vcoDtealq28x-zpwn9G4F_ux5mYGcUj7wPdOV3Yv37wCx8A",
      "vivo": true
     },
     {
      "titulo": "4.4 - Manejo de estado global",
      "duracion": "0001-01-01T00:13:14Z",
-     "token": "qdZlGuSUQWlqDdQlII8lZoZIfcgf89JrGmcLm2G5XZfYzkv0L4oquwB6Y6oVss5koRTkIMN2hn1JRcCixRQV4HUt3soQMqAGsEzbmIE28ZcUtQ977KSy9mjBKSfIXenmAlip-cKvcg-WuA",
+     "token": "media:Wi2rCityqUX16kEsjmBdA_FhqQB9f5fZmbLGESTUyb8St1TryptsvgzT6ieYsUXOQZgTs-U-CSoQKt3OH04i2WqnZx42eEtLXpJPcvcsXt74Y8OPrKo53x3F8EdIFed87V32xFpjGtsenQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Escalabilidad y preparación para producción",
      "duracion": "0001-01-01T00:05:56Z",
-     "token": "P-oZ9A02NjZ1fcWfpEtwP7ZBGAS_fRQ2LeB1erMPtuZu62W9zk68PrAesFjvr9ARnq-HUEAkxh7mS1xEyfJl5oqoeB3GMl-rTlxA_glxvF0G-sDcir7X85w-xF0sOMOvSLehKLuqdMwxKg",
+     "token": "media:Wh7C0FaBeswmuSXI0ClD8byqy5D6XtGgK8oQBVcMLQhVbda5IHDzkMk6dD__smyvYnDvn_DdLoH5FyC5CB2eyoz00BUoIVh5PqVniXbIIN2HkOplRJLSHSx-nO2b3OjbmNVomcuoifzSvw",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:16Z",
-     "token": "f8WbOKaMhnIyATIemoZKDn5NS0lQLGXFApyD3OhRiMEB0Senm3PYq3_gBPV62tiSSbmTOCjHxVeGyIzxm8T9UCeubW4DlDnHk87Au34YC1fd42a7bb20COFu_qQ_Ua9J_Y40P8tRl2YHow",
+     "token": "media:nbQx1kPQdqJ5SPTuj_aEViBEQf2RIyRPG0JdA00fO-umBXPMVwcTKwbqIUSWAdHMHIu2lCGR0J6GOq35F2mJuj3KtZHegKNxPTTFs_OkIB0DjTlYmuc2P0wC26sDmRgw3_KvFINCacfkFw",
      "vivo": true
     }
    ]
@@ -195,41 +195,42 @@
     {
      "titulo": "5.1 - Aplicando Firestore en nuestra aplicación",
      "duracion": "0001-01-01T00:10:55Z",
-     "token": "lOq5SLiX_hQEoEGUUIuXXUOYpzQ4hLrlrVjZtmUsHFHBBGw-Sy-Pv1RVEGS6fwDljcuXqZOxtuSI5UVREGxgwKhzT92KIJQDsuiecBoWP7aoHHGM62nuiFrjnAkl1oqCv_M7hjzvblJmCw",
+     "token": "media:Dir3R4mP8XMn0Mr85He-BKQvmdqdhgdJBfH1Vk8QnO-ky-abKpTEe6zN_zNI2TWYzLK3S4kRU6E5YfjNUh1Pb3yMevmcdkpvJpaz3FaENEM1XXHRmeugF7ImsIZzSF4rbULtXIyFHTStBQ",
      "vivo": true
     },
     {
      "titulo": "5.2 - Extender a iPad y Mac",
      "duracion": "0001-01-01T00:11:31Z",
-     "token": "IbunWhCwUed6oYLIo7k700s9Jq56k6AowTxlA_08tez3Hq5oi7_zc7Hm_5OgDhDnCVvyi6AdpyX_qP2nTemQ8NgksmXajPI0H1LL3JnP-05UoPsuKmWYQC0jHSGGwSrgtp76LPVEH2XH3w",
+     "token": "media:_s9On3ximBxqndLxbcx6POZKDfwi0yPTOFdJ_PD0U0sOX-RlRWvqvI3f7JFfUS5xQGlo55GnrBpJrJGnCCComUnlmRdwvXN1SI8y20MHNDPG8rp10Pf-gfgwxaC6oAeCyXjDY-OY__hJYw",
      "vivo": true
     },
     {
      "titulo": "5.3 - Agregar Íconos, imágenes y assets",
      "duracion": "0001-01-01T00:05:26Z",
-     "token": "tTeDsYetpUl3kWuw40m1b0YNIhxs_EXH9eFpQcfIFT-SefP-3H0EFaeKtVZD6gcKAK0Bvn4X4SBiTPdQVjKR8xcxorct5_-OdbOve1LXbLQ7jXWU4lRKkV09rf4MNxGj0Kl-yH-snfox7w",
+     "token": "media:QvjxjeCpa3wYUwt2ctEyOpqtIFpOTAaq5Y_uneseJag3jilOgdqtEY5zb1StCbJRkWHLQTJCOwIGsy6t8yCJVE1flHwHWZuM4Q2Y6alD8qg7j1Y6Q7bF3mUOtDc9aS8ngh2ZTdDc17y97w",
      "vivo": true
     },
     {
      "titulo": "5.4 - Navega al AppStore tu aplicación",
      "duracion": "0001-01-01T00:10:22Z",
-     "token": "XLsXBT0ejwdSR01FakJ0xjNM6vKJd-pub2UMNwGs1Kr46xfhPKETVctdRbDNemyWBXTtmQdIaPeXPE9tjumThnrebkJFD_x8Dtpxhyll7VsxC-7pqTKsmuEmHCJI5nxTla76mgIXC2xCMw",
+     "token": "media:oj3g3SKBvcUp7ZJyl7A3mjiZwZEx9NLswbLpP5fjdFXhyw3EhBeYIJvmGovXqmMyt7SSXtc0pyRQuJi1eKl7rg1JmxpOw_QouxNBnzUb61VIdzE57ifZNIRmcjpbamWmNxbxu3MvWDZ6cg",
      "vivo": true
     },
     {
      "titulo": "5.5 - Subida de aplicación a la tienda",
      "duracion": "0001-01-01T00:06:32Z",
-     "token": "Ilm7F_piDgwiD8riziuJkcSy2vFfDQdxkMgm1EUrxlJmhhxwIEHwQijRsga3NUz-TCghDT29Jw9K9zjaRvx1a1er2E5A0yG5Aj-gm9KRpu0a5CkWH7aXXvcolM2W3bTDnaO9BBcZ-whVdw",
+     "token": "media:MVDizuxUOjn_r8g_tGJQoGOXGqrT3vvwJ-bTadye6kwEq-s-ZwV0F-EBuBCqrSNU7vRM33tx0VpamnLnhrsOrS8h4X6Vj7wpcMQoX433_RlSwibzQDqdPCrcpSwIrZxDBIVy-n-LHhN7PA",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "KTutSnVXoxQbkvl1tPLFD_-QNNz_32eH96s1lVg6KuIns0d8YgnCQNhjjqzJtXS3Ca8H_DfWoTaGVDqJBpO4QzaUmx1E_w6TQXHT1v60PDA2UmM7bhe2vopb1_GS_r-ycbUrE5rvVtOUxQ",
+     "token": "media:k3b_LjZXpSQjLUul9d6dq-iCrZnqtQbx0DbE5wNk6tllBq_baKH8Xn0f-JZUuTaAMO3KwPlphP-W_jsZLL-smzuZFPFwLBIgOovLcEEXlBL554_eZz4B3dAq1xTvVyDAbIqBR2jPRRwp1A",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-05-07T14:33:31.223852Z"
+ "creado": "2025-05-07T14:33:31.223852Z",
+ "pendiente": false
 }

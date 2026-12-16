@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - ¿Qué es next.js?",
      "duracion": "0001-01-01T00:10:32Z",
-     "token": "1HMru4GNPw0MJ0CCSc8E7LUcrrhaAYguZagMQQDnogWdPrSuPie1BQA0kJC6q1U270AMqr7KUIGLd4XqnUJVqRH9pMqyM98zN5Jcdi5SGu0N8XQ6Rf_eBY3V9fFl8TTKDRePHgo",
+     "token": "media:1j_GMwrrMcBkrHIdmyu63hZSWrfzZbOHjnTq32KpkBTNJB_PXlmL5t4nWCrNopxK6ENzg5Qg0lL7gHArhAEZP1tdcnldiuZvpe-5Ja9qUzqtlgagSyMpuXweddo5fGogSyG4mJU",
      "vivo": true
     },
     {
      "titulo": "1.2 - Renderizado en Next.js: SSR, SSG, ISR, CSR",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "KHWBCJteqK1I7wOgf8G8-9jiM6CK1OVBjRYfhMQikkoMRREK0t_Hok58IrqvMjsYZIf0LMuS4hhKsgSK4rdzAOF4cGSLPBfj_dusMKEORpHVuES6ycqRa5zk2Ito49jYc0vcU3g",
+     "token": "media:aCxrHZJMmkqqhB_jlNLzTADw4rVw5hQubfs-U85M8__Q2NvOYcJVlopEDrlQ_74Y6L7ydNASNgBOM1QRQrR2oP9bmLgZcnRwqanJ-VYEQ5De37Jjtt4sORvL6TrjypWsd9CYJ1I",
      "vivo": true
     },
     {
      "titulo": "1.3 - Tipos de página e instalación: Renderizado",
      "duracion": "0001-01-01T00:08:49Z",
-     "token": "jLVCjVVRyyOt61ENwy9I_7jaKqLwwmW8hSFYYidFTMhjXMfYaP6bd03BUuzmJhoPu_aZ2cZ2P_Mig4S734y6PfZ_7C0KVPlvmORHPn3eh4sYwyb_zb1nVwrAsqD_Dt6khNeGqHU",
+     "token": "media:6_uYMbMzXFxC4QRDz-Sm8T5ouLm8UV-7fye0jYSB8IV-x_HXXLP_pAWgemse2J1PNM2q3V_VQsXy-QVL9ggL0ouz73y5A-nHHblt61Cgd6pyTRB5FtmS2QlkZIvxWQ6oZ-uYuYY",
      "vivo": true
     },
     {
      "titulo": "1.4 - Tipos de página e instalación: Proyecto Next",
      "duracion": "0001-01-01T00:06:09Z",
-     "token": "F5Cmo73siT1Oy57h4r2x45l3og2AQwDij6-m8JzDUPsQy710lWIWMtU1lsd_p31RprMb0drjs0wetT5etiCUeHD7_wlSdyN_oi9n9-IWmiS42Wm_Pray7ala49dOt8RyfsqIc38",
+     "token": "media:Yw62-9244L6Zx86UuwSJ8_TIdtZoeQt5gmx7DqTVGML5vtNVZMbu03_nOdnYMhUo4Z0agXBQ0Nmj9MbDWkRiG6eumgiLnTHxBpBUt0w6bXCV2i0CjWPqeeYjP-HnWWxS2BzhTS4",
      "vivo": true
     },
     {
      "titulo": "1.5 - Estructura de archivos y app router",
      "duracion": "0001-01-01T00:10:24Z",
-     "token": "gSj4M4qI7mYbPCZoZtCTFfincmTId-DKmPOP7xHHvyQ_jfVgbCZKTrJapd9BzL5uaLbjnp9KeAZwx8XiBvXvx6IXrl10l3gwHJYpQKcsVWlyG1DSbH393k9dLQ3MOPNIQlc_3QY",
+     "token": "media:pEH_fQcHh_qkFNSMlcKMQ1KF2e3yhqU5IMWTOfmh-1sUOZrvj8m-pZtjR43Z7ffq_2M0nb9NRQJB8ALsTn-UCZqACvy8kGsKFtLDmJv7INLWD7E7_-MOmE6-PRHE0ek_mpiizZQ",
      "vivo": true
     },
     {
      "titulo": "1.6 - Tipos de renderizado de páginas: Estático vs dinámico",
      "duracion": "0001-01-01T00:09:50Z",
-     "token": "Vwvf0wZWmBbRpwNdp_wlgA_YsWiFEIOXKOeTBJrBdBPCkYS0ru6oxb7w2jXnory6lTvO4OWuYP6E0AtIJ0zT6bhyc_gG6C_TPNWjWia-gza7isUhLYbtu2tbl5DJj8WYTb4hxsk",
+     "token": "media:dV5Q4Hi3mlR-mDjXkyI820o7JIIK7m5JIYYz4hmLG49mEgo1YrwLmN9DaPiErgh3RoIIimIjkDPGPDr-6SAgC5wwvTsupAqCXTyQ5omnjAxeD5KZq8aYojF4etp_k9vEYu7zGEU",
      "vivo": true
     },
     {
      "titulo": "1.7 - Tipos de renderizado de páginas: Componentes cliente",
      "duracion": "0001-01-01T00:05:39Z",
-     "token": "E19_MmaPJWFdb6LiT-o7LSPJem4L4GUiabgJ_0Gv6A7ioI-jkYExGYoAvCqhaVX3--rtj9BshmPkvgfeeAyz5anQcHuMJLG_uKXMOv116b4c0-IyYfPylNoJfrECPI_Hg3D_RmE",
+     "token": "media:TehDgqvc-FH-YE6BBBVYdUS5dOj0pKDIeU9UWancV_KqwMDuUWZ74S9RSUhwU1h0JA1Wx-ioMhanMQBNwbHgxo9ccNONq0JCM4Y4fUeNi5lhclGIRcMJqsBPlwuY3He7EHm6G0c",
      "vivo": true
     },
     {
      "titulo": "1.8 - Navegación en Next (Link, router, params)",
      "duracion": "0001-01-01T00:10:44Z",
-     "token": "j2DTXb62SI9IMrR40omX44YyquN5OgF89_RA-oMCzndkWJW9Y6B01e-cNnUjsRp3h-MeIGM78fFK6IiZ1prhYr_YPaAd1xIUeP1uJxZdBuNSq79iOcZ4jSLw8w4cwEgsEl7K2Sk",
+     "token": "media:MGmjNQFlxlf6MyVZdqaJJjDOtLB66zDT_mXYZ6w9_9mapEvdHGZNmfJuDjIfajivXiMB-96FZn9YsbPzKMLiWG0tRqJImz16C9jfFCM3Q7yaHG70KSyWcd-HdlVwlt07LUcupEg",
      "vivo": true
     }
    ]
@@ -69,43 +69,43 @@
     {
      "titulo": "2.1 - Creando la base de datos de eventos: Integración",
      "duracion": "0001-01-01T00:09:52Z",
-     "token": "g7JqXXdy6phUegqhAYL-Xox4Z5JOKvUUrcw_1caYbqw5k1fGvoAGFYRV0bX24zdRWAzcNErtF1SXrIlpymJzCRxZkaGGOxrYQh38NBXdB2KYRrmlZzKzfmhLJcqUoWxdBxr5a-4",
+     "token": "media:ntGeHHXR4bePztsS_2Jr9TypHf_KkvPncrY2g_4Y_5SAxQhLv1zvswONU9Gi0jlDOv3eIjgfte98LghZE_46ZksFzjZ5SsfI5RjXsQwtMjRcjRPhMTRi9Ac1wIYhsTNzFQ6uWAs",
      "vivo": true
     },
     {
      "titulo": "2.2 -  Creando la base de datos de eventos: Configuración en Supabase",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "5ASC0TRbGXig-4q6iN-C-PVNcYknLgaA7R6cr1H9h8W5RbnbDcy4ZVDPWq2F0q6EgJ9sVMPsZokrhdONG1tOG6uLz-Dihmm_8FiSExbHhgd0kizHUc0TP7sm6zHZMLqqElyJhtM",
+     "token": "media:goBI3jnJCNOJK-ReqnOv2a17S5l8BB5poYRI5dlu3w7pb1GvmcSDxY-Y669ixig0k7dpiD9N7W0WEucVWAAxy1GIAG8oKZ7CFP1-6CHtlQqphwU4xwtGhxCq2SmPaI0KGHwq4Dg",
      "vivo": true
     },
     {
      "titulo": "2.3 - Creando servicios y fetching de datos",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "BQG_amPGei2dFnqnzMGupPbNL3b7JLDimmAWs-BxPQO8ndf8MOWfMUjVxZtYZX_S9h-ej6sT4DaHSbcPjsr8ll7l5wHSKaLlpsnfm5L5RuOWPFGhIikxSA2kc-BK1_kXFMCvVzg",
+     "token": "media:3-EaTHJVH2Xs7FvUxNAv5EBlFdm8EgXwUn0t7qKNGGaQZjXNowqdhAGXTgXTl3MQDIrxRVN-VyxlQSFQngLwsgiRobPnprtljAeE_IcaeKmg7caT4_VZu5Xkb_sYhd-rq5xvPZE",
      "vivo": true
     },
     {
      "titulo": "2.4 - Fetching y Revalidación ",
      "duracion": "0001-01-01T00:09:50Z",
-     "token": "a1WLkZR1At7kWZZcaI35lV5-GEfcmro0oYzUJbnAMhKc8Pc9rCZzPwfTNqPXAcknRdbCPOIa7G3GeOngKAsw-6BbAOO4ctjRGaZ5eJb9GwOp5YM12f-yLO3h_pWGy33Gdownj6I",
+     "token": "media:mquAu5xttFklGmcjzKynbf5_N70YhsHDgxdaBNF_5SPFVFc25exhB0clbTsqcQooslgVSBKCYM6SBwOF45fSnD41egfvnygnRwEsPKwQQPbiCzJ4MhxW5SUcJ4yjEd36aplLMX8",
      "vivo": true
     },
     {
      "titulo": "2.5 - Renderizado con use client: Página de eventos",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": "W0sxbl6C0n_T42F9JcN_94G8ZJiM6eM9YjdXTgBI1apQy7EAwe5KFkjGTa5wycmIybw__Kn8ipOIpH26qMlJfcBgePF2PXQa3qjEatGTJZtG_njwCBh6fIsTq-eU4nx8TdO7dss",
+     "token": "media:yzBzsI3a5PrVTsGd2Vum8qmMSnaZEXi6hVDeAXE9IEtFKCm4yZ5gtchdjS1BQ68LKsmYUjZtMdv1b1xNoRZxqXiU6g9XsUfpnqo6ja-V2pmLbrmL1e9SJ5uAiVo8bk5WSnE2XGU",
      "vivo": true
     },
     {
      "titulo": "2.6- Renderizado con use client: Filtro",
      "duracion": "0001-01-01T00:07:50Z",
-     "token": "k9d-n3wrldz6-RDjD6Gtoi_MoBz6Ka1Lh8u_5s3ewM7IBm0t5TSYnng5tFBGSoUSvXe_TqG-i48_OJQ63ycjZw86cT906e7EsZgBv9e5I92Zr3eR6VV1T4eGlg7ptRmfWHOQYME",
+     "token": "media:kd1kDhm6LCYzy6L2tFm-n0-ShefMrswkBHjoBlmMTrSdhFOp2p2Vcn9-iLFjyhgo_SAM48Xr1z1nusOmUATQrdcNd42It63HlDsNYTzXLegAolJ1jwdXyWMq8RNdhkolRTXKUnM",
      "vivo": true
     },
     {
      "titulo": "2.7 - Renderizado con use client: Props vs cliente",
      "duracion": "0001-01-01T00:04:20Z",
-     "token": "G9uGkDtqKKNsQs6hq1vhscn0V9fxhrsU32YZ8_svhwT3Bzje5BhRIHfR1kxn7WPIAIk78k1-TDw6v77ciO-mYdAdEhlR4lHT3WPcUZ7ieckKtaZgRvZTxOHIVwOAx-DF3T6jHrI",
+     "token": "media:-k3rMpBA-5dSmbUaZ_ThcoQvBwNq2KBfdprQ2c0TFvc4L6lRdLvgwVzXXrEnyfP81SHCVFFthcwM4UqJ0jTW2e1m4kv_rUaRJ4PDjtb5cASeFvr1DIUZAOuzRfBoQS0nkmqTawI",
      "vivo": true
     }
    ]
@@ -119,37 +119,37 @@
     {
      "titulo": "3.1 - Formulario de Login",
      "duracion": "0001-01-01T00:07:35Z",
-     "token": "Uy5t4psMYmRDvVtQlszHJ4r4aenbrZGSvP1HT1LwfISrJol8YeMd2I_OxOLS-NQcO-eyCKkWmS-ROtxPqB5XdouizAm-WTCwWC2NxFa6lE6gSPtWqn0R4ADq9KPkWpK28l7spy0",
+     "token": "media:5DK4kDdRI3keAnvmID88EvUSTyvy4keiCBOxK2K5R-xa3L1Z6mawRySuGofi_6dDy30aCI6tnAzcO-TiKermYZXOhHpHjr2-SNBUZ6ymZTN_lxYm0PHcAnL5o5TEDxj-PVvG_CI",
      "vivo": true
     },
     {
      "titulo": "3.2 - Acciones del lado del servidor: LoginAction y FormData",
      "duracion": "0001-01-01T00:06:35Z",
-     "token": "4Iy_IvD-ua45w1qMs8cNK-kF52hflnVImMSUxAuMPTmwo8ZXRwuNGWdzzhqAwZD9nQNAQ_OQ0Lo43Uof1OGQ4m1F9VefkUEx4p87SXFQm4QZtpS-SscFuptXebQEtIgZlIuNS9U",
+     "token": "media:mqWHSghdq2m4hFpvbfb9oaJfKITPxkaXeaczvB40dMAoiUwQVBbkonvgI3dlM0uo873-KEnbT6mOtddm1JV4aIVhzx1vMl5sazDdtX563eA_fG-OVaPe207W3lnTI6KVjXKspsM",
      "vivo": true
     },
     {
      "titulo": "3.3 - Acciones del lado del servidor: Login con Supabase",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "LvbP-XO5oSOws6gAhCGm-vWVr21RdbB-vOvYr41OBdpuVS3Ez-g787oBsHEHjWSaA7ndApC3gYk81tRou5dgr1EJNRfqI2vob10pjXEpQBmKv9d-fLHD0MqFJQi3RRI_o8IAaOQ",
+     "token": "media:isSJ55mEwA0BjR788OZNBPFnnmImS0pG2vDM_aCtIWlq0NZWxsbiUuKWqmHzK5zHGv0aBaSBfxUr0e9OxYjKn2ylsMTlzccHUmWufJOjB3zpmOMxe5r8_VtwjKPVXss9x4C66Uo",
      "vivo": true
     },
     {
      "titulo": "3.4 - Hook use action state",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "mJ62Vd2u_Wry8eFUoo3epZtSsoxAoqPXfOBqv6zBeOejbfNz0ciiYLky6hGxwIfrBkj5-ieaSpkTIrEMQo-rNTqSXRyikvKKWHGcmik5tiC6iAHeRL1MfeAy1KFrh2jmoKyrwL0",
+     "token": "media:MI9vvgnbAK322j45VY3AzU07L_YYehkAZDkVblNU9I3wD0ii2clAl5GzHJYpyr06y_O2bYyAWkBWkE-LNTGPHDFQ19TAF_Lw-LIWt3NKoEHOW1hCFbMlswh3-LFpJWfNoFhNCi8",
      "vivo": true
     },
     {
      "titulo": "3.5 - Interceptando peticiones con Proxy",
      "duracion": "0001-01-01T00:10:48Z",
-     "token": "-mo2SBzJ4RjGaUetmFY-MTNAB1sxj-oIDztmnZW0pcpG-Htzapz_cZHpKeVRiRGDF3jvt7xv_fc9D0a1v9VfxcUq8gKrv_8hTRVBWOvYPXSCUnunAh69U8O3bLkGpGO3yl9DssI",
+     "token": "media:Uext4Vxhtu8X-v-CjuFBYAp7ktgnvWx4OB7YBvFRlnBs8jPcRshc3xHN01Re_lJv3horyEoNlS07t90ztB0vBYAJ_Oc_2qbE5TOAsSgJKHUBW07GALBit_TjoCOVMjfU4LRm9ls",
      "vivo": true
     },
     {
      "titulo": "3.6 - Creando API routes",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "YRYrm9x-P19HZ2KoLVMlQ-ddlSO68IuNaHQathkM5FcZds6KYFqy5IOJJpCtOpZksvUegKsFRqTQHV7YU1sAuSOo7sT1tDCRgXvRRc-SuaJiwRioJybaNfyD-SFj_YQrzh6UXuo",
+     "token": "media:T0X18Cr3bWrINHg4OIZGVxWzLWjWM_cxCc346U7NyyXVD0VtN7EjTLPD7elooAQR6MgBnYK1EwOoqFvlJLdG7ApxjM_jvi99CMtjT3hVBKbFp0L1o1a1U3oUE-CcOtfvPuJ0xD4",
      "vivo": true
     }
    ]
@@ -163,59 +163,60 @@
     {
      "titulo": "4.1 - Rutas dinámicas por slug: Obtener evento",
      "duracion": "0001-01-01T00:07:16Z",
-     "token": "4RdbmqdScny5tyfNEloqrUQuNESEa6wr_AeTev9PSTlTL8dnScMWvCG9-Q1zk8cRMWTJ2z8LzQUJDMroai2--tV85X140kpsqu8GSzNFk_CGaZfE7utNzDSxetfw8IvB8hf6zlo",
+     "token": "media:qNMqmiBDVztEHuEa1EejMKvF4wHb4m_KModcg5q72-KhBOuyCPuPpUtqJwiMaymoRKhwug_a1FZkLbXif4CR-sUbUT8CcerEA-LHdzyFLI4rzFNa3XDVyjGCwHJyPRYaAjoUTHs",
      "vivo": true
     },
     {
      "titulo": "4.2 - Rutas dinámicas por slug: Detalle del evento",
      "duracion": "0001-01-01T00:06:46Z",
-     "token": "-fZd_zllzMKplqrfFIbGio8mCi4PvtNLOda9i-opXqaccoQL9x9nXx2OU3_s7Uu731Yf0VUFVuwBC2PK0sGItzelzvXqQo7V8j1t6aQfrRbPbEjRrX3NhjccwNXVAXwcKmJWkyI",
+     "token": "media:byoXFwZ2Kocrq3GKFsPfLKvHgXQRcyYK8cPpPG6J2HKNhESnSkznd0jIQJlEHDR15tFjNkLaBhUmSteYdg_gcro_nCoOyBvXPBZO8xCdv-Sbae-QCQ6shos7GRMSSXLsIA_eokk",
      "vivo": true
     },
     {
      "titulo": "4.3 - Renderizado parcial anticipado PPR: Sesión usuario",
      "duracion": "0001-01-01T00:08:56Z",
-     "token": "hSgp476mD4JTmeyLgbJBY6secD9oM0EVfEugAN9qy8Lbfr6VhCne7jnqNwAUAjnE9MRdtvK-emWs-kJnT2yqAu1IIGTfzV5QZMvCArMxvEYWvG1HIp7PWbwp9rDJqZ1bpEOwdN0",
+     "token": "media:EnECEseOenqAAPb0BvNcnXcdSK4TPzZkqK5SifBf3yfhMCZpvr9oVal17vDWgGw8nEs6Cl0Nw2V52xeyD4C_ThwvhGitcCue7g6Yt-rpKWbTNAnSePgnCpULihVwBTEf-oO8uRc",
      "vivo": true
     },
     {
      "titulo": "4.4 - Renderizado parcial anticipado PPR: Partial rendering",
      "duracion": "0001-01-01T00:05:25Z",
-     "token": "S4ptrWtcLUN_jRKxz8fIEnR4B33cJZGc-TL_yEHNJFl1vzXpPB4SfWkJW5wMxIoI3IBCUOaXlv-HruNS9EcRLrbIGwYt6e67WB9QmHlFt4s-T4yMVszuFbK01FjsbcYv9KRsFyA",
+     "token": "media:4zGujiQNiLSn26UThJjOuyUzJ9ahDcoSOP9omN9aq0yPE5zMOO7cYAgIPHq1FW4deeLWTfUQbtWETcuSydWvYut3ch05V6KaFfbOz9UXMrWSrJxS56g7sDBo8lnodBcYn3s7a0c",
      "vivo": true
     },
     {
      "titulo": "4.5 - Uso de layouts: Global",
      "duracion": "0001-01-01T00:06:28Z",
-     "token": "KyNjd1Arrdw0-TrNNLtwudIedid-qrHaDuh6XCZR_1f-ZaPC8ihf1tU7l1Qi3uf1K-TVDMC2QwGXfkzm97vrfBLyJ3vL7aykIsQNkJyKUyyVwxMtxmoZaLjdPtehDJEilHpt_R0",
+     "token": "media:MM6YXb_s2zoKHmOwLT_HRyZJ4xTlTp4hkF8GoX0pRhgMaJ7QOAxOfCmuRqj7g0HW6K8ui33puQG60dOL_yeEFDJ340H97HfK5HRIM9-P60h984c-aMHdDGv1vTozLC5dzoXMT0c",
      "vivo": true
     },
     {
      "titulo": "4.6 - Uso de layouts: Por grupo",
      "duracion": "0001-01-01T00:08:11Z",
-     "token": "0PGOwrfSC-Orh3Gu4ANaYx_DLoeEwCAlh4KajRRdtfdTqfg826jCCGGFlXPLPwcr6wpcXZT6GDRWLRq00ZVe8g0OVi5v45Cua7sqHcGBcpGTt0RAVjV6m7ONCE-jV0SYwSWvOjA",
+     "token": "media:rtLwpgPPq7KrTaXWR5nhL0_0JqxWFumQUIVBuFk1a91xXql2B7KrrcrRWX0sf8R4VZceOY08p0jH50uGSqr5wIIDPscnUr6W9Rsx9wgQpyahFr9FlhYOnsrccLQweSUYkNFh5hA",
      "vivo": true
     },
     {
      "titulo": "4.7 - Uso de fuentes y metadata: Fuentes en layout",
      "duracion": "0001-01-01T00:05:27Z",
-     "token": "yZ_YCLrHymWNbKyJtM_tjyy_qqbq393l6TDUGIAPSeQOoojUIfAnLVypuu2DKVQxWJLCTNHxzWgmBTXN6PBXQdd68vC6oRTuXAR41kEfBTS8Bc8sjdOlKa4VbZOO9Oez8Lwdvbs",
+     "token": "media:2HtjDmmkz1GHUx7IG9oEKXtgw-C6pawAL1rigc0z21BODpyl26_ncJF9JNHqD5EuLRQ3LcxCaFaEg85iFPJZzskHPIU5CmZ4qYf3kCfKCapOidIRdcgqLJxMwGb1A4et3L5Q3Jw",
      "vivo": true
     },
     {
      "titulo": "4.8 - Uso de fuentes y metadata: Metadata dinámica",
      "duracion": "0001-01-01T00:07:11Z",
-     "token": "1mHhMB5LuKVlEtSKz-y82-WdHfkL1tTeqQqStpk_lz0h95L9JUgrKpS9SlY20qMPUuo4TMXFlNzKn8rqA_PvwpahNMM8YKFsOxvfmMM3OGOjQKCA5G_DQ04Qpl6ddqfJ6CZhIfk",
+     "token": "media:PDtSmWIcGWVWinGRDohuQ4UjLMHwg0YwGQippWxmj3bq-AAAi9821B5Q0HdLi4GLlZ_HiUn4qPgNJj7mvfWs-TKdQLpo7W-yZZ8b5yPyKYQUKwyuLjHP_M-PcajWK2x-83cfhZA",
      "vivo": true
     },
     {
      "titulo": "4.9 - Venta de entradas y despliegue",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "sZb5GhAv8ZaauYLJNjpt2dq25xZCi74A2AthUORrTCdQx9p4TeULhfe4M1x7nomIKn72izcNHnNQAZqoQeXpY--xCqxlB1XyiZz14K6YrByOuY5a7cViZYwRqgnv_9kUcckgbcw",
+     "token": "media:6fFgWQbSh8cy9knWR2qprlC_E7DCcJ2X8jt6EkbxHsW2mgXGesqy0WM0dsaAs6lE_Pfg6HqqyG2W5wfcnTw1qsNIqRZ7UN_EOocGNIM4a7gRgmiwDJLUyiuXlo-fI_fkvAv4T5E",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-03-30T12:48:01.876335Z"
+ "creado": "2026-03-30T12:48:01.876335Z",
+ "pendiente": false
 }

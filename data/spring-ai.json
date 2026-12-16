@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenido al curso",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "Efr63E65xFSX7dD5-cxRUkXQP6N9qfCM2NuVAF0Q3Pi3_HZs7oibrHjlFnDMlcHe-GBeAbBtUvFhaE901UB2JueJV8KhUoW64rQaASufZBjvGAkIMcaDHbpdmupeh2bQN69LtfXJQ141zw",
+     "token": "media:3h75f98mcu37TNfZsuXkjCBX321R0s84BUZwlpwLno6abQGIcePUN7xtGNGky5JIPIq379b8fN8rJvNB58bdvjA9QE6EGtTi-GIhmVvTJS3oKatSVvm0O45z5ZmCH3umCfLfG7cNBuItFg",
      "vivo": true
     },
     {
      "titulo": "1.2 - Integrando Spring AI: Configuración inicial",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "-ptC9wgoHx1VVV8gsxn285VDO21PFyENIQM53RNcWyXAxJxAXCC5EsrbC2rs_Wk3NpwkX80iIKIBETi0rEEulHAVfG1_7FU88W2EMRomSyyPDVZPI289pZi54sX7hsj-NFybrnX7NP154Q",
+     "token": "media:EfqZqSZMnsUuXaMjT9mhGGvozupOgmyBMB-IDdH1UCxMkEjvqE59cq0KGddRixKjdprDXTXKxw39g9Vq4XvY_d6iQ9gYmH_7IrYVTj6Flkrm5u1CTZRlG5181BaEnCXbF_rFg2niKh5XwA",
      "vivo": true
     },
     {
      "titulo": "1.3 -  Integrando Spring AI: Endpoint del agente",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "MeujFJU148JJLS3J_Q4RLQbine6wKMQlUTOCrjURKvMmNNGw8xawMu4x3QVJjHF2_xgtRZxvH3WmxQDF_PrLzCbJnfnLuAqx9A0MO6gmVY3d81GmotS3N6SOJih4amjx_ZBtMVKKk0KRzw",
+     "token": "media:9PD01FwyLc5-jw6EXztyvQpM70cA6uo-kVXlpVN8F_MNB0bGcluNyVbckYr0dxt6QyhmoMJHJWHJLVQ_0Zn6suWismZyMcr8g1cgJyxk8QqR6ZEi5kmPbbcq7F1ShnL7dhlmkbOYxNwhtQ",
      "vivo": true
     },
     {
      "titulo": "1.4 - Configurando prompts con Spring AI",
      "duracion": "0001-01-01T00:10:54Z",
-     "token": "7qFz_T1lr2m08NsTjvSFeXnDS6_0BZv-x3AZctiUalSxWeGAbJM5hq5dl3o-4NkGs-2F7MyAgkv8fEEgY9kiIfJXqvff1dzRd13eO891E_sqzItlf0zzd4Dml7IPL6WsbDHYiJdUHpjuAQ",
+     "token": "media:gCt2qLwnOiaHtvXIh-sZ7v7g4WNemOdJ1zsmT118YHKtzoGPa1gLeIl28wqTy5J8PLNC9WW9vgGTkSdjMdmEGUGxQLdpV1BcHLMGvKi5heDZ93H-O8h8Of156FzIF3jIdJtgwFGOejPGkA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Agregando memoria: Historial con JDBC",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "H2iuemkq1NWMjrN1bWLupupEKrtF_46JcHAEdXIBr4nTCrC-t-1VJ0-_4tOzoE1KBpHCXiBw_LF7nQz421MLLe6KDVJZIW2uJDfO9VEnEslgiHzw0b13yRRo0ULPMPGH3tyICSsw7cWFyw",
+     "token": "media:TLeJPyYhyYZroDdaljHCgLwJr-QyD_PdPjAJVDpEcH_Bq1oTqd9eWLjJL-TSv1nNICxHL5y9FpggC1s7IKg-ncbyLomxznsz5swNOFcslphBwOOH4Lb2pr8nM8chSxER6GtFsR5Q-4KVtQ",
      "vivo": true
     },
     {
      "titulo": "1.6 - Agregando memoria: Contexto por usuario",
      "duracion": "0001-01-01T00:04:04Z",
-     "token": "n3-hMlc2YjvtDJigJ_S9PNWMvWA107BjZaKCWXLTfJH-wzE-_UiyM4I-CPnRBawVowaMm1U29TLbkfI2aSBp5YjJP_i9GKnurfPG9e7zm3hgM7Mc-aXdtgKwz1N0qUvrwgpiYAFqOpJCGA",
+     "token": "media:wMWUx41ltvpW46ISmSydh6YWDy4Kl8HPcpYWzk-b98KniyqW-pKInKeT4HOhBUSdfsk7IgRKPqvx70QRquCMroUNziHM7S5gR0wJdh-y2laixu9dPJdnAuoLhgToTap-FZV0c5RGYU_INg",
      "vivo": true
     },
     {
      "titulo": "1.7 - Generando respuestas estructuradas",
      "duracion": "0001-01-01T00:10:41Z",
-     "token": "D-sLSQlsOMQgqnZ4Z_O-CCh95hFVGOE3GF0Nkn1l_f4kRocwJgawSS67hl3LBI2VkbkKcmg_3moBJwarUIXTIc82rDUHaxk-MY5C4hODdpDlzI613Fm8i8Lzb9VW3xA4xFZWkVVLn15gEg",
+     "token": "media:RdazgEJVBFIq3d-CVwn-0gu3NBu_sECtgnKpwX6vxqwThl-mS0nCuFLR6hGsBfXfyBRbZTVand7_h14PTGu5YfvFjKGJPrZslBTyFYlpgP-7OIox6o3sO6q-UR1t-9qoT59arbvpm7q55g",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:09:05Z",
-     "token": "y8Hfz6C52vOVjP5zZS_ale2egJOpU9FKk07up-C2YSnefMOQulEICY8uE-I_fe1fB5IAQZuqmnwrHJsAx-GEtV7qUo2Dl5FJlWJ0k0HxhOEO3NUnzwxcwtqz5N955cNMdDmNTQYPQ3CXkQ",
+     "token": "media:hdDxwOvm75SXTTJbkR8idQwAtc28jO1xXjG-fUj7TWQwSAPp3XOtmgqWPGkm1vkIb8X2pa_apItTbLgkD6eQ4Yd3bJuQE9RDFMCWbAG3y9mPp97cJYZyb-8AhSu1H7OxyipXkRJeKSdc1Q",
      "vivo": true
     }
    ]
@@ -69,43 +69,43 @@
     {
      "titulo": "2.1 - Introduccion a Tool Calling",
      "duracion": "0001-01-01T00:05:26Z",
-     "token": "5vUqLFjL8ECb628YNYyV6gdlW_zjD8dtdFAE0B1hfVzhlROvCJrv57AJIS7U6-0C66JN59rt12yla5UcnlTnRlm3Rdek5I5h3xlK6-ZROknxHNH2WC4xBMm0KICf_3QIfF2cdiUu9r_FEA",
+     "token": "media:H_sfbEJ_1qcldr1CfyRanzuRWinGcTTlLWf2BsHrPui2My85DH-pjNa2yULEvw0DDAVmvVkxVyqUARGIvbgBBfu_8yfCUoVrgQEuUpFD3ESjmhWoKZTNfjbuQYeX0vGhWcHfqa_QjF9deQ",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creando herramientas de consulta",
      "duracion": "0001-01-01T00:07:10Z",
-     "token": "CCM65Li7I5CcV1aiDVSlQcDsk7UhOCtsOv9Fye-cezbFidblJ-_WUUsZnh7KJ2rl7VR1N7E7rhpmmmuTCXt_M2J86SkpmPliXtHk8qF61h2uQDA-HMvv_Av_o-5EKv2cS0zSAfDd40Jiaw",
+     "token": "media:yaDB2kwT5v32ZC-FfVhrIMhST30us-PJ0dz6X9H9ugC8HXcM_CI7jBtqAiTOKQF6GkxnhiIBdhylZ3e4H0ppf-dDAn2Dyw995jx_XGoLK1QrecxF4GpYUgGNcqwED4PkfhJBqqBV265aZQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Creando herramientas de acción",
      "duracion": "0001-01-01T00:07:22Z",
-     "token": "IWm464fXxr6qT7-JnJv2YqCHxL6RUuKLMSmI_EGiTIO68hYPEtP4o7t5xFOvGflmyKPlroTGYo4Mnhk57VpEwARVaMb7I92n9o3KTZHDptHucKgK8fIXRtOL0Z5PpnJoZO6ni-XKs9_zIQ",
+     "token": "media:m-r5QRBFHbggCcF2YY2Gz1quWGIFlFV2l4tOZ3Ai1KRsmlSBNoxnfd7Pywg6B2dkwzqtNXPFAjnUmS_sfn8KqkhGXpddYXgogutSD4MbDkqKypsFK8qN_IvlZJhwZAdvULNbh3IdDiEpcg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Integrando Tool Calling",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "3Hhv-HcE7iV4gQZzdIL4LVmzXhZdIpznX7il1k5FLkTvR3mATnp_VFwodGGjc-8nOFSsIbzIDhZMZBBrmb-2yjYQo4iiaQqxcEIZpOI84dTzbEhJ8FUzE20E5J1I_S3L_X6NyYBAUVz-wg",
+     "token": "media:79D6lfNjVAOLEpC6MXuI1SgB8kWLQ-BQQdeq0yw877O5nXn7aI6bpiWSAlM1-pWEE2Tw6x-m0cps6I-cC1eGFoSAwhMyb-o7ABDmX484-bg5QiZFhwbs5pXPh_-iZFDIqhJX3VBzUfXvIw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Integrando MCP",
      "duracion": "0001-01-01T00:08:28Z",
-     "token": "KGrinlTzht5_qYNHWceb_rKxk6Wk8KYgmr6zLQRXs7yQijseC9iGw4DCI-5IsYge3gZQoU4AHGK2srmHwZfRwdiXTWqmYo2_SJ_eLohEHNMM2GsgAw4Ue64qq6EcqwrM335kOfKVmT5CRA",
+     "token": "media:i95YAC1MyldEHKciBZXMTRVyr0k95rVLj-kvcYkdGseEo76uuMgtFOFvu3sCRsUvfJT6MKcQdheLLy_h2GtOSVY_nAbqqUdll3tzjMZn7OkDkFeo-CkUteEHhEewrJRQSCXgSABLGTzY1w",
      "vivo": true
     },
     {
      "titulo": "2.6 - Utilizando herramientas MCP",
      "duracion": "0001-01-01T00:06:08Z",
-     "token": "yZUxt3HF46jtXyZ9hwYbtyfmyO-aro_G1n_2lgvSY9l3fMXlLUysg8jJ0jCbvEiga7F0WVArOyuc7IPTJ129d_Q-8bvFe9OyQcaCnnt4av-DdQuTMK0fbcWIZC2POf1HECT_MoWVbkRUNA",
+     "token": "media:neHSnCj9f2tGrdnllgXljPFDGita2jnorm5y1nfLr1YHXaIGiopPKPjVZG9XisyBxo2Fi656QwbRnHnG4SEhpE5irWWjrZR6aOW-wEIhJjDqmcnXH2J77NZkfkFF6zPDO8ff-MXNjvEq4A",
      "vivo": true
     },
     {
      "titulo": "2.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:55Z",
-     "token": "LOFleDVix-EuXpHPvN4sNhS9iBFvFAoEhsDeJv7wK9MekLGr3_yORqLWNNgq8EhOATdYe-R9k6M1iBJzG1pZSELeZNnsVbADdO3R0hhXOv6KlZ3zknGjZjD9fC7pb9N3g6PMb8KbHdGftg",
+     "token": "media:YTti5cO5IENN-Gw7LCoAfJQ7GrKX-986isS8U4XZ6zlpJIAqiLAyOKGGLk1jJ4tVxP7OievjOSa0pLlhamwnlWn4r9kshetxP7Gwc5VIweg9_xEgzQd0zdb46zWBAmCiKLtyoQf_A2rZCg",
      "vivo": true
     }
    ]
@@ -119,59 +119,60 @@
     {
      "titulo": "3.1 - Introducción a RAG",
      "duracion": "0001-01-01T00:05:55Z",
-     "token": "TzwC6qIwwSFIdNz3jyN1m2A4SntQxPRI-0cNg-5y2bAizYAV1g-f64TkGGK9E1LsjZb59C0jXUDkLGdJVHaF4B-Qqx60MHe2fjQ4VDX55ybXCMcHHFbzNHLdNwdj2uArnV6xkRQwx-od9g",
+     "token": "media:tp-JG5DY7sCD3Yib45SDdDJ7npsTmJYnI-xSVCT_AwpBhdqAk0OnHAdfIzEvEmpatPRbTtwJDHdSevK6jjxrAynu-33vF2tIRp997RxBSJu3dMZ0qy-fI2StZico-2bLGV9A-hxvWIESLg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Procesando documentos",
      "duracion": "0001-01-01T00:05:28Z",
-     "token": "CMBv6ukNuHFAujfCluyejvqMk479NeuWnr7nsrQ5wYA7WFzv0rjecklfQeLK3XVjAu2VQLA4cYiRmdgvcJ2VWQFkSuFEXTKy-Ju_S9w9fQG0aDNEpjLSM68YYjh0txrZVtVaaeiPQMcG6A",
+     "token": "media:T79aC64rXuSsc6Yot9Cog13SSMY8egnmIRzKgvsMJOsZMOXIsI7IoTfPPBrwcFDqcaNMyk4DNjcfV0ikSqyNXWJorLCGGFOxCStY66CIUdvX3V1863R3SG1G21nO2fQIRrLg-bgwyvQNaA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Generando Embeddings con Spring AI y base vectorial",
      "duracion": "0001-01-01T00:09:09Z",
-     "token": "7IU4FE2k-HXgihXNTJoQ70TL61qFyTopIs4BDSV_ZYwQDw1pHrHAE_6QtqdYp_sQ721OmWapAvQy2aOk3ig9jfmEzGwACP78BMGApx6gJQyrZhAh0DBay9_vdAe39R-Y5fetRf97KtixSQ",
+     "token": "media:ii_d1QVYZSL_X0OMMC9V8rMk3Hp_NW5vZo2UNwEjvM6hY5klzkF1iMdKO0kL0ldGrBdE5OY5tHhPAw2-9b5W3vmTVfqoAb_ezwUpx0DI9-hlq8WwmX3jr00TR9TJkDwcK4xwLoWtYEmbNQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Generando Embeddings con ingesta de documentos",
      "duracion": "0001-01-01T00:05:09Z",
-     "token": "HzdM7dQVCIEw5RmHR_1pB-eRcLr1ahxPXIF1SRqrBOCbdNXpR7DH3gDcHUMWVTNuu5nzYui-zwp8424xhG1N1SQQ0novxxt5ULpgW04q-qrbJ5CWDrwiN9IoqECmK2wzuUPFZBbJoYGWkw",
+     "token": "media:lgC1AZMj7G-fnXE-RrAexOSROzNALea9TyqpRRFE_C7fg_3qRcLn3d-C5a0z_sxuopyDkPv__fspFrlAd0L9A7nIMQp-vGwfm7510n616SDbnedaan_Hft4NtzsQg3h-XPOyqubs5C4k3Q",
      "vivo": true
     },
     {
      "titulo": "3.5 - Integrando RAG",
      "duracion": "0001-01-01T00:08:44Z",
-     "token": "GvecCjFyNvrGgJxiBhNEfTAVVFWTQFQQFcCUpqTCD5vEMcpqj7dl2alNcZI7AAQu8dEObICiVoqHS6acXdvKm7Y2ICWvsuKxX1ehyn4xcp-FOdtk-j1Hm1DGeSaST8sztrSTtZ3kEnz0kg",
+     "token": "media:IOVfYoYTWLTU6a8eTZ9FYZVTx94hcutje-snyse_0icrCJdAWUi8b51WwU_y3WqkYiRRPsSa1NqSeCvO0JGQRWoBrxRcwVsGlz5HmufmDq_5La-FyaMjQG6RaLScBaJSWIEVlMpcNaiFrA",
      "vivo": true
     },
     {
      "titulo": "3.6 - Incorporando Skills en agentes con Spring AI",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "TEkdiF45BeRtfLUcFVAG8DBb2seXuygzjSzLFJiSEAbvKZxvN5Naei8jzZMDkJ6f8Eol5kzo8zUdff58KtfNpzxQll2LtAeBVDw_IoHyU-TD4XSpWjRbj8kCWW8BytfCyYEryfo2JWre4A",
+     "token": "media:cl9xLmESyDMrqNtkt5slRsLCcTF8nqenCdS9-YKU_6PFEXiY8uWA-P6A4AE4giAoplyZkC1I3M8tdyj3DFuo2EYGDAjcbR_PNjf81JYAWeTdYqZxDQXaqcq3C2ho5n7YZxS7FHYdTfcNNA",
      "vivo": true
     },
     {
      "titulo": "3.7 - Incorporando Skills con pruebas de Postman",
      "duracion": "0001-01-01T00:04:31Z",
-     "token": "WsUH-5uR1BoUkKJ8wHHA4nWL146USve6XCFVupY7s5EVl1bEYbQV4deDGBaWq_P9pNlNaZW-lXV8KzYtD76FT-I39xeUkgVE-zKe6fBXTueuG04nBKclNR3Y9wFSfUc7xxnFbhUsWCRtww",
+     "token": "media:3nIgEuJggcKlKAI5n1IlY23VEx7_nspjzUOscQ8RXnbwLYLBeAoCFZqKX8S_iSv_JkJEqrK1OVT2MGQW3l4cSl3AkfNdI8xMK-hQJet6z5ogzBJaHMU7m1xgTnpJ5cgiMNJYm6iC0dX-dA",
      "vivo": true
     },
     {
      "titulo": "3.8 - Poniendo a prueba el agente",
      "duracion": "0001-01-01T00:10:20Z",
-     "token": "jxRIQULpXYfPqe5Wxq9XUx3QaMOw1eTef9D9hoDThARo0ofZ9ChpIstdERa1v1_nhvYndF4SfLalZ-IT5zMb0GxQMfamF8-LuBEJyd1aI--tAMsvRyeYNuv_FU_K-zoJLG5XJEPeGEZGNg",
+     "token": "media:y7IaDaT2UG5sTW6kjii4dUtPcYseRg-0jDzs9Mztw7cptvxhCmWbpKIzt9a4hF15uWYnTOeBPB1ihonkOlPS4oKo2z1tdXtOOqDli9Q01vtaNgNrqQqHDXUDsKoLHP7PMfmXQRX_UnU_CA",
      "vivo": true
     },
     {
      "titulo": "3.9 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:45Z",
-     "token": "pFzzby2p9ROv0y5SWABjbGAm6qZT0uN91mtAbx-JJ8JgP2kp4eJzTsxoQ1Yzb7FT1niWgIrz_5dmthXC50E2HnO8XL0UxWe3Vu9Th2pzwX6O9rLNIE-sMgWcONZSC8gLvIZjxf1OOts8iQ",
+     "token": "media:Gseqis68l2PkdK4rsTuURhhyVkjKl3mkrka9R2V9Cmz9u8H0EfvcnDnHwPgdEufHDRHkXHgIvhN5zuCirz9MY2xkmjz7d-XV7lTMNRpXlQbK0_hBeThgx18gzKfrpE6y_Yi-ZjVMRjp8qw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-08-06T13:06:53.817412Z"
+ "creado": "2026-08-06T13:06:53.817412Z",
+ "pendiente": false
 }

@@ -15,43 +15,43 @@
      "titulo": "1.1 - Bienvenida: el problema que resuelve este curso y el sistema que vamos a construir",
      "slug": "01",
      "duracion": "0001-01-01T00:08:44Z",
-     "token": "demo:arquitectura"
+     "token": "media:K1jsMo6ZYgvHSPngBqlkO-7V7YumQDaNvg7BtvqhohCMBBme7KYOUtSx9bNYZRx2BfK-LN1gfGhLXAr6tmlYquEjJ_fqs1mI7wpp1QsjF0wL1z_OHR-k_G7l8Iaw5BJp2iuhP7yzsct4CSJiJA"
     },
     {
      "titulo": "1.2 - Requerimientos funcionales vs. no funcionales en tu sistema",
      "slug": "02",
      "duracion": "0001-01-01T00:10:34Z",
-     "token": null
+     "token": "media:VOkkns-T-t3w4rnfzotufbc8GlthP6cX2aUp9mrAQ2IK2AUv2_fVEsxHgtlKO-qwwexkEbMI0OsTVBw0Z2bxWY5bqaX5s3Z8NYmWiu4XQGaCu8sLJ27cdmGXzeqDGrctAgGSxupXbF9_D6Qi1Q"
     },
     {
      "titulo": "1.3 - Validación de requerimientos: contradicciones y supuestos",
      "slug": "03",
      "duracion": "0001-01-01T00:05:49Z",
-     "token": null
+     "token": "media:UR7AOq8OpQJnQfC2eldoLMZAWoUWl2w2XYBfWvnvSq1Wnc2nr02GxzRYNvpkK-J1llFMDHTd3uwTiNXzS1poATMT9_I_ToWE1CvAlAmescjmotCcEyMVomvbTwmA6hHgamnAkLS6RF3NSscCNg"
     },
     {
      "titulo": "1.4 - Por qué elegir arquitectura hexagonal: comparación con layers",
      "slug": "04",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": null
+     "token": "media:o0ThnIxQQUHsxvcMP7BNCKLqWsS9e6LFcKmXjpP2XJF0mSJ01cqzyujPLAjRtPDi83hXas7yUDT0YqXb69RMCMFpk6qUs0lhK2dFtdoegZgtqt4hfSHRiWjh0Hq9xuq7PzJ1ljHNypAY3Mgh3Q"
     },
     {
      "titulo": "1.5 - Cómo usar IA para generar un template hexagonal sin suposiciones",
      "slug": "05",
      "duracion": "0001-01-01T00:04:41Z",
-     "token": null
+     "token": "media:aly30qzE5ZeWD8qNurHBLyGJQEnydpKTwGUw_fEt7_kY-1sbMn8baQ3-7bs9d4XP_GS1hKNoDgul6ogdVh2Ypc785xxOIqbes30AyHv07k-ZVVfiPgXfeGRgYxDFY3mnWTQGWbQnJRDoT8sSUQ"
     },
     {
      "titulo": "1.6 - Modelado de datos: normalización vs. desnormalización",
      "slug": "06",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": null
+     "token": "media:3-b0E3GBgN4r_2ZrDBmCmKSupJIOF8TufP89a6A4hu-qXWSVQsDKQvVIo4_1a7BSKxLJk8uN-eqDmQ_pGZLU9mTViOV9-zvS_IiZURFMF8qPDvnv5Oo5q5hgVsCPsDnltfwe4DaamQ67U7HLOA"
     },
     {
      "titulo": "1.7 - Genera entidades de persistencia con IA: mappers, migraciones y pruebas",
      "slug": "07",
      "duracion": "0001-01-01T00:06:41Z",
-     "token": null
+     "token": "media:oE0k-RlQWe7LrEJCP4B0n3HddgVZFNO8Y3t7Plyl6cKtZUPTEYZaj4v_th4Bu9M5Vm2czJQvmhsgIhnkh-J-8pL8wH7EPz4qbJKoyJSgxb62r70N6GkyjQp1PifPjyt5kYwwnMj8f-yOgE0YSw"
     }
    ]
   },
@@ -66,37 +66,37 @@
      "titulo": "2.1 - Especifica el contrato de la API: definición (OpenAPI 3)",
      "slug": "01",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": null
+     "token": "media:Uyr-QkDGgv0Cxj9D93YFPTUYGLrK-fveOvXVsYDYyNOH8iUPj9ZDxoE4fT0HqMwMkx5lTB7DIxU61faCEAIvHP0QeSMGTkDXrN5IoVg8gldncTbn0wPuOwp9ewzrpEyIeL5ZTTndSTrqc1GmGw"
     },
     {
      "titulo": "2.2 - Especifica el contrato de la API: validación en Swagger",
      "slug": "02",
      "duracion": "0001-01-01T00:07:26Z",
-     "token": null
+     "token": "media:GhUwfehVZ8ycG3XyxBWZAotxXrVRk_l3qF1L9W0_7e-PVC5HPm61so38dvYKaxbsVs5IpU76JLwzNkogZ4ycnoNccgB-K_ggTkW6SViNHNCb3vpfXtt_NI-MAQeNhJGu3JMGcKQEsclsTIp5-g"
     },
     {
      "titulo": "2.3 - Diseña adaptadores de salida: protocolos, auth y timeouts",
      "slug": "03",
      "duracion": "0001-01-01T00:10:32Z",
-     "token": null
+     "token": "media:5ixTKs321NLj0oKjYji-Y45wCiTn1ojD4NH2AZU-QR--ohvl9Qx6JXeHybiIg9SdJHw2PyExM7Pci2fN6lsCdHJOCbPYxAyr55OZzvzsGdqPtaGgIz2ycjuB0bGGa1iDEqZB47qyCbRi3iKwxA"
     },
     {
      "titulo": "2.4 - Integra una API externa: contrato OpenAPI y generación de código",
      "slug": "04",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": null
+     "token": "media:w7XqMS06y81AgwQvxVUQVAHD05flIIY64MePLYbpARgtfHgvoRAY4sCaZaoYmhuY3YtwYphtwOIFIvbJnloHVCXzs4XHFHRX9fUh0deTJfN33s2cUUquRmElbfYHvk6Yb8RgrVnNujKNYC4zpw"
     },
     {
      "titulo": "2.5 - Asegura la arquitectura: autenticación, tokens y auditoría de seguridad con IA",
      "slug": "05",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": null
+     "token": "media:q8vrTREIEwQTz-yIS7vhbVEAlL5Cz9xkcHeUawSo6EMIrAuKONfLRGHNfOIOyt4gpBX6vKw5rgIVovnPCNPI3veJltUMOmK2UhvFulmRwam-DFD5BAv5nl7rlxclffWZvN5PQznG2GMjRlDgeA"
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "slug": "06",
      "duracion": "0001-01-01T00:07:17Z",
-     "token": null
+     "token": "media:RcyWUgqR5rfzqUIyBjQ9hcYlDOroIHGQq3Kz8Jjo0jZQCimBtcRZ5Y_5-q-6-nuW5PMzGuKIAvbagFwdKWqeN2Cf__ZeJuXsTu1NZRVmx7LcJIQ27fGtDPaHL0PRTpFyYI0R5Pa_8NMH1T789w"
     }
    ]
   },
@@ -111,67 +111,67 @@
      "titulo": "3.1 - Diseña la comunicación entre componentes: eventos, colas y adaptadores de mensajería",
      "slug": "01",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": null
+     "token": "media:tmI9mihr8Q_AA232vfOaZmkHB-Eg2s2uIc2gnt5zx5O-o3pdUC0GxjlMAQs_hTv0aFM3To5fj9zhisdtinvXVbsfecYgCvFveJ3HMtu_1bE4PUtdte-HfdGAJ0-hkgA6dfUve1LX5XSwQzaqwg"
     },
     {
      "titulo": "3.2 - De la auditoría al plan de mitigación en mensajería",
      "slug": "02",
      "duracion": "0001-01-01T00:04:29Z",
-     "token": null
+     "token": "media:6aLBErBkQBJE6qWLydXgb5kqLQ2M1CdbDmXwcOM8rViJjg47Yq6aqTqmvk2qIZ4zVs9HY92_wJHOshti8PBdZYUBvVzVwCE4VgFToWDQcRm4hKrmZYq6VIofcSRyM8jB1z3_pzEZaBvxtdJ4sw"
     },
     {
      "titulo": "3.3 - Arquitectura resiliente: fallos y Circuit Breaker",
      "slug": "03",
      "duracion": "0001-01-01T00:08:42Z",
-     "token": null
+     "token": "media:JYqwQWSMTMVJqHQ9fp7JLWTDM-fs737nLM2_cia5efUHVVIiD7GaCMoj2XysNT_y8GBv6njdtTZ8UaGW_xyJ6UEPGmUUSq_6M4DdYbTLKADl1-dwvW7fJfFs7sWs3ByYQoCQbTP33n0EvmEq6w"
     },
     {
      "titulo": "3.4 - Simulación de fallos con prompts",
      "slug": "04",
      "duracion": "0001-01-01T00:03:26Z",
-     "token": null
+     "token": "media:8wCqXYgn3yCkoV6EIVOMepwGgt-kWrcXGR6Ybb6JBQFtiXLtYsb6HVw1AEwP-EsseoRBn_QVPdEPqLhPBs3Gih2PT0QsR5iIAs2Uja-G3XnOdxBiF1FqsW2lVm4IwKJRWHpCuLIqVQEVsOsMTA"
     },
     {
      "titulo": "3.5 - Observabilidad en diseño: logs, métricas y alertas",
      "slug": "05",
      "duracion": "0001-01-01T00:09:30Z",
-     "token": null
+     "token": "media:zT2rlUpEeyVg7bM5vzqaKB0vLdK8sapeVaJpCRI1yldmXNeAUvl3eqgVhiY_NU7ubIm92ivg0ipEnJGJk4vtR_xqsa_M0fYgFyjlk85CfFT7_GnYRm8ApIfxXUKTw6Z9F2jeGLewKDA-T9aFww"
     },
     {
      "titulo": "3.6 - Observabilidad en práctica: dashboards, alertas y trazas",
      "slug": "06",
      "duracion": "0001-01-01T00:04:06Z",
-     "token": null
+     "token": "media:VfaQVblENI2xfoLkqNIUpUm4gpgrpfqBuHpYXRcVFvK1zJo0tBOkjEDi30leehZV2YaJe2eqNpw5ErOpAHWGduWrdS4uPIJh4F_1uPanjZKE7p2ueupNmCbhduUVfUaHfJ-ECEcewNpWGAYYuA"
     },
     {
      "titulo": "3.7 - Dockerfile y pipeline CI/CD: bases para desplegar",
      "slug": "07",
      "duracion": "0001-01-01T00:10:40Z",
-     "token": null
+     "token": "media:76axE6GZPxtY4ldBue6-S1Yz9C5mtDw_lHhZzdh_EaXwAJiwbD1iG0U5uA5I61l61Ln2CjRwoXLfnzk7tTHg33SbpVvQt2WEELyRluKUq6H83WpIXfoTfwPI0MKmx8FPEsnQC0IOA521sZMsKA"
     },
     {
      "titulo": "3.8 - Generación con prompts: Dockerfile",
      "slug": "08",
      "duracion": "0001-01-01T00:09:18Z",
-     "token": null
+     "token": "media:wyKeK1OVZxXgmyoOvQQXkCjrFMxC1jzHANuIVdpacpCWSxiQnGqdT7M_EYBC1mJJFG41ymz3Gx-GYSE9pkoF5ZEsMzXJGqqyU-zt6gFMjHC9NTO1Nm_ueSgo29Fb47dlFQ-IrPXGyJhFyHb0EQ"
     },
     {
      "titulo": "3.9 - ADRs: documenta decisiones de arquitectura",
      "slug": "09",
      "duracion": "0001-01-01T00:07:32Z",
-     "token": null
+     "token": "media:02-5308OnSkRUEv2KkiMIzU_eSxf9Xi4N-JxkKWbuCT58FrHX6nS3wN-4jl7udu2MxzIxhLQOKIynYm4D3nYWlPubHnT7d_3ZQXpxDKJkihS_2e4vLqAZe8NdnEfaFt_lP_DmeMy0sYspb9sXA"
     },
     {
      "titulo": "3.10 - C4 en Mermaid: coherencia y validación",
      "slug": "10",
      "duracion": "0001-01-01T00:08:47Z",
-     "token": null
+     "token": "media:rIzKpugQYjFT1fwyIre-kgPDkCt88qrNXhbd3kmqa9B0u6_mxAurJ7wfTS8AEekc20MxMACs4y0PjZc-mD4OV8G-hWc8m9ooKGS9HkiR4mrnPHckA2A4T6jcEchbSW82qVtPqnr5XHMQPeO35Q"
     },
     {
      "titulo": "3.11 - EDquiz: Repaso del módulo",
      "slug": "11",
      "duracion": "0001-01-01T00:05:08Z",
-     "token": null
+     "token": "media:wxmeOiDOK8OX5W6ANtY010Q32Av9hKoxcdI4sYjIOEkROnrkbrlLLWdThpBkPIIBJcCDKbotHLkLpMjHB2YKjJ-zv_WCyjhLXXu6UoZ6KennF7a-352A7TpFw9KK7PpYC-0f9ysUHeFUDnkqOg"
     }
    ]
   }

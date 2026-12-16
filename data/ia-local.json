@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 -  Introducción",
      "duracion": "0001-01-01T00:01:33Z",
-     "token": "f12_OAI9LMV1dJAvtG3zwb3-13WJIC6BlIkJyn1Nz_DMvKftGhH358fBQATUpWbyoJnkHB5c7yguV93wl-KQE2dqklCe8j2l687h5kVvaERc_sqcWVgjDrVkonPfcxWbOcoY04LtCXqi",
+     "token": "media:HzyZWoRTwOty9Ci8wQzE3MY0V9mChr0ns0XrHBje0D-GCogzTGHiwcc27-zHu5JGxtxaXyHQVMwvLC15jt9maCaYJG3sg9t6ltUdJooavxb8YgZGGVdsUlQsDtzsvSVgNBUKU2OTAe72",
      "vivo": true
     },
     {
      "titulo": "1.2 . Acerca de modelos locales",
      "duracion": "0001-01-01T00:04:39Z",
-     "token": "o4GJKdY9JJZANGDxhuOkAS8Rr7Kf9p9ifnNkqcMJWSPC98BcYGPEKSuU_s4OH5KjEJyFaiMhXBsdL-s9r9xBRELqFCUTwHgf5t-80TMAeOm7q3tzM09iGR-X1iyMLnMfMg1SiVIq56LQ",
+     "token": "media:idRfYyaG1jLqx2ru3dCDeUWYyJ6C5LRZ6ZaIJw7cIVyPQJ1Svc4tb1NH7KWCJE-Wikt0h8eNCofQ80O3Z0EAcGQQyhzNdS0aIdPaUsltIDGo48pf8rUHCOc5wtXEBCxIumLvAvGGt2Bp",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación de Ollama",
      "duracion": "0001-01-01T00:05:05Z",
-     "token": "Z8QA9DdewCqvOr2BcJC9CcXc5OWi41h9YePLj0C__0o1amfwqx2a3n19Fm65eS-kg0eDLBnwcZsbTlvE0K2iKaPsOsgyikGgrzuec-W30DwyxY_ZGVBPErTSoI-sVGsmeBb1orpUxkb7",
+     "token": "media:J9TNUd4mC7XHM5Szk1p7Cu03WCHtyiO8YL5vhSgTfvlc23SUz_yJNEXxFhHTHtxBRJLRscI8TCJufrMpgIN1x2dMpDXZMXpQEa-hnGyi02AWD8czwzzZ7OOFnAgRGiERm8gZp-NNWWWN",
      "vivo": true
     },
     {
      "titulo": "1.4 - Descarga y uso de modelos con ollama",
      "duracion": "0001-01-01T00:07:38Z",
-     "token": "QqQVmRFu34Us_aQdDBRnFdhMQlcS5I4um80bUJ_gJAmBAAFhlJwFpjJabmBsq5ODddwtLv4DiSendNJiidlaOhNzOVOwfOeopX2-itmilBgn4r5fKpS4GkGZBlB8kw4VCKeFbLi_AsZL",
+     "token": "media:cOGBDr2Lp_gjRRkSPXUzTIFmin_f2XHo-PRyzWWxapvfYttSOqlepJZiGz3eQhXleB1fxarxDmr2o9PJEh4lfncXTuumc9SRTloeyMOPWjUhzvWh1uG0FeXaqtnzYlBS8TRlqYcZ-gdZ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Configuraciones adicionales",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "mgMSE2T0skB58rEfH5kokw4I1SmW9g1BbqFUO50onUjA70k6wLyo94sG2UJxNbJyVGRZsrtMed6sL7tzHRmOdJ5HwMyKQt_OdDbVi7E6kWC-f6KwFpcZuImiRFA2LkJiB58LHCj6SZHg",
+     "token": "media:y1tdteka3DOIKANdiYPLWGLbcij6LWj9PKs-8Op75Dz2llz6WuPf_33uM0zioBdNQ-_ioxzPg0ANKJSneOmwivCnoTArfeK8eTKJLl_LhZCbpwrNtAXHqpjRGJqSLyKP5Du9lyRb-w3l",
      "vivo": true
     },
     {
      "titulo": "1.6 - Uso de API de Ollama: endpoints",
      "duracion": "0001-01-01T00:08:05Z",
-     "token": "-Jfbx18ko9w-daifXSRhWamJ3M6o0UDv7BR9Mx5l4SJxNx-9qXk67Jf_rCVkGzOsDJa1VyXPQK3-zZzl1ANJuD2DJfrDY3FftA7Y7eMgfbF1A4EI0UFc32K_SQTqvH533QmlIK84vY1i",
+     "token": "media:OuI0ixshBKdxC_3nSuY8XlMjMBdnbnWho9asY0RFZrNBB4seA_SDszOr0r3pPnQrv48pbwHCCM0LszIhIEb7JjCmut60pW3V5c0PhOXD1qU11agA5yLiTiswuUMxZNgob5M4h3NZcrVk",
      "vivo": true
     },
     {
      "titulo": "1.7 . Uso de API de Ollama: embeddings",
      "duracion": "0001-01-01T00:06:05Z",
-     "token": "kBXJtpxBQEcwYSrji49PUfpaMpiTj1Qn4mdNDh1UjRp264r7zzgEqAhVriC9lTZOU3h4vDAlFMj0-OVpFJyBWrTK_JjOCpjfFrkO14cu-1dXU4TXWMx9E_uFrA876PHNKXaqLB-TcHG2",
+     "token": "media:uCFAoqYzaqfXWOLl5rPsrzIu8QsgOS1O9a2EbAcZBpmNB9h-wt-s1P0seV04Xk6W2nUzv9XTaUXgikI2suXRVAwbPsdrb4d4CV040FdQcmnx_-Os7WSNKOc_BgH0x8HOjfkKLzYT7XqX",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:13Z",
-     "token": "3zc9sJp1-vg5-XS80YSusrN641Qlz6TK6sq73JtAOIi0-7M51OCibth0M5oVcs_F7xFsjygGsC_UzWWrwoV-uIG_mis5zjH3jP1XVXc-z-NsuVk_TBUHtX3sgUVPWXoioPdP7X6MV8i6",
+     "token": "media:ZScDXbZ_BzWLZhue1v1UfDPOP-raAHTHCpEo5-Aulvl8xZpakhrlnVGq7rKjs9Ld-Doh0Y2BfZ4X2TF_3LciC872sfrrMr34B2yjhBEqfyug79NEngTU3kmJM3voebwqQoLPGvwsKwzK",
      "vivo": true
     }
    ]
@@ -69,41 +69,42 @@
     {
      "titulo": "2.1 - Instalación de LMStudio",
      "duracion": "0001-01-01T00:02:53Z",
-     "token": "8x-9yaboH4_BP4kkhynwn0xNCnZayhJINbZQaJrS-BtqmMvbCzAB7fLhmKAJlSe0Bm01RE4LqN18tlxXOt4hDa42GppfQsTGyXudy7Isn2y_OQN9b7aksZ4U65ev2rRHuLdLL4mJ5SGL",
+     "token": "media:4J26MU8cgBefh93bvE0tAlG8C3XsLeM1M65wnzDPH9_odqwQ_udTadc7bMJ6EklRIi1rxAxVbKIs_eeKH3oJYURJ4pyanESZMpk_5LZNZu8iCIQKFoXfXV-5JK2zxZOhzcKq-QHs0nvs",
      "vivo": true
     },
     {
      "titulo": "2.2 - Descarga y uso de modelo con LM Studio",
      "duracion": "0001-01-01T00:06:09Z",
-     "token": "Z2zzq3hq-kATTaaIFqQpP1NF14cpgIYqslgMY47MSM9fKhpoIPURJLIurNG7GKiVUX_ei3ue0crSq4gTai3aaZQkXHn5Bo0JSMrt8fs6yj0LDlIorgZmDH4FCvM8sGWp0Ikwja4KVq8C",
+     "token": "media:B0Dn1Cqu0IDa3EZ2yE-fEe8YvL1yufqh3H-rLinSlUILW39DU4sC-0oERhD6RpZImqZsoiC1uebUu5TSp9VF-sB8TPbq1ShEWPed6GQ3ZQlqQJxd6FVdWBfLbIs3EOuR1na7Aw305zJW",
      "vivo": true
     },
     {
      "titulo": "2.3 - LM Studio CLI (lms)",
      "duracion": "0001-01-01T00:09:06Z",
-     "token": "7EyCAXiMuxsLjEhxcdw5LLsftN1OVA_I7Pycj2cPZmdiDIrByxbdEXeH8jtNuf9dQ-kFwEXZvdaTMYRYFoT3uhMZsj3Z1KPUg5UUMI0Qd3AXILDVjw57iVvzENU3YNfB4KacKGrFAXzp",
+     "token": "media:E5Hvx_YxDIWNJOQRmqT-hZlR050RatvUaoz2JHGZ4svaBfOwjWDFWqV9RSL8rBGtLT3bd06P0RT-VwSxkZsjKykHX2gYpHd-vlnLVuRLlleu5vyfl8jV4ELA9FOW8pgTsriEcI-Yonjj",
      "vivo": true
     },
     {
      "titulo": "2.4 - Uso de LM Studio Rest API",
      "duracion": "0001-01-01T00:10:53Z",
-     "token": "cYAYP8vQ7ayVALtid_kzlmnCTR7-B9yAFL2LFvB9m5dXCJEd61guG7kIGuQkR9_XK0GmuoC1-eiWNKizUdMdb9RMa1PfI46uIPGnUpPirFg1j7oT4D9XZhxw0IWVDdE8DT32seRoXhSR",
+     "token": "media:jRD0XTaGCeFad-ITMZpCi3exkPIdDWP7KmNVD5S-1u7F-kd7IsodCQn-KX5wA-jeBPx0vytdtCCtn9YyMt1pNOLe6q06lW6Y3qYbwY-0C9vi9vdJpQklS4bnEvU_QgZTkPsM76pn2RsI",
      "vivo": true
     },
     {
      "titulo": "2.5 - Herramientas adicionales para ejecución de modelos",
      "duracion": "0001-01-01T00:04:08Z",
-     "token": "qpC4vLaHuEhjxAzSAKZze7-9FdtwF_48cx5xVWWGRJmtKdqYzHWFMb_zgAiUn9jcbmexOnlk3UtROmlPc7CHbR0Ggx7jzMHkai6sRljknWWZ6iB_tGQazqCMItcNn2HPZTgNelmzvMZ0",
+     "token": "media:bOk5doIsjTSMdTr5_P6NKCf_lh9zyga09I430SPXiWWEzHP2stnNotubNtUGLjDrZsHHh50UzXYEBUQKrX9gDepb0jx_xqSlSRmHpUZbFX9QOmLKMJSnctJnfrnXIe_g32X3lISXUNvI",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:13Z",
-     "token": "i9ei_moSGcx088FoH_7C-uKJTUMrHQbmXV8_CT-Z7LzOeDMK4uRssOTHFsy-Yh5xQpVVyHio8WUtLhMiMJha3E8bHAUF6S8vrNrhL5y5RVSdRlx71uIhgoy58OGMq1dSpr_zms2MnuI7",
+     "token": "media:K6Oh3OFU_lBhdselqU82bX-PPcMXTZDJr1rdb67xMfwX8OYhMR0bZs35eYcBGqChxKRV-pOmPZqIz7xXNwZfGsm9sUNOZdiO03BALSDrHrq0Q0uMr7mNm8GmtSZTh0HKAceidspASXEt",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-06-02T17:31:25.920048Z"
+ "creado": "2026-06-02T17:31:25.920048Z",
+ "pendiente": false
 }

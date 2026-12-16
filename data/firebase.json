@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:01:14Z",
-     "token": "zs7YMcS_70A6eMQLv3yb2qH7vIHrjseVVXoauEdLpx5q1sg59JPKBos4PidI11_H00IfFA_xCqB7LqiAofvPdWLAWDoKb9lSVx1TpQJxfV1nA3uaxqguqcP7-kI1I1NC84Jr4VDGNTA",
+     "token": "media:XnOJ4E2P-KMLAIxZQtAziSVqcMra4MRsQB7l9D160l8gqbjZwb9wHBQKpo6zLeUMw6L-PNTKL-CRWYySDGwSOauPj6drtWAwQkFtFAuuJIb0RAmI_a3pKUW9MV73Vv0UMMrfwbXkJ9s",
      "vivo": true
     },
     {
      "titulo": "1.2 - Conceptos iniciales sobre Firebase: Qué es, cómo se utiliza, qué herramientas tiene",
      "duracion": "0001-01-01T00:08:21Z",
-     "token": "3Z9dRLzHnUNTS-4H7nV1-Jga_ABQj-Uz0tevAyXzBtyL5KLc87xZakdfK6lsif_iVQNz0btyIAkUsK6v3o1BxlbCYT71adQVCePLW7kA7_dbTmnKtehH833ob-7XhVfIPE059krteIg",
+     "token": "media:H5KDhLk5YVqdMboT8RzDQ4fNmINqukMD9FWXOn_txHycC7zb0qpPxii1rRXa944MLxRBpi1CgNJye8rCf8cQ7cZHUoD8JCkeo-F4sIkbe-ngsmB2yozWbNtdF7fTTVG7pfVSySYJ8Gc",
      "vivo": true
     },
     {
      "titulo": "1.3 - Aplicaciones con servidor vs sin servidor: Cómo funciona y  en donde puedo utilizarla",
      "duracion": "0001-01-01T00:05:25Z",
-     "token": "BbRIRDdEHZIwygFKTfVL2uRa-W8PLmsm2pyZPF693YZzDVdme3hiPNZ9ATPR7B-lj4LqDTEju7MjLFqr67SLOVW2yLx4tclkJ4z9JZN3pq997tjANEquwcZHQRRlLFkzSs9PT-Hd0CA",
+     "token": "media:vn3x0IspRjSI4yrG1Vcipce2zQyRXrYF_kKVYPuq4YFQ6ZiocTadlLmzpjonLpf34oq1_X_aMAxcS9ppHvKbBgZajBr1dG4prGw7FlvTHuc4Yx_rjW1L6OwJXys2kXfWwH6TBhQBFE4",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación de proyecto en Firebase",
      "duracion": "0001-01-01T00:07:05Z",
-     "token": "9cfbV1-sRzWxiYzxDMM4VTTzXtBc0BT4T9knfLQrmK6-Rtbbc3vqPklSoYHpa892kcvzKUTvqAEQUVxR11uO4N1cKs5T1Prx8BboWwgLDUvCfLoDX6mfW_1IDX2pom1VD-RwZD3QR7A",
+     "token": "media:ukr43tK1DeD1CERw3LbCqQbQI-_HeEgKjpHNa-7W5P0RHTPX2fJackhFVb-7JVYN7mxw_wPgk00R9edHYMayeLTmx-Hv9e1IGjgfCqO9u0eqZ5-xvTkQAIcTfbvQF_Fc4WozPQ1dv5Y",
      "vivo": true
     },
     {
      "titulo": "1.5 - Instalación en móvil (Flutter) parte 1",
      "duracion": "0001-01-01T00:08:03Z",
-     "token": "MJjROPA9VU-YKtmtyHwbqGJgZs5Vzsd4NbmCzll3BWlnxYjOE7ukbZby0ygln68-1X8W5QBwlBm3V4RzHLrhX2WuypTiwunkJGAI2_kn5x9gZgKCwiRXgHrR_TS8N7Ev_W4mbQyI7xE",
+     "token": "media:cgsxSXPMcC_5jraAfQ8K6DulAPvAkPpMjlyS34Exs3NRiKlsCv5ATtUF1RM2sSTfHWk0d5vdsMvFieJKyq62YXYjTt3ZA2zPr9UQYgSSuS-F8mWBhXW7AXZRRkxgMe1eleUX7DEpK5E",
      "vivo": true
     },
     {
      "titulo": "1.6 - Instalación en móvil (Flutter) parte 2",
      "duracion": "0001-01-01T00:09:00Z",
-     "token": "h-IzYo_tXjo1iO7Oab5TDDpqxsZ7d8AuzQlPoqs-L5l8sjhv-C-zwkvL7D7Gk6NzVt8ooKFWHB5Hm38rtlJwV4Yz8vKZDPqLNiPL8zMufkHLtgYuTMxKFzPMdUJUYJ9pQesHDL-EtvU",
+     "token": "media:gWosuersEa6Ar-F6hgxdn2nY0Tj3oIN00adWZgWj5ipoNWO8qfJ_TaDV2telM7EJ38Ry851N_PUrDnpHG2U69Tdxq7RFOHUM55pHm62b-gNUGGmKXLBXqjN5vsDIGcOSEnzUx65mT3w",
      "vivo": true
     },
     {
      "titulo": "1.7 - Instalación en web (JavaScript)",
      "duracion": "0001-01-01T00:11:15Z",
-     "token": "KnCAdK9MGEl2WASZ-H8YiFrkGMO70dOcV0Gd1lfI-q-uJWRJ-HF1aOc2jeDUtVrRdQZ5ZpsVMPtqyIi9AyixiuU1ynY6aHUvoCwcVCGB5-OKgx0RYm4PzfRoUFE4gTZg0muM5Qo2arY",
+     "token": "media:gRA4xXOs91aDOtuad17IoEBvTwoopm-Xhy6o2RZtwRp8ArnXmJBG26jBSGdBWAoID45mNJJc3HSM96L_4xXCCWzqoOU8qKU_rnx_M4atWElRqEMhNe9Lt16kVvEKhD8qfwYgfclKJx4",
      "vivo": true
     }
    ]
@@ -63,55 +63,55 @@
     {
      "titulo": "2.1 - ¿Qué es Cloud Firestore?",
      "duracion": "0001-01-01T00:02:28Z",
-     "token": "6ODcmHn7kwdkRduRoGXdQQSOLkb9nVPa60M3_6IJNwaeI9dDra91NIPH0RxRDe1xnCEaGoxFYD65rcKHj8ugZJdWkEJ1qVkh9lZ1JYMmnlRosW2_beCCFHhnxUHb3qN2HOQBVvAvLtM",
+     "token": "media:nZJAAFBM-oTZlpEnY4yXCvGcc6Mw9rD5skSe3QpXyjEt7PvWsVH99GUEGqOaxM6niRor2bBbSDy3Lf4bKI_w_gdmQZK0kW9GVQdMiOEcnx-8oDY9TpDz0mZmJzX9yovq3rJ6kK0uMZE",
      "vivo": true
     },
     {
      "titulo": "2.2 - Terminal de cloud firestore",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "JEuGCw4QBX1H6R14cuF-moazCfo9HC5MNGnVoHjMBx8jV_9Rl7msTd88lCTrUF3jucMXyqKR1FnxrijYufCA4cnQCo4YBopRu2bwIwBVkF8B84fVAH2E0GXMsKlvfm1PXfhFYffMZuo",
+     "token": "media:ZLmwYByq9WTEqUBTUtfBtLe0IApMXLklZ5EAiBPjOucwI6QjBoewArTGSnTbYO0kSU9xb5mCFyoXjDdThnr0FHytRau44K5XLrXFth_3sOwNdmdJCtut_H_NquYFCr03RDbOion2rA0",
      "vivo": true
     },
     {
      "titulo": "2.3 - Inicialización en móvil y web (Parte 1)",
      "duracion": "0001-01-01T00:09:42Z",
-     "token": "HwTw-yIcDlzoSrvf9aCtK0UYPPfjNoeNOVUJzeIqxQW5yAZDrsalaClAYZnvcuJA9RSCEVNAsRigcgXce7wCjzeepwN7STqlFPUeSYV8ufja8F7GIhOrBFwYBfgutrsXgQCabwpf6pk",
+     "token": "media:FtA28YqXcxGv_ACx3dp9O10cbarRmSyTwpjCW1em_k3eFbqPYY19f7qYApJgA4LNuc0bbWwzKZQ4ZiQCxSrxuUTPyyeZ8l0-9xKKFx8M_NpXRHEKq98YMfh6zl1sNxPJs7lOnaxn7XE",
      "vivo": true
     },
     {
      "titulo": "2.4 - Inicialización en móvil y web (Parte 2)",
      "duracion": "0001-01-01T00:10:29Z",
-     "token": "eWwFBKi7qFTmFHnCKdhzzQ-Xlvc2eGO9aUoWoo_OX7G19A29n-zEiDai73SLS9hSsUlTtUdEQUq1bDwAHni-MhRzacniNMywHvqoyCNmZhTW2ui0PCwNrxHoJs4fW2UTGTZzlhZy3ls",
+     "token": "media:hsP55ZLlB8iXDBRRUS4Fz4-6MWdd7Hnybn1CyvIlpfgVl9vyAfkJc18tRgNlpfi0Ld4w8sHR7SNJTJQrjC9p72_CUhM-AfThjhBPhVGsYva6MtYCKHwuk_iAnFjmBKh9aA2dGojRBeY",
      "vivo": true
     },
     {
      "titulo": "2.5 - Create, Read (Parte 1)",
      "duracion": "0001-01-01T00:11:59Z",
-     "token": "iyzcdoLitrzdhvTUeMq-eWGXgVKkj_Y6GWLXOUYlE1Tp2gvuZi5kaZiiTHcwpUAzO-HPfX_Lb8f3CIPDZxk2W4TwPqpXCBsrsezMY56FYuF-fPuPVTga4NEb7rQZbCagyF_n0z2nzzA",
+     "token": "media:gqjRRkpZZ0fu_2mFoIRihKuL6HczqG6_tKrhwH1UA6xqfn8SZT6fr-g4Uw2C8IonatENLRvBoPTFwFXDZZSqJmNJfBMQLbkwS-EknMs8O_5w_sstht_6ntZ8mHQ4YvOA7CWOvLPUjrU",
      "vivo": true
     },
     {
      "titulo": "2.6 - Create, Read (Parte 2)",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "MlxqhjOMendG6xNEZMlHKiRhdk-oCnpkviyxkW3sgEVpJI89xtlr9XXsH1ktFVrowyEfHfol66wGaYOW43VSlU8L4HxBl8avfScZzz_UE4IxpLgHQuGRnPAMm9t6arpkAbqSoyfv3VU",
+     "token": "media:KJOiI-wOSrYNsetsThQx1u6TAVoUHYZWrA_UN9LnQMc-zMwbwG8MDvQpo1_aA9Eo0F0FZFM3cIBjqAxq5mstYmZeLF79OJYeUcJZ2Gp_p1eIO379NQyhl3j5MSIQj35iCzpUKdxAuIE",
      "vivo": true
     },
     {
      "titulo": "2.7 - Update, Delete (Parte 1)",
      "duracion": "0001-01-01T00:08:07Z",
-     "token": "CjcdBeKusYZFRR8wvV-lRpcoeKyEp37_uSVhBhVPvtfRUBC6BWDPEHW3qW2vgtu6-4bhHNyEpZTCHgqc5WrSvH0rgEDXF4ZVpmRin0QYDT7JY1mBA_7rGgeZHWjEhdqfc-NFErhAzeI",
+     "token": "media:5i-ot7rNE0jr20sccCo7aVYVBUEyTxBOf-Uzu8aYdBb5yQSWDyvaE7ooYKWuhmMvHigAQYuELKEmNhl3HLYYkIH0InY5hKWpbhvJ6LFYoB5R_xn7U7dgNzS_QkhzEEIsYnlvG3hwRBw",
      "vivo": true
     },
     {
      "titulo": "2.8 - Update, Delete (Parte 2)",
      "duracion": "0001-01-01T00:06:12Z",
-     "token": "nz6Gcqdx_RSVmFo-OQllGNjanCYPldr2tFyWv1NQufd61ifaqbzy6RwIlXL1iKcdrv1sQlZpYFO0Yh3NZSP5niBCgN-6sc4TbV9AowP6RFaM4ZYlq26kKSV10P036MMEsAolLHTAuXE",
+     "token": "media:VREUt9RyisFFifAHS7-eRL40rQbdr8x8yOleZv7ycPRKKkdBDVgQxHtbW8Vjj9nKXtHIpQ2chGe9qM-cDUaXE9F6VPbKR3__p7r1dbYq011BQIWuf6wBQXr4v00NaXBHMUCzTuNGwIc",
      "vivo": true
     },
     {
      "titulo": "2.9 - Filtros de consulta",
      "duracion": "0001-01-01T00:06:27Z",
-     "token": "aaiVVlkgWxVvTeuO-pWdlhwgaBPIoDtIjAQrnsAx_zPFF5m1Q5n4IgCkP33GBPUYaVEextz2yKmPltuey-Rv3YfioSQIo9ZX3xDOSr1tJgQnISWESJEFlfD0VkTNWDaN8HnYOax4U3g",
+     "token": "media:4A3Cm4ajEBO2r6mV1WkQPELbd6q_e3zNzhVBlJY4KWNoIf901oI3pD4Ycrhy4C3r0M7gum4lNNW7UOwwxf3V1vKEjSYcIlyHhK5y7x3sO0eABTr_90cz5lRTu5LSj92UipZwXfpvSrE",
      "vivo": true
     }
    ]
@@ -125,49 +125,49 @@
     {
      "titulo": "3.1 - ¿Qué es Firebase storage?",
      "duracion": "0001-01-01T00:03:12Z",
-     "token": "cYx4JLz7rQEMSSSkrQ2glbCogHMdxlAWvpdX_YONCnEAYpoPA2qx0QigVl4Ftk2VdYpAllgkXhNMOQx9XetiYf3wg3CIiqJvnKAsEiBNpqvfP4LDlein_KdLOANF9MWBJW4XTMdyH7E",
+     "token": "media:vfjpH9bYeUVILlU2YdD3Xhrxqo9gric26W0r6bilc1PvFytJPgpXsn2rsHWoXKg7dwU9kNcRZ5nra7wkDfdNhDjFVLvXIP1LPqFGGX1GUXSNtSkCQ_tcgnFth3OsSLLm4wx-Am9cuQ0",
      "vivo": true
     },
     {
      "titulo": "3.2 - Sistema de archivos de firebase",
      "duracion": "0001-01-01T00:07:44Z",
-     "token": "TQTQ4GwkCsc8tnln2EowZpP3jMAustL_5tYnKp61-wcar_VaADPZx4C0kwqMDEMPGCrQsT__LwswxPrRzHAr_Su7knw-EaPkfnr6C6sSc0i6o83LPopfg4zVHECoFeJ-YjIuH6WuNkg",
+     "token": "media:x-SmjYelFXndRQKWY9YEzOQPXI2wnnTYEoktZ9EJx4POiM05cJLos782O_8SSAyrkogBRNN_kypP1Bbo9NhGEZk4wVZ3cXtmKgB8quGsU-qftgeK8CADIDBuzc-w8T_PupsvNJ72Hhk",
      "vivo": true
     },
     {
      "titulo": "3.3 - Inicialización en móvil y web (Parte 1)",
      "duracion": "0001-01-01T00:10:33Z",
-     "token": "vVnzSRXdca0wQzsLUSn7E2Dt6vteQSXCk94UetvshXFsD-K5rlnZJepGokHlEJhGsSaCdD5ppbDZ36TqvhVKjz2XI8r3p8OzC8WMh7oFDLl-AI9mJJHY--tNCg7fO7nhCJHcfdhuwcA",
+     "token": "media:3scV1GQ8r0uE5zyufpjpVA8HB5uqe4B5r_9NwW0JM-Bcg5YqVoSIrnw72N5O4Om9WJO2waL2itgvlIP4ZtNYLoTerfrByv-upKMh9XeT5USDAIQCrIpCUf0vbXhiY-A5VyKlAA5F3L4",
      "vivo": true
     },
     {
      "titulo": "3.4 - Inicialización en móvil y web (Parte 2)",
      "duracion": "0001-01-01T00:05:08Z",
-     "token": "m_952CBJ9ZcJzFM52dvIFlYndSrCFVx1lkJ2PoLGDciA91HvXLd0EcJvoNW2YmvwEpkgWPCWDBr_wEl7JmO8C8TKdfyhyHEp3llm0ezc9l_I4HawMwbh8hGt84NJ0n5lt6zUGEWuzWg",
+     "token": "media:T5Lpjks0qQt330eo41VXn9iijpofw1Z5d7xNhLZej1YB9UT1uXl1oGn2igRPuXUalAAZ2WY2wmAb7rl0u-qc79QjIxjzK7lT0jAHq2Q5mKiHYz0f3jf55Abc1V50_aWofsrGU7AYFHE",
      "vivo": true
     },
     {
      "titulo": "3.5 - Almacenamiento de archivos (Parte 1)",
      "duracion": "0001-01-01T00:09:28Z",
-     "token": "OpuL1FzEWl1aViPw0cgetpJwGrupuAFWgLdqNfmuztWe9OawyyJ9A173_9_43qbLRpwEaxAKsYrzmY6m64MFewctxMSYwbQBamGUKkP_FtdchE4pv95xTfIaM9tMvPZADNhM5vKhWO8",
+     "token": "media:X0LfGZuup29dmm-XV3lgcmIKRsi2AB4egdJYoARhh87aUvul2D8Z5nzeAuoGaH-89CAmtQ8zOt4f5jmFscV6I9wyEpmewxYgOWmADVHjCsjD-uga_Xvkje4C0XK0GDkLJ59nzXzpz1U",
      "vivo": true
     },
     {
      "titulo": "3.6 - Almacenamiento de archivos (Parte 2)",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "hROI3-KAHDWcsayeveI3f7VF75VfUud1YbisKCW5jz7eaO-wrVEjGOlo2JrojKobvPRE4LiutLMWgyni3K4_Y6ztJZVXttbvqD2iSclsRaOwvmveEQX4iMAAgjatvne9Y1qffFpSvK8",
+     "token": "media:a2TioCUGzT9s-XUJWPZHdNobRKUh7T8Bl0mfNlo19vRrkMBMuR3fMo8R1QeN5gJt7aKQ0FHAXk0Mi9Stwbi-pKmAlGXyf4VqZWxa8eJ3GIfrY4UKZFH5gXhu2rzjYle3f9aJpGXFS8o",
      "vivo": true
     },
     {
      "titulo": "3.7 - Almacenamiento de archivos (Parte 3)",
      "duracion": "0001-01-01T00:11:18Z",
-     "token": "TPu6ocpQ-33KQo4bQaJGXZ9Wck00Lj3I2hS8xUbRzHZ9e2TRjg_sU2Gdm_qEERS-MmJMK8CYBrOgHqz9VwrbzORvVSA-_nIc5NLpLsddvIBQx6tQlSjAcvkCJb7kMeORoF-5CPY2WMU",
+     "token": "media:9UoVwsEpPsz7LGNEkHnaCigd61qfphj9vA92MFyOY0Gn4rUC2PSO_AcbDir-bseQGDDUyzhLxx4QAY_9Cb5pX-sPt947FRUKgsZoWufB2wlqt_dRlTH6OqqA1XlFP4_ZksMVcRI7UA0",
      "vivo": true
     },
     {
      "titulo": "3.8 - Acerca de los permisos de firebase",
      "duracion": "0001-01-01T00:12:36Z",
-     "token": "tb9IrAAmSs7Av6rEVtTPVRfjb_G-SjEr8fuL2dETopM6V0gD9BzboDYyM_4HejIGiHaHOppKNaRxSHA_P1Xw_Fw8GzC-hZnfZndcz928bLL6Xn-fI928Fvf6v7ngUL3Qx4tHK8SFF0A",
+     "token": "media:unIFG2UN3K9OT5RymwCSvW0-A31oWFj1Y7HARJdC9LnaXSgS1gxLC3xRoxgWlc2sKxuoMs0cLlTdOXinvEfYGM4e99dqdI-OBbrgcFXROzukFW9EFpPlNps8L5loHdxIAhiKb0ndOlE",
      "vivo": true
     }
    ]
@@ -181,37 +181,37 @@
     {
      "titulo": "4.1 - ¿Qué es Firebase analytics?",
      "duracion": "0001-01-01T00:05:10Z",
-     "token": "275ZBeKNfY_l-N_8VD-UCA_arVX6sz6US14kV59-1QPt9Kw8oWFaW9-5HI9e9xYHpfxjS3qauHEwNeJQzmgee5DrsVEZ7dotl5kWLqTF3KDTcYZJaOoVf55CN2JWZIH73ocDF0nwNFg",
+     "token": "media:OrQgVk3MO8UsjQrS6GqjqmHD3XA-r-Ta-0ZI9hx7RT0PUF1MjE0iKyk6GPRNOUtN664rQCBT7YxVqDRfOP2bU8WY_d_BzrLgTdZjuePvqFpq5GIy-VwjPq2zGkOtqkHOQdExWCTedDc",
      "vivo": true
     },
     {
      "titulo": "4.2 - Inicialización en móvil y web",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "uDFv2zHGny7qTGF2lXiNHk1QU_m73J_BWqZPnvNzQYd-iR-BsGkpKpdDGEdWJV5Og4KSE7GSrdGkYq1xb9LilU9PKGrS0C4orjRMODsWTtj6-NxGX93q5guTAOl-jaOrJtDi_lA53Ms",
+     "token": "media:qOm8M2p6vxOlnf8WStLTwvcnaNweo0Ek49ixXMpj8kCYor4KBwgxIcXaTLse5reBXVEQ4MX6R0crCoL7T2swTBNfe8b2EbI-YAwug28QKhKd9JdWP7XPwgZVeRwrruS79e0VLc1ftvA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Gestión de eventos - Flutter (Parte 1)",
      "duracion": "0001-01-01T00:11:05Z",
-     "token": "9B-sjbVt3dCST529FfaMwS1XqzmIyld4RU4eSBOECq34GmedIvyk3TT21vZ4WTv8rGG9IFT3Hbtz7LeWpewSf7s-3s8ETdJBBSkeY0REeGIiSpJO_apMWJnn40EP9BsSBPBNlIg0JsM",
+     "token": "media:vboEvzPD6yvVRVauDQ4VlSLUW6X6DJQzuYBQjD1azDp9QxXS5A_kMGUuwPWq3vo-4NGdqzkR4K0MDsGXlG9tWWJvesZXCgbG-rO7ilfhwJKpaZK91HZfahrCfqJXkkOEFB2UEk8j0NE",
      "vivo": true
     },
     {
      "titulo": "4.4 -  Gestión de eventos - Flutter (Parte 2)",
      "duracion": "0001-01-01T00:13:33Z",
-     "token": "IxVsnZ5b_J3ljy2VKirIdaCojyR9uHrtGksRFdjmSjib7rmc6BHvdC7172vdnfiRplXQZcXZiaMvv6CIHNkj7QuPCfAdNiiaumr-EzbzT64NZ1De4YxaYCnwdd0uG8VveatX5Y9rUDw",
+     "token": "media:ZcLjhqmywj0w7ZkrDNy1ejqfFNQ2W4CSdmi5OQVORTj9c0giQFpuYqhBaExtr2Cx6mo8-TK4IdvK0x53I0yvUhiCschJpIp88Kj3_-tUSrdocaOJX9KqoxA2XhOQwHEV3uoY9pC4NiI",
      "vivo": true
     },
     {
      "titulo": "4.5 - Gestión de Eventos (React)",
      "duracion": "0001-01-01T00:11:24Z",
-     "token": "hsuAWqCsdwhZtfNd_ET_g7rkWow-GjiLSec1_nO0RlzhDuZcB4hPQq-En06FrNGe13mR5KDRjqRfwWP5QixPCPv543j42pc7YGsf2LlRcjnWE_EuPDDp_vvxYKVT9YOcbANWLUKT8oc",
+     "token": "media:uYibQXSyGR2A7dqO-uNFY9ppyilwhxVqShoq7fo3BWIl_MjIsAEe8zvbzwcjIUPdIutScaAo5zAK5OsSH33RWrjET4bnVjxFlsFx2NmPTRVUgFyIgQBIDZyZpAgruyz5_sXeEdk-yHY",
      "vivo": true
     },
     {
      "titulo": "4.6 - Acerca de google analytics",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "uqnvRaMhd2DNpUG12NNG7Bfk864SjfxWGgTQkVRTl_W_MaNNTDZ6RjHA5nT6iY7eaP4ahxGdyJ-EOzF68MJthJ7lSTZ0Jg7WoYATd1ugF8Pqpzd6-uVDDCPwL9uVwYKLwi6vrllITXU",
+     "token": "media:FejoLQA9I4x3Ew9n-0XlryWCzqKSMG741_FeDq6HFQl1bftSi4j_GrPvu0u60R34tf2GTdXoDC9FXUvHRBv1adiGRR3vZGTiE1m_kRfiizD0wR2_eFCmuzebnWxCegHBqVelC1Q4mZM",
      "vivo": true
     }
    ]
@@ -225,67 +225,67 @@
     {
      "titulo": "5.1 - Inicialización en móvil y web",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "2uLbt8hiw2b_8fPFohiZCK8SAOsmP4bVimThaKXh3K6qq9X_icfcjov9R6E0X407wz6xAwzti-56t1vQ6NsElYvhHUwRqGfpP8RC-HUnYkWHCIgDhqond5drREIkCI8T6K9tDcC1sss",
+     "token": "media:NM4ZGEGkSRmgV9wFnCc2v8xlm8Zj_WDq3tPUnv6UfIjhz3Ac1oacX0raHpgTkTRyph5hRobndGGWA5ZlUEMvpM4twTOuEvqmidgweuSqiY5fb3FhI9Ler2384DJ6kOi9D7GjUsq4dao",
      "vivo": true
     },
     {
      "titulo": "5.2 - Gestión de métodos de autenticación",
      "duracion": "0001-01-01T00:08:31Z",
-     "token": "fy71mV_uKeJcTriOT-JZu4F52BaL9pE-MgQUcW0qaEmw329Ro_cEeflC-hByARrPqkE9P1oJ2Yj2r-9gaZZtmWuzJ_pZKqraFvvVPefE2rbbnxBeEsR04MNopxyTeJ6Y_sdZx16132g",
+     "token": "media:AKTOBul-7mTlAqPwWQuMh4YK0XThwj0R_cijR1nFBdxTxFQMGZpCO_GiWG3beoO44V7i8DsELAxGYIfq_SsysaX3D6-xdawyc5e1ma9cMJIYP4vJ1QbFk1ttNsdztGDq75as2qLB5Z8",
      "vivo": true
     },
     {
      "titulo": "5.3 - Inicio de sesión por usuario y contraseña (Parte 1)",
      "duracion": "0001-01-01T00:11:33Z",
-     "token": "fr9yXMuZPC53LV34COXhGeORFBBeRnFgkJWiGeS3moY5PzCbg3JjIsDU5YEOHOW0IujIrp3QTljDHNhpOCnhdQ2Mx34fpN2O9D-YNttP3Si7LgV1XQC2hO-m7qnTUWcxE9Yj2hwrgkA",
+     "token": "media:nvjqrQrjC0UZvAxLrVr-YlmkNUg5CJiely8OoXRnh9kDtDgKqonp-_Np4QpAmFOnYvWyuwxdr1cygI2a8gTBU1JSTrHGkpnUCzIje_A8IUUqz2i6Ps3U_Y6PTFfrkkhwVOsBaWYFGwQ",
      "vivo": true
     },
     {
      "titulo": "5.4 -  Inicio de sesión por usuario y contraseña (Parte 2)",
      "duracion": "0001-01-01T00:04:33Z",
-     "token": "D3musYuPsFFa1AEhfFx65RfH3zWltc9s_1Go7IYE69txYh471T_A_cUPuBW62jMR104904nrnKA-gQIVohPkQIJdDTSaZ4fG_VAsJbq2QbvKsb1PP-jwz_hUHfGPESIK-zxWKaF-ZxI",
+     "token": "media:7me1wELe0slykrl9ftbbwEukYIHGRfuGUbK3JV9z6J1AZMpZDv5x1t7c0DKnytav5o5CVu_WlxFv6-cb7aLx37a-j9-9lg8MCm5i5DPdyT67z9q2rt2PJN8e3XY7ECjAfmrOtTRecXw",
      "vivo": true
     },
     {
      "titulo": "5.5 - Gestión de usuarios (Parte 1)",
      "duracion": "0001-01-01T00:10:38Z",
-     "token": "pTdt_kgWpU7pcmWR13CoqnV-iYyFjPgNlEPgfIE4KOEp584g4O05MDn7v6iham8YGMR51l7tSz9OuSWyfzQiuzEN9kUayn_wKMTXFh5mTgpIL3O41PsV37DuwqbljuYroGxJZkBodjQ",
+     "token": "media:G8T2tlAtBswoPL8rPmwf2MyuAnfqLanpRMokDH6Wi5FxE6AZgGv-194dSM7chQZCOZ52UrnosLe5U3nTLgnynyAOB0xUyM3RkSOa-C2tQnrLy2GbhI5XNiI6FTomB7aNlkVDgzWxZMU",
      "vivo": true
     },
     {
      "titulo": "5.6 - Registro de usuarios (Parte 2)",
      "duracion": "0001-01-01T00:07:32Z",
-     "token": "y4GyIjJ7Z2FjP3Tp9jCgs3cce1-LrMi3bKNC21bLk0OIyl_XzjuoNud16svSMIyl_9kchwRs_KIDN8V14dhIEvIdnwLiu2gsaRSv9_b-Png-rdzx7x9KV9KxRqr6juN8jLFAmXgBT-E",
+     "token": "media:wRj7zYAGpVfQPM7rbIRH30TV5c0lPz9qNItxjf8QDTP2zw3uowpiDpBOpTaV8_pTp5c_WSkAQYmwowuu1aPkdcmxJ5zQb4nILnON9-MOm5o_RvsH3lXtYWsIkzJKFQPL99wNWV6Oq7s",
      "vivo": true
     },
     {
      "titulo": "5.7 - Registro de usuarios (Parte 3)",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "IKsmazAKSBm9AMeUugaFyQeuva5MzvW8wbnM6x5E2ZH_a7IsbA5_RgrNFi1-7ZPkN7xrq5DAxKKt3Su8E-gLsM7n2sLsQxIRVsM5ox8awmrOY2nYMfbglx2cQRxa6yzumIQ545wXIz8",
+     "token": "media:6bdc69Ae9PDiIjVKnHZ1wIplYUoljjlE5xJHDjvO5z1opcjbz98SvwwQSV4VmKe-k6m93mIrtQaZyvSy5Ha-gZnvoPbhaySdk_IilMJ7syIAJ16W4bl1KSilaXKXJKrFR0dttKSb5Bs",
      "vivo": true
     },
     {
      "titulo": "5.8 - Gestión de usuarios (Parte 1)",
      "duracion": "0001-01-01T00:10:40Z",
-     "token": "ZUJqAeVd7ioid_3j7hxglgkQD2hje78sw07S8vBp9eU79S9vyORdtbI8gk9krh7Qw3Nq4AIBqjQkohOKynnEFWkIbJwTtswTCrTXdbuA_86l9aFZFeMGUupb6b-J9c7l-W25TVapXFk",
+     "token": "media:BuNuo_BpLc9RGPcsOlY0powvJu7FIkFQtVqEWCC3kD8AWQfAZXz_9lj1qEUatAkWUWUEUrodqAw8vPRrVi0Y2KqMmFjcDBRKdWfFhsT5UO6_PO5I6ozXfLJF9Ay51mO8vlVrv0z_4q8",
      "vivo": true
     },
     {
      "titulo": "5.9 - Gestión de usuarios (Parte 2)",
      "duracion": "0001-01-01T00:12:11Z",
-     "token": "NyUql0BA_gumMCz1EwfxLuBPlYC7wEBPbvxO-ABq7NtCweh-u6wjhRNqv0wjLh1jiqHMr8LKrvF4EfvN3NE8bucVL-kcksX-dh4hxBnCQmlIM3grmm13z6uu7f05OEUJBy89UbrzF1g",
+     "token": "media:b-gsNgayHGqnI_97vQQyKrXz0SLMTBhpT8a7AgqB_EtsjjOQci4W5PnI0CRPhLfaE6QK0tGl3f9_T_D-yHZ5etAt9i77B9HKx8cUQrciIAWesOR3U2OGVXLAEh5F_hjJeA8JlCwA3Go",
      "vivo": true
     },
     {
      "titulo": "5.10 - Gestión de usuarios (Parte 3)",
      "duracion": "0001-01-01T00:05:43Z",
-     "token": "YHUvH0vWhV7L-rjcaryYDUERb8YHChwN0l2CzoL9DqMqjvzpCZZjiuOJaFfbsmW3Eec2XA9MykbkLwdDAkWOie0OntoMZ_tDtK7FMNJxc7139L6KM1AzmFOJrUfaxvSPRl1Syj9qPQY",
+     "token": "media:CYCygPvLrCKeq8RrQm7Y3tJpFOluKYNF15vEMLZOtVdos1XsSab1gV5i0Q6YOF8kIfxgcPo8aPvrZsjs02LMDQLyltNjMT1MWOHrzNpvHnzDZZutS_Ae6DlHjA2viON6R3aDDGH9jg0",
      "vivo": true
     },
     {
      "titulo": "5.11 - Acerca de la autenticación vía redes sociales",
      "duracion": "0001-01-01T00:06:19Z",
-     "token": "cRLaNj29ivwlcknbrmnVEVXwSZ1pPm7io_muNRckg-gjAHcfaVJWTLPKu2YTunWVpJw_g5N6gPB3PlPehudbMzd2RL7GXcsYVBonDndnj3p1cQ1wJdb2Er0MJk0bAe3BkDCvPKXX-Po",
+     "token": "media:d_y2R4GaE18oHuvj-WhDqVENUByHr_HOWb_xVCebzChdNyiasBOWC_-jbtl2gkFq0G5UDaSKZ-YZP4awDrer0I_Dm8SdLRs5_IV3fufnsxYUMjY06lnVdXyiMy-1z8k85unDFD2TW-8",
      "vivo": true
     }
    ]
@@ -299,43 +299,43 @@
     {
      "titulo": "6.1 - Proyecto Base",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "xSbUjoCRwuadHUVvQiyVACoBUSySFO3OXGfuRx3A8pE6cofbEtaEPg9AjiG41dp_KwkQSNfNhE8Ck_B0WlNmCoVc8DVPh49ZzOGAWJl3eopASC3s0ZJ4zJvXc9Hfx_TSw9dECqk1TrQ",
+     "token": "media:V7rPtgd5MioUOlAYUgmMba40WQuKUiZ1l_wbZ1TreY2KNa_mcLePPLWa1Kkoa5kQJ0MScxGDsetlHw0vEzGLIvWmPhHBb7bUM1hwnt9G_R4ktA0iG-v1qfN8FhISPL342sxIb8T042U",
      "vivo": true
     },
     {
      "titulo": "6.2 - Inicialización de proyecto y configuración de Cloud Firestore (Parte 1)",
      "duracion": "0001-01-01T00:11:09Z",
-     "token": "QpJv4RmtXCHcoRDl_ualum8LcklVkWrco_LcmBBUxLbb1qQ-eQIp3XibqrZaw6_sgvoU6bVV8UBZ6gf7PWSo_KlIVLXG17K6bxjhdXbBXEl7jRajCNi3WRYO3Bjmn88h0hONCgh03dI",
+     "token": "media:WltM8k4NVMNkBaTsp6h3aCAZd5pg9VOHqP3ORBQ3GuXqL3kOeaSng2MtE5bPapfnGm5vcd61ljcXzBM-IWBnDAtzUObo-oZ_wX_GatwdOjhpiw8QH3Z9SG-KNRYjsVhQ9GNRd6f-uIs",
      "vivo": true
     },
     {
      "titulo": "6.3 -  Inicialización de proyecto y configuración de Cloud Firestore (Parte 2)",
      "duracion": "0001-01-01T00:05:26Z",
-     "token": "vvAgR3W5P5scrNm8MNGT6_1MRQAfL5FXN8IA8HsN_Zazkmgul8-Emq7xp_-pL3LpslhhDlXvu9DUlV_oP4Wn2DDok34TTmFaVDVGvsp-vJRpiMWpj8gtPyGlftJvxB01eHbomNQhpyo",
+     "token": "media:WwryIdLx1LnLJAaMxHA6HmGoCcYV7khey7ncHyqDVj-Y_K615ETJfpNbcEKo4TSYi4nZMdeneNoKGvPj1Q4UVA0-2hN2Kr2p9oNKqd8Tr74vHyuoWCtPWyFAxBCRdKFA5fYlLQ_oMYI",
      "vivo": true
     },
     {
      "titulo": "6.4 - Autenticación de usuarios",
      "duracion": "0001-01-01T00:11:45Z",
-     "token": "aRHlCJS1qC_rWp8pL_8_BIdLN56_t7NeQOs3rfF8_R0xy_SH0rYbYpoz8AZ-fa8vUTggcSynqDmN8Pnre544MshSdTCdeitdykqIJzjwCiAeaMTA7kiPEc2uAal0L0Zh2gh3JfC9jas",
+     "token": "media:WCSo8l_cGdGpaYfmPgOyEo8yuTsOFjkv7n0uArAgd4a0NVWDO8LRv_rSV0cUmG792ewYWrQk5iDgMgw9Tpf5IXJQvVnF8sLc76zJOruVZ8Lh0t-2Vt87bqX5a23enEykI4a_rZB6WUs",
      "vivo": true
     },
     {
      "titulo": "6.5 - Configuración de Cloud Firestore (Parte 1)",
      "duracion": "0001-01-01T00:08:41Z",
-     "token": "Qsj8EpG0qBUFW1GoPNyeqDC96tploYgtJhgvwY0TkGGobE5M7YP6zZh3EMkY-MS6c1g8zmql2i9U7Y4dJxJL9oQ138fdlm4o49PTY-TrqqrVxe7AXdg73q3VDFFDjGvATIP5a6bNaIU",
+     "token": "media:d1HXxU2na06QbKUYIVVZi2a0MfMRwt3fK2UuK-PytojngDYrbiRjiWBgCVHv0eA0Zqb5jjI3c1ri-k_WQE-QLz7BY4tdEGSUGqE5Vs06cPuOSlKEfSk2cqSSsPx5jDqb6qd0ZarQSMU",
      "vivo": true
     },
     {
      "titulo": "6.6 - Configuración de Cloud Firestore (Parte 2)",
      "duracion": "0001-01-01T00:06:45Z",
-     "token": "_LtjyR2AUsVNtGFRmU94npCmnxqifhWNFePTI21kBfscK9A-sZlAjf5I1KcAhQh656k2auTeznVHcWbynSnSBSiRzbNWLWi0R5zq1IjmemXp7vGjCelEbD0thaiqly5Nm2AOYlqloCQ",
+     "token": "media:Cvh5p7O6QI2lS3IKUcUyaBsuQM9wKD9EyzZzZ6gsR57r7lDHMxDQPW-cGMUmzbmFlyzZRybL1v6pRgn510DlQdaDdPmJYl7Nup2KzWoZz3GI3sGkZ1eMB9ih0wtauim9dq2rOu1Jqas",
      "vivo": true
     },
     {
      "titulo": "6.7 - Configuración de Cloud Firestore (Parte 3)\t",
      "duracion": "0001-01-01T00:12:58Z",
-     "token": "XV-fUm7OqH_nu32GMy8YQkheZC-1mWuhP0y60FbcoI9JJwrQicVuwsj7sWLiGmstrRV1ceVOMPuF6YmkybCBXPMXxW-J3lZ2G3DjQ63mybBI_asdSHq9fSFNEqFKFmancY1_8XTHoMU",
+     "token": "media:ojUSguwQdPfqH4uC2AH75qLDbQTMobyCafXuGyMCm5LSfdcVgmngiKXMoQUcjmeP_E_1LXoHAp3nAOcsikxnL19l8biAp00h9iroI2d7gel62wdBGe-IxMRfXsTeoHoPjr0Nm6BUOns",
      "vivo": true
     }
    ]
@@ -349,47 +349,48 @@
     {
      "titulo": "7.1 - Envío y recepción de mensajes de texto (Parte 1)",
      "duracion": "0001-01-01T00:10:36Z",
-     "token": "0-QI-fxw-LIJAuN-axcOns6nKzCquKNVap5m-iwGyX1iuLmRgtMtdN6V6vu6x_p-iUxNAAvaAqfSyRTKweCF3OFTLX9-DN9slQHUF1ulDsAxaq23RPDb1L6CJ_CBtjS6omaK3wLASt8",
+     "token": "media:aVOvPE4v2dQ0qq80JnoonpOxqaJ1NvVLFJTilWQxTMzAWMCdDgmlu_5Qa2gYuztV4qFg3cphM4BoZ615n2-L17xQ4oVWwe3acR9lZeMtr4oSTszKVh3jDTjfGvLEAG4fnTOFiFi9Hbs",
      "vivo": true
     },
     {
      "titulo": "7.2 - Envío y recepción de mensajes de texto (Parte 2)",
      "duracion": "0001-01-01T00:06:10Z",
-     "token": "EqKQNuOGj5XFsY9TaBKCgYnZcpF0r8Okdn5r1k3P0yM6H01-RB-xxCTmxTM06D66JC0bKE6ERPwnqmWk_NDOARvAH60sTETKisDBihLe21WCKXJZchJl7bqdcP8L-1-m4MnSz4uvP04",
+     "token": "media:Zi1jHqi6is5FV-4FXSJXC9S0UAIgJboX3_SLfJjVhdjNA-pFSd3l458dA1hjo0ZN4jm497lwkPTDTMSBRSCAz3BNlGvqvO5g0eAn_-9dRfb0GSQYLc8mRMTuWfi9cWudCyVeiXQkWgs",
      "vivo": true
     },
     {
      "titulo": "7.3 - Envío y recepción de mensajes de texto (Parte 3)",
      "duracion": "0001-01-01T00:07:41Z",
-     "token": "HbWP6-1QvnGRGG35c_M1RA4QyghxVVUM_19lOrMj0EYFY2Sv04eSLM_bjK1Ix9GpdK8XTmQSD8P17qqblreUVPgAXFAQX--1p2Q1kacs54EebekDHuMuZwdSDzSwGK6jfGXvGxNH35Y",
+     "token": "media:fnu2Y-N6LxjdTUdu4giTGJMDLSPBAOMaLyOP0tsmJzSvE_NzpOKdxMTI0dHU6whV-bEqCwy-EFpgtxlPVOUD1_2FPxBCazkV9r77anbW-89IoYlz283rQygK_ilIddmz2fwukIDxflo",
      "vivo": true
     },
     {
      "titulo": "7.4 - Envío y recepción de mensajes de texto (Parte 4)",
      "duracion": "0001-01-01T00:05:31Z",
-     "token": "yyNZL-DDEYTpa1OV8z1RnJa96O5hEjIGk4od5TzH68ouY_2ZukCxi_nnJa8WxfmBghwBuB4IJHW1dJB6PM1fwloaQC6ln-_SVBk0JV5TEv1QJGZQxQOzipG0qpTlpDqIQUx65jqdyMs",
+     "token": "media:x5iCzvrGjPp9QP_EnwnCgaIbMb6rQRZss-EySn3qB5TRXHp_QeRdw4ipWpMbXB98VMAJlchoDzsgKpiv27IIEENtxv62cO5OBDEXXDYcI38rWIk-FsZqyuJj8Ap51f93BZHFzeliktQ",
      "vivo": true
     },
     {
      "titulo": "7.5 - Envío y recepción de mensajes de tipo imagen (Parte 1)",
      "duracion": "0001-01-01T00:11:37Z",
-     "token": "vDzc7IaOD7q3PVmaetRjSuQfO44ofnv61tHoUhFN5gy8EcCDP6e6l2u0CuyQIEpqj9GITSg0pVpxUlD3YytcMIu9CdpvnKbBlDbPsN0Myn5_hUje0wyyYFQD4_BCppAaXX4DXcjhv1o",
+     "token": "media:aQfNdaSYpDdXo6RwAQ6OKc0YxY9dodY4yRJPRK2Iu1eK-L9S5LnfOThD11tWpIONrRdJ0VLx8Z8UtT8xZb0X8PyWF2l7FhDR1pnnuPwEXLQb3tkzS997o4flwbCtY3ALZZ7Lqxr0mAI",
      "vivo": true
     },
     {
      "titulo": "7.6 -  Envío y recepción de mensajes de tipo imagen (Parte 2)",
      "duracion": "0001-01-01T00:12:13Z",
-     "token": "xu5XSTGGbVysQXJ2HwSjLs4l-59Ie-exCA-_2juBPdWjVnojLo7syGiiluCdymv-nimOsBbUmHa1QYudBezeE6Ui__OrlOxaRAnl6ZcRYlVWTGKc4Edf-41vjJJ321a26UyaOCTPnSI",
+     "token": "media:uU7V1IqUCViLyoFTKMwvlT98XJxEem2cCaOOaGrWCY0F_AioimgwbOs9WU4fspxmzDH1KtSaBxMXKhyDLzsSk0d5Tm_heoknLc2HU4K27MCR5kA55GrZfvAWH3eTTQY-Hr860AEBtr8",
      "vivo": true
     },
     {
      "titulo": "7.7 - Despliegue y Consideraciones finales",
      "duracion": "0001-01-01T00:03:13Z",
-     "token": "8Un_apdmWqu0REY0GlJGMERKV-DDkBCxfKdB77xgr3pthbCoe3qCCSNDepW7K6RqgnyQhe6uK1aLO1v7G5gFZrNHTfKJkHu0SHsHFXOHZwCm7nN-w85n9XC7oA190chhIw1_2JzWvU4",
+     "token": "media:ci-nxE62JNfA0hXmai0qzUoA-zG5W5UuYXJd4x4P36j-kMEbABgTjU4e6nDEL9-fXCDwM-jSERTs2UQrT5kl-B9kSsZNxfWuFamrRW6I4wftICXARWkLJQsk92JFdVbrsE_v5rV5--w",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-10-25T10:48:23.681124Z"
+ "creado": "2023-10-25T10:48:23.681124Z",
+ "pendiente": false
 }

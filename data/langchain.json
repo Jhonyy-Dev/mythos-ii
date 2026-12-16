@@ -13,55 +13,55 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:01:54Z",
-     "token": "FGWltNLeTsuKzx9ZwEB5mg5ixJSnwhDnAjlQ2A5vOv2njM7k7h2PQ03R65QCOW9MApXHOAXBmXqdrMs-uWrp7_RuYQhKtOhB3BG0JE2oKSiRtDwge-YpvoKFnMbJcDWv0GTxL7hJsmcPcA",
+     "token": "media:uClHjDmlVer-PqWRmrVt-I8Gh6E7et0qARB-SUacVXJ576E-JXB5fLaTkz3SchU1TFlAF3WSCLP0kGCcMLE22hxhbyH_hebfH-BK2LuSu6Rf960oOdgQ4_5MwcJD1QkwCAnOo8tfj8a5xA",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es langchain y cómo instalarlo?",
      "duracion": "0001-01-01T00:05:12Z",
-     "token": "5H9OiCY75gOKbT0_XupqRdhVo4UxhWGZcJ7ZNuq66paJIWcWNl4tKFvbJTiKQjd5cpnX2t4yOpwVR1vlhtozEdSqR8pp_yAS9VPxf9JN1pmthNTGwQm7Zq261Tx9qcADeloKRywz3dpZpA",
+     "token": "media:9Odhw3od-CLiBN3mUgI22Sdz8ZYtudcgivjaa2LLD2Jon5lWJYGmlHp0KHkx_BfKhZUlbi1Gg5rfu0Gq5PDG1Yvj-pPa-mynPEpV--5lG-3xZrPikS2UT4T1OI3k-OCUZgE09A95fyGQmg",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creación de primera aplicación con LLM",
      "duracion": "0001-01-01T00:06:22Z",
-     "token": "uQX9DcWG5lIiLS0XWgLmQL2MMzCkIBwta8gH4RHNFV2L9qJnXAzmOPlt8Iy64LA1Df4Gb7oukAeNlqfcdey924_SHMhGmVZMPq3My-HtwKiAEM9Ar3a39HMAU6T4LuvX9JoUFQ0SBSwRVA",
+     "token": "media:kDiKl91AEf_5OZgYcIkZZOTlVrwksRidSxuh2j3-ByYIN7HeN7MTOuiTZZawLMQjSGrpEr6nNSutrBkl8n9Fn-rCiI7cX8upso804JQjdGwJYmFpWfSKo_-86QIcsJZltrkEDUvZhR7bCQ",
      "vivo": true
     },
     {
      "titulo": "1.4 - Streaming de respuestas",
      "duracion": "0001-01-01T00:07:12Z",
-     "token": "addRdU5jj85MT3LyIMxE6HxtugiLZdA0k-4Vh8ls1t92cu2-tvk6-xYpNASxgVByNCdUf_KZJkkWkYNaSK0DBWkGc9ntcd3J46omXUdblbPlb7ivHxqdEocdftYBYtisCVu7KaUyVerlXQ",
+     "token": "media:389HenQgO80TmNqazj589GpP4e3EJ006aptrl8iN_ofnv7fpSSKjGPN97sM1Yek0PJlrqfZnpRvwHxNvbw-HJNigN-gW5qlNMym4wqfWfnM4pxjJefIyTmfQkyoSVdrWK0ZxGavG5pkROA",
      "vivo": true
     },
     {
      "titulo": "1.5 - ¿Qué son los Runnables?",
      "duracion": "0001-01-01T00:06:48Z",
-     "token": "TWLz3uLuSv-ozbwQBiShW-HNnos-pq0-NzrJTHli4DjcFmBnJ0_LHuEOkUitQQKzfqdYTR0y-qn989gNnACOIg1A7kydM1dkR7EfNuWNBPOsZjou_Xq2W8ChKLTPuL8Xubrm6sP3ux5GfA",
+     "token": "media:Kynt90NKY4O0xGNa0VAILmu2BHmdig-xnyCQmdikkrRvsjAbhgeR4kUzB8RdPqHMRRoeI96ThykyAECGxreTqjN2_weMyWsd-y7FuYSUrFnz3O7iP7zzfjArPzPPbtuB5Zujgm2U8dpKjg",
      "vivo": true
     },
     {
      "titulo": "1.6 - Uso de prompt templates",
      "duracion": "0001-01-01T00:07:48Z",
-     "token": "nylJxLRrGL-Ge8AHlJkbCHtXnjBB-gCJjbopsN1971hLhS_9Ior86AR2T6rayX3XmSxfxJZlcf1q6OF-drYj3XvyvB6Ksr8y-_FOVJXvp9OfMmiYTbSY0_xXDQmhBnP-EppCnOQPNONohw",
+     "token": "media:NnRiIUSmJBNy7opT7O9RCaDEA4-7bA9I2Qw6eFTscchXk5SVU4m4o46lKzvrD0-iFFZsohrAKI5HGkOfbqfh05Ae2K2hOaFJvFA5ybVjhsBPGH8F0nbgdewufgsjMp2YQLfDbu5VxHEMkA",
      "vivo": true
     },
     {
      "titulo": "1.7 - Respuestas con formato",
      "duracion": "0001-01-01T00:07:40Z",
-     "token": "1Fn0vIXFENeCvtBMM_OKzI3TijkrdE5cTTTUUFcz9bS4LWdjXDtnoCUFa_nqkdyXUjCikIt9D0oqLbucZDAIyu5OEymhQ_UyQnyqrUVsooJuNktLJe-Tl1trq8XvbIRVnDHp3skp-2FtSA",
+     "token": "media:ybl7xOHEFxaCravX50t8uOQeR-d1_-dkXaOXl4bRlHYkI776rwYuP2qdnGjc8GLf9eFYuKfq8oBO923d7Uphl6-e5cKf9bw_EEU35Xz1ED5EFRzoJI_1fGlQI2LZhg7saKXChupj3xb1kQ",
      "vivo": true
     },
     {
      "titulo": "1.8 - Creacion y uso de chains en Langchain",
      "duracion": "0001-01-01T00:06:43Z",
-     "token": "wTo81j0XGvlAXh6EcBxO4pToD3xTKdPngfnIREdMySdv_HCmSH60O4MZyD2rjUZ6R6i4Wl-a_kUtstVDuFW0rMoLaV5AHzzxHfJxDunCU8y9Mu_2cHq5FvBmlMatbv4gdWmm5qdy_ZYd3A",
+     "token": "media:gE35gziAXiGTOUsLQghEEH2PCZVzXBEYIG1-hY66Znbhkq4OHONbWNXLf5f24yVUyV2Cno9A1NVioChQo9Ib9i6aYPfN3Lignu1tnv_H-dWb4yYofJ26Gtp36P952bsVqNmBBGGux9mWaw",
      "vivo": true
     },
     {
      "titulo": "1.9 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:49Z",
-     "token": "tMjKta4WP0ASkXHxcrVBe7w0WiRozZG-x5Ls2FjOs28jVfCwsOgMHOGWInj3pJ7SCCtRmTnuaIBgwN9niLZT2okItSy6kdFdtLd7PI3UwE3VIue6R1aUXQ110JeHSXVwTXtrsWOr-w5Klg",
+     "token": "media:7mUue51j9jWJ3igu6YFa_FEw0ymLkckdvxE7tewqB1mYsAY_6Yb6-jE45JwzrWJB37WX4D34s2EhPUMob4V71QXFWCIhy0If-g5z6htOm1d9aXIDSpkJQS5kBoQFx_J9se0LRpHBOqVZxQ",
      "vivo": true
     }
    ]
@@ -75,37 +75,37 @@
     {
      "titulo": "2.1 - Definición de estados y nodos de un agente",
      "duracion": "0001-01-01T00:07:05Z",
-     "token": "aG-ywOjp12ucGNxjwf2kJdurMWpsafy5ZQxlxH6pDxKUMBzNj8VwFtaf-uup0cSvSyrMnCt4L8kAR4nBSZOoIDjlktxW0d35yajzwmdCvA5blWmgVp3BHpzrCoKbQxRu3-KAYEkhQfUnFQ",
+     "token": "media:PuCamqQfhrmoUC4fMaDWnlfBWU7YunKgwBMCZTjWSmGmYuD5N97iPgPO2Fvy4gwK99xq26nVqJmRbUbo6KPTv0cGCMeNJTF6IG5Iqr7VbT-BqpFN0ObGgRQ2yQFtf5xr2v5MDlDhlTaIVw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creación y uso de edges en LangGraph",
      "duracion": "0001-01-01T00:03:54Z",
-     "token": "DsYC1XvFb3lLiFDlFWlkCsyNeLpqNZt12-spgAKHWpw9nP2hHJGArvNn5FfCg-iPuT5PKc9TxK_o3hItMwfPrbgHOT4ugdCBLIa5Vqjp1i2tct24Mree5wXurk2JSJYCM5NuQlkoPi--hQ",
+     "token": "media:DeYkIVe-WNVlGrP6hV6tP4yudDXeLLZq3RdIZCfnTgv0QAikvBkM36vn_QAfO9MThHs9jHiwoHKBctUVwuxAeueKeQh_GOjNsW4xaBsDYVVKCXlljo9ANhlgINqjf0ACT30oPe_gZce-zQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Ejecución y prueba de agentes en LangGraph",
      "duracion": "0001-01-01T00:06:52Z",
-     "token": "zYwvpHxJWMyQlBYjQUn_4OlyAiWbUDzwGpcy1BOBKq0HurG5LmRPH-YNGRlvBz_LbEj2qfnLf2W_EWgQfnS9BIwY7i3ZYNUB2ugQ-lNrH3dL5GamAsPCb6y-PG37IhtG4YxPrFp2zOTAiQ",
+     "token": "media:9uKIkkJ_YzUdFM7iYCzSnxNec14X5sTnIH88QauIy0Z3gY4jUz3oQJxgJIxPbpPUfn4sS0ifWUgoXiX2kWohEUGDV-zgi45lKSB4SdlyxrKA52HPt-z7rLj_u0V8yoAxfG27DwcY6HiHOA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Agregando LLM a los nodos",
      "duracion": "0001-01-01T00:06:30Z",
-     "token": "Y8BGmMq1ZLs9odf3ZpyneSm3vC0KbHhS-cM74gdtmsrVhjh1UubfCF8223pI9RuQ8pFfauqwxUmwPT9853NDKjOcI5Vli8jOt9ocsiqnGJ8EIeOaJVJCyG4kAQeRTFujwFIpR-dXh3MRPQ",
+     "token": "media:Rl1IMK8rOBcRV5EsxX5UcRoyZSZvVZlrBVl6_BmjopcK7uUxyi9LEWZoJGMNZ3KYlZl05XgT75541CilYM0QBYHvwFvQYI1ka0JqdIc2zPUEyINulr_Atju5k1Niq4r5wvCROj21ddCmvQ",
      "vivo": true
     },
     {
      "titulo": "2.5 - Uso de edges condicionales en LangGraph",
      "duracion": "0001-01-01T00:08:51Z",
-     "token": "JbU6IBdXLutpI010AGSQNgyFD97X4v72vCZS1fvxwqBhfhnKMm7ZB_NYllBABMGb0w3IuyxXE_fLZDorgga9ZVp6HAjKyTUmvDWzIendM2Cz2MuS8dSwqbGkFIzIRrA_xakJKG0Shzp0vQ",
+     "token": "media:JA23sQj9b48bXp3AveIFsqBpmDMz79VspY0Ae9GpVVLSDxcRwFZk_n_qP7_NdqeC0wf1niNfvTGPgxsdCSpLEk9q90Bfk45q-AYdidYSEY1UYXCpnHjDv0Q2DRuT3XrnxHm2bGf0EmHA_Q",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:52Z",
-     "token": "Dekn6s9A7xp5PCac83J-0IGr-kNKb60VweKnPvuSt3csEg9TS8yUHjcyHMo3DfK8KurJMZUpp1GhunpiEKyYQt1Fl2fr-jE_01mLeqMO7s3JirirpkdWt-K-ZpSfi4QPiIZtXeajTAqkaA",
+     "token": "media:5KOpf6Mu4JcSCSzmaDrRfC3KTUvkVVNm_SYanVMXEFcD69meWtNZWaIMjtBdvCPr4j6rBatcFF2VOyEZPuZlBucANb5ERYYTO5S-uUMVsEzF7ceYHgabDsghloztPN7g7tCC0-NSgjL-Xw",
      "vivo": true
     }
    ]
@@ -119,37 +119,37 @@
     {
      "titulo": "3.1 - Uso de Document Loaders",
      "duracion": "0001-01-01T00:05:54Z",
-     "token": "LJFiM6ImaUBq3vqX043Md_kJ_z3wp5KL3lvWx0f5HhDjWBfolZujswX3Nr4g1hAqLmKkA8xo4VcD-4x5HzxZoyJZ69GzM1l7jPNXES2B79Z94wX5ggZHrrIeDRp8RdDSynv8-V3Y8qrs6A",
+     "token": "media:yUfAC-VKdCha8kETKed4ZDOA_J0XBdZhhpOfzL7Dy6osJARxpDZlBf5JU9kmnsCX7gWHor-JbrR3D_mPOSxZ5kWmEHSJ0NchpqWaVtSsQzM7M-NMGrxPfLYVlGIxA7-fHRL0F5ueWKTY8A",
      "vivo": true
     },
     {
      "titulo": "3.2 - Uso de Text Splitters y chunks en LangChain",
      "duracion": "0001-01-01T00:10:49Z",
-     "token": "ihNlmH-b1b3rzk7OzvyYDwBpnjA7OurozbDgWaDCxJCNMBUwSqgFGBcg7r58sSPdNSlwulnp9O2entiqHYkfdiZwXVdOIpGav17ET2IKoh2WAiDwVJOyqoY8fOa1E6A1MGVD2MiQnicLEg",
+     "token": "media:g1W8osUe6PppOS1FivT3bMetn_zqxGD6bu3lmAYe_blDIABvlPWFTDhKdKh2b96aIDUtvCAwp6Hg5W-hfO1O0UKSjCg_MBdr9r-8tir_TDSVPdNgAFl_D_JokucR4YzAiLchKeW32M64Vg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Configuración de base de datos vectorial en memoria y usando ChromaDB",
      "duracion": "0001-01-01T00:05:37Z",
-     "token": "1XbxceeeS5p89rBF_ZtKmM499XAG-M04Miqs8yGF2v2pXrzB1C3hfAzdGfeo2xNo4vvHryrzHam1zRUL3aaejoWcQluZI1eQT6xyxj0X9RTiAGMEeYsnUeW_djabejpa9J8qS7faa8ya6A",
+     "token": "media:5HmFCkJl1lOz88XIq8reEnRibS84FSE4xz4MCcWA9oaUyQdspTDLpo0NfgL-eBi1wmaRQrFFifvKuFk455zX2asANeputPv9nngi55Esyav-md7sLNqgm3lnajlc_kK0FrgkP8OxQo0r1A",
      "vivo": true
     },
     {
      "titulo": "3.4 - Creación de embeddings y almacenamiento en base de datos",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": "sG4vA450Y81iYcLBWE-bFJaJ2cSRIdI8o1xpu32xZ68zCRZ4TaBqpgPH7Tl1RwG8CmAYt9tZ1IXGW5K07BdsaDEvFFqpuKj9K3vU4cRplxr4ND6NwMnPn-mAmheTNZK5dxY5dCt7eCF01g",
+     "token": "media:u5ACnbK3EqEZL-JwpYHHPJAQblq8OFtQLg6r4UD2mFC0rZ2MKE9Oe-JbNNchHt_0t_W7mah3XnDhW-DaMLsU_tX5hvT22qd3q9Qn-8yy_ok0akOZjeTvBbueD026izyUKnlBIhXlXt-HXQ",
      "vivo": true
     },
     {
      "titulo": "3.5 - Uso de queries para búsquedas en base vectorial",
      "duracion": "0001-01-01T00:08:17Z",
-     "token": "aBh9KZps4JbsRKHAPmeUQ24dfeDKpllYiVKNpW_ti7QGQuLdUg2dwdJ6rZmW_56pa8u1hMsuVujzdWxX8arGmg-_T32zCN_F_8VnSuq40G6cmFMaxK8YHdXsQrH2FMFNMYJ1ejT_e-O5mQ",
+     "token": "media:op0z-3H1TmYKYnWByk-cxrkaM8AG0qC8J3K5aGAovj7pbFtpxx_3iXTfcIz7SHTDN7xTl7G3ZHiIh9ib44yMpjDBVsuNgCi2J79v_4zYvp06Wqc6zySkzEUU4HcjWtIBK2wbjoAMzjUHrw",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:33Z",
-     "token": "aWmZInyNdh_vULxzJ59oI4Y51_I-X-TVN3Ch1bo3kru0Gq2OI1-Skk9lwuIJcAut4KI4-dR2JSo6mFhtEIiZP1hr2Kr5ZdL_AReAPKoZAVvTGkkOSh11uMJrO4kOIK1dPZJadwnM5vYDdQ",
+     "token": "media:ItRd8HnkLMV8gbe3MZtevy9M18vcPgK6OYZe_3GWFZ4LIpbFeBg_lQSxwNCWLNxHHQ4ZOtYgSgbzsKjqg-W4C6JbZx4hgTsx8VaIxcrFhulbtKwJsIA70FNv0yb6KVUtAQx16pm0NDIybw",
      "vivo": true
     }
    ]
@@ -163,41 +163,42 @@
     {
      "titulo": "4.1 - Presentacion y estructura del proyecto a realizar",
      "duracion": "0001-01-01T00:04:37Z",
-     "token": "y8hZGK9V5nYAGt5k2liiRLTyxW2P449hdSy2Aj-j6ffN49cP7bfbxHuexeE6X9M55P0EEullyFh8KHmHTJviZoSCNBCbtTSlyoY89z9Ny5iJJPcjBgdU0uOkDVqugM-gy41-y4WxVsb8Tw",
+     "token": "media:AZN3B1EVu_QmN2IMznGg8iM1pddebmmtijaR2Pr8tP-cfoepqzNkXiOJ0oZHvRQKeXMBo5-P72PkC9lH0QsOrf8A6rws11dzuPgHFu67b2vOovzJBuW_BNyMc3pCS01Uvd8AUkwjOiSOdA",
      "vivo": true
     },
     {
      "titulo": "4.2 - Diseño y construcción de nodos y estados en el proyecto",
      "duracion": "0001-01-01T00:13:55Z",
-     "token": "R8m9pdN-eiP34Iv9qatjHZ7nRZCQRD9IKZnwiUT4Ot_Uamnp03ydoQj2EvXHOxvyjqg3qWL7NChP5pxPatvI6i8UZlqu2EhLUR6fXV6isI-Ag_aBNsr3q5fbEidzssA99z9GBZ-GPEGjfw",
+     "token": "media:U88RvW6xjc8i9FQxwRXpXqz7dQKKuUObdRNIhSphagpEbsQRQyIlA24EzulZoJ5RG14c8jyKXCfDCR1tZAJRYQf4kldFXtjSZN4PRPwGrVFfPTA9Tkj49bGbv2jkpbB-5K0Sk3T2OGFIPg",
      "vivo": true
     },
     {
      "titulo": "4.3 - Creacion del agente y edges",
      "duracion": "0001-01-01T00:08:34Z",
-     "token": "0YZDPTfiBM1D_6k3ZYSaZyFG6y8Ie4NgN7EB9scE-JCQIujXBe72vSqPqpqVw6sHOoncWrVwYUHPlyPWWzFZl0nBv7Tcw_G1MUEYLM46Jintyn2sPOIkttHPLt3tb45SN7X1qMwtxW7-wg",
+     "token": "media:QSbHkeAgwuvlvYbrYE3EoUeLauELgT9pzyi0Z9DgrgQSqoApWwG7KQfX_81pra5TCcq3cN1_owHYqiqk-dEiGlteTJr4fKv2mJnWnWm5Zsd9tG79ErE5p9aCOoZkxwfWcjC5WBfmprV2eQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Llamadas a funciones externas desde el agente",
      "duracion": "0001-01-01T00:06:39Z",
-     "token": "jqNxsmAtCbthNZKh8gFLoZWGMc3VOs2S9W8dbYmxcH3Z2Nn9mvRkxuL9BAp9lJDTuaMlXPitMk6E9mWJQ8O6iq8x7p06Cliuqnz6FWF2ccI9krysTkA9bFlpVrT3IUinN-3UXdgGIoHPvg",
+     "token": "media:fq1Fuvl7QFohIxiE469i35E5o9WJAM9VXQUAKncBcmLwApgQ6Z8i-cZzeHq6lw7HCh2rnDP1nlhGzvL1YS-iPqX4U8OjcSTU41T0mYVXo4bSAVwkZytnLcUZmT4-ze69GG0WIVvuS7TbGA",
      "vivo": true
     },
     {
      "titulo": "4.5 - Creación de API para integracion y uso del Agente",
      "duracion": "0001-01-01T00:07:09Z",
-     "token": "nCi08QyKRZ1HJqOxU2QudZVcxtHthCJlE4_pjEo4H-_uBDh72IWuwVuj6dtMa9IJ2icr0Ir2iOQEAYz_BKbCAlNhO3J2OPk-cww4uXh_V1xiCjFQB2NmEgT6By1glgON3C4Rg1O3LXJUow",
+     "token": "media:Tuf-oXS5hqUCRKhYmIwEeEzr1gCupcbKtx2QH0pCU0UBoXe6Q3iDJ7qA8Su_DCPQ_4Q9E7dFA74Syq_B49wfucBHok47K3bSGZtjbuTR2YpZEXj3jFhleW0s9iSyRi2qI1i469Rq42dJSA",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:20Z",
-     "token": "awVS0qehPrO3P1R-KoqGwS0VCBmGE7l8lUPuR839T9gP5JQEXZOi5yVwzYAOu43fuebWwuuFKrJGudrwIBqsiDa2xe-b19K_38WtvZUOm8zZrJyqLJb11h_CvcE4Q4vEWJtCZ0BD847Kfg",
+     "token": "media:_i4pU-R4on1SUDRSbTvNWesIn2ytBxJNj8R7KcByDqPO3lkK4HokgcL4BpP40XE8N_KG6NBdJ7ltqaX6eckdpCjqs8nZRjWgSKdRzc98ihobR8nAkF60UFzHMCjJcfGtDVEuE7ZNTtSwrA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-02-20T18:31:42.685173Z"
+ "creado": "2025-02-20T18:31:42.685173Z",
+ "pendiente": false
 }

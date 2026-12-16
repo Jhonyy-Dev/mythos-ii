@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenida e introducción ",
      "duracion": "0001-01-01T00:02:31Z",
-     "token": "DBLmT9CPl6E_SIsvlWJTZZjqfCdXNph7VMXpD_dhbsn2lCvmEa6W8B-aQNPiZ3dVGqu976i_5p_luuyqM1d9i7Cq_JbPavDAMiFsLnaFifMHmoXMBv1vDXYihLtMTcMJQ8bSTfMemf8mEbN7cew",
+     "token": "media:VYD2yRiSDpf7U8gBgxTY8CF8bNUWVSPWRrO4Jgav5Iy9ZM3B3OwYsOYp3JEWRpb13FhTVa8lC-geL-10ByhfOX6ABMWxTz-R8WC3roX9FIdlrk64920_iRBzQ-HTp4vAE5H6-skxgkbeadDtCQw",
      "vivo": true
     },
     {
      "titulo": "1.2 - Demostración funcional de la aplicación cliente/servidor MCP",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": "bdigBAaSBNycJbjl9MRBT1ksZVKWvw6YooQvqxioBc6kcqvz4Eb5PvXHJnYfteqcHFED5hWkNMDJ4-lO-P9L-MVnBsMcs01m6Qwgj4A9kTv0ApRTZwRT9NK_Wwh36OM-9iVghjtirsCeGoFC2Qk",
+     "token": "media:EFL_CRzf0FT1Wb4qgHwVR4-3TAEf01PNyrqIzVGDDqoaHAMoktxhVLpD0gbhaqAKk71-kIJy4uUuHZtYME8ghKneznNuWCaMxA7r_8H3ryn8p-9oG3hZ9dQKhdXPMJFlkm9FTAvllpR-dDkoSNU",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creación del Servidor MCP Local con FastMCP",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "jzJp_7KtuMYdwONYC44K-u8J4MdjzGhmVjaRP20GNUTrz_vzp4TK1z06CyXOIKCRqvfSJyagqjVJKnBEhX-riahjG48QDKm52PMMzuTJwawZkWslZGMNufMxH6yemXjywxZ8g_io2zg-kxJ-iGg",
+     "token": "media:2ZOBrGzkM2squd6a5gu3RDOvnnrZr-T_lILAjQTD1XtiADK65hjFzbq3k_5GnU15RgPYKVFXOZ7XBeUlD1hMyk7u6iff2DKbh9ac35i_RMvUHqbnLoAv3h8BJu8Xxposxnp3xaBOxGNfeTDbdR4",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación de tool para envio de correos",
      "duracion": "0001-01-01T00:05:31Z",
-     "token": "hVhrP0qUTbetMs520cgkQDHVwLtFl_y-vwpqfDGg4dO4cL5NYvtswPm2hX_RJA6qT-juhxQu8JV_PhPsnaHYHoJOX-ksXZOPsCGVTSQxejK33VcCYTJXd_GqgnyypcpN_4sMHijX5jUSpQJoppU",
+     "token": "media:Yn7gySsylp6VnoFsYouHXpkhAIblmbMZjxk2kNyboDPr_mcpPx7d5z-P8nx14-waPa1_0MmlOwcYgcc-wzmDOYCCggS-T0e4NNHlSHhtyF_h-ABH3-g2_msbnb9hYqKuTY7NTOUvOTeM89i1dxQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Creación de prompts",
      "duracion": "0001-01-01T00:07:01Z",
-     "token": "1ybJYPATW6rqAGmef0pnSHf-7vlbbA5uPqIEsPYXlvlw8CJ8vp61rtq6y2RvVS21HsD8KDIFlobdL9W5i_PalZKdvum7b3FIQvCWlEjVmlMb7DCGkHZVtm8d8QQl_jpjGHZ2EauKrz8Z7It1XIs",
+     "token": "media:QDJS43aELMW8wha7vzbRTARTXwYMZtFXRBmoE73ikbSTdHf-C7PmKKhHehl3PqWWy69O0NgR9ryC-oR3F4rzl2KwV8OgnaSdF2AzoptrepUvoPG61Hm5lEhxLHOaPVIjtlNgDRNZjgHK772g8sw",
      "vivo": true
     },
     {
      "titulo": "1.6 - Pruebas del servidor MCP",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "pwbqvwGPscgojM5PAC7UwmIq5qpmuvOq2ti5Z8PiEKsQye_O4IfF598QD9xfw0sr2BRif0ayTeabg32sQYOMJaE2fBmkRIntgAxfsg43-DeaWg1dQh8RR-tQGqaBpnApTRcP4oki6bGu_2Xy8Sw",
+     "token": "media:uUq4mXHoaal46Cujqw6wIlywG_74NTlsIG4zlueRHxP4uA7-a21MdRtbqYAK_2heRQwSyxk96nZpJQyOThp91a-4DQ-W8jjrg7TwGCkoMg1Vk4lvbKLMhFFXbFYtMxrFr5TpnI_UgL_bTkCfYtA",
      "vivo": true
     },
     {
      "titulo": "1.7 - Conexión con Supabase",
      "duracion": "0001-01-01T00:03:42Z",
-     "token": "wFpVOBenwgDxhqM2OzjlkJavGPT1GnVJcHZ1D07tHqvjDUGcnCXNo69GMHU5Nm5K6ZmnXERNOCnHLewgks9zQMiMBSjq8yIwlfOos_DezUPrCj3horzglxSkYlBdHFyACP8vK3bfcqPD0tJjG4E",
+     "token": "media:Jn82-cvS-bnPVCpFrWJkz-acpd664WP7uhMFl1y_nVTCGcgOpxmDHJO2ALAMzICrwTJ2QCI7k6H369SAeBJ90TOClIg1k9ROmbx6Ndie2JATguXm1dQDsSGagN1IqUVrQVWEA1xxyHaBKuNN_Xw",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:06Z",
-     "token": "keQE7Baaw4GeTRsudcJJ4j3Jjv1UpbpB2G6lRiwwAAPO1D9XeUa9sjy-dg4oZvlHZHvlnQFAHBjzixFYotjJ3PhXDtWEcgI0tcRlWMfC6RMKYCzYB4uYL-e68RiGS0peBxQzMbXUYz-mugH9RK0",
+     "token": "media:ysgISluzjIAMZAwPPSL8j1uZQ64FWpaPyKK4GKuPxGWJ8xPcr6BtRYYsV6fgpa6k0m8YUbEl6QK5TVdo7BbIzjJQUuJGzBlzvm8iGvcO8lV3diXjG-_yHHi_wl3-rXrecyOZpUj-BAnnZbMBuKU",
      "vivo": true
     }
    ]
@@ -69,37 +69,37 @@
     {
      "titulo": "2.1 - Creación de aplicación e instalación de dependencias",
      "duracion": "0001-01-01T00:03:38Z",
-     "token": "hcb-uvqLvbWVRpHLDIrs-3Bkj4RyTT8unSVO1dCsiIpPjj-kPli-vqpXs5lGk5N3vcSaHNjbz_8HKD5KusPBhqXxysdVV3mX-1vTAXkWLO8S0p2NRUorg_92v_0y8FGsx-VGhUmbvdFSEuu7n-w",
+     "token": "media:d8udvgsWkoTjOjs6dNCMUPH97U_hYtgCvbubfz-c-bOZVzJdqqzGgrlTtOYKD8Gc1eTVAn0JtL9a2r3wQCjkIXoH-Vt4mXWB0955wvCRp6Kzc3XnFjyMFEMubBGIZHKYnmbi1dRCkX-cdc8gnY8",
      "vivo": true
     },
     {
      "titulo": "2.2 - Conexión con servidores MCP de Supabase",
      "duracion": "0001-01-01T00:06:38Z",
-     "token": "SeElYfuPworPrebrHQmRHk39dedGSKRaCX3O3NB95Itf9tRgIZNuRAJ3mF5wGHQs8GFq9inqKqFIWrbZ9yYOOixXJUa1CkLz54M3-EgJheLprX29VsJdOdeZLVsn2hcUIVq0W0Fs9aW1UX_gu5o",
+     "token": "media:UopDCbSAn52Gl4o8iiRdvLO6WDTDiuAFlTfiukdOM2Bo3kOZkxEp71Kq4ma6Rc9IhvGesIIDTvBvm3umvO-kEhyiCqYZ_PNORxoZfpm91fa4UzBjpejJQXJDoiC5fGX8X-8NFv10cf-uH3BQEhY",
      "vivo": true
     },
     {
      "titulo": "2.3 - Creacion de agente con Langchain y Langgraph: Estructura",
      "duracion": "0001-01-01T00:08:53Z",
-     "token": "LMyjX4_RmLQXJ3L0zyXeopIKTQIK3yLNh5qHmpsem35cNdkkcAO2fUQWHPCQUrv1eGL45qJfJzxryNP0XvssClKNeOQ4jrIrM94pJEK4plckg9txG-WYWkhAVCw3q3hIuHLWePfFt8v3FQdj6_c",
+     "token": "media:URmM6uQBnNlRm3VN3ZbuBv80kDkwTDzBP82wr2YDrb2QOFAOL1CIk7TjChYbrmIIeJOvWM8AqVnTeyF_MQa-DR5-WpOW5V0z2Iz4tYHnJBD5TP3M_vf7RSFd2LF4yPiGUQ8THL9P8azwt-jL_y8",
      "vivo": true
     },
     {
      "titulo": "2.4 - Creacion de agente con Langchain y Langgraph: Nodos y ejecución",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "yNN1bOrjTPOC-laqYY3vmNBNFMoo5EnHGq8n0J4K2XJ5XFfSa1fVJIDrnFZzGfnhuU5mtXCs6wJIRuj0_bJ4_axeqN4RMjeskmLgZLIuZJAUsTABYnlnqfpT-yQdaZEZAgvNwEpapX17AwQHjeE",
+     "token": "media:Gm-oK8F2w9mik9dIlTxwzFhYHb9g5eRK3ilfnmDECuBq6Iu2CuF8cyG7XbA_mT8quO5fO7Jk0JjGTFlWWrdjvvHGCvxC5YawTqOfnfimb3shicxKuYHWzYgcfDT0rgzZOW8GVbhwyJl8buslkCo",
      "vivo": true
     },
     {
      "titulo": "2.5 - Ejecucion y pruebas de llamadas a prompts",
      "duracion": "0001-01-01T00:04:32Z",
-     "token": "mcJ3WqxkkPctZ_Vrz264UK1EuM9MPPg3cw0IiKDwrS73MrSUzyyNCKKPvOyhJH5JzpeRNKX9osN9ppvOMgOmLWNJtoaF60UQp0ttb0s0RU3GOumV_WJpEiBDxNtExFk242oPeh17ZP55ezAjxvY",
+     "token": "media:L1T42YktRLgdDV7riLUf4-95H523zXSlLaHjZRCRJ6B7giMiULibQglg5n5aPEhxCTjqQqQ-CSY7kyYHoHpyAx-CqDMt0m-gujzV8pPcU9emUHvGYKLByTfwkpdDUREYLZuZY64pNIQq_icffZY",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:40Z",
-     "token": "iy-QnNb4eX1u01As52-kUsL0FaAvbLqh3cHH44G5cd0cEd-_-4I67ABXJtlabky9kvvx2NPcpi6qbIYWm6-d2PY6ciUV4eS90suCZ3PhCE9eeSUD7bet72Ui0Wwtp7RaL_l8W2VDvGbYRzj7eSk",
+     "token": "media:WZjsTW5-hHCplwJHsRMsjGkFvpuoqCFuN7pP2K_MiwDscNAt6ZLRteXKlTWGVANx9O8y9HlYobFcncmZXGV7xLA7r01OcYHgSQ5L_loKrO-MNTgZHqkl2M6wFikwwMO9soPmUHEkEptonJkFDzE",
      "vivo": true
     }
    ]
@@ -113,35 +113,36 @@
     {
      "titulo": "3.1 - Autenticación entre cliente y servidor MCP",
      "duracion": "0001-01-01T00:06:32Z",
-     "token": "IvxlMdlFjA_JRZzhjE0Rq_Z3FdUMN4BcyYRmgW07TbiQdhszPwxNwElfYqslKu5RjilTx064Ad7m7yB5DFqrxpFig98ogEW5mLGs4g8yI1IdQ382aMnyDSsMQjP7Poh858Z7ThY0m3ugX_qV-3Y",
+     "token": "media:15fAbKysRVWREhiwRJXSHRfAxgFict9-9Zuez43MDWtdLsKxUxnvP6lHm-cmXyhqk_GYCwnjDyO0qMTbsrzjRr9AFavmPQ7eWuYfXk0QN9DIYWFUcuO3COMx2SrjiVU6RP_tkWdYk7eZFKC8Q1c",
      "vivo": true
     },
     {
      "titulo": "3.2 - Preparacion de aplicacion para despliegue",
      "duracion": "0001-01-01T00:05:11Z",
-     "token": "HssKRUFIcRthvPBbtgOQfqsPnrVQvIjUQG2e_wgajo0e5XAzZsJvRVWMOwIrMJDExidEPGuME6VTYl9gJ5wBnIW8yu4N99gqM5D9nOUMh-2agaOZXde-H_ZF5t2eYuoSSERpxNWVKOLEG0OkIxQ",
+     "token": "media:sByEkBjxa0HFO1Zyvu7AJlmXfuNQwO79aCTKsZU9FWmQ7XDfRhsb3V05-qyiho2JuKeY0R0c9mYGGGMa5Rb479Dtb0Z4saWI_tOlPaZlOmBjE5YYZLQ80Fh6XLNG_Evgp2MSaL_6T9Fre_EpRVA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Despliegue de aplicación",
      "duracion": "0001-01-01T00:03:02Z",
-     "token": "GyaccyB6weSHX_Yq4If6luU64EW02aPIlhVeoVy5uvevVEmVSC2hFq72EBwu-rKtpl9nhTCBubsKsgrbAjoCRephhkMr9Dhp4ZdJRIBPkff6RgV5iVSyA6ssSW4ZgFCpwQ-HahpXMN2ldNf9XWQ",
+     "token": "media:b9mUgJ9ilpBmekhId648NEdB0FTJPkXlb7_Y2TMCeLj18Cu_eNnVEfTLAVB-FhgGYPVe1OVK74KS-p4HT-8s7qS_-eawt_Xb2VySoYaCpaD_wLVTUWyXUu3kmFB6_RsFfeoUIFkfTHUIH4G7Ptc",
      "vivo": true
     },
     {
      "titulo": "3.4 - Pruebas finales de agente MCP",
      "duracion": "0001-01-01T00:04:52Z",
-     "token": "kgKcLgasN7-Tf7CBLEcV5skxJbOGSvL_CBvkY080SIaBYSPgjYWBt-vyNc7IEAqrttvIrDebDpyk2Tr89gURL2cjkG4uEOlaTmzebZRGDkmxXPM7lKq6ETAnobU9iGYiBzF5TgJ_zSgQcL45Czo",
+     "token": "media:P_PfIz97CoFo_DJn-gyWOZE2y7ocZ5Iu6mPlyIDFE1ujb0AaA6z9DIQdDfHwhAA_04m8Sw33Zb4TqHA29dUJ2f54MPowt6yM62v_BFLncQ8Sh8LmhvcmgBxUCbvhBvw4EmYqKvqmMxicE0E7jps",
      "vivo": true
     },
     {
      "titulo": "3.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:02Z",
-     "token": "rHFbUgMhbcytc5Gc9fMrEsXYHGNFhU_aFj18rvnmJ1gcAGCqkzN5f9Ei5uXOdEzwuhRQRpsr9Q3K4EljBku1oSkifMFS337ZuFaLSDOCrq2Q0n7_C9rT8xyynxUqXVcjGoC9f-bEbKgWsSy9cnw",
+     "token": "media:AnhDUeCijFQMcU83mLg1xZAB7BEQFMPg9Td77addHj13ofXI0PbezXjk0gD0NOFvKsLmiLdm8TImsxr8YCCAMQ8zoNVDZ7nab9y0wD7IqQyPKXjCkK7OkQyHH8egl90hTR84za7z9aRO6fC21Dg",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-10-31T14:25:12.898194Z"
+ "creado": "2025-10-31T14:25:12.898194Z",
+ "pendiente": false
 }

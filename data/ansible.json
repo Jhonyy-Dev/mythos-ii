@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 -  Bienvenida",
      "duracion": "0001-01-01T00:06:39Z",
-     "token": "lP0EJpxWEzV2SCYF2OxzH6XbS813tVmDbJQjLp_ndjXChCKoutCdIi7x4pLlwH_oEURLvGAdcx4uf9Nch9ZZZzEWc4yLughaiOxjR3jCGIGhIYKbD1xQPgddw9z_UsBSgOe_ooBOl7w",
+     "token": "media:ANYoFpFXpmH5QfqwfLVde395c9HXo6nbExN7b0oiv2-WlbKz1mHpgYNZ2uVOHJN3gsU3I5egRs9rmu8J_rEOvPDo81-nHp1LTWCGTv0Lw6t9OV9blbie-cRA9OxZB3Pio4nN8ghARt4",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Ansible?",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "1GJAxaMv1OP10hyKfgjyOUeMkz5qREd09dQluOWvJTwzcobarisaqRpKN2i6Y2Sw4djjewzoztVVNXUStjApgB-tpNHUAFb3vdBID0ynSB7g9tREFweeeUeiWXJ5rdVz401LjGU3x-0",
+     "token": "media:2u3_Ci-HSwJRnp-LBixNzaV9Ux1uHKqyxIre2vNHzpUitOPdyedCp81g3VSxaHpWl1zn0yok-F7di3dXOy_x6EUu1d0FJvzGsJa07WcbMO1IGAFyaXHGdt42K_Nfx_15GiNp23arSnc",
      "vivo": true
     },
     {
      "titulo": "1.3 - Herramientas para configurar un servidor",
      "duracion": "0001-01-01T00:08:08Z",
-     "token": "2PvQ6h-ss12Dwi98Fi6ajJV8Opxu2dqYagNgRgEmCM9iio1bNPaLG312MrIcyeElxRfbgFlsroroZ4yXPXcWODXFVbp7psiCUu7eMxkn8TfxcWa2rw6VxrpK6fteULfG_FxsoF_pAOQ",
+     "token": "media:kPteI7CsKw_U58FAe1LNKZbNJu4iEDZkkYHSf--SQxstqO3v3Nt-E21qzRucJJpLgtFwg9gOptkdTYE-NEZGloYWUWpFwdfx0SMUxh597I0mockbEZnpkPT1wL_lo3qY1FsYgcRTPY0",
      "vivo": true
     },
     {
      "titulo": "1.4 - Implementación de mi primer servidor",
      "duracion": "0001-01-01T00:16:49Z",
-     "token": "NHh6tPqip0naK3guqCJ6mDsr9XhrnlW_FEAASwoPNbSwDBL8O5kbln257FN0XPiYfNi14qj3PlFIzQGkwHYlSdE06Nq1DOQPegX5AcSIQR05wV4ESqE8069w4Lm8ZQY3Y_Kui2SfsqQ",
+     "token": "media:Gez5UE5WvPll66w839ZFH6MSsiuHGuy2vejV6JES61DmawTepwf3Tb95A2lOyjwSKsfHDlQg0XqIek_Vb-RHcAlZJBK1vHS9G8wztXmCsFMSeYvkozBirEUQBJ7rsYy-f_Wf1gapKPI",
      "vivo": true
     },
     {
      "titulo": "1.5 - Hola Mundo en Ansible",
      "duracion": "0001-01-01T00:18:20Z",
-     "token": "0O7nx01eq2f7Yo6-OvYRGh0SLsJKJYXDZyXh3i4BFalgcZl6_1C9ftqcok4cfnX11t6MeiVLJk7vTxiw_caRzpOk_UiMyV_XZAij9yWaSjRu5lBX99IFCVM1GY3MdB-2ji95TQIgR6s",
+     "token": "media:iKT7CtDPxWytzJ2F4bnlPrjGowOvkzlD38iL7-zanvO90K61BYtqrj6Lfbob73wOn8InjtqpmF62ZB4u6d_hqt2GvwojHI6iJTDsO6BGIITduxhq98rj1jlMEy3VoSVlwLH07yhsMqc",
      "vivo": true
     },
     {
      "titulo": "1.6 - Demo: Vistazo al proyecto final",
      "duracion": "0001-01-01T00:09:40Z",
-     "token": "WQhbJi8kBykD4QHFg-_8lXRKKvxL0_vr5SJpCWD6i-59ViUjjgNfkNSmwofhPxV81UK4Am8VjrjjdVg2zYsLHBiKekoRqkWMB4PoSaOhUJYmFN2YRXAyDRtvwTWPL7iXwMI8kzuf4w8",
+     "token": "media:Yvt_IajIDkysNDS-TxcLG25sGNKPK8ttfKZyc2LcoodjhPNOI-PyR4BO0aAHKaaxlGSMD3DmiOGJaH3lzRqWcqzcAQC1NGvydY4nIC9xXyzgCSnQ2KYjoNeWumouNCPZLXSI6VMmowE",
      "vivo": true
     },
     {
      "titulo": "1.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:42Z",
-     "token": "pd3mkY2t-R-XrtZQUXVo8ewqpqovFu2IXceoIXQabamn8BiW_9UrK34AQGpMOVrhz1czUyl6882xZZljeq5P6TM5ORZzH3JROwhrhgAW3sYtNHtqiyhUnR6mT1AAse56L6xlrh9jsSo",
+     "token": "media:uG8OO8HAL_Eu6Zqz45umfDzHoNEaBtyKdM4hQCYZ_9qOMZxmX5HQDWRflDITTNpIi4FS-QiC6PktIaxAmUxZmsLgnmjfrHBMLl_h2VbGgomw8-ra6H9oySWbKY5A3dz0w5XwhAPov1Y",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - ¿Qué son los Inventarios?",
      "duracion": "0001-01-01T00:09:23Z",
-     "token": "QDmLzrLOS3PTuLkIlbD-46YfCKrfMKovshMTR8WA42kvbCbPWOszC_UPhAgH6cjUrRjjpAORjCLlJI2yGSFmLyN6UPSTU7dKi9R3hndgKEN5iazgeT6jct5WxdeMhQQhsRXhCNtNRjQ",
+     "token": "media:ryJarvSbhvHYHYWwHZVcn7AuR74JMfzhBpoH_6Y1GyLwsNYsXoqKHBjrB2SCITbxWSGR37Ld6ijnul8X4Nfj4zEJqCwqP389LDMAHb8lB1ECthrZ2_nmbiHCcJo6HNoANoKjgPYAtiM",
      "vivo": true
     },
     {
      "titulo": "2.2 - Configuración del Inventario",
      "duracion": "0001-01-01T00:12:03Z",
-     "token": "g0KWQeh2YgaOfkJiOOqDp6FSnHljIACK0ZswWz69n4BmFfTtweGsK21b25exHLPn-VRhRIxw8iOacrX4G-nH4RY_Gl_oPs_dI-jJB9RtF6Z2hh8VpHBjfuVSbCzUV49uStjKlnYPdT4",
+     "token": "media:AjAHKQZHnw2bwxFzkOA_gVJPcIhs-r4PrTeUC40ra7E7D22nDmgznv18Sx-bgqeQIMh_K2LJKdrbCWe91DIlVPKpFu5Ism5qmncL7afwDDVuXA1q7Os16fXzC1Esm4pAMlKgAZZSc8M",
      "vivo": true
     },
     {
      "titulo": "2.3 - Comandos Básicos ad-hoc",
      "duracion": "0001-01-01T00:08:20Z",
-     "token": "msbxu4dHhkIIYJqsKXGk-ESvtLu1iusEeebZ0Hs53aJ8uco7VKLK878c3ElcimYr7ETJBsobiTNWHHLphGP7TnZPE9IwDsyJVyENgrgI8uijqStXbL69jMpRbRbGjY19-nTEEZuQpb8",
+     "token": "media:_VKg0BMFgyUH5P4F6rTY97sEOjp7qm6xHDVNkLo_jmzFeQdJnWUxn60RpnLKLlcU3D50a0IeFG0cYmWvdAvuBe4_zzjEMFzmAkfLnWWd1I7BhaxTwMcBl4o-owI3xP7mskrWaTQAPwQ",
      "vivo": true
     },
     {
      "titulo": "2.4 - ¿Qué son los Módulos?",
      "duracion": "0001-01-01T00:06:19Z",
-     "token": "gcJoaADx2MSw9hTFXFRHN66XI-0OxkjAL_BIY6Tv--TgYrDbEUY39xM6jTLI-jBzJP0kYDy_JLtEa2CclC3Tiuv-uRUVCnAU1A2diDm8yoAWb0jhFp8aajBlJynlGuRS8xdk6mvhIHU",
+     "token": "media:RkvnOuWaQLZCss9Q-1trIf-bX_deo1GOeBiCg3cDnMv-q53kUtnLCIagNsuBhBPT_zm1ZmGrarmFaM_tMMc6Lr9f-pG_uMdUSOI8MuNyMZqaLwwLXPltc-jBKyD3Y7t-J27Ui8nhonM",
      "vivo": true
     },
     {
      "titulo": "2.5 - Ejecución de Módulos en Ansible ",
      "duracion": "0001-01-01T00:15:16Z",
-     "token": "s8IuaZZ4fu0xvE__QaPL1u_CCTTLsijcr1JlBSA0RtjiD4pPN-PKoict7uImAVjFn1G4AsJDx1SqlO1zDaBOKD8v8kpAPVKA5D-jU_1hMlA0MdKLtqOCdXnAV0EDDmWjFurCVyRTh08",
+     "token": "media:KjtIr5vZDVljSWzO5E5V5c_aHisLIUzP-CRlQY3LSlIwYXptfVq1ex9kPjMhNS30PADvk6TNn7AZbiPaWqW-i6RSjnM0eej4FLa20mUeKeZyRWd9gcTUaA80B83_a4ot_sg48ntTbeA",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:45Z",
-     "token": "4-TEBjp333b40DxrZxeK8hnm9YVXAm_mRZ6xpWK8mUUu15zI-mITq0Z_KGI-6i6zMym1T5iAM-LlQPDN44YwIGVZEbQ0yNT7frP2hjmzcGJ8rscTpTeIt4g1cFjJ_eXsVR1NnYNrqgI",
+     "token": "media:S3Mlf8Y4Pc90atJkUcPfSZLqaePwuHCSnB8U6K0JHSxQ0iHNTDpk3-8jDlaFcFPnr_9JBhvMptUr9WVds7xA9N2-HtqvBj6U4Du2yxVZ6DdPA4mVvuhoUeOB42vFjCmfRDfULx10hL0",
      "vivo": true
     }
    ]
@@ -107,37 +107,37 @@
     {
      "titulo": "3.1 - ¿Qué son los Playbooks?",
      "duracion": "0001-01-01T00:15:16Z",
-     "token": "U7DVLjbdF8ITspeTI2L2kAGG3I5-VzsvfJznus9Nbp5OHgXfiqNGe0hpEDX6XR4BsFxSUwswGHE9YxLM4g2u277Xv2fWqrJ203PJzRSuqKlWKh284pyeXZRbihipPHN2qFSeoalVhj8",
+     "token": "media:_zl1aDuuW0kpUYBg-6_92pydzCjNtj_yAv2Z9NFgXHOn0nHkZrDIAlg08-e8GW6uo0TbPrPILA9dnvUbw87Jyy1uwfiFnLXoiUNpWYFR6fEzm2-2pJhrgUWWGE0O6NtIp0zCt_9MoiA",
      "vivo": true
     },
     {
      "titulo": "3.2 - Variables en Playbooks de Ansible",
      "duracion": "0001-01-01T00:17:31Z",
-     "token": "dgn-fdp8EjSnA6TieK0PPBv0nYT7gVuu159blIdgOxZP1OEHy1rv258uOzkicF3GMjSPdaaW_rUpKGzXEikBzIz4BHHvQngO0EmcK2bfnHRI4oh768CCcOAQNajByeko7VETaBrimoM",
+     "token": "media:PuHVy4lWU2GwZgpM15ztfAoYcNLABLEgA1-r1bmdhE1u0WOPoV9w389MKIDirXgqiE3iq7755a7vEgkKzQW3V55aSWCoByVSaSVAOgS-b1eqnsCLsbsGXHVZ1mKSPdNJkFGs3Db2BKE",
      "vivo": true
     },
     {
      "titulo": "3.3 - Roles en Playbooks de Ansible",
      "duracion": "0001-01-01T00:10:38Z",
-     "token": "WWU0kv89dwbHOxrlhBzhEOk9_UkZr6s6V82GGF_zKn0cxrtI8X-AS8lVrkrbwZI9nIhaW2hNGtX3Njh1vxnzU4-BwzdmQWGKSARmRPYOTVVLPxcE4IQ_aQq2aOSvIzKVh3tv4WqM3tQ",
+     "token": "media:eHe-MwBFAnvu6xKJa9E_OY8ZqJ3AvueGvVngjQPsoX6jZYMyAP00SAvFapCbQ6_viO-lxL-53Uigx8mIg6qkfj7B6WSeuPIs0DH6MQE0M2r2Sn-85lu1DumgXZr8Q2jhGxlpDQka2VI",
      "vivo": true
     },
     {
      "titulo": "3.4 - Introducción a los Templates",
      "duracion": "0001-01-01T00:07:57Z",
-     "token": "Mus528lpxbPRH91-H0USwy1qnL1PNmbMq3VASz0le1_Flj5SH2vQWR3CRPAFfQfY041cHifaIqG1fIPfyUyQryyIfJJ1UEmeg59cgwemsiV8L8AXpCljXlEKuLfjjGxkbE7ZgrG9fPs",
+     "token": "media:UG7vpxs20uiZT6Gdh-uLDptFQfau9dUk9APOiTIO9UOYGh69Y5LXHa9_aw0ggq7nwlyyoxu_REKwb-MOuox0mxMMfbKfE8Vxw60K63PiIccO7GIy-rvjSTWConXh7comMWk7izVxz-c",
      "vivo": true
     },
     {
      "titulo": "3.5 - Aplicación de Templates an Ansible",
      "duracion": "0001-01-01T00:10:34Z",
-     "token": "FhfPUpTER-gt6q-_ParndgilyyAZ8dIdjNcoJRnn8tgws7k0e_S7vT_RXYHFC93swSmmPLSr7oWbAk-KTPkz0Qw_tlZA8Rlh8QI_5rTH_wiYBdwuTgkHyV4rPhR0XOcs8a1sqBu5vi8",
+     "token": "media:7ltfzSjwjk2spmtWBByScSZvkLk3NGqcpJcOzKirXhhX_me6NZDs3C--7oPlwvSYnXobCckLS2DXlgW_4X8gwTOR5sbok_vZ4LBtC3VuX7kCX_8vi8zm9lauY5GxndrciSUZTouDK8s",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:02Z",
-     "token": "0ZkriAxuwoSeLhnShBKLeukv1hwTpJvZVU0ffDcdz_9y5i7Wj_ORU9kRMnzy2xzHtuiNSYf3Z4iUSJCIKawPOZJYU6TzsSQOfNXC89dH9AK6m8BpL-pA9ckWkoOrktT6YJRDHiGcU94",
+     "token": "media:gbz9qTZjcNscFRHDukBna84fBtz9bbpbny6OnpOkpbDEyfpzhaQw-7FtkgoV2eLR3WQNtE9WBQ2eidKiYK1Tyv0BQd8Fko25w2q8GYeYfMv5iKE1u6u5P6pnahO0HahXG0Ytd3uKEVY",
      "vivo": true
     }
    ]
@@ -151,37 +151,37 @@
     {
      "titulo": "4.1 - Handlers",
      "duracion": "0001-01-01T00:13:44Z",
-     "token": "mIEP3y-SPHDJ6R5RngHiRNXUWXQjk2nldHtDhcjkp_0-DZaQdw9-sz7Dpvy1Ah8cBM6bMbw6diIy3PELgYSnGLzCl8DfGKuHWFBzLibZxCFWYxEcZCwA-6ACG1PTVtRiZvSgCUdW4e0",
+     "token": "media:R0Edq8MaSfMrUintwrm-nk6BG3z1jYa90neR9rb2ScAOiaO0NYH78O6AV_Bg2tIDq0M9Z8-oYfsQ3Q_9mWJZ3KZ0W6fUc4ljP08v18AQ5mDXnZBjNw7cZQKbmLlL2O83fhem7vNpGPk",
      "vivo": true
     },
     {
      "titulo": "4.2 - Bucles en Playbooks de Ansible",
      "duracion": "0001-01-01T00:13:45Z",
-     "token": "xF5TRYY41OQRNDRxLDCNqPz67v2Ku1-30VKu7x0Pj-Ci5biPBiLV3GjDiZACNlx9t3tnB-mGGKAB9UzfKHEZ3zZzEUxWY0QRPqEbQ8nipMLXzXvVJFHz83prvW35EkSap1t7O4s2J_E",
+     "token": "media:Zzj8jUnz4F6zEuBqGemIk5MFyrkr0uOLqEVIVesu3SfoTSlNqQbNSzidbjZO5S-j5YOMpqOvR82knBHlIyMtCb2z-ptkUfmUmjT4wncU5-gDPteyyjBlm-PBHpAqLzsM3lSyezGwVac",
      "vivo": true
     },
     {
      "titulo": "4.3 - Condicionales en Playbooks de Ansible",
      "duracion": "0001-01-01T00:10:05Z",
-     "token": "S_ADuOAV-S7LcoR7sfofUzAEnZ-HGcW-xPv0S4OANS1xoNtEGCN0-rrHtdcSVTL7hpru9opGbLa2Fx_XhxQhjsQi199LSbMsD_7xD9tSB7kF7hlKDgsuk0W-eFjCs9Qpb-qM24IrY2Q",
+     "token": "media:39F1-AhOYGWFJqs-ntB3SVyR2QSB4lBquo_brOYjGXVNUS5OppHpbepNYwjfM0WP8m-pcep5J1fnwlOBU6VQRoP4XJQ8sTu06I_I_7mYx7xLle2Svx5MA4bzYcsrq9VVRsn_BXUSg80",
      "vivo": true
     },
     {
      "titulo": "4.4 - Outputs",
      "duracion": "0001-01-01T00:17:23Z",
-     "token": "X_km06BdtOjm1d93AGT7f6qQSqDckf7vH14T66DW0V3KJllWvMpCKcwQOadIg1PQTc7BHwp0vE0U_biUSU1D-CkElBQ1HaeXcAG21_Xe4gQoDvwDvzbFOoAn_I7oOSzY4NnPyXHsc8A",
+     "token": "media:moUdOu82NdZQqXAYwnolCOxSquxaM_TF7C-t3mvow0dIYpAMhlKfRxGo6DewjVT8--5PKd4zbH2i-NLGTjtPAtnh91L6KCvhg-X6nqgahtm3SnzYFobC6Aoa3H2e1gAKuEIFKvWZyKc",
      "vivo": true
     },
     {
      "titulo": "4.5 - Vault en Ansible",
      "duracion": "0001-01-01T00:24:26Z",
-     "token": "TbpNzuYEM1KdZWwV_Xp3Pim2JrOGa1VMSfzMA9FlfLGWv1r-V7QaxbgAXZHZLsOw34QM74qnxieeSuUv7gCgdV9jpS6Ta05UUXApvLv-dCcjbo1u3py1xnZVf8d12CG0W2ikO94IL6Q",
+     "token": "media:gDfTTck2aiEqt-Syu4UYcfQer7m2J1w-InTeLIWVwvH-NPmfuI4UJ0YD34JTebGYSlw_6maHzSZPSw81oPOEJOYjaXwDJ83oStEIqyhPAKnUxz_AlZF85pTz3EiEsnLFKOYXFK_8mUo",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "Cfna7VMnvrmf7ezFeu1UdmnLl5fB39mfzk7KCFlS4mI5Vb9WIA24rmyQTHaAZmKJclfY0DPsy_qcRj6K_ACLj1TEZp9fwyS8pCqxWgVsSuLizZB0kdMr2nutWQLWgArMbyW5BKb_klA",
+     "token": "media:UFXGsZFqogWQSlRVPxcv67XYZfCLKxGYe9uuOiSV-ZcYqid1iKBbOz5DOe3cS5x0SNxEMd_H84VPrpRGhpE4bJT5XcIY8aR5S_Gfhvb0erCv9msNT0FzHJwM4a0EpYFyhl3gV6wRmnY",
      "vivo": true
     }
    ]
@@ -195,41 +195,42 @@
     {
      "titulo": "5.1 - Diseño del proyecto",
      "duracion": "0001-01-01T00:09:16Z",
-     "token": "My9qy7wPJ6SKQGdzHHW_fEa5eJ7rgwlDk536FTdFaUkYM1BGjUXTQqQRwz2JQ_Q83K4S5CeamlR7XZKRTO0aWWZe3VQPDUbFR4zip8MFEsgsulPJnlsa12HTDau7SQGZlRXJXiHeYkU",
+     "token": "media:LByB-3PlzlWhDm-qp2bn8eNFqGT_KCfDkRsqUjij2gjW_UX5-lXkV5GnczfdxPASjb622aOtjS_rQD3_bT5vHulLiOCUmfTmBhQm8JYS59Kn1e9UoN50EjEDXnIg9YzXUT7euvsYwgE",
      "vivo": true
     },
     {
      "titulo": "5.2 - Preparación del entorno y playbooks del proyecto",
      "duracion": "0001-01-01T00:25:21Z",
-     "token": "CsaD-BhRXVNQP5RXcyMV493ovAMxHj9sMEOspTGoU-u3vOHjrVhVG0bTP59_ZxWoE7bGeVNafGLxm8eRh2TezvYO1CAjdvu9LJySVD1lmUWm_9MNunskraTXH-C9Bynspym4rlEefK8",
+     "token": "media:FS-e_vip38Hh7CLOGB95RImI8XXEaAyzAd02nD1Smz4zUhNxslPtpLsV8XcZIu-s2WB2MuP_e93CJx2cKEbb4UfHHPiIm98w3KtCrAnEx7f8hQc0mmt3KRtyIDCnWwRdsaDSabwGRUQ",
      "vivo": true
     },
     {
      "titulo": "5.3 - Despliegue de la configuración",
      "duracion": "0001-01-01T00:21:50Z",
-     "token": "wCLkBBKIE-hhnkBAbuEUBXbyIe5hCgjSgBj9Vt3phBmLM3Vetp7zYy8cAk-ae5RMHcrMzkmwKfcb7kLjnTT6ukFLefUhLfZCXHJMv3t4wSRWYnsYLdR96Sjqsx7e9QnvCQm_pPalul0",
+     "token": "media:eD58j3Cn9mfgd64MdpGRtG-qj7mSTkqpIXF2OJ5wslB03p4q9H5M3kEFErwsRzIC81Nuafz-AeaP2rAbk5jsOPE-cnu_vp__S0D-0DyrEDozt85Y_PeOdul1Py9VroD8quJactzaCc8",
      "vivo": true
     },
     {
      "titulo": "5.4 - Optimización de la configuración del Proyecto",
      "duracion": "0001-01-01T00:11:32Z",
-     "token": "b3acmmpq3XTqm-5eE40m4VCg7h2ywqI2cdCc2r-mbq5gRPlimisUvZQLX5iEz0ePe29hZU2EPa3H9kq0-M5yq9GadTCKSoae-BtlFr9bp-afpqAMaw3xb04OFt0mAjGOoJcpRTv2JTk",
+     "token": "media:LdI4MLWM80K2axbUAhk_3b6JhrcPi8adwhxFb9u7jYX78k91lhJTnbfX9ratWBJzFU21BM3kx-jTS6GKoc2aUpcMbgcMMcdaAIg3JpQ_ilCgIzk6jOJdWY74IrEYO_TD7QuSET2Kwck",
      "vivo": true
     },
     {
      "titulo": "5.5 - Recomendaciones, consejos y despedida",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": "5TZt3QnlkqMQqds-hFJFJtUQ9dff8W9fxGh_kK69Lh7StXUDLflrH9TRz6mlA1ZfgWXbTAtCtM5G-D1st0o8jAAnmshvBdvJeZT_ywRsoy7EBnQus1NSO8udTlbSuRG9nXF9GYrrVA8",
+     "token": "media:B54d1JP2LGTdiLNbOqAn-SELRHtWk5lvYqHTwr6TX-vy6qDugPqlZHj13ChuKFsVbueuWVgMW2AdbLKUdSjGMB22WVO3LHadPwSyTDxyzgWfCX-HuoqaY7kWkmsqXFcKaPoaflS3CNA",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "CT_QfnRBfjTkAuEm4OqBlJdybF8XA9H7Ue_vOX-9aKmYnyrZAOMCOBcqOa0O6wuvY6KWbHKKSkkgi0IyKWvS0dML4TtQ7kvfxtgIUsaCCrxn4RmMqU6TGYsYpCWBY8rxg-QKeZGndXw",
+     "token": "media:meCLm-uzNHfLtJrMmAnj_oJNoDVb0gxlv3UfbmxUhF3qrlg8JDeBKIghpW9oJPubg8B7fg3gVbqH9RsIHM_wJvhgRzX2-MhOk6bR_JdKNlJXBWOmHbtY-WQibZ9XUERvXi08PIqERSg",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-09-27T16:12:26.755771Z"
+ "creado": "2024-09-27T16:12:26.755771Z",
+ "pendiente": false
 }

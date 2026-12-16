@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:04:43Z",
-     "token": "zqX-FEnrqbpQjEWjJktZ_FGueiXHHplUYsi9EQsDuMWXMMLiUHc6o87_BZVX8abTL3zJrPzhVk0nexXksJYmVV7x4XdzOUyjOIIKSWpbT0bc_5t9-2CbwhZGUJ3xCXChF9rOAoKhYXs",
+     "token": "media:H-Eul-t66B0kG1sBm2LTHEz0BNvmUqgFOqH_FZ7ktmFRJhatD0JcccjzJHFo4jVfTun0q8z_RrULPxxwGQ7PU6bmqdhzqxkBcf4nEO7Psr7KbtHoAQmJwl6bnlpYADGYdzQZ4sLlxfY",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es SwiftUI?",
      "duracion": "0001-01-01T00:06:31Z",
-     "token": "s7nKUy_9CsjOGkKtnMlFhEnZJTTXgfsPSt1hbEAudbGWw1H4f-r6TomfmZM_tZum5iHKVaGWEu_PSzNwEBpL865VGIRUaKgZ5U_dyLK5EzN6G1RNk18j2bXr0lcrA4J00ttGzvh39Uo",
+     "token": "media:qr15AzMptmNqIZDk2DnVDn58rP1bIT_aDajUlSTwQ7qeZNyoGNK9xM3UEBdBGb24F5Wn6KphqKXvDNKx-dxmqXdRSJLRvBXZL_gEtpKUcNn5VusLREDjgNCt-qz4Btn0q1UdyYbZ1oM",
      "vivo": true
     },
     {
      "titulo": "1.3 - Vistas y Controles Básicos",
      "duracion": "0001-01-01T00:15:50Z",
-     "token": "Ilu7g7lWy6b_6e_5hb5cxEvd-DBoQt46GdEgY4E-_BrlS9KC8E3p5HvJuSaRVQUhKv6GOFiPdX3T21V7Kf-45mo7zVdr6HdLMZkqEcNzWqEmymqhTsKIgkgEXRZeYhxnBZCmC8IVPu4",
+     "token": "media:l-UV60Y8XICMuTDZL7LmC0PzmX6b9YhMhpru8WxpTh6PlDcLbHNl2JnM6JECt8EA0I1ot4w_QCZhJL0G9Rm_-vjkAGlZ-5Fm83_k1vS0B0YfyLjzT9E6iZSVqASsk85O6mGBfn5nkc0",
      "vivo": true
     },
     {
      "titulo": "1.4 - Estructura de Layouts en SwiftUI",
      "duracion": "0001-01-01T00:13:28Z",
-     "token": "j1XLa2jXX7rDcXQazN-1Va9cPaoN4ZjdLsMRGR8fKJ3S_En_hBVMV3fiO9Juc2kDl2oZ7_myneciyNOQ6q5ZoyEhiawbzNNA3E2-X-6bTLi1Zd4wm5u-zK0MECpLLfoLwq714VhX3Vc",
+     "token": "media:LwmTMEUt1bRCbgyt5Jsf02mxXDjsYoBLwsdWZllLiHTZKb1A_beANQcuDhugQUbe6Fuv6yb8MejA-5rRbJfQF1bZGw-E5DYbZi8dbxvCvvhjEQrsHXZ2g0g3K6XH6MJikFuyqjsOecs",
      "vivo": true
     },
     {
      "titulo": "1.5 - Navegación y Navegadores",
      "duracion": "0001-01-01T00:14:16Z",
-     "token": "-RQlGYB3uanIoQW56ojo3zZvmsL8CnUlIZzH0kWo5UtsrdcBN9DMZikW0lAKZv1axjJE6JCJiZGBPf5wycurSrjJSGgAWN85PJkqA3Mf7N2KGG4QeiyLVepNtu9FV9D3PdZbry8KLJw",
+     "token": "media:IOh-YLHwZK1axDCCt3mgTWV2czVMHiyDCSVr2fnIW0N0ygIQOCAg-HuhmD003dl3FA8FRf2kSR8PiwdLYC5OZm79Yt0o7sDLyCtCnwWKB53HLdptELOubzQr1Gj73gBWJK1zvVrHHK8",
      "vivo": true
     },
     {
      "titulo": "1.6 - Manejo de Estados y Datos Básicos",
      "duracion": "0001-01-01T00:12:52Z",
-     "token": "r69a-rtCO4oimzjgjD-ZRk2Sv9ldNpqwwjb6UvWctL0PYDfVCWl8fTui00l-17V5rSXPiXrRuJsiLWvXkp4li47SYqmOA3eQ2k7kaMo0-oRCeBHAqPdDFzIfrOgEG5W4Tq7r6i_a8Fc",
+     "token": "media:U-gttSRGQ9-61cSrfYMOvMVUxD9V0kXPcBsDXVfzJKimFXqAXSIAVxVXIdvOvIL8ybdAeAKQZdeT3jKCe_uk6tW5N0-j9QGdwo5nhfPp5TyDSrpVaHoZmufhayVg5y3JeNr-qEHc9zM",
      "vivo": true
     },
     {
      "titulo": "1.7 - Visualización proyecto final: Mi primera app en SwitUI ",
      "duracion": "0001-01-01T00:21:05Z",
-     "token": "r-LqAky_d4XNVhvn2ntfmxTyYJbNIOTrZRJI036F2E32bmd_dC1r2m8XHNaIhLL5VoEeDwHfqfrRfMBXdjAH2FBEN4Kl0hol4pSqzBFwN44KhlfpbncKoZbO7YWNG7U9-kJydSJOTuA",
+     "token": "media:aDyOkdjUrMK57pqQllCVTHGmyXO-qJEevKxTuX9enXfRQayJ7v1sBK3all1nSY4IwA3BZmPjXSaSN_V7kUAHkNZH7oHjgLyTC9TTUWOceKcjDI6ZRDLwxOODlfGWl5KxcKi_GBPM8oI",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:12Z",
-     "token": "FuGPJb2oH3wCXddfYZCFLf8WliKO7-LKmebfVyJln81rzrQ7_FEyXI4C0Libfjvphd2cmn-89EsJNerGvNnxEitvmy997DafhG7xXAIPy20_bLD--Fx7kYYux704buvtkKSWRCUMJk4",
+     "token": "media:2yPoDavYdV4Q00spskYTMGFv8GefH8lZdBzFNIGyx80KeRbvZzlrXW4rVajSSEp6iCqC9AguHtf0HklSGfVDjuydcU7thc--HiohAbECHFcglmbmqYChEuSV7IOCaDXGXUZp6B2JETQ",
      "vivo": true
     }
    ]
@@ -69,37 +69,37 @@
     {
      "titulo": "2.1 - Trabajando con Listas y Colecciones",
      "duracion": "0001-01-01T00:09:43Z",
-     "token": "9zS6W-nKMxNPjUIv_JLZlsymn2KRHr5oWdUwHpOXcPAQWa6F26-BqHxK_sSVApjTXtjkJmVUrZ0aF-Y0j8DvjYOSAIScb-ppgKexx-CbDDN7Z7pf6lk_Ltstr8boM9l4PELsylWZJ6s",
+     "token": "media:OKYZ52fa9bxZvhFyzJog7CfsN8e1KUj_KqvkW3bFMQhk5x0FkscQJdtI7gtlqXbS74vkmoEYio_mJX4ieXPsOrXBZ7qGaaKhr_ERxQy68x0wLVaMR7geIrpqso35j40Q2O_0Pn2_8Tk",
      "vivo": true
     },
     {
      "titulo": "2.2 - Formularios Avanzados y Validaciones",
      "duracion": "0001-01-01T00:11:08Z",
-     "token": "KTA0W1ZcTzBoJKoUCfEdmXkPJCvxZhN6JiPi1YcPsBRNrbfaT6T27KmrP5tfmjcQi6VTTIF56watd3H-cJfSIiHbuJHJ6dGPv5jYwoSG2tieTjg8jJyi7pt4R_4evMd4EOTdKHPHqkI",
+     "token": "media:QZNB71IqEAUvw7yAE0_isyz1AUeoLeNZ47w6vWZteYUf7DL7-3wK-1R9GJA040u_kWXUbLGT1ZdmA0tiIZl1ri9FNQnyCEJBB5btHUl6TI1D0hvCs2IpdQN5tJHDSufuOFXngLh1bFs",
      "vivo": true
     },
     {
      "titulo": "2.3 - Animaciones y Transiciones",
      "duracion": "0001-01-01T00:11:03Z",
-     "token": "65nYaGKzRoAosmfzMrVFpjYaU9-tN9wnaoYG6AAuBb-8it2F6ULpsDwiBhZpqZrHboMH-MaC-syWlYFf_T2q9dtEsQLggaom-_WLZnQ8xH1ZPdrOHePvcHus2FiULzzeXiEp-juYjN4",
+     "token": "media:xa3pvOz426QEXF0C3YwvWefwGRCAiUDu6-rnL-0VpBDtmmAoG60qfECne7PqYSL5qArY_wS_MEQ5fdGQHNpN-swZLSacSgPe34ViwUx_rFlqJvtw5M8PAzjbziIWO_XU722JmBqiAvY",
      "vivo": true
     },
     {
      "titulo": "2.4 - Manejo de Gestos y Eventos",
      "duracion": "0001-01-01T00:11:08Z",
-     "token": "mIaIbULt2ULNiudn5LYpC5YTaY7UxquodgBu2Fem5hjpg65LfT8RtwvPJYCUjCJa_P7cuIyKp5YXiyspRZRc0DGxKAcYbLauqbdzYKQR_yQzYyy1l8LH54OMWtT2OcwEWh5JyFCr-R4",
+     "token": "media:I_G7dp3MHO33Wx4DA3acjFLpOBNMIBTYjHEeaJGCdnmEoijQtT0ucimtC3BfuFE4IkCzkFiADgFIGKeviCa3qVKTajyGCmkyDD3ZoiJpoGZC9pQoYQiKrjBPDd8Px12ZquHN-ifsXJU",
      "vivo": true
     },
     {
      "titulo": "2.5 - Diseño Responsivo en SwiftUI",
      "duracion": "0001-01-01T00:09:49Z",
-     "token": "jqX6-c3h3bodMFi8H_ry2wKUiY8AgSV9y7mJvOjQ2hDA7FpwkrxBpaI0ULxD0bN2vx0QmjazjGsRw2fHOJDVc7qeHCTQF5lSdbCcJgCBUxIptXMRtmC3-DIMqdD8PWjTBcIIi7o0sm4",
+     "token": "media:2q7hMmsv9wJffc2LcTbEZSqUKJqkCHZmzhrnMCgvn0EmXznA0DfKPzO0EcifCJFvkEjlLuA1zhF_pLD5RnzEtOzO-neJMxzhrKfNYuhCUWwC7B9SahjaYtJ7OcrNYbHkKSuBhXNzOlo",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:37Z",
-     "token": "-DwFOt_U-XN2I0_R_VEwTe3cegY6hW-azkaVYGt06bMU4HJSUQOAHA2X3of4B_SVytjd8TgUPgl4qcxmQwdPKfAJwCI_AEn2T1tVHlwNB_3DoBSjKmB9Y17wSq-rECMnzThA5GFrpm0",
+     "token": "media:NE0xTkEQydjXOd0L02ICTmAmQR4vmwDhc8I8qoEWPg7wgVxmXYv4l6TIvB-TkuBN1e2pWCZirB1-h3JD7rGSPY1xzA22B0XVeJwPMlxyykoE-hc9oZ59TMdyI4X6NkhohQ2mlifDAg0",
      "vivo": true
     }
    ]
@@ -113,37 +113,37 @@
     {
      "titulo": "3.1 - Data Binding y Estados Complejos",
      "duracion": "0001-01-01T00:10:37Z",
-     "token": "bOMmxQ_MKNjma663u08ggcg9D35zGnqDVu2fw21u1zqh9cEVCN54iuQHoqMjPD1VwJ7Gmps_CZ6KFbvDEBzK91x5aF-v_hOispyGKdtHVFOZZQz73bgCeJ5HUrysYvNaok8wSFrpoeI",
+     "token": "media:eflVuwTNel0v1SS3Wdd-dnnK4_ltSmcadh8gWefsGSM1sRc8irPU17PkHzc2sYiT38n9VMK4aGtvgVIqSNz9uRhFUHxeJmoWqz_UVP_GTAO0-7MmPskyZtx51yW1FmrGwCxE4BaKSZw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Conexión con APIs y Networking",
      "duracion": "0001-01-01T00:15:42Z",
-     "token": "wvnp-epprgwvx554RZ6kceuV_CGr1Y5OsRPzEdrGv6wB_HheOK2WAlrPcnh2NkqikUsSHJ-5Z_ihySlBsf7rMc_CtoX1nCQI0Usy37yNpVYLAu65_6sIUalszYgEWt3c4C05MSrqRSw",
+     "token": "media:UNISQisJk39oHl2D6u87sd2QXHgDBG-WjVFA6U6_OCgSdJUc2KN95E7wUmkNw3-47nycLy0QrfN6woa3jQ5ddP75Chk22aI4uYBw6efelrPRksHCHSs1HTTCWS3izyISSuxROg_G8aU",
      "vivo": true
     },
     {
      "titulo": "3.3 - Core Data con SwiftUI",
      "duracion": "0001-01-01T00:08:08Z",
-     "token": "-deme3F5cu6kPh-WwPIMNUVbsHBKzzjkqNH3rdzoFnd6rGPu0sjesnm1aH75wBgFEMUZzb0FefTlUMUL1DMBDwTTKlg5EPGI0KTXwIRz92QC-Q_DjSk1D-vlTXd2LluRfMip-Vw1OWk",
+     "token": "media:vlPq30vkhLBMwkGgh6yvihjeqvhFu5QifExhkUOwXx90lG699vB4xGoDWbAlmW9C585Wb1wPOSpRkOTU3owrqubv3_rIH5PDC5zmrVnO_SJRCvNjw_hucHvvmcbySfHQV4mZHjBM20U",
      "vivo": true
     },
     {
      "titulo": "3.4 - Almacenamiento Local y Persistencia",
      "duracion": "0001-01-01T00:12:05Z",
-     "token": "TPVXSqEEUorlCRQV8ADV3M__g9wJUJ1FvVYBkeuvAPN68hrPXoJiyRt_eFyMeSPXp3uXdVqNh_f_ViJrhKXC_U87kKxasTBspOZALoo7ub09o8RottDxp_I2qR-Q2t-TxgO48-l0rIk",
+     "token": "media:Aji-oLvBL6EY7JabbxBSmsQDMgYqV4TwMveySzV2jmJI99tC0tvMgG-q2WqEibdmyr-wjAE_0ievj-iYoCbVfLCwz3GA6X8n3gnMjp5pILhB_7DOpkjw75pjJHcP0ojcZNRrkgkNM5E",
      "vivo": true
     },
     {
      "titulo": "3.5 - Manejo de Estados Asíncronos",
      "duracion": "0001-01-01T00:11:24Z",
-     "token": "1AKY9ugHvNLe_Qz_-hLyVPoYj06hKHEUtWZDJKAms-olUy0Zbylc204OW0UvOQ-mMtjqpYCncm4VDKZxiaJTB8XvvcuBofloEbbIf2n4SDtSAlrzzvcVIIp2b55UMd_pYVX8KH4f3UE",
+     "token": "media:d2embF0jY2vMZ3dMKS8gzKCORiOSf78X-mES-gjNBuEAeR61lkbQAKenRi2fe1SUX84cXTdYpyQnb8-EQ42dGMMx8JGWRkDWjiT_wkOi7_T5oaBGoifEoQ-2ltMujn-DDVcoY058oCQ",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:15Z",
-     "token": "ODt-JoO7eLqytlFeReWkyWmVsHHfym2j_3LjWiUQibvjg_KPBXQpg4nkhQGWaSc2BhyMVYp_d1jyzlqb6VabI6JkpHILuqAsxIJB5iuWW-3qt7TCS_-_K95VcvUfVc1JvjCvhbPbIic",
+     "token": "media:l_-NUUVsi_kVMWPYYywh1yBIPI1HZbVMWYWBe9ZU72xV9mnq9AszZPpoZuO38A0Kgob1DccqZaVu318Wk-Q4n7Jjf1FnnOG8_TXvb_sHlc9LTyDcuTlwaUh0I-DX6FqBP4gaCoS1I2Y",
      "vivo": true
     }
    ]
@@ -157,37 +157,37 @@
     {
      "titulo": "4.1 - Integración con UIKit",
      "duracion": "0001-01-01T00:12:32Z",
-     "token": "H9m3PYEvko1QXEtLQcuUIByRcRJiTXYtYcjDxupYZel3g4l09-xhDpPNc-cwQ3L7FdqRxhmIC99OY9KBUcVSI2OiCx50I_MmfG4kVm16eLv_6_hjw9R2w3vHUTlgE0mfnZgX4Mep-L0",
+     "token": "media:zh9jerfOymJYLGT26ssgMNrw5yZS4LEAhOPgNKMu1dC3xggS5oydSgTsp9SFJ5cP4Mlo9o5EZMhtoSdezX6SX4XANuiRq3dIsGJNxnkFsdyJZHyYANLxVT7Abf-u02CY2-WfIiYPXV0",
      "vivo": true
     },
     {
      "titulo": "4.2 - Uso de MapKit en SwiftUI",
      "duracion": "0001-01-01T00:18:08Z",
-     "token": "pJpCMYbbg-pUiBwtrSqMNTk0w8LRLdFR60uedO5i8lJotSh8vkFhY9BcBE4GDLSBdcuW2mgMh92SqaJIR3fqWeBhqNyieR-WTPpDNTBOreR3X4IdjAKHHzfCihOEt9zttP8jsiFvFtc",
+     "token": "media:4TDd6Q5bH6JClCIbc4IiOaXh-y1v5lubXZm2ur5HZT_1v9mvQQmaOzpgXGIqKzr6CqiTeSNnwzGCvT8iggJTvz0yFTmRSQr2mpTkJbG4TqD7Zy8Tecpl38qXPF_j9JdBONiagLwJp30",
      "vivo": true
     },
     {
      "titulo": "4.3 - Widgets con SwiftUI",
      "duracion": "0001-01-01T00:10:36Z",
-     "token": "OWz7HK1p5CJ1muiK8pNlc5jb8TYTH2r-K_BHkSm_ad7VS48Lr6uFs8AUZFLTMdMcMIYDqHpdJ_GfRqOhHuLDwxDaGB2IdcXP4qdXTetmnwNtpSHxk0DxLHBItC1GcItzaTqAOeRVWpc",
+     "token": "media:U0Lw6m9ioz6qX0_iudbC1Wn9xvW0sV2qpkxGlzGm7g-ayCc1Yk8fQTCE7Q5Gsd6JS-QXz27fD4bUduWsyUOI6fpS0k_2MK9vXjor5Wjte5XMvUuAejQHfNyLyVloKt2xprJ7Bfpg_sA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Extensiones de Aplicaciones en iOS",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "C6qhxG3z1MlHOwFCTF1uC_oGH7DJssRu2ByRUf02vvRuhZEUVDzdyk5ojzsXGBrmEfUhnFgz3HqBKltJQBMEV7Ai8HnVsHFuNu3tvtOnv6K6KdEZwGASefOa5Xn1-z6rOQai62-9tgc",
+     "token": "media:dIV8jvNEFDFAMdtoblgUfPCqmF4azhX-ghiMhy4cF7n65y82PXln3LGd4Wtj2cxit5JRwwMMW-zG8G7lx1YcCQ8YIp-KAzssevy5aopm_eldyYEjhmZaX0F73joeBiG04ELd1ar-uHo",
      "vivo": true
     },
     {
      "titulo": "4.5 - Interacción con ARKit y SwiftUI",
      "duracion": "0001-01-01T00:03:24Z",
-     "token": "Culk2cYU2Ig4oycO-0DJgtHMmQ0k6GmEqLj_zup9D0Uh9u-XLmLMy923CfyudeqlRRNH3y0ngI4sagE-kyI4Y-14x0Zw5fFMA7PSSD3CnplK5Tgu54e45PFObSb1KPZSGEj6p6AvEAs",
+     "token": "media:FsVXj3X56Sq64wK9DdZmHHvxdl7MZdmMi-hgQDNEOBcYhLsi8uds0k719ugabYnAqbZPlxvKYsJ1Msp0jiHyqjT4xAMYH8GLSGgiBIdN_OmNSbMPOZ_mx4_ulvWwT45xnc9dypSR9qU",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:16Z",
-     "token": "BBIuhpSvE6lP3ktqt_KRgV8hUKvnMnJeReVSUfk6_KUpCGGBOMCHGmLi_13h4vLZGXFtUb1sq1zhP0MQy8ISX3DfnuRzEcnFKUv8e6W_XtMoH1prfCQYFIo3FzW2cOBSPos1M7lsSQg",
+     "token": "media:BPpnYMonYD42FvGTqodXd8EekbuX382S87qkev8YIAc8RzFr0ru1OKzdjG7a9zR8jE2RgWTHsxCDhFPO-s_2-C_lYW2XO_nEJs5pplvJhf3WcAYRNHtpnN_6W6eTtHgIkL_zuJ3j7oo",
      "vivo": true
     }
    ]
@@ -201,41 +201,42 @@
     {
      "titulo": "5.1 - Optimización de Rendimiento",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "yHujCwAQsCOxLwbIzOkOIvXJn7YTXMlqoYl83-8pscfOSOVCjRY7M1d2XOLR48mxmakOitGpz5LSOtfhZtuxN5duxovm1arIu0UZKYhvvb0IZnNbzv6rFXy83UlKnEzHSjKeObJgQPY",
+     "token": "media:dvhHE_Ime3V0btry_7g2EGFFR3028dd2YNwxRDMlOxvCteN2C4OdXuFGmRX3GUuUwgqQNLGmYcBvY6IyeYu_mxKSDk25vFCLu7TFpQaxTtJLJMhRWjrVBDDnzhmo9MDJz-WnIBdno_4",
      "vivo": true
     },
     {
      "titulo": "5.2 - Accesibilidad en SwiftUI",
      "duracion": "0001-01-01T00:07:24Z",
-     "token": "ImtFbkVTZZxbYMV4t5stu3saD_SW_ZqMSx7kJ5_S_CCMOwyR0g0V6di1YXunzYk-nDHKQVfjvUuI44F5RSJuP8h_tCUXaxbi1bt6HuxAN8pWI1WCQ8RN_4yK4HfevYFUF1GI0k3eKvY",
+     "token": "media:0H5NsETp7HZ6F3aX47bCY2inWDen09Kt-Wu1Al7S6i0ud7Jh0zLBY_jO2BLpgK_tIhxvA-OYGxBIonyxB6ibYI4EqXeMmKBCXOZo1bbqbPCzfACgTrUrx3aFqKPyAtLR9T8JAwiO-UY",
      "vivo": true
     },
     {
      "titulo": "5.3 - Seguridad y Privacidad",
      "duracion": "0001-01-01T00:13:39Z",
-     "token": "iT5YPjfWT_5GpBeLIZlrMUnE27vPQ7m97l2r56_5l71VUxO4ULX0aVMkfxha6W82icCe5rOYNak3HWtAxETvAFcP5RyaUS1DhXe5GYEmNHTEEeg_DhrXuDeaDT2rFLxkgsTqQghvltE",
+     "token": "media:MGn7JaAPRzSj49VjC6ueVVLhaqv8-zMyjWCaGfMX0smCXtJBe2YmFTaYxMpxrWY3u-sE57_GibN1unreRVIxeD7qO9OcNd_ATZcE3axq1uATSllwwMdOY4IoNX7uL9ZnDaORMb19YWQ",
      "vivo": true
     },
     {
      "titulo": "5.4 - Testing y Debugging en SwiftUI",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "LRv3GxC_VpIq58K-G_5RI-eKaLZUxoS0xCCTv7P2VHXvu3KQD0nfApgjriS51_1WjGgx25ddmdQcDjaZNWNZVYePxK8OrHjaQGBWYHWxX3EpNyT5S1yR3CvCZGNYxpGW2q1K_W7y8B0",
+     "token": "media:WW6YYIjaCSThvNptp5_m0KkIZQB541QCDXjdDBCjG8HCUNU3_UsPhjZGXeXaebzVVyUyLfvDunf9967Y9wVO2IVL967I50RPGGRpQJTbMYgjD6ALxAReBbu_-xtahAngsmxrXmfmrAs",
      "vivo": true
     },
     {
      "titulo": "5.5 - Preparación y Publicación en la App Store",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "jzlhwv1LEQXJPpN1nHeULws8gS8FICaAZrpN7JNocfp6UsXmh10847YoYsn_t7kEshCdaSoJMdgzbCQ7IJrojAIoJ1pSOyqbIwINHJ0CjuqSbaSINxOlaGcCsdPjN0iWEfGdcKVm4CI",
+     "token": "media:_86p4vUB_46HOZQv1LOqr4vG9OGEjzmBws5xx7191iX4qqj-G1MXqCq8N0KiO22vt3Zj9cm-yEUnOiktVLzGfyaoXUQF7H6XCTZYg7N4jcezd2J-qeptDWoNNjBE9BLvdV1KJ_5ihBk",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "narluF-sMgaFFotBjV_tbGClQ5SMuzsUuFqWIZp266Wmj3FoTS1kn-xz_smr9Sn_PFYnarFhgncGgwSiCxvysjl_S9OGeWT0PnN2E80VGW3TVeF_6NJR6p64IagU0OuxNxODOnRavMQ",
+     "token": "media:CHBl32QXImCXsVYcWu4z8ps9OUUJ9o9vj9geaDcou650EE2_aN_yo1wfaD7Twfcw8uxb3FRTFwxCqsUex8rC__a3tsImGHJmvY_kzfbrtGf53vimTCIcpH6N868Ew2FYC7Ua151OM0E",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-10-02T20:05:43.064921Z"
+ "creado": "2024-10-02T20:05:43.064921Z",
+ "pendiente": false
 }

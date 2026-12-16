@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida e Introducción ",
      "duracion": "0001-01-01T00:07:39Z",
-     "token": "sY10Lob7L5CtmXlHWI8C0GyxIIw6W-Jw9YfhBKu1TXSpWWz7L4XGp9UiYc1pYksjkEpH1NeOELKESoKAexPuKKkYtkjp2Z6wkLMjZ7MHidnMAAjl7NmY5hOAKaFJta3w_jCNJ8vC0ar3itkpX2BdhxTURoo",
+     "token": "media:1PHcbmHnfJcLEi8QnZJ4FiBa3rvRBls1lg5X-N2q7oRJZ8RcgodtTN9itcRGlhFXgvvmWPnewQy9Od_Tzn88ZqSutRpL0_eKlSfEGCEx0RjsTGzKwZqL8uxpBvfN0AZqgtLba9XIJAa4Ii6DfkQps6rA03Y",
      "vivo": true
     },
     {
      "titulo": "1.2 - Desarrollo inicial de la app Cursos",
      "duracion": "0001-01-01T00:07:30Z",
-     "token": "1JoVqZPp8nzf2Nbxvf43uJQwPsf6RW3jriY2OEfB8P1flx9SZ5cMZiz4Wm2AGWTVR5Jipo5ELDT0yGexcoaGYo_ac3enE79RipltNbkTnDJ0Hun1UO97RdcTx4UXfZCAlsH8lgtUvGdwXtrNj9y5MzQ14nE",
+     "token": "media:c0pTJvQriYyhLgttb9cWtFX_YverBWisiOYktf-HECEcNplB-8nh5DzEDSjq-EjW-ACA2eFLEV_PmxtICy8UtFzlqwpe7nTabYEmjsWlaHTNhGusjfL91TqwPJiEF3hxUsUWa0uXQyqe4VYjz10n8egv9hg",
      "vivo": true
     },
     {
      "titulo": "1.3 - Persistencia de datos con TypeORM y Postgres",
      "duracion": "0001-01-01T00:18:41Z",
-     "token": "OyqgkB-r_DAEYgPThG_rxkuMSguxIk88Byk2GJQ3HDHekq0iUMl1loVyS_IxVflL5DKK-xvjqs0WPBiMMsFQvAQS5ti5BkvCZgH4lQ46ZskXXodmjQQWSxB3UYXLzr3N9g55qa2SoehAjplReluHoMm5Qe0",
+     "token": "media:NKI-FVRSBJAmqqu0gjifFMMLKvThNRTzr2vdOEmM_gpcnDylQXUMLJHsXg1JmzE96PkalcWnDibrTrwzh6ggFy5A5tzN-ykbBJ5MHfBY7t4G-kGM1xuv8GyuOt97gxSPoe2U6dINio4zE1lE8J_FIDQ2VWM",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación del gateway con NestJS CLI",
      "duracion": "0001-01-01T00:07:32Z",
-     "token": "ExKMG3D8wF1ujH8no8rHuX88d-oTGF1xNgjGySILJMv6ollu_YTXGRyOJB-4taXRFfjOetbsO_sCHMiM8TNxGp5DobOc3iTWNxKnptytFwosMN8naJMuq2A_t7CCr-IrK_Ie4SENROalP14wHEgMkU9mrG4",
+     "token": "media:vHq36w2VvowI-hV8z8bQRnowVCcH4FqcPPyu1sSpRko4QHszc5ZgMjwoGwDD-YFnPRpUy-lBV7SkgwY7nozYSMKo2sVYMdK-RFVfKI4dHY61TlpdwJjPyz4FiS0MZNRxnG5piLYRJSc0-wkhJ1VklmPOJaY",
      "vivo": true
     },
     {
      "titulo": "1.5 - Planificación y herramientas a utilizar",
      "duracion": "0001-01-01T00:02:45Z",
-     "token": "vGQwUm8xj7UuqE2lU3Zn0WnaP972ReazdXO6U50E_prL6JdHacBlKf7biaX7NkggbqFRhrh1Y7tio40RbG1HV1Xg7q8LQpE0KksfNkHKq3cHKwg8TmhU6Z1cnY7oo7_50x3qVdIs4dzOphg1q2EIWbEJeYo",
+     "token": "media:hFbagF_Cdi1qiwwYp4v6kDEtKUdw1Hy8WHHtrumRwnr4My3Xg2MQc9OqCr1WLxNHujJaJW9pBNYDgAh8vFGDmh6GbHTEuk2GkJVmcZhOlZR5dvnQI3DgyRYb7-_Z0i_RCHRaqZCpGupUneqpBoOApcWNYBo",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:43Z",
-     "token": "mpOo9VXnvNhZ9u4zxejgtLVlagigqlgTeZbIsyJbBRPuCeFxyTlRyFGgxmFCdl2Uit8S__zx4-W4Ndq-omzGke6OGAQfT5ObIvvEMBF77efF5dVGiChz4I-j-8tgvHmgGLKH4w-cHXNz35iDhpx1vsDDN24",
+     "token": "media:9PZ_ChtEEFi5sNvedfUq34PPqtKRtDqWR2U8CU-djCO6oUbM3uuEeh_X-Df38Ln_Dzmnwi01E9n7xDiImP2xnX-caGRDUcQWYGPyy1z5EnS78mL1iJ0dcNRS0bAcf3PQc-qPZeETC3t_K6tUGlwK0Z6npro",
      "vivo": true
     }
    ]
@@ -57,31 +57,31 @@
     {
      "titulo": "2.1 - Introducción a los microservicios",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "vIZ4HMMfgTOn7NTuIhdEpmOPGWA5mUIJ99BwwRBExx6t5Hz91QspulvzkES6ZQHU0f0LrKD-AnzCsJkXweJTj7dPvg705xlNszHpuFFSXMK2PCC2KT2hqrPktcNUJOvaHP82KWRuYIMnDif8DXSpqVL4ws4",
+     "token": "media:UYlYpLQSatPLLKvPZRAJ9QHf0w_FfGPHV15cx4WGNeihheKvZ56Xu0Y6CMpe3F6j3DIIR_58xaQWRP39a_gdXvFA8kigjPn7oEXmwoi8afYmfWm7roK3oiUl7cqf8hRrUW4lD4yKsG_tdH2gSY7OHyhvzw8",
      "vivo": true
     },
     {
      "titulo": "2.2 - Configuración del transport para TCP",
      "duracion": "0001-01-01T00:13:11Z",
-     "token": "tEFSJHmwxaC0tQRyfy7AeYjNgIfarmDUvtnL1rMBNjDff5_G8Ttyg92NOE6YOydBprjMG8ash1tTZ1SVP24hQZw15sHC4nti8unOrUnQuDzmrtCGdHfTA9hG4NQ8q5kPzkgwB-Q_jd6lklUxerv6w1BTt1c",
+     "token": "media:KMEff7-iSELxnw8dk1kh9cJP049QClGamZW-P25Q0A-INu83-xZS-xzrD77EWgYEyVnnMPR7Gu6goYlcWFkKyQbgwTCr-tGh2oow2-w4S-T8l7belBtjOsPEvX_yiITgw1VnI87RxzdARhOHzDI1lQPwCso",
      "vivo": true
     },
     {
      "titulo": "2.3 - Conexión con nuestra app cursos con el gateway",
      "duracion": "0001-01-01T00:12:14Z",
-     "token": "gIOXYY0oHpLgLxHwe136V1x5EgacELe5iWmFvc4G2V0hX_yk8FfMzG8z1jmvL3dbZg_oGoLe73hLpDY8vD3v2vrZ_K2NIepupe3f7hY1b6m5DCiTZl3EZc9P2tSmwg6Zd8kpF98EtCrKfs3QgU2Iz0mqo-Q",
+     "token": "media:neQhnGX3PDL_1k2erVkf9d6I2nygD_Qyj_MNE1KVNKf05tU1seFdjM_tcLWRSnk8xoKaasprBgZFMtz3stYsQedoZ0hJ2bZlCcJ_5qeWpxtikaVA0rYUv51StfI6_7ST8ZXKNbBpBmSkDfeOeuYON0G58c0",
      "vivo": true
     },
     {
      "titulo": "2.4 - Verificando y testeando el microservicio",
      "duracion": "0001-01-01T00:12:54Z",
-     "token": "t735tgUYTSHFtD_NfyrAs_QGljOpFrO6hzK-yfoJPOFAjMj8oFhfG0x0BRRFBWT6dBCiMQyVEmFeJkTdIKzqvgCSemyuYLnm7k2T3SnIeM4IzYbCG1Lwev6jGH3fx_1XBdm1ahUHDJkN4Bf0FJI88Nc-LS0",
+     "token": "media:LYf_Vtb7t_lKrkTJEI0lr0unfND_68wbRSyaMEZ5GISvGN5uAgP2ljljk1EmS5Kdwa7a6ZoqT5AKtkbwDPuwvnRX6jFm4royssxCnzaLYkzvfmD5iU4yvP9bDwWUgp8991WxyXv-5iOsrLclLRSxiLh2fVI",
      "vivo": true
     },
     {
      "titulo": "2.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:20Z",
-     "token": "u17weq2y21KPAA6_t7vCwL3nuIQpBnVRDCc_5K90qNN65ri83TtfFpedkYz0bI1GkH-L-m9x8VIre5wDgK8rtQSVffmPA3PlMEfjhrgDfXEHQocelwDAyIPEIBR4eFeObXHAAKeKJfo8k_FP-nZUp55jOxY",
+     "token": "media:GK4SUQa1HZYfCAcAWFMY1QNqIsdgDW8vaI89nGt3Fd3neXXwvZU4_f-u9DxH-I_ZJD7mgoLb1u2K24mO--Lb_nUE89EvqgKEgbGLSt3_k3dUk7ANmaDU-MSrqpEuu4f0BDkJ1r-agBBoitBt2Rv8HyjvD1M",
      "vivo": true
     }
    ]
@@ -95,31 +95,31 @@
     {
      "titulo": "3.1 - Integración de Redis con NestJS",
      "duracion": "0001-01-01T00:15:46Z",
-     "token": "8_I3p1RjMmUiQBgzGmuuYTeRz0_qPL1ae1rU052uw-XpepL0xec2enTUzrts5Wd12pcIzXnERW_QqcQfZdWtKxAgljy40cC1xZS2t90hkP_0V1euPgOXrFr9KnwOKtRHWD5vORIKDAdyW9lKNLxH7PggN4o",
+     "token": "media:wGfknxDQFUa1yTO8R5WnGWzEcWDuSNHG0wangZUDETwcP4WpmN0wqV138HGlS5dOWZ-qmRfCuP8_QdUXNFfgZnnGnxkLXZ9xQztl_meIsrRpiJIHD3kQUbUBTMN4uVnyR7i1DxBtiGZH_cuyA07t660hNuI",
      "vivo": true
     },
     {
      "titulo": "3.2 - Implementacion del patron (PUB) con Redis",
      "duracion": "0001-01-01T00:14:31Z",
-     "token": "YJURFgfnKko-mSNz5Ry7PqCl9lay83eU7JCaIL5kLTec-dEW9d7YoXVQyQap12Ono6wiiUPRFZaM_DJirxwq2lGyc5g4CN2AdFPRq1Vm3Z4YHIUVK419OZIOaHfzJSvJ3N-XWVysWmQ7GAF_-Ah0tYHJUp8",
+     "token": "media:GD7hTbGMbnxK3Hw6uPBqrGmiMbTSRmDwy_k-GSFUnvCwdez1jjIf-aJYbF1LYvNeFXfTHSLx9pz-2f5VpxEUk7b1GeBycJK4ivW2ZZZ_WBiCtofYLXVoxo1eQ7e71WDE8UNI7gR9TIh1UX2hZhsr6UBD-U0",
      "vivo": true
     },
     {
      "titulo": "3.3 - Implementacion del patron (SUB) con Redis",
      "duracion": "0001-01-01T00:17:19Z",
-     "token": "jcTiocWfRhS3ecUY_5PjYtoXA7PZlbVc_je78lDjT3-jqb01UGFxITqZCopIVz0c9Aq19BX7nDgDjqQUmlDxQjxy921jDHH8E5FW9DIhLHVHmQtqnJMcQTxy6-K41hHVShUg-zieW3VqD8OWVXQwP5hPRbo",
+     "token": "media:bJ9rjPW2aaD3qyk4NhQKKdae6KkWaur2tzhfIQyum6m_eic5srnl2MOqFpxwF9aynJUubT9rPBLAO5w-V0qLFpSTbAucGnCIMZjZlG3uehe7wfl1WLzXQkEGI4kESGmiOeg-qoDf7aKaYKgYVvI67xiVlws",
      "vivo": true
     },
     {
      "titulo": "3.4 - Verificando eventos",
      "duracion": "0001-01-01T00:07:54Z",
-     "token": "q0IU77vkptzobkRNt8CNx053pRrEOhYFlHOF9rVS5Hec0PhB6eBm5ob9xoPp4yaLn5TuPq4UpIWAfs4apJfRz2z78acwj0E4vgp9nBJ8qEoPoACg8ap7G0RDKUpeEjKpiJ9ksIb8iVRmAwRdCVJWHnNvUH8",
+     "token": "media:tBo-TDOMq1eIM9alejeooruB_XffrDHXQ-rN81jbj0svCdmgNPnU3C6cI2rSOGVNb-0SIIgUoOcic4qYeplfEpmvYevCumFqmU4sOIffpnLWwCTb1jB7znKixqFQtsKWqeOnPv8YnerVTsCFEmELZ-u0TSQ",
      "vivo": true
     },
     {
      "titulo": "3.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:30Z",
-     "token": "DutZHfdp3TdaTVxIILivKby3iKt-nx9R5MMAosIELFwTlN9oD18JxxzeLeg12DfWs6IIsb-1tjgccAEF11Qe0y7071RgTXvIFOvdLVo86XDHeqA3xktyiy_A7sT9-ZeNXrYY5eZXQTLf-wMaYHC6J9fh-UM",
+     "token": "media:Lv8DoiX7x-QZB5JlreYmrpwsKLTBlyF3J9v0EUMj_pf2ppPrrdyknLH1d5G_Skr2LbhxhwJTxY2IusJST0gPAlziXmLY0wW4CLi9-bP8jYDaZhU1JdhWL1Bn2fMmF6J7RObUJXLdPQ-K6XKwgcFBe_O1bXQ",
      "vivo": true
     }
    ]
@@ -133,31 +133,31 @@
     {
      "titulo": "4.1 - Configuración del MQTT con NestJS",
      "duracion": "0001-01-01T00:10:36Z",
-     "token": "a6Ju9Q0m4vyNzDeUHvBA6s36Zqv31Uv0TN30uax1qxh4IzGsNYpgC9AQqTTMUU0M3AF2ASFX-OgooukCSEsnN6ktz0761zMg3Egdbn2WJEmDue2gZSO9TJwWZYSCSNKkqARnSPD_nm4kJCYHCFA0mhVB9I0",
+     "token": "media:d-AX8o75Ch71MUPs6q3OGhM9tPqI-4irYvIvGXH9Kdetf6avLtorXbGdoN5l5Dw5CzxbpOBTLb6KAZt8qwXUS1yanf22hN6vQSHIHMm0yvq9IVtgCBMD2sUtFa32dDxywI0kIlk5UqtFhFEA6wlh06S_6rw",
      "vivo": true
     },
     {
      "titulo": "4.2 - Implementación del patron SUB para poder trabajar con MQTT",
      "duracion": "0001-01-01T00:19:34Z",
-     "token": "ea8SszvdrmLKlNLqYTDBl7ZvG-TMPggn_Fq4-WFqk9ZhzksJ9TnwPwCTdB6u2B0mPMfajojhgWY0uGzZy8M1MMOYCUCz9o3HXmfOV4b5cjWPtSjUege6J0X6Ihd_4Wf028dv9P7b6yy2REFIDlv8_YwBeBg",
+     "token": "media:nqr5yYDiOkwvmVmbplTHUwamYgxj9SjJ1F-3Qte18ej4sll-k0H1tpXtoGFs4bg6zK-mhC0Og5SwEUhR4M2Yk67e0Aio_M-Vx9TpyXVfqjDE05SJ524uSd2rMkOwRDf4m4FNqildIhRhQIakw6K4vzRlnqY",
      "vivo": true
     },
     {
      "titulo": "4.3 - Implementación del patron PUB para enviar data",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "8-e1T2OowZ9NijsW_QhKyJWl2NZN-G9LD1kSeSdGbFT8LSypiz8H63hBD8nEawLuIY7xkzDGu1zR1yZAl6bavsM4IvY3brq9cbOE2D9T0ZS6fG6Y9X30Q6O9Q7WhxrrFu8BDgOgMX61UuIu4bbDRfdN67tE",
+     "token": "media:BS20aCvP5qQRC3SPCcs9lNu0p3Ng9g8hIw_HHcSF_dNIrNhWv5oLql-SxaMksIUtGHITDzcRORuGNL_deTFMxRugNHbowc2VhUl9s85QODOUiMKmHLAx_GfC-DEcS2ND5w0lIH-q7_20o-THgae8qkgixgg",
      "vivo": true
     },
     {
      "titulo": "4.4 - Verificación de servicios con MQTT",
      "duracion": "0001-01-01T00:08:38Z",
-     "token": "vWswWlVIfPI64NBPExSzDeZedcSmM_gzj24Z-nCKordLyS37FVaw475sk5lC6UIooIjNp01U5jv3OdQl6MAw6-uvOgyYIIvMEcsBAMMGk6cEHeNezx71SuiBPDFXb8NoSbZB_kTqMXxRy_9AJQl8yVCSjZs",
+     "token": "media:bKO4SU3Ppcwu1jIputfqScYAuGMALaOKbwRlMtwKkBjCFyppZQtVvndabYrzp002REOZ4nztfuoY-9PFqdtNPuCeMfzcxvd7AoPJRBq-wx1FYYxNpjcHpQwfuXuOLAIVTVb2WXnk3BCE4rMNtTgguDKlbaI",
      "vivo": true
     },
     {
      "titulo": "4.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:24Z",
-     "token": "EGy_w6uNEmPkDZssobaDks1q8lHZlLp56wPI3AEaN0AGDrJTXSlebemJ-MYTdTDdKnMXKWvtzVkiM4Rki00-xae7CMXuXLiQoDHdOSGR0QOWS6-3z-7o0x_QgH3p6_isK5M7dDA5OO_gbkgpWWoO_0-38aU",
+     "token": "media:OWeGfnszCw_a13wrv5e3lVnbVWJd-hhUCmod7-9vhI7mOGOVEyECyixer2aDzEjLQp3Gdw6vPBa2dQXt-axZdr3_A5qJgyn0wBzv-prxgr7ahnkz1FNIXUy9wsFIiKDy0nO25o5MRaq_SJwy_69IGVt7R1s",
      "vivo": true
     }
    ]
@@ -171,31 +171,31 @@
     {
      "titulo": "5.1 - Integración de NATS con Microservicios en NestJS",
      "duracion": "0001-01-01T00:04:57Z",
-     "token": "FHWAaXVZtpktfage2Q3_037I63L9Veq_DxYJUUueklJQyrxDFq3IIcpOxx4XuqWV4bOxDNKKSo0bs5-AluWcZ54LbpgPBxHdMozWhj8CbndeZoGw_mCw02MGdHGS50Wj4XnvC80t6LDx7MhpalO9WDol2uU",
+     "token": "media:AegYs8UsetCkPEq783s15eqsA_6GYJV0IAhxzEfp9wpSSx_kkUb6Mh1eeRlutLSvKvAgnFVkEADXoMve9EetoFntHQX1Ft100caUR6zez3JW01wZskip2xmGdlMd1W0u5qBSymD3J-Meae83RMXNyYzM2Xc",
      "vivo": true
     },
     {
      "titulo": "5.2 - Implementación de patrones de comunicación con NATS",
      "duracion": "0001-01-01T00:11:30Z",
-     "token": "rZ8cfC-lFyS7cjyWQiOMC923xpiqj64DIGBx-wTOsT9kNNpNxoCC8vLYisOMo40-2ColBw-FjSANtVRv17MYx5PFModx3rDrP-8hIWXH40ay9tfpJVNoOkVuhxy083DQODkMMlXhwrTIibObLhyMPaKn78A",
+     "token": "media:pJmLBlarZtM1w1WVnIrNLCgBD2j22q-NNa7uwoI_yBPnndQ_Wre9BHOMj9AAEgOetgmDA2awQbBgBmRUyLHNVmRiE29w3m24N3LYM5LIN8wknUvOjZ1Y5y51Y_sV4v4oiJDGjPCCDGVppareb8Khk-T84s4",
      "vivo": true
     },
     {
      "titulo": "5.3 - Implementación de manejo de mensajes usando queue",
      "duracion": "0001-01-01T00:06:36Z",
-     "token": "h_smuBm2Q_jHcH_4n6g6zkA4F3gts6cHAV9lJb247z2wNBN4ifKenWfA5iCJg84c5M8g9qyoxGN1vFi2HXXQUO2TrC030z8ZBIRBap17W4shROzPKpIFyI4L8wDoYXmlg5PuGzkDho4Fe7n1K4MGbC4cjdk",
+     "token": "media:7FP6ZINQcp-D5D7i3N6uecD-My4zXoFAe4ozgR2VomBOLB5STGvaPi1JQJ69GOW5qDTJET27NImbygrplDxFcTwJ86B4Tb2u_wCC-nulEXYeZ94USCdfLQ32AuUBjCQHrPZiAHsQSV2N_4phQb58sZaQPrk",
      "vivo": true
     },
     {
      "titulo": "5.4 - Verificación de NATS con ejemplos",
      "duracion": "0001-01-01T00:08:16Z",
-     "token": "niBlvRCw3hcC0nM5gtpmgH9iDO2DtJNuTzFZInarlIOWLiro2MAF8KHEtAIvCPGwz1-YZKu-ldRKuQXu9W3mRfuTUGP1PVR6ivlCJ0Bwa_R7J1bkR2DbPu88kPHtMKdlFKrhWAMOvtjSziQ4B8Lu-r3A3Bc",
+     "token": "media:0-NT4erws6OOWWRCmM-qLjUOhJgkl1O51qSm5nblWHNm5547_Ep7uGYqYDnrxzdBzFF5l-4DGxWxj17QAZfdka4QnIHOH3DF5CSnKm0a94KqqbuvJXxPLRTZGhtlfjYBGaCfRdnFchHkFxvadiGXYAG9xRE",
      "vivo": true
     },
     {
      "titulo": "5.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:11:29Z",
-     "token": "nCM5ULwKwcnZh4KcPMSHe56vLXkNOM1L3HqkxYExVekX7gG4q1VVHqpgZbSwik26PxsGZawVUFcQWrCQzBjN7_jNX1KkuKjvG83rG9G8dk0sXzloWWv_V9P89CF4mCL8u1ywbdZVL9vbmckS9vwQi5F051s",
+     "token": "media:iMrzPHKmD_o0G8j2i4aRblkcmMZgsU-v20LUkKGreIGRK4VsoR5NqbfuUEglTkODkFzAkRboQX5dLvr-xWvPr1oI8NAIvZRFvLXf-YsJ0JvBk9u1d4ElQwbJ8YdjrUMtBMcK3gEkgA7PPAws21BOcbP6D9g",
      "vivo": true
     }
    ]
@@ -209,31 +209,31 @@
     {
      "titulo": "6.1 - Configuración e Integración de RabbitMQ en NestJS",
      "duracion": "0001-01-01T00:11:02Z",
-     "token": "7PSfyAToNOUxLGCD_lZSLWrhTxZvZaPWoQjQh8oPUf3_91Qw76C3cFTyEOr5kWDyJT1LxIp0TzQ6bfeaiGNWcdXG_AWkBTEA8pQiP3EPqhSSZMjCVM3HlZbMGbXSUWBVotbuSQH1am2CnhwEGq2CRYM1-40",
+     "token": "media:9Hin0wmNsCnNRgIg6a_r9e4XNGkiSRWnYbX95asKxS4I1BhpEON5x8Fk-fvA7dmPu4vanGzxBliqc8Zm1wlJDnG-a3CeC5RcgS8gNc5ZHgNHAKWaz0igk_4v6NmJiUwlGZPxCkrtWe3HVJfXHw-EAT-wApw",
      "vivo": true
     },
     {
      "titulo": "6.2 - Implementación del patron subscriptor SUB de comunicación con RabbitMQ",
      "duracion": "0001-01-01T00:09:46Z",
-     "token": "q0VYztiHts0BRSEWBFN4_jBVjQuowgXJE2okq4KPqcP8VgtQZteestCpQ1gbFHpPZ02glD1WR8SEEG8YDyBp1B-SQkoCXltBd_H20z-0CprehJww49owveK3bFQJdCGay0Z33IVIVWOPpkCiBxn-Ul5V2sE",
+     "token": "media:mbw_OwRd0MTsJWJZxD-p-0T9pjyjbt2FxUHS3WvPRvKu5dBmTYfQsPscP1zQkV74-0jBJYMC-gTtdkDqKesvFO6nbB-YuVrgVLgp7C2b8HLAxx9L4Kk1yix8F8ZdXy7DW-cau6A-p7_pMmgm6HXpsNTGZuY",
      "vivo": true
     },
     {
      "titulo": "6.3 - Implementación del patron de envio de data con PUB",
      "duracion": "0001-01-01T00:12:47Z",
-     "token": "6xo_Q_3suJ6H7pEX5FHmGc1y0dx0UqQKFgD3AuaTVNw1ejhXcDjx0RJhUSKgj-vU4nVAlYwQvi6Ov4L_Ij74t0UJZd_JqrUROTjP3tnMprCcoKY8A4q8tZnURbKyxcDN5_fqMivk06tDphCorXOgsFAbXCM",
+     "token": "media:JvKoXrLOpq_hqFEWqUNfSJrC_yu8NpVbjmt_zycQ-RrAhjdUeW9C21MhS9xPcSE8YMoGNy6EyNFfqFOtXkOttM_yfWCdehayOIEIS8FIYKVmEbacB4cPKaD16tmzkOQMR5N-Nd8pxIrdcxuF_scCZUHy8qw",
      "vivo": true
     },
     {
      "titulo": "6.4 - Pruebas de servicios con RabbitMQ",
      "duracion": "0001-01-01T00:15:56Z",
-     "token": "88cPRzbG-Ahg56y04LB7t2oHFyDalERmsqgCl-BT-A3jUQQdtHgpg7NMvq2ubvwuW5wLGrrSHth6DunpkXcTNI4KEd2X3R4UrgJbKbPDY1CYoyXDBJCCy3VEB7MoaeLaoxJKHuUbA3r9PUIGX0d7IsaVN40",
+     "token": "media:4cumY2mo0pHejHHumoIhnpVCYy89kBzL3z9TP96J1Dps0tRpZTojLRlWePkxCsN20yiCH1owIeUGH7BOnlhjwCRunQkDyVO0duojE_nnnYd5VuwH3ggWCJVOZKSrjGys5Jai3CdyiyOT6oxSdtJAILsx7eE",
      "vivo": true
     },
     {
      "titulo": "6.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:50Z",
-     "token": "PX7sOcm01lWONaDEQHiwQKxPGRLBCgqjM2ji_IPSDnY-3nYDQl-kn0zVGZeLxgivKDoYt8aQHCACFL_6gd7zqmx9mqDcDxb_1RwWGFwVCL3kNV6Z6_vzU8rMk7L-cLCzWUOuoyY4qE2LViFrVOsHoWzE88U",
+     "token": "media:SDaNsqbbmr7uebgeSfuRM3jvGmVorBN9PTfuEKiZSu8FKXPIk9a55L2-h5RVWDM_zSpqoceU8WIlmAoSbzdy8UlyiOOXK0ISJuwy9HMoaej12CSBH7GfKYyvnAgegurK_y0WonuhJdFNHDrsPEXIpJdYeek",
      "vivo": true
     }
    ]
@@ -247,53 +247,54 @@
     {
      "titulo": "7.1 - Configuración e Integración de gRPC",
      "duracion": "0001-01-01T00:05:44Z",
-     "token": "vgl_HQifn7qLcHxfBwRL58lWlY83IdKsiZjsaC1CvsVjGFoj06REmIw2LSkGsqU7zP2ulIcYFAxu_TQXj8bbYDPM3KERn_x7QAShgk-0GMzWccgj4GTC9q-haiRHed5mzBhZeWLM4VlSYIAvgd0Pzh6CPiI",
+     "token": "media:_2h9GtMJuRFC3kF5_5Hj-9ZICFrU_L52_31rsPcrMUVki-S3N6md01DYaN92M0SutB6K8Bk-ar5oAlipkeLY4vZwv5XdmVXHFCcN5fV1x8UPlnVG_UhR-JH2jNqW-jj_f1WDkYIOngpUdu0IvH_oo2laeQs",
      "vivo": true
     },
     {
      "titulo": "7.2 - Implementación del patron PUB para enviar información",
      "duracion": "0001-01-01T00:13:12Z",
-     "token": "aLYdmYQEf1Sq6qwnTOUkPavm3vd176GkuJ90dMM74i6Po4p9_3DwzcNTHapgfou-X9fqaaU4u1h6sueCDKd-Z7r1Y_RnL39Hv6SXuqrZdhU1wYZcl3hFudSUUKQx_4HIvEgzAjnehSDJZuNi9xq_ETjo-Zk",
+     "token": "media:3yK7Efp5scLDfn0cBCfyuFWRqUvGfD1bZVpL-LuUKde9vJ5Te5fBDmDJ5D62Kczd2JChd36IWKRsNUJM3vpgshnL0TrzHyLVgp3jEJ2L9xMEHo9-gC0PRzTUH2t4JjaPIbN82MtwdANSMIL7koIiJ7IwF-E",
      "vivo": true
     },
     {
      "titulo": "7.3 - Implementación de patron SUB para recibir la data con gRPC",
      "duracion": "0001-01-01T00:11:57Z",
-     "token": "ypMMciiDr4qhiDiQwoksvXJ3W8iJPccWPEAzp5TuPmr2z2HeN-UbIJyVyEH7UqSuArdWux6ujV57_XSU1ss2msX4Mpj5hgATk1_vgqPRo-N9pClw_4JKP1f2jAFZ0o_fD86blS3ig4Tuee7QkA1qMdbfYtU",
+     "token": "media:L3rgLX0ciMbcbHvGoQAfKbaEO8ive4jOi7oLyBR1ja4eD9Jq_QYFWe-AoX6ZXNlIL7TAUoOMR8kmHhDXnxuzj1wHMqZCr128kuS6-ys5oPtUqQQEbZjfNgVw4GWFTM7Czp-DEJQ-Kzw-y0DqrZ9thlB1bpA",
      "vivo": true
     },
     {
      "titulo": "7.4 - Agregando try y catch para controlar errores",
      "duracion": "0001-01-01T00:06:14Z",
-     "token": "tx5xEpAwjsiptTN2Kj0T9LAtK_FUjncYklKZ_VFx2TfFmqAtXmHzVTzXBYPzvabyBWOHVBYtZVlquB0Sa7KLoKmOPw5XQF0RaAW2LfqMtp1eSfyltBbQjcF7GXzwL1z5_JTJPO1yhGBYMtU2LencR1akAtQ",
+     "token": "media:HgDixnPA_L3F_uzGmpopDvvUfAzOBWZNoV6TaVeUgBjjsJxYRDiF3mhGinCOx6ix2O3jCKwJ9-QrDaOqOK8WMmykDLETYJT7c9iP8Htt6hnLFpgV-xtk5VjjLvXXLiEN1BP1aVQf7rt3X9WTZCmkxCFUupc",
      "vivo": true
     },
     {
      "titulo": "7.5 - Combinación de todos los microservicios",
      "duracion": "0001-01-01T00:15:27Z",
-     "token": "ZYF6hy2z6LyX8Tu1dnvlco50Ij_hKfuMf2fAZdNFLQoEgKkFDX7Ij7ZJQsnRfYFD5v4bhUAh99PVXRBNtUnmCjYpVXUDPwQR1DZXvN5ma7N1d8tz2OomZgLdT9S4z3ZrYyD81KC5D3EvF1JMyhvHt6Q46oY",
+     "token": "media:aangNw3Md2lCiDe8GeqAt7TZ2QpEMoWkIMIz2XCSJr6uKxwkb8WGGvLWtEZdVxDEkzHbKirWjc8wueUDO0CcZ4mZ1upJXuuIrM9-bhaxYCPvVYra75iwY8BYQK6Rutzi5Y0PXZ7RbXOZ02eG8sC_8bt6F4Y",
      "vivo": true
     },
     {
      "titulo": "7.6 - Conexión con el otro curso de Introduccion a Nestjs",
      "duracion": "0001-01-01T00:11:23Z",
-     "token": "4mPDM4pkiK-aN0uV0fBnYtXQEh4YcGQZoJ3s1YvLckiGpCnW7AG0hOvTZQPHyHGooZuMtNcEY69SjMJDoc86XCXqCvPeeA7E7ydLG5wCW70t7CWjtu_mF5_dbZbPQ7sG2dNgpK_sBDPplABMiRgu9_DCAeg",
+     "token": "media:1huJp8Cg8ITYPl7WtFCb1nJgY0uCalqClkhbrpsMPa0FbTMsoOcX_BVK66l2L4Tyf2kLDoKSh-_Qle6UxG57v-fuCBNh6uaIJjaifPXSRSdBHfGA6P0Gkg6gh-5wRD0h8sM-SomJeCdk6u2IC3iE5xzyjHY",
      "vivo": true
     },
     {
      "titulo": "7.7 - Verificación y pruebas de los servicios con el Guard",
      "duracion": "0001-01-01T00:03:33Z",
-     "token": "HLu-g8nXlHcsOgBT1Ak5zot-HnJjf1fBzVLQxlaO1Q4g_sXEbV0K16pRjB3prumDTiaI0yC8oRLqYO__cyJIR_C-VZXukfR7XzktZ4RQRfwSPz5-DkjzGTyx78LxDOvNNuMIka-3gjIlMGBGIrO7N8Ac7DQ",
+     "token": "media:v0jjmywGXnX_uf8J6iDXtuKDvspBPzRE3XunNQWPBkCMRW45kWTdoN8E4rxTwCroPGrRxUpiLz3-FqUoTDpj-IelFber2LZJXpBnni6cNF7BvmoBNU1U_GnYwGTezA6LhfzYHF8qPQHZPcjdcOi03Gy-71s",
      "vivo": true
     },
     {
      "titulo": "7.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:40Z",
-     "token": "6LKlsIZU4xYVo2sLdfiyrkB9RBsozcf5ZVvXJcLzzC8lY3QWvDw0iyCeMUsJejfn2sGo2wB0MBKi8ofmqp3LbkPn-FO7HoXGlyImAsAZEuo_I3qJ2Ul2KB9O18ewSlcD3B1uzDmoZXH7DLEuf0b3NMQ5dls",
+     "token": "media:m3v2ibOEtzO5hHELKcgoFMp2tWKfNEyVTLguqxpO-c-16Q20xv5sqqAvWCcxGD-ny4aXqBWY9OfUKrB_Pr5fsYMplJFwknffMuXRSkYtpCdUt6D_VhcN1pX6CeDjDTldyvl6efwabwAcrSnCizvWGXd-Uts",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-10-15T14:26:55.308665Z"
+ "creado": "2024-10-15T14:26:55.308665Z",
+ "pendiente": false
 }

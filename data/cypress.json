@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Presentación",
      "duracion": "0001-01-01T00:01:25Z",
-     "token": "Ry8tj59EX95XSkkf2Bz0kZUcEc8k1coj5XksqwuALORQTddKzMKJ8R1kOlGPtbpzyGbLEx0XtrqKjGRzSAbRqqBnGjPtOrInaq6-rlg6HFvuBuU5uXRfKJFEXQDkLwqWb8xXGAzWNg",
+     "token": "media:xiVEHtRUAr-oIhlRTpEKOeE0cBoU7Z89WoMS94KhxPCa2inuXx_quJbd4-im5kyUzwRerosp4-WycQpdk3d6xrje2dekUmhOuj8dL9as1a5rIBdTSpjspCOl94kbxG43dyYc2Z8hMw",
      "vivo": true
     },
     {
      "titulo": "1.2- Instalación de herramientas",
      "duracion": "0001-01-01T00:03:22Z",
-     "token": "7c0AomiQaCi4RkkiQuBnh1Qnny3liQlHfXJru0eGB6BKDNVhB_0DSYkGhW7MbJuHdildQx_D4pkAq2JiwZZC21RfVEu8St7jpXGz_tNBaCbMUtOHmAJ1rxJWrZ0tAPE35JvnmHUmwQ",
+     "token": "media:E9mNkEIG8ZqbUUha_x5wvrANUdZ83Oi7d6H8-TXh9Dlp2j1iJbJmlc3j8GFYSXTlze2kW3V8wQaUfACcDtuyoOoDsVMgMyfnT7u6ZPnOJOsZZvWuUkkN0czj9oj6IdH3mD33DfYWSg",
      "vivo": true
     },
     {
      "titulo": "1.3 -  ¿Por qué hacer testing E2E?",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "EBDwBB1P4T0bQuqP9uOFiJky7pghXvCQC472rH4jSGUNNBEJg6C3NVu1wg3NzPMOdRy_HUejtPvFtrIPam1mzG032PvDzKmqu49Tkwq_mmQY0tYneYLOo56GL6GbOjKQyW4YAGQbTQ",
+     "token": "media:qKmT1g7yJmAOduFLBGpP47VdssJSFV4l30PsU76PcoceFGyreCj25sGZo_uz7_Q3J7v1sZq4Sn8eVTNUoDhW_fEgiNtc3eVWNe5Lk0V0keFjJda-gseOC-Xumu3pbV8pNKXSYywxpg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Qué es Cypress vs el conocido y famoso Selenium",
      "duracion": "0001-01-01T00:02:13Z",
-     "token": "PrnaxVB_Kzl1FMb9jHpFbqMSCjVMGsQb2n-hKWnLxZGxKqDp7DNSUY5UtKcpTUFJyYnOVQfDGvPQiseZdsaGzuWPTCkamRfYeCsTTsIbigxx2s2QA1wZzqDSae_sVccUnjiBCL2S3w",
+     "token": "media:eN7oJXukJ9oQWos1Pux6ecMgn-aUfNlGzp5pc_hAqYSKS30LU9VhWBFAPx6pCjFC9HteXJvP8SraPDIRAm4WnUt7eb1JTJFBU_oTqJoGTefYSnWmxckzdfo0VhQe00XcdV8vUsTErA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Iniciando con cypress",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "ZZvZsU1VoMpIMMkRuRMSMTxeKNNIiPUv1aukIHrVotWwwb13ilCSQPCYx8B15HFcBK3D5IJG97SvVVTgk4FY0CCLMyvohLtqHJD6I9q2dUH5Ao1-W4wgsUxLt4m0hFvZ_1SU6rhdZg",
+     "token": "media:GQUt0ou7UMkB59pyx_FO7ZNxzu6_WVMr-M44kqBKQGsUN8oxcBI2PLumpxH-DU343DeHYXkerXjW0VzbUrFQAi9AMJLxZy8mzRnMW7xrz9PMdUwHYiNxROhKO5iw5dydjYrH-FA4Vg",
      "vivo": true
     },
     {
      "titulo": "1.6 - Se puede manejar cypress en el frontend y en el backend",
      "duracion": "0001-01-01T00:01:25Z",
-     "token": "KI4j4yAVSw1vteCfvvXDw7Nz--4kx7TC0o1PkyvcaYfoYVRLBP5p3qpDC1T9ybhFi6GWG_zBMB00-_k9pbB7g0AwAkenaMCvqkHUzK7ZLUC5TY9p8aECOqAfIsLV1wiBRNCpjcbBQg",
+     "token": "media:_N2riqsqQ3m4aHMI52X-EmTgwgv18NMfjcbiNmMZrcWyfyTtA4s1Ug1UyR6mf9dlLNaTqH4QIgg462rbYv2V3XSbYjJjTEAQZV-2FP8WmN1mr5XjG54LRAk4Eb8Fa5-KVFjGzskUqg",
      "vivo": true
     },
     {
      "titulo": "1.7 - Configuracion de json-server con mockaroo",
      "duracion": "0001-01-01T00:12:17Z",
-     "token": "r_Tfo4-uviEUjwgJcYE3rb136NDZrT8vlnca6Eistcb0faXya90gBAP2fV_7qyVlnrFaiR318-69V2lDDQeEfybcLqrFFe471FH9tlSTdwLhSM04vUfEl_ex3tYtmrLBMdjjeHgm_A",
+     "token": "media:TqPO_grTJFF0mL6-TNZXAtzEkkBc_f2OsGnH_w_sebKi_U_or6Cve3UGdIcnkbLJdyiSuOjp-NG2DMC89m7GCicchHQiLcvGChlh8GIjIkJMXxhcl-Fy0rN4tE0bBDI0kqaU3odQcg",
      "vivo": true
     },
     {
      "titulo": "1.8 - Promesas",
      "duracion": "0001-01-01T00:07:48Z",
-     "token": "puBR_1r7wtDQEEgPq3CUh9YwJamp6WNcRaVUR8peEBXkJU76wneUKds4pBK0wCgGd4i-wl1LOuN2qANL6y-wQVbvxL41SGkZCq8tcK3NthlI5sbEmSzmT87oPQzSLDcfO2AiQ1XzsQ",
+     "token": "media:noO0f9bgEpe6jXpZxHlfj029nBiV5YL-Z9ZKiY-8Ytn7dJBimyHNq_HwMwHqPtS9G7pJc-R4PPwD7OD7LIjtSwBMoRbXFOFwsbMhSYFdHhThrrWW0uDIhke2xO9uR-4TCTSFaS_amg",
      "vivo": true
     }
    ]
@@ -69,31 +69,31 @@
     {
      "titulo": "2.1 - Configurando cypress",
      "duracion": "0001-01-01T00:05:40Z",
-     "token": "CPIDEcNNsEILM6x2qO86VUmxIA25KACoBEIWqXhPCZB5k5ehsdBHv35X6jRIowsnAmENdUHL01R_mSPgY8GOm5tQl7cGg-Baz8QF8Yoi9nlvgFMU7Y11WZL0mvdfLVBzMz1cOuCv1Q",
+     "token": "media:EF1lZG6lqJnOpjCS5D7sYKbEVoNZbZA7f2hQqLZYwfFwXGBelitQmwmfj9J2dENYgAlM_GCykssJn31l7Fuj9cQI01hsmy2FIPqM59-tWGkPoSEdVo8M0-wTaHNmKEjruk--aTBgEA",
      "vivo": true
     },
     {
      "titulo": "2.2 - Validando peticiones (Headers)",
      "duracion": "0001-01-01T00:14:58Z",
-     "token": "9PdM-mn0HnKe6pNdM_i61EieTrOK2Q3Mb_uqI_G8lIqDkJ-jbmOmxM6U3Rf9Md1EZ0FzhbAWjhigPTR6YcLKOXJBfitSF77MQ-i9tJ8t47xir7BRBIj7e9fbwd7cQVVnqUQuICbY5Q",
+     "token": "media:zL7z0vhRQFSKty97rqAtmcrk1XROBNA6f6HOJbsi_6g0t7SqgxnxfEHJCeKZ87Ug2Y1En_zOFQ1YPF0Mg2jVVMeRDUS4Paa1C8Xd9H3dTgEDC2ie7abowcCyaKlTVsjfFd_U0x9ibw",
      "vivo": true
     },
     {
      "titulo": "2.3 - Validando peticiones (Status)",
      "duracion": "0001-01-01T00:14:54Z",
-     "token": "tMmWGJWNKyzMALMIkdICDIB5LtuPbL3bpMQ_fu5NCpPLYTlkKH7xLO4Q5CIXrkpsaB-lhL6ElxGDBBrQ6HsIOz-M_APXrLxzHplPYnDhqjIuY8plu_rDlBhfnODasUk28H_SqmexaA",
+     "token": "media:EGk_tcPsvmPyzcZ4WMjiLv7Uih0xUefCsFLQ8v99DKfgt9YW2-mDEcvP91FXv3Nfzav45JjWIo26epj2WwFg7aoBB7qjd0j636d3BIIzbgKv3wPCv4KhB0zsl036e1hbReelao_Wig",
      "vivo": true
     },
     {
      "titulo": "2.4 - Verificando verbo POST (status)",
      "duracion": "0001-01-01T00:08:32Z",
-     "token": "5GANr-kvDzSEKIMj4wTk3s9S79pNTARG-FO-TGGBkztwQmMbb_9fXsoC5VqAbrT8OyKxozYWFHSHBDGSoqKmCQedEhp3mLuYHjSFMYGR3TIMK2qMzB6ci-8xngZ0Tcx8dlXUE86HXg",
+     "token": "media:vreCAWbK2UDlgztXhh_2pNU8coQKIcjvxQOn3d9kh4r0V2mUHUGDlRu_vWPleoMyc1KgJulP_vg0nY6ocvLbPlOfyHaslHeRvR5wiS5cfHuii9X86Dsl4Vgb2lCz1wCkOhBspQzTDA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Verificando verbo POST (body)",
      "duracion": "0001-01-01T00:02:35Z",
-     "token": "FlT1wQoHTaLfRujn2x6qJxGs-5CJKFFMOkdBczpUZEZQ1PslZs73Q7whXWAljCtLV0-y5XhNKT55rru1E08YHpk8rpet4xmft6voWqRHpC_ZqGaN43jnCo-dWAoa7JQ9V08k6R7hKg",
+     "token": "media:Epvi6Wkzf1_OpNDO2bnkQjlZFnKbEUD0a-QTZAzjQCrIUsob1E5m_K9fH6ForpFsdWE0QrVMRVRYI5cSmHb3Bg5hew6KN-Trf7WP0Kp97l0sPIGELyCUFWuEHwh1Kewe7v0lsX_SYw",
      "vivo": true
     }
    ]
@@ -107,49 +107,49 @@
     {
      "titulo": "3.1 - Verificación de una prueba E2E",
      "duracion": "0001-01-01T00:14:17Z",
-     "token": "D40lre_LlALqLR-Z_9zwQOi9IemBWeJgTntLilVGzWRAvDqrC19UZwo-c9zyHfikcVYxL8cmiXYpv5tqHnZrLPDO1Hs2MU9rB2oWuKbK-N2k2teJYEBIf6UPkiCTl5ldcaaRU-NwkQ",
+     "token": "media:5TKqSp9gsWaEsFVjIj75Dc2tFhY6wOpu3RYoySAKducS_AGWQanlp4j1Lt-ith6z_-DcWbZXnD7jzfmpyAk5NdEG9VW3Rep_P62o9RHBxhzZ1lrsEvmdu6QOQm16-EufBOFHli8tAQ",
      "vivo": true
     },
     {
      "titulo": "3.2 - Swagger",
      "duracion": "0001-01-01T00:03:45Z",
-     "token": "du5RUiCaWWbbSmYcka7V1F2hAEvokihBanc8Sp6EafaO3ZlMq9qMtj9qY1T82FD99k7iZhhFmh6UfictbR6E0FPIvOt8ArBYo4pXrs_9Jm80w71rqtr2G4LIYoxXkrtfxrdw_IzhLw",
+     "token": "media:0M6lDM2-hu-NhVLRJ73qePiIUzQFxgKBZtgK0yFJapAdNJErR3FUB85w7waC0MCGz4X7ouhipJU6oFfJEXjlZQ66TfjFGopAPXZnnTBNe4sOpFYJy9eAIaRKcI6EniLoj5Q-O6EFRA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Expressjs",
      "duracion": "0001-01-01T00:04:21Z",
-     "token": "8v4qe2HtDw6rBPIJPdcJFszjiPaWFA0U4beRf9s4ky9xqfBcte_eQiwveledvhsXEP8X28RDkN2Vil1ZlovZq9_AE6pmeft_v_k79BWfhwvjTMwn8WuMaVQKst6mHRDhvFNxRvzMwQ",
+     "token": "media:1UbIwwjkF-gOYmMBXwNsjuGePPnaFQHKvO4OJ8BRbvw-PBSMFglx0f_LU_Aksm_yWRkHEuwnjIiusl7KGi6cZx8AKFz8FPDqMAPc0UZQuezoWq4HZo58Ls83IzO_MOrn6hrgwEwOrA",
      "vivo": true
     },
     {
      "titulo": "3.4 - JsonWebToken",
      "duracion": "0001-01-01T00:12:05Z",
-     "token": "Oxz_doQRSgO84kNK7zzekzXQBlEtPZPo0WAsRwMTnrA3ZgNJpkSY6NC2bP-wjCU01KJn4tkYxX1fUzxiSngidE_Jm2lIHm3zgdjc0OW_i3jp_gOICWoumo6lZraA1rnce-tqMJ_RnQ",
+     "token": "media:Y23zc_Mbe-w28qUfOHZpMUT0Qywo2AdKgDrYu4Tx5SE_xQbMzvYMStOwUh84Njm3E473CCP5drE-7MPr-1NFA8PJfYin5DF8KtJiJ44Xz7hePtlS621K2W0MH1nm9i1bkgk0MS1qJQ",
      "vivo": true
     },
     {
      "titulo": "3.5 - Validando login con Cypress",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": "KoGFGzys9aQjR3KoElEmUEB_Du_ljzvCm39vJWFvcHSph9mBP8vdyT2ym3gca3fnlTfT2y7QCULibYf_sARPB2go0kauKwilgNjF0yaZGu23yidUo1CWEAOFVaDGMJtVkeyKOElcjA",
+     "token": "media:Gl09jJgEt3krRv3boxpnjnIrPb5_-STtCbBmO26U-k8UtdK2Ci2p3a-osnBI2nIBB1FEHzXqU1NXVov6lSXHaOV-n-m4pjyKCZMm8dK39m9AGhzH4-WdQAMpiTXoBVJTUb4f90fCTQ",
      "vivo": true
     },
     {
      "titulo": "3.6 - Verificando conexión con mi BD (mysql) Parte 1",
      "duracion": "0001-01-01T00:12:27Z",
-     "token": "HNvQJnUpuKVTNBxs_GIdufFymNN57WeFfho5LTEjRZA0DlI6Ud7Uxcn-TE6dL3YF0QvNZWfuSt8b2val63JWG4fovA_Tvs1jVZf2fUvO-t1NStvNjLHGefmYQQSm_dLAbnXODDgZsA",
+     "token": "media:D4OSSeOiNeltYdxTpmzTlnPEJmoaOlU64UR7uSMIknBw51lGCQJ4t4F0b0I07zXUN1hDm3l8VePpEgB3BIo9CdIXchvJxKbHPcIeU4krwstwJmB1iKs1IWt5BuxDZ_xA71WgB7igeg",
      "vivo": true
     },
     {
      "titulo": "3.7 - Verificando conexión con mi BD (mysql) Parte 2",
      "duracion": "0001-01-01T00:12:41Z",
-     "token": "bFAo0egcGrYs-RC-VHQbBwyJebyLIWtu_fA_pUJe8Rwjvt_xRsnhWWDkxLl_lxiMkhwHcbH1POyYtTAsMnP7d-Y62PHcTdkpqjrKD7XzsNIrfCw7rnMAgFa2KvoBvZx-UAaehh-XBQ",
+     "token": "media:n2Ns4r1db0Lsmv_azCemVqKm1hsCOPUf0OwtEPFYwLjyID5mJ7o70IThJsbjEoLU7j8V8pcX9zaBVK12Y26A51z11ErkzzHCOtJzuSCX6ZVsaYtRX4OfBWvauwIj-4Ohcji8BkNgYw",
      "vivo": true
     },
     {
      "titulo": "3.8 - Verificando conexión con mi BD (mongo)",
      "duracion": "0001-01-01T00:26:01Z",
-     "token": "zQSb1ZWpA2GrkfaGBgZBw-zXGgMSgbaZ3sNg7yK8UvV5m1RBOmQPKwzePkFcS0ybs-l7Wg5lJ8w2e3wtGIWG2-8CSBDzX7NA4hj6wsjjtP_JwuZMgdTro14FzW9rWimD5sZshlHtpA",
+     "token": "media:kKMex3dxHffUeyO3tv50gGwCCHB1AH_HUHat-oBk9WhSMgUnbPB5h9WwAu9zzyNHUrmg_ZatRbF4JStSLFWEmvVHQtkGJtHrmZnj7CtlJ64RAQeQGQaPDifycBLgFughVs5JVDxW8Q",
      "vivo": true
     }
    ]
@@ -163,37 +163,37 @@
     {
      "titulo": "4.1 - Ejecutando Cypress para el frontend",
      "duracion": "0001-01-01T00:08:59Z",
-     "token": "h9J2JDsKck_v-SL9SMyfigJyuNrB0aWIM2uckEsEFaxe8mjJeQvS2rdUWRQGRIzSK_j6-Ro_BkcfjZ3lyxHKiRrH99G-anvd3BRLy_zadQunMUyF7hYTIxXYa6qEpjlETxVaXMtTzA",
+     "token": "media:EAsYSEadPS_6JVIHquiV2tLWkZsQuoGK7MxASrjPzVCb1aQJIKKhr1S0uN3uH64B6oQ9fh4Xv4_FZMXkGCCoXZxvjG0Qgj17l-jmh_hEAKBpgm5u5CEBhxH85FXCAUbVILFJURm2VQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Opciones del visit",
      "duracion": "0001-01-01T00:08:35Z",
-     "token": "Xb8-wczUdwsi6iVJbK_yGpEwxP7XB-NGzkjc5kcVMI5fqqnRUhpcv_EDx7SeKLbIVQPfMjQiIv_9zn_yJYWzBF52YjM6BxPfJmpzRbqxeyoKkuBT4FlXc5ZSGajlOltEfYV8YOao6A",
+     "token": "media:tffiUg5yRhpGHHnmVMZlco_rXz3A9qUyqxjEiYHG3mbt7p6rEHjM5DssjCo1eORRvpcqVuqyeI4unes_ayJVCuJ3iC4_D4-qFQjK-Q3fm_oBOd7ym-UR3po9lWYV9UqoA-pxnbRkGw",
      "vivo": true
     },
     {
      "titulo": "4.3 - Nuestro primer ejemplo sencillo y agregando el only",
      "duracion": "0001-01-01T00:05:59Z",
-     "token": "dyYZ3VrXex3vQlgVOMwgQ6UVxkcpOV0CjX2weTY52xoGaHirIuR2G5NHhobSl9Ir6WGXNOO9U2M-E8TdXRM9CWPN3jIYmZdzt1MvbSMCqiFlU7b9enk-BEBw9g69zZ3L3lr-ddoGrQ",
+     "token": "media:FL3mjtdqnyJrhvU_5u2L6b1PzclXoDPzYVTm7lldhvquIL9zukOC7uv42kyhatGoo6qA_SAxWQH9GU1YrhenMOzg9qT243Z8pFPWi2n2SidvHRAU5xp-QN8CWwdkpzFGj69VL5rAzQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Ejemplo y flujo para buscar elementos en un sitio oficial",
      "duracion": "0001-01-01T00:02:11Z",
-     "token": "DAppf2x2toaZY5gRoSAZ0m4DrgMCJcAglRXeVKXxi5kagv9AI4UpSCcYuHUz2wFLa9QdHwa5z-HD5I053sJuZvqRHhaJL-P7FkWdn6-m_vuY10A30U7L_EK51AvlTvftxgaF7StGwA",
+     "token": "media:azrHniPJVYJ3Y6Qm2pOih6y_P8YeZ8GxZhhWWB4guydw29-nek1CaSkWdu6eUh2MTcNqxfSB-KnhnmcL1nNhWF1MLUNYE9mJ4fP3xLGKtLJzHck2ZtJIKVgVeYDpb0QP02K712tneg",
      "vivo": true
     },
     {
      "titulo": "4.5 - Implementando un flujo real con cypress (evento click)",
      "duracion": "0001-01-01T00:13:50Z",
-     "token": "s_Fb2MaxrUDNG4u1IJ4_H5w80s358UO_8sLocrn2KttaRJSkNuEFsZgufmuzaSNBG8X0qA75XfC8BZvAz3B6bxaPQ9u0s6kjbNeH_V8G0fyQx-f6VJ-Lft2ThUQ-neY-JMvX32PiTA",
+     "token": "media:8FcngN68x4y6AxTdAiBZXmVxehnugUOrWPAuknPED20IgRz1TKVC4o6t_CxtuhSFFp0LH_IeVG8ldwZMnziy0KU10p3hOb9jb0OdzSZPPX5Iyz42TR--yp8Gxg4udO4tgB3__0Wf5g",
      "vivo": true
     },
     {
      "titulo": "4.6 - Ejecutando aserciones al flujo implementando con cypress",
      "duracion": "0001-01-01T00:10:09Z",
-     "token": "Z37ai31Iygi5bItADlNwFxu66E0Am7qsZO1Zoqab0cjAYGJ7zWPuvUOWMzlqgCJ0E-Rp1QNpxZDEiEzqoO_MV0ybRPEwgI7yG3TPVCT3B6WlSHVl5GmwqrtGRALQjx-cPcF6ymX-XQ",
+     "token": "media:UTxCJLyHlhX12pyDY3NPkzNjBkMx49EjOHRFSD8JgYc-E7tV5jpS8BH2NL4yeQwl79sEjx47SUEHttC9WIuS5suSQs4e1u0NzN3YMcM6no_6YkpVEuz0-NHtbwqMkijmbV3IspTElg",
      "vivo": true
     }
    ]
@@ -207,41 +207,42 @@
     {
      "titulo": "5.1 - Localizadores",
      "duracion": "0001-01-01T00:12:12Z",
-     "token": "feEffqMV8Sl6zDWIN2ofLsS3GWS6KEMd0MQY7MR2pEockkUtBuyKQDDRXil3vi7RmI5XHxJDZZAYmqI3ZVllN8euZpPPi8cZhsIkEY9-jTgHceSkM867cWN2oiC10HSHuov8i7BtLQ",
+     "token": "media:NLjSyHNGunyR2V6pEqT3_Nagy2OOvoInV5qjYbTig7RvT-x6Bjv9HJNDQyqeSIGO0jg5_dp3HL-JY8Vwnnur8eBYK-1FbQ6wKi_lhR1PpsdkmMZQ751_3U26D6wS_ADEC03Sm7ET4A",
      "vivo": true
     },
     {
      "titulo": "5.2 -Trabajando con elementos de tipo input",
      "duracion": "0001-01-01T00:06:41Z",
-     "token": "qy1fZIPQR8WrYubyJWpo1lyRCH0C3NVFgsm3f9AgytfAv-A7lwNb-tYno3HFpPRVZjtLZQ20Rgre4yc45alilbfp3LkXxuXe7EDKVR3kW49h7nqCaCMRvqAKLtdMKGj5rIHAOgkV7w",
+     "token": "media:RfW2ucM5INnsx4lOnzF8PcXV8vI3kq7orPC1TPUXgNWggcr2wpSXj-ziLUdQBOIq28KV718giHFdJP5uexyzYX5yD1mQ1PwVM1FkCNqpYuImtkGsmuHf3B4dk9-l3gEQzePouhsUGA",
      "vivo": true
     },
     {
      "titulo": "5.3 - Metodos de cypress y mas opciones de aserciones",
      "duracion": "0001-01-01T00:05:44Z",
-     "token": "IZ-K0N5SYqyYjo43QPvRaz4awzVrNinRFPYhGRJtGIEUUcfuSSpB7Y4bx5g6Jh-TF0cZEVaiGTfgrUdNi6-CAFYmHwQN-UpDXiGJIpkg9DT8ikNtXL13cQsajXEDxmhGeemZL_g-iA",
+     "token": "media:mTVMelwl-1mtkt450ewPgUIMWFpSJwNie2wPF0kIvMFJfYVqxKiIZxOgCY4EoEr3KNmJ-XfY_sYattcV1LQBNCti0y3ocTYFMhhH7SV58a9LG01m-ovSV_4_NZVescgB2O16zkpY3A",
      "vivo": true
     },
     {
      "titulo": "5.4 -  Trabajando con elementos de tipo check y radio",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "fvImQiSvsMVgmFXWNBjbJMo_-0tmpst7of-EIvzYkWx8i77DYJMChkcDQd9qPHSP3CrP6u8AURF49kr1foMTFWzVmkqBf5-V5tygUgzlS21gPTUPHEdtdU0nnqIOHJ8qzke9jeK-wA",
+     "token": "media:UjHcGm9ScqtTaYbr6cPyJlbAlYU7ZXV1n0xBaCKmotl_jXALZoMFZCKYpN_V6lrS_RDiU7t_59IGZMNhgzci0gXZ0zlqPPAzXyHIWJ6Zn7gZruCb_J8NeV-dZKjxa4VIU1V-XLZOFA",
      "vivo": true
     },
     {
      "titulo": "5.5 - Trabajando con elementos de tipo lista",
      "duracion": "0001-01-01T00:02:35Z",
-     "token": "MHhRF8XPP8YfULGuJidy_7py8lVtUsPWRZfVZgQrKBvdr81mpwRIOZeegkC1U8UElaMboqFjD__wPf9mWq911ybHGi5DaCSU8AL8B4RvdwltklekkG5yiKz70dmaUw0rm-ChHR7BJQ",
+     "token": "media:mUlgEdKD5UaLuX20aqPoNCqZzYuLdOawOcCL6lGOsuF8N_5Mkn74rG0BrIWVkE2yrbVUGlBE697dcR9SOMjCHAYKD6kDmIoauceZAX6BUekpyv_YA8fMV5CXGrM-VnFjaUxxsNTnLQ",
      "vivo": true
     },
     {
      "titulo": "5.6 - Despedida",
      "duracion": "0001-01-01T00:01:04Z",
-     "token": "e003gMdqajhWfWwdW9BsDkhazIxkD2yxOFYnBn0Z91_rQcoI29NK7dmCZ4uJOw32rEKGq3cuUPhidr0P3n3DjsSX6SrEHF6uRk33jVCljz35HrqFeevyE5M0FS7YeJ8Ihy1HVxFl1Q",
+     "token": "media:Flm2QJt8rrT6wCWrZqwUDqJCg7oVKmFcTVUbMoUNkgZcOPfq4WvE3zuBdlh-475bqsPc4uIx_D4lr0JkaqtJRHC3cRWNsB0fESyA6H8CHiW6_AYXLUQrWYkPOcZ_JJkhWwL41OYw5Q",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-02-22T17:17:42.780708Z"
+ "creado": "2023-02-22T17:17:42.780708Z",
+ "pendiente": false
 }

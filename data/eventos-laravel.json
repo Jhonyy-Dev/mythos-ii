@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 -  Bienvenida",
      "duracion": "0001-01-01T00:02:33Z",
-     "token": "6ZMbK2TQObOWu4Ylw0-pG8McKVWPshSyytbzloOeE9yLoy7P7cdG1ZiJ40cSsC1Gh7YGuBjhOjr_PPWzSxgZk0MoJpDTBp4C7cJ6FScXBncsIpVoTWcYQZq_6Ecv9ZFXs75nLBJJHWFg-JXbJVaLTw",
+     "token": "media:7g_HGpBmBKNkBf9gfq1V1BXP4I3DSvgIx8TYvJcO3oAmMI_puPMXzCd8ANLqUYWSf0pa_s1gfuBz8fpXRUZFXnA3MC2D3S-88vWC4CQTrMkst6Sb0Z0o2rmdim7vDCpUr8_DuuvpY9GIudra6vBx1Q",
      "vivo": true
     },
     {
      "titulo": "1.2 - Demostración de resultados: Eventos y Listeners con Laravel",
      "duracion": "0001-01-01T00:06:59Z",
-     "token": "29Go6mbg1iu86TQ-pGcmlPq73DOtq_wDFE8ziUsGWx7aB3zzy0OJufhl3Si0_rRNfHKv0VrG_EsVlo9K4G70jWqVmaKm3M37WaH_hBkpr-r9OIb6MgyhgB-WCk-oKaEq8a8-VwTs_LbXhMVbV44e4g",
+     "token": "media:L8igj6s-eQBPQ6CGabdpApccyZTxoBTp1iamOt6UmzU2wsCd5_ZAL6tCFZqlFjP9OzELpuMLrBF_1AMdPP_JXsDQf2OwZnyEFZ9ecfv4GHkoA-GqmYrqoi9jUdnSzxOtqKp6auhaOWpc9ztISUv75A",
      "vivo": true
     },
     {
      "titulo": "1.3 - Vista rápida del temario ",
      "duracion": "0001-01-01T00:04:24Z",
-     "token": "6bYepqsbQZkdPGCZK6qKF1dFF33F0_o1uVy6Cli395tSSXRRL3IzgbaKjZI4lBH1gV9yxz8zsI05toWVPDGkgeXB0ixNzk4r88lJb3cp3FXfoTNng84h9O6r1teaIM2bgV78KlJnV3XjRyp1FfPxAA",
+     "token": "media:e4Rw7y-TPnND0rKKhCtwgNujaqfpQ7FfwGIHijLOwbBVZdlDaUat6PF9cUN4jmyv4_yVCPdSNDZniCOL8aFaaKRABwKAApad6WtT2rumGZgfzRP2pP9gcCutR15QUzWwJ2NbL1aaU38FS51onRnkfg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Introducción a Events y Listeners",
      "duracion": "0001-01-01T00:09:48Z",
-     "token": "f_lU1ekxt5ecCvXxIzk9MX7RKX73-251-53abk9tUsd2w9p0oQZXvgtuqfuiOZZqtH7qPpNjA-WNvDVNwupwnACPQTSziyoLZTE6RpamGCydznMBFMHfLYrfUha-pcK2utOUjWoyj6Laeirpq1yQ8A",
+     "token": "media:IGVyUpDHH5GMkMZf6_HqsqBheWOXRqXa9aMiOpdAzRQSPj4IaK00uvMKhV8tP3Fax1E1hlOrm1Ef514o1gb7WqCw3wxDjb6qKgbBB_4r81lGH-xDX9VrAIO0nqf8kQa4K8IwCbFvD2kY4Hv8LZL9DA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Creación de eventos",
      "duracion": "0001-01-01T00:06:58Z",
-     "token": "jOGZCT_-1z-hiVBNf40G_3iXLbRydDK6P0BT02t0nyLxYIkGD2m-Xx3Mz9bnYQNeCzb7quAVIzGJIzXnXmpqZQCDVIs8yF0oTBRStMK4ta_RYgnAjXIP3cw_9TRlIkiINfEJn2APCBBV27J7MfRLnA",
+     "token": "media:YJ02DTOglCrtj5zZwzYj-YzvxoWnun-iIEOwxDL9XWD9aRnKYbkMtGW7MpcjqCWjvR81T_6G2fvkfIUlcrbeHkc_LuXrAKLUotML0YBlL4e2OBGlqX-dvk7vcgkyy0QWRzKX773WerlKXw2RKEGxuw",
      "vivo": true
     },
     {
      "titulo": "1.6 - Creación de listeners",
      "duracion": "0001-01-01T00:07:52Z",
-     "token": "RrUrdyAvjdslcWv0H5mJZ4XOsdgkf3Cj5MKJWsUg9r4zUlu0JgvMpaXqkSoDMIv1YmRVnbqhweYCgnLTI2hJ2vRvzGYLl2Xha3odkhtt8IDpnV8SeK56gESc31baJNWaDoGkwe-sHfhUZGorWiQogQ",
+     "token": "media:ay2AuTAFNTJVIiUm0b3WbD60_0jdEq4nkk16iJOYoXAGbU_1ZvmrI9xJso4zCs3MxHuGu69eJeGLgyL9LLC_usNfLPzosci71A9htnR69q7japurkjfFefTb3tw7-nAU1JoetuJGAouupgw-cLe00Q",
      "vivo": true
     },
     {
      "titulo": "1.7 - Registrar eventos y listeners",
      "duracion": "0001-01-01T00:10:46Z",
-     "token": "QDoQg44l4Iw9Uk8r2cQ15V-VOP2ktcFVmihoaoql_B7yV8o0cm2kKgVScWs5jgHLQkTZBhByq863OTVC0c-JmryJhITfi2tzrmCf5yW_PBDxjiIUWOIiriW0stJY2FECe_JdKqYIly-hAwYrRB-9Jg",
+     "token": "media:x1tvdkpSzVnZk2fVqlAu7FE1hC9_v5MCSZbsLwS-YYd4UwMEII_o1WO0WmbJSKg4x92ATlyGJJ1_WVdo9yLXZDPk4z-VulPeuvHhRBxqyoAU6V33xb2LkojeqPiNxxdaGzn-fHBzCoojemOHks7U6A",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "r_QZKeJJSJrCChT_c-LaLuGjbC3QRJ0D63Fha5GMPufx0KzQbuTO1zFv23FYyhYSv2U7g9EjgAz62TfPw2SFIEsjkMPzPWCOGgBjYI_ZBgQLaHMEtrvadCTagZk7pCB_WhHtVe_TuB0yeYOOVuY4KA",
+     "token": "media:ixUSwZHNTmUTZFq8WgdcXFUX79dri4y0ILD5R60vNabW4e8TzzlFz_tFi3E_VO8WEC3ewEhMvtkrVUwUZ1AnFg8W9J_pB1g7HKpj0DYSXsXgeOx1UElBJpKAejPt-ZfsHmLlTH0Qi56I8ZAg4ML5CA",
      "vivo": true
     }
    ]
@@ -69,37 +69,37 @@
     {
      "titulo": "2.1 - Desencadenar eventos por acciones del usuario",
      "duracion": "0001-01-01T00:08:13Z",
-     "token": "lzgIksRYx9NF66qeB4gLDKwAejfwOrrbIrh_UzHnfBwGW1GRMnBs4v-q7fnQIZR2_CUzBDeiKu55Km7sfpPphBxOWqnBO8_su0IkZJpVKLAdpGDxaz2iBANUjPuJSrMz-XsbAUmGG1p4q0A-RKo9Fw",
+     "token": "media:f0pCcR7dE7xgXah7Nwqu51L97WGOiYWl2Ytf0q2aXXePxwo6KAUXAy-uAVk7IVDGOCbTu9tysx1s3cLxTGDBwAS67W67zReXhjtP3erIVR1XdQEBb8Glq4sPVhnI49WzIkKwL5lX9dUPAQ0whyydyA",
      "vivo": true
     },
     {
      "titulo": "2.2 - Listener para ejecutar lógica del negocio",
      "duracion": "0001-01-01T00:05:41Z",
-     "token": "fWPXN1ww8r4JA8z_EM2EWwi8k2aoOZzyRKnN0jmjf2FbrGHQ6wfzKZA2hkaVTOb-VK2kmOe2w72kSQScKLqNaAL__ImV0_4fpEBQzQVZoID-z_7o4v5YovHtPUxK8XMFLOwwAqB47ue4XaEhRfgW9w",
+     "token": "media:lWqwysprg9RrbyVWZRjbkGlwdonjHtOE5vmbBF5H1_so7iJdjFwAzconmGwC96NZno88qMPM61uAsCIXyUf4Ke7RO95yU7weH27NuN04fa7CCa1rUqPAi9COFutd2HuXm3wdcc8mLR1yZfTSZzCdkA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Múltiples listeners por evento",
      "duracion": "0001-01-01T00:09:28Z",
-     "token": "HDCn2ZvGg2O64p1eHgEWoulN56p7O-TGjJTFu2dz-OrRnCpR61J5sEQYqXNvl0akFIvBEsOBuk-4xppbDgQGCw0o3BtnhedNTYUQvHRNK3kaRMdYLgVxtjfG_mzo8UQFOseVzEv9fKjyxbK802XIFA",
+     "token": "media:JfV6PrNJDnbjy2T48MYokQcHUiDnC_ldUuwlcSbFH6rNjJfzlvZUnqq5kAtt9LWDWMeKo1UVdc4x2_pAM98Pi_5ByNMmd3p4SDI2QYCkdZz6k9HaOdPJu_I5MRstnkpzpLwz0_zOp7CrrvZC_9B3OQ",
      "vivo": true
     },
     {
      "titulo": "2.4 - Listeners que disparan varios eventos",
      "duracion": "0001-01-01T00:11:15Z",
-     "token": "Vg_5y12RAoT2O8hEWbZQPOyYxC9JjEoVskccDkqu8KwV0yEduTVexc2SW-XfgscKUO_qywaDzcct5Qq0QpGVOaIy0xiPJydX60WHIRLy_3vICVrLyjEvLZd1lPanmUl7rc91DIKjlvRQzvW7ZMRuFA",
+     "token": "media:_H7J7zA3DKh6Ib238B1TIaRUDSXoeg7oBTISANzR7BXkQafUDbZ799tluIZyDVhwhLMr4S-iP3pTTMjjOrWJlULiZMDCgG3XU2bGvY_1HMDZNjN3D545BoqsAAYjmjV_mlBVlT8sKlQIk9UKApmrQA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Suscriptores de eventos",
      "duracion": "0001-01-01T00:12:53Z",
-     "token": "yoGStC2vMBCzFlUNMWrOQwRR4qJKEPwRNfr_pAyot65wGE-W8xfIl-J48lWXu2jKXHb4mejAbBQp0NIVY4ju8JL6FKRX7a1HAjySGAE7Ueg6EZceVmrU8pQHvfxJLmW18KMYRs909BLELe6agRz6BA",
+     "token": "media:9Q3K4ga_Hsf32OWHqjdRi28ifYVD_lpXCQSaVgvzvDSwPVKnki1mTWLbeCQmWlxy4dmZ0CsT-csL_jLuHKbY8K-88TkDxxrAMgV_8IvaxuCuG0kGkwE6LhUGO6CTPC0P9jC9_kIRcom1ZvokZOOWkg",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:36Z",
-     "token": "de_FKHkyfnImr37kcd0VgLly_3hI57SGFKGGdJLSoIkf53fMR5GeI4NgVuysG0CybVTGshjh8YMXTN9m1m516ei22kgK87HR3ekz2aDLubcRjJURivZsZX02l2oZKiDaNId18ABa2J9SDVKhe5NPpw",
+     "token": "media:ixjA2t2nq4TH1OzjhgZkO7KHTRJR0jgYlISknHrox7tCyqYeVyMmCCLhP7xKt-YQZNmHEeWyrKvJCQ6h0Ds2utu3h8trOilcS7ohIBhwFnMZKALCJGkFK5CFSgn6Hb7qbbAKZO_R6xjpxujLSgX71w",
      "vivo": true
     }
    ]
@@ -113,49 +113,49 @@
     {
      "titulo": "3.1 - Ejecución asíncrona de Listeners",
      "duracion": "0001-01-01T00:12:35Z",
-     "token": "EuYNEqnJTCHprHP899MwxCYjhmyci8bymYYkXtv-Dx7s4CLs5YXN7MtwGFEehjCLvWMU2u3N1VEYvok0BHLxwHxOyoB-gJnlqMrqYvOLKD6z0Jbt1iZ3bu3TT_xnsPYZ2Ut3SNDC8fMxfZxuQdlRxA",
+     "token": "media:U2zcnwcBhBAzc6UROvdWcD8gqKo1TA2FRALY4IcJyMehAoOScuDnRW3hXWFOlZt1H3sWwVM1sEZvOmoD36eLgAwj1I8868z8MOv1GT8p99YyZdrJeZblAdLOV7Asd1zt8_Q9LOOj8uBF4TIAyYIynw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Modificación del proyecto para uso de Jobs",
      "duracion": "0001-01-01T00:04:10Z",
-     "token": "dNRvPtuhttuZHSo3iSxjpHBMTwp5iAXkxsmThaQjH1X86IXq5ATzdFruezCou-q1p8yj40Q43EuOo4JqRNhnzy76S3LhaelSIkBN57ZltU2n9EdIT7_kzjVAeKZ8THKwirB4YaZqkIl24mbwfzNZyg",
+     "token": "media:C33P2qcuCSzmJBuvyQ2qqxSwAnjgwFD9t-Ox2HOy90TFnryqJyuvBlloNS5y68g_zlP8J_XBrUd_WHmb1aHltIAdj7K5_zGlxQTN5AA0TUCqSycy2Py1XJOuaS7ybR6fXM9d8HmmHvVbb1pDZCDOjQ",
      "vivo": true
     },
     {
      "titulo": "3.3 - Introducción al uso de jobs",
      "duracion": "0001-01-01T00:16:21Z",
-     "token": "eyb1rOx5XRhNbum4kGGiyMDiFCNN8lI7zXbgsZ8pfprPbkgnwpuf8QpmJN-3a84oRCq9RaZJSZ7rrf9Y65kabYkAl1AHpGIWYX4etHJ8zseVDoe3fXMY09RxM0idJSChK2wU7EczhLNDbqpOFizWUw",
+     "token": "media:vAesmxiRzJikkCeQeS18S0ktYLpDFZXqDECMUIx-IpGsuCwxW5cVPveU3lCiNEqe7XiXP7n6AAQL9tmSaRb6rgqFO18YlMwwsymWiiSJ9pzy6Ck842FunR8Hby55oGAWTRulr5u0waF2Zv3Ml18ckw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Jobs fallidos y reintentos",
      "duracion": "0001-01-01T00:12:49Z",
-     "token": "-vDS08Uk_oHsTwrM_FBESeedUAmT7nMTYxfyRym7OCpWivv34ia4EWyMNXVqHy7j9syiEMEgi-nHGCRMAFFcw06sgT1L8RUggqqlACXPabHhq30Nksm0HgV6g4y6rU-xKecfyB3S085HaaQHcLZ-1w",
+     "token": "media:G3QZd7-ag9v1CKkMZlnhTyaPejJS99sqyl2kHdJMC8unlyEJOesIYqsCEVu239mjwR2OIpZ5NTeZewQnge5xfV-wgb8P136N-zUndUXwjvJVV5w7IMmAexAkKRzB5itZi6ICzKpfUCamH8nosjn4hA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Uso de chains y batches",
      "duracion": "0001-01-01T00:15:50Z",
-     "token": "WSbeZqThDI65Kx_eNY8YKoYjGnMlczGpitz2g2lbalpcX4CMHxpPHO0kj8_kJPB04J2u6kBJrZHKzZX9PE8ugO2LxrNvbbY66uktH5NUSdjEJH8l368_rGtBoLSE2ZqEmP22l00k3IpfKpeo9YglOQ",
+     "token": "media:Qp3l6gUuBOzmAcexwN3zLyyrl60PxJfPueODievFV9HhhuY4JjrdQnYkuso_jUvwvbQZWM_YXdyG31BkRyIg2_w7LaamQA5ktma9ARYXaXJsCyV9G4g-CIOo-TRYdXBcmQ5Wef2dOpjo9cwsR6wunw",
      "vivo": true
     },
     {
      "titulo": "3.6 - Rápida Introducción a Horizon",
      "duracion": "0001-01-01T00:10:21Z",
-     "token": "ZqJ6vuiay2-GvsdvfFtgrNq00JVTDfcBtBPZmf_OWWQqwFBBKKXGGX-ljIunGTE9KHO5KULexQFAVKHe1cErQSLuI-YVhGo1ntWyS9c1oNbYaHEo0dQsAy9r6mo3wIDU5uS0LW2ckU9kxFIKGLsGWQ",
+     "token": "media:6LdrxGmyX2h5m7GMRz4ICr4w2K3jH7LRx0PfvV85l_I619LGe2k2-sCGCBm04akON6nWxb_hYHN2lwmOZ_kbQfGlRgOuDyxpwvFqliqvFnZYGiNWXHg76FYuFadVm53XiLW7_nnUEaER_kMXrBwj-Q",
      "vivo": true
     },
     {
      "titulo": "3.7 - Rápida Introducción a supervisor",
      "duracion": "0001-01-01T00:09:15Z",
-     "token": "qrAnA7M5F5UFnCLDIh9JqOIeCQqdg1viE5268tXzc1BWOdZXlYb45n02JQf1H9MY8KzpR5A07gQvy7HppdJck3xwndQt-CWc99NHiMwDcdEdObXIc5GvHFc0C8R0PbijkAs7gU2bv9WVM9sEA6mMjw",
+     "token": "media:Fl3qPXR2BNHxdurihNk0IMju0TPW33K8KapnyOLKFmQPybKXQn-TBxk_EhSBr-430Sye5-0uyIw18Eh0JrnLw8cvYXKY-l4hsnkqR7rf1zjkarVYJXDJtn3nD2jrK9oxRLxCFPG0CQIAfSuyztFXCQ",
      "vivo": true
     },
     {
      "titulo": "3.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:33Z",
-     "token": "nkB6sq4j757JbiJGL10e2F5AX6nidVkUbhKP-F8ZLYjKap6i8LT4wITjnPQqwXjZ-SNIJKf7UdfkYRxxXGxQUfUZBlmkc738Mnn_Uf4pruUDq0cF4qq2JTp6vEtYMq8ANCZ2y1hK-2v9Jb5OR9yd_A",
+     "token": "media:VdxhsSuzlr4L7hdhHsvKqDCh7XX5fW9MFka_TAaaPWoFQUEbr7nci3ie5Zfgq_mYoh8Ds5pl4jcN84IXRpXS1nEc1Yy2_6vqHrf-mA2P2mDTn34c41i780MAacl0dbfB38N-1qtD400YGO3ys51C-w",
      "vivo": true
     }
    ]
@@ -169,47 +169,48 @@
     {
      "titulo": "4.1 - Eventos nativos de Eloquent",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": "S94OSFIjv9w2DKokBhgJ1QMhDdK4au9PPnUe9tbKaU4rUcx3YWhiBEkhljUpoEKBgxwY9JHCC-DvCALwVKMSb5qCpyPloFqUGXiz2f-7G-dHAll0-ngg24MnOrskxFlhEMnWZuHnKPzh5hq4329Y_g",
+     "token": "media:65qK7q4VaageKVXVjusvdwhpLI0HLSCfR4IyW2oapxLxCduC0agnwr6a9VU9VKj1xfbJw_Nz-2jWr_SkN7GDMhBvhh-B1O42G77D77_lsQpCrusIn3gVxlNuZ45bJAtO3w2HqYBOl50muVnk-eUFYA",
      "vivo": true
     },
     {
      "titulo": "4.2 - Escuchando eventos de Eloquent ",
      "duracion": "0001-01-01T00:14:52Z",
-     "token": "lrgsWp_jGEjNmqG_4F4kDiF90YVl6kv368pEoLvWzBaewlNDvZ7k5_lQvPcwOItrr_acVp-ziWejmjVf0Bn3skdfB4zVsgg3HQeRVDiJviPAw7iZtAVi3MTq0V5DjzVZvOrNkx50FCUdiEsD1f30gg",
+     "token": "media:9-Cvn3711pXoeyII1wLrAtexCItR3dCqWd0Q5ZFYVsW_nVlCyFSaW0UfIRxqHc0FcBEkk9XpPw3t00BHyY64r-d1Vk04no3KKXpd0UlWeI0OiQq-9wZzpbAIiXa49NNPwqfVE6MobgRSttN_B0lUsA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Eventos nativos del framework",
      "duracion": "0001-01-01T00:12:03Z",
-     "token": "iJQApu4oV7QVvgILdqNR0_XCX4EO_ezgxnpnuNKkEER3ACJM1ubMuMT64wibG3Hn9z6TPAn649Q6ErzVE8ZCl8Barp1JFUGX7L1wtYzfjgrbFsdIPSFeqzOLMXlB3actfZh3zXcmiOGmUdgkY79CfQ",
+     "token": "media:MRuMpyl9gySXfdaTg735mUVkoYlZy9mgAFR9TC3awr2Oe1svXcmp4HXVErfJgVZeyg01-yujHvxYDxEV7VZWRO-HwIKVrl_6ztj1jWqxZcMDGeMwEXToh4LWUCiquXfdYJVIN5VEoiK9AYxdqkBZSw",
      "vivo": true
     },
     {
      "titulo": "4.4 - Ejercicio práctico I: Email de notificación de seguridad al iniciar de sesión",
      "duracion": "0001-01-01T00:10:40Z",
-     "token": "Yvf6jEtG6StXf0LQuAAcY9cY19QkcQObOV03RjZoTTvdVxzuPv-p4LhJ6I86jo6z2VCWfHPXOuEq-rSGO_B0gisINpxOyH-MAPr41PWGpaDeP4R28ICChu8zKE99bpOjmZHbUMoqm4fXJwdKn1ibTg",
+     "token": "media:2DFTQLHp69JoSK4GHot01bR5TXq1Tu4t5A-5tof4Hlh4UDOxahMVJyHZXvNZOpv1vazy1AW-2P-P_2_V3twpB-WqHOWixH6lvMYLduxYcjsGnX8KF7XQXRwH0-tToc7VFMSUjTgKLPI79HB_so75Cg",
      "vivo": true
     },
     {
      "titulo": "4.5 - Ejercicio práctico II: Ejecutar optimización de imagen cuando el usuario suba una fotografía para su perfil.",
      "duracion": "0001-01-01T00:15:27Z",
-     "token": "TCCiGT854WlB-RwVV-ZvBSO4PBpRBqLwMFmNqRK6MHG2yNRQtuEKzM24lU2xu9ZQnGWBcORQ0tna8-IOCiZXslUetja-6dncgaegtkMCenBWrgQ-PLq7JgOWg6OY6HQ9v-sOoEfMM8ZOQefZxFIY6w",
+     "token": "media:YkJcLHZ6JwZGNJ1VH4yOD7S04YsSFbRx05sXSVssGMRkX9pzhy3PNZJI6V8qjWqhSaqCHDjsQzPjQGSkYo6GnB-U4mvZwFDIimQPq-mjN_eMZjj5oSZc_3SmkoOeDO4WgIodRW_wrK01VnbqJ17tGA",
      "vivo": true
     },
     {
      "titulo": "4.6 - Comentarios y conclusiones finales",
      "duracion": "0001-01-01T00:05:10Z",
-     "token": "sX5XY9LgBIYfDx87qLMdf9s2hYnKxNgVNPgpKAjkshuWmEFqultEtVG83pKQEhwWerFEzZrZgqfWCfmDJ0kA9xbqOoskZVB3FSvMC4ho9HlLajLA1igu20282b0gSix-s69LvgXy9jArMFIgeIMx-A",
+     "token": "media:5E4p8k9zHfnSUpS1TMxDK-D9GvT2ayxYN9uTtuVGsg6LI6zQjnXS-5qiSCXSr8-Kl0qejPSBmyWlapf3J3q-PkbN3-2IiMPGt684WienTnWw2fOlsgApr2Ie358yNQyHqUZwY6GfcPEWZDzLY0fcKw",
      "vivo": true
     },
     {
      "titulo": "4.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:59Z",
-     "token": "easMhZ3WRq9TFGkIEboGSxU8EN-UGpM80h2qEoFdr7OKqvjWINHuDW22h-VXq--J1NMTlOMmGOYHXv7mMlWTSpJcawep4ifMXhabxTQnQr17bJS7j9WbQmq4GgK_1spnLG8IN52TQCKhe6O6AAMNrg",
+     "token": "media:745u-GY7syYCrEp21i-ugMsObHY9W6U8JVdFlwHuZdRRGYBPLQv4okFnv3mzB1b_FXWZGjt6q7qbFgrGXi7zCMDseyGz5KOBARHqDVJbQoK5Zr2a9lr8DsoJ4jQhaWlhilqbwBXlOY4ZP-H_Ecgk0Q",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-12-02T18:23:35.721693Z"
+ "creado": "2024-12-02T18:23:35.721693Z",
+ "pendiente": false
 }

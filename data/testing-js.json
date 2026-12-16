@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:00:54Z",
-     "token": "PMJLIh6D8ND0ZDN_EIZIFFgCbSmR0ojT-Qr2P39lEv5UnyIepygJglLys53nl4oqf9UmNL98ceWQ7VdDe5mgtCX2DOqA3j7ySj74yDQO9z7nS0Azuow6QPhSzHw_jPyisU4XEmGWNKU9qw",
+     "token": "media:oJdCelLRWsAxlMFCiGyJLyjRsQPlFzGojJOmhqhgRvAEAslaH2mUhXPoeQmq8vk0WGUzzwA4_jADkuGi57N2KFPkGUPxxVLPARUpEPNtzwoMkKtQNE2UzmC99URVl0P6K-q2nPT_bQaIuA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Instalaciones",
      "duracion": "0001-01-01T00:01:37Z",
-     "token": "aRqUSZ2C6XKmPuUHyle9XGVRR1g82pxFIc80vvWnuIiIjInbnK2yUYKSQOtwtmvcY3xDQpUmmObVrfOJW8pQpCZTfpTHaMjXdJr37mdxsreDu0YU8RjYGEDP04G6N4IlOVs7a-mrNRgX7w",
+     "token": "media:0ajn0-QCkR8nPVQA9wF9lMbFxI284scUA6O-LmVSN9aL5XQrekhyDI5vhCwWTmtdKFktV1YomPFJzsGAxKxTHM_P4yvTCRwo2rbTUW8RCozYW3DjVRukUMufsqUcYyMZZlsN4M8wcXcZzA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Empezando con un ejemplo",
      "duracion": "0001-01-01T00:10:28Z",
-     "token": "o6VKOAwKt1jsHBy1r1zTYfovhP1NoZjdje_Xl8Jk9yhpG6BqFPC36smy-4EoouMb6KlMO7717x9gTHXJRPj883XzN1_eLJW5OiRi7M-pKZC0s9XMiGCn01G0EFeQl0-HENN1i0yu74HPXA",
+     "token": "media:77q9SPChkWtL2Fu20gQaBcXNek48VsjWQs1q0HoU5up52jnaLN7484EUS-Kj-GIRyxbzvOpQYiAPbaD0Ib1Tlgsrujc5PzsnJ1ZJW_MzL2hqD3LKb_lErasJA6NEbk8wFlyv8mK3oKCCIw",
      "vivo": true
     },
     {
      "titulo": "1.4 - Paquetes de node",
      "duracion": "0001-01-01T00:06:56Z",
-     "token": "MLpaTQgIHfRdcy1A1oeOHnvErID61Dw8mBiCqaBPunFgjztvE24jxdIuZwFUlOjPmpAzzMtNceYzfu5D3JhhWUGbljI7SqBMGrYq-P4JoX6crF_bwCg_SwVbcqCvPDHn7Q_ZRolWDzwRzw",
+     "token": "media:Un0-iL4Q2tA56k_uQGZacF5ef6nBGvSROK-AH5zRYWf-ZFJ8nbaBlJFRanxlf6NpkTvdlyyZtJoL0SyxEJl9cIfrAQnOMrdSniG5sKvFTdV91sU383VYMsUkb6zQRtfGfqbWoUSFb9sB0A",
      "vivo": true
     },
     {
      "titulo": "1.5 - Frameworks",
      "duracion": "0001-01-01T00:04:07Z",
-     "token": "cVY8wPDiVN_INfz1EB58E9HoJ_2eLX4CVsIB6k0_af3lCr_0XnhK3jhWDpx3nNxrZ22MVPjod-vjRAv8UglFUZbbYrID2IxMwI5HdLNgDJXr1VxPASVkcG9zTreoIo-brvAs_FWCq4Mv4g",
+     "token": "media:UPM53sQo0Yy-UV0K0g2Tj9nm51chuCvr82O8LVGg0-N7rDskzmLyIb4YxBsYpzASGlDbBV2uUc57xU-EFwCnK9a4zdSAMk0Vi4a-MdeYx1Xhr9QSRYkkRfRyvMjB-7sGh4t7YyCobzmxVQ",
      "vivo": true
     },
     {
      "titulo": "1.6 - Pruebas unitarias con Jest, Mocha y Jasmine",
      "duracion": "0001-01-01T00:01:53Z",
-     "token": "4OFSCXTfARx39Aqtpn4FBkRQVJRvEJa9HTFA0pfLTj6JWuaLop-YWVKq8-aoxOcxCwbNK-gyqHJr8w05GGQjJH317U8_W-JPMUGm3jBbxUWFiqEdSonjzhE7Xzz6Qg28Zky1Pt_LeAnv4g",
+     "token": "media:ZqPtJbAKC5YTj3yn6rwbFPFoKH1PxdTyAhm_jHeCxuW_6TITBaDoHxNB_nUfSs-iPkKewTSKyG0H3XvBwgHuPbpwjKLnXWWAsR71zxmpMa7jBg71oYiFJpr7V9DDCzLS_C0KIkdsMUF29A",
      "vivo": true
     },
     {
      "titulo": "1.7 - TDD",
      "duracion": "0001-01-01T00:03:04Z",
-     "token": "9phz17m0-6_lIkICDLans2e6SZXZ4AtTVT-9055qBS3jIa72n27s6eki3KaIzn6pi2yduVsMOzdRQ88LYpKmM0KPi-Gl9DsjYHraMUeA21u5yk-AkkPOpA_NHxU6fpYGx61U23AUfLObtg",
+     "token": "media:f6kWY9uwpEkHaz0SdOCWI-ZoG0j5MvoJspdXklVkpqnCeM7lQuZOYZryDYQwAIJ9bbaOlTCwIH9rPin3Ktmpw3AD5Y3F2qiATgJ9WyNmZICZMdmDR50Gev1IC9dIOTFUQ6VJUgH5ZB7O3Q",
      "vivo": true
     },
     {
      "titulo": "1.8 - Pruebas de integración con NightWacht",
      "duracion": "0001-01-01T00:02:04Z",
-     "token": "0yE0R4QajWTcHmai5DvcH9egRoNJd4bsd8fjPVCuu-11I36DjMmUUURUaIdL-etHvWl_WX-yd-uUynMj04DhHwhbh096704u0S-n6-xmKFBMSYYsYEMUa5n4aR625ufiUzEiVreJh0ITbw",
+     "token": "media:V-FQWKsx6Zk2aUCnYMp5eTI0WCpV25xTCahe6c_-KGBeivIQ7l9yf5OeOpAnj2Q5sHVz_z2Dz9mR8pN8eCfkSJ1Kzac2FYaRovajRdB5HkLEipgFVI4fWry4pzi14fNiJx9gg4_jcWAM_w",
      "vivo": true
     },
     {
      "titulo": "1.9 - Prueba E2E con Cypress y TestCafe",
      "duracion": "0001-01-01T00:02:18Z",
-     "token": "XZgmPvJ5Bj1Kk6h-Ct1wCKnD-xaWqKVrKlzcyKdcoTg-PZ7781QWqxK4j0zcNFoXRIDle0feveY9EVJX6oezK4rqkImAtVpuPWe6tQkZldqltx-TVn3YQbIk6zkmEYArwKQymeGjD4x7cg",
+     "token": "media:FWc_rXJOIfnV6JaNCgtEGYM-SfGH_Ex3ONye6vMcuFsSR4lCAe_LxoIpw9Fz0K6036KL7nmleCeuEhX25b94sHfDNj4ecDQf1ct115UGNneR1za-WXacTORcW2C6msQIdgTCR77XsqIzIw",
      "vivo": true
     },
     {
      "titulo": "1.10 - ¿Cuál elegir?",
      "duracion": "0001-01-01T00:01:25Z",
-     "token": "nBD7JoEuRqN5ixNGOsny82uu2n9vj5wlvG3UHlfm4hVSavcJFWTQv1NxoxojhtOfvxwT4jEaDD4rhYlPMji2fvqkD48oWtroEDRF4-EjVsc7a-P5RjSMcr2lH4Ac-LkkgTXmZ130McOY3w",
+     "token": "media:oa8uqTmsZ2B7c0fpDFGDBv0v2W2L9H9Q9ip6-l0_jHDBTGpf_Nm1mhoC38gLYh6OnXbLKa-vjrufBEqRQJPIt_743PuRpUMOhrlVu74GkR9p1rtDwiibRE1qMMMDSevwDQ3OwrqBsQe21A",
      "vivo": true
     }
    ]
@@ -81,67 +81,67 @@
     {
      "titulo": "2.1 - ¿Qué es Jest?",
      "duracion": "0001-01-01T00:03:54Z",
-     "token": "cU2AdmT4tIzCJjl4cTWb0giZlawxuajCEMUmyavRof59BcnAA2D_iDP1_tm0-vbLYXU345qXhKOgkE_db63zpHszN4RNlL_fOmuD9G3vAEKjIVWoIjgwi_ELhHe6EuKfBWvXqpmzMjXIzQ",
+     "token": "media:3-BRIPy-hGbGaihJaavSIDlqNMJFW-NRFQyXP4M8aNo00CE3ZlhwEZi1bGp3hUPFNoug9FncKTQO2G4Vx-rp-CpuZB-fhAJ-3tQlf9CW1bmyZUuL4b15m8abF_IxAkgaXDXSZm23Ltx8Gw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Preparación del entorno para Jest",
      "duracion": "0001-01-01T00:06:08Z",
-     "token": "r7eo0N9YzmZJYeGHcLnsEn5Fil2v8vsYtco2_ULhc6-dZA_wdVND9XE2u_KUjSPnE063uY5u57stwyj-FKKt3LPBUmIBIulGTka3mksO42tJV73K4vtBvUnLR2pOsEeRfkdFtNWAasX9Ug",
+     "token": "media:_pNyn5YTCEwwzTLb-uP2Zyql4Y2ViakI5NW9ESFRrimjE88oKODG90LdUE7-SLFg2spQ67IecZM5LRqVsx0Vs5UJRKpxuGiHY-ZMiviI0cZ7gWtdAtubw5xTwKIDg9UVG8usfTCTuO6_OA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Implementando pruebas para tipos básicos (Enteros)",
      "duracion": "0001-01-01T00:14:16Z",
-     "token": "DGXGX7TS2ATwZjslDy92W02GC4H4DR3lPBqlAdrKG979NBy441fUP50PdEZGG5np8kQQktRbyZ4DX8nYCkmhacQfUC4ZYFOEvqnT0NuA4ab6YW2JbDEcAfz9ey9lwrtPwAtoFgluUehGFQ",
+     "token": "media:pktL_XlTAOuNNMLXB-a4WulcP6y5Q0woZOFZsmIpAQ7_fvne1peciQz0lFJjdLfxoFmCSK1xs2D406VowRfTYclKFrdBGPmYtEtuB1OljdfzPOvaxhpM2C1ySpyUau4t5VYBp-A8k2eB8Q",
      "vivo": true
     },
     {
      "titulo": "2.4 - Implementando pruebas para tipos básicos (Cadenas)",
      "duracion": "0001-01-01T00:04:39Z",
-     "token": "xABtAxhXPMA5Ud9uqbfkX79JGUTYawWkhBJYqeqMVfET8IIr3oi1j5xjZtgppRGvwtA3vJoQBub6LlJ-ruuRvhpnhtYWmQh26GaBKHwIOplQb6nq1XsU9DSuLly0gShjmhYeZzRO0C24mg",
+     "token": "media:2dPspBcOJHNlgeR0wwniymcMw116Tk1yTz3yes5MxqIF4Xa9pFCxFQJfPR2KE202A_s5eyWInyndjb6kfXhJM7uDa_29kHmpdcWw8J9VU0Po3txcpRLS9AXwUg1VZqzclY9XTYrbiVD1gA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Implementando pruebas para tipos básicos (Boleanos)",
      "duracion": "0001-01-01T00:03:03Z",
-     "token": "O18hZEHzOyhlL5ySckwFAVDkZs_L5VIWuj8cah3VaHesybDBYeIEyMDCZdWK5KhYFO3d-gNX7QDKz6XSruCajOzKzGBLGQM2Alw0vaf9jMeQs5-YJ5T_nZ7DENZLbAzyicSqh_ss7Q2XHA",
+     "token": "media:jFxSG7T2uDS9y-gEc-_YV-rmAR4w9IemjUmR_KTCBOZ_33MW2P0dZHeXukz0pGcvEdiYKyAS70uBL1wO05_TYGhXo9yFQQxNLxMjCGeDOpA_Ow_drXsR2KHoZNjDZ_4fqNpnqsfClxtzUA",
      "vivo": true
     },
     {
      "titulo": "2.6 - Implementando pruebas para tipos avanzados (Arrays)",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": "ByL8NI6d7cnYDsae1kMPihQN8BSO8ZFidZejGxDM61Q0awxnQU1ABijEXPYva4gPCybknXdXMU8yP4MERT19lTc0JOjAleI0MR_aOlPTHuhe67XsNhm7PUSQLcfQM2zMAnzLzohceW7Tcw",
+     "token": "media:UVPgrIcBxFswpoumkvmn5fkWp6hqDmkutmhPMfYftLLDYRmhNotIAKHwHrgZO7o3gHlAWrjyc0fHEfxiP9EHmYA8IhGSSzKKzAuUeNdDNDXsCIIbdTo_UuEjztkgRnRluhfQL6wzz7CQYA",
      "vivo": true
     },
     {
      "titulo": "2.7 - Implementando pruebas para tipos avanzados (Objetos)",
      "duracion": "0001-01-01T00:04:58Z",
-     "token": "mY4HvqVIPEEtgRnf0Qv9CjTsk0l4eFpjNnXE7xcbyp9Q0Y4FHL8BG8xgN5QFApl16QY0pdkjg5BEenPIT6TcNXVlYVQAVAlPKJkBSsNXcr4WvPTkGax5SOD8QzAPFmHQTtvyHBZvBWf2sg",
+     "token": "media:DupGxOsgDM8E8-Pc_Vq7bbVjeWuuyvKLzvIIYVNPv1teq3Mx8XlELM3U3xys1VFAmssuVMvmLlxCjPjPg89f9JZryGxoJqGS7f2YRbykLu-EjRop6JAGUNLH07CVSWzOIOUs1TbWkezchQ",
      "vivo": true
     },
     {
      "titulo": "2.8 - Implementando pruebas para tipos avanzados (Funciones)",
      "duracion": "0001-01-01T00:03:06Z",
-     "token": "vv3u-rkdz5liiMySWUx7QZa5bEQQCEpfI6xC9Cvwcy3Kou-CHxvDk0z24FTo_SKPZdTo2Nf8IsrHykwniHKu5VTVjiXj7dQdnu5LF5Vua7R1EwRqAgrr2ehDbUFy-Lyh4Ln-LccsD76stQ",
+     "token": "media:oqwDjTvd8mW8fIdIjKcztDK7PhyuRRvzLZFAb0p6vf7kFZRQ8A6hnBkRkpL_YonoqeGcNib8r4L9oAankqZhdobBmGQ2ZH_nop5RdR76peRVjipycZm5m5ericiI4U9qxE-WP6eKTCfqHg",
      "vivo": true
     },
     {
      "titulo": "2.9 - Implementando pruebas a promesas",
      "duracion": "0001-01-01T00:06:30Z",
-     "token": "de_j78H_UnXtKX6P4cHJqVBJ3VAdOIcLUcQPpj53QDtwLfUsFiiF0cPgDA-PPhMdFaJq4_Zv6rSNYQO3rzgeVARnqdZ-mZp7BVmFJTFvpM3bXlfcLg8FdhgwhDd1wnc_7mUKaNG9gmljDw",
+     "token": "media:zeV4HYK-GA6bIUPZEltL6VUhlveURrW6rTe9vLk8-98WsSlFa8rXt5UZxMeJR_nyP9-mAGuY1vTQA7I5oWneYKQuhjHUUU6deV4R-PSx1j09MQs24NWVFoA5tWbf7Y5STi1KuPd4CFkTMg",
      "vivo": true
     },
     {
      "titulo": "2.10 - Watch",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "0-_VvRXKwS9GR7aP4Gub4L31d2yertoR2k_nXfZhBNdf6EHLUxaOl8iSB3JYkFiAGy9AimN3WIGT7Mg-1i5aehP5DebKN0t_hKCwJO7qsjwEvCHV0g1-UPNqLUget4C80WZxDut2VTkPsw",
+     "token": "media:4rHQDP61Gi7UYL0-sTTh1N8DdDseouhR44AMICXQk1qJO366wwGASyc7YjTsPyAh2gRQgTxF4ZWbg3EK2rZut1tBWyecgVGWk9_ohcl_dQrvy4vECw6Y_GGWzExD9zXARfYlPfWdAE4xgQ",
      "vivo": true
     },
     {
      "titulo": "2.11 - Coverage",
      "duracion": "0001-01-01T00:05:57Z",
-     "token": "y_TDrsiEtZPIf6fpAP62Z6HhZMIf8Dn9SN8WlCcYL3LuIdRwLMd2Zi2Rx8tXilL7V4EYTfxIbVy-K50lqb3iI_vce0aMvDWoT_MyHJqblZYZx64AXzdHE5tU52071o8YuUAAuzVD4NnAbA",
+     "token": "media:beIbUXYeaNxcNS78mQoCz3JeHRWIwYOBzlfnJ_bicWXGl8id42O88Pj4yuXLiOl5fdoc-aesvJ9gHbNwLumqtPgOp-uUeY5LqXcKf7fT1dBaUmy871ZD5cHu1oTu-QlcrND5mNnueOgsnA",
      "vivo": true
     }
    ]
@@ -155,55 +155,55 @@
     {
      "titulo": "3.1 - ¿Qué es Mocha?",
      "duracion": "0001-01-01T00:02:20Z",
-     "token": "81dcyqaFPDvtlM0zs7tLBAp99TdCs3ver0QonjQabbOHdARf_8kRhnZj1-LcggtkifUndd6XDlgF1lNCLEQnsRkTWPOB8bpObYnnkGaxfRhcsCeRSM9h-Or6iNYehT_PIspDM6DOfug5Tg",
+     "token": "media:UJCdMFV2iUptXoFbftsKpBOL_h2R6rS6P2lNdOY0b4BzVYTCyA2-qvHCGo_2uDDO51T78xaf4ItXb7UmVNZIsR1oSOXf_M99UXlYJynkYhgWs7lQslyeIUlwxLxdrEHfsXKTQq7SiHA_Sg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Preparando el entorno para mocha",
      "duracion": "0001-01-01T00:02:27Z",
-     "token": "4RhoQ7GSYcADOg2wgWbev6zUry6DrLBKA_SKUMFXFgxc6HV7CuX9xou8aX_ggG43_HDkf95WVDmKZ8DCkIM5ZTMz2enrP-dZzLfmH9IStyrakugpwrbS4AAAR5ROxR98kJdFhINulEPFTg",
+     "token": "media:vjLdd6V1990k7CWj505kUN4fz3IOrCIOHhrO8MYGqOuQcC2a-OgI-r-qVoR-Ia86bzL7DPl4b81NUoX893T9YthkxH0KM5zCoIgRvOpI2BihvZ-viO9TX4WX16U5gTJe63AG6hz0uysODg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Empezando con mocha y node",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "DasjTyP1nSM0sBm6l8tr9fqn0LuZo5W4-SQWfamYJGVgWJ7DfZWG-TRiWW5wW3P7QrNIjEQd50vEwYyA_SIFyH4lp6Lumi9AcT9c1AooB4DSQ4WDdS9ao4btP1FyLTUPHOvBccaFTn-Lww",
+     "token": "media:ODfARlRrRWQ9N6X9Xu6XRPJRfm0uQAU-C_9Vs9Jwp4qAuEEoiHQSpsXPV-TDgDc_E8i_f1vNvw_j-6CUSUGwTb1Zk-4BXDzauT6wkaWy_vCcQceNrfQ5NuCc6Jv7nwCGlcBnEUAGfHJy6Q",
      "vivo": true
     },
     {
      "titulo": "3.4 - Instalando chai",
      "duracion": "0001-01-01T00:04:04Z",
-     "token": "vw_RiZQzqe9Z_Ix7lIb4ijAKFs9oxkgyfYEVsyR1y5ePcUVia-ScL1GX3kxGpSqNXcBCQg0JNsu4kpneNf1fw2qE3w3GvmrTPSbgH0gbILzudC47c4JOaHy0xvBMskiGD3bqfpCOduo4oQ",
+     "token": "media:PbKc52nVUV9QDxodKutvsWt-CXwrbgsV7Wlp6K4AH5hHLzXxRTLliUWUYH4w83x6OFQArdcqBJkALI0SSRWmr8bs1sNyWZyn-mv7lxbntDee1GHKxa5YjFTXpEGbSQPzo43n0e1AuNEKvQ",
      "vivo": true
     },
     {
      "titulo": "3.5 - Implementando pruebas para tipos básicos (enteros)",
      "duracion": "0001-01-01T00:01:33Z",
-     "token": "cEl7Gtg3Yp72msUOdTkHh7ZJ3UlSjrD-jqE_3WoMpDkt5HJtCvc0yS3VFh_7ssjCi11b95JAu2QKtChijdxOCqwAfWblYVCHp5kIChAvnI_yB-ZBdwTfYA3ZfpreR5Wn8kB_HiEL1-BxxA",
+     "token": "media:RjstTrHpWNIeLZkryvIdLnM5Rh1Rt7rbIrn4-ITO4fJf6Jw9N6W4DrqFRoiSW2oPcbQPgu4hBz4pfVJJO0sqPVQn3KU7wzLUCiJhbusj2dNtT_iQnFP8kzUWpkUc1SjUPE_GvcJOq09M9Q",
      "vivo": true
     },
     {
      "titulo": "3.6 - Implementando pruebas para tipos básicos (cadenas)",
      "duracion": "0001-01-01T00:06:55Z",
-     "token": "KfzRvL1dstGwGm6_vzj1plUHFUJkvNwayMcUdGxHtPL8AL0NGV402dvSmtguZrmCb7RLP4JMRbI4R1jPRyfeGwtAfInkrbDwvpHxXwGbCg8uEfdFNDLf3sCKHhL8UWUNWLgItqiax85oIw",
+     "token": "media:icFNL3E0eFokXW07Zeh3sJqwgu12uJzAQL-a9-rmq6vIBVAuyWDpk8HBmSGqlVIvjnuwgUF3k5vupHLQQCCYh9lcCsa2gZ-qz_N1gHmu9ducB9nk5M8-6y4N3BnUCX8hTemp5rvwuvoTrQ",
      "vivo": true
     },
     {
      "titulo": "3.7 - Implementando pruebas para tipos avanzados (arrays y objetos)",
      "duracion": "0001-01-01T00:05:11Z",
-     "token": "4eVeVwrkwZJFM5oysG0-6uMxCD7YQdLm5hfyswl0O5V98lubkARgZKW1xkSZXITCQPGiYkvPjAEq-LgGY-GWzAokbp6q8NZHM8Rg7PQVBdr1RvEZ_lOqGoz8PElmdz27Us9PLxs_4F_EPQ",
+     "token": "media:xP8JT54dYbxboiPQfBNUbXr_ip3OYv1Yyjod_z7sd0qyVxWbskqxy3cW0l1PtCodx2TPCny0N_mbvrjVyq-YMNm7QWabFk9bKwmpb-zL25Wy8sXZnPbZuehWhOSUNhBmSNESfySwjPzR3g",
      "vivo": true
     },
     {
      "titulo": "3.8 - Trabajando con promesas",
      "duracion": "0001-01-01T00:08:08Z",
-     "token": "rxkn9M7SwniRoykvSjgJeDRVR9-tcCdLFjzwyu8_uPrZQBTEdzJGAQsf_-o_ttZqu4oEAY_lsPEiyOuV_my4D_2owLQ0uk0xMaDhi855rpONiBiS6eilayeK4GhTXyWAMraHMfMj3Tu2ag",
+     "token": "media:GWF1vbUKdQuB92TBbvxXsoVoQVjBUc15A5RzLUv149pHtdnV7Y6iSmc4WVcbKI55d8wr3qTfY_3PIEHr24Me1ZN3lKl_PZ6a8ZoaDTYboYQ_i9bwLcH8-E1eAZZC9c86ZZjl-hjF64YK6w",
      "vivo": true
     },
     {
      "titulo": "3.9 - Watch y coverage",
      "duracion": "0001-01-01T00:03:05Z",
-     "token": "n6gewJGKEM60S_oF_WN6CTbfnb0uuQojWnO6G928Gc2k6NdSf5rkU_GJH9oIIMmwPDA5JMovX0q2WxeK_e5GxrR58FC3Q2R_p8yte0emO4TwIBXlZxRQiJWbnX9fA0skdRo5AEOlBD0mFw",
+     "token": "media:XdTfnA1yZJUh6rW02ws4fbezRAhgCAp8laUMmaADSJevdcfj9yDNgKyqM7-NYn-YsT386HYJm4xfvzkHvybxHN4a0KDp4xkH8SfGpWUEVOSnQjbEd5C7JJdhAvJN5O57Kh1wTwwOwEgmrg",
      "vivo": true
     }
    ]
@@ -217,29 +217,30 @@
     {
      "titulo": "4.1 - GitLab",
      "duracion": "0001-01-01T00:11:59Z",
-     "token": "cgs0D3dkQQd4PMp_ph4p8Vm4cwBD9BeSJAFVjA5vgW0NZWbC4TIZ3DHLZTdAX4aaviMTe7v5e8qAVPu584SRVEdrSeIcwsbqzXgb2MauJ5uLVjjZ8dLTXSVhaG3xl7HO0LSqZiPiTzOSfQ",
+     "token": "media:pr8rKfXGX2NROc9LoSpKm2RlsvbRWzUa5dC0kvlqM5Leedi344F8yj3rLH-aJuyDaYcdxZf0uwLzDY-wzq28FKw26asxCyLw7bCNxEUt4FdO9Ku1uTuTjj0XwCrJW7F_00swHlaeOzzyRg",
      "vivo": true
     },
     {
      "titulo": "4.2 - Iniciando con CI",
      "duracion": "0001-01-01T00:08:12Z",
-     "token": "g0I64d1anfmEFg5u1a0k1Bc-n1ysWPaHppk28LB9U3tWa1NyfW56sJ2rM5p0VITUc3DM2q12dYrDW2QXMmtLHy-Ia3qq11k1tuEe9_7XjqyhbBr6WFM966cM-iUgf-VbZKQWqI4K9PRHDQ",
+     "token": "media:RSiYXcrw8ptc5camNkrT9_cl8xSJWkMt1XZ-WZ1KXe0KGDW856Hp0YY3iOPIUTLuQdbkKEQMvlK58VtTTbh1r_uGikiqzkWlAds16QXhX92tk216B9k4WRnpjw5YsTW9LOzJKOkBBXOe_Q",
      "vivo": true
     },
     {
      "titulo": "4.3 - Finalizando con CI/CD",
      "duracion": "0001-01-01T00:11:47Z",
-     "token": "T4TviIp9VZXAp7pVMLC6jFZ1b6_40bHPR6d-lfRC-hXtL5IiCGPuNOHWE_s1v_Uvc16sos5O4FRxWGSUY5-dzwzz6lBgQE5oDjUU1qC4QcO2_MjlGgNBqNkK4pfi_oCgPzegQyRYSjXuXg",
+     "token": "media:_6Ds9_D3cLQAutmVSV546L-ExOkOAUQMaw7XNcBVk2kmncKWyUu3056xrFwisULVhxWZpBZgXigkNi6T1TLn3FAjaKHelsWEX6DqMa0pogcVsk4cpT-ncQKhbyzLRy0XQ77ruGmriMT7bQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Despedida",
      "duracion": "0001-01-01T00:00:51Z",
-     "token": "45ukM-6ee5mQR-3b4SY9sLjejsnv6jwlDgvjcJcp3c0IeHw7KfrttIxbFgMrYoV1rdbi8tvGes9qt7IGG9OwO4VEPaF9dzJqqfr-tetW8W9u-0_wJkZt1XwRVjxfoaKvBRrnmKVlW5Aj8g",
+     "token": "media:_iTob3eqjLkg5iuX_qfFxRC8OKfw9jNCD0GFZd-s4pCts0bh8agwvamvQzyoL2uBTlZbx-tjcy-a13UMHxKYj0B-O0LsHVv7ji_kzlGgh_v5Jj7ayo4hDpKkHorUrYopx2n0AIkYdQ-A1g",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-10-21T16:31:59.442203Z"
+ "creado": "2021-10-21T16:31:59.442203Z",
+ "pendiente": false
 }

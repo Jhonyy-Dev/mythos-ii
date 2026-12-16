@@ -13,67 +13,67 @@
     {
      "titulo": "1.1 - Introducción y conceptos",
      "duracion": "0001-01-01T00:08:37Z",
-     "token": "ha7pKWFkTj_qvBW5mMMVroF6oFvNXQ7XtMzTqidhGxkMTm6YG3QCgX5cxNJxIoQC3IAttf6cLU7ZkqIV7p5LIJsPtcEk2alKdR4p428Et-v14aazWzvtmVYY_OGa1bltrG2PmTqU3laqTzfisqVZ",
+     "token": "media:gHrRfQdOMKJVGIawMZSWNbkc8fwv1w7Jp_B5l71UXPb9j0FmRR8kZHuMX2k9TpO_O24nPJUIMP6wxQM0aSHX-GYJcysfaUMWu1a7klC9nQ8CrLSc0wH8eT3M9fF5cSjWSP_7EiYYsKCfdoCw8LGg",
      "vivo": true
     },
     {
      "titulo": "1.2 - Servidor de nombres de dominio (DNS)",
      "duracion": "0001-01-01T00:09:11Z",
-     "token": "rir5F-M44ohWFExJcf9rzeJaK0qV5xEp5sgcDIZlRmU-K-xZhzYmEdbVrRARxZSdDk2oaOq0ae_I2725O7pOoCGqLpRljDgn9UF-UO-7QCjFi2z9rNb7n9Wi2lXab8ICsP_vm4b_2gIk8ngebobN",
+     "token": "media:ml8BTkdkEo_pMkb74uSmN4LFFV-wsHE35Cuji906w5xpcF2GsWSE9TxdUgkGjw0loKinLS7vwm1GE72-1mGXd2_c1IXCEolrbn_AnxI7VB87sOaBwGiTzTWuoHL-_pt10uBIlcThD0bcO6XixmAU",
      "vivo": true
     },
     {
      "titulo": "1.3 - Protocolo de configuración dinámica host (DHCP)",
      "duracion": "0001-01-01T00:08:36Z",
-     "token": "qXd5PZtlkH_QxM1VQZ8zBt9Y6AyrMiNSTN6_yRUKUXuDStZNp9cLHdVofHHhxYqZZqFwCk474xrFtCnuNYwfUSw6uNa_D0khC-AuzhpnOTfLVqfuFhGSfbQap8wiPkFxk87W_uUSlTidQufJJhKf",
+     "token": "media:mfP9f-51TmnLCB1koEWXwVZ5xpvJjjeAWXamXaVMLpVhzOg9Jv_WJfMQzw45Z45-F0lWKP_BYMag4UBkqN3uPy6It0SRBkXBijrtVjPjZTBYt1kVAqKVn2YRjfivuwXh6lQrl48EUVrC8pzx4Mau",
      "vivo": true
     },
     {
      "titulo": "1.4 - Protocolo de transferencia trivial der archivos (TFTP)",
      "duracion": "0001-01-01T00:07:54Z",
-     "token": "_IlFtvfSniahhNQ121YQ59SqGcBcfbwhJLwNEFxH-HB2E2KiVmCWWRq08LVzJBUMxfWNXGqEoRLs-EOjLt08HZNv5Jv-z1dMA6clUCnckRgNbX0aW9a4ecoeJSaASldJQrSDa9iB1PDjkQzFMEqf",
+     "token": "media:qmOUNsPjvACwfgZp0cavICmGqpZLPk1BczPk7KPC62IxFzH5U8E-5jmA1GE03U6tfAbdQ0AfW9DDN6-qg5q4vsz_hM8zAindSGiAccXBsyk3UQsGlcZOPTKXKfEnRtWLxUm0Fgtl_D5PXv4vSNyP",
      "vivo": true
     },
     {
      "titulo": "1.5 - Configuración de un servidor DHCPv4. (Parte 1)",
      "duracion": "0001-01-01T00:08:03Z",
-     "token": "XLdjOXz_V7qNKhArXxAUIF5Yioi6ARGdfLiu6gtiwvwiINM7GV9ZX5MMH8DvCn1B6Jb_WoUY15FoNoXmMFQ3yUqQcefzmUck2Q743fXjP_KIKM83Au97-bt9aiVyqtv96WAfTHnocofkT40uwm6E",
+     "token": "media:hOz4bBLtRv0Wm_yT_urVQ-ZUJvigXDpZvxbWzQFD9C3migQBxEfxyEyUmGaqBzwIVp3bygxHNDIvXqFrI7Nw2pWfvZsiVbBXsCbBskOWS6gMhKJRcogE2RGTKeRnE37Dmu5o-LMXKSLNnNWblmer",
      "vivo": true
     },
     {
      "titulo": "1.6 - Configuración de un servidor DHCPv4. (Parte 2)",
      "duracion": "0001-01-01T00:11:44Z",
-     "token": "DxaKuQBFE9Tkv33gQf1P_9HVfIp9YaCQgfWnPu3xmy0yBFOSVGL7QmqI9YRx8yuMKo-Lf8lTh4kfk9JOUuxmEIbLiCEeeW1aC2SkZ-TD8j_O2jklSLeX422-6knLNFFS25GI3KNqp22N8AM6Gtyz",
+     "token": "media:io0-sguTD0a8tW1fOd4rT3iOxyLZoGFGnaPIsWFr2kmZBEtGAWA9NuW9-qsYC3gQoRtMzPNpf_zex0H14vTM-6DvmznXF37OWGLBPyNRLcdbTgPKsn2HAknPSr5cDxmu_2EWuzUZUhjBySv4bukK",
      "vivo": true
     },
     {
      "titulo": "1.7 - Verificación de configuración de un servidor DHCPv4",
      "duracion": "0001-01-01T00:07:00Z",
-     "token": "yGrraVVTCLDBM81x_F8ZdBfWPGsQTt2Vx8jSV44Set9ObfKv5L5NaKVm6l7Le4vXwQQMYUsBtT3V18qvzkH2AUEfHI2cEhzVROQogI3ipvYX_bmyc_PDCjKqKZvvmJu2pKPZt3eyQ6iQHKFdFgPH",
+     "token": "media:HkMefWXzJ0Kfz4cZkbfuBbnD-MjDkE60N0uZHWcjK-SC-mvAukLugWVtNpJEXuW8dM6ACFWl89Cz82QRktvnk1JsaxM4ZW1_nki51Xv_fyppV7vtGmgMWVGveIW-C3ppP5X8nEPABgaJvJi-RfQK",
      "vivo": true
     },
     {
      "titulo": "1.8 - SLAAC y DHCPv6",
      "duracion": "0001-01-01T00:08:22Z",
-     "token": "Ag1Si8i1bS5E9DUoSa9o5Q_B9CKP7AGa0fx1orLCdVRC6gQ-M94nc-xTQx2eQu4o29pFdpVQukSf7fCHWYg_HdvwXRJkI5Nk4vCJv_3gO4xwqUn4oVcXQBxDGVadSpNoT_HxqVw6Akv46R1r8fjt",
+     "token": "media:ZovyB2vGhf_TWCRudbDDVwOAuNHSnHkRx8bdIGOz68LHD1OkDKvw1XYvG_kS4uCaFmm_w4_FtFiNmDu0OBZcVwYBiXrIsF87LESKeND_rx5trXFvBmAQSY03nLcvCW_sW9PkA2TFh3XV0VL-VAu8",
      "vivo": true
     },
     {
      "titulo": "1.9 - Configuración de SLAAC",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "OMKbqlazdNBdCv3jQv4JcJUo5Ycs_ISFsIN7m1ZtlvzedBd6qqOp_W0iOlVVA5ADR_d948OcEbu_cHhhg0snCVdNDbSs4wdhLHUewGlLsEmUFTYakeHT2ed6Srf1NVO5QDHn9HpV-QWIXS1060tg",
+     "token": "media:MeMCVQFd9SUEGFQ9IbwKWJnUBmp0gz3OT_dbsE0CwzguYlF0pI32uZ6DZjrFGP9s_HXgSdLocpKfXb3bQLiA91M9JVvZrQdwHi79v5TQxlvfjv8fjHtdsYCoLIk-FYWnE_DDJdWL9Z3TxVz3QHuY",
      "vivo": true
     },
     {
      "titulo": "1.10 - Configuración de DHCPv6",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "6hCwS3RbfwgDh-I6z_DAFB_j4wPL-_zvsMCX2H-1lZW0Uae4JJL1LHPwigOq0vdW8Na5vS-iCMz1rDsov20xqQK9QYJ-4lwhJ_ZzcmE1uPtOG4I-xNBIugRiVZ0rpJtaaiH98GSvLrDITdA5VRrP",
+     "token": "media:vB_px_byXwA4IjhUsDRzhxG_XFVeOh1ac32adXl-V1dvckK7T085daYEtxEnADtPwRDqj6IN56U4vGHrTAPJr_NkoZPKPH0VVBrN4Xg3hwD8xeuu633RstcjpoRsEsZQZY65d63rCmOpsTFKxp5m",
      "vivo": true
     },
     {
      "titulo": "1.11 - Verificación de la configuración de DHCPv6",
      "duracion": "0001-01-01T00:05:58Z",
-     "token": "80Kb06dEiY0N2BBwDq4nv60pFV3rCDjax1CFIrTsfzduM77AfeoPRTpoiMaDaZf3YifvaD8c9NU5ZSMnE5mYbg8B4nJ9yqnZ_-4f7fFPt7MOzU-4fXceHkNv3fwGY29pSKVOAMN06ByuUslEB8mB",
+     "token": "media:99raf_one-iT1WthNvFFNckbdUrkqyC7ya1GsEXBzTbjDkxZXw0sx-3Mpj3ZRCcDiFyYsHRhAMa5e973Y_Tm4PC6pIJNgxKe2LDZn9vXk4JPTFywJWqksumUL5ehQc9WVDz88wr4ORKk1r48ahj0",
      "vivo": true
     }
    ]
@@ -87,61 +87,61 @@
     {
      "titulo": "2.1 - Configuración de reloj del sistema",
      "duracion": "0001-01-01T00:06:26Z",
-     "token": "ova2TXcs_luyEeHmnHlrjOwd_aO_Ljj2ECjYafFu6aNY2ibuOFOrS5DHsD4eiQ2VH1_WFq0o_ckw6eda6RJZA-OofFF3iDHI3GstJTKl0GacGj6aRfEMc71H3UcaNSeONCKxVg6tiCwAsbRn9goW",
+     "token": "media:oxSpNy9TKB0lPx31umQkfOnCZRbxKiMNy3AyB-PhsRRUfU7jUbimh7TYo4iUc385EFVeOeRDYvLrWdxufUdCPmGhGHUP787y_H6ZLWZwzA2ZlHeMWaByiXHHsrrVnuhGSlvrcNqTj73n2_UzqAX2",
      "vivo": true
     },
     {
      "titulo": "2.2 - Funcionamiento y configuración de NTP",
      "duracion": "0001-01-01T00:10:27Z",
-     "token": "MEBCBGLJhA7na_dQ6wE3Dt1ZzO-_u7ezxtOUUom_SLHuiR2QR5JAfKflfSNtPFEnFDU0DascF8UYDruDAHs-iOtNJH8Jynj3bi1Pg6zsO7OSsYjZZQpiRC-2ZYEWEUxUTNGCZgQsEfBE6oTAkv9g",
+     "token": "media:NhgbGO7ZKnewWj-lSPd7nsSMsVeyNJ-Kw2pf7sZcFk-ga_v1VVM9XELGxeMDlKgS3KUAELonjmx8PlvfTuzlSeREclY4Z1HTP9UoZQLuVpyHprU91Aq5_20CKvcfA6xy-XO1G-zEHmxMKXlLSPNU",
      "vivo": true
     },
     {
      "titulo": "2.3 - NAT",
      "duracion": "0001-01-01T00:13:15Z",
-     "token": "_9aOEikN7u5SX6eAkHLLZDoYpZ0vsLhBroDa-Z4XgNPQPtBLWYjCh75G_4qxEaZbLndGukgFFxSMfK0k8eS5RsEDsRL_--4_tgHvVRbtvoDb5WJCGpgqfx8nWx4WN_LjYGyKj5i-qfdyWN95RQVO",
+     "token": "media:VvoriZ4rZQQ9d6fWxv9MMXnskrIBGbL2GgC5yO_9ecub6nh6Lu65EDW4BflTd1e9J0hcdRmirAWNFFtQBXN7rNXrTeo663RqS0iGI0w6QbVprKn-eN7_Q8L_2XV615y_tForsl8GoTwc73IlLDVo",
      "vivo": true
     },
     {
      "titulo": "2.4 - Terminología de NAT",
      "duracion": "0001-01-01T00:09:43Z",
-     "token": "EttDHZri76I57AIZhcLlY2qQiZYlp4VVvOGHkmT-v35oeGMDaRyr5b8OPr1MAhmg9uueVIfolRP5pHxaOVOEO_ojtw4k7_E-PnudaRLY4u6BV1YXyu01DtI9erOpEGr3CA1-onzUkdgg_iFbjpIR",
+     "token": "media:bBkkzV2Ghe2oySfXttrNLpIaKbXmZMxYY0Dsj5wjPT04hoh6aJJ2kzCAHVbZaKlGzorieci0YH8jmedvtFA0Ra0IaP2o2-gnXnNQgKpxwLwWJ-KSdI4LgT9iyi680f6I7exsuRPeTWTrgxLGKpnp",
      "vivo": true
     },
     {
      "titulo": "2.5 - Tipos de NAT",
      "duracion": "0001-01-01T00:15:20Z",
-     "token": "cUl8yarUqRZZ4JJGISbYU7qXkyDa-tafx5Jwka4n4_lOOGF1qP7oALwJokTW2jXNwkIV_YkS0GtGI4HV-zBQksMHvFX6gf4CdbxGTInvDw4eKThmNHUJEUjFxP_4q_ai1w3QnfI7RVi5sw5_JCED",
+     "token": "media:rRYFokTSFcgiTD8OiwoaAptpxpx2uBxcb48CvYS0I_c2lfm7WwmIGEAb-o2qWayYATBNxwMtQcz42VWJ97awVmSBSspCO6ZPdE79_AN8ya1KIHHjBuRB0EkhH9gESSbDaj3w7dESyz7SISjQVu7k",
      "vivo": true
     },
     {
      "titulo": "2.6 - Ventajas de NAT",
      "duracion": "0001-01-01T00:03:00Z",
-     "token": "M7nD92Vt--ZKBZclomPw8IYka_JfpulFWYOF3FYUKdIHdxjZuTLmn-rTdFZtpHxqHCkFPBOPHfpeyXF1o78FtpbF4Xh8kQPBk4IgKBaYfiTbJABYPpbmIa3eLObUrnR60Q0bPJE_MQQOEzyH0XJo",
+     "token": "media:ftbyatwoX8f9Ckz3WRFYPhor-Jr4_rj9qZ8sprMCkxa74wFf50UBsTs7ViO07BLBeXfplVK4SSEdoe3MEOlGN9wS0o3j4tff2LSE4e_6em5esQIBZu1UwAd9GgD1D2Maqmg3KyEGIOVccUhpSQKX",
      "vivo": true
     },
     {
      "titulo": "2.7 - Configuración de NAT estática",
      "duracion": "0001-01-01T00:07:55Z",
-     "token": "X-l77iXkxERRworwxfoE0a5iH8QlaGhiNo-lFUVvzzqxBkOmJc1pf-bAbaQiFY_29bFKzrHHlc480aO9rHomfHaaKRWZgo_hkAS_Fu-quT3XPvzi1-VEW6FdjaU48xZOKemPcq2pa1uSlRtMS4Zv",
+     "token": "media:u6uw-8o6__ojEQiPRTgslVeSBP0lBzJhfOicRaDP75xpqz87MonaK6mJxpAlfv1Yga3Aiq4oU7xtsVKx6ml4nN8iSSjgdr5FFiDLuiGW40eKDHgGU8-mtMG-OZAqSL0n-SZRZ7uE68VKHvIpWrmi",
      "vivo": true
     },
     {
      "titulo": "2.8 - Configuración de NAT dinámica",
      "duracion": "0001-01-01T00:10:45Z",
-     "token": "TofdEXlj7WhK8ZeJH6Eg4OBjh-PuCYU6lD3Cqwekn_LgZ45tQAR76eb2XDN2l3k3of2ntAi0N3yzWDTwkG0CP8BrdGxo8X74K6SB0MJ0FTKAv9FJiAHtfEVLp88AQF2actQhDpe2OPy8d8Ili2Tv",
+     "token": "media:4HKWBDxIlii0ydWaULzlXnSzZoAGZAplp9ThULbYQFRvvuT-OsU6J-Y8f-EGNav8D7R8_fVqCw0QIO5VBS91no-Vr1UMq1odRVBeMbyNDVUk5k0IkqTBHm1u6LH3IPITVqXk3g5vBOwTXWRoYmjL",
      "vivo": true
     },
     {
      "titulo": "2.9 - Configuración de PAT",
      "duracion": "0001-01-01T00:12:05Z",
-     "token": "ykNhkRZzAk29KhCGgp7aOo1UzgH0L3DNj9KnzBt5TDkCW16StSMWRfE_rgm-W4vzN4bDBNYCn5lwphPR0hPU83vqm5MTGYUAjkh3-YQEd16PfmInZrRHnxVoV2Lx9rK8RE1ENnwPd8RC0MRLFZX7",
+     "token": "media:uDdef42gbfG_vRL33xyNswIGZT3YveCvprcQRFGTVp6cL4o0F_5WaRae0inxS56eqSV82rVl-hi8nWK4JaM0ZefDyxZ5A55IuP_GzaVhBbSILSJZB9da5E7xfkcGr3X7yibWAI3QkukgSIj7tVYz",
      "vivo": true
     },
     {
      "titulo": "2.10 - Verificación de NAT",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "8XnSP0qoeREQeVW5J8x_fAI2MZqe-tCwk8_LiVfsq5LipVkkRF8qYervJGuAr9wX0ZuiWvDOUEC36eu0Tdo8ncdIHIdQzMPzCkZi-mKTT7Ph-XUOY2Gl2rC_1n717PGZou43cwmqCkBgUiLuqVc8",
+     "token": "media:oJ3qPjbTkx33uMdDwkyScsAvMXQPkMpnpXYi9kwMIq_Nqsbq6csuTG8Qn9S3rCvyav3clViOfSLZ8vUiFg5uB3O6U3rUBIVJcBzNzgNjKUeYEaUc-aRdnav25-3HO_FChlcMZeZNTpvyAc5DgE4Q",
      "vivo": true
     }
    ]
@@ -155,61 +155,61 @@
     {
      "titulo": "3.1 - Listas de control de acceso",
      "duracion": "0001-01-01T00:09:16Z",
-     "token": "WjRo6V6SVkgfkMF4EdzPU86fkKbnsOUwWF2fzDqjJxDG2_Fn9kf3ekvTvjMM7vZWybTNav1yNFOGxaSD7VQp748D2mO8k-JosPGhBvjL6nYoEon_gipYdX-dhKULSVqfMm6BoG98ZkXfNbqWLkyC",
+     "token": "media:WEnln84P49rXagpQARtyNTEhvXHzRnsUXoz2XQEVVrRhOruWOErq0ypXt8_wULlcJ7GqvFdHJXsHTUJ6_aPEFSsfOorJ-eLld627egpBI2rUftHZHysZOZn-v5e3bOYP6lrwpnW_b9RgyMcz5hWJ",
      "vivo": true
     },
     {
      "titulo": "3.2 - ACL estándar",
      "duracion": "0001-01-01T00:10:45Z",
-     "token": "Mgd_UzuWuDhcdKnIlL4sVwyXd_ZjTr_DJXVeupkKUgokzSUxDAzkm4w5pjSNFD9dtHlA3kwuQDbsylhdb2UEHYm-rs62-qMSc922duDp7sIBSBaXWI5I5xyVp712R03jX-EutRXzNMAWQpppkGc9",
+     "token": "media:5ozm_utmOClaj0izUqT3pI9sZJbkFkYKC5TT83zbGAFjt6Eh0jfMU9cojQ3W9lnep5ohkLX6L1WYWM8M_1BDRIF1-6XObu-fesw5LH6emdrsfU2L5REVMqBg-ZFpP4ji8C7Jx78t0rwG8-oL2vL5",
      "vivo": true
     },
     {
      "titulo": "3.3 - Máscaras de subred vs máscaras wildcard",
      "duracion": "0001-01-01T00:14:02Z",
-     "token": "YNIrgSoBdl489KdaspziaU_Ra4Ts8Xw7tyaF6ziZUDe4ZBW_9oglPG-fJCm1AAacR4U3mIl0gLnBwLEU4I1EbsCeGGKCPBKFlk0Z5-m_qceMbPjramazs8d7KXKGaC8ipbHvFaflaCe6cRr1QmRo",
+     "token": "media:yhQPR8agGpDqPk_FqXKXbWLvdD44BTUPqIwPCK8xofs4qCNkMupiPNEkrcGfN0uQj9c74Cm-LXny_m-vkeFHrWgDibwbuhgefIyp20jZ4fiwMnWbERZTf-s48DqdGPEyocw9IZi-FrJu7YYyw17e",
      "vivo": true
     },
     {
      "titulo": "3.4 - Reglas para aplicar las ACL",
      "duracion": "0001-01-01T00:08:26Z",
-     "token": "1GlxLS-RmZqqFv-1jVNp-iovCcidaBqakKmoRthpMiWvH6KjJi69enjVNAHurEskgaixywlPaL-JBp-vixwcg9wtXWgU__kPjjzDw3v-UcSJmUgOI-bqaliRK5ga7-ocboxgOhRVxtVkrRefo_aC",
+     "token": "media:DhyVbnPqQGssq6UHB3J-HMugtk16tDk46mCnBBXay3wK4obOtncHd5bBwKI_8ixPi1356AonSzZccR-wMT6dTalJVxPppnuENJtXFmPXNk1Q2NHQesW_MebUdr15b4v7lTCwjHPkFcP0Tw0j-Rb2",
      "vivo": true
     },
     {
      "titulo": "3.5 - Máscaras de subred",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "7FfXmUxD-zS5xW28AbB2Hufc9hMeQbwbb7axSha7fGtt5Qvh8xSPW3O4xd_AlzJbbJMY8dT6N2s0Ez9FZMbvTIiFDEuM64RsXpmJi26TnP3v3pkikhLc77_kUDmBwQc-egxJ86gk7Ez8FuWsmxMK",
+     "token": "media:YpLpAn_d-_-W3rLGB07zOo2Xz6IMUjDkZjiIdKiyZw_L-YhWv_YXY_CcVeumXEKTqvgvJtNZ79zYUqNRroszOi3wiY0cvKLOmyxXO_NtVUCrHvO2VnUBwl4fOPVwDOlrETud53v_pFhewrHl5Gh4",
      "vivo": true
     },
     {
      "titulo": "3.6 - Máscaras de subred II",
      "duracion": "0001-01-01T00:11:16Z",
-     "token": "Y-_ExZbhusNrEdKDmNIJfZRZnyCQVpAj7U6H1OZUU9JxOhC3RG8-0MFtcu8uRxGTYujNcwzJgCojSQWy2a3kd6bXB3QMcfrOo9LwbfnpCnHi1T9NLTY4TOoyxEExPY0llVyGrdfxQyJ4drKwRp_8",
+     "token": "media:fq16y7ZpLCG1geQVTAu11oTpeLrvrS5tBQn64pKVjaTrJtsXr4qu7UOLFe_2FdEyjzlm2RH-ireq2FSgFXqoRRHEwZ7o_Qo7RMHp2nJnjJBDVlEkioHwdXI-Ydbk90G8OWPUpOPPjP_9VWBjaycs",
      "vivo": true
     },
     {
      "titulo": "3.7 - Creación de ACLs",
      "duracion": "0001-01-01T00:13:30Z",
-     "token": "cD3Suf4kuAyYSdyZQvFf0eWoAMAU3phHi6hqQJNz6Uh57V_0Ac0sJyXyeVgDw3TOA6mKvi_YqexVw11rdjva_8Q_p_SSbRweyjC-9-UUrkucjnLrJPvUk-uuVGQ_ce5t4T-8S1H7LDDLyFYEiKy7",
+     "token": "media:L53FYBDiW4eiQPwRLaOhzdre4_on0v04ev-M5PCZAEY8DECN7HxO9DgnEi-xkn17ub0MlfFhB9vGJs4VyVEosSRHrH_EO3vGlYWtjlUpJrAR5ztbajIWM478pyPzRXeshQU00zEyzgVrDduABR_P",
      "vivo": true
     },
     {
      "titulo": "3.8 - Configuración y Verificación de las ACLs",
      "duracion": "0001-01-01T00:11:32Z",
-     "token": "agVtZcZ2ndG5oAPbUXMn3TXmcXBTbcx1hZh_G_zstMd-BA9zqrLmB_CY672V6G-mlAQkHOsKe_JXwlE1_99DsxAf7zDDKhtvvn8-mtXhRlYpVnMZmY1B8mG8QG-bWump7mQetZJ-wGkg_8u3quHr",
+     "token": "media:C0YDnWS554Pui6blz_zU2IFCVKSASj18cD03zHkVzK1lG282bnv-lnAMrj_8NLoMUdMEAmpCTgKdpDR0UBX2Ps20T-pBX2CDunxAqIkgvfzwDq9SVtvVmMNxMUgcMo5Y3j6cn6jED_aiARLIH0cG",
      "vivo": true
     },
     {
      "titulo": "3.9 - Creación de ACL nombrada",
      "duracion": "0001-01-01T00:09:54Z",
-     "token": "V_vu4cEMPFCpug8zVWdqBa5rKicqD8SShZGbyLqn9L5dtZd3aOezWFEox7xbAuZTzvmJmXw16i4_7Zv_XkGe86JrJQnqG3ry-KCPgzeP890iN6NhLxIYcw7i3p9aeR15qxBy2TBebUKLg68RMmKL",
+     "token": "media:hoYFll1BRxc2UvhxbVyZnvIB30FxoobVb1yRaLws3C0fELFjddXnVdEScW9O3Vso9aVUhWOZLNYTLtkQ-GjerzFgcELsq6r0ySKZxhcwag_4Ahw3YSm5xlkRyGnYBAb_sGz1EE7U9HKRGeAvBqpB",
      "vivo": true
     },
     {
      "titulo": "3.10 - Protección de puertos VTY",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "jXNMD_d9eiVR-mq1mqUgM4ybA09B3AMz678edG-yTrLc7mIJfmFHcE0YgyEl8_H768JCGKZEf9wIX8ikBu5n1mX4UdWvwlUVg4f8kMDgm2GRUnVJky2BtZYN7c5eLiF43RCNRaSovRnDnpYMNHjl",
+     "token": "media:pfEa_J9scIanMwkYLXGrU4nym2r0Y4D3yx88jAaPx44D_QVUqX9e2aKng3smnoOC5XGFi5TQtJS8mwBP_Gx9Bc3NFoS3R88QC30CW-Ke8m0Q5Byr29MKOjccSa69UP3zHRCuwW80F4Exchwfjf0c",
      "vivo": true
     }
    ]
@@ -223,49 +223,49 @@
     {
      "titulo": "4.1 - Syslog, conceptos y funciones",
      "duracion": "0001-01-01T00:09:39Z",
-     "token": "2JnOprCNbYaUsX3lm-LtNWsxph1LJXxxRFpU2B7KAJbmpzr6L69v324tuWg29JvhGXN2rmOFX83WELnfXkTGMQS9nyCF5W-z-kg-rtFLJFR5PFtSXzPk0erqqcn1c1Ue_kQ9uTSA0g52tX9NndXE",
+     "token": "media:dPPuecIz8_2qhmazv4ql6Wie3ELC3wi_YK-Ve5rnbAqm3-u97oCjO812Y0fRh69L4QI0OCW5wv_eD1VkZXCUUQ7atw3l1LlNJet2eQh3eh-8X2a_nhzhKr8681MchPvRYn6k9_56X_Fpk9i8KCZ6",
      "vivo": true
     },
     {
      "titulo": "4.2 - Mensajes de Syslog",
      "duracion": "0001-01-01T00:07:19Z",
-     "token": "t2DKy8CkeN4PaWklqxR6lLf7rsnOAKO4DO_9nHXDvKmVVDqn0cN1gofeJJfz7ScFB9TPPfyjb72kpY34YTH5PHQBPDJS7_zt3zDMFBagDnTt8RqimHjjI5DxRTIC18WoLKdu-iZE5knIIsjLu3R0",
+     "token": "media:NBc2U0oIWf4DwCSHR7gMaTM6OwJhFbFp77SBW1SzM_JSlDYfZp3oFJtxji9ZbIKnNrfjvwrRSFBqwLunb0A8jIsfeX1GS1r48SUS0pnw8r7PQTMsjr9VtHrE7BiBWbcga9zUBpTYhmvNVXlcuHVt",
      "vivo": true
     },
     {
      "titulo": "4.3 - Formato y configuración de Syslog",
      "duracion": "0001-01-01T00:09:03Z",
-     "token": "gR_Bgzb4OhgovFjdjJFHUqy6gtaLog2MtNHp5kf6a0NBZIHMSzXBhhkWHANwi49DDGO13PZmBlqrdya8IMLiqPWNbjjJ0t-Fw9KEc5dNxL4BIO-l3zyIXrxRMkxjJ5bHLB4MU8BBvORjl2hmaUr6",
+     "token": "media:7OZqL5Ps5PjUGytAULEbZCjUOcisZ85XkVysV1S-6zi5XBLAj9xKdxGJwN67azOyUCPuWf3JxstNEw3xsjTyJ6G_a0lY7dwFSpSJFNewNTY4ldRefI9YGpJ5H39SAcL8DzhbZN3cAWgGY4uU68cp",
      "vivo": true
     },
     {
      "titulo": "4.4 - Gestión de dispositivo de red",
      "duracion": "0001-01-01T00:07:55Z",
-     "token": "5bChMzfy3WFUE70CKdqe4bRqReaQMYD7ifJ4q2b1jmg-rJ6py4zh0NNviahy3IvPPzAfKjyR7wnTwmYpYkiZo5Owr2saLSuG55BDQkaa6MKuTJrQW8fUx4FSKP1mPilBss3yIS_BPPQn3BgC2Oo7",
+     "token": "media:5aTycPTHlje5aygq4UU8rnJdGV2dZNaj6ctgWYCqod-WN1EGnI-zrXu3B3x2jd0aC2kz3oT4uVcGnZXlWMl-rsN1Mqy-tUGH1wdmqHhTGg0VPNebZZ4J41iExv0wRta65S7kjF8NH2v3BEFgjybm",
      "vivo": true
     },
     {
      "titulo": "4.5 - Respaldo y restauración",
      "duracion": "0001-01-01T00:10:39Z",
-     "token": "DzUdG1vGoCTfQoLwycmsCLsy61itFmBCR1fFA1B0rWcsRf4tkngZQt2RAdEK5lst2nq5yjUnp11puh54b3OuFrsev0lN_OSnhTpNc0ZGxn2fqYrJ_EU32jlBar-oH4u8iJwMhNcP-gtokkq4NidL",
+     "token": "media:En2YFCNmrsZei_XymAa4ZzrkEi7ddZdFcZVVubffFTn8eVz2kUJWyMLr153UlS8AC5IFDFQ-2jBDnr3Pm1we4Q-cQi38AyKS7in_caX6_7VuMTi6NWNp7QjOAUaSndJt4ij7oUbUq_4Xoej4rBH4",
      "vivo": true
     },
     {
      "titulo": "4.6 - Cisco discovery protocol",
      "duracion": "0001-01-01T00:10:28Z",
-     "token": "l2XBWVr1UlYZdv_qQeExUhLpkFYkIqiLkmWGRSNyF1jz5HxXYHtgpD4UPbW1-_8mmVof2iuByT3S1O6Gxnv6_nImUtAb3ATWLL8ZeoG611oybVzdbxyLNTEkzdmjBuMuKYH8Z79QJOTigF7AoVMx",
+     "token": "media:7XfyyKN_KLdQVnjiSWDVgmCksJIvnADL6JP0PpZnBlS3SnUk0fHhL5EZsShUeF3uu2-gX_A-XuduUQYmtjokOJtwt7AxerEye3w3uD_hB6-bVtRw5RA_ZBGGfjdCCNm4RAUlZrHnLDFPHFDCkDqN",
      "vivo": true
     },
     {
      "titulo": "4.7 - LLDP y obtención de licencias",
      "duracion": "0001-01-01T00:10:09Z",
-     "token": "U1eBeGAS__7y4q9edFPudFy7_FF2cf8K-w0VNt7iacXo4Fg-ktLsLYox_CqvNjpAtIFWMQnbds8ljj6nKoRiqeS-oyBk6Bf1Rrezd16YcZBRGAHmCH5mRJufxCfg9rgGolrB4HwPpdRb5ZXwwIOl",
+     "token": "media:K8lq1HEQyRggTZamQXPH9EC6p7P4TAOM3JjjtyOPCRNS93yailAT7fhzkJXZPZUqWo8bUJdigsOOcgoPdWPCwkrOkvISRKT2fO4E6C3E115NRJUO39s97VOUtANiE1SbGSmVi81Ja2Cvtz7_9fuP",
      "vivo": true
     },
     {
      "titulo": "4.8 - Instalación y verificación de licencias",
      "duracion": "0001-01-01T00:10:11Z",
-     "token": "KhSVrXyIojrgqh2-oMdEE7B_WZSJQcfoifiWx0UE0jLgFzcyiSXPJOhfZ_d80_v2wmQP7vYnf25hC_9x4Kyz028riFeDjbLgrJSbCBjoFTB0ZVJpqTQTptF8L6fSyc2BtMcAGTbeVTaFG3drnTHr",
+     "token": "media:csVtlIMe7oaLNKoHHVlVOptQQk5oxiLghQStNKRwOO39XJLTDASpFRAUi7kO7kDu6OT5GpMRc-VufquBt3DhkU94kLcsxp-S_kDJ19EnPZYFHqgFFOpkLzDmk13QOeKMDat9DdtcaAqrd53sbI-U",
      "vivo": true
     }
    ]
@@ -279,37 +279,37 @@
     {
      "titulo": "5.1 - Actualización de sistema operativo",
      "duracion": "0001-01-01T00:16:18Z",
-     "token": "Tmp-lPLKX7XZ1rqbsKvB2rLF15v_zZaqzMqIWcK4TVwXBBXYkwW33gQAi6Dl0CD9j1STyzZv2L2bBd6vg6taQpYrd32NBswAI0HHu-T9VOcx0At5JBN6RV_ZGUt1hzva8WUBHJbCwgznTzEYGuQ5",
+     "token": "media:ycwuyUdCZX6qudq2Onivj5C4JTqsVr8x6-QjempE5e-QIOsXpGMr3tZXKyk6trjr-jj_BmBkY30JTS6ackuUK4wp2B4ld_w5LqV8zK5ipDd1RhGkUa8ZGTINUVT8vYW15DJApHMOhWIyQu3mG1fV",
      "vivo": true
     },
     {
      "titulo": "5.2 - Copia de ios a traves de FTP",
      "duracion": "0001-01-01T00:10:06Z",
-     "token": "1Vj0fkBAipf4046ZsVFDAjaRI62NnCnjkeTsbR5KEfz6mTPYdn407eKoG6gQ57QtxKFO9BPLbpJGAxYAVsYHdjOGFr21HqhCXcKbyIi-9OsxQMRuwCXtRNPcvarqs6X2-jv-Mtj0grKliqPWfBJK",
+     "token": "media:cXsL0LL20n8EzXuFR7N1kO86_VxdDf8NcUxrukGr5jYQtOeGzbC_33grDw2FOsESH8MTo1vrf7usg6KsXRMIjRSAwJoyJIzZps07KGbZGj9QFCiVILGRbfS4hZUhXiclE_aQlSEfTP8DoFwv7UCk",
      "vivo": true
     },
     {
      "titulo": "5.3 - Copia de ios a traves de SCP",
      "duracion": "0001-01-01T00:08:05Z",
-     "token": "nz5O_GEnRcezmpWRGMuyX3anA1CETJSs8CRBD-JWK3hCa25vu7od4fF1z3h-_slPlEHEYh2OSdmlwoUM5Ocby-dxy0w0p7XW4pfKnHX-c23ILsTOKd2nUnkGkQhRY7aqIuBqGxz2_2MCzVz1Q9t0",
+     "token": "media:JxGooskCI_C-BvoMaBwb8zCzfDWFQVqZWoyJ2BUjiSFZqbkJj5UfTBjHAhmpw2rUly9WQxOf6DFBBcSNJsWYZOFmmQH0JWvFtV_sG6WfYufCwltqKzwFEx0HhVSDwq47IP1AQOx_zha8LCsJedyz",
      "vivo": true
     },
     {
      "titulo": "5.4 - Secuencia de inicio de los ios de Cisco",
      "duracion": "0001-01-01T00:09:45Z",
-     "token": "NPFl6yrKwXYxd9GRdsk_NA4GpPv3JwY4-oUFlwHE6ucwTbN9Y1XIUIRqCf43kupS_UR0vtxuaeuzryu6lX6EeDT2tz1_Ce2bQBUOghRGcPfWkTRsHdJjHfrMadIjk1HkTi0egMVF1e3HE-etTstZ",
+     "token": "media:qcWUDPceRLQx5NhBsq3OdjQMVnjaJjN1fGsKCiKXFFhBBwNfLikJ2mv7VqUTgU7Jj3OEVTDJ44TjXJJ3LbzeNCiLy17t8lYmaOPkv7eaddutMDwBUKkBbGc6jGDc6VF3oQmDx8JxoqGsCkld8Tgq",
      "vivo": true
     },
     {
      "titulo": "5.5 - Password recovery",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "YW1AyV_fWfr-a6fYnfDVD5GWW8otK3Wkt9q_Ty0PBbfIXAmn4-cU3Jp05iBuN701WubVjVcMhSjSB6NyhOBZOSwwfy3zJCshkAx7OfcgIPG2NJA1PMNy7x8WB-_KABd04hP-QXV4A7VrO4KOeso6",
+     "token": "media:UVHzBkAGFDdaKAlHusLEzGuCJQQfkCx9IS0Gl-WUpRmXb0xvYqgorG47y0ZngTh1yRHdOXUQZ6NQrnEoDN35Dt8Vqh1w8zc6ta-Cx7qqPt9bR2-KeGcOeXFUBubxYHLYlld6A-U2E5AQrtrfAC1k",
      "vivo": true
     },
     {
      "titulo": "5.6 - Proceso de recuperación de contraseña",
      "duracion": "0001-01-01T00:14:02Z",
-     "token": "HGU6OYqaEnz5U0UYqss_MFlS6xD3_6HMxr_j0XvywBpxKVyx4esGvHBuu5xdkmyVzORV3jjzfauaV9EkhclF1VCVdsuUz7YGMcKYwbzpmHtkdwGk1_xYGjW7DhPZVj4X1BY4auuT0hzLSKd6L4N_",
+     "token": "media:zWBX9MynFtAgEcU13G70SrO1suZoDs2KdhLsreCxH2qlLQLaEdZWC-Q2Eu1Z0TMF5A-RH2RVZ-xLZjZAxQmeSGPjCBBdyZMWLNnyMKjmHla218AdWauD9VFCUJ5IIMYeLzfG4mmd1HFx0oEnHUn8",
      "vivo": true
     }
    ]
@@ -323,65 +323,66 @@
     {
      "titulo": "6.1 - Configuración básica",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "_lnxZps9-bPi_eikkwjtfw3QJfteBBgdEpoxamEjFehGpNOe6sOKjxjG0xfpPxB3cBWL8cQiAYLDww71KEJDxm4URWld16DNcrixy2wgx-tnIH71sbF1RMZN7FtdwLOP6-tFgA9vjxyKDe7C3MmC",
+     "token": "media:8AG2dUdCUdcvJQ8ejMFGIuFkIdTR5l-LcnQGRQYTUPHWD8WlEpdsr5c2Rx-AzxULHKc1t-Za-3Kr6Ik6CxIlgaQkNz9E0AXKMZ3Bv_JTknOZK_TJZGh-caYiFWJC9DJvR3HQtQ6RdpcIiaHIwOzl",
      "vivo": true
     },
     {
      "titulo": "6.2 - Creación de vlan",
      "duracion": "0001-01-01T00:12:08Z",
-     "token": "rqjxXUSkFU47yFx5GXttofRId6IwKiW5uZQRBHaIV_wcTgoSYUeFh9ev-ZGgAFfsi-6k4OUgey6RZ-Forv7Nfgg1_nrIDtDwbsqPoTKiOR1nupNvdhG4x_2A5lXwPAOQy0v2B0dUzWRLyP-aHwcY",
+     "token": "media:ti7smH4vMigqjDfHUoFFIQyNrTj_69oMCeSNDUTcEbxk2Plm1LRHshJZIuEvP8zwycTNZymPt1p5jyVQAQo2xP_nnsUzWQU8_ZCTofqwPlly0W9_8sh-PWAALXKkPMJnWHO12srzH1GblARYs-D9",
      "vivo": true
     },
     {
      "titulo": "6.3 - Enrutamiento entre vlan",
      "duracion": "0001-01-01T00:09:36Z",
-     "token": "n1EgmVFber0qJXwcV-7CxT8aA9uxZYfcq4mdyv1OjQ9CuFhlBO_t04x33qnsiSM53sVRasDcm1eEKxVKM-TqP0P-DOrgxtyJszMYTu6zXrVc9DCLJyInCMQN3VtQUGdXpPUVBptKnNq4CyoGFgRf",
+     "token": "media:WPiLr8HxYYb8L_mvgslF6Zqom_-D0bDRkPWyfFopKCbkTIoIcGzga9TLVYIe12upmD7huP5ki9mNRpVNBekCUxiRkk0kttTXauJ4YNZw7KEhmSZEqCKYvo2riWoi2L6gp7B8CnBj02EnoJfO2GUb",
      "vivo": true
     },
     {
      "titulo": "6.4 - Configuración Ip",
      "duracion": "0001-01-01T00:08:27Z",
-     "token": "FXUP_iuny867PeDAhMsvw_cnXRMlGzTwcDWUfCTG3UpfbbQ066VDJeVo9wZyrqtc_j_wYyCWCpsH9Cc6u_okOjFNyuJu2NHjnjHJYIFlRRE7R7cJB1K2TvLlYAMGWHrun-rq95VuYYYK2OGq0Op6",
+     "token": "media:MK_ALS_MiE2Z4O2j770iHJ-cS9V8KN1k5RI-0G5XObnTr2ed85eL6vjRgIvI3OK0l4LPfBeoc7b-LcbARJeWqL77FW5xYAANIpFlLy5wpGHDec7y85zQ-RHrcB5o3CTtZW0g2D2RMBIUdXi_2hPe",
      "vivo": true
     },
     {
      "titulo": "6.5 - Habilitación de enrutamiento",
      "duracion": "0001-01-01T00:10:35Z",
-     "token": "LTxuRM0mc5OfEzdLCC9PGZ6lNQ1CJxKHpLm2_LHXKpvaylNTUpHvtyg7VdYhrGQHmn0KtCVu9wMzKgsOa-ncWjmz_7fN9T_wsgHxyDEJf9YQj8lZI3CsAQAckbGeMi_nyOjGbRTbTM9gVRKqQWr4",
+     "token": "media:H9I6jwH5HP9iMxqZD2CgqU9brujfFwO6VTXhDavfo7QGHm5raU6HJDSOO4kJQ0AGCJVyXAv2NLfM-IMKetsX1ZuoFO906t1cl2FEu4e-0xLcQk5gxPpAWbgYp5eODspdyyaQ-3zfSTeczkvhjqHT",
      "vivo": true
     },
     {
      "titulo": "6.6 - NAT estático",
      "duracion": "0001-01-01T00:07:42Z",
-     "token": "P4RWogNDGekTLhtMOEvUBuNGr_okgFUdiAGXm7RY1CoSVwc06_FiUevqXDup9_3EqmxpHYn7kyDcdhKa5PGVNnSkvlBKSuJLYG9KYqG3Glg4hBJ0g7ep4o7LWUytHRKR8w1KVB0YF32jhugQXWfM",
+     "token": "media:up4zlxrAyE2R6IDiyaMlHF73al4NtxmGo7QSneNSqV09m3E_zOttD_8-Ra_CrK3E7jWQhvNX5_LhvM1of0cQXFHlqqGR1fKpHOI78iucdxXjhK-FA12-xnjuO08-g0XVkT61vD44NaRpgzNi6Nv2",
      "vivo": true
     },
     {
      "titulo": "6.7 - Configurando PAT",
      "duracion": "0001-01-01T00:07:53Z",
-     "token": "ZsVHMGP1CUoi-RrgGRvURxa7CQkIk41q3WOEC84WgCMMjv1bmtFS2Mb7-ZMBVPZy19S5CvU0e0YzM203-ycedMIwlQ4VQpsoaVDej1g8dTIEFjkPC6q6mIhNEF1tVhhbwGzRuNwAGJy8qWSWWo7n",
+     "token": "media:nO9Mg5GpX-SNnpe63CR2s72vwI14a2JyRPlNCfZRJmVx1azL4CWLXKWgZ9NIz7m2vMe1V7CMXoivUunVA6FVJ9UJVFHGej-iZZ-8oHyMpugN7gHQkf8WabPNh2SwpgMXJZQAYHotR1LwRrIcqXs4",
      "vivo": true
     },
     {
      "titulo": "6.8 - NTP y TFTP",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "EdojurqEoU49PnlqsYRp2E5GcGRR9wFe8LaZROD_zsUSUFuBHHF6yY9jm-sQMs0JDS7DH_QMvSptXZ5z714VFh_ICuW3v1SkHIVzC_n-fmwaNG7xt1qVqHVREOIWBUDXX9P7YpdvNSjsZ3wYLtzw",
+     "token": "media:PPDTLzDwOb7McK4EivBj3qgwBjDTL0xL93nh4vSQN1DXsEAlODrFoonWCOLCfjvIyVRbcX003JIpNzJ9PohoKdjFFfKHM44SJKXWWXqsWBPIGPTeMzovVe8Pmrud7dtnNL82T7b9TWYvJko7QeRF",
      "vivo": true
     },
     {
      "titulo": "6.9 - Practicando con ACLs",
      "duracion": "0001-01-01T00:07:32Z",
-     "token": "lrGuJ6fIipB8oE-XKT2fof-2rFIIjXEZuX2UDU_71OJ_FC5uHgbEXx9DRAPxcDIDrXlcFgsicloaJFlH_gdy2zIBbexISk6o_yQaTT2zsECOQNHQ47q5rJ_RfOFb0Ivhk29nZ6qjMVNacOJaPbUs",
+     "token": "media:yWVmJMp70psWLVv20gq00lS8Cmvnmd9AoDoRlZfUbsx_wK4solPRrdwNfVlYEtpcA9L3YmPSF6EC7Gob09tz8NjkGzR_8A7nJpnfMsJDopEmkesNPqvLEsdCrPeiZyF8_mC2f7R0yg-Kka6rem57",
      "vivo": true
     },
     {
      "titulo": "6.10 - Verificación DHCP y conclusiones",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": "fOSXLjnj7KnKtu_qr_mOGJjOSwCg5zZ9GNDraPDFdYl3Ic7Wc9FU0houtZGJxxu2MkbXUHPcI0xTHMt9a3HhOUmKNhxJqUKjrxLiOjR53AqSIdCbkUGwzfE0LJFbLUqygSKxI3BSR4-a7Jl5D_Ic",
+     "token": "media:HvJYdBM3PxY4kaBVsOUVeMNIWQTKRaAxQd3E7YV-LVFiMLhKukvb8baZMBi-kS5aSHituI_4O5LLBKh4FMWhiN9HIvEJlwQngWhNpSvnaytwMNqWRdIhnJIVmqLjfmCS4-8q-Pmg1GZHY_RvyWTW",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2019-03-26T21:06:33.851497Z"
+ "creado": "2019-03-26T21:06:33.851497Z",
+ "pendiente": false
 }

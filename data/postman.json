@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Tipos de datos",
      "duracion": "0001-01-01T00:06:03Z",
-     "token": "XpcmUdOgQeWnSXI45OCJd7CpESUhKvi9O2-Y4-l734eWLg-C5IGakzYf0PjykgI-jRfD0AjAtjACgoDtrR-nTQ0OqWuKwVWLp3EFesmo2Cr7qgEJLbZ5MTYi9LQsbHznIJcPR3PEOA",
+     "token": "media:4tPcrcRdH9HUClckmhrR52q2lx8U3K4Db6mypE4c5BpNvje6cy_2WG4rVxB74ew6JUNVYpPLzXCBP-ZioywN1dcoigO-tSuT_AxUhjTwRLOmnD8uD3OWEJmBeHTPC7AKQoVD4fv0yg",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es JSON y por qué es tan importante?",
      "duracion": "0001-01-01T00:07:27Z",
-     "token": "lGHhIurRrHQG51EO5n4nzTg306nlsrS_HeIuWcBh7On_4N4xV6Ft6jT37nLiVzWbvJlmVlf5ahBMZhVC_hQ5R0irWcmrMY5gf3sDHs4C6md9bIwKaQF-2R186S2-fAdpDAeRK2pjnw",
+     "token": "media:gv-vYX2vRwNq2W26pnKLpuUBnPE1Kh7odq5625RLqwkvM_qPGhxVURX1Ustguee1GC8eRL4tDifXk8POW-PcCe4tUUAc_YgUQ7ZzSaXjI5tzEOyK-FHGuXdTowPOojqN2dVX4vSSng",
      "vivo": true
     },
     {
      "titulo": "1.3 - Protocolo HTTP, cabeceras, códigos de respuesta y verbos HTTP",
      "duracion": "0001-01-01T00:05:36Z",
-     "token": "xXJogV5MlmdQF9I6W-Q2IK3iTUp_f4kgRvXFagmGDfYXjTPvGF6kH5FASErHoL4MEmeoZB6FgAZ50u5uTzYfIyr_MK9utXpI4Avq_sfGiRuhKYcB7hY978i1ePJP9wv8KwzroXtUdw",
+     "token": "media:jtbxJfrROWqaOxD21jqL9dLhRKYXqM9O0vgBkf1JMTwuaFEUdhSMfbvJJW7iO9357-1Dn1UyS3mVxRpSrlw1-efvYopjAK5h97ZlvLy9utwbpDZ24UUq9XMs6ED698lkwiGASC5FnQ",
      "vivo": true
     },
     {
      "titulo": "1.4 - ¿Qué es Postman?",
      "duracion": "0001-01-01T00:02:05Z",
-     "token": "ZZdbYR3fp7TbyBufCW32ngu9a8t9mYip1irEB_ugC6fQwbBVbPyiu_WDgiPSxEQTHX16pPI5UyEG74cjirSAp1WvByEaz40nCTlSf_k8u67q46U9ga-ZDvHjkfhmstiGOS1M9wZBaw",
+     "token": "media:J0pZPs5Y-acLxurpJoEfeqpYhNW3ujwB-Wnmqar3NRFQzfZ0w9mmmHynYPjpOeb8iXsYr8sxIkRre8MNLv--xxwk2HpAgE0XBBhtuN5mi2opB7CkIWIl7ZOya1V2H332dWxhZEMMZg",
      "vivo": true
     },
     {
      "titulo": "1.5 - Un vistazo a Postman",
      "duracion": "0001-01-01T00:08:25Z",
-     "token": "yykXpsXh0-gFhngYBZybHJCyY57wgGQA67iXEiwqX5ZTYOjKBdal2ATGVJzhsboP8yDadRV_qe6u8IH86hrRgiXymJZKyAU6Q6jCjiMHbg1mJkYjpPZN6Atr6ts1EQQMxzD0PTuyjg",
+     "token": "media:poQFqzE1PMIADS2ViBUuKepiORb3nBsgTNGcm9uXSWrPkc1BI4LMp46Eg8JbNldtYvQzENtMDXZuBexFuZNq0dOkyZ0UJ5FGTdU9JttdjXiUUFl-7Y3HDL-jMFZUIWDfVd6lKitcMg",
      "vivo": true
     },
     {
      "titulo": "1.6 - Petición GET, Post, Put y Delete",
      "duracion": "0001-01-01T00:13:59Z",
-     "token": "cae-gC39Tmc1O28LwAteCauj3ZZdYyGeSiDUq1rk7TOC8DXxch-zh3fwNRCNww514DNe82WNAuHD32ex5ll4mLl-9DWG99ZTKsxUqEwGCoqaWdodp8sW9EIAymd_xWCnUmID7G-KZQ",
+     "token": "media:VZBASbFariqsa0D7XM3kwynxIcl0gyJOuHqZ_lSiuDX8lVBYOTiKWaHKYc52F2O4N_C0evXoaNFR_dcFuD0VxbtMfbXyvfJMqsWBizA4xil1DOSpbik498Ki8yRbXSCJ-G-yPzdMBg",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Envío de cabeceras",
      "duracion": "0001-01-01T00:04:08Z",
-     "token": "wqs9UhPhE6o3mpV11gz2BBlOVouWWtRspNPW3qgCnZoQi0ty19Au2M-iSPpNdfXk2Go2mekj3H7LS2Opo6g-UR64sz7fP6k5stwED7NelfpL1v5xcG-rtYr6KctswSxdJG_QF9kntg",
+     "token": "media:VSYsvNxaBhIgV9WVhN9bMtxXsiARxNwAs9sqfF3t7YZwKsfVFNUCmCNKDD4NGmln1Oh2bGgcK_IpDNxHkaTJwuw9TzltNxjcKDwOAGBMFOQCDsAWyEfKQgJNZA3C-pB7AupqzIBHPg",
      "vivo": true
     },
     {
      "titulo": "2.2 - Colecciones en Postman",
      "duracion": "0001-01-01T00:09:44Z",
-     "token": "-jKXEmx7oFjHTW0tOgskMMJ1uoFEXY7oYc37EIYHTFPqOjnap6a_oQb_2foAaHxN11-9P9q7M_gOJNBoQaYlZ6K2IENCaFjhf7i3E3-ZlxxunEmlqQI9tZYqDdZzmYC17bs4OY2vCg",
+     "token": "media:KDyhHJS9sp2NG2qCQ7gdQxLTmIf2VsDrV8JvIQ1HzoT4SoklXOYwd0BEL-u6v3UYXHQcJq4n2o9c2W92d37UD2BXawGo9TZdDCb1KSf7GIBFMVRcA4emE_WdtGmB1SIGw7pqHTIemA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Variables de Entorno",
      "duracion": "0001-01-01T00:06:24Z",
-     "token": "aWT64I7En9MLaGp08Cs_RuDz4XnOdXvlthnbLwTnW_XK_2Zyu8I7uc22Hh8q3jpZySC3-fRb-k1ybkvQeO486GTHhOZYmc7k8sXIeuDsKpr-XRA4VggrEwJEYa0F2Ietuni-RGYSmA",
+     "token": "media:_LZa92y5qf0tz6eUZ8H7a5xZ4lyEoCv4zS3OXufBiL_pmZciwFW0q2jlVt654R2-Ivh-4EEku_niYk93UJ88SG6blAVRHWGTWYBzfmdi9bHl0veUskAUh7rJiws-T86kr36LGPMkrA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Variables Dinámicas",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "_zQhbaQzCu1KQak1Jz_Rt1TwznFHnG7Nc3e0H_p_x5nlYFkDeupHLrbshwlbnZFdkkMtE--7eLJ7DS_MmQ6gh4nV2Tzx3R5AqAiDXaygeYnodb1JwAltuK8ZI0JLoVMWpiCtwKk51A",
+     "token": "media:5oUl8NkaBMC7XTbHYRR1F5U9BL1fchoQIK4l2PEc8LfCrNedlu4XhZNpLaVHFq9e5uGfdRX1FYyMDKu6AmV0ysgUFOTWm72oOLId4w-v1YBQQ0nSp4N6M5BoT2Rw1yUcChsEIVwfMw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Fecha y Hora",
      "duracion": "0001-01-01T00:08:50Z",
-     "token": "RwxLAzvj367yMYHxc2oMUteGak9Fdz96-Svt9QMR3PRCGq9FQADWBd0zG-O9eioieN7cCwxeiwY4rNHASWOBIUCxz1RV5q_j9brV2XgBLwavleAeVrqc8Zmktfcu9JLMGjp9ko_uSw",
+     "token": "media:TekLXACayEHGKWLkFbihAIu7d1DTRSDTgetNEH96WX3JE8cJwyg8HwIjIF4roI0A-712PAXohs2GO7ehNDkA0-5R0EiXAxBr5rR5LnMz2Aw16ZfA_JlLaoK_1cZ2EWA16avHYAfV_Q",
      "vivo": true
     },
     {
      "titulo": "2.6 - Utilidades de POSTMAN ECHO",
      "duracion": "0001-01-01T00:09:21Z",
-     "token": "thoQj6Rb00juIvLXxXeeD8_8VhHnvKYYCenWYXC1n8N4mbeWl1AzwMPSwYmnPhtg8znAMLwDAgvqP6xrmrncF8i33SV9bon_liLIjzZHH91kFKOT6HYkzA-S-ZDw69XDRsKw5LgWug",
+     "token": "media:zK1j3PRiEluc18Ss5Bbf7N3i7ztUsRlNuE1XwFAd-3Pc_CtZSGZloav-ANbg8Y4E9nqtPiHOLjsfqTWSpjMLogw6pedIobBrNf7EllNtPfvYNWtQeyiXg3AjwLk1LhHKgQ8PekCEZw",
      "vivo": true
     }
    ]
@@ -101,19 +101,19 @@
     {
      "titulo": "3.1 - Métodos de autenticación: Bas Auth",
      "duracion": "0001-01-01T00:04:47Z",
-     "token": "10mAmc3OQwo7ruArOS6GJk-RWFymgr7p_JWg0weIs_8X7l8SomtXA3a9FJrycPe2Q5FOOQXlSK0kdP_PnZS1yimYkFaY5OXMWvsYnxvWPHu-rkcitpaJxZArm004DH1sZ_JEXqBjeA",
+     "token": "media:LX6ajJYmqLrwu2PRUY811qLgc6rODe3jqf1WaRbx5bw8Cq26wpsFQmr9FmoUKPBnIDJ1z0GnwT6FKnXWGLE9vCK0HnZZ8UzIoE5PQ7U1bEZxEwivF6vx9bvu71KCOwjgpfoArKCAyw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Métodos de autenticación: Bearer JWT",
      "duracion": "0001-01-01T00:08:37Z",
-     "token": "Muab-WUkvBILWEWYAKrg917l_Sb7eEdWcFrc9EldpT_dZk9O0kfeU1-KJhaIUVoLnpu6qizz_oR7yHBWIFe_wUI-vVfKU_Z5uMaBblskZW8jbNGt8VdTVBFqGjROrCDOyu97fVV9xg",
+     "token": "media:yEso5NiKPIayt-UBECSQQ5cjT781gwhy14xJI-B_uMPpgBuVS5McfuyeS67L1E2AfKct-zWQZkglHQ5dAAyrewHcKBn4SBRD85O05mU1deIW3SzVMW1goiy6ILe5vazRYIbtKt_Log",
      "vivo": true
     },
     {
      "titulo": "3.3 - Métodos de autenticación: OAuth",
      "duracion": "0001-01-01T00:04:26Z",
-     "token": "nczRoMH23BJO4KsO7Agevuae-l-GUpkWRNNWecz2O-0R04aI2RSGhXyfTQ6447tyK8tl-zauSMUqlgXOlMiWyX_02UKiiAUTjqn3rs_aLA82QNxZzrJwqPbvqmWocdB3_nYm5VF-AQ",
+     "token": "media:F2cExBSWSwzlXq9vwrdQS-QAGyDU0E34t6HfAahCsORYKzZPuCirOZ7b4SMWPXax2CZVhNXTu5IVcDR-otYhLXwxalKf8qeGj_9RIO0cGVt0TFm2tu7AiDGYAb2icQTmiw2XPVZ5Uw",
      "vivo": true
     }
    ]
@@ -127,37 +127,37 @@
     {
      "titulo": "4.1 - Introducción a Testing en Postman",
      "duracion": "0001-01-01T00:09:40Z",
-     "token": "szrIsT-q-B7TJylDsptPqpBkQN1LMoCmSZdYeAjd805ArvJ5st8nusd6NU3CjQUhTtpnXXMlKSxxl2qpq0xIykTP2zM6p9Nf8bpo67oGd0C_3mT9drd7n0Hcx8vZwokNAFIkVpv4IQ",
+     "token": "media:SrapSnrubK-SK87i-0Gsj7J8B0csrpCSexrDPx_sjIZ_ZeejXRGy1ELKiABmqhd3ojI2fcOnMV74oQybBTWp_7lhZgmX-3LZ6oQyfxssSnrqqMjo4VrSz3jairMmhdXloau0cl3IRw",
      "vivo": true
     },
     {
      "titulo": "4.2 - Json Test",
      "duracion": "0001-01-01T00:10:17Z",
-     "token": "4_CTv_wASPEnv6F4LQKfep9GEc1OVnZnBvV1UU2WvNu730mRyq5iwxBpA8mVl6LSTLOMH03bTmANSqvoYTTOr6Za901Bg-LcS4M_oMY40yk3DDOAqlJ3UXYkpmxGDMFmAWuESOcj0Q",
+     "token": "media:tU1KAXIuwrkqjgVkynKXxUSLv2fCsJKpqJB9KQSb4zb2Ka-gQbEYpcWLCJLE4A0T8gnMfD_NvarKTj4noUgFeJekKZ0iXsRiRU29mqQU4wXazSHIYNUjCv3kkfo8AlO8wsOV2UE4-g",
      "vivo": true
     },
     {
      "titulo": "4.3 - La consola de Postman",
      "duracion": "0001-01-01T00:04:20Z",
-     "token": "qPlXAavfZo9BWvLddyUHULiifxa_KMg3I12Ti6kjnzrfvPl8r7ISIck29CPcO8letqbG383Zn99kRfgfb8Y_1igy5SNOznbNUBCDtBu7bZAl1ShwoHPFiin5XW9HqGWFj6wW-ZrdIw",
+     "token": "media:V7cnf-jSuPnZRWQ60P-sWxhRyT_Nn5Rbs8AtbWFo9HTzjjmKuXopcar9CQ3xd19KKcLQRPF5vsxlg8XuFW6BreZf7hwZd1JTvBuSdvggzvzEB6DMCeUMEDOazBnjJpfDTC2KfbFVVg",
      "vivo": true
     },
     {
      "titulo": "4.4 - Inmersión a los test de Postman",
      "duracion": "0001-01-01T00:11:13Z",
-     "token": "CsWoTzj0AGQB4SR_oEK6cy61jpIoGUl8LnyHslal-fLTGsvAlC1tyj36LiuV25_k_qxEQSNg9z7h8yFvzGsxu_JriHFImO6syhgBRdKBB8Feh-yIhqWy7icQAkHFCyTWsfQ1nQTdow",
+     "token": "media:QPLueL0CF5YbjOT6rcXA_3Fk-eT-J4_lPV4s_Gdf4R-xLjN95vSwaaJvXufTxgxU88nFLjkBaOzZWDldTncN67Z3TH2rBAe9AeI_tQbMkjg3upizp8NVTGaKg06m8z9YQwgC04lVrQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Pre-request Script vs Test",
      "duracion": "0001-01-01T00:02:39Z",
-     "token": "7IKfpZMQSvXu-dwN9yBwuZN6c3wkBBnPb2cKNKWd88Av3V4_8cgQpcM_-2PMjcJt2NKZH-Y1gO8pHUi5xaDHr7Ky3iEIztQsMLRwFiYFWSCkuz6RglofoVB8r6uD2Wn2DTGkNs6Law",
+     "token": "media:H-4t-UZUFmjdQSEDrYQCPJ5bRO2IIAbEPFv-SHVv7Lz_-nFJDIUw6rK0QCf5nX-i8P2UiTrKdr-W42fsUlikO7RIyncBNLq2bzLbnQ3qaulwcMmIVHvf0wiFZV11rufvHiIXvb2zVA",
      "vivo": true
     },
     {
      "titulo": "4.6 - Petición dentro de Pre-request Script",
      "duracion": "0001-01-01T00:20:43Z",
-     "token": "tpRHYRW0NK7Q2sxHDTGtaa1_bCBJaxwwBELxmBCF7w2rR5g6ZLngyNMPxMOw_B2vYsY3_yFvu-Fy2hcrhSy3jjXPXFWL_KeCeTk5ws9TYbymkvFcSwE4MXRZmrNkK7irivu-8FMSdw",
+     "token": "media:yOT4WIJ806lwqEqcw8WFcYe0h0I_diS-PpbXPthBGnYaT-QCh35Gx6QANIpJsGEqI3g9nzhqONP2Ui_ikIXd36ZOCZlDbNbmB5Ag_S7a7tuKNf2XxdMNOGymMRkmC0h2-VDiIhXr_A",
      "vivo": true
     }
    ]
@@ -171,31 +171,31 @@
     {
      "titulo": "5.1 - ¿Qué es Newman?",
      "duracion": "0001-01-01T00:02:47Z",
-     "token": "nLTlyY_eKLxcuhp0xpssW_0U_WO7cFCsR0PPyIagi-VMrriKDl3qgCuRPhsfAdXHCDCxVyJGmtbJBNnPCKZV3V1hqVb-k-K9VJT5Z8Zukjh_TJxNDzSJ1ypjgItuGU-YhbWhSnu7VA",
+     "token": "media:uydkRlZNKtNZ_CfnDg5I_BtljlGU4KBZlGCqyP6nxqQTAzlezzo9arqlaf6Hpr3CE5SZfI8XT1L4n230sa1MDU_wSh2GR22GzGzfdLl0CYU56d4QguPmzFPupZx7jDXxU3OaKWVg0A",
      "vivo": true
     },
     {
      "titulo": "5.2 - Instalación de Newman",
      "duracion": "0001-01-01T00:05:57Z",
-     "token": "Ybg9GYgQmz2pHRfzUcypj0qLMLuAzrDxl-ou0gZYSJZEbmDYBD48R7m-tBc4G5TIKavAkWGLFtY7gAEhckDHyVmw9J40nRfvbGsSW0j-88eY3l6ghNI-miLhV7LPAOsOPICTv1AgQw",
+     "token": "media:SoleDobd66iGu_r1xQV0bg6bZFsp26u0Xq7Fo2gEkVumqH1eGyjJYVlgkVUrRyytZBQdj1Ar0Sky5qhPMczxIjGA6-PJDxgmqzo5Ywj2x4addnlFt4qPPDTrF-gjXbxLk1BuQVdmgw",
      "vivo": true
     },
     {
      "titulo": "5.3 - Newman Primeros Pasos",
      "duracion": "0001-01-01T00:09:15Z",
-     "token": "ruGLHLnddBaCNE3MiHE1iPMu68FP5PA6PUAGQyF_cOlY08KaKI6Hry9FgGRGEDsJoQQn3071wyw6lxmrv4pf2WdcO1cxA0UxwHd5k_HTv0Ei9rXifSifWId_SbcRot2GI_hj0H-sig",
+     "token": "media:N-MHdpaZ-LCEym_sV_m5WIxNEODOv9yA_U2PWk96GDMPPMtAetTa9ZrbHB_g65Y7jaQ5NBSsYddmBgmxJb09lJLbm_EFCMA4qKJ7zDVgplq4aaMl67mohHLrr37uI8ifWzDvO9zboQ",
      "vivo": true
     },
     {
      "titulo": "5.4 - Integrando Postman y Newman",
      "duracion": "0001-01-01T00:11:46Z",
-     "token": "Kpvi28X_MTBhx0ZhHTcpy93PtBWUf1bt79EX-0NVDgz1Gc8gOiL5Gx0kGwVh-D0lA2jjwgMwbhxtpdKjmTHn4OZaUFnFOC0G-0Cb5E6Z_jkH8f9LpsQiQ7JYf_wfuAsItOocZhjuKw",
+     "token": "media:gq22Lgjq0Ub_DFEjL5h6nvHKOVUX5m6wGVL0r9mIiubYVM-JZ6TQrpJ3g0zBWmVWSbwNKz7ylos9hQB_a7nW_twem7nXZkqFGLb-JlF61cpKgnpEB9kDAFWUBbtEi4g-3bF-CVBVFg",
      "vivo": true
     },
     {
      "titulo": "5.5 - ¿htmlextra?",
      "duracion": "0001-01-01T00:14:05Z",
-     "token": "ouleGI74bJZMOkvLJr5PGhpZBa9VS9K1HKST_bHtqOZXrSF9e5SDnnVvEiIUP9GnMZhcPFmtA4EJ1TO00eHWuVXWW8L090ZFFUictD84SOeFMD4JiEAZnx2NPPONCMVMH-SYxrx4jg",
+     "token": "media:YyW79qblvLcAZOAifX6c02mH4wGzFcPTePlJPs571uVOAGtzYc5PLUo8VFxz0g1GHynBTHiGBgc37aUllM3kMPXL41GmGZHBf4dNYvE4rTzgUdBNElbzxa0-KJKsh-Z59ijG6rzU8Q",
      "vivo": true
     }
    ]
@@ -209,35 +209,36 @@
     {
      "titulo": "6.1 - ¿Qué es y por qué publicar la documentación?",
      "duracion": "0001-01-01T00:05:13Z",
-     "token": "m-I74KbISNydkAGYvUtIO_1NczQVoMltGLJ9JMiv-z_Qe3iIy1ADhZ1aQJl1tXBoOw_SuhC4u3ZhgXkpZHYr5kiPVVpFikXpwJJgx3_q-MeH3SMcNYk3WDSpEP5AIqR6TZ8CQdXwPg",
+     "token": "media:UKREpUQ7kqeK0Jmc_Y9yhzY4VzQox_nV8GRqylHAQ4ftD8ap3yLTAazVACqpm6oZWk_xyU1LU2aXmixsjyA-IrBow8y_9rBs3BH7gr9gsEZL_Hn9Lo_6jm_TL-ou7w6KdYHi6N_smw",
      "vivo": true
     },
     {
      "titulo": "6.2 - Markdown para la documentación",
      "duracion": "0001-01-01T00:12:11Z",
-     "token": "Q5CYoqVH3wOlykjdtlq4k0vlggBPZFLTVuMgQHcjMBrIbFm5oKwG1AhrJuI_603flsVmXXLcLY6KgjSc7PNLx0yEs3vKQgkJzInNZYX0-BVkI9tib_AHMXM0jusLq872IxaLUKi1Tw",
+     "token": "media:b_AdQVukJBGrsSwMDrDSzURxBkK8mGvWBt8Jmm9dJ6ImeOub9uTv3HBPcB1uS-7QpWmbnwMKq2gJQooX09cELAFgl9zBvlqIsq2OnXy7OY062lC2WubdiQMGUa2fww4gMlhHZjqaeQ",
      "vivo": true
     },
     {
      "titulo": "6.3 - Herramienta Ejemplos - Postman",
      "duracion": "0001-01-01T00:06:14Z",
-     "token": "VB8NN0Uzz1jLoGIj3VkAOy_yDqfA8r3fvWoEwZes0RiQ_AlmqQOV1hnBKaDxGRaW58jmbEuwiHKSq5c8WFltaOzVc7b_Xr4YBtda7Ir3D_v2re_2cRYXCKeC3XQEEF3bOvWT0jig_g",
+     "token": "media:1jHbfwjcgMtnGuFfqrhdFBmGfuPrUkEsHijw6RS4llLtaRUDlSoWP9QL317r-HgKotv6x1oonOHkfn9pR2sdnv36fbF9XXWfE0ws4n822VwagSIoqZDu0pywo52OpF-klinQlUtQBw",
      "vivo": true
     },
     {
      "titulo": "6.4 - Publicando la documentación",
      "duracion": "0001-01-01T00:04:27Z",
-     "token": "mbPm4S_caBCXmBQQltpJ58oMPu5K3D1R8DLubbSkHhILr2-Xxj0YcT7DjQD9N75MYdSrO6EsGfXZi-KdnJJYjBeHhF4cL4a0XOzC6ASjWdNP3Rl66lf7xaR0hh5X7Qg57qGCn-bt4w",
+     "token": "media:9r-TKtQC0y6tqRcBKYQ9YjFDFeUsaNspO9qIAXTlHmAeKyi3yKpJz_wBoYSS09RDNKMm4dS75ZC_bYPhmZAHvCRAoMU0ZOCqejoDmIvnpmTO0iUvmCiUu04BHQO4iTivsEkSCJnAqA",
      "vivo": true
     },
     {
      "titulo": "6.5 - Conclusiones y fin del curso",
      "duracion": "0001-01-01T00:01:47Z",
-     "token": "UEagMP2q9ci4dahV-eNSkhokurZ1w5iNQeV8IfaW0Aekl-620veLi1PYlaoANZm5tSViPQH2XVEUiNDbdhSzK5xTxnZGFYG9KRWwk7VUPZ4q4uHeZBeT8vYTctxdMlO33Fbng-yeVA",
+     "token": "media:tC2LO6kxgsvCDemAWP5klKjIh1N1IpRnaS7dbz4IOK8uY35oGkm60MWbKTtXa86na65U19Ge5SSqZ5lyaCFG37em-JJBL0mYoG3MJlFiYF-26zgBjP2hsu3TcPU2hq6V7hmbVZW5OA",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-08-12T10:41:25.681349Z"
+ "creado": "2021-08-12T10:41:25.681349Z",
+ "pendiente": false
 }

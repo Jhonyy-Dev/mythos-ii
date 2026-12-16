@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - ¿Qué es GitHub? Origen, propósito y funciones",
      "duracion": "0001-01-01T00:13:45Z",
-     "token": "Zkq8mykFuKF4NoR-Mvro-EWUZGaXob1LmhW261LsfnyTLs7-y_0Kh3Y1Mev_n1TpmfBTxEeMTsZTBMkjUmiMSnrwNxYzpxBDUpD6wckiOn2MQRVBUIjzohgswCFbKzXPwp5X6TeE",
+     "token": "media:IiG9aZzuqPigS0ixxIlE2I6ytZAOxYEQ0lpj9y08GLPIbCWkmO5BqZY7YLh69rCBn-doTf2JNaEfmw4vY1fzHK_EiGjEBsg0CJoGTNRuSmyZ9fRWAKIfE2CldUsIOYQWg4XCLjer",
      "vivo": true
     },
     {
      "titulo": "1.2 - Cuenta: Creación, sincronización, configuración de perfil y llaves SSH",
      "duracion": "0001-01-01T00:18:46Z",
-     "token": "Y3D0R0QnxyFwVB_ZtOyrWtmXcFty7G84a72L7NiXrofiZ1cjTfSIZqr-2fgyOezVJrfxwjnv-KYMEUoAXcPX_JQRMXsBXBHQ2_h4lYAesHv9plHs22Erj3DdWZRjJ_pxcudD609_",
+     "token": "media:fQqUAEmUOY46MJ69KhHHwC6S7aDHL6nlLPXVeLtbaAkEByiqnOTuGUpZAzQa88sueniQ1WS5G4pF75QioWGzFyHKT-mwQv4itVDfvWGt5MxJVXJ8luegC4XCLdZqaKW1brsMFxFs",
      "vivo": true
     },
     {
      "titulo": "1.3 - Buscar, colaborar y crear proyectos",
      "duracion": "0001-01-01T00:14:12Z",
-     "token": "JAzaoAyrjjeKwHJLdSuV2oQ5QYZPGgh5OPw46X3OR_QJLPuP15GaaCt9QFdoF1uOLgC-I0EA1XRINy3Tb1_CF3QHBCYY3PWqWEo5vrB5RODiwg0SWQusvDeMiaq2Iv9wnFqIvCVr",
+     "token": "media:1ssoeRVus8GVp571LgLbQQyGgCe-jXZWg0KGyuRn7CzGIg4BRHaS1wIMgVxie01qVoRRCFZYQT2C5G2vg52wlmEHIBVK9hK1HH1_7431lswGra7Ap3zqoj2aQBmY0U06U6p448Q0",
      "vivo": true
     },
     {
      "titulo": "1.4 -  Clonar proyectos",
      "duracion": "0001-01-01T00:11:51Z",
-     "token": "gbVtFmXndgWFGr_VLWYPEhsX2HlFocvjNMLc0mFvwaY7D7660djFVt-8JUt4x-0hZTn2Ho3p4G5f1yRSBmmpwz6CVlqA_Pf52PCgCJxa-dCNCX_jUb-MLQEGtFiCSI4Eyg47kKbB",
+     "token": "media:ftoaNU0EoJ6tHVCBNnCf7VVo8NB710zwkDd1lVktO4XDnnIoefODsbvh-8JQE3V-C_JafW0zcvwRXOp-qNAztUzuRMZPVg0FDia0hl8kpT67En9bSDnd7WJ5UudaFiuK-WBEST-y",
      "vivo": true
     },
     {
      "titulo": "1.5 - Contribuir a proyectos y crear forks ",
      "duracion": "0001-01-01T00:06:45Z",
-     "token": "hskFW0wUmbpFixg5vfMib7CiW3Jjf7bh1xI9FDksDH-M4sPoMB739U-SCIDiKkBsjrlxgggTuC96P24wj8oZQxPcCFjPlTHl6Vk6rU1np9K1eUR-XmQJecHxzpqdt_jP-OaXnrPz",
+     "token": "media:CUsdqY788DFaLmntv6eP-O5UbMunTYHK2gtjr2e9fy_oK2vm8Z8TxFVMtKR40wRIP3TeShUFjehWKfG2A3ZRoJHdAaK88abCPBHSyI-qP7a8rRaUiv3mLhsz8TRoG86CcAUspohI",
      "vivo": true
     },
     {
      "titulo": "1.6 - Pull Requests & Issues",
      "duracion": "0001-01-01T00:13:07Z",
-     "token": "is8Cddf-jmHj-GX7TesR5Ch83f8VxLZQK3ECjV3IKjp7KyrqnXPMuw50LPjP9d4WCeRqfwj3Qe-mfNRdGCZHhVJyuLfXZ-RsX1G7oA_55eGyyPTxJf8pkLS2fM3mE3CC2CWQubTS",
+     "token": "media:Ce1RGNqe2mZoZtQORG14iw1k3PC7NTACNB25shaMvbXsEEIL-hIQydd2T4xTq4NEctwAKPO2snZGcaVUgbxAu-CsrMl_ywWS-3EpPQd6aKD_gxs024hH-kGL2_oyqSH3zQ_AdEGk",
      "vivo": true
     }
    ]
@@ -57,41 +57,42 @@
     {
      "titulo": "2.1 - Trabajando en local y sincronizando cambios",
      "duracion": "0001-01-01T00:17:01Z",
-     "token": "9l6JNXgCSu09senkEqdLod0jLjPf5y4HH-vTr6Buhru8XhS58DqQm6dGeZN4AGHW1FpIRUUOUVd6bcQ-rUH-DxevxcI0K6HKbvMzYnr2XuUZmZtGNQSzv2pZdpPJELpDVbJD5Dut",
+     "token": "media:gFPpBrSjS3yeBLvl_g77oI3X3wmbCSpxbVpaEx_W9rl1xvAeGBJdT_J-0a9S53BEnePjhelWWTwlBKGxUeN0hmbXbFnSrzBQDLZBPXSpLfJI3ylWvLWGTctfWOR3biCmC36pyPIt",
      "vivo": true
     },
     {
      "titulo": "2.2 - Trabajando directamente en la nube con GitHub.dev",
      "duracion": "0001-01-01T00:08:34Z",
-     "token": "P1ngrYdOfoxsgfpe2fJYRUiKwqtGaD7NX-jb-RvHzo1GLb3Tc-5Ks0a-Anr9egmo4SPA5CL_Sq7NzXWVaBjMWGoOgpgOc4Zgrwupl-bqrYBTyqzStTJOa5uIy2zJ2Tff8rYaD0jc",
+     "token": "media:GHFVEeo0yspf1B1ZvpXv9LAEbG0tAhJK0cwGBqEVOLx9sL4CdoV3YhfjwrOF8V35ynhdFzr7rhqBwILAeWoecb1fsCDqGmpSAOvnk5T8KjKPdzBbLLBETpoPxjgypNLIqKkkQHda",
      "vivo": true
     },
     {
      "titulo": "2.3 - Introducción a GitHub CLI",
      "duracion": "0001-01-01T00:04:29Z",
-     "token": "fUlosI-u4eYW9rL1-xoS9vG7GfzPHnz6a3t1gYYmsl9JB3M5vsr46RXjnLEIpm-fZwOK0PvJn-XlIqkrPXnpsXCgWA3oNNI0bLu2Pop2CKdyKRpFmYGBV7a0jFpl-e9LVTFDc7O0",
+     "token": "media:xhedDYjMG96X8OCF5R5XMFK2BXMHeRmgrtzk_6C9r17KPUX0ty9DmavIRgU7gq7K9kqZKEFO0sK9mFk9QxKP2kU6yF1XDw_-IyuivbwmCndSHkHh3Gr9FTnyIUY_oSMjptjuNtHE",
      "vivo": true
     },
     {
      "titulo": "2.4 -  Comandos del CLI",
      "duracion": "0001-01-01T00:13:23Z",
-     "token": "ivJ3jAXiDf067ppLj_EjIYVdA4aTOKNBVfdJrBGnWPqa2dAzx_Z3R9yWA8ww3kGi5gppm8GPj6-FK_REmd0z_ZyboTCSvWWlGGTftda4noIic7aSdQTMfYn1tyYPkfYBogcGnJOn",
+     "token": "media:m1jqUz9f5WJ6WFbATEd9Zd5RKCtEqkMb-PpwlciAY-SPADOMVOyiGpFonfsSCIapmaajrJafE2zkWxcIiS5sFIZ1Ls2SI82OHzfXFojm3OHa2vFDifrVil5Spp6jfUsS1dWLrK5R",
      "vivo": true
     },
     {
      "titulo": "2.5 - Equipos de trabajo en GitHub",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "9ChAV8xj8ovMc94FFgv7SFiQSxsMrdaTS3tKwqtTcYWKN3zNGaLFHWn6xfXPGXMnEslrUx32pIy9yY6bIyIPeoouORCzf65fNbY3mAJK55B65IkDKYNSb7CfhzFfnUk3IZ2mNZOB",
+     "token": "media:hAWNNGSUSphj9Sa9iV1e_hJfx1VDmJ6hh5nxYIVSpy_q6w8c6n5V3RIHhi83_3L1OVP-QDuc_aUNqFLC9Qhe14C-5FssKI1RB-vQP0daSE1O8H8jKShwrBllyhEwsV_uriu0EvZY",
      "vivo": true
     },
     {
      "titulo": "2.6 - Cierre y despedida",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "zF8RXSvlHf65hZiFeR8EA3uRKxoeIGu1Z1HNvZu954v71cD5JhSpmgPbXtFuW0K3UZ72McsQu2Edowfg4rcLwyGbfaMEn1CyKg4igCb9tTEc-sa8VVbG0zdpLghEgXMHGnKPdcGd",
+     "token": "media:lxIPao0LODu0baAkzh-SFfXCJ3-BusfbkDJ-qZ6m1TqcygdRGNEZG1qTbQEo9WdiKUv_DJPnomuMAosr4U7mIzJi96b8fbA2gi-pze4phGLnOZAGmQQyCjooaUy3I3saRYoI5Mo2",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-05-02T15:54:08.63805Z"
+ "creado": "2022-05-02T15:54:08.63805Z",
+ "pendiente": false
 }

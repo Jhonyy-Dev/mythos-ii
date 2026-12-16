@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:03:38Z",
-     "token": "Gd4B2gsIANSWnJMxA3OvhvZjMDwCK1EiEpTN3qBZt1BavXw3syZQh2mnX2Dc7jNud42nGZbtY-Soza1anU4FFStBHCYLfUEzalful8BWc8et96fHDZyWKD9I9X2jS3g3lSSWOdExHnclB8s",
+     "token": "media:bW7OaVmLfNVJ4iSw61v4D9s3lTa4rhfKHoJNyHccjCQtRDpHZJ4oswCKLgz_yHAEw95aGcV8VtfDvrIKLUJhDXQN7eoG1mblYblf5c1yzh-lP2mqT_CXoWcWOVni8_c-2V_brbOSi0JL6XA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Testing en Vue y tipos de tests",
      "duracion": "0001-01-01T00:08:26Z",
-     "token": "-5Y6MYrzT1k4T3EUY5QH4Q6hqbFDMrRYrUPOcOwulMA8Mx2E93OyIQ7HBPdH9osaY2W3BvJWLlr7jH-otjY7PTyPhBXCtyNgBGg6mh_iZ40-cRPL9RxAUs_FGtNsQ8FPOUGGh-19DO7yRn4",
+     "token": "media:_cOggU4jQ1HnhcFiAKNf8JZg0sx0Uwzj6DemOVqJhYHGjdORcQEf8FxlzM6slHKy6CD5B84v892bty9jNQepl5NVhysa4QPU-kRKGDg56-c5et-WM1K3JdoOLaXWYXb6X2mbhwEK6LZXCN4",
      "vivo": true
     },
     {
      "titulo": "1.3 - Herramientas para el testing con Vue",
      "duracion": "0001-01-01T00:06:56Z",
-     "token": "uugRdYOCo4osXCDRE5Ft-xvACT0z5AmmKVWAnms0LjAwhLG69NPKk_b7scqlbtCbUAPWEKYD2RDFzUQN-kUXjOYhwjgW8UqouB4kdlxmxetzP3PpShXhhBcMKjEjwjHX16N6Hd3453iwVAo",
+     "token": "media:zZ0PnAiwfQd3uoL_XrZjFaN-cLYt9qsjY8qiD5H5vvPWebw-A-4mefQBbIRMdEqtv40uz3NffVoyBNhpNapOJ5KvmuRGpgWHl1BKsbOcbcPWuys0eoFY0wQVE1ZxQsI-Urv6XRdLlNtu1Cc",
      "vivo": true
     },
     {
      "titulo": "1.4 - Instalación de nuestro entorno de testing",
      "duracion": "0001-01-01T00:14:52Z",
-     "token": "QCREOaFZwOb5YWWBUhkM50eph2vR8yk71QtFJam4yLUnCvfmVoNnV5nJfppts8JRWxc2vJJuYkmoEvkIIEBtj3Pd7Y9-vqlZb7vLfk_EK-oeML1-MpDlChMJiU6Z_RULJlFPg9NkZP7WRzc",
+     "token": "media:JxYfgmqkBzaCshhDjmKeSeSE5FIl-JvEMJDb9HW88cD0QgQ7JGfUqAbDKecXUUxXttrCde77J6O_ydIuS0AQ7tDxZarONTIpnDIDibiWuENQzq0zK1m6ncNYooCwlJ6mp3BfvuZSms6DFLU",
      "vivo": true
     },
     {
      "titulo": "1.5 - Nuestro primer test (Parte 1)",
      "duracion": "0001-01-01T00:12:59Z",
-     "token": "rL-jP0gXeRFVrtDxpPrflfiq9uzA_CX8jcU8I1k8TgO0Zett0Xi4PM1Z0I7_QD_ygsoKXJ81BuRCxMZXL-NvSNFjLOeNK5ykI2saxqwZjaQv9WR7OCrERS17mCBv2OeSjNuYzdCj_EgtNqM",
+     "token": "media:K7SdKYYukFMBfnPBi6NRs438LkK0PWtao8Y4e9_19NzXc8e4UOIzd5S11VDfK7bQaHYr5wbu1oFXUefG5EvGRv9k-GzbXnaY5i0AQ70zFagW8k3Tk-btJG-F_D3Ab-veBjQhgBtTIi5hb9E",
      "vivo": true
     },
     {
      "titulo": "1.6 - Nuestro primer test (Parte 2)",
      "duracion": "0001-01-01T00:12:33Z",
-     "token": "UxVkY9CZJ21POppqFfko5PHfV028m30LMHq_dQP9x1pSG-dsy_qwkJbyzMBJeQl9sCm1QX5rpgiyr_SPfatzpKgunFv8wg9EwGmBi9wiYcKesxCO6_-r0eUMDMPPeQUcOYyTmSO7SU69adY",
+     "token": "media:Oe2i6Z8LKm-48ZSAXm5BlkUNg4U3feERQS-BJjgZ_-aTsf0mhvKPcfa_yxVwlECsrNUlaCaryl4maD1zDxSBpzWtzrBlzA3Z-gKsk4atQSiPaV_YrNgkHkNqEd8iCvNcNdpJQ6lVj8CRrv4",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Test Utils y Jest Framework",
      "duracion": "0001-01-01T00:08:13Z",
-     "token": "iwtEqP89FtJh6XomZ9s_IYymLsxpHSV8UF1f0wHjB3WakENo-NHtfx2KT7e8rz_z-9b31wWBlXwPIsHHIxJC4K7BTNEVeMohNoSxhuIu9QRANrr9jeGymBXCzVzOAbAiEWpVabi5en75iOI",
+     "token": "media:Ta_cNGcLjMSuXrYa9QcKa6kjELjO-XfojKUuVpsIsPNKZO6t4UAZZOFZe0inyB09ZBmb4zqCzWGJmkcTx1ReQupsxRJtSXON0MvUKgQUea_lFD4E1iJInerPrEZdSxD64oiaC0NIhsxoWSc",
      "vivo": true
     },
     {
      "titulo": "2.2 - Montar Componentes",
      "duracion": "0001-01-01T00:15:01Z",
-     "token": "InQ1aRbKNRYqcR7vTbqWVY2sGDvfBmltIA23UoB3Klq7XvR3o2BhlMOsdNQWmMGw8IlTu0UGiWKmNjiAxxjxU6uGajylMiGe0wkIVC9Tqs9ST9g_2Xd_hf4a4FH3KEL59rH26jTLLdmgas8",
+     "token": "media:dB9cHE2LFNPZnvcObTS70BwhNprcaD-k5hFy9gpOI4Tec0HpoVGREEeoAw9KMYmllvRSHkdkO1SK6H4pwiOKrtSLAAU13YJg33EHFLC3Zd45QJ0lu5T16x0PRd4Bsu4aUgtWiADvhEY4z2U",
      "vivo": true
     },
     {
      "titulo": "2.3 - Mount vs shallowMount",
      "duracion": "0001-01-01T00:04:34Z",
-     "token": "JEDO9GBrLU9c4-E-YCaKDo2hzXWZZ9wJF-s02FLWUVp8vNrpUPiFnfrDYTQ40V6VAau__RReIZ_ulABmzo82fW2leMqeZ-I7ifkcG8A_uY8LthK1P5sQ4iG-1DebC5Us7RNuukPua3LKUGI",
+     "token": "media:8O6iOT2HY6Sy5hgyxlSDvz0rQVjukUdrzMpggMTXSMqMD2PCULLMvlLDGoyjr2LkYbPQd8osFtlD0HMYEPVkkxi-me1XsLUyTrX1dhLLPZs_EK3snh4UNM-aOmekcz9fSdYeqw7wzx-TWmI",
      "vivo": true
     },
     {
      "titulo": "2.4 - Test de Propiedades",
      "duracion": "0001-01-01T00:07:52Z",
-     "token": "hoMjq_miWroAddBlPmKe0O2r3O1krzOhk6s5Hhv-Qus-u67yOziab7vRzkhNp6TiUQmsZkB3GZicE3RW4TNGdOmq7L9RC5657NWByivu-wqf6AWEvgEcYY--eFa5YsclkqUoGrt4kHuvltw",
+     "token": "media:DLzVmjniqi86AU1xynshizQQMs5cWlNNlsaa0RlfAfMfIBOuGQhpwuWDNzNdr5slwNwknXIv7MTkCCknYk4QCBd6wISrUXdbpr8OGjvFdJKeSTN4jtavfESE_0ktLmFdVzMREaSg4bq8fuE",
      "vivo": true
     },
     {
      "titulo": "2.5 - Comparadores en Vue",
      "duracion": "0001-01-01T00:19:57Z",
-     "token": "aPmGvDUSOAURReEjv75M9qW4P1RFDqG7d0hyABGr3vKGKGN_JeVOAouPM1FwHgmCTBO0H2DOj2ut6pj5hZ1d_jPt_z8e5FAo-wcnW3UCs4lwnIbTPMjdv4z49jUtpwLWqxAde6rywBerlG4",
+     "token": "media:W7JwEFxyGKB-tiziTEL13nqgLLJeP6eSsYwQcarxQFerWO_P3w17Rr-iMHIGFG1V36AIEDJQsFAW166zUKu16ZY2cSUxy2QhaCRjbtgA430eZ7e3tJlr0iA4aU_XQXIfb5TVXEL6_pKjkjc",
      "vivo": true
     },
     {
      "titulo": "2.6 - Test de Eventos",
      "duracion": "0001-01-01T00:08:24Z",
-     "token": "TXqvTy1hC679m8AeIEsOGd0K3I9OKNVtejEu4ghNk7GiS-9PaUuVVKEFRZC0IKHV8jxjnxmCV7c6uxNbdBeYE_Y3-6dcmWT-tkt57w8waPusFauITb9jXMrR2YECJdBsCYhFewK0hSM8Km4",
+     "token": "media:-SjWWqiyBprhBrbgFbdHCJ7PuE8vmgAATlNRWjj0qo10bhDYCjO644wN5KjJoD1bfuQDZNnKg_HVe9poBQT693hrg3YgmtA7l5EPcaw4eeGAmVnRtRtQ5t3b_xiubLSBtws4WRIQorwTDJ0",
      "vivo": true
     }
    ]
@@ -101,43 +101,43 @@
     {
      "titulo": "3.1 - Revision proyecto inicial",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": "8x3ms8_6d29kfsGlZwahnQGo3ZVY-l5a-B0yiYknkmUno0AOsMk2W16w0nhSCxirrmr8wJ2W8mRptWt2Pgx4vSQb2phHJ8Ab5K10vxBPNBppVTWGbqetH8A5B1Sl61QEgmqKuW9hxy29k84",
+     "token": "media:yzT23hO4qSVodRw35AK1zn83riO69T-LDwKS4_4cmBqlt-z5UCZT93C3BL4OqYd6MlV39BMSJyhAoQjfyWrJkm8ZRTBUK12_DyRnYOO9L5pQEv0ZS3FUNpUEEKJdAa0eXtMU_DLdrIQ4h1Q",
      "vivo": true
     },
     {
      "titulo": "3.2 - Integrar herramientas de Testing",
      "duracion": "0001-01-01T00:10:09Z",
-     "token": "UPi8wfGSkkzhWvomUrtexIgliKYF1D9Af0Dr7DVqs6GXZj0kwGakEH3p8veLzOHzpGaH6nER53BuxD6no0Vup0pGuduZ8fMkBHnkn0Y-C62W96vim_veUpDE8Fgtuhvn3PeQmEsKpTvnj68",
+     "token": "media:_00jsFjggtxlBtkvsihChjJVIQ7BPEkseUA7Y_Hjed_wbIAWZ2AXtSLdB87qIj-3waOMZ0VGgKTeRULhcAYLS5sswYT8wVfZk95zLYRBiMoOD6qzgGWc0EWhDa6jfvAru9HRu72kZzy34a4",
      "vivo": true
     },
     {
      "titulo": "3.3 - Crear tests para componentes básicos",
      "duracion": "0001-01-01T00:22:28Z",
-     "token": "4sgKkTDQqN8x-umXtT_2EZUULabY-LrTVDokkZnp-y82U-9wLdWEvRlloZK2jqkDtRiEcIaBLmhUZ1Mq-W4RLYDfAFCSGaD4RoRI2oNczXdb8sv_M6HNTyouQxSmgysNu26h8XMuLkWQm5M",
+     "token": "media:omZ3SoTwFinE-mVuQUT7UuwBMZvhOniViSSA3QkavTOkeaiD_Me5L-PnV7MFj3WPnaTQxLbYetvxCBZptbbTLVcGDvXdo-asXi3p7Jx5jgGc0ogvsL_jt52kjiTJFVNaHvRm8rXxezmkTJk",
      "vivo": true
     },
     {
      "titulo": "3.4 - Crear tests para componentes mas complejos",
      "duracion": "0001-01-01T00:22:52Z",
-     "token": "an8elNHgz7I-xz_rrKLY0z84GEH-5tjJO_dfadJuV2rEKy1o0niD4EiCxW6iUYltM58LxBW5N3fYcZ2y6cLjB3ZjWx5E7wRWH4hqrf-9990VmlJ9aukLR3R05O7WK8OzngXnGi0GxAXfQIE",
+     "token": "media:5KrhNvND__-AGOff4q5nu1-0Sr7_Br9Q2t3GxcKnCoG-OmX7MT8PmXHSBNcuyGJG29wa0vCUIsNvNVUXVmxyYpw-GXWeqkho9qkj6kEk045he-pHcEnGbnH9Ovt-j9p-wN1LnSUnvTBkOxA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Crear tests para routing",
      "duracion": "0001-01-01T00:22:15Z",
-     "token": "9A_JhbLXjIJNPc8UG-kWdpapdglPzvH3gmqPYjZmguJfOcbw7_hyFWdeY_hfBxQXj0oV2_NUwvUH1sANSmo2CasI4HHRntfAfdt-ui-j1d1mErmFmMGdF23EFUsAhNXr3Nq1oB6cM4oPxl8",
+     "token": "media:s7w3ErddGM0Dyt5mhVmzIxTCoKrOMwj_n8rfXqIz2Z0hE7Y_1cO7vos9GkiMJT1dvYAh9NKCfGXPJ5HtUG289P8NxXQi5B0_DVg6ij_8j7xF_Izb7Mgn7kSXwfHmNs7uaVbkCbRkNLII1WI",
      "vivo": true
     },
     {
      "titulo": "3.6 - Crear tests para peticiones ajax (Parte 1)",
      "duracion": "0001-01-01T00:20:17Z",
-     "token": "DcL8_lOgGaQmLM1u1mhG3Zr-jnspJU2kyfzQxTivQxt_ehno66MYfF8An91WcGF-9OmeONl13dq4J8FScv2UZja9UNP8l2qhJaE-qdJXAHKmNsQeLnRWXWPN41B_Vm5smDo27QFPK7rsjXs",
+     "token": "media:lLnPdk6Tumsmg5aC3v7Eo30tcxzL5UMq-AjxdlrjrImJdJs5bBlPAir4DungyBxuJEmsXWCJzWV95tx_GK68s_jNlZ4twZPsP0kFyqT9cM6QN6ngBNZAR862uyKRxpAXDC13zgZ2hQmW2mk",
      "vivo": true
     },
     {
      "titulo": "3.7 -  Crear tests para peticiones ajax (Parte 2)",
      "duracion": "0001-01-01T00:14:27Z",
-     "token": "C7CxH5McpV9GLfh6vbhEM40B0N531qLjb-7HD1gsHDa2VKVvwBK7OPLHyDADjjt-tN74UTzg9dRa91DqBFHHMGRuTSnEEUkCLd1CSbCrvIZVOqcnh993u104sBZXhIn9ISKCTBrgwD2GOEE",
+     "token": "media:_40yEXDnQxZSofZcFg4onRbJQqSbNEkQgbSL-Xo4ZhoFmWQa91B9CLD5bD1QnZJ6hYBg-dSwwqfEk9JHwVXacnOIArTM8yxLhxrwu7qIAbsj29aeGg2uknyKOJtXuwew7wEvB5euST_5THQ",
      "vivo": true
     }
    ]
@@ -151,47 +151,48 @@
     {
      "titulo": "4.1 - Integración de Tests con Vuex",
      "duracion": "0001-01-01T00:07:11Z",
-     "token": "bvWMS4W7VwvFAYK0q1D9PCJP_Eg29MnRR-bO3nO1J4JWAMuGG_fHkgN0NNTgkCS_S7H3l_HBMmfkE4eLIXud5xyMLSAiS8ThiUaO8VDY1y9doIhsE3ECkbZvmP9WtwrwG8IYtmy-MEQDZbA",
+     "token": "media:iVMLgsAs9ZUVE2g4jzDsNMgNTvZozLeM3j790lm8GRf2SpqS1IXRRcY1nF4YhSTORegBCwcURGygE92Et_gLEmRHsf8lOwA1bV2GOb7tD-7U-ZK8PiTNbDAsao4WVlKTq-rreH5AsvAZ4lo",
      "vivo": true
     },
     {
      "titulo": "4.2 - Crear tests para getters",
      "duracion": "0001-01-01T00:17:58Z",
-     "token": "YkKbmR_dsXTQNIZxt8Y0grAA1p4G-Nlv6-Ib7S4IAfvrMKUjB7fuwqlaQdp-TXjoNo7tNspwet2Pjo1mUJPXlWm_8rpY_zmxLhR-iYsJmVbhHWO-2aD4ab2x7SnPSoDw9aR4h6fB2QpHCQY",
+     "token": "media:j1TGou6uD_M59_kOhEYEXHM2gVm4TCgOUMvsiFx_hypLILzaQ9uEc-QlfhAHVcdls_IHhtYi8CqfadkZfeotYhm7vJuoJQPhdyrsCxEb7xhDB6uUicQfBkyYzS_cGsTmZuWlShaDequN_yk",
      "vivo": true
     },
     {
      "titulo": "4.3 - Crear tests para mutations",
      "duracion": "0001-01-01T00:10:53Z",
-     "token": "uCqdBs_vEAw96BRcvIwqdZ8mCSI4sGGbMmaBfI3zdCcaiBdwXnqzkNyys8eMISvQJWhWqtnBIY3fW3NeHHzv_m7WUEkktz2Rzm-CFWO4WyabnuOmD6JOwVh9tEh-v2EKPdG8Ckl0sqPxjKg",
+     "token": "media:rlHsRgXfXyf0PupdM-bYQMHKF-pQy5CKPnDAdfeo9DKbD932aIIlsbrXdpE2xNaOsqaU91czESch9bYm2MhMqAmWBmUsai53-X3SKvYiYWZtUari3GjnCAVuvOUTa6gAbUdzqxlIbpC5taw",
      "vivo": true
     },
     {
      "titulo": "4.4 - Crear tests para actions",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "ahYuNmFo2WZg6s7tQ326ompvPUcnMOoD2YZaE70xV6wYGEyUcoYMilgIbNp6rdGLklIvmLp5QxcfGgWdoSOWlrbLmBl9xhS8PCZEDHrzKXxf8f-GoggFrXi2F3E8qtjMmn8p7VfbiUX1KdE",
+     "token": "media:bIz4i-JUXNZmJykILa24xRl8TiTBiuFil3Ocab-yC3XqXaXm6VkFa0o8E5gBu4ueGYTSXbD6VPngRaeCR2GmqbBsIuSQVcBsTUv6qZ0ngJ5Z3vO9B-JHKda5uN-DX3pfTs8Xb2mpzAdqdNY",
      "vivo": true
     },
     {
      "titulo": "4.5 - Crear tests para Composable functions",
      "duracion": "0001-01-01T00:21:55Z",
-     "token": "wyqS4i051NWschusNjmRq4aJ1spKpwAdK7npRMcMxO0gPCd3SrUF7QIujaQWTpTyMIPCDJs7utaY4uJHOT0GjvnoWrEH7Us0bLy9d1RLdyi_arWlOB46NrjrNgaQBvjuX94DWwNX9pJJt8U",
+     "token": "media:wSRYhVpfryQyjbMAycv__-oTIrTXkySRj6I3_pjDVcxUkZOzpS18NiZ44jHvEgO3eW-E9PkDhgI_sNEzhsXES773Q1K9L0-K5DBXx3WDzqlkPSXgUx-ECMi_UJuti5BAHg814WSzbKUwAmU",
      "vivo": true
     },
     {
      "titulo": "4.6 - Configurar husky para automatizar los tests",
      "duracion": "0001-01-01T00:09:23Z",
-     "token": "IAZH47__K5qHKK245uvlXv2QSS9SONr-7TMTG77nvSQr0pDKKcXOliENrV0B0p3d8GKKTQjZw4Q1pkeHugY0NxrxRSA7W_4T-At1c-9Uwf0temIYOXpsXnoODOj9bw3x7mcObOo5mLPLSs4",
+     "token": "media:0yTUpvQcF4rB2djZYBguzJgHs0P42jYGPgzWYQX-aK-8MXHa_USri1UXplmFaSauD5I_fKkue8IlmwQBvzNneiXvOcfLKb9WSylUjALiM0QilLQMxEg6wwR5OuHjNd_wqwTJ-G7DOtXVF1Y",
      "vivo": true
     },
     {
      "titulo": "4.7 - Coverage y Despedida",
      "duracion": "0001-01-01T00:08:36Z",
-     "token": "UBvS4HVUp6zaog5DpADEepClG_20mpjmcJPuOegwmt4GXVpDukmUnT0bd-RyYzWyApI1jp-3fK2qWIpIvlSMY6YMuhbnQBEKNUCiBKk2oGmeDLV0TRPQDHDgZS7UDDDiwUwQbWqc-1BpoQM",
+     "token": "media:gjzfvusF66JRdCO_jbLK-PfodxaIxo4D1jnRWCH973bUDWSULfZ4k3k3e_3bcLGqemsypI4f6qPOavri74G9ZLi5PaLTik4f3NSV0DVTo79XIPmYSFZ0TMFDaC5t4-Ezo9BZpzWb1QBDjwE",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-01-18T21:33:17.86765Z"
+ "creado": "2022-01-18T21:33:17.86765Z",
+ "pendiente": false
 }

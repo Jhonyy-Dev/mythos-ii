@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida y configuración del entorno en .NET 10",
      "duracion": "0001-01-01T00:10:01Z",
-     "token": "msY_2loYYVtjPT1MgTPfwGPLwoTVHPfDYCeVPnAFipSBUOuJOqn0PeL6bFwdAJD7mr1xtv1gbhTXXrl72m--I81vpoaVWax75UJsdVEiVQG7-XaPwtHqYRqRgghWt3KM54VSDI6mGouc",
+     "token": "media:ucgCZ3n4YfxTOs7AexGkXwk83_kPJpQAFSWvjYq_NYJ5AdkT4FZLjTvvZrl_j5IOHXGMVgDLgsOTMB1ZWyLiuCDYT8klpY2wniJY7o1sh_qvEhIW-EmQbjBW51D3HH7y87p-FWfHDc4A",
      "vivo": true
     },
     {
      "titulo": "1.2 - Instalación y Validación de Entornos con Claude Code ",
      "duracion": "0001-01-01T00:04:26Z",
-     "token": "n6vCxKr4IbF4SG_gkpj0lUgy0nG9zcuSXMfwY-QLNcM6K11T0KqJh2GkdCn-qJH4PPLXARMn91RFeK-nYlMPSWCe-MO7m7yL_os7dIUOCh-PFSXaZhRlyAUMEADs1RpJ9itRVnqbFnPw",
+     "token": "media:AQ0T5eXEEhU3AEhbLEn-NUgcdUxDR0DJFqc6UMMEp5BP4Yovs5mR9MYv24fffRVUI_EO4j_4vPlI6NuPszZicxgFvMgdTRtYDZYLfyvMNFxGx4aDPPUKVEz5W9y2mj2X4j4myLvQxuLm",
      "vivo": true
     },
     {
      "titulo": "1.3 - NET 10 y la linea de comandos dotnet (CLI)",
      "duracion": "0001-01-01T00:09:51Z",
-     "token": "9EZeh2pePuRhQxvJsSV7NLInxrasK1JXjBLDwy-xcRYEEbBjl68CuZL7QCJf_uWOoSdcNcT6FulVOrlG67nZ70Fsit4Fo_zw3xmklWVR_jD6dEpFyAy9HvWrOcWUQaGg4S8GK_XsqDIJ",
+     "token": "media:JF4Vxzm-zQwfmf9iNdY3Nb2z7MGCNuKBLNny0AV8n_Jlq7Egc1W2VI6ZRaEihAxWm0EBKOUzQe3F315Owc_9WQm-DkHLjZZflBSxaBffgoP1DxeMTINp4O-7bM1yrxhP0dbkL1EYZmfo",
      "vivo": true
     },
     {
      "titulo": "1.4 -  Linea de comandos dotnet (CLI)",
      "duracion": "0001-01-01T00:08:24Z",
-     "token": "IFXUVOoQhNR7QO5pxueUufdunu7h2CR-nL7N2QSKbEdJZGCTJZZHq-hkPmxWGM5I3ZboriGudp2fCT5gFMMDhP_W8jOWNIZCDnZ_oZri58FZshy79PdCu633VCb77HKxQpk3eL0oK5GT",
+     "token": "media:CJ3ldeuAxDV6KeciOi1tfS6YJNM6uFihalyad3iSG5H9OkpJns4Wk8STKy5E-FSmiOhbusitpc8QVac7qwaVbY1Mg7o2AYcZ3JVXKLlIrW0EkBrEs3ZZC-_PSX0Me1AK9ZpIov0dAHmQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Pair Programming con Claude Code",
      "duracion": "0001-01-01T00:10:42Z",
-     "token": "0L1iWPKWF0nOFjo_HXdESPclWJUyNnKh0E5ceWYLFfyx5YPIqXDByEQjgG8olzv1mtLhI94vOpdEteOpxMR0uH3wKCb_w6MTrB3JN-EDb5XaUcqXmzU9dpwRG8AfhVVseNL9vzcVaBcX",
+     "token": "media:uaEtZw4rHVQRCEpVwFN5XZCaArA8WccZTmJbavrM2QQE_kt3g9dH93x5GZoIj9U599--NvoSSIeD4R3SN9OCQ_pzlkmpRDNbi2u22fupX3zX9uQ9fR3DMC-LXnU4jKq0q0T7OD8H2qfF",
      "vivo": true
     },
     {
      "titulo": "1.6  - C# 14: Nuevas Características",
      "duracion": "0001-01-01T00:08:22Z",
-     "token": "3utCFNZTr4ao2aU9nqSsrHXXm6P37CwhjwK4wMuX2hgRbsYiTPcITZSBx-ZbYqEX6t4U4J7gg5AGh4PWr9DtwtzNAgIBsdgpjsKqHTmgcCDuWNJGRYFS2wy3c4fB-iI72c83Hquzoghw",
+     "token": "media:-5emTDZaR3cX1K9LmObXNUzXoIFXcCWCLgnSTXrgFUpLWnfccDkSaECvMs4f6OtX6ZjISlPpu-dExOOhoJq1hKqQrbQSWIHA5ZgKtGxQjNie9hpIH5dYY3KJ7_aIgtYdIGTRdrJaaU_K",
      "vivo": true
     },
     {
      "titulo": "1.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:14Z",
-     "token": "ycPJKKl2FRmJxxdgYzUn8FSVOpfATI7aZ-yXxbfWyxSxPIAycV2gI8uXNpSL0dmRfYD6MazTkXbRalmUjS69amxh6FHaU0r7XEx4zFEr4hHu2RQvi3byehVZa-h2elBxALXqZ8q3ne_6",
+     "token": "media:G5uzyIDsWiqwwtEf5zZrbuk64RIw3Kq2VkTDT1TtiW5QPZwjcsB28mml4Jd-vkZnh0yj0Ftn1HlGDXldFrcPf_jobVriRWTuQHon0G0Tv0ZzrMstM3grBOdVjcRSHybCLibQwD54Fbc_",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - Minimal APIs y su arquitectura",
      "duracion": "0001-01-01T00:10:46Z",
-     "token": "_rRKqxPX6-s5utFHwnA1vs1IGkdwrkJwUMOxgzZGXxB_DVNUpVN8vpVGLGld8IaYiyKwd6Y_AAg4t6vlC0eiU94sInxVJitiN56R0mjPcsasprqbq0vC6wHY8EibMxqQjTEUnhY0Dkkl",
+     "token": "media:Cc8rurzUVffvgRPXvM6oc3H9A-ciLZDp8o8zN-QZWJ9AoFTahfOpV5_w_Z-RJ0PDQQPJSyCLh1eXQwGJl0I8umjbbFl7LdeBWmh8ZHqmcLQoeJdTz5wZj6DHjS7DXE6cAiLk5b1ezoew",
      "vivo": true
     },
     {
      "titulo": "2.2 - CRUD Completo: Endpoints, DTOs y Mappers",
      "duracion": "0001-01-01T00:09:48Z",
-     "token": "iUz0t_N1EGuPT-4FqQxIs5P_Gs1Vo8hZQOc5buuU0BYe4FciXNj7CQVEvvHLCsWlLjYjR6ShnufJnWHmySclhRkdRIpd-ubIVVHALOkcg4RQfOveRGs2UomDz754xJCmrjep6p9Nx8QY",
+     "token": "media:yAJ5oufArxwC1j0IHKKgEUHl_BSZKbx0JgGk1m-yaKLnEM51Hy60l9vROXVt9PZuxsTgBHqTxPliJxoDMXKfpsL0JoGqVXIYbxcLtG3DfYCeHqFYbI4jBGp5KPIYBmfQLW8iiwJl3hNh",
      "vivo": true
     },
     {
      "titulo": "2.3 -  Middleware's y Endpoint filters",
      "duracion": "0001-01-01T00:06:17Z",
-     "token": "FoVbzdMiZB3qGw76fAgAiVA5jPOr5AYPx2myCHhgeuwF02kbR4PDqaehmUIaKEx-eDBagYUBGmbZF4FewMSSGUdAvURHnI4fJQZkulqeciTMmn3Saj9MsVdJVzpin2plP7FMv-lN2qiM",
+     "token": "media:2T0W5Gn2MlPM5hmSWfxjmglbvq9ZbmpSpYpevLA1gJb2QluzAzR5mThAzEn9E8ktj0iUwmzDFucQbphtQ5f813aGKARExKJi60TJE_eEoudNY1f928kbYQP7Qf1m3cRmBOdW2g-s6I50",
      "vivo": true
     },
     {
      "titulo": "2.4 - Validación, manejo de errores, y OpenAPI 3.1",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "Bb95qIw-db198YV0ck-HxsHsW_2sFTpVseampOU7NC4OUtBnNgFZ30EKnt1gyLXfw4tIRrMkYnAhGzKsreuKj3UZyfV0jSL7sXCGgU59RuSyTu_mc1ZmeoMc7X4RepyQq4gUn9co1dez",
+     "token": "media:9sWQvnvve6Mkh74ECSYUJmPZgbaehT0XDTDSbwxOpi3teHU_piGaVIv-Lx48Uxh6OOButYUTVC1oWRIZ_VBOoT5H8gMbzIagXojL5rk7gyCIWuKyknhwf-xgiQxh3KXlVmV5WQPvMB9K",
      "vivo": true
     },
     {
      "titulo": "2.5 - Revisión y demo del flujo completo",
      "duracion": "0001-01-01T00:06:10Z",
-     "token": "xCQt5c292pHe5OcJ8orrQmukt6vxCEiA8ELJEqTp7ActGnwJsaSFN10UsO83u0UMuRKlUTGFcSqvg3ridQXFwNOGhZkNgKBJgNK1Xo5eoDs-zCBKcpA7aZyopFwdM-ERyoVsdGpMpSed",
+     "token": "media:gVQgPtyQwWwurN3ISueLXfRQmqHjsRVCFqHPux2qKYgJcnh9qxwSc9o9qu0GCeK4jg9cawNcSjL8ZYvoza3MvWyhOrOJycgxEBjPOZyZw85lag4GRT5LIdFuY-FhmzQCDbaxlTuNPCdZ",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:32Z",
-     "token": "Rg7kfNSO0JDuBslT9oIe73OMlO0F5yr9a2-bZpdv1i5y0ZX2dg-j6joLu1gnit2a3GtPfTr4gobzfKWpEUXE1X-f1Tv9Zxgw2E3zBtP__KZGSDx5_g1ik5L9xsqtZa0m4LSG8vTgWVy3",
+     "token": "media:UMqj4IV0AEzMN4cS0fPLcS_wkjrcd3sMc0M2GxZYfOzT4kOS1cRTiAiqbOyT0cbY5eDXT6ZXndlSrFmYQ8LgyE66IIA76eFWfYvfPkiekZ0L6Z3xsgmCNOrSri7_5DjlhnZF_rwZqp3q",
      "vivo": true
     }
    ]
@@ -107,37 +107,37 @@
     {
      "titulo": "3.1 - Render modes e interactividad en Blazor con .NET 10",
      "duracion": "0001-01-01T00:10:22Z",
-     "token": "o9_CNkWcGcooMSuTiRgOHXF8yeF1lL83TQDZPTDFgLuQSsqnRLQA9hTmv59rwdnRQE5jFUlV8ohJHD_I4TZBMlJLKUyMcDs37alV6JSjlbkobGBoxlwk0RrHnE8tyb_8ZLcUzpqIhEWg",
+     "token": "media:R0MZhYqXfJ53BZw_zgL_aqfG7GinkZnuQ4sLU6NACwijnbNy4dDp-TEjrwaf_KV5rlCaqNSvSAbuFoEAC4mYNSbR3aUZ9yDRe_p_-_k8-xBFOQXD37fwy70aztAu5on0ozdGD_DUCAvC",
      "vivo": true
     },
     {
      "titulo": "3.2 - Componentes y Routing ",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "MLHr0PZWP8OX-kDzTtwifXbqEKBBsM1RBoH22X_SPEyiEp1pENAFxNakG_KL82hRR2VL7o9HbfukWxX2SwvdfkGJtbJY2ODWmRF7kEAk7sqZm290qH-e228GJIPrHoZ95JzxToUoQGys",
+     "token": "media:aGFR1FOvOruAD1MB3AIl9KVNbCYRAFxEI4wMrWnvWTF2D6TxjMAow7PZyseQ6Uaz0uss_6FFveluBjtnzFVBtHVK9c4Z-eo7sAs_F8KeP5-95mw3oXFo-Gpl_yKdK5u-FRLllm0yDCMS",
      "vivo": true
     },
     {
      "titulo": "3.3 - Streaming Rendering y SignalR",
      "duracion": "0001-01-01T00:10:11Z",
-     "token": "GUG-EabG1Zm4032fSsTb3xv5mduF7Lq233rXHk_7A5AhmvYSkTp7-LUtxQfSalzrzcuc_b8iMRBOmkbJhHSV3pocLDU3vF3nv4S7SWKyqSVE8krtdeB8sTZhlrFBgRt87tvtn5eMfVGl",
+     "token": "media:CWmpfbHq8pVclLlepHFfCGiAa8n46mpwPi5RsM9r3PUudOO5RpGD_VQojvImRNmxORSMvF6xBEmiAlz3yeU02Eh_vyc1uTagwBn1tAjZe2Qn9IrI8yaXxuBi9F9g7JJve5-RprgTGxFE",
      "vivo": true
     },
     {
      "titulo": "3.4 - Consumir APIs REST desde blazor",
      "duracion": "0001-01-01T00:07:49Z",
-     "token": "3qHzcctLJM4jETta0a_ygLNHPIihN3RoQTIab-s1a225gXylmFf41urbBF8-DUHtWBUrfpQl6itJD7IYt3rMKUAll8xx3TSfG3EGDRMeeSQD6F5iPmwL8bmJikso0s8_4v2C0ktI7j2K",
+     "token": "media:Zn-e7cd10MUEbPQ_x27xsxl2iM-imcjEe3IZ9ulGVKnIqgurYWXsBoE1Nger16Ok5LAD7sKiFfvJEexcszVgF7V09HONDWlGnDomFgo2b02qmPz_ThJTSrnOb6wD3q0PctHv04F-7LgL",
      "vivo": true
     },
     {
      "titulo": "3.5 - Revisión y demo del flujo completo",
      "duracion": "0001-01-01T00:06:17Z",
-     "token": "oPkbOXVm7x8p03yvgThtSqd7LtU0knUEwfJPInzt1JDGQqNxEg6RGOJLmQwCyhPJqXIElyzyn_5McOPfxrVu820Zkrf15siXv7KFP4b4VV4N5lmZ6k3NVRN8z52ENTL66_h0zPqYv6kO",
+     "token": "media:rBCf1izzE_ByiSMpRcxHzfTGIH8vsStt4xdb9CG9nsaxs0234JQ2NmlYcWqhhwHzc41vgnPvpDBJVGIUcaRUWOeDmQR6UwY_TzEHaApO6bObHLQrzMnRaxBlftXfyh-k6jLnsEYQtuUN",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:07:43Z",
-     "token": "H-g1-MVwTYLCD7e-xw4djv1JET97d7CXywkI1WlICNI9T_P9_Y_d-BE8H7MeBwLRbjDU4DQzoLo23vQfpqXsiW8LTdVDVamz90BeJhmovBEDVqoYy92mgA9l3cn6eaD7ywjI6QmmInHg",
+     "token": "media:Oz9tpPbHT8MnqG0nmzFfAuBHQTCJxA9B39LwxKqKUFNxM9HS6NhOWBRadzrK8kdxzsQDos-WPVUtQY3VzU--V4_olRoCOuhqYcdU6dJzvFXpzhSdZsRGeQlzqW6ucb7Z2glKi2NG4IJc",
      "vivo": true
     }
    ]
@@ -151,47 +151,48 @@
     {
      "titulo": "4.1 - Configuracion inicial de EF Core 10 y DbContext",
      "duracion": "0001-01-01T00:10:04Z",
-     "token": "0t3a12D-iKM5su4HZ50OJaCt34q_1q8i_znDz85iA_WRQVSUQJQzUYkvTPapObv_gAVGNvGotGVhy_wkzu-MY-Bh7HJyegFRDwC-JVWxE4gRF2veambcOeqKFBOEMFDK8T67wmxgxz_w",
+     "token": "media:B1LuQou6qGp-mjwli25voc9QxQ5AoARvDwTJ2nSYIU1Pwo4txu2g0vb8qL0FBqGwyZz2Tguv6vTZX0UOmPooanDBvJ6x7XFQvEDp1pm1obzrcqOueYt8g8bLceUhw1LJvntypH1B4oI_",
      "vivo": true
     },
     {
      "titulo": "4.2 - Estructura de Datos para Aplicaciones de Chat",
      "duracion": "0001-01-01T00:03:59Z",
-     "token": "1FtMkswwjGjdNkAaDWJb1AQ0nlAMwB5b0QDg3ytbqEarIpFK6UKPxUFaWhZZuCx7hc0CMqkIrpuzBFUQgyP8xnywSld0HYkN0uyguYnnBT_TvGkoYtdwswXpyR8vQFZ58EsbnBo1AWTX",
+     "token": "media:xJJ60dgg4XwXmznqPrB0Y0PnI0qedBKHnAAnlihaKyM_x85-t2zdrLdqk3bUMYuuUkeLYk1vRgwBK4CocedUkLHhXgdcCArlKGqSyQQgKLkyqhJZ9C5Sb-2yAAv4HpE7jPXAoNhtn74E",
      "vivo": true
     },
     {
      "titulo": "4.3 - Modelos, Entities y Migrations",
      "duracion": "0001-01-01T00:06:43Z",
-     "token": "MtP6WEg7nwz6E7XfFM54gPNV508lDc8GUEe37OWo-hLFT5SanfAF-IwxnJArtMJ-mXzDutb7ALAAbnhoC6D_FWDQImxkL6OJbjK7_LU_Z3ip_K8yVm6jEyQLFeo0KuQiKePawRqQuk7j",
+     "token": "media:qEhzTYaxsjZ1f8fOzKaDQgvHl68Gc1pPWtx5v1baQ3THEX3ap1WnMeI1RpSGaxyjeh0WDAeHVTrnrDAelWa2sPgKaEcAJkDKNX2JV0ocFdYaE8VDs_a1xFIxE9du8jEpYTDJpSZcPX6z",
      "vivo": true
     },
     {
      "titulo": "4.4 - CRUD Operations y Repositories",
      "duracion": "0001-01-01T00:08:25Z",
-     "token": "DNk4Zo8OxkoM-ry0lWZHmpr9KEzULYjC9hrFYaboE2Dv9AOASuuuLEAmHwNVbUio_i52EBDtbRHlW6qh5iOEfkBXZK_WziObdKNm_BlwmaIh9CQIr_ZrlNqrK8wm4oGboq9cs-qFhdkG",
+     "token": "media:jVUWDkSZ6o8vdgp07T6g7aiqlI8U6kgh73-Mv1cQ5Siayj3HbvufkfmT8sd9cVY7WPuCKU2ajcXejW5NsWU-WYFLs9Wnle3y1SOsBR_E-oszQrB2TdEtYASIUncIvbpZsgaVghJDHzZJ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Relaciones y consultas Avanzadas",
      "duracion": "0001-01-01T00:07:15Z",
-     "token": "OQCgINar30eTJxCjeKOyDr_U_G9mwvaiwvViXLn3Synou53dqgk8LLK1kpzu2f31qfoSLctgHSk-XrR38Ry-MvXSrXbWYHUaG58bqrFVZZZqhX-jrha1hUq_tKjHCmscQ2rBOC4o9ggq",
+     "token": "media:Kkujohg8_E0wEw2rf-3o8E0vSddaHrmLRRPRGC0ajbcE7JVhmqpekD-cMXsBumT6Y1kkFgEzWLE4d01IyVRMHpeW6rEXnnBFtogINHdfh7D_9Iaid0VXzu18NjghnirO-n7rUzEb5j0K",
      "vivo": true
     },
     {
      "titulo": "4.6 - Revisión y demo del flujo completo ",
      "duracion": "0001-01-01T00:08:48Z",
-     "token": "oj0PYFwMTWvqpOBJCyoLD93d2j84kwNssLmp80HhQc0toRrtDOCq4sY4Xcb8NbzkP7GPDOKhI5_-PweadKMtNpjSl8BTa4YItCio_3glm_t9lLo478kX19fQcSTZ8klhSt8Nv6gGOWmu",
+     "token": "media:Jw1dkiMCM70GHH04VoOaQtTUztaXXrQa731pkhH6DW2Bb36zMtC8wSwycPaa1e-tNe7L365cF7EZYv9MyWsnQvqYaChDtBDNkB1LYVFNoTcj18x4Nld47J6lgoDe92dliUo3AH3Ol81y",
      "vivo": true
     },
     {
      "titulo": "4.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:08:05Z",
-     "token": "Xs8cydknlVjc0A_Ekre5INA7s9_bWcNEvpH9T4LfyzbSHLERTyZSbaw8F8FzuNapoZ8Qid0orxGZonGR8Xz77sQ_guYNnf9TAdiRsagUj-UJRRrAjDbqm9Z-oOvQw5KT9bpXE0x73ZNW",
+     "token": "media:fhzHWSUKAYapxNdY_zoDcrVhE9VoSdo65rtA2QcUviPBc33scfgtb9ZA--EQa9TOcL5FWO2lNFnEYNxPD9S3G9j03yzHnjTjwICCdW5_FBq_kd7wltFo0NIZUqjPZ4uQI8XFJLIA1JCS",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-01-28T12:40:40.67081Z"
+ "creado": "2026-01-28T12:40:40.67081Z",
+ "pendiente": false
 }

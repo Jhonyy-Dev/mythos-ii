@@ -13,19 +13,19 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:03:52Z",
-     "token": "c_X4Y5B61CroKZr8b1RgUCBC5q0s98trQmmO9ChADncGFvGy-Vy1O7h_H1BIJsccAuIaLberqCr0kU8LRSbrT9_F6VkyYxXxu9OWvtq3nu3b-p_YoLAxTPcJPyUAWktJzznX",
+     "token": "media:XtExXLXFzX8S58GSoLvoWaGYcfGzau7-gyus78EeiXVd--y57P_4HSJt31ulhl9rH-i0jRShu1P-dazJZepcR3_0HRXIKG7qATDlF-NZWmhb8ulwPFHtJbXPpmADRymDr5KO",
      "vivo": true
     },
     {
      "titulo": "1.2 - Introducción a YAML",
      "duracion": "0001-01-01T00:13:19Z",
-     "token": "k4FZ_zlLH6w84lBDkA60EuReSqwRZ9rdJPDCmV4D8DfLZ9_dk7jmPTPL9b-gqbTbc0xCfBTV2X_U3qnKzOiAL9vZvrRQ7VL2LUXpRCFsdpnfgNVXo9vNXo8xMZb8jbCFHfAe",
+     "token": "media:GciXsMtLHiGWwC5cjXYXY1dxCArUgmO94O5FW4fuKRgGnrwn00MiMT2_9NuPfaZXi-mNRQcpqoDMNoZ1_CClQRxQRUDFpl02vwQAfreNdhURa3i5k_GT3Dhnj5OXfQBMPEH-",
      "vivo": true
     },
     {
      "titulo": "1.3 - Introducción a JSON",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "5nZW8MzdCgJ4uZe5essPEjTOIuzSYpdpNdXZ3nH8izERkFeDIIj3CdMFsalje92LEUNr4JZrV3nFZnllnxK3b5Ea41SKMpv_76pUFVjoroi2U6qpM5E6VHXGpWjnnHJcr3oz",
+     "token": "media:WapNIDGljAl-s9xSOlKomZtyr-VtvODUNzOsxVJfO5YaFlydoT-IctRhh9AUv_V8MRv_6dNO_VBLH1E840NcTWN9cYfIJr_5UbqUWl_9P-4GJdTFGn2aJbmbKiKK9clj69aR",
      "vivo": true
     }
    ]
@@ -39,43 +39,43 @@
     {
      "titulo": "2.1 - ¿Qué son las Identity Policies?",
      "duracion": "0001-01-01T00:10:41Z",
-     "token": "FkZ9k4aMg2Wy8-zMpb3_Rpg4DV16jwCq3Kx2frN-Kts3ObYH1H72dc_RCkDkoq0Ma7unbhtMgnAYkuNQ4liTgUmmnlvTqaA7AaYDTojViloh7ToDasZqJgGz-Qv6fYdFk9Bu",
+     "token": "media:KlSikUjY-tYgu5MbBz4w1dyiOm3ShrdlltiEnVlysS00QtGH5DyiEbPY5i40zOqTxic-RVKY8W31rjtULzeyLmlgpREA7vZyHgzslS6NtypYxLeJrcC-bWyVG2a4ODtF_zVj",
      "vivo": true
     },
     {
      "titulo": "2.2 - ¿Qué son las ARNs?",
      "duracion": "0001-01-01T00:01:45Z",
-     "token": "r1VixmqQuYhiJvZpeqlsynnqK_v1hT8XTYeYAQWEv433a-vxYw2q2NBcTbKsC6M8YKmyQtn0Kia5IAPPPB8Xdj5cSMqVOtZc1c-FG7fG5DLO0ToUWstHYJATD5GYkRVKcDNW",
+     "token": "media:-1pXwmIGULOaSUsoDyt2DqmxCTCqmH9aDwuNcI4iazoo8meihvkYHY28EV4e8Fv-ucEORftUf0bHjfJou88sejkcVAv_UZ3ydznfK80U2jU5EM9zaG4gIltpaHGApfyw5a6P",
      "vivo": true
     },
     {
      "titulo": "2.3 - Delegando permisos IAM",
      "duracion": "0001-01-01T00:11:56Z",
-     "token": "IIa2c87cgTwMMx02UHL3UBjSB89Orm5uIVt4RVg4YcVjKYN7UXpBuiEL68Wtc1lPIEO9rODH6_2zVYcJAPRmzZ8LDYFuKWoV3h2rRr6Ce0zBYBryCj_2_IqD5dHdw8YKm_vz",
+     "token": "media:NkwiPqOJ-buS11MNovAZ6hKAkW70w9PhkgM2-yx-ZoMUh5A_Lqv0UxcBI0MOwuatL_Gawf9hG0qwS34wUFnj-IzXFSam8tGmdtUfGKvcqlbNe2lu9YFyzMnx2u_iV_e-j69I",
      "vivo": true
     },
     {
      "titulo": "2.4 - ¿Qué son los IAM Roles?",
      "duracion": "0001-01-01T00:03:24Z",
-     "token": "icJTcVFnY8deIP2Ac8D8ucbz-g_QiuchMQ-7RoksqzqmD7dIC6ah92GB_Lk1UTX3d2W9NVTczIqfd-CBZ3DL_E67Gc013bNXlglIPg9K7MrKiGudB8EqcnMy3tKUdIqd8czq",
+     "token": "media:rclU4wmaEnJrXvmmziVUdfkenjs3uqsywiT5oRRJNbV6b4Qw-xQniTnT5KLScLklSVORUt64GwHPj6DCsK-TioDjbTjJb1CeCpXmjMCiClXZjf4vkPhVLr8M0B-ww0lDk2Pq",
      "vivo": true
     },
     {
      "titulo": "2.5 - IAM Roles: Casos de uso (Parte 1)",
      "duracion": "0001-01-01T00:17:18Z",
-     "token": "DGg_FCRxQM9QxSZ9Hmfx5Zxu6d451JDyd8nkV9x3HDNBxCXNzJknC2LKJyNz9iEJOsvM9Oo-t4teCmVT_-wEtCOw5g0M80ul7uNXec5NzSUTJf7FKJuQw0hZSctQVVLs5jIX",
+     "token": "media:KBjgZhFfe2qihK_HkwDhi8VxhgpUwKo4CoXDpu2y8DNSTk0WASllaAUNyF5FlOfOjZCn86j_bgD7qeDofvgb4Fjt1uiac7ssF8d28-kcTSF71sjMxVccdAoESkgKzn_S8zKg",
      "vivo": true
     },
     {
      "titulo": "2.6 - IAM Roles: Casos de uso (Parte 2)",
      "duracion": "0001-01-01T00:20:16Z",
-     "token": "SH8pJBmNTRjwWQJK0MhJu9NVSfui0w5w2FGN8Y0O_n0k_suFfRmdKmbes6R4swLIjFtm-sQCvZKjlUlcChutBIdaomdU2FLDNgiBmQL1gE7XSQ2W-KIIXyGvoyHguyUbJQiu",
+     "token": "media:Z79AP40CLGIEYzLrgQsWUhA_JmAn8OTbNiK3Y2Wht4BF8TQeQZ3m0_SgV1sKrM3VHP6R6RQFCa-VRjCsyp_WKeHmdtNErL05PWMot3uBdi5A27C0Z1ZAVuxPrGQMafyfGUTq",
      "vivo": true
     },
     {
      "titulo": "2.7 - IAM Roles: Casos de uso (Parte 3)",
      "duracion": "0001-01-01T00:16:24Z",
-     "token": "UgkSMs3olF8_C5zIOoTpmIpIw5UJToy8uG68HwyYQ9GP2Ic4FzT1yzO6ADBKyic_xXoOssyBGizuB2bx23_LB1HcVKXJJhep3uiRK8Dxw2j6hi_C3BoDok9abfsucK0hAP0l",
+     "token": "media:tWSBS8FkQ-4t3bBTVtf1GsfQE1h0hk_bXIQEgyzpet3nZo5Jlhp5YKGDSAtN0WxZnoN9Nvax4rdQUyxvaehjqBddF8FZ5gNiK7VARsIIn4f0V-mmNPhPC4RaKFL1_NuKgX_b",
      "vivo": true
     }
    ]
@@ -89,31 +89,31 @@
     {
      "titulo": "3.1 - ¿Qué es AWS Organizations?",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": "w1Se4bn2Yo0B3z-nQOgC3ECITlrR7cxx_qe4fsglDUiwGpPmfF81OtT4B0oui9Q4E9xN7afZlt-NtvlR3-TDe0SCjY1xFwHrySDWz6TQ-TEaofQ-L9nS5_lGcsonWpG8zFH8",
+     "token": "media:ZMrnlYK4BhfCaAWeG7xcXXL7k-7vD8jckiiVz5v-VLiE8mJDghPXWl6jdENST4sAoe7uK2Zm3qhlYa6FIZf7yF51aZA4ycP0gptPvdSQSufSjtQsjXgBrul7OKNHN1esLbP-",
      "vivo": true
     },
     {
      "titulo": "3.2 - Implementando AWS Organizations",
      "duracion": "0001-01-01T00:21:23Z",
-     "token": "CNvUOk2pkQe89f911RCgMc5lta9ZkphctwEjqGFFaz8DDkroQYaJG8HsLUsnd7lMbuUkkDhpSgmY7QYXRNmqwOWPT9gjrP1gtMQfyaPV1TbRGxJ359srLjpMZHeSIsXVn7j3",
+     "token": "media:4pUnMwLhewTQ9vtB2LhxZ27cOaMFX0-xTfHRube1qdTmrU1S2oqcldJawgb5zXQ5u5Sj60TvnCUb6yDZDWeBNW7BEgd2N87Cjg05OG5Rlg2255hqTqlIY-_NLsLUhv41UE98",
      "vivo": true
     },
     {
      "titulo": "3.3 - ¿Qué son las SCP?",
      "duracion": "0001-01-01T00:03:03Z",
-     "token": "2efIlZWd7C3Vf8zu1bo16wj_aN7VWMozrui_PhEc95zKpkfo1fbdMc0bhmkk3-wCxncD-l-z_SxMXsM_jLUk_81kdZz2b7E-n75UCN9H_L40abqzxk6BIWUOK7l6xcT9PK1A",
+     "token": "media:Ao4HhG26euRkwVNbVMFJ9YJLpFpnS1xYE-BIEkVV8jD1Yv3epGGkDo0IzDM49QSKCh40Dn187ao4i2AIvm4vB_a9TB_RfU7f-Dit8W6_Yyyuunjbry_SX0isUMoqQxEq_fww",
      "vivo": true
     },
     {
      "titulo": "3.4 - Configura Role Switch account",
      "duracion": "0001-01-01T00:06:28Z",
-     "token": "ZDrffkoH1dBwht3FlXe5j7SPCLP4T78gr7nzBynSSReNSjmN4CUy5_X9Vu_C0HnERvB8Y23rxXPRifd2WY0QbaT26zAqSYaEnaXfdYDo8HAIkyZqk5N2Bo-PmCbkPADPcL5y",
+     "token": "media:l2rNLQhpSHGKzBhoaz3M17umMcAQjRQz-d0SsdCMCrLBExolALMb9wq6VJwJepT73hBGOvdgRSjdLLTh2YofJMrFe7QKhDH4gmSTCUDcYMl9PITJ4BTu9OhAh0fCeNhY8wHk",
      "vivo": true
     },
     {
      "titulo": "3.5 - Usando las SCP",
      "duracion": "0001-01-01T00:20:32Z",
-     "token": "OuioM1b036Cu73P0RQD_KbDmxvlrPwWbqQcp7uvCAk-Au2gT0xnw1_U_zu9-WRHqBzD7LiKcL6a9u-nvbfvwpsbewT1WQdMHg7Uo3_43ihVYWJff8NFiG8-YcxziKTmIsJ_w",
+     "token": "media:nEn8pkiI_bNf696-RhN7-VK52ghvurOLV0pwD0OqB_HMP3lthLo8AuM6EY-PAXf-9SoJ2ZYL0orPIhIAT1Qd41PSfysV7dnPI7GrxypX8LQh5U4gQqF9S90BdiRuHXe6q7nA",
      "vivo": true
     }
    ]
@@ -127,41 +127,42 @@
     {
      "titulo": "4.1 - ¿Qué es Cloudtrail?",
      "duracion": "0001-01-01T00:03:36Z",
-     "token": "GIfEYamigBLoIpgntliTu20lBAM3hH6zr8b6DBXnC-I5cwTOJmeqO5q-X_R1AZARy5AwSOdbu3vRB409dkWLErOgTGpWrT0MUAF_JiFFtNnEP0dV2pOOKazhKH6IUCXKwkFg",
+     "token": "media:E13tLAhJRlRvEZzHvP6LyvaeBZMpcsxZOPjRahCmDri-9SkMHGEa3RK3-vF6D6lYKpCmfgjkNQ05LuQQJqW-sdwZiD3ddA37EzYjwqQFnB4f7GCkDxXUrUUXziMp7SxxuLyu",
      "vivo": true
     },
     {
      "titulo": "4.2 - ¿Qué es Cloudwatch logs?",
      "duracion": "0001-01-01T00:06:49Z",
-     "token": "LtNLd541CbdHrXMN3Ds6R8G2z7ULCzW-uj1N_jovunccCbTccl_GlNC-mD6SCQQgf7Sui-92-sJBkHYhl7LdZciWps3LAz2DSzj7GmgcAXRQgcKlWWAxbprtHjlZ-Lqz1rS1",
+     "token": "media:0-qEBDKnFbn3_wZ7wSO2lUMVO5UvkutdqR_cws2ysI-P3CkVX07kzyYgzGJ2s6KP8XDqTKYd1Lj_3jWnmBhxllSibigYWSmTo7x8HNS7K2ZOurqZdFOo4Oel5pVcRD9cTme5",
      "vivo": true
     },
     {
      "titulo": "4.3 - Implementando Cloudtrail desde tu Organization (Parte 1)",
      "duracion": "0001-01-01T00:23:39Z",
-     "token": "GDnyKT10e7NNQ2d9GD5vjzZ0qtW6gL4zUU8Wg2Wt8tm78NU0assOg5GvlM7fRsypGSD4JW8hF7CNjxaJDzPElR2n2IOQSymI8lCooPnJ_hKbOodKY0YZ5JbVTV9zfscdXs9g",
+     "token": "media:NcvwHW3chPHAkfCWQersyAOezXC9a1X0v1iLM0wTaQnMhtBGZ07RJUht_oTq-ztGjVYiFbPHQRdsPx2cGwxWI2_Tuh0TKcvtEz1rH-a_R6pxigcoYBrs5mvuYgDuXmuHUk4U",
      "vivo": true
     },
     {
      "titulo": "4.4 -  Implementando Cloudtrail desde tu Organization (Parte 2)",
      "duracion": "0001-01-01T00:22:26Z",
-     "token": "br-UDgsLxxLFoM0bbzquQjAQzmQ3xSmAqmtOVCZWvUJEosTbtif9Hi7CLJnK19r1JdjrIHZys8GhztgNo52S0NQwGaNf9WBSjyiQEa0wEOCqQyFTH4hNEHsfLpZQwDWlHjTs",
+     "token": "media:93hnLSCgFsrCd8auCoknZmLtSouMfEiUf9d18bEMNcOAxN4t2A22g39dhrWMqoEvxjViaEefo9vhRS_oOyul25BVlRBPioiXD5TEzYVzLrF3awjLqp9LLVlyXjt9nT-8FRGU",
      "vivo": true
     },
     {
      "titulo": "4.5 -  Implementando Cloudtrail desde tu Organization (Parte 3)",
      "duracion": "0001-01-01T00:15:04Z",
-     "token": "U0L3lRja5N7G2lhQPXgMydMHD6apfpMSqWwcQOZ1VK00MPEq2piRFQB-5N1UX3z4KBGqMLGwf213iaSJrNvYOfg7XJKTXMj3K1uDNhIq05ZDMHIrcheMOLaRyDwXJi_fMATx",
+     "token": "media:Nx1dKvxFtLND0GwkaWIaFmi8HKXvF7k2lLurg4q8E8Re7Rmr20R2glwvWVLHGcxTEK5HLmp4ZvlMKbXcm0gH7XP65TV0XaX0AUvfoymzRtwUfM55AbI6vg3lBAXwH97SCrkf",
      "vivo": true
     },
     {
      "titulo": "4.6 - Conclusiones y despedida",
      "duracion": "0001-01-01T00:01:05Z",
-     "token": "pixN_qkmQpo3qU0UMFrlCTfcqYs52RnSD9MvIBMdV_uS2nftlGaCDD0tIZpHRWeGk1nTNA6GvZak4-X6DNUSZaZzlgZSDoQTB383VykH0VFHG6tBbmTgC7hLQCR9EXeQBY9m",
+     "token": "media:YCk-gVazQxOpu4jh2bsYb2Lr_5L6u0JoPf1P7ZRwSmROgqbVM2zu5BDAwsDI8TO_22aVJBmY3BeKkyWEbZvNdUaeS2Mk8ujyeQJcUJkf5zibyeIU1vsj6xp-UZ44gjpbpdUy",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-01-05T10:25:28.69549Z"
+ "creado": "2021-01-05T10:25:28.69549Z",
+ "pendiente": false
 }

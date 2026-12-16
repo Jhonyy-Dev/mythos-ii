@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida e Introducción a docker model runner",
      "duracion": "0001-01-01T00:10:01Z",
-     "token": "xtx78RpM0lazRfzsKsAIfqMkioD6zH_H7DlA9gi61rJ5x0miJ6g9C0SQAduojSSrOccFrf8PkD4seQybTULUPKS1_qUktfSm7PGNqmYuMm-Gpwv4cn6xem2w0HgkHVWe-Z9V9h8wI8M5Vxs",
+     "token": "media:bzVQX2fRG3E7cXxoe-Suw9EQ5TsPUYlU28KuZd8V30EgU9D3f2GXB6al92KcKJAhQR3g9SWk6KbMqKRx3u2mgzfQhk8qPz5HKd5OAuKcvXuPngdJbxBRpJ-N-4gUC067u2kRq3P7T92O2CA",
      "vivo": true
     },
     {
      "titulo": "1.2 -  Muestra de aplicación a desarrollar",
      "duracion": "0001-01-01T00:02:22Z",
-     "token": "dNoY9zZnw0ZmcTygsI-y16R3ECyKNkdae5Jhq33feadoH3SFojq_B5VoHlUwcKFRUOS_4h1ot6VM1f-grHcf9NzK1t9C518rpGMlTHjU9_nNlnJajH7RxPpNU7aaNF6mcvW2OAF5MgBH8XI",
+     "token": "media:uKncobxbDZaC913qJa3pojj91do9OqHZ6O9sJwsfOnKWpHNLLKzHtY3Cdw_9Tn114gGCbFYJG8GV1ls4aoXATojx8JQO0BUySWfFQ0lYRCPbpt8Ru9ovxJwZhEELT5HDzaKmhh37TAmnPQg",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación del plugin de Docker Model Runner",
      "duracion": "0001-01-01T00:07:37Z",
-     "token": "e8VivP0-IbFleQP-EMHRPX3c_hzJCA841XySsthYATamQmV5lCr-Gor07-0P9iGLxoDwgq4FeXtrhyS0ujwbnZtvDFMgnuOiGTuasNNTuvzit7dP4AYmdKD49O4-j8vhLkZL705HVgkhYFI",
+     "token": "media:90N5Ti-iIeb-LNx4PQApebYiunN58xlWv9Yw-89fZqaLrup8xsktbo5vhQVBBNUG07G1JkjeAo7eIZ1PTZYMJPbf-VR9sxgsE2wCmod5IPRAvteNoQJUD8EC9tHtr3MoWTJmKqBXntZ7toY",
      "vivo": true
     },
     {
      "titulo": "1.4 - Descarga y ejecucion de modelos desde CLI",
      "duracion": "0001-01-01T00:06:13Z",
-     "token": "xqLk-mEsLir3eeen3gkXDObLdez2-x67-ZTVxWsJtKh-e305Tmr4yuOFzMOA97et35Z_GK9KQK7SK6Z5hpwxGPiA3vPzCoNDVwa_GMwmoOSBFRk4qQ300uAA50Ne_DFipjvT3X0u0NVoQoM",
+     "token": "media:_LwVoX4qi_yMnF9v71EQ4oVH86OsyOe6ZOayrTFhreD6TlcabhjCaKbM6fkVBhOt3ege_btWXzUI6eXbNx8mb4No43fCiTt_29NUd7pJXpZm4CRca5N1h5V-CdL2RkTplM8O6R_7YpX2uZw",
      "vivo": true
     },
     {
      "titulo": "1.5 - Lista de comandos disponibles",
      "duracion": "0001-01-01T00:04:56Z",
-     "token": "9ZaOirvU1UtAndzR1ePGBoNNemFrQnp9k3cJxKyt51dZI5y-iexkWf74j2yiYE-sOlCNm36mtZVDoEYvlqK4GDYzGoOIPfKCWncQAubrnrxKxy07RFtfQl_VPJFHzZi7cVpZTn0XlY-uyfU",
+     "token": "media:o_rBgIl3eBPCc-tmmHrfZzXqcv8o9v7MfiEXez2NYii5EDUapQVqP4C7HgZWaiAeyS2dqg3qz1UzUV_vbFS1UnXqUCZSPFzh5xBpsB1pi8h0P5YEqmh6t0I1PbaDk7HccdxzgQgPYUEg2W8",
      "vivo": true
     },
     {
      "titulo": "1.6 - Uso de API de Docker Model Runner",
      "duracion": "0001-01-01T00:06:51Z",
-     "token": "ZBuqWeb9w9LL2SV0GmabHKvoVkw4s_cG2weK6uk9SarlkZbWqSlavH0MgVI87trosLeUZh0FqXkBOKCclXde4UN3TjK_LwukvF0edsh35FsONolPiCY7kwKn2c2qN_sEZ80z2WeUWQNanHU",
+     "token": "media:Idaw1WAEov3TvWTlDsXSjs616GSkCd4Kdq9CABpKvTuD4MoDveGQ0j4jerhzOPouDIoFNrNwG2ouheShfXWjWUvsDEsYIh9LlfmDjkl4AvP2IusdL4S5DSkmbeD53eiH9JEp03pA5rf8WDU",
      "vivo": true
     },
     {
      "titulo": "1.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:09Z",
-     "token": "82P9u6mWFiVj-leCSZg81p6YgRqrj-QogS87pzVGuL8xoi9u9ZN3egSh0EqPDDOqW6bNQbJFYhSuoRgnViD-Fck_LJedC-HMWSlsy22ttawbf0Eh8eIZRlIRrKaTG_1vcKXcqHENvibxxHA",
+     "token": "media:jIy2f263OYc30vAwHT5fcOYh-udMJKsHXyWZAFq7Gs2ERgzpjDlEDhTi1_HFhZ3mYKP8NkVWnDssjek_4Bo5AZgwaZ3ESCraFG4BIFXPMZJUuqQu2yQqvsTOxYuEhiSOpS1VBFmb4eN7H2w",
      "vivo": true
     }
    ]
@@ -63,41 +63,42 @@
     {
      "titulo": "2.1 - Configuracion de Docker MCP",
      "duracion": "0001-01-01T00:05:44Z",
-     "token": "Gq1vCd47JHr8ZI5odDZ6zItpPijFa8HR0TNWsld_AJVn2-tLV-loekJbsQ3YSNMX0NvjKsFB3MeKaA5BTAUK_3GF-Grup3bseNbdJ-6C0waT1Z6CFv7eL61gon-cscZV094Npif-npuWtfk",
+     "token": "media:96aABduCkPjZBjvtwSKML_X3FyC9j7ZjZwimouht9oRu4icYLA0_eCexMcyrgyQ1zCDx5s1QMyfnxP3SogTYBDw6LgeL30VvOXoDuWtcNpi0rFVpvRYE6uvyWXy36IZxTOfGkY4LAJjXHbI",
      "vivo": true
     },
     {
      "titulo": "2.2 - Conexion a servidor MCP de Docker para MongoDB",
      "duracion": "0001-01-01T00:06:40Z",
-     "token": "EmZOgHBR9XizU5j1BEnhYqM-mGZv45yRXtkj_pb3BIuM7DfveASjT7vwaSgYewTVVz-C4VlKjHhRKtdkBQa9S1cJD549-teJeG6OQtQhObswuoCTXbXOp0Le0z7fjf56hF1pw1t1rpP28Ww",
+     "token": "media:lfz2Tjymfu63EQDEca73vWq554WmfKj14E0jwV2a-FiEmSehp0AIOSEeObP1s5Q-f9UtrEG1t21Nr1BTV7Vb7rNf2SgqLNtIZ8ekis2FIlNtw33JtDcKeXxyGmed0wzNqJ1miSKvJ3XWu-w",
      "vivo": true
     },
     {
      "titulo": "2.3 - Uso de Modelo local mediante API ",
      "duracion": "0001-01-01T00:04:22Z",
-     "token": "g0iW109v1qdM4kXRNWfC56zumzpdD2RfxIs-Z9hM9OyhNmn1RFRGZ3-6vO1oAeiIOxaYM4Vb4ZSzyvzQV6yWpw6zd3yeN63Idvt9AvspMstAXwEzu0f1sSvHA7sO65pj0rYtE0hvT6lFBCw",
+     "token": "media:Ty4iEWC-YBL2-dOgK-6Mg8O6f8Kn42PtjJJgsCJG7U6_xBU1_uS0sHVkYLruf7_vSqi_TnJwzlcrspvU6n7JdHtkKlwCcdF0_60VEF1nmqLMI9SiKto1M7uz-FWLGe167j8Lr8NhoLvRa8k",
      "vivo": true
     },
     {
      "titulo": "2.4 - Llamadas a tools",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "QPAbEGk7GCsAMEQJsbxpjO_kHPNk0wEC22bRkmxo0N7FoN0AQ3_mb4xf75flNz_2S4MEKkOb-CSFdoc0wjg15c1AY7_rWrO5kF2mfakGNzTXZSZ-XTSSZThbLeMxhFwibeaLKGqNhjg0Si0",
+     "token": "media:4EQiVbAK3zyjQD27fX5igGo3G9DRDuZ1VLFKE4NHRLLEuNjgonsn1Tg5WTvxKGF4R0YhU_9YW1-AVIaurJb5tM2RYFEb3jTmsRdxKVB0Lu2-LGEoffzY2STEQXCExEJOy3twQEAm3ij7I9U",
      "vivo": true
     },
     {
      "titulo": "2.5 - Creación de interfaz con Streamlit",
      "duracion": "0001-01-01T00:05:54Z",
-     "token": "ilmuJX4uBR0GdduRydfshqMckDvT-DrHISlcP1JFvkEAMs0Tgtg1XUpkfy65NoD7KU1snXUHECzsqTgs5l1wyaz_gNCYQPhZrqVnJ-6e41Sq29f-cRKwIw3hvrrOgv7YkJA3sBA3Y2u2e_Q",
+     "token": "media:wj6wvRENvSBnIPg8AbRrbpz2wH7sP2Ax6k1lph5edBUciq-d3BlzdC595J6kIunXobgXbU2KWuD7P1Ep7X80rnxnFY3cAabcZw8ew-SI4W-D7MYv7mLLoW1--l17MBb9wbUsc4AOpKhJ4E8",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:53Z",
-     "token": "UFSgItwIVtYvzdf9b6PPt39O1gKxJuPptYugD1DTmYbZpLix6DLsKJC5Myk-1shx0kLh-pMCBkvGD_83sxcj3ZW_YsaKT5rGHr6yjgBMXAqOaiW0QDPQGN5PlT2kgpIFIsn_Lh0IOPumUyM",
+     "token": "media:KTb0IIRYdMEL7agTHNVao_xryUxO3g9fQ_qhKtkMTUbwiLsLmunpLX__RJ2meaEGUFLNpnCM2rLwTrto9PS02l8jj5W0wH7GjID1IU1TqqOOYPQo1H6snTOuVuzNcpoC9tdj3O3TLhD_vdo",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-01-14T19:28:44.393075Z"
+ "creado": "2026-01-14T19:28:44.393075Z",
+ "pendiente": false
 }

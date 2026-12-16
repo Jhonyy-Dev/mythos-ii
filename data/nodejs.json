@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Bienvenida.",
      "duracion": "0001-01-01T00:01:30Z",
-     "token": "nuOMWEsWjNSPmLwf212W_63cyUT2a1AwGXAB4dN2bBBgJIPmEb6VW2cstMArTxEOZK7OGR7YQfa8Ia5AT6WbK0nxC9u-WIcr6x4pL-iE7Nehrj9kH3aXJ86BA0f_YcVO5LuCQ85M",
+     "token": "media:WJR9hc-DvkTh25oRWxzzQH2eS0fCUjxVWHHXXHSeGVvG-kobFpLeAYAxYVnQOia-ickr5CZ92Je4qLk5ngAjpzuzxH6s39xevJ0xtyYN2seDjg9BapZuiKnf4tbOVYRrvFc3pB4o",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Node.js?",
      "duracion": "0001-01-01T00:04:26Z",
-     "token": "NQrh58ylypqkufvXD6HG3VpvlNjEIri9xcowb6TL6y_ZSSdAWSW3CKU8bEHJrMC0L1zA8Y4rFKSpDke1ltHLtm94Vd14Oi18ga_Wv2ymf5uz1ZPlL3Rxrf0ZuSJJ5sWBK794N7zZ",
+     "token": "media:ppVHtCFjzhtxmdeofTvFha6iqnV_WL9u7K8DAoXZkuFv55bDnl0vTqR3HUYsNQPtuGfAN7y--JFOMUrKZbkg4Qmep5biqs2OBRzprRj3FzgS8InWNmV5yMqfi4aEmhxAwr8mGYdz",
      "vivo": true
     },
     {
      "titulo": "1.3 -Instalación de Node.js",
      "duracion": "0001-01-01T00:05:46Z",
-     "token": "K4DVTKWyj9ERcAwg7cDdWBgYbv-J7G3DNKTGPCDpVUHx89DXBUWg-BKkUBG8qx-rnACubV-QNh2Gq0k7C1lhsF5pAOjT03JBlYFjC2ItEgTnR6iJ6TqRW8jIeud4M6G44EO1XVa7",
+     "token": "media:Eq4mVK1IyNjeMwL0pEranJxeN3FiNfr-Hso4X5ZMamTZEs6XdUi42utq93VfdgQGvYUTzfrhkZHT1uh-MfdGiQbCa3QWOoWxNUNpqFIVh11aO_gwTJ1mDMJDUh7YLkHMoutlpn7W",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación y ejecución de primera aplicación.",
      "duracion": "0001-01-01T00:04:46Z",
-     "token": "3YnkI6m_gmDWTtPGwr36eItTzvAgwRybJ6FbXBbu6GAuphhmBC3pOiP9mE0KYw70vC_YcRH2ACYuE3RwyeetloSCe5rUkG5LuGDTAjeYVD4e9s0wIb9kuIwEp9A4i1zkF_FIrGAN",
+     "token": "media:Kf_m5NcK2KyylOEBakc_ycGzxtFaihexuf4_xFnjzY_lygNWg3JqYfyqkYx3VpWAG1iE0XDf856FZpWfO0Ub7D9n0h3xvkI6Nq09gg-NH_SQ1MH5pKLC_wqQgYkaHIB3B8ugi5w6",
      "vivo": true
     },
     {
      "titulo": "1.5 - Uso de NPM.",
      "duracion": "0001-01-01T00:06:11Z",
-     "token": "b2fS77JfcPtkYyy4KglTQl2Uzzk06K1HDpVVNhGzBuniJuWSVA7ntcNkwu93pdlnBLHaMBn8f9bFm-GkphCvVzjbzCrY9D5klUR_T9aacWD1aPgvDMcMOgM3xpi3l56X7IXR9USD",
+     "token": "media:jUMPwkj_cv4r-6jBzIIw3vzSe5C2ioDL1ktSZ1UZ1RzeILHlCN7GL0YCa0svwAuPPvoeMJZflpVK0aR9OZAd0ZhdY9i0hXrSARF-hta-mvIusYpentdwuHKah6OiUkkybUdps4_m",
      "vivo": true
     }
    ]
@@ -51,25 +51,25 @@
     {
      "titulo": "2.1 - Módulo HTTP",
      "duracion": "0001-01-01T00:08:54Z",
-     "token": "3RCZja8o0UHE_jWHMkng0-3JCQ23FSSs5XFuL-5B5MrqUeV72k_bV4pTHF9P8K9aV_DvuWa9N6ybrucR4UMEpXPwa_-gC5aTpN75w8oD9WUDqNdfqVHse70qMj282KGat6pYQYXj",
+     "token": "media:1Qs0hOtk4NSSg5uuH5QRsqwN-9mB1Eh4iMIDvm-HROD-smJFP4R9izSWU0gATiWh6Dd4HuFzOg-uMTZ4Pdtly_EKWuyIosrGqRwGWLAehVRCL_Y3eq1z6T2YgUuk3FSMmvdpAo3L",
      "vivo": true
     },
     {
      "titulo": "2.2 - Códigos de estados y errores.",
      "duracion": "0001-01-01T00:06:32Z",
-     "token": "OC7Lt8uIY5fAHU_2SgruP_6GihZpmuYcCbFQlGw44GjUYI8ZnPJ5_xcmVijHGsspsdMQpQygajagWGP6pYk3o20zHRjPWTIt5H09soymKw0IfNV07vTu44zl5yBuM5qTRxnZjZ9q",
+     "token": "media:NUg-hHaZQvNBsSQmDhLe5H5o_hDQzrbJ8suUDxcwCPuiVDEkYUhsMgZYTyJ0ft_f0RgiHhLa6YBDEzgRCi9T_JppftyAkASX8lSMPPIykYA8zEzH5IXeWobwm3A4xK9U1Fn_Vgrt",
      "vivo": true
     },
     {
      "titulo": "2.3 - Parámetros query.",
      "duracion": "0001-01-01T00:07:02Z",
-     "token": "BJLkHwrmyQ0Qf76V5iHwZaubH1N9Rd_IoyrVNrBq0iBN1hKEjeNRK9VP1IzSkdOvHXGivtmQpc6QStUqayACgWlLxXf6TwS5RUEOGl1uJhXlcL_GSevfURo55dHtSeYO17qP1Aa6",
+     "token": "media:y7F8TGCqA9PwHcBludequgvQVNF7dxrIe3y50cfrLuybpbNCXiuoDm9jXSRPoEw1qzCq1K22UZmWwiSKEwIifwkZNZ0fRpRFlyFzgjXy6H0oVTHDuawXMxNsjBOZjnq4RBLe6zGv",
      "vivo": true
     },
     {
      "titulo": "2.4 - Método POST.",
      "duracion": "0001-01-01T00:07:53Z",
-     "token": "Wa-BnnlCGAFItPhaeI0Y1xM6LaxNN8q4JqqxpxMtIghQvqPngT8HgOjU7xae3sjQYQlH1jSCStNhb9oBKl3haC2HseykJZ4TumxKWFOvY9TJ7dMAXZ9atW3ueWUhIWhAhXIZPoJd",
+     "token": "media:24blE4et7-XER5sx7K2qJ_2HrTHmPrbt16eyAzOyO8oPfF6rdB_gkcj-yWjY3egY4lo3vY6s_j9CoFabr-mx4baVJEZxafO87HdkmJbml18kIJKsdnufCGR8fkF06mnTgvP4hldK",
      "vivo": true
     }
    ]
@@ -83,37 +83,37 @@
     {
      "titulo": "3.1 - Instalación y creación de aplicación con Express.js",
      "duracion": "0001-01-01T00:05:06Z",
-     "token": "J14Kav5OHdwN8pgFu8jkygRLUCe_DqM_IIH67WOtwuUKzlGhAJt3khkDi1dUNoqS0rflE2wSOzHVS59fjwIET_L7vZKVxqM5fw-r4xsGTux6P9-Fo-9n3vVDhAACkpbzj2FTklI8",
+     "token": "media:jVtSJPsf9H8IgauAO8dEh1wDEe_SDF-3ZWUdxRnTI6BkVtivCDCl3nMLMtq4nC3XE3-mlAJTftImA8AeHq4H1p4xiGRy5znluT2uvZMU40oQf4fBRE3gNSsoBwx32lrV2zCkWXHZ",
      "vivo": true
     },
     {
      "titulo": "3.2 - Rutas y controladores.",
      "duracion": "0001-01-01T00:08:37Z",
-     "token": "y-T3GDIdJ077S6EYbw5fChUeyVttTVirKhuklQpqx3xVx3Lwqn36raDwwBMzARLIjchgni37_ZaUKTOAVBexYKbUiZAGgiYrXLmtS_aULkhSqBgu44SsLAgoPzQ183KK6qlcCwNg",
+     "token": "media:dPsfYWXy7_mV2j-IMPV35fN7IVmge-5v6yJtILQ5W_3BI_direAsfzbOY-Fp8iUgIzt73vvKTg5yEJV82Acp6BrZO7wGdiy1yKrVAx-nwjxLfpvPzhE9Wz-00ct8EOOSdGWVxRqr",
      "vivo": true
     },
     {
      "titulo": "3.3 - Métodos HTTP.",
      "duracion": "0001-01-01T00:07:19Z",
-     "token": "XTc1ejQtQUMhTvmT_1qHPrypRh3tuKJVrSadNdBFg8U_P8VKpad3rpppvH2nfp_2oNPek0kgNYPv2yfugqclgXe7DrTvDeS2wLTDc7Nr8QcguFyOKe336TMT1An7pupC3JaMWgQk",
+     "token": "media:F4ZpNI7a_qrY5bRW2qUXHkjdmXoadWN3FPTpmj2OIT7C_q1Pif3RH6RJ4ls8VIHqlYvhBEG0gJmDNGnfZhs2BVbX0MeBC2YYbPOv9wly8VHT7gKw3JoEY7FZ0hTJw847M-K0zTBP",
      "vivo": true
     },
     {
      "titulo": "3.4 - Códigos de estados y respuestas.",
      "duracion": "0001-01-01T00:07:03Z",
-     "token": "hsl5jN5AsCzlaoNkUkza2QR_j2PLGh4opLhHhkOcV1yp6VnIeltzhZ6QrmQRWDqkjVeLFRGGeTv8xp263Ilbo6vZHpSlbZJfXw0noyuCDlruY__dpMwygBOHBQkf7kBCeC3nV9-H",
+     "token": "media:5fgo9kgBoy7kFcHRRexg5NK6xbUgNF0ARghEo1As5-HW0f3hjbV3U9NlvEs_2QZgeYymBF02fci5SAv8V6zLPDXvGcQHzI_hY-uxBKfvslQAH5a9diP1foNK2u__p_OqXtiKhqkL",
      "vivo": true
     },
     {
      "titulo": "3.5 - Middlewares.",
      "duracion": "0001-01-01T00:09:28Z",
-     "token": "_z0XSGEp8GmrcA5FMYYxJaqHovNi2VpCKsSvm_Nq3lJeFXax4X0AF6ZXBrVwS1meRwQgaOS8NIGMhm9rFmBkGrA4guBpEMCmNQGGdLB4l7oJgqpQs8N-K0mULK83kSp6mvI7m1MI",
+     "token": "media:Z8dJZ98zQSB_xr0BNho3XcHifWmrjI6UfAXE2N-JrxPwNCKhegEcMGZWKiO7MMdVnabtAYiFLRSnQfLZyxGf2NVKTHOVuGWfOJOJ02_CdKI283SfvsmUsKlE0m42h5BeOKGXentB",
      "vivo": true
     },
     {
      "titulo": "3.6 - Motores de plantillas.",
      "duracion": "0001-01-01T00:11:08Z",
-     "token": "sLLvQygsthYiF1MzsR06fUqSI4Gx_S8oSjIHN6_61RxUX2BJFdv84iTEIUmrvE2lDkW3BCbJH-8XdRFGSOmvxCHbDQJqDm3YKq4BgfIpmbjFUYTuCMBKqoC02dbBq70vBjocbLBw",
+     "token": "media:hkLHykFowulGHaZypnegf54-1evNgIPN1gvTdQkb8aovS8k3Ba6rROMQ834tQ0tyV1oSdYEPmwknXSiyg0k3B2NrbjqHNtZWkdrWroGbhsW4rRm3hLtLYsNYInDpqEglO4onz4rE",
      "vivo": true
     }
    ]
@@ -127,31 +127,31 @@
     {
      "titulo": "4.1 - Conexión mediante ORM.",
      "duracion": "0001-01-01T00:05:39Z",
-     "token": "HOQGcwAwm9QNYipxeXhigvlDsOv9rqvWkWr-CHALt0v2orUXh7_hrfx4OEJaKnMfscPCwIERuMbzt-tVwQi01-VWHxtla94znHGZaZPOYeMb6BNHjrjGltF0s3rnJwytMJ536949",
+     "token": "media:LAKnkPnmAiIHQzbD2YtiwLTCB9RBlKmkW6IaRr-oRFjr8_eXFeBb-k5ku6Xinr7laVKPeALx_5q6cjBLRnXM09DcwV0Z8nn2FRtEittvCh2Z21eOYkDWiSZTAZGn4GZ3XWFIArIG",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creación de modelos.",
      "duracion": "0001-01-01T00:03:30Z",
-     "token": "B1qfZ5zIi6E8JnO64_zuMi4hwRztu-lgP8eFlxOrWc0fGoZUgFXebju_BujtSIVlIcoOxlix62cqHcqjHOEOO_vXs85h2-nedSFKkdd3LbAHiNwjbn-HKdFMXJ2n3ko_d68dDzBH",
+     "token": "media:iwSMOy1tcrSmnTmN6rfTnB60zM2Dof7QQ9T6hERIfoxtxYioJsr43mSkzS_uwphjvGWtPuSvdu6Tdx60xzJ3OsBv2mLpprw8XhyRI8ulpo12T-0A7DyrUdCnr0juHBPX2pTNA_nO",
      "vivo": true
     },
     {
      "titulo": "4.3 - Registro de datos.",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "3S14-sQmyqmnFAnyTpStWSv8g1_Z3X6ChuKP-aKbwA8YV_5Z4ZWmmCPsOFDBKJHqJtnE8ijTgMwpfZkPck3EixpeQBebRRNnAyywQp0qM6w-Too5JejcBn9KZtPVlU4vPIDdQLu1",
+     "token": "media:98lPejb4JVDgIDcJxfL4PS_grx1UnHRiWMbdErjwtpahEVY94yoHhQdYKzDtLRKZMq42zwhathuxSruZZC8U3qGpqLQPAldcK2sRLrnzqp80K3X4HeD6Es3QZVeECy51XZ5izl45",
      "vivo": true
     },
     {
      "titulo": "4.4 - Consulta de datos.",
      "duracion": "0001-01-01T00:07:07Z",
-     "token": "3xGbaOccAwZ5c09YTsUQ7lDlFjcTWhltU3UfOQIyx1vB4rUN_RivtmUibNUd7zG4YNpWDi0MXLLIAX2hs9CalWMZWmUS1eHCI_-sU2o5UW-nmDRP5H9h-ghmwGQWN2fE7SNlx9--",
+     "token": "media:ccpHz_iDEdPY8SGhTMxYUQte_wYfrKBGRtJDngWwCsSWq5pxrRU8G7xJcgVPQxc6yVgcK9AQ-OCCWUMlMKdBCAp-oGHZmcwhwZ0nL8xhVaaV7ZdfFvFu4n38uSw1WlyJ9I-9JLv5",
      "vivo": true
     },
     {
      "titulo": "4.5 - Modificación y eliminación de datos.",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "QwQ1vp_7Q_oeQwm8zBM5ymLLqxHwz0rGSnzYjHytMDdnoVa77QUJavxpredm0omIU77TkRiYVwdz4pCQjcc0Oyr0w8Hdlyax7abOBxsOr5Id_-hKWmZLBZVTmnGDQaMGPXVA5zbX",
+     "token": "media:gtgJG03N3k20lW7zGrXR7prB1HSbAQ1L3KKcQx_ac_HPnZHkSzUaCrVGF2xR9m1iikwjql_g7fH9rpp2mqkadYveE4FwSAh-H7F7ys3iIEjiH_XXbdnAAASA1xYmNGK4EACOQaFB",
      "vivo": true
     }
    ]
@@ -165,31 +165,31 @@
     {
      "titulo": "5.1 - Creación de modelo de Usuario",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "qTRNkGgIf3QF7yf-KgQWtdipruQ_9191qCQAt1jssThQF3n3XsfbR5TzlW8xHEzcIJSC-oeXWJPycsmZF_jqbe6o1fMhj85qLS_YTmmTxDdKYhR8RSCfTs5dQ_BxElQfqNFLRN8R",
+     "token": "media:B7Z2I5_SL2lKwYQOwxCxj-n2UOIjzrwDPNynLLOQeZTlto0qZm_R93agW4j7Vz0oKhXpRT7fo_ekhf04E5BfbIJeAz6273xmUDYeg2i0QVour3dFV2JQWJCXEKBwfItzdt0xffFs",
      "vivo": true
     },
     {
      "titulo": "5.2 - Creación de rutas para autenticación.",
      "duracion": "0001-01-01T00:06:23Z",
-     "token": "8HOOuWLpxWAT0f3_PbrlR-ARnBGzmhj0ZjKf3pllPAvc4qxXp7AErKgpSlBwJTx9r-FiRvjDA7bKBFVK2lmFasNamwI-Slp3-4jr_sej45S3T1wrOBj_yXeZ76PNa7Y51DAVHpIk",
+     "token": "media:Bgz4lM6gHHHmjkreFdHBaCepTz-NshddDiEo_6ExRfTgKHyX3oAk6_ohEsGZ_d6EVtie9hoj_e6-qGznHmdW7x37m99DXcH-LBnQtgobZeD4iekYSKrb1RZf7QIu7Nl--cPf8OlV",
      "vivo": true
     },
     {
      "titulo": "5.3 - Registro de usuario.",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": "T9GjuXG143UTzEHuC0B5wzcoK-YBxEfDqyO7u_Tf3HCILx1uUeoOQaS3cbXRyRShdNPoHIQ3IQoHxQUY89dG742sNHHoJynDR9b6AkCrReOr3zmh2Rc82MXrhRgrvbKB0HPFV9dZ",
+     "token": "media:MH50ioug21V8wPCKv9Lt6Tb08rXk1r8HmEZ_kUBOHmAsIUg88rmp_9IlGlRMfvUgHBN84Zc4b9vLKL4kIB59B0omcBVQJmzHJtx_o9D7SERr7b6aMDHPkauCfCcHMImUPE_9vraJ",
      "vivo": true
     },
     {
      "titulo": "5.4 - Inicio de sesión y generación de token con JWT.",
      "duracion": "0001-01-01T00:11:10Z",
-     "token": "9_ZAeNuoLjHwChZI6kv91iPJgMS2Do5OkXWO8hX4jLU0I7NJtm_z3eCSTxaEmGHbGOY4MG9qv83lc7YuOuDc0Tad1NpY0Aqr-zcST5PFpCsQPxIWCVgvNYgQ4wscD-brgazRC1Un",
+     "token": "media:hlthAVGU9LdGVSsTyJJXtk1XL2qQQPNkfRpaWt91UluK9tNBy2xpKR89PdrSh2LaKkctt3hgorxUxCiIXPzM2lHNmo5xO07x8WYrocKbGDb8vG7C-tEDqX0PYSS3eJFNM5XHZT3w",
      "vivo": true
     },
     {
      "titulo": "5.5 - Middleware para proteger rutas.",
      "duracion": "0001-01-01T00:12:38Z",
-     "token": "JhiCS1MpLn7_FAtYaYhzFFy1cfNi27jOKNX7Jw4I0hA89Bxm_cDwBvpWZr2zerK88dcq_IKFGi38r21_YN5RZVDZ6dzAwNeRyHOBhlIBqNnaFfVcZ4b8enrp1N4jkcUS5NLylQok",
+     "token": "media:5UUzc61g82uDmq0J2LoB_Rew-2asnGEuEft2ekaf5FQ9tGPfsMhRSbOPw2cIRjCNEughUh2wtlarYisgDEm37ZZ2-p-PWI7T54p-WNyB0t3gvmTWzeZqnBppuNrDe1gOXWoNK5Xz",
      "vivo": true
     }
    ]
@@ -203,31 +203,31 @@
     {
      "titulo": "6.1 - Instalación de módulos para manejo de websockets.",
      "duracion": "0001-01-01T00:01:50Z",
-     "token": "eTQGER_oyj-S8Utl1TJ2zNBmurc4HObcmP5AIFixD1R2mKgFXajv8LjVgeSMb-UDDuUPgu5NsJ9nEKtFVKTGqGj6qNkaUot4Qk7Nj-hobkQjB-X1iYDxzti91E7KtSRkcGMEse8d",
+     "token": "media:2BPo2GxjtdtkTUf5qVqhRheVTlfqBgOKnGT1W3OIf-2t5yPsWEv1iZ0kSqcFTvwRaOJ-_c70qQMHnO8FbYI83i8fbi4sFl2rHs2Nb-9NnNRzaobswoUQUUcqOua818ZclnEKn_-d",
      "vivo": true
     },
     {
      "titulo": "6.2 - Configuración de servidor con websockets.",
      "duracion": "0001-01-01T00:04:20Z",
-     "token": "Y-SMMVO6xiEW1J9G8TCH4E7XxLGvm3B0egTUWoi8zMoPinvqw-YvaV1CzTCuJhvr7X2IWjZqIzfLVI7Zc2zSobTf8aHMdWbKcc9P7t7oTWAc9hnzN38AyeW6li-SYh_Va0vOue7g",
+     "token": "media:JoL5S0wsOPjEOseEYvPPzAopb2IQUamZi3RVDXX_fJlxdb6iiJV9uOwbE_dfGO2s-nAhdLL-zEgCM_kgJkehN5OKd7b64uCX8I9xDcsjO3q5ntb6N2VLaBNJ3vAFbob8RpMr1ghX",
      "vivo": true
     },
     {
      "titulo": "6.3 - Conexiones.",
      "duracion": "0001-01-01T00:05:51Z",
-     "token": "E6qB1kuJwfWyAWyAsBUjpd4GDGllvNDUy-Q0qFNjxB7XjVmhlVilTyOKsSTX7s3bbUFHoImPjxX3aaNv-WpoEKER6uhZnGCtFmjwSLnjkbw6WvK_pVwGq7ysrOvNgeNt-XdV4Y3z",
+     "token": "media:NfuTPafQmCWlREX98SgcZm-EplPxK4lF6SmaYdd81tHUflWSxdbKqoHy7-mJXzRZxS5sEJ1TQ_I2K2U4Gm2OWbLRdFl3tkYdptgsttlJ3lC7-6EoYD1FNalk19TO9BAk24zMVkKd",
      "vivo": true
     },
     {
      "titulo": "6.4 - Eventos.",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "G-lpnXFBxW9XtvrVdiIsyw_B1FJQKSVsL14acerVdLkyCzgcVfiViKGmiu4S-D9qgt1ZuXKKKY4Srhy5CeCViqa5d0fbdF5eEUzBnTaT4dFqhLDFQpOzMBkI2fIg_ewwQmxWu7FA",
+     "token": "media:U0eF7OOEVGNOU8oqCevDMQT6pb4qg9phrgKcwkjgXUkCpuR9OO2-_yJrCCl4sv6_l6wXGSCDI1aeVcMlul9K1BFR-1cAnEMXTwwBB_c3Fx3IAUdvPPIIN2tqaqbqexb1J_vifbJL",
      "vivo": true
     },
     {
      "titulo": "6.5 - Broadcasting.",
      "duracion": "0001-01-01T00:06:21Z",
-     "token": "VpYBfnPGLB2Cce8pXdX84vlzu5JuMCmVURugzhoWMCpnsgDgsALxHyuBwIThhCP5MFUXR91FlYOeTn6PuT1Ssnym34Kg-p9BPBaDYk_Qsg4I-u-cnG18Dkz8XwIml66VOG7jsKYN",
+     "token": "media:rBYqk0vcyNQtgcSkxCMWKKPX6GsBYiWgEEqodJ746_T1p981_r8zi4h3G52L7bFtfndUyLVE4YbCAz2Hr0YabCXlnzHNWvP9eOryEYDz4eCHobAyBh1u33khni5PbgtQyufWYbxR",
      "vivo": true
     }
    ]
@@ -241,25 +241,25 @@
     {
      "titulo": "7.1 - Características de node.js para test.",
      "duracion": "0001-01-01T00:03:18Z",
-     "token": "iKRIC2O0An5DIr2xZdSkf7yQWUydl2lOtY1okndIVtMZDObtoQnxs7SVpFcKjfjlQZ9TJaG-9dS2elOjdAq6Z9kvlt-cEEMBs1FZQ2KylhGcs8yPls1t4iZPWJwoTtAOuV_noUZ1",
+     "token": "media:Jk-HsI47Qk69CKbLzcIteW4wFQ4izBC2Y0VT13n1u05JHL2A5T9K3Zi7Awv1SYHOKhE9uyn2tBaR5zS7MKjRKbNM3W2g_H0IXD-lkoGFJAru7tmumGRFotHOKiZfru7lQ0NAuYDS",
      "vivo": true
     },
     {
      "titulo": "7.2 - Creación de primeros tests.",
      "duracion": "0001-01-01T00:09:30Z",
-     "token": "OkNE3sSPWE0MuD9gW1av1seF3pmvLuEVkeFcWejC6yOlWHhmuuZoo2riy5WyNynay8q5fut5N_yG6nj0RgpWJ_qE34oogfYdnwK2IeUWYawjVyZc9_4p-lqiHnYBVP06K1sNjtYG",
+     "token": "media:jB0Q7rl51zVv_zJF2wTHI7UFQTnYDS4eUGstnt11uX-BU2Qj8vSVpKRtTiCELfELq8s64vQU6U3e8ZzL9qRiK8AEcCrMo8NIyZDK1Ik73G8aRp_BPLCuqxI3nW1PxJ3awOfjL65a",
      "vivo": true
     },
     {
      "titulo": "7.3 - Subtests y describe.",
      "duracion": "0001-01-01T00:05:44Z",
-     "token": "9V7yojs3Fw9Ihg_rehMK2kcF0dbTysZ0NuMauTqKevOjzdqvW3oUy96fAwK3T0RpIf_Qp6aUXM97YIK2A5UwnINHafsR7Zosks6JjUr2CSOIjBA9kB1EDjx-AMvrS8BBQrqkaiOi",
+     "token": "media:Xn2yMmK9v40vn_x0G6B6QvyRJKMsgDKsyQTLfsoY1-zbcqCIGkp2Pn_Wni5Pfxecvbv4Z4JRQ-US45sBm60ochgAbPz8M9h8XUVjVd1NqjWpa6AAl_61jrDoYibD_PajAbI-zJk2",
      "vivo": true
     },
     {
      "titulo": "7.4 - Mocking.",
      "duracion": "0001-01-01T00:15:13Z",
-     "token": "JEessvpkbewbNT_imZxkQ6kFnfVLF8YLHbSpGIinCQikGY--0z5Kxg2r7EseWiokx7gp7vXd3JlvVfyr5rGwX7fSJo2rN8USSBA7GEPjio-bBXdW1hJsn4jMlC0rtfB4qR6pMx29",
+     "token": "media:tIMebxzm1dnIsBrBNxDMHZPbWugWPTnYb0ygsbwkkLa6g4Rb1L1YyikQRFoSVxvi91_hPaPvhxnINe3tEvOWz6GjkP-lZpb_piPzkEm9LW_WIWf-AAN6AUla0brntZOkHdccZd8y",
      "vivo": true
     }
    ]
@@ -273,29 +273,30 @@
     {
      "titulo": "8.1 - Explicación y preparación del proyecto.",
      "duracion": "0001-01-01T00:02:51Z",
-     "token": "7627EJo-Hfp5AYpIeBg5cvM8Z5bygZdNyp61rasQlkxc4MjB_45Zsvw1KZ6DuQ3VRnAYkLgbLfiBymArpB1YVbaFg20DLm0vIvyBC3ASDMemJbr5dVB0WA0XRsnF0It424-d08xu",
+     "token": "media:m5yIzOfCwXnLUU6VEF2swRFwmTEM1Gkrln6GNof5xR-8RML0qbmTXAPyI8t1ywT3Xv1rTTGj-neWX3I2xORcdMuv1J6mVclTibwSmpMfrKwLgOegj8c09k2fXUYPcTZiwnlf-Fcm",
      "vivo": true
     },
     {
      "titulo": "8.2 - Creación de interfaz de usuario.",
      "duracion": "0001-01-01T00:05:09Z",
-     "token": "UZu1pBH43z4PNPyyHE_K2QIs6lmZd7UpikRTSeiCLPauNka02lDN9hjGzmmeSRVtkPCBNsG-MDh99pQ7U-g0mqjsrrPbhX7vhoG8ab1MaxUHnUxsHv1-yf_4laoFXw6fkTRcXCol",
+     "token": "media:qcZHKe6LAiVzExGMBiStSlCxa0L-le5HyluTQMob4vqn4wyaNf-CodLytVese9Wu5DwZyLyMJlN3-L6oeMTppL8J1Gk4sOlBBU5XkVn27ufQdzHjUHdILMrRBZYi68RYZ1PZnFWg",
      "vivo": true
     },
     {
      "titulo": "8.3 - Creación de eventos con socket.",
      "duracion": "0001-01-01T00:04:38Z",
-     "token": "s9Efck4BKCZMGTZ4ACpjfwGJsRekuTXqyQaU7Sx0DPgCV9diskFB2f9TtS8algAhiO-zwSTqPPQB3x4zrv8sLVPPXhC_jYYzYXiF_z13ZMCTn2YekTcIcozg-lmcP8jc7URqDOK-",
+     "token": "media:BTRpkvVnzfZ_YszC68YCvMfajApjTttizY_Mt2NOxLTUHsFiNRZu4331JEX1sby9pJHzTdQnz3_nNTqZzyQjncKp-iWA8XqpJm3e2642D1s_YRTrdwjNx0iV9pOCaOFSlMqBBwGd",
      "vivo": true
     },
     {
      "titulo": "8.4 - Registro y consulta de mensajes desde base de datos.",
      "duracion": "0001-01-01T00:05:57Z",
-     "token": "0lhKT3rSj3Qsi6vR4B4zJodmJnRv0UxTnS8wbdRSzLZQhBDrGHEnoSaJ056PK4VxeMoHTmSztYRn11nQ1ofwtncr3EVaup5qyBDC3WS-RmCiqntrC01KtYZjvmVTLosSh0XfiPX1",
+     "token": "media:H4HBkfscCQQO4TFoZlICmbqj0pM3V43jPOpcXmb4hFwrqujtgOETKG5veLXLkoN0UvWyuJdiRK6k6PHUp77ZvWkyMJ04-lFslFoO-dX1TXUJcPaK0hp3G7qeIy_2CgPkV5r2zX1i",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-07-20T18:16:27.109653Z"
+ "creado": "2023-07-20T18:16:27.109653Z",
+ "pendiente": false
 }

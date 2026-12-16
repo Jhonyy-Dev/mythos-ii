@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Presentación y Bienvenida",
      "duracion": "0001-01-01T00:05:25Z",
-     "token": "sG4xe1EEVib9jC-1uHYw9hoZckAjmLuAhH_Z2cFfC9vvHRLsW6zpR0KWXsZStCfkZEfNwDqAlLoncbwAWZx8WJKWH-pSQ7Nfk0277UtqWgtbHt4_JHjhhcIW9Gz_14ojclH8S-ZF",
+     "token": "media:q9nF1y0-2i08RYT8ij9woN0ak-TCJk_gxWt2r36X8jb8mNZX0IcBGEHfWC9NX3jXxvW2J1a_3xafZHPpiuvMsKctw1IuCiyd2_XaiLQVGgjjbPUcEhjsT-NhYMBSTGxC0lRAFtAx",
      "vivo": true
     },
     {
      "titulo": "1.2 - Qué es, porque usarlo y cómo iniciar con Django",
      "duracion": "0001-01-01T00:12:24Z",
-     "token": "L2G3O6HisQ7niDob_HjdKeKjLdsLk7nVa17_wi10GfPy2PFl3o7enh0s7JjcpsBKNg8PV937lpzRWDZwBOGaBpSSVKTy6QxnFx86jl4lmTK2vIpXXtc6zlivAlN411o2uz2EP6iV",
+     "token": "media:-auPMIO0jg7MWzz78QBfCvUBuYysIDWa4xU2dYJg-7HSWBduftYOD3dMfGDIkSEk_BbNVW7hcrIk5QbPf1IZeaKIIyX1I3AIiZxHYzW8oxnt2TrgVANZEBfxlA-sej49U1MGOBlv",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creación de Entorno Virtual",
      "duracion": "0001-01-01T00:12:17Z",
-     "token": "BgXJYGoG1wKswmi5LAiTRsAKKJ8KPRU-P_ZDps60yXklecfFffzu7HXTH4PtYqpsYnzSjHfQpAQpVOdDZz4BAVNE7vLzO951sBFZirPfKKKOH3R74PAS3lhfOhy4GwJYjHv1fdlr",
+     "token": "media:YNFgHnYxVzXm3dxhihVVgMRA5gL1wUVVpk01oeyIRc0aTOWErZG410Z46771789gCl9L5bFDFSf6tGmgzBXBLB9-BG33-wVsJehj8lKAX28t1famBa0AhZjhLUSkE06ga6ei6n6M",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación de un proyecto con Django",
      "duracion": "0001-01-01T00:11:23Z",
-     "token": "CD0uqh3Gs09oG4hI25iZvvwmFPdg5sRniu7anP6pVnD_-EdaDdZN1YCVKBstylS0iU8D9E7JcxKWPyPkst57yIY0yEMGmucEueiBYnDLZlTZlMNv0yCEsr75Dlj4NKD7j3PK-rTJ",
+     "token": "media:EcKt8Myrqqne27PbehyC56vr_g9Rr_3MeGxCyar5mSympaZel7c2LK-CpuRTH5ck6GVOuYpJRWiFmfaHRnZzc8-LdxXKZYB8YPMxBVOnBMOVVCUIsRN7l523QbSOweeDemgFWJvZ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Creación de  una aplicación real en minutos",
      "duracion": "0001-01-01T00:17:19Z",
-     "token": "l3OSYeaqjvlzkMl_hvwEtvj9Ti79d3tzf2VS2Mh8S4B7V9pR7aD2FTdGGR8Gruuw5BNzhFLd3_9_9HfBB3Iuwq2FWkBMprIgJ69F1Ax4jnL9A6tc6_eTl-DNCUZsdMEF_nhY8tEM",
+     "token": "media:27EGuvd5tt7PobWOXKW9SLZ1sxKdEaXFNzC8ysRGnqh1B17Bj66p_D5bgOlVC7NMoBH_5Jt-q7ZJw3AYy74VJGLhJZvL8RyuOejb_rCj9n3BWjBZ9FM5FDlVtKCBcI6jcl-UwMI9",
      "vivo": true
     }
    ]
@@ -51,37 +51,37 @@
     {
      "titulo": "2.1 - Estructura de carpetas creadas por Django",
      "duracion": "0001-01-01T00:16:23Z",
-     "token": "krV7aVyy94iFH8MKhevTuu-obJVFiiN_UerAMdDOOoUUGazcDS9xm314E3-befVke8ocgvk8ObVm7CgtJwGHoDknVa_LiaceIenxTe116sxVxH8JhmJhCfyl8qb1iVgdFNCiDbnd",
+     "token": "media:2WElFeUNGaV7bTRrzUWk7Vmt6uuVG2CLB3Xt1wtD7XikTcxYGUt-dsXiB3ueKhAa8ZemQl1ZYQ9CG-CpZdcc_2f1bKl-s0GqlBlIg5fAfsUwBFb4oOl5x0QEWtw9aWMAuKw5033W",
      "vivo": true
     },
     {
      "titulo": "2.2 - Conociendo el archivo settings.py",
      "duracion": "0001-01-01T00:17:39Z",
-     "token": "fReAA1VH6tOGmIrKrIgnP_PUgqVNr6LJUKG506mCYhyd4lP6f7D8Wj1W5oJHYv7KLElX8zeLcVou4i4IosyNAa0s1cZGJetWT6uTNKIv0yPKfdYg7HN9HxnAc8syJpp2VVOdwYWO",
+     "token": "media:DNe9Wc_VKdxPbe00YbrMlTeZf74HNK9OF1f13CFQW6Sq5DY2gnedcic4eysCdMR3wSfDLhx1Z9LCv57AD8-8Zh-kVv6u9oh7XulK65LpWX201dneQnuzuPPo2xki12BkjHI-kiVn",
      "vivo": true
     },
     {
      "titulo": "2.3 - Conociendo el archivo urls.py",
      "duracion": "0001-01-01T00:13:27Z",
-     "token": "y3xdsC6g22QAb6qn3EiY9HNT7DzykheMHPZ3PSl6L01da4WkGnNOBk1wzvtHjkjpduhZGyDLUz0sqLfRzI9E3W5srngy2gxoR7O4zqWn7ZDx56G2oIkqB0gpAHrcztFTfxelhifB",
+     "token": "media:4uuhL-wxx8AADue9yzns6xm2bAEXMaODmWg1_ovbWn2ddQmbTKKE6tGPtDgYM5cTGSDwXozIWOS4Y7Oi30BuPWd6jkN5n6VcYA4O8Mgb8vEV6aPvfJH59NMg-KXHRHw9h0uqxZCB",
      "vivo": true
     },
     {
      "titulo": "2.4 - Manejando Request y Response",
      "duracion": "0001-01-01T00:14:27Z",
-     "token": "bCDFBwEodjY3yUIuWkB32W9ea_LDTumDlu0dtWI1irh2hSsRMjo1ZUD0VUb_na0gysMOtfvpYIuz1ZdMxJ7TQChMdIRRwBc_YViKTa-jlemRwdeGFihowyDO87TQk5tMvGXOLY8u",
+     "token": "media:9pOsDXcVtJh4DXlA8kBrbPOYzHTFNoLS4sBVgdgdJc5pin0mQGvNRGstVH90tSyIC9ieI6a1G9scQ8FfLVr4RaXcAU5bm6CItO3c9prrcUB-5r10YPQdwAjeAjbghJ5qMlWjtf54",
      "vivo": true
     },
     {
      "titulo": "2.5 - Paso de variables por metodo GET",
      "duracion": "0001-01-01T00:08:24Z",
-     "token": "6z5h27Nfug6fBRoqUrJH9LviCWbW-8FAgWUQKwXsc_beoOtrkV5engKGXowIQ6mj_3HcWSLi0QthuRAMqkhTdkk4qGe8YfF2w5Jn8R-4fJcxj4qrYCawPv9Bl1IBzB0k30rN4DuF",
+     "token": "media:Ci6n9lEtRjB4tI86W6Wuj1Bts3Y9Hz8Bdwb0ehTaP2FAFTYSDNTj3yi5b2caTMxubqmvwLV4e8JmNEhVYoSd6KaELzeUnG0OHFFzpQRf6yxg0N9pKtSP-lpm7nE7skZObZiI1fVB",
      "vivo": true
     },
     {
      "titulo": "2.6 - Paso de variables por metodo POST",
      "duracion": "0001-01-01T00:15:13Z",
-     "token": "ur2e1LskZbVAuAxbgv7U9Y5pzswxFUBrEFri0NwQRPzEDwuxQH466fZ-2pI86YEza3SUR24H-QCc9MAV-T6stHM35ja4sG62Y5Zq70nGs34iGgzVDSAPL2_yUvE7piD26Re33lj5",
+     "token": "media:BpVwjyUBetqahHGCpgI9skpcC2c2BFXykK8HLPC6JGZk9aWK-Gq0ETaLeIOOAbu2ITKss0plEGW7I4mMZs4ZmmjWB-3lRvYkNDm-S1c6ZRho5NeTN0JLsFC16_C5GKctWfDJYBvc",
      "vivo": true
     }
    ]
@@ -95,31 +95,31 @@
     {
      "titulo": "3.1 - Introducción al patron MVT",
      "duracion": "0001-01-01T00:10:01Z",
-     "token": "A6IzDF-ULwuHMMV1CFmm0V-F2Nm1eqILmNo4I6X1_gMIQ4adI4sqSwIFdEtsQ5CESLMMUQ-dUquRmjiqXpxozFOFhPafGDRv2beDszE3UaoC6vjPE52DS1tf416kAQFxSzP8kz3a",
+     "token": "media:CZvazaHqPu7-LxF6fkGLjWv-6_EO-uW3jf6HkgrSeb7RS_xdD2MmrkanqqYp1XRcah-prqEHq4BnED16LWWgS48zVbNaSN-Vy1uG0t8bVcS5uZhndAdiTZRZ1a_pvBORi6uc5j2R",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creación de tu primer App con patron MVT",
      "duracion": "0001-01-01T00:13:09Z",
-     "token": "xXxe5GnR4rDqb0YP7X_ZW_kDuUaib1USRHz74GzoG1NpZz-BXjyboQZkgYftLXrjSS0GyXPz1PBcSBDqY1WVbahySPGkfOGm2enpcDgvqNjAVFsDJ2wt2I1F8D3MiJsu-EfBodR_",
+     "token": "media:IQG78yD3GYt36XdUSulQx2WU5Ap4h3zFY1U68F6TMG1RwE0p0n6s-Hpmfsi38rG9MILMDdNo_u-YfPm3WmrLwDsKTsW1vzsMFyOQzccH_6X4shyFUDxExrZnjKxQy7BSr9VUvXsq",
      "vivo": true
     },
     {
      "titulo": "3.3 - Configuración de  Vistas del App",
      "duracion": "0001-01-01T00:09:34Z",
-     "token": "Bmy-laCE3hUlyNde9CqgiBPeP_gghiwJmQR2jQncV5dNB-R6bhW6ovbaQ3v2KFWzfzgomKemq3Assu-VvaM_ZP3b15PZ2SFs1LbWTrl8ixiwc_gMa2wCXhrVIh_UJZWFluwizt5G",
+     "token": "media:Ft7zZO7XGbJisIKfJrC00h9w0WLy-jWoAjudW8pYRs7XTDvB2B_kIp0Ctd3al9sykCCsWW-lWc77-8NvtTviFvqapsS4bD3xlsOQldiq6_d3NrvUtiNkttyHVyV-aOSA24po4TTO",
      "vivo": true
     },
     {
      "titulo": "3.4 - Configuración de Plantillas del App",
      "duracion": "0001-01-01T00:15:23Z",
-     "token": "wsCCiRQGZbXo8Oow6awWtw5of7vo7MFOju_tx9gf1-iO7M9zghk5CEJCxCbgdOSRDDTVhOL7QIm8aZwHn_2mYaTkktWnEyjJIksWc1YZb0bHCi74oVAHPUmdNFp6Y1nMzklu3WnZ",
+     "token": "media:F9qAvuHTHHnHUylAvGOMfLivti3gojPVoseHCrvascBshhZ1pv4Ynmg6TGyP1Tqbl4TK7gfsw8r2JMOWCgGYv1FWBHVCx5D_h3en_SwUvVe_73pnyY80BHa1aa6UwNNyxECGe63Y",
      "vivo": true
     },
     {
      "titulo": "3.5 - Configuración rutas del App",
      "duracion": "0001-01-01T00:07:46Z",
-     "token": "C0VZuWi5Vrc84mM7RD2LJ6MAq_6H0oISFzZUwAgN5Ngt79EL_X8wundoHBY06YUz1GW-hMtCy5TIv8GCSIyeGIAy2oHgGUylVttLCcjEuZZzTKe6TkaXbB2ks78Ly-OjDl6dzBFI",
+     "token": "media:1oToHMK_WQrq0q4kYh9W2ATywu_os5XohGAObnUsPilXh9yYgZNU0LhRDDXmLlKi9PhxZY84LA5xoOKHorPpioCG9O015cqf7PQFT66l7KstslXdJnz6_I2NwFXHGuR1zc7xKYLX",
      "vivo": true
     }
    ]
@@ -133,37 +133,37 @@
     {
      "titulo": "4.1 - Introducción al ORM de Django",
      "duracion": "0001-01-01T00:09:51Z",
-     "token": "oQrnMSbUdqGu9bIliP47ZdcwTqTA4I4N_kgQyphYZgkpA3vE-d0FVblkwuqA6D1UOs6LwUEbNaiu8m06t_iTsTfASTc7oCvtYwFP8hGl-8dmJl1_jrTTAhPkKq4vV3rzFFJS7lNZ",
+     "token": "media:onvjYppqLChdeiXEfBNM7tcGqCNDTqKj9a0MiDVcWyjxmt0Ua_RLaF1pQHiyfSrWWrkyRhZ0pqUnaatzfsOro3I-bz29rjvWK-8dDF4DJZHsHUJlLFry4ElgGB_YrgCs-6EqzO_C",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creación de modelos",
      "duracion": "0001-01-01T00:10:27Z",
-     "token": "R4ABiaYeRgIYyV7ZZprgT7vgGRPAexomtOkI8N6T7h06g8Dqx9046YECof5QxETdDPeQi0OrDzybmqr-n-T6VdI8_7L7v__mp7HnglVa8esgi7R1CS6J_4etHyg3QRIDdZgZ7ez7",
+     "token": "media:w6txofiJ3xD5SJ__IxNTneKOk0-Bj503boYbYwxxGIx6SkXx5Ke6T9tekO1flEv55Wb4DzKUyDAwPXg1axXnu3CpbK8TpOQIuJ_w5P6jEsyslalH8RZubvgDPT8RKGpkLqZC5PEN",
      "vivo": true
     },
     {
      "titulo": "4.3 - Migraciones con el ORM",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "aTZ-97kaX_L6Uh3dWMAK4qdSKR--KUeTEqfQNOekSgxbJxcZTKO6TqOmsb3ZdLW_5wApVcoCTNhzvE-mdh7PwX0l6T0oeZwyhX4x8O01FsoxBwtAQsgvkabElrgLaZVtXLED1Axl",
+     "token": "media:fktj6lHsVuWXpKMyZeJPRtOU_I84LanxXyVBBN3u9p0GDBcnuBXRAv-cg4VjKEsbIPouhC4K6r-VwxaeujVlzEy0-56gyW6KkageocYWVZ8Q3ynAjtYfwfhnz-8tw6mfzsuWPjfz",
      "vivo": true
     },
     {
      "titulo": "4.4 - Ejercicios con el shell de Python",
      "duracion": "0001-01-01T00:15:43Z",
-     "token": "FqLNjJC6ejdV0ezf60of3RFf1FxKlYQolcS5sy3Cjdp0_azwgJaSZyKbswTxpYdOcb4dLOPBtU7PFUW4O5FAfAQi6pra5UG_9yaMpChzxf1lBwhi8lw-x5AGxHqDRQoUaTKWX_k3",
+     "token": "media:J7Qd6b0tDfYnr_E5DaYdSgYbXmccsQHif5NSsLpLmMLG-T73dC0tj9GDawkPSz31CogO6eclwIJqAF4PhIOlPpPVIDlgEI0rtVz4GhzdlUqwXVDnqJiKGVb0VBRGD30e64cCJSL8",
      "vivo": true
     },
     {
      "titulo": "4.5 - Configuración del modelo Users",
      "duracion": "0001-01-01T00:16:56Z",
-     "token": "ziZrlXm1wy4TOk141FK0D6bP8LY9md4yX8qGXGdXG_t3hUyIcdHgjaEMkYgD3g7Lgg1S-o4fkZAFXkCla0PXLHO3rqMiWe-8f9dIY_rfJeMI2Gl2OnDnJMpsPdfpETVcyfLsQM7I",
+     "token": "media:UGp7PH9qjARJIVWdYb9wAn3nadJUe2B_9_X6BKzS_vsxwogWCynNoUNnC5oT65xD43vHvHINMwAdHc4w7hM94SiIkO9a0Z50MYQ6K7XK8PzlOObjyqgzA54rKpgc0Di7hQCXOdh3",
      "vivo": true
     },
     {
      "titulo": "4.6 - Django Administrator",
      "duracion": "0001-01-01T00:17:09Z",
-     "token": "gM0qjsJboKaIKq-_lVqmcmaRULLGYw2VMfyPb4gnw2PcobVORh2GLYs2LSMGJe68jQZ8oEti9oUH7IlEM12JEfR4AvdNk14fkFYG79XhrX46AuTCNgP5YyYZLHzzhhDr_xHGiv41",
+     "token": "media:mhsPWIzpxPfLvO27US-qNA4EMbh29G8mAmNVpyKcDBaoAIP0EXnxP4vgM7gzUjcXShchokijJCCCpBpi6Qs7mqjo4pCTcLtWkPxwCMIIwi01E8rbS0t7hHR_vsCYptC22sUc5CtD",
      "vivo": true
     }
    ]
@@ -177,41 +177,42 @@
     {
      "titulo": "5.1 - Herencia de Plantillas e Integración de archivos estáticos",
      "duracion": "0001-01-01T00:12:39Z",
-     "token": "VpBTAJdMFHyiqCY68I-qZzgOzu6ASoJRp8H_oO9Ccj99EK1qOkoYTTV4J8WxpmuBMV2bh_so5muYUbbXxSle9fP05o4uLPpEzHnT4BsgDSpjVUJWGgTznBaL6IGoIgWS5wB-wBcI",
+     "token": "media:BTmDuM390ekRe0hE-DkJgFXvp3Gyn0uJLyMqU341xXydQarVl0ngIAA8wbhCFPOdG-JFy0HHxp4vpiVrtfh_J1cRxN8TutVI3mLvRUO8FFeFkdNvvTEtvyiF_SmAYHF1Epp3y4I9",
      "vivo": true
     },
     {
      "titulo": "5.2 - Comunicación de la vista con los modelos",
      "duracion": "0001-01-01T00:14:01Z",
-     "token": "lvg3kPcytIL8jY1HaE11L02fJI4cfKhI3lvXcXTO_jaYPbYNe2_idCrrCKYWjQtrH2z55BKegr0kMrvZFg9zyBwVPbL1aKVzosSHri4EWTvjMOkrmBFEPNo0cN92QjIm6TUsrsAP",
+     "token": "media:HoxeniISRNTk_lFgx3dxR1HGgaS3kycxGDYlwas9oPMwYspEnAmg1fxJCUK7goPt83sLRBFtfPRL_yHjA-4UWAzmQqBR7Vm_W_7XZ4cBxKzrDzcOqd0phLOTeM3Ej3jV_oEkVOha",
      "vivo": true
     },
     {
      "titulo": "5.3 - Presentación de datos en la plantilla",
      "duracion": "0001-01-01T00:16:37Z",
-     "token": "1SsWP0SnABDBwex97gPDtzooey6GXp6UfXmDnty5qd3kb-yF1aa60PGYP01kwboQbWJHkIEgbwZftyd2uXBknnK7sYb7LlgCqwDZNk5AY10WuwN5oIPu07JLj9ZiucsBzPY5Zpt_",
+     "token": "media:gZrrWt1weugmBR37_US_fDkRX_mPQJ9ibzT7-maHy26G6_T6u6llaOl7Uo3HuDPX5KhVIs_enZWtWgDJgEUKnmvhvlQElLECSTk33AcWoT29cbm5THhIrWfsu_QORB8pO1L7p5nG",
      "vivo": true
     },
     {
      "titulo": "5.4 -  Manejo de Formularios",
      "duracion": "0001-01-01T00:19:40Z",
-     "token": "uomUlbMqkqgaNUlxFlqL_wtGMdpMy9Oi9j_J0lxHnNVrVVCT-MjNDlnXk8n5zNm15tB3DErkftzSJeAOpYKyjLLVN3ZlDwfkFFVJ7azKq1bB4oGyRaNpMeNe1VqoZ-j1i10um3GV",
+     "token": "media:29gZ8jz_Eix2x4INqPoinaZc3D5vb1mJj730SgSKryDXQ1sB01LpgaUa1rXsolLtnYwtRTsX70vqMef7EqWNIxDXeki0n5mbbQKQfLBA0Fv8FUZUyo6jc6AsnA_NOxGFxMFgw1IK",
      "vivo": true
     },
     {
      "titulo": "5.5 -  Creación de cuenta en digital ocean y despliegue de droplet",
      "duracion": "0001-01-01T00:15:17Z",
-     "token": "-vuXbtTDaG7eWbG6MjgQ1zSQZGFiXGkZxUk8kYIVAr2iWmuHMKZHIyyU6gYR-nbppbXqhLuQjVpLVQOkX88w8U-KiepruENNfvyhanLJYXjGTMrGSZnr9BPdV_PB13rJYT4X12sG",
+     "token": "media:lLzeNyqQlhiI7bq-uEo7wVFsVSUdu0H_RusQomREeNf4mGx9F-xcRl4Peur01zeqZZMy_Sk2u_l7HS_Y58AZCdTbNa1yJiKWv8DFn-A9kdtusBxYo0A1VZX42keYw46BZk0nTWvt",
      "vivo": true
     },
     {
      "titulo": "5.6 - Configuración de proyecto final en digital ocean",
      "duracion": "0001-01-01T00:31:23Z",
-     "token": "vJJKxQKT3kDPLUA0PLLXFfmLQ3qIskI4C50p-FIW7YijU9KHer3ISBCa1cFQ6au3AYajGETKlnzSVYHcAuRGIOOHGHJDx26OU6K5t3JG9P_LwUzUfLlnm8pys0CFUxeiTKS_B2xB",
+     "token": "media:WNK9CMzO4tGnLbdu6tPkIcklaQeSnRWkUiV7SRvfyCu0eUl4XDBsHNJnS21lfeskBgR4IT8x3ex2vlCIVdIWxfpIUJ1Jlt5oOMzn7qrjA2SuDWZCDn0iUPv9erpsJnHbr7EjSIph",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-11-21T15:07:45.379766Z"
+ "creado": "2022-11-21T15:07:45.379766Z",
+ "pendiente": false
 }

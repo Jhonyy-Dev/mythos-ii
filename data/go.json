@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida e Introducción",
      "duracion": "0001-01-01T00:20:45Z",
-     "token": "UaU7JjBoKlfmGXMeT7SFFMNRx4HoC78VfMOtSgxfsQex1Tf1YN_61MW_FSV17vLEoGZf0AQMizwrJR-MXA6cGgMm-_NJ3vYR86eAxl_Y9uV3P-tLA2d6GZvSeOiehrraBy4",
+     "token": "media:JAuPnobbDTLO1DAcpepvH7kwwc3rhotcnFVouXSX5Ek4iAM9Dz-yJfAJEpVFCpcqexnag8IS-vpqtrhGsS_vk57Z439lwaXJgol-FjnSzptFRy_ep-Oz1VcCJzT28dSTkJ8",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué necesitamos?",
      "duracion": "0001-01-01T00:05:58Z",
-     "token": "ZRVLYUE818onohta97CQvH9T89hvVII8dqEmrvFzOecHbq0EuMWYivDPdEqK7ACIStNgmZ1jUFymadpHEvyqWbgajlcpA1zgeOeklmryYv1XQTtcDhKCNoCDiOZ3CrA9l0E",
+     "token": "media:BKDNR11__9t3LrlK_IgpTJMoCbbVAvqfBcMC5SPk0RJd5drCVkcqjwM59eAek77egIjG1IwxLgMJls5SJNZvvBoBKcfk1Rnl7cnBznO_dpuiqNjXqLmJX6Xj4jugyV0QMZQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación de Go en Linux",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "Hqsf4ey4SBqEpL9izNvOuRiu2yJyruuxwhC0IU4gtxVdLzdpgEeZ2xSgdwuFy_6gfnET6ifUksy_UrBZhKEdyraIiK-ddxTcFXQRnLauDirhYEF5eslXkdKWnMtSZ_1omKk",
+     "token": "media:ZuU8ydyJ0CSVm1uqzplJbN9fraSOERvUvUVYHYIFPcL1jdnEnQoa8AIsb04AIFFytKDPOn5gnvC769KhDVfyWOQPiTgFrdccSIXVoLM3mQVwMUK6vwugbjq54SnchYHGIO0",
      "vivo": true
     },
     {
      "titulo": "1.4 -  Instalación de Go en Windows",
      "duracion": "0001-01-01T00:02:50Z",
-     "token": "6JvimxMBmg6vzaF7XTE5h-UjsGvoov2l_Dkz31kEqO6ogeCev8TgYzIOCzVr3t8DabkiFOkfEybhj_uCPToLM-1itqaqZNVmtf1j8ZaHmKwOc-W6p84yxCGm3Fb1KS5dDys",
+     "token": "media:_zP7Eg9Ias8HAci4XE3G4IYlFq2Vypq0rW1Jfy8oR_0Qq7vITUfIbvumPsoVXs3XVKrlV_bQ68V9g3i2xQQy599hqEcJz7msAJqRafn05B_wiMO0RD_sji4VhHBZB-xmY_M",
      "vivo": true
     },
     {
      "titulo": "1.5 - ¿Cómo trabajar con Go?",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "GMZl07njNqMOUNJSA3vTVJz-SIZvHAl4Xq_Yo8IV0HoCt2Ddtdjw9sRSEhezx6DpxVLefYjDq7JbIHHwBbSc14f9IbM1dlTx5d9RHJ6UWasMWPqQc6Mxv0IbSqRIs-Q9yGo",
+     "token": "media:qx8TILsiN8KtWyiXSv_xKfzFet0GySJNAKANlRb3eYVpWyaqRj4QCQUZ1hmt1kDVBCxTWd33-_dquSNsxVhDTo3TUhC5v9iz6tWk486WVL7nbV2gXCkabcihUKK526FlSZM",
      "vivo": true
     },
     {
      "titulo": "1.6 - Demo del proyecto final",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "sBIRB4cgpmoJbf3_p02gjabUaKE5B-rKSz6dz2PjvwuuxXlPhf7SRkUa3cDM6N9PJWsd25sRTjGOKrOdncTfl9_evk2M9_8bM6wv_hbBttzT5ThN7352KFgUYLvs4H3P4QU",
+     "token": "media:LLG6QhFazU1cSZuWVc1LfZIz2zBxm4062-HP0eiHX1NSb6Y2ZVILM_H1gEFUSnAVe_OlgPpmjCQiUy4A-1oXWrgxzjAMavUdrSuoyKxkV5gjsYj_tPkPdwVfNWk11n1ntn8",
      "vivo": true
     }
    ]
@@ -57,43 +57,43 @@
     {
      "titulo": "2.1 - Variables",
      "duracion": "0001-01-01T00:16:00Z",
-     "token": "iRdlf8JyurPkdTcRvdY7Uldvx3kSZ63R3OBJVKHCxN0m3evzdOlkx5EuWzYivj9PIt2cf1X8LHokUkKZ9JirPE6HA0_kVwJIFi3Aj8bWQRGDJmlJcyFjhoDy4o2yB8f2AMc",
+     "token": "media:EGVJq603r_sTauvqAbqqtsZik-ir6YUubFF7CPL8DiMsB4KSZgRJ7c2Ql_nLnxzExHeCRgqAsqGKIHt1hG0Cx02odZHRSDU6w7-1YY0ol523XWwKxg8L5UJejD29Au7FLY4",
      "vivo": true
     },
     {
      "titulo": "2.2 - Constantes",
      "duracion": "0001-01-01T00:09:13Z",
-     "token": "RWoknDY1QPwKH3p0Co4EkEfm6jeETpXpoqR1yz2SfT8k-dVYbzNOWqrcST__vpruHW0jl_abCgxrbe_qA-jFa_reZs2m6p46URC58oioiOGtUowSz2X6AS8cXZOxArLoPmk",
+     "token": "media:99UWD06k5wHYus_Ki6xiR_Wxeu6ZPYlysrit-ib7P_-9v6g2_ne_VF0cZSoSqJpW7Y6zqQILAeB3jLhTKlFTTur9XrC30DK2M9ab3PP7Lujmt3IsoPZsn6n9r_FJMW4IIaI",
      "vivo": true
     },
     {
      "titulo": "2.3 - Comentarios",
      "duracion": "0001-01-01T00:08:04Z",
-     "token": "n2lKNiYlpnN-FFF7aVz6rcArXH7TAx3D10fMCJ0_cSpRolecEkm9-u_kYYA-4xm35vvOjWgNJmUxKoeVRAUrOslQ2Md6eIPJrwpe7nQo-eIwcLRAAxP2IUf0XahAChpylRs",
+     "token": "media:PN98LKGJIzIlsuE41nwIdSIJTu3xBUia4No46Zppjnf4jPXOkCxQOjyozg8mJHRo1oxKUCdMVfyUh074SI9O0lFZLnHEq33SkCtuffK8UmwappJ14lqYUqXKgqQ5xNFXpGE",
      "vivo": true
     },
     {
      "titulo": "2.4 - Tipos de datos",
      "duracion": "0001-01-01T00:21:31Z",
-     "token": "MQdEUHVO5vZZ3Y1TLpsGz7PwZkUIHTo5C-H9L3MFK02ypd1ydtJK_JpRNfbYdeHd4e5E74UgydNtgnM9fiZwxEd3t_f7Wx-L5bZ5QId4CX6whj4ITYKXQNrxYQV0izzJ0JA",
+     "token": "media:tDlTrMk2HB7-vi5hmhtj0ZZL6V_3RE39apUJxXGJsILhHaqs15zqRc4ITSk6tkijOmCdcd8st01SqnHhdnzTFVoXSnr7OCzEMbDGqGrzxKrA4iLxkbfbdg7fppaGL7WfxgY",
      "vivo": true
     },
     {
      "titulo": "2.5 - Operadores aritméticos y de asignación",
      "duracion": "0001-01-01T00:08:09Z",
-     "token": "rzaYJp-5RrYiBsrVStuWg19LeZhWz5OgnCCbOZ8ZN6ARW-B0TB-3CFg_yUVS9V07I35DTUzAVIcRxJQ5CB5h2ook_-6NvKsZEXWVJWg9k96g-0jNlASVK6qJYIctievzWRM",
+     "token": "media:xdzaHLRYZUoCgHikk69KKXeFxD-CuG8c2kG-WwGFjcb6HMeWwlXCaRqhi08iCQwmQ-wUnbuQzHFh7cQIlr6By78hwVMfZOh1uWxCiwTQedeFWroN_ydi-nl5VmTSiFDOYWM",
      "vivo": true
     },
     {
      "titulo": "2.6 - Operadores de comparación y lógicos",
      "duracion": "0001-01-01T00:08:10Z",
-     "token": "b5NsV3-KSTeFv_gJEwvtBLsYRsBsrJIvXtlBGWAuI71TqUVM6SDevXHyqbRXcSA8Ttaso4JiYR-bRqXnC7370WOxYxi3M2nQ5EjinbwApB2JgP-RXgmwdnkJgb3fLyeGoGo",
+     "token": "media:VrlvIz7vJ0di9JGWyj-wEj4Ezu8xG5mBS9uudpjljo3orZLUuwyrDoxVDSt5U1lAt_Hzt0KSqSXLYq5qJxyOMVWI3Sv2i-RRdB6X-JR6qswjJWy1ewOj0sAneqGnKtfn_-8",
      "vivo": true
     },
     {
      "titulo": "2.7 - Agregando constantes a nuestro proyecto edls",
      "duracion": "0001-01-01T00:05:15Z",
-     "token": "FBAHoKuLFKwmaxLCzO8bClBL7_6Xg6NHaYtHshI4v-kJxwLgj0e1Su5Or3i3W0KXqKLgVWOYsdwkvHk3gE5qyDgHVXUgV8PbEYj6qnS3mUB1xSADzjIAcaJynf8wIjAh5Gg",
+     "token": "media:4MUK4NJSgRlV8fGx2BYhHmSkDua3XvB1Lw9p-Mz6j-lb38YRjuhzP1F5_NbE92Plth63OU_4J-7gq6vlNFiPdyv5CyWmm9mW6tkRrmcv_rK95uj73m8_4YAPNNm19SBv1_4",
      "vivo": true
     }
    ]
@@ -107,43 +107,43 @@
     {
      "titulo": "3.1 - Punteros",
      "duracion": "0001-01-01T00:07:03Z",
-     "token": "uigP9kv2y6tiUm1jRWT3YXQI7nibAidaR6g8lqdCLBQ08yi0cTlBfdvYlMXbbEgkNfxYggGfOjkUgZ_azuMYG5O0YkN7T7or1bmKYhZQkmq3125ixnt1s5B4WVL85JbSqtE",
+     "token": "media:NCK69hUEQk3DYHzZjkbHSp_BO8xK3QG9olvKnfD9DwqttC5GL5MFLDyvoshCnQbndODawB8FVGbDhCsMqdj3bx9g5kkWlwoUK019ZqqgSXfii6hhaspm4JR9lEEPV4etDR8",
      "vivo": true
     },
     {
      "titulo": "3.2 - Arrays",
      "duracion": "0001-01-01T00:04:49Z",
-     "token": "86k7EeQzdGcSXTQBNGdDKesJ8IUY97JYABc3AZGewoU5J0OCoM82YUx4mUG1p6kroQoMA4JSQIXn3t5kbUnAEPFeKxwfwwhseB1taPaENVSDl2H8__wLed67Rcb6_3oUxg8",
+     "token": "media:ey2LB26NX1kjEtjf1HHAunpEj0uyFpeCgntRDfFo7o-9_kieHTLj5yuVz8A8PHDfXgxK8CIsGGHFWV7ov7JMV_VvvRBqK7xaHAXgujWHY66-TnYQGpjDcDAYRJ4bIJUDCbY",
      "vivo": true
     },
     {
      "titulo": "3.3 - Slices parte-1",
      "duracion": "0001-01-01T00:09:52Z",
-     "token": "16qDaluRM86lctIdo7CVvf3jD5Gx9P75u13rfGlY7_yY7JVxaRkjsslYbV_os_iZR0fjCZqrQpK9Gqm-8NsWAwm0q42z3TiPZze_406Uz2osPt4kLuZ5pcdWvtM0QIvdsVk",
+     "token": "media:QInrDIqed6Ehf6EJHg0wm4vrWKD6gSk38jYzHBUDGjkhmg4bu-pBjdOxC0zGGn35ShnfKY0t8dbi_ClVdAVXCxYcjqPf-fORm_kRKAMHMKIYsmRnakitcyhFm7Yf4YBQJCs",
      "vivo": true
     },
     {
      "titulo": "3.4 - Slices parte-2",
      "duracion": "0001-01-01T00:14:16Z",
-     "token": "9nEtDNmB6xZXsfDtGM0NQytqxHn-yfFOVZE8PE8mVAAxSyWbjHQmrIB94rho3Ym2kc_zt_AvuEiyQWhkQcdfCQqh-XnaYL5VGQ-68dX-eNywHD5txAEj9KJzBxP1bWppxwY",
+     "token": "media:osWHkG9Vm_1zbqptFncL_7TIqgjJ2b_vQ6kWxZRLmeCi-EOMsCmW9csftYCKCnu5lhMmg0vElF6312npGhSuMBY8VJ6N_ghnANmlx509L6kealIfUfQb8XPYbHpbYo93YSA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Maps",
      "duracion": "0001-01-01T00:06:33Z",
-     "token": "jPGPhn9OuJqSoIQt3A15SnWJFWfExyiO8uY1l-kPr7YfkZug1rGDZmKmy2AYTuH0iHrFIfLLB4TztDxlPtnz5_p_0eh2-pZf5uKJ-IjTejY-tLzYIZWltgD1trge8nNWSM4",
+     "token": "media:d85_u5C7b1txvAatsToNHv6XAZNkujMMTB0CS_OB6wUngQMts6VD9MP-EmGuAz36mJWRNNL5QGGhUqW3Wp52m1XvkEBwx33ZGEjkPNcRjeWYZrQgs6RryeqMMERf_3b1rkM",
      "vivo": true
     },
     {
      "titulo": "3.6 - Estructuras",
      "duracion": "0001-01-01T00:08:39Z",
-     "token": "S0WlFeAA5DnLYWWkKJuBUXLbFnhLo_0bG_xsVFoJM3hmyN8xP_64-A2vP3hjIIhRJwuAoeUdZXDBCqnjj3onJ8P8UoY_65j8i8ITtcJUs3fdp8_VLw8TrNHFecLVCbKimSw",
+     "token": "media:ucRViuhfGTCiH5PVAj8-5PdPTR7izVknArfo6iiAEDwUYfUC9sUHx_AbpJLgGcQx4gGbxrvfpqFyj05D0tgz8dR03qWEZOlxGpPps3aislmVMFvGRFMAO8nLsBXMn6sN4VI",
      "vivo": true
     },
     {
      "titulo": "3.7 - Proyecto",
      "duracion": "0001-01-01T00:23:40Z",
-     "token": "wo534-F5U9r_OzZixk_ELkKf5GLCbDjX63zNRfY8Ix_wkuE_gj6yFmGhUwdoKeGo0VIkM4Cmj_Z9h0FI749qjpySQvKqB-m_KJE_OuacY4EhfRZaDs6svGt5DzKGFXF5KZQ",
+     "token": "media:fduRZRq2XULUJEH1Z1CB3bBv6WKPUdXcfFshiYXymB9t9CCVPykZaCQKYOGNXA0R6lW31H3s09EtbNuVY700sayZkvSZpKzmS_tm72M6EU-UfZ219T8F_V12dXI4R_qwwDY",
      "vivo": true
     }
    ]
@@ -157,73 +157,73 @@
     {
      "titulo": "4.1 - Control del flujo con if y switch",
      "duracion": "0001-01-01T00:11:45Z",
-     "token": "dnyt0laPBJNpVeATuFBlahNWBrKsjwzLiI_AjesMsJcn_dxM-y08vp2QBy2JF382PEPVy1ACI5JDh6uSG0FPw6dBi8Z2P43uQu5TVrqOmzbmOjwRMTEFmXToOtdGVF1sbNA",
+     "token": "media:TMjvbeeZtgEFxmFhCLmagA2aD_TTXyXazQWhPEdQGQ3V3Bp6gNzcDfnQrW5Apntd3gHjXu8Y-LtzSaav0_qBGuF9Gtm0unQVtyL147h71SYcHxgY5O7bH9g_b1X4GrgbvPc",
      "vivo": true
     },
     {
      "titulo": "4.2 - Manejo de Ciclos con la declaración For",
      "duracion": "0001-01-01T00:11:18Z",
-     "token": "Mohu11WySjwYr6IcSXcXqZBoPxLUlmPxEsVV6dnQiUeYNGBQzEz70PjEgP9Q08JP1RlnUCQP3TPjvlvoWGVVPfoWJ9KUxGbV6MZP_KAeQYQ7u_OoeyhTHcY91JSNbzYyJj0",
+     "token": "media:DvD3HWHQ66nFO8QNRqEAC7I6u0hMnwf9YUOUEv9KbX3E1-c3R1uWLPsg1Q4Po8ATp3SFAtpJ-X8WCH3LezzCCcr3vtQkt0kYngRgw3f5WTZ-KpQMGHoS5c55ZahxdnopSIo",
      "vivo": true
     },
     {
      "titulo": "4.3 - Funciones con parámetros por valor y por referencia",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "KpMQxNPCg5X2dRTNqkJYCK_1672t60FM-zz6BxobX639qRhBrLVKY-JO2erqfOyen5oOGqYSFCt9czQmdy4NCnsoqSB9-CSTVQatuGWuWMNuMFw5dKLnT_fo947oPVYD6a0",
+     "token": "media:HHylc6VFHGR6rLmiGKOIXD2hG0vyVcRg8AxEa9ZSpf1Z8KWKxPNtK70o2l01JMgrhXbkVN6mAyhmxrHSLXB7sriSLm6JaM5h_iwGlYVJZ_LDNzDRdJHbMutHVbDtpq7Cy98",
      "vivo": true
     },
     {
      "titulo": "4.4 - Funciones con retorno",
      "duracion": "0001-01-01T00:04:16Z",
-     "token": "rcnQem8YnNhnNqXl97G7SrZx5kz6VvEo22ZGqJ0yEg4KWFjBtkVum3aUvtzkPG47lz35cpdmm1CC_33XfkJ49_ycUiJ-7oaYXTvKTY188nmCjaVSMYKSBAUuCANz69LBW3w",
+     "token": "media:FH3lugb4IOhsJobeG_PTvHpS1cI9ZJRZLFl8TsKVDwvhg23zevbCZXtmasavvEnbVHvWFxxt7Z93QedRQe2FIDK6KpU_hOoUBf_M2XFA3PunlChBLzg-K7LbB5_VY74eKRk",
      "vivo": true
     },
     {
      "titulo": "4.5 - Funciones que reciben y retornan funciones",
      "duracion": "0001-01-01T00:10:51Z",
-     "token": "fZbI56K5xt4xmKKJtCd-8zKoXJRZA5eucsVDqcJbChhApfaBT4678v0WCgq0heSMFaOPlyhwdzXDz0g5xby05VOUqrium1LgfmjjmLjbdfpJLFp78AKcYSSPY8MXP7IQmfE",
+     "token": "media:j8G3ANRP-hn-RAUARR0dwnzSA1JU6vC75zWRbN-k51eTUQRP4wkHcRYgrMPydYR2NCNa13BTSeUy2re6Zq0Rvq-M8iobg12X3RCEmv6JOUxY3JlxtIN9t0cKHUROrKEIJQw",
      "vivo": true
     },
     {
      "titulo": "4.6 - Funciones variáticas y anónimas",
      "duracion": "0001-01-01T00:05:18Z",
-     "token": "-QXoPyVMtPVym5toxHX9yHXgCtJAHZo1Me81M3N_GPeVWn91w2K2vKVgegOHQBT8QF2ahY27gav7bEjo3ys9JEyLQqayz_n61qZITTb_A08K6uK2m6YcuF7lHBKcgPhotXQ",
+     "token": "media:T69_YuEHg407RAvxn0hTuYR1hoRpzOxQlqyGv8nVycjblOwHEVZrzE2WxS0wbKizn2tLt6Tg-Ff_xJI5vW87cyynaRRmrJzeDZS4it6zxh9eaLJEnvm4l09I-vYc6suKsCc",
      "vivo": true
     },
     {
      "titulo": "4.7 - Manejo de Errores",
      "duracion": "0001-01-01T00:18:49Z",
-     "token": "HyeiQQCzNDehF8zL7GX-DPtqNWHg21EFEm0Z552yhmSSLk16JPTwoK8rinRb3dcnXCznm0Wpjd7fTMx4DrMkgQbBnKYlcbVR9LWJvNrg3jzohWTuZIUwLfyaZnM2jrckVqE",
+     "token": "media:NmkdLncLFS7yGAftdItcrMX1gkdIRcVxMc1zrE6ITNDK6IJPfU9wfGESrJO6cLh_872KSydDy-IQxSH-YiIPsyAHkv6HF8Cns1zcJ5hXldi0xAHWrOrkQtEhw2zJ8sjD-Bw",
      "vivo": true
     },
     {
      "titulo": "4.8 - Defer",
      "duracion": "0001-01-01T00:09:21Z",
-     "token": "GHCi9Tz01faNEXBcA-3wIZRp9XwzqGl7XGcA2KYthyYduVvM-d1PELQVGV3PtVuEXcrMSQxFqPNSFkZ1_1dPD6Alwytbs7sw3KqwcR4Wn7SbHyq9q6TLa_OUpsDgdqj9JWU",
+     "token": "media:YPOPlBmjSja8uBSo9XCKfPZ9czKMZbV6Nvdzsspcdk9fYcONLuSS15ZCOFDrhnpGLLXrirkh795AlCZhQ9IFaXuxIQwDqbL8POLtuf0OVkD3jCHdaHJP6qV-OjRHeWoNnh4",
      "vivo": true
     },
     {
      "titulo": "4.9 -panic y recover",
      "duracion": "0001-01-01T00:05:17Z",
-     "token": "Ns6JyhgIwGm5ZAqd9KkKhE5VVCzGmy5_-ezbtceB-bolr4fmglfaNiFhgswMDkX7IHwxDnjsyLxwMToBQiM8kdfnN4Vip3QQCUNkP21WCkP53Ut84fL13jsCcx_U9a_EcO4",
+     "token": "media:uStOKAK-ty5KK0Mm0p9Busi7tCMZMrE0jsQn7Ejx5fQ78PXo0auecsjzkNKJdXEbjSxYTt_Qkr4OtaUoTalPo_FM4bG4hJXYP7mIj2IjD4H6xINUP1GY70tWFnanBM-A5pA",
      "vivo": true
     },
     {
      "titulo": "4.10 - Proyecto parte 1",
      "duracion": "0001-01-01T00:18:24Z",
-     "token": "WirOQe4K6tzmqD3EtPqfOV9q4fxVndgOG0KAITHqR43zvONTpPRA6kyBlUeBqprTW4aaIz6Bj2WSwljfdkSI2zrAyv0atgGulfOglQVZhMoXv1RC38i-NgxZTm_aYHNhLxY",
+     "token": "media:fFzM0fiqEfL6K7GGBI_Vhl4JiHBHAv-1NOtdYF7WkG2LMyAfg8uu7mzUqYug0ch-tRbZLtM722iFIjrG1hzh7H67CqObh0RbPrB8GlehO6A_EDUvILLrupA8HLnaDwgRI88",
      "vivo": true
     },
     {
      "titulo": "4.11 - Proyecto parte 2",
      "duracion": "0001-01-01T00:17:40Z",
-     "token": "vYiJ26RJ3J4RdINw8ovag-UTjKv6G3CJCt1r7zefirgzGR-NcPqx1EQcVG5a2dFcqxLapNQFrU9Jw1ElZjEP161U2HPT1cdfwNdafs5VwhKfOa-ziqkMoTnyryFG-cdXty0",
+     "token": "media:GS5_UetzzW-ljlMgX6fVGst2Y1p6ZWEcDWKP8OtEXz0h_ngl0skiM_YVpxFzAosyrB3X-_xxMLj_ycbnx4Hn4ShICLbPeJTCDCjReIVyWgWHKM2pA7unf4h6ZyMsF1Uxm-Q",
      "vivo": true
     },
     {
      "titulo": "4.12 - Proyecto parte 3",
      "duracion": "0001-01-01T00:12:03Z",
-     "token": "6BxDpHCXEuO1ASGI5Vef69TtyFxVnHctpHfAunpOo5IoAhT3F08DaoRj5G1BNJaAd81HFj4sQBQri9mXlFLdbJ_X77HT5yurURpZ8GBnY9E99uCq2A5yjEFpoSVD3YSWmTU",
+     "token": "media:tlchf3x6qOQtQ6jusv0WnURmrPfRAoi6VOFm_mvKlQTUOw4sqxxFIejXEqtmutU2eD7UvKoK1GkFKQVuPc0wYSAQRIrj_j8lMOfBl82I4jWGN8SD2b1OzOVaccDTI-9VXaY",
      "vivo": true
     }
    ]
@@ -237,37 +237,37 @@
     {
      "titulo": "5.1 - Funciones no genéricas y any",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "f8Q5BkMB7KPoN1kw4vxdAMG68dSD38j2TQZlxxYME7tCNZZ73pAQ-9icjqMkIWV7E6lec3N7Z8MzGHt8-0gczk869nGm6hsqB3D2MdNkycqzDCswmHrrPPHI_Wc3Im_L3rQ",
+     "token": "media:vNkmhYiaWPaH8-A9laQHCW08GqmnfXW7Zd3R3pvOyrI5JbB-PO77hYO95M82yGiF9L_lHWr0jhEh2Zj77GXY7xc3t47eG631PkU8YDCbXCjkkmeFbmEzdtJ7DXbm6A7_aRs",
      "vivo": true
     },
     {
      "titulo": "5.2 - Parámetros de tipo y constraints",
      "duracion": "0001-01-01T00:18:59Z",
-     "token": "8j2MRJFnGETYUxpYZ6-xTxhpFFbK5VxITybJZaQ87aruOmxDLfdJ7n4cjqxfVUWh9u0ghHPbIJsrLcFLt5aSZ1wKJ76TG-AE2wJ4muyzi5LAwnDmN6qvcLEFeJOkrfXwxJE",
+     "token": "media:peMlSk50jGgtAQn5ZytDgHHANxa1KkfVim6XqOkq7zcM_UIzvlMjoVQlFOdbm0TleQajhIP59MAFoAgmZo_tNpJAuB4gdwunzUnf-aM6FLuHeRIJnGXMGkzMVW3EXJiUwFk",
      "vivo": true
     },
     {
      "titulo": "5.3 - Constraints y Operadores",
      "duracion": "0001-01-01T00:16:44Z",
-     "token": "M-nDa9KKiIPQ09usq-mhBLvy46Hc74TjAJAV0279Cps10L4nx9PTzkH0J_B6ZPbuYqUh6WIqfuCX2spe-Jywjym33s7BQLtAukALtX8hUn2CpNW6-9sale-x8wQf-hBVIwk",
+     "token": "media:Qs7bjrxmOmc8bGuuhbCBblhjViLanGDnADg5YKNu7jvbrDiklqUhsUJicNHewczZDG-yvb1K9Y0hn6iVYqt0BzJaCcZ09OjtuodRhOGnITXUvO4YOdus20z_tlN6H9HWMIU",
      "vivo": true
     },
     {
      "titulo": "5.4 - Tipos genéricos",
      "duracion": "0001-01-01T00:08:35Z",
-     "token": "xMjKVxO9rGd8T078aHBFnwZvGAAi9LoZ1DaIb8tLZTGhQOk0GYtiN-UE4WkdrbunW7VrA23xMPb1P05L9dBZUKrndAuNnuRLwJsueTiOOrM7f3UUjTpXhGk4hYKvx7-p8pc",
+     "token": "media:ogz7qZNpj9TmuvyuEBaAC24btA5pJD7-2pToii4MoxPgP1ppz346JlRwOzafz2t0iFzryMdlgOHr73EPTLHAkhqvlTP0GgWpHklzT8gOqJOI0urdoGr3oiNviCxxnTUnoh4",
      "vivo": true
     },
     {
      "titulo": "5.5 - Proyecto parte-1",
      "duracion": "0001-01-01T00:13:46Z",
-     "token": "8tmxIJLXsGd5lo34UcldVv7gSM0l4TvTRfNaYsPikHzuOh4mV2vbeNS1EZcj9lIJEaLLTlgFAWKGYQY69o4k4MfRG9HONYyVm6TLkAj7zPb-sTZPvxhdnGGckDWDS3sSdjw",
+     "token": "media:eAEmyktgzf4T-trOdPv-w1AZk4JNWxqxt8GanlfPcupC9AKarDpLfp9iwljKXYOIqq3mMJpknM06DuzAvClUvbEMuD_upSkfPtlbzhASaYHUvYcSjLGk1sRF2dFSuBp3esA",
      "vivo": true
     },
     {
      "titulo": "5.6 - Proyecto parte-2",
      "duracion": "0001-01-01T00:13:24Z",
-     "token": "7v9nSAAsxY8cB_WCyEKOp4lZexkOxvDzmsOfxbvC-C0G3KQEFQx2edo0lvzXwfzr2XyG7KZkpOSUvGr_ZZHcNOJt2js30RPpMoMo6mXcq_-8OG1dC1GtFH25T4xsBxAhXhE",
+     "token": "media:zzAzHcPAdK7pXZG7D_sW5Zf5W936C3IS655Unoa8ijOltXzPvZU2lI4ghCUeVGdOqydmZn4T0TTFf7G1JaG3iE2oc2r24XwJ2clZobrh_hJoeNw43g4gbcaPEdPO8ovQvcg",
      "vivo": true
     }
    ]
@@ -281,59 +281,60 @@
     {
      "titulo": "6.1 - Crear nuestro primer paquete",
      "duracion": "0001-01-01T00:09:17Z",
-     "token": "H1ZYqRdn9m0m9O6-Sb8QAWKG2op-SEcT6SYxa-l0-F7HGK7DhZUhX0q1NNQ0SjYKP1IY1-5B4N6necEZnK_bZY6GxszyKSt1wzuvYVtY5IzCu9G7t_RiD9N6IQoXuBJtH9k",
+     "token": "media:k7ZCvd9Gu8sXnmPZFKQBhbq1oOf5sVsnpSQKX6CFT6RzgiwpOqX-FUs25Vi4Gu81OztMIMIEepikmqVC5Eg0MuId5zCPhjpcP69A5eu5Ji2Og-rB4cbfmEPwsDtfHA0ibV8",
      "vivo": true
     },
     {
      "titulo": "6.2 - Crear e importar Módulos",
      "duracion": "0001-01-01T00:10:12Z",
-     "token": "6y77VbCN6bic14Ppd3-DpDpKHwYH3NVKKvmluR3eR66vWxQl-P2-WVJMakhWjRiwjnNa6ZW0JF0lIuQLe0IKH-Qa5CzpmCYLr7rY-E3aBmcUObjx8ObiLWLhvIbdY1TM6L0",
+     "token": "media:8xp87Qh-BOHFdAL8Vnymvk5V3Ih2901v6mpSkulTF1-E5CSkIWT0960Z8N1tTVcCL-Rwl7yDvOHrNSXf7tQ_BGIT01r7WPF7m2dFLAoztgOsWYjdszYnjvy5DAuQR4k2uts",
      "vivo": true
     },
     {
      "titulo": "6.3 - Versionamiento parte-1",
      "duracion": "0001-01-01T00:09:33Z",
-     "token": "IeqBJDHnudoUEkS7r3g711BFwqBBCXTwpwUVWufc7XyQBrdNXZhxIT2AUm4jXBBufkrE424qqW-jgxDmbYgEzTtgegGYEFIUyOz4YCN5X4nqYB8M_8fo4L4bk-6JG8qsSzk",
+     "token": "media:z_NOYf-WY1dA2F61HNcr-IucxZAthPutuH4F1IhQWO8eRF8rXK5hYYAAnIfd0VmXw8tdSxnQQrKTygw5lok2AuPTnenhMCL3tQjPVka1AEbXR9vh62vyuicA-RKWCBZKNnc",
      "vivo": true
     },
     {
      "titulo": "6.3 - Versionamiento parte-2",
      "duracion": "0001-01-01T00:05:35Z",
-     "token": "HdXD18WaW0WIw3PA8tiQd-vuiQGvDTRSeTjP4tlT-6TRzBtdb1gWCtfTzo7syF2XyI45jXzpGkn3rX8LZyKEnmCazoGG-lzxdPQEco4VpHOYxBf1Ej2VYmEJicmzvUDLHpU",
+     "token": "media:JvG486XVmTNtKNdVgC7lXnO4aFHTocNwsgkKmRnA2unVSpBD_Y8yjwts7tOHjBjqFn9tJox5a6bXInlt1-wd54Y7gis49aApof_cPgDOqJPjdMfoJn3j84uQ9buJiv685FA",
      "vivo": true
     },
     {
      "titulo": "6.5 - Actualizar dependencias versión menor",
      "duracion": "0001-01-01T00:03:35Z",
-     "token": "E_fPZip4xO_z8iQkMZU7btHL3tyeiQpIVYYy4Be9noGTplZtqZ9yrR-xV59qGD_4zzLxjan3vZZxXJ6XUnxZh_W1Swm5LSnLSJimZQ3nVpgwfVfFAEz8uCZJydWnxokHnGA",
+     "token": "media:ExjhyKA62d0JuuAUZNmxtEYu3ud-ntHDIi1K53KToEnR3sdsIWONww8-Mt0R66an98rScJTxd6cIrE3m2wL1R2wgE09tZKU2bDTTZgHob0mmEM8DvyvKChKQZXdOvJ-Pe-0",
      "vivo": true
     },
     {
      "titulo": "6. 6 - Actualizar dependencias versión mayor",
      "duracion": "0001-01-01T00:07:53Z",
-     "token": "RohBRZBOnNLEAljS0LDn1yYpgc1AYPrGKFNFFusXVFjBYp4SNMHAfzwmf-5yRuwSokc39JYp4LA_JPvuF2B23-6DqwfIn9NXOjBrqCwxPKmyaNXCqA3BetbCxyE1cp6jKo0",
+     "token": "media:sB0hIaZ9Xjwzxe6q6ZIlpkTS_PzYtJUrnVufOi8JKNx88Ju0vjXiFzsL1-GgsFMHICAEuqcIkJwWnImCaNyl0lweg8ZdXqlHkBNNuJTZh9PNVCLcN_0YYdsAv5Cy-7GZBvY",
      "vivo": true
     },
     {
      "titulo": "6.7- Limpiar dependencias no usadas",
      "duracion": "0001-01-01T00:02:46Z",
-     "token": "1_ipE3cu87Q3euWzo53AT-KYSYrtCtVMDBipoztprFx-LZf-ptBz8isplwq3dzG7tn0bOQbLlnCDSLh0KBkzqFcokEYEwgOTEvdlU2kXa93qK_D_STiXYpb9SEHvwVoe4vM",
+     "token": "media:rH8_KnRriAOMZoJO2gUgeff44j5JlyJiw67sTNeZEEY1kYIXFzkjMUGBsjCkGtjVyZs-ezqbBz0dM0O7pTzlfQvCuWejoWD7XV7x9mtlGPEeKQZkE4FDDWH-tOOGH0sBt-M",
      "vivo": true
     },
     {
      "titulo": "6.8 -  Proyecto parte - 1",
      "duracion": "0001-01-01T00:12:12Z",
-     "token": "RQFXFY8N83OBHjIdokOjoawBZI8tjvpV7UJouIGg208Q16qP3VbIAyRYWVnb6q-Hi7T4R64KMOvuRbu_bJ4xRUrK9-ow8oNF1I_E66ME0EMd1SjJSY6C15rLCBMRbBuUGg4",
+     "token": "media:lTD1tD98R1okqErV-Fvoh2S-_eajr-CpoURWSMzt0BJlyezyNWg3Ss_XuhXWtnDTmOyId2s388zVKiw_sCwEYwkJBJr1utm2J8QLVquaN33rjvsCT4j2_E30fLqeJdRl7pY",
      "vivo": true
     },
     {
      "titulo": "6.9 - Proyecto parte - 2",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "ywqydgGlryteuGrysL0rz-YYhQGkeb0LoyWku_8V4mkHrHivxPS2H1-UeT0Dly6gIkij4V1hpfMJhn86p6IeBTE4i7RyTCUUKCa8W5LwWaLOnmuYc_NnaaQ4j_pbigzju0w",
+     "token": "media:xuDWOVv3U-DQSoQs0g-jDqf3-VfF80oB5a6ALENFpI-q8rqYdGxynKB8oTMybqjeBTAtmYfzScXXsvAAL3sEc0EsnoFH12r_JaUdM3V7cjyims_6dntEyB2EWedRgXS02Sg",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-03-16T12:05:49.687525Z"
+ "creado": "2023-03-16T12:05:49.687525Z",
+ "pendiente": false
 }

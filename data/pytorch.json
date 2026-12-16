@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida e introducción",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "xeuPLE7KDWGv7TPMg_DDgZe0YEgJgmSDWf8gc4yCXLsSHYpuf1TThQ9CUmb4g7_bBJmvXtDbPIYQbwoHymX4soZjcqW3bie0Vw7XQXMUZl4cTQGapiHlT65Gxr3o3YegBMnUB8QTy2s",
+     "token": "media:6BGeVJ09FwKhnd9O9cln5d7qQKU8SQJuC28Kgqjl_zTXjaMVOnva25mnruNL-LhvGUptQr7mLPaWAmgFGEphnjZT9aewRpYn1iZYUAqNZaFtR5Fi7XN4r0ry7sg71qZJ73YtpCDNRyA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Frameworks y Librerías para Redes Neuronales",
      "duracion": "0001-01-01T00:09:57Z",
-     "token": "vNKy8Sn0tQ1RlSMaQNNZiYhwxAcFLAYTQBVmEZwJoPLinS-HdJWzEYCR5dpfvkSxi3y_vB2bkW6lW4DEgT_9oErdPSPVdqT2nookif3WHyAAU8iVM6tKXodJZqAUEQpGhBoWqRehqnY",
+     "token": "media:Gr09bq1CHQB0oX5JRJq7c68WB2pc7n0xXVAbIqmhpNYk6HEuFf1xGyXiVN5h-xNrAioZByfcuvyRFAX-Rn7XTkWxBd4e0XkMaoArnC7RNWEB0VLQHicHB_VYBmqgbQklYMJ8uMEoVFc",
      "vivo": true
     },
     {
      "titulo": "1.3 - Visión General de Proyectos de Redes Neuronales",
      "duracion": "0001-01-01T00:01:41Z",
-     "token": "S_Nt08nVwlPOYZ4q9jNIDvq2WPaa5fzRq6olrLDxz_GmIUGYtYLNFWLYbE7qriLYQCQPYSbH5rvhdE66H8W6MGlQ7eZLvfqwb_LtBQOpGQ5TfB_GadXCm9rT0HfOyCdXTOsUyBiqWe4",
+     "token": "media:UOkeWgFFFOgaSDRZevZP93Zie1OfUnkMRto1uN3NjLJBKHiHyTvPXS5JpZEPd6aq_0gxiekWQIVBq_lgZb4b4V5gnjirqTK8uERBODHDDXPGicyLbCbTYjgbRtAkS3ZniGNKYl3cuNw",
      "vivo": true
     },
     {
      "titulo": "1.4 - Conceptos  de Numpy",
      "duracion": "0001-01-01T00:22:32Z",
-     "token": "J41ZNYER9oQDx75EIyxprLAJZcFVttBhHjlbBgbmU-_SwcGo9ZhBJ3gUOyIpYOe23DlwdMhQL7mYnxfaASFhFmJF6rtgfSbWuokctt1ShLhTrXkv9cFJCgBHj0aKAK1TBngfYmkqZMs",
+     "token": "media:b-LWxpcE91woxlQjtaNz-17AByPKdBpzXtcuzbhou7ViWFyifY_R9mP-fopuK8utubgbbdVaHXCn3fH1TCTOc2pHz6R37IWRB2rQQfXUxqkS6X7xXYX8VjwuRGzcrNuLke4ic-CU-2Y",
      "vivo": true
     },
     {
      "titulo": "1.5 - Introducción a Pandas para Manipulación de Datos",
      "duracion": "0001-01-01T00:12:33Z",
-     "token": "YzL6XAT3nPPWIXnt1xyBEBDOcdGWLu2II8F8ES44z4NOz_lC9p4YGWxJ4tlx1ixAvYFo_7PNDTdzFsiA5qmZ6xV3BXjh1VCqd1CT9wlKv9oJmqYXIVC1iEVUyXvPGyD8OQZmz3MvVJU",
+     "token": "media:iFz8I11zwwxoJvXl1-Klv5A2n-mf77iHgxXlFdBTZESlkmiwwDm0R9E0wXGL3sF_soGTPFFAKC1hZJWroueEN1b5JO3KRwsOUjyN5DtqBnhU7_htVwSzBinWyDF6n1_UtiDUASU_52o",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:55Z",
-     "token": "og6t6yB7hXGjLs3VJswWxiriauHaP_cBL9yaafnYH-70PJ4mWFQGY1u4MynnHdw7SvzwfaI-TAEhltnzZx_c6Au1OcDMQugdHmLCZgTdpTjzyTUB6iIwgKeNgW4GLj25E7rteWOFm2c",
+     "token": "media:Lp7wedFcIUxx7NSwhUGhTMNqZbkXIKZIaGwHg0oGS9QsiwBik7LmwTi_qzzWnW5i-wQ5wc5au4FdT3o4M2z0_UEMWoFBAQzPGWPyo2fWNDNTfRIgfTfBosE8K_Tn8EnukS2liZL3jqk",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Paradigmas de Aprendizaje",
      "duracion": "0001-01-01T00:05:15Z",
-     "token": "vtzwjcfnHXIEB-0tOEgYacgG1GwPJRXzeF3RurHLRAhGjTrkre1zNYHKXNPE9KLyPyXquqG68qedQJI__Pot2pFm8CN_sWy4p6x3_5ydy7Q42D1g0sQo72o4Qb41xXifcuFNw5wcfns",
+     "token": "media:V-bBOLPGrNWHOLAwNcAF9DZ1gf8EgRLtVIXprMz7Dc2xH6nnLzgnf37qLHlPEH2Z6Obqtg14MEBPPHd6XCwc2iPAHT_L-le6BetQgf5V64ri7Qm7WOLGMSd04pTZF1CBEx4XI9Qs7vs",
      "vivo": true
     },
     {
      "titulo": "2.2 - Modelos y Regresiones",
      "duracion": "0001-01-01T00:07:57Z",
-     "token": "yC9IL57XD7D04da7IJhcPDWX_pScYWQyCEeZcR_7wHQaqoLAYt0YnH0N_ONzVuKww5EOkoDwSWKp84XWKnMhB9RVuxuIj56eYwcsgRs2wCc2DQNzdzRU-fTxxt4023bgubXpltAL2KU",
+     "token": "media:zsrSHBqNhVZ3LM3yqvBsqRC2LgfYQGPCOtCdcru6N3RRJ7ym3NuGU5ISfbeG0hO-SIO7_bVsfOhbf6YCgjzxytix-QlaxegkueC8vjCL2Z66-DPcr0nvuZ3fFMw3tZDKFLCkd4_H4c4",
      "vivo": true
     },
     {
      "titulo": "2.3 - Redes neuronales",
      "duracion": "0001-01-01T00:13:19Z",
-     "token": "KGfgjZAdpKUsDV0HGd1apt_IiParb8kxHk_Rcz8Pziy3DjAclSM7QPwSokO7gYBC4L4w_lsBhvy-MZcXtzKWmEfFIxc7JDtvDh9xRbMOxBAeTMkS5RtkT6kQKmWPlFn_GOmv89cEZZU",
+     "token": "media:2p6b-YQ9cTKMbC7YBILfR1uoP90OCYBQExrNB3vYP7XhhTJxFZXCgfFT8OJN1VrVuvrVy1iSLH8ZshCpRpcac5bo5s_zRp6in7lCPr1VEZ7mJkVg2r0mMgr54N4dgYDfL0n9fPRw6lw",
      "vivo": true
     },
     {
      "titulo": "2.4 - Descenso del gradiente",
      "duracion": "0001-01-01T00:15:29Z",
-     "token": "XO2KPXDcg4z5znOSrtcfctQ_HwyENzFh18KxBPeQlp7s2dT3NuXyC9AdHZB8_l5JgBFllEKR8Bmi2hxKvHc6IRo4s_Au0tWAHxLYxKDtcEmSAbAHQB71KoOp7-HHz3sLUcSYiWtaD8A",
+     "token": "media:zPRzSSfpvZr7Fk1e7NgQltmzjB-iSHyb7bJfk8XdUna089ezcl5biaLIymsep6VbNXf-cqEwu1-1W_4v4wiGXWqqHcp4A6lHRylpfNfOZdXHRDfpxts5wG-CskMcMJqnZ1PO_UP4zcc",
      "vivo": true
     },
     {
      "titulo": "2.5 - overfitting y underfitting",
      "duracion": "0001-01-01T00:07:46Z",
-     "token": "R9XWD42abTqQa3RXb0rvnHqzvMYDRGaCOk0WMc5TrCKDw7VQftMSpmbEMaEZ6tMODur2Q1FWCoimb-Gd4Vv00IdpekFtHyIHXFmQ4gkV_wJvwiMCxkuEIK4CKUbdPZ6nnXQauM5cucM",
+     "token": "media:n7VlncOvRZvrGaiA_U7MOgfGc2scyEfW-ADRrL_r2ZSSHqvzJGGS3oE21JmOJ5Gmr_M_xaNb-UoGryGZSMsxihcHpk5fxUSJqsDt868ENdV_qPVmM0SApNkNG_sQzMuwuLRvNiRTcSs",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:43Z",
-     "token": "LqQu8q34pFRyzLOpH-yIyGbgSA79B5D9-CbXqPq24DmIYr-MqxZff1m6FiIlgyKjDIXHOpnWeeW8R-PZiyNXe95yy1CAYiQ6n6ScG54o-gxxToCzDtRagepUycg9-qZnPeL04t2KLvY",
+     "token": "media:FEGnyX0K40JhlpqQa9V66A1Ne5IYDfakx4OtZTGE7dmMId4ErVRUhHlMs_oHwRwTyJV8pb0aGGUKcSjbzx-r3oY3WaOa2wT3NjiryRFGURwN5tyQQnvaf94x3LNQhqUANm7eiOGaOu4",
      "vivo": true
     }
    ]
@@ -101,31 +101,31 @@
     {
      "titulo": "3.1 - Uso de Tensores (Colab)",
      "duracion": "0001-01-01T00:11:44Z",
-     "token": "ibyXY1yLumDXRiRTLFg2C3DgCmkRIhMhaDbHG-awA0XvuXKE6MnxgMyulnGy5n1VFxyJD8x5v73uEoKHOZThd5VFcUOq6fCgg99ZNHwEP3la8G06H1kIcD8PhWqCfGh-X7nodydF7Gk",
+     "token": "media:jMk48GCFvk8hUPy9Ane0k5qDOQFGiZEuCdlXTe0mIrbtAnh6IaYwpOtKSHKqt4J5WEm6BSRMQ9WfeS8YLQgssCyGpPa6ENNk9ZmThWvyLyfK5ODhNlLCUA_oFK_FMAJLTH6p5QufFBs",
      "vivo": true
     },
     {
      "titulo": "3.2 - Redes Neuronales Básicas con PyTorch (Colab)",
      "duracion": "0001-01-01T00:04:09Z",
-     "token": "EG1wAJuvieDAAXcNM8Vo8Ik9ObikAYdFcySJk4PK_7GBaxQRTXyPUOsInhQolvCp9M-VxxKXLjQKtiNff9THL0LSAVFVSW3iBCvo0TkfC7qmf0wXYAbHZV90r-8wNPo2E-ILdM1Fl6o",
+     "token": "media:6BMWdHXTvPcCTgDmTOqs5rANvIjk99DhAsU7FFiewbR06hSRS4yp6CGrQ1TN7-Q8kHuX0NEkJ9gSX-gVnwnsGvDAPG0qGGWJRlUeZa_3yyH7a8T6YjpfdE3qYTP2LJR-lK58qu6uyS0",
      "vivo": true
     },
     {
      "titulo": "3.3 - Redes Multicapa en PyTorch (Colab)",
      "duracion": "0001-01-01T00:16:55Z",
-     "token": "eVip0d1CUmajYzaTGBnziMlpAiRszQkW1cvyQ_tO44tMvCeuZQGxT6PXzARlygW8MQUPUDVvaVPVeFQttt30KkjnRlwi0cATYCvn2As5aKZYT_Y7FTQQ-cQy2T6zd8WVfhpvALw-ihs",
+     "token": "media:eI6zl-Gbi4mlbp2L3A8Du0XbY203OnioEqbc2EyWr62feWg-GkJLzzUV6_bOLSVhHVZPNxO8LKmVKgSb36B8zTNfgErm4uxEY6iwRe_X_RQDSLzZj3Zaq3uj6fQZC8mvYxM82PVtOxU",
      "vivo": true
     },
     {
      "titulo": "3.4 - Proyecto: Creación de Redes Neuronales para Boston Housing (Colab)",
      "duracion": "0001-01-01T00:16:59Z",
-     "token": "WG9oSr8PcCM9stDcJFGAHLN2eOzC3PBed4m_wz3-bJYDJCUeyDOn9H20Ha9-NebK0ukpBRye2eWMpoeubyPU4ftJqjQxEgU2ynhR8nzzLqHgAkPisec3ueemmJVhKp5ePuUlu3WFulU",
+     "token": "media:pDbHgJjvBguumen2eY7UEoyz7bx3XaIYJAFmLQBp3M_lTgAhrtjHZxM-ZYk4V1-PG04QnaEaZfxWVz40mbniSdfDcUeZFgYY8rZcd7zApfVug4hjuPIRnQXN_gLhOL-yiTchNLHWtrA",
      "vivo": true
     },
     {
      "titulo": "3.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:14Z",
-     "token": "EIky32PtMPU5LDGMDeqEl2h2LHUo-BAS94rUmbAhGLNBklzOz3ItEqulC9AdDQtxKNRfJ6HyjZZXbmMyS2ATC3QV5xAxgLMMCog6TZbxxtGd6E7qbL3NDgnAtzItLKoreK1zDaBj2AY",
+     "token": "media:_zRVwdMFNOzJmD1C5xj2CobJH_z_Ou-dAfDm6yhuWcmGkNuF4cOSGkYrYetPqfk9WjOW4iCkkkj9ycm8nO7NsWV09QodonYCLzNZTzzZ7kLFDPXUOudvympwcHd-M1erWLIniRXDkmE",
      "vivo": true
     }
    ]
@@ -139,37 +139,37 @@
     {
      "titulo": "4.1 - Arquitectura de CNNs",
      "duracion": "0001-01-01T00:10:29Z",
-     "token": "LstbFUyB2If49znfjl-gtj-sDgnJX3Efc3MjEeBKwqKG44TZfxtj3DXN7UfXm34f7HxDr8_AXWpjRvg5xnLTD18Uwp3yQfbX6IxXh2RB1I4heFM2nvaQLjDB2mrTIjoflF6ckU1CC80",
+     "token": "media:ND6ZanRnxMdTMDdu1piDyccB3HRyBPwAJQS14hB3RnV-mLQtyIwJDHfHumTsUqLb04P1u1iWrlPzYxS5ycZsk-XCP1rP1JhoxFrMG5k_o5F8PJIQSj1BJcmxzJnSVDpI6IR3t-K5Row",
      "vivo": true
     },
     {
      "titulo": "4.2 - Operaciones básicas de CNNs en PyTorch (Colab)",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "tkNCvoMUHEer_fneB18mvKv8WuBi81vbvWVXZomNDnGnlzrv-er7rUCZ-71YMEOgwmhthpqsKvga8R0rJfTATVQyhbsDt4v96n4m_L5aQ7xg3sJwQHreHJWGKRl0TB2RVIdLIE2ZJ8I",
+     "token": "media:YfmFslWBF7qjSIOmShjt5KiGLTpdSxEDkeeHyiRnbBjPYSqENqUI0IkT5kDbuDrkxF8MGiOlrfNRp6W43SbFTICl2bCsIJKt8AL_9W0HXnALgr0q2A7Pqua1iq8iFCRVaLObbfFqHLs",
      "vivo": true
     },
     {
      "titulo": "4.3 - Operaciones  avanzadas CNNs en PyTorch (Colab)",
      "duracion": "0001-01-01T00:03:12Z",
-     "token": "JiH61Cxwx3S7_2giQrjsFDsiRQ98nW0SF3gLiKFFQIsNPBgw1mpP-ZU2UwcjanCURw-sUviC4G6m7h2PdvR3vQpWsp0BRn6Uj0v6WsZPLizdWnjvY1rY2vAajVij3jsWlkOFd9Fp-_o",
+     "token": "media:R3Ty7nBJrfuzsNf_dtrBX6nDWT15W9SCCbgnvr8VDKbczg4lNKwynKKB_LcihEA1wzXLSHi2w7n5bDApbmyc-rFAuk83PvLPyCDDr5eZ7mLQ8xPFmjspvHD_GcB_BMGNVLEqcYTHNg0",
      "vivo": true
     },
     {
      "titulo": "4.4 - Proyecto: Preparación y definición de la CNN (Colab)",
      "duracion": "0001-01-01T00:10:05Z",
-     "token": "IqMYvl7BA8UxmVjypfAIsg21Z49mBZpM-I5ZpzYQ0cuKr0tSQ4B0ZGRNmhK7VkbpAOsUOBs8eC1qRo7uMRutYLkOrxhCboRgJ4sMlcVVHcodArRI4Geb5hYr4T6imCDCIOnMPWDeuq0",
+     "token": "media:JFqhGGLzpcPH35luscInhS27CuBDUy2oz9ON9ACFVjib7QjVzrWCZrfNzy0dxZhtuv_tgQiwLIrcSIyepmeJ7gD9kIuWM0Qbwhh8MLvWwbYa4Ns7JnPPXOWvdCrxhXoSb1FicaBAwZo",
      "vivo": true
     },
     {
      "titulo": "4.5 - Proyecto: Entrenamiento y evaluación de la CNN (Colab)",
      "duracion": "0001-01-01T00:06:10Z",
-     "token": "lfWpvIuM9lIc3qLeHB5KgJXtRJRH9eMY6A7ZdeHXR8TMkYtkaItoAwVRtM5IXf0M--eDqPist-2gS9lz5jD7sipFhjWURab0jFvXI9c_t9-TC3v6kc-8NUBYfSF3PfKyCTvtso6tZuM",
+     "token": "media:PiqbKoKMbIi9goafq0N3WnDqsx05MHxR2lQe8i2dKG4Rco9Vux0q9hZmXFmT1KqIC-IGdQqf4VQ_DNvRnWoXMIkWh0BdkvbLLfBDJCOYwaflqdn2CJsXFa03nmxp6BQbkPcOAorKD0I",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "9Pm1t-IvfD-IHculs5IIFRhbR_Gm-aLvUEBVQLQAQ5IsNXgDFSN13S7ogdsTS529lJy_aT_qSa7_wnJLMvoxiISCVCimD_fdk3CCjei4YDBLlSGASnZrIzp8M-qAYZezuAqqrRxU-GI",
+     "token": "media:Q8tDDaMsqzvITL4ep85k6-pGM_BI2JthQuUY8FouSALzf9Aj_au-KPWHqhfcPvs7SNxtKLCHN_aM52XudyrFIbBB4j7gmwuWhUVN4OhERa_68Bj9nhmEFXBFf4duKQA0tsS4lFoM3Mk",
      "vivo": true
     }
    ]
@@ -183,41 +183,42 @@
     {
      "titulo": "5.1 - Introducción a las Redes Neuronales Recurrentes",
      "duracion": "0001-01-01T00:08:28Z",
-     "token": "NRlqFC2_6lwsb7ir9B9xrQxT_lQnCmyyZf2wdIkd8hZ86YO-XnYLXjU-8Lz97qOo7_-Yezn3iahTqx-Y8vBfp6ajRSoCcmwhk41HCXmvL4eOQvyM2xVYMTd0T4xP3qV929xwZ3CjB3E",
+     "token": "media:yoO9g2qq9iWdmerl7owqdlp6p10NZ3mr59tNtKwEOgJRFdhE4A_jv4eXVuxXl0azEkqDTF-eIYifVUzOco5dHcvZg3BhjAfFnOpd7nvLaTGT8ZriwTcxHaPWYn1DcL9k7QdXh4gE4AM",
      "vivo": true
     },
     {
      "titulo": "5.2 - Implementación Básica de RNNs en PyTorch (Colab) ",
      "duracion": "0001-01-01T00:05:20Z",
-     "token": "ICpzAuPBqv5qjgu1BYG5fDFTSMpqnQRS8nFroanIExBmoUs-dZ5D_4_pMkO7VLMiwZo-jw3wU6UqW-BdHf2znlWZxPtMV-ZmRoSMAW4NjEjb0nh4YdOFXx1PxAVw8N5IXRy8-b99e_c",
+     "token": "media:srBmatakGvOIiUMYvt-caKpVm8T5lbgDBxjqkyAeOembt4RA8WNj5W5Cpj4Yla95GN5YDAM6SprTiLbbjhVa1dEAt5n7fBTxqHs6QZxy3NzLxDyQibtXg_3n2UZEmWNbuxFbXrQvRio",
      "vivo": true
     },
     {
      "titulo": "5.3 - RNNs Avanzado en PyTorch (Colab) ",
      "duracion": "0001-01-01T00:05:06Z",
-     "token": "oUDkhMHw5mfbbDgeedqrMEuGNe1cExChrRzaaps61X3kQM2g6ji-zlHettgYatjv7G5qXtPc9jnKxomg1_NgUIlhYlYbg0m0dVAQbCF5NZGhbZxGRvwAxXimM1wqBNB_QMytUUotcuU",
+     "token": "media:6Dkk2bPCcpmltt2MNagzjQ4DeBGvloRxeXef83mOapLeRsOoW0FOuoLn6G04-I4D360mZdMvyAILG4PcXfgEucwGfd6E83yYhiURqN3hEJ1fEdR1eJiGAymYBpXVPMjd1diomzgJCF0",
      "vivo": true
     },
     {
      "titulo": "5.4 - Proyecto: Preparación de Datos y RNN (Colab) ",
      "duracion": "0001-01-01T00:06:17Z",
-     "token": "vR0lAWPcSGcKbRDTqYiFCBpLC_eDLk206b8CiFdwAHgnvEgA91OEZG0sjy_GRJxP5ZQqIlyv3L-L_Es-KVrO8gH5lM6DUc-QlIsaAGJO7ZGRLwTk3iNT3YbijVKPa6Wvhl1KTUpROfM",
+     "token": "media:QtJWt1rTZEKuuHtnZIe6-H8y75lG0UKBgQ2OjCFytF51w-lmOoWezRe978wi3P28LcxEg0n8rFxn14B5u6YFPrCX2EtJ-Yk1jVrFtKAQ3gMJYarETYTx0Rshd3Msvy1qxCA-YQQsYTs",
      "vivo": true
     },
     {
      "titulo": "5.5 - Proyecto: Entrenamiento y evaluación de RNN (Colab)",
      "duracion": "0001-01-01T00:07:37Z",
-     "token": "6r_v9TuHf72wnOiO4g7NUGT6pOR9PzjF-9yhr4cWl01gUGK-quV1ulokQ0rvRE6y-RmBoD1wW3keis5V5mCg31zeeXeq2o5AQhUBwUgGXFWGxLCsE6yRsMl-Mk4CUB5FcwBzZ2QL_CQ",
+     "token": "media:-hfRlOWTBbrPLEJ_1gQ9HKmToOdDFtM6lOX70omczbUgzaZZBC37MVZMiQjEqYDYni8rlcdSNzJctGQnkYddyLVz3hrmOwzYT7NgRNfYAoTGYqi3--e4ttw9yRu41H3flYGNKsnKPnA",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:44Z",
-     "token": "5W8tHVA_ywksg2d3ejFSAwp8OC2RKPah-AhEcU_vSCv0xXkFBVsmdlFfkjvCZFEaE64b0_FPwoBHNhF62Hij2OdwzY7lJqQvxQg2FW15UR770DkK0X2DOYa5HVbyd0g60HHOIc1QOw0",
+     "token": "media:-MUGGyz1diUPzlYWGXPHocACq5I2AQcAqSbFV0V9g1SbEgSniyyoQ6TCNAFySJXOj6rFbahsFVIu-IxSVPUZV9VFYgwsF4pWTC-fCTtA2ADr4KskrIp5ojHF46ESWisEmhBy3t3rNaw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-09-16T18:33:48.702231Z"
+ "creado": "2024-09-16T18:33:48.702231Z",
+ "pendiente": false
 }

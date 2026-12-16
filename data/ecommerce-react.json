@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:01:10Z",
-     "token": "oC_CmMq7I2wB38gGrhDtr_yiJQpBEfaDFzoibmAEc6f-MsQ5Dl8bF919UGB2cDWfInXRxJUNAzs0RE5rpL1dFCeYBqUeU2WvaCrzwrmbd0QvsMVyNhdwwDVBwpB7e0Qd2kxhD2eY_9d_DKChfAWO",
+     "token": "media:qRjrs4fPfIpterbNb-xsJAsevZFAsOXIAC6WpuLiw4QHfLVIvvrNXHgOIDi6LT-mu7B84SmmTOEK5AmluRIkD2lXuAfFLeGrj0cBy-JSx92-XWnsVg_HzCBnn_hu6bNU5ZVMtndCyq58cpb2LL5b",
      "vivo": true
     },
     {
      "titulo": "1.2 - Creación del proyecto y del repositorio",
      "duracion": "0001-01-01T00:12:26Z",
-     "token": "RrxiHLycxzMkTQ2npnlIkUdaI09knOLHaKk4kjFXlbg3m6E3T6pV0rP8P1DOD74ZwGJbHqbKS7eeNwYcEDUhUZbBy5JTVEFCZWAMiw1OGuSsMqSZz-WHGoIP6fLsHz8u2z2yG_0lIZzUwoZA5d0C",
+     "token": "media:p_yU2_t0L_DIXF4oR1B_cS99E04kdX3LI3eqM6y4FoJxQ7zt42Nfk5XGTCFbOSdtS-vN4VU7OttnIF-KfJQJ0CiXTtP-S3AYMPsLU3IfDF-h_duQnDqyTkHN43BmaUTGtEOfIZEQ-MbVdd1iCkjM",
      "vivo": true
     },
     {
      "titulo": "1.3 - Agregando ESLint al proyecto",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "n_4_BEa8kMAQZxc-Kl1AqyfUl-BeRk1W-_IZ4kWfcHJ0a8GEk3Q1MnbRObWnxlTtJJbP3lVz7rGpG4Fmb0_xKC-20-2beC07s4iy-_A73D4c_O2TTrzXZUCmZ_pBSAQ4v1WbweHN6QmZm0QW1dj2",
+     "token": "media:KnTK-xTAM8gwGMGzyFddDPniMDWKSAGAgn_1MlCJZG6DWmFF10MOYhuMufoKrs0a-qhBgDbyYyIzXjabzPc-XryF5pyYSx2SP2XrY2Z6SNkbQql2ceJBBRDOilV3Mz9M9AO53BkYuUl-Xz5XmCh1",
      "vivo": true
     },
     {
      "titulo": "1.4 - Variables de entorno",
      "duracion": "0001-01-01T00:11:40Z",
-     "token": "he_064zhIfRKcczqZtv8knhrlWBbkG_dRAf_dL1LHis_WDZAg0o-YNQkOxCek7XebpSC9Z06dYCX9hXqqbc49Dd3w7q9ETC1imhgDgwOhS-mbYg_u6Vf5sXoXEDzKOz_Chtuqa4gA32yecFVa_MR",
+     "token": "media:6rIrAV0nLxD-umObk_BnIfgIwmBTWvsDc0cCJihqOswMk0rCX66xqG9Q4Kuxoz6GAb0a5P-Fn7UlhsqHzlhC-V4Edm1m1g6qd3Oav0jO55DkRvBTnQtv4p-HeWFbxyeHFcaT7rlcAcFUtyuJu88c",
      "vivo": true
     },
     {
      "titulo": "1.5 - Vercel para desarrollo",
      "duracion": "0001-01-01T00:12:18Z",
-     "token": "O4THume1sscf8e-Gb3JEv9G2XtctxRoR-3OYnaECmB0S2wCsHQPOzRuqE58iwFMSLjzmnn4NrVS9oKYqtCO_Sb3lIjfaCHy5iPpxXDoKbwYk3dW-vA0DwBAgw6RD57i4PE3sSHx4PNIs83aiVF-F",
+     "token": "media:A3rHAwClacTjKpR4x-NXOG2NPXMU-yy8jP1RGTB3LQee61F0mrvCDU5r4FnrQZ6nX-zBZza6tgBjmnvUi4NHwUlelfaIrZG9TbdBI_BV3ED2vKj7otKyT_hd2qtUPFoTJascRQn3Xagahuds0dKM",
      "vivo": true
     },
     {
      "titulo": "1.6 - Estructura de carpetas",
      "duracion": "0001-01-01T00:11:56Z",
-     "token": "Nt0fHQ47nTUYYuSth4J0oJDoPLe4ShVu1noV9KGgX6YXqrO6ndMn0WhEtKBAvjqa1UJfVsJdAru6T-Px-0lSRbuCAGYlt3jatXPi0oVR3Yw8UAftKO7v8fJlF4yih4X7e683_eIVY6wUhclEe9Bd",
+     "token": "media:F2Y_7l9yLbQ8ruOAYM_nEX5RrI3AktB9Je96SrhHBhMGutOt5tcYV7ggnTzRm3c-U7n-h02F6ZgKNyyLiL8N7ycylLyQiFRYNz3lPTDlNT7_OXTwXOoyLYP58m_lX-_P4jy0ow1VQxXDrKHU-qHC",
      "vivo": true
     },
     {
      "titulo": "1.7 - Documentación de la API",
      "duracion": "0001-01-01T00:01:39Z",
-     "token": "AMTPW2c6Hp9HiuZuLGDrQqqooNABQIpbV8IgcfWSipIw6g71_LjU9v8a2CpCu_e93-IAhoQV5LHNczPLhUF2DaNMfBhWy4kbpG_XPg4evWhyke7kr92Kde3uy0nlyw9sItuGPCFWNMZ-imqobKtA",
+     "token": "media:R5xdJmKceb7cBVRYzQUnJ13VCUGDqoC7qc6WSFVQVeBf2FNrUfO9IzFS2urYypeXft7-xd0VfYJysRm3swULn4DwdmzzQjNhexA-ibI-KWSzzv11Pw9LQ-DrDHWlyir8B7Kt3449x3v5wV--d_1C",
      "vivo": true
     }
    ]
@@ -63,31 +63,31 @@
     {
      "titulo": "2.1 - Documentación de la APi",
      "duracion": "0001-01-01T00:15:51Z",
-     "token": "gZqQtS7IgSyeUOYB4GYrbxCrSIZNFIa6Tr772y0WsDPYHVHXMFB2GPkKPjdMgtjNzta-FaDcuOHUIVuMdIdGjnNF_qpzaCZKiiZMQjggGdfX4Dl4K_P-Fl-nFP3am4dczZb41-74klto8IFrWmJU",
+     "token": "media:W65rJXhUKx10Et--BJ_up0JHW0CLH1JaCMjWGce_w6ZvT4aNLMD7-Nqc6HPtKJHZAZ3qNFw9LlBJ7ojVEduf_24CKuLVbiGyIeXQijaq57ELuOhKl7eSiUIF9y_CfiaPUvxQyekqZOY86mFF_vmE",
      "vivo": true
     },
     {
      "titulo": "2.2 - Endopints de administrador",
      "duracion": "0001-01-01T00:07:15Z",
-     "token": "XAZnrxWQ2hnloEDL74T0NwBdwyGuZq6B_dM2K9Dxlz6f5BnBejqfbAnkdGu8MD_2GeuXTjgYZ7JsFlCX591UEyCeDhOmppJa9DlOxzd2ZaW9nKb4yVjIG2kttuZvQcslnTIgxTimcBaZkwFGMvRE",
+     "token": "media:ntwZJsN9YAPUzFrCTlSlMXrrpvAi6BzoyDFUJ1HVTNMy9nqUHiRYdjttK0Eeg7OBsH733A9GVuDyQNtIE7abnvTvrW6C-TbjVgpYzQDzS1GXPqSl_KI0ENTo8wCE6qAgCwRNVk_n2m9-LnddgFhA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Rutas de la aplicación",
      "duracion": "0001-01-01T00:12:30Z",
-     "token": "SGSTm6hngk-EN6mTDHztuuWkTQuAiGKG2UQFmowkeqvHo1lu3wmga9zxFvHssgbJJmDAF8IEtDZp1FvVgRGySTb7gB6ahfVsoeM9ASVWu-v6EOq-0CCPjeEznpMpVPCDU8SQBt4I6IsOZ2qmp2UO",
+     "token": "media:K2mAAXOYjpsc09fVaNFIb9xOIFwWZbX5AK-qAW855oMMxxRT9BF04qWAfNbyW-pn4qXCRjHdijWctqZI90ZsRrGkM-1JzWzVWbD-1HRVQskxUyOJNszVNhVjQJeBJBwVMtOqPWfp61w05VR9k8lk",
      "vivo": true
     },
     {
      "titulo": "2.4 - Rutas públicas y templates",
      "duracion": "0001-01-01T00:12:07Z",
-     "token": "QDQ3c5B1W8SjIz64StBTnGqsi2C4kThOccc2AD86tXpyIqO8OO2qjm7EZjMOo5d5Uz6n8cuNdIHpjuzo3uNibgcIer7uSvJFjz07Gac7Sg4y_gza9O82P4rnr40IhySjbe1wWbNejARRabheyjjC",
+     "token": "media:JQ2DEq2SeXvnWIBWgpd71mcdLhey9YyK8DehZiXkD8CBw-oz46r0cHJIIHkF_iwY4Q-Kzu-bZM8wK6GR-8f7CsZKYGhMv1deSx00Ik9Ii_G0__QjNw98wT4yH_hB1NIh_sboMDTlZamSX2t_Pouf",
      "vivo": true
     },
     {
      "titulo": "2.5 - Autenticación",
      "duracion": "0001-01-01T00:08:45Z",
-     "token": "3VjTagLD83ZyOZbo5x06NzXjvGHMcMGE-y7587p84-PRdN-F57hP3ATxDvrnaeMtS02ommdeO24BAPSzUU8mfHE1CIRdRIgljziyOOhzrcCuyJXZ7X5_fNy3cCYPW_kMvbYPrPA2DSQSS0IHv9dZ",
+     "token": "media:Xg3ejDPNWH3uKF6sfyE9QuBxEAu1HEKgQwsCphOsGcRDSfEavquR8Sn2wFfkapNdFgDWvzhRu2Xtgm6eNCfa6ZI4r2NkL-ktLaF_3qElxlGOSMo4I1C_MUEUV4Q07SRr21u9xQEw-W9SZh2GbRc6",
      "vivo": true
     }
    ]
@@ -101,31 +101,31 @@
     {
      "titulo": "3.1 - Menú principal de la app",
      "duracion": "0001-01-01T00:09:46Z",
-     "token": "Vw5p2wLc75cxU92WytXKdUXEvvdNKiVs15QIKyUzMogHa2YFaHVkr8JOBo5gLAIELYfdVziIknzfcSlst8eVUA3JISCHv-_WQabecNzUB_ns1LfcJ1FnbQgIJ7ZNTf7KoAdRpkwZdQyTvdAmGzxr",
+     "token": "media:v_yRAoCPQf5PY7U16X167-cytf4vhIlZxZFIRr7o90B1Q8a9PNSYSgAewZRkNN76J37Qy31RCvWINYPlIdV6hz_jDsUlkIgbmzgDlXP60zg3P_QsQq5SK2toy9DgahpiuTc_8RE2yPjduOZ-KfCr",
      "vivo": true
     },
     {
      "titulo": "3.2 - Formulario de Login",
      "duracion": "0001-01-01T00:10:24Z",
-     "token": "zlXMuYvXG3dCw5t2OiLoJVw0x0cv4fD2ebHs8FDXd_Y2cThDuf3n2S1WJeCSKcLk0K55q1EQvKMSVdSlHJoSLg5Gu9x40dsr5ixqC0Lqu9CwnjWEtg0URol33slPKzceGredwcrRJr4RWvV3kyfA",
+     "token": "media:K1QPL1O8ibH8VAg8KH6L3UTZJHl5BCmLDHVgJ0rjE0MMrfJuoyFHRRMy_Xu52irNFzqRfgz9R1W4TN743UVZU3SoSk03gu8wsDedaMuZ2f0nlY7r2IPOxO3NuLXaCleTJ0ibwr2GTVKCu1F8Uos-",
      "vivo": true
     },
     {
      "titulo": "3.3 - Login de la API",
      "duracion": "0001-01-01T00:20:01Z",
-     "token": "UzyI-B-diXKNkxA68r7JcXIxS5Yh7xeD15E2lILEsszE5mPQMW1lkGN3ZnDWuameuTtCywniQr7B98WGKnifAljmk9GTRFmA7yYoJ1O9S4vf6Z7oQ1HdhG8hDx4QLE2DtEUlb8Y12XUcRMpvU3Yx",
+     "token": "media:pYVO4C3ISbRozkqZcWWhDQ8ZU86VC9q2-uF3nBP2HSiGJe9mEzFOg-l2cC-FjNVuhKy7GCSaBGpAi9JIFw9lq1maeuucKRFSFC3jscHausiL9QcSavxKsITvsaIWiNA67hVqkCuceo9puvMEzv6e",
      "vivo": true
     },
     {
      "titulo": "3.4 -  Templates de contenido",
      "duracion": "0001-01-01T00:09:57Z",
-     "token": "CKn_quqx_3_oUIb0RQqKQt7xhuBLNQPH_wtAlQExJLmmWCJiccRp-M5OqJEGVLc3JjNJ_CBvxM60RcmJCmMTLuF8SpREYAOLpdtMda-OmLPBEzOiEFpQ7AEGMDwJapZHtyB_IQO_l7-RM-eQWZQz",
+     "token": "media:kRTBBfH6Ql4mQ37hM_9erA2issuYv1511as3DgzRzRk0aFCIvMZS-BU75zW5kCSkfjaD1G8nmDeo66MbjFd3TviB-E44aV5WucGNjlHtIHRJdmn8sg21h7kOFYNEBGwIktKeW-S6VI8EMtjBKt1Z",
      "vivo": true
     },
     {
      "titulo": "3.5 - Página de registro y menú dinámico",
      "duracion": "0001-01-01T00:15:30Z",
-     "token": "K1JT4-Q0EemgdY9NdAIqXIvLvBcqrDeA9pD_WmWQUqGAYE2lPgdH3Grd6lrRtdJpQi_29Nny_67aULX3uahc9JsUy_rJBzermP1_EBmcIhumlSLa2WV6SvvVXZa1o0O0R247mng4E4yX7emjzE94",
+     "token": "media:7VbGZVY_IGJU4Jtt9QBgZblTmzaEmx5yWJ1QU59gKN_oI1YcHLOCEjHwssv7ZMssaxzaTbuXpflwQlIQDpxXJtRk7VsNMgYBHizXNgm-SOC1kwiXCEUToXXsq5XmpYMxbehkNMfIWv-cFyeeFyHc",
      "vivo": true
     }
    ]
@@ -139,25 +139,25 @@
     {
      "titulo": "4.1 - UseFetch custom para peticiones",
      "duracion": "0001-01-01T00:13:07Z",
-     "token": "_i6trITwuXUsjn9gslJtXfnUdk6I1FP4QfNuwyYtYMenrGygXq4BdbuBMtBMDTky7I_jQ5voq2BT5-Pb2QVGM1bI5-52FaIr9AjNrPonfAA7v5nWgNxK-MJuBoA_vXYsLClsn9np1J558N7jos9R",
+     "token": "media:5tCOHr6uJmB8zO7RvcK0WU_tduN5oKcgHz5MmiSMrLDfhm4kc2AXEXh7ZqxfbpTjZQyQVus3S_FUjJa8IuHDSfCUOmb9L8QvCU5XPR70V-ZALfovWZ6xym3FZpx612NgbFCfxdsSlSCP7ZXqTzEI",
      "vivo": true
     },
     {
      "titulo": "4.2 - Página y formulario de productos",
      "duracion": "0001-01-01T00:19:41Z",
-     "token": "1zAdoeAJ8tIwm1_04iC4Y6wR1GGkOZDzPDwQarqOsEws6pmloqcff0jMdPSLuMHUosCBNeSjNdPEfNT-1cwaKts0Rj-LqdLYx13G9czSRFojMRxtktK6_Sy2hIQIxD3KSjBKszTgJ2RlzM1noD4n",
+     "token": "media:kUy7MCJY5Cq9RJ0PBlOBeUMy2xAZZXTOLWUpSfuYqEBAVxKDlw3MtdKT9G76I6vYnIhXBWhZT_SioRmel7pjNyRBOIc_fNf0nNJcTGnHBNsMLzcy_02KbHFWBhG-UzpT3VC2l9hOXCqJ25Y6MV8m",
      "vivo": true
     },
     {
      "titulo": "4.3 - Estilos para grillas, forms y tablas",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "TWmcIP2cuFrQI59IlprYkfQzXS1uWlAwJ7fy_nKoYWxNYksA5_GP7TgGnjzyJH11x7F24zklcoW4TgR_pslh-86WRJzrSYSHonowkWIl2b5nptfyRTyAizuPLjvhyxULaxp9YM2-IX7P3CSrAvPr",
+     "token": "media:Yg-capoLn5dN9nn4HM4_Woa86A0CTJKcbtYQF5JYONc1e17355eAmsQNysyNvLCJfkOOssiB6L1FS5jL8o1OlrtBISyTH5LJnbm1VUwdLZpqmMO5lYjz_tD0A7HN5gD2Or2QfEA8WXh_B8zmgLEU",
      "vivo": true
     },
     {
      "titulo": "4.4 - Eliminar productos",
      "duracion": "0001-01-01T00:17:19Z",
-     "token": "1ddCyh1W7B88xGZp1iY7JPsUS2UToPZn9fnCK8WhRnE9TY-6cUk6Y6lntZdWPTXmhBxMQqc9pbk3AdrvwlXNkDTqkKRrqhb-Uz8fNppAjjI6DzcnYI1lfNohr28ei-cS4u3MeRSyh5bEql6Gz_Is",
+     "token": "media:N0UJ7QYaFyd7THECvfk7cEOslfsPxbhY8Vf9HL5DiUa2R_UFUOaPn9ssoishlNtSO4ly-keSwM27VkVh-FX3qDCKjJEVcmNZJXpViIDKh_i6LYNx4i5jCaWBGdmAZkSnM6NMeGhqRwgwKKuFjFGx",
      "vivo": true
     }
    ]
@@ -171,31 +171,31 @@
     {
      "titulo": "5.1 - Actualizando productos",
      "duracion": "0001-01-01T00:11:06Z",
-     "token": "dISxB5xL9BEoBw_-IACI1WHPcNKqq3uKa9CRFJR5PsHmmlT52_9d7mXtbEPchu_ieOX7lwVrUjD8Eg2tISCVvw9kF5-bV44tbrDBZwH-yg9jGc1JedxMWxehR34yhIcsjlZvmpU0HmWIYp0w52gI",
+     "token": "media:Q4Oe2QPoTf5CEGJ4GYl7rhVUddQaHonBb9buMJMh2LOT0JJXODwmGpwIoTc3Ylr92kz1ZQdHeAIWL50DSs1z_i_Xjy-Abup5npAL_QhjNXLUiGKkMiWuhlFGekCoHCXpVpAn1yc2xhYOAoFL5Wu5",
      "vivo": true
     },
     {
      "titulo": "5.2 - Template para páginas administrativas",
      "duracion": "0001-01-01T00:12:05Z",
-     "token": "QdRMAHm7oYNf7xKggW70L5JBV_pIWXmwVgy6sDRKGc5XmVs_Ujkg06HyAntpkMXDxG6BEAlwuRtnT1QEQ3cBV-EREl_BQ9gMRkTlXtKT4rivTmftFfS5dyuhDBCJ9_UEPEZ36J-E9sY0lNnSIQO2",
+     "token": "media:S2OSrJkg1cspGS3nIaE-pMP0DN9RrVOYmrhA4yzWcPMiQae_P8puAXpYh1tIAVrWXItpgWw5JixcWitv1bExlQeIhtOLYVgm_YdrmFkEi7_ltHQ2JjyJqH3Wocysiw-SM7Q2id_3kRup4v2IJq4x",
      "vivo": true
     },
     {
      "titulo": "5.3 - Creando contexto para el usuario",
      "duracion": "0001-01-01T00:20:09Z",
-     "token": "05H7BiQRxRq9_-0Bdwj3gIue5Ua3MmkdfMkD7pTM7kpyfPGsNrDiif0o_RHAWKQVx8N5zNDXOr1CEUGoM6OulX626U7RItQZfb3euDhMr_CSlY1qMuZ5qdHIzleeSpN5D1fu3T4WpMLsWocBMgL2",
+     "token": "media:P7crAmdFhvlPpnLolh_FWPsf7C9CQph_yc7q5V6qlZUmjB_VAVDvpS1FHXDjbeSd-5ZaFjqUcxJ3i1PMKAdUQ3HZyqusdlUOwk2fVIpCrmxtzwE7S1ti4tbjZjGEt_JGsHhJzo7ym5Gb14vZwJ39",
      "vivo": true
     },
     {
      "titulo": "5.4 - Página de producto",
      "duracion": "0001-01-01T00:10:53Z",
-     "token": "cZ0fiaH4547hgIIPe5XVFzi3TyBZrPNVASvqHzscXWTYG3MyDEAAyBMMYr8hxYhYjO96rX9Hiba0TzJpA4qOibiODSMz9_9i5KCVYmukKSV_Zj7n3rHtaaCrewKyS4cALOczhHRyuEHgknTpGbbQ",
+     "token": "media:1tBcOZUE7uEmY21o4slGo02V9tTf58cH8ZfYPONE6NYdLodtQqopukPXSXMKdym1QGejKdZ7ZOqlZffuF0fpPcJlQ2K62TEQF288yAis4Ib9OhXtG358nZwTSE_2Ye4ayuTbwt4gQITwKAECCuc6",
      "vivo": true
     },
     {
      "titulo": "5.5 - Contexto para el carrito de compras",
      "duracion": "0001-01-01T00:26:06Z",
-     "token": "bfXdntGrrHfjcXvSOe2QhuRZs5Ip9NQuzRDTQFp70t6e9UjE0GtOqBC9moJMTk0EIxUqKzSTa6HiENA4D_r5ubywIqdefbFCYAN50Nj5Fq4zGMWbzLRsCrch4t_Seu2zbvtBkZLz-Pd3HAg8ZTJL",
+     "token": "media:VNiq-Ml4S5E62AlrEo9VfVS4vFtwqt9TDlJ7PlLJGAZT1tm8IqIsuHCoXRQt8Pqy40gKTLQPmJfN8LnmL5fxNRd-UYLMebqAazKiD2v_4AR6KGQDa7DybDgKmDKPUPecVQ8OFYUFaLEzEMJsEBwY",
      "vivo": true
     }
    ]
@@ -209,31 +209,31 @@
     {
      "titulo": "6.1 - Funcionalidad del carrito",
      "duracion": "0001-01-01T00:13:37Z",
-     "token": "NWmwCQT8uffsKnI_yeg9KH30cmxOAUI0bqzUUSZadkrIZ8Gg5e04O1NLc6cTTQKfcfmm_-9xUGnBdAhFoAQk82g_Qc06p21W74oC99AHKKCjg2VA1PctXgdD02CNUxBoQ39SWQI3sXVjD4TIfuXh",
+     "token": "media:UrR7aLzmS8SNlylyDstNRyCGt0FZyFfyCN1orU-O2mJ0-nK2LPl4F5MbNxtYOj-gPFnUpG-1vx3uElAv6imbq7OXvW5owuPP0SG-MRjLXOWcZGS9PCofxDIt7SczMGEs3ywBBZzhhNab2A2KbS7J",
      "vivo": true
     },
     {
      "titulo": "6.2 - Página del producto con estilos",
      "duracion": "0001-01-01T00:10:18Z",
-     "token": "tdfwMNruk2ltyNFkT-5uW4voFfFgV0uFfpo_jdFZ6Zye_YeeYNptS182PQOyCR7iv93_qnPf5hYoEhZjOPAYiR3TyA7FPmbC-c8Kevd9yxq0yX5EjczYkk0Q_Son8A5FpvabDQzUePsHjbFYxdVl",
+     "token": "media:3Kphg5KtxX1WhfggxIapSl3wTKApcYuxiB5-5x_1mEhWg56sqwd-75CGJ_Mw7O0JjeCpfRKViDRLOnflHI7Ev6BglC90k8miAMqsG-ztUbGDix25iHosWDAeDP_Jnv_4wCKnuPjmIx-Diq04bg8L",
      "vivo": true
     },
     {
      "titulo": "6.3 - Crear orden de pago",
      "duracion": "0001-01-01T00:16:45Z",
-     "token": "X6Y6-P_nBp6FEpvpja9DMYvQOl22uL7fhbT2qzNuQS780tyShXmTv4NQdAroAv5BSqTLkYP0MtwkkHJ5X9be_RC0Faf3zFypOChgbc6mM0rH1pWIc4EDRlG1LkA3INYzM8-P6-1Jo_CIxxRRuUMQ",
+     "token": "media:BxdIo1AAWl1ETevkYMS9qtUPVLCVRqa-AKZoBEojheHeYQKqPzOT-S7wPKJcNHn0kf-0Rk5R8ErVltCeuPCNcx14mzJCOTY7FWMfmuft97ou_VKU-3OWYXDEh6T19zO3XlD9XtS5jr8YM5RAlgDU",
      "vivo": true
     },
     {
      "titulo": "6.4 - Botones de Paypal",
      "duracion": "0001-01-01T00:13:05Z",
-     "token": "3Eik4jTZxsrY0HszwT8ifTusYfBaNiPKJ8wBu80YVOo2Ef1ABVfabsnPcPebHpYXODzbhWLoGYxd0fGAk1hsZpcmn2v5__0ySUn4wLb5ustvlqqpsE1vJViF_0b4cCyvJ8wjW1x5TZJKjDkxY3sa",
+     "token": "media:C-zMPQVKprOf6NIgb7oA32c-bCCzERXP0kSxNJaZ5FkydYDweF3qBzplA4Dau7aLnd2JfK45Z-F6Jr30zVkmVR29JNiIMZDNjhisPn_AtrXxaLerkKiOjl8nK7kSdLJAUHCv2wz7aA3NUvKz4UDr",
      "vivo": true
     },
     {
      "titulo": "6.5 - Procesar pagos con Paypal",
      "duracion": "0001-01-01T00:09:20Z",
-     "token": "BaHVcogIzzZu8QMgijTT5Z2VMCGy57KEdrudpkNEOF9l_1V4AoGms0kGNOV1yl66SmHRLYgr1p48op0-3fRrbCLbz7YXPnZUftbUDZIn8nAvsJYgaYSfFVTwonFbKIvg8L9kpKLwjfb9vn3sfAS0",
+     "token": "media:9CFEAnu7C8UkPxsVdE8uL6ocWrPY_enzFKRSs6RAf4C-pw2bijq9G98ke702MCdEBOc-7YfxPzc1mFghn3CSyd0f9wzrgxDv8aBS24nI4_NAm0hFLqVfNiD1YIsXW5DxReeaWp9s4Ig64N8JhKy8",
      "vivo": true
     }
    ]
@@ -247,35 +247,36 @@
     {
      "titulo": "7.1 - Filtro de productos",
      "duracion": "0001-01-01T00:12:06Z",
-     "token": "qhvTy92PY0cKqhb6PDbXwNLF4uHQB44jXZWj0gbePveskBcl_utQs8LzVSctvseNZm9x35mkXKRRRqDaEvtBxnrhWKv2oZb4w0NcMJwz4fX2s6-kmzVdaJhhIBQzXxPw_n_moz42HC8h9Wkk-0ac",
+     "token": "media:jvmC0Lx-bnc_W90iFIgs8XQ2L6d6nM0xrxPNOUxRIDmx_17Q-Kfx2DtEIpOrb73i9LB1GsiPoSfKuNZrHXoeH-61NOKS14MIDLUtsZzw6e1Z8KwSePJOromhBcvwN84J1ifnVcsMR3hVvEp0xPiT",
      "vivo": true
     },
     {
      "titulo": "7.2 - Perfil de usuario",
      "duracion": "0001-01-01T00:11:07Z",
-     "token": "vm6coFMvlZcfviyIH9V_v0RXfDYGnuZ9qBKuVVgmIDvlQXx-VuzwMcfv3RytRfiPSSja_AbleuvNMSy0DEy5T42ebtJkiMkeQt6BGaV05AGaLal9QDMNqTc9MEgWDVKaAPu588_vGK0BDzednUmY",
+     "token": "media:l9N9qtbI_yJC544Bg39qJiQi3tUEhUAWXo1BHsQFRftV5883sN1Unx_Dk6EbfUh0W8dcDYJ1-3-Wu9g62Is9o2aenFVcsl52xhfeA0eIxsH-ZIGbwicGy2MSiisl9075MsI_Mz0LSa-rM-vH5xBc",
      "vivo": true
     },
     {
      "titulo": "7.3 - Reporte de ventas",
      "duracion": "0001-01-01T00:12:03Z",
-     "token": "WYW7cPL_w_Aali_rkulXUro5BrDDLXVLXkb_PLOtK34xiP-tyfNy07uvwjwCdD2BZwUV7359pVOANxmSYDdw3tboiz2rHyk7NRYEYvSCvrXF6oB7LUb0MxXQThrH-ljrhIsCi7aeXzjAxTCkusAU",
+     "token": "media:XRabpfJ6Dj38oukTcOZ0AMLhZ8J-3RhENGtTFXf9YSUreBzpfFJJMhz8wuT2F0lPro5veJTDrzHE85V9Ys8Pg8WNvVddH-InNUyWTFiCEYBGwHjd75rGCDsDgkbIBLJ12g50ISkpWW9kjODt3YYa",
      "vivo": true
     },
     {
      "titulo": "7.4 - Subida a producción",
      "duracion": "0001-01-01T00:20:54Z",
-     "token": "dKbMwJR2Y-zJlg4qq5_fGRFELZG1tUeoMB_whg904idgK_GQl7vJJWgnIW4xR6RwHEqSqiro1v0791qo-womanszj7yry8y3YaR2s7wjQrhSvzZNlbfg36o94c4lje75fipAC0EGTM3m0hAQhR9X",
+     "token": "media:uM5evt8fk8AbYT4yU99zaHM2BPng-ZE9U5dWv770ciOdpc8FCJh0UdZUpenOF6Q6eCps2aEsbsxpWAIKEfb6M1U5-avbXByQEuMwInopFzgfqtHAePH6RM9Zf0wVXr3gp0yy96kJY7BdfM2W2cAR",
      "vivo": true
     },
     {
      "titulo": "7.5 - Cierre del taller",
      "duracion": "0001-01-01T00:03:20Z",
-     "token": "pTvmEdZg6_mTFQw_aUycSBWZ_0Ig2sAjs9vv_XuYT6TaAjwH4lhN20q7SJ3SpelIF1UocRZwL_MAOgtVWu8LY-PFq-Zhjrn9pvbenn0hiYDAjpRCueeIfEfadLu2lrPjRGaZi0Xey6ZnPhvCexNR",
+     "token": "media:vd1shpd-4M3ujvKwKUfMspfXtoEQWCY_LXOl15fc4kxD5468MOAihi5ZQ4nmuhTIJYhG5VKyittY_3ebzfNzEbBIOhtFGh7hTqYP6ssn-IoIH1aQQ5akWnHBlQ02f1jma7xJyf7kuNwMo3Gzgq4m",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-09-14T01:33:13.891959Z"
+ "creado": "2022-09-14T01:33:13.891959Z",
+ "pendiente": false
 }

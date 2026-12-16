@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Presentación del curso",
      "duracion": "0001-01-01T00:03:44Z",
-     "token": "ozU-2XEsySE0MBOhkTzFw3ziZ8rkxj0Y7VVQncdI9m_Jn2f0bU45wbVxt7D0G4D2WPeoxxIcA3yDzWHWewSt0QIRX9nTd-RoK2E30yTGLDz6KO95biVBf-cZIFZcMAVqwkpfDqc",
+     "token": "media:KlIUelD066gAisqNF3KU8Znm0rqkt1_4m5Fg0-CKGZxyxyusEU9wryMCIMKbIyaLOrqcx5QcCsWOiit9cmeeRP6ID4VMrARIiRmjgMvbgRT_Vot-8kjXfx7LKzhQGgvPDdcBwkU",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Por qué automatizar mis aplicaciones?",
      "duracion": "0001-01-01T00:04:59Z",
-     "token": "2DX6PAYzHxUY7eABMAu7dV9RjRov99PZHF80KhXYhSBOzkTZ8-6epJOMckODe7oamA_J2CGGlUOIEk_C6CPeTo_2LLDxTldF6vXrIUr98W4Xfs8CQf9HCwcs2Uru_4BkD7Yy9-s",
+     "token": "media:1E131wy3i2_cI72EGi1PP7KydxmdAPslTJDmjtG0iGgDgu8iUe58u2P365Yu8DJsKwq_Z764B52BsYrDYVTUNQjuLu_UpFVpwTmChYZUPYu2zwBWNCZuis1rtPrs9RhWNpQ1H98",
      "vivo": true
     },
     {
      "titulo": "1.3 - Conceptos y herramientas para el CI/CD",
      "duracion": "0001-01-01T00:08:10Z",
-     "token": "PTPJ7xhucz9O9hI0Q0OfRsdwNH-l_3gEeeH-Zx0jR0SVqq1K8Cwz2SbxWhHaxBUXl80rAKBPx2GIJKSwBDtdXXX5fNm1rYU92zziaSYW_eJtaxOmg98oroxS6MGy2_cjF2AgO2U",
+     "token": "media:WQaoH_exoBOcPSX_kylrupCjI4rCpUu0HUfmHwPoervt0xpdN0k1vYXyp4yQk5PnZNGZWk2mH86sqZdCyBHcQbk4XF5PcNjcuqDZr7h05RhcPue61DsV-hVHeqwN802hCbAOaMo",
      "vivo": true
     },
     {
      "titulo": "1.4 - La planificación: Organización y configuración",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "SMP-bX8TPFpBs-Qqu0jMt4n70XSDXLh9LuG97NJuIFRM9lfZk_TymitdnCrJslr1PvlJDJAr5kAK0SSFsbAn7qH6GsYqU4Ar8BKLkBGN8IChIAlMctXgbNzIJ6TQdBED99r9uCE",
+     "token": "media:FMal-aeUe2BkbXBkWQQ-BnTCoXiQe5r8g4ZvCY6K42eBSgUupeP36af8VV1lKWlPm0YqS2-CspVtDYefny0n19SsGV_zYjgjsCNtYIgV3ANNj8uZe-QGDqrh29kUEhiEho3aIko",
      "vivo": true
     },
     {
      "titulo": "1.5 - La importancia del control de versiones",
      "duracion": "0001-01-01T00:05:12Z",
-     "token": "-dXR7ocSr0qVRELn0pcOKgVGQjZ6gynLtXBM7dacF3HzJJIse1uhOG1HVqSA-Wfq4m4A6j9X96EagDJyjTHNKDIqW3fwXCkWPmhVxq4NH_6zCQmOXEkWpoWu3ZcEyNCHVajdSeU",
+     "token": "media:hyH54Z8Cg8ve8J79tqBB9ONtJpcDxvP9uj33bQ9KjHZE9VqL7HbOZ6WXLjOmOTgYtePOn9tl6jzGzZHgK-2N4eR_HNM-bCKsnnc_OiT9mF25LANvOrC6avwRsXV9diypR2aSY1Q",
      "vivo": true
     },
     {
      "titulo": "1.6 - Pruebas de software e Infraestructura",
      "duracion": "0001-01-01T00:04:10Z",
-     "token": "hJNhX_sMXVcuKGFvlaNXVSEXU1aqjZ1WRJtlpTvuAF0LudyvpRY0FlhMIE7iyutDzPS6_ec7K94lkNw0DRJohEc3voiYfz6wIuKkt95iGrO7Mz_BzV1mzJNT0mCnvT46R2Foaro",
+     "token": "media:fI7t3zpn2ljJ-UaJVJmLDz3m3_9hkqqHdTyNYS1U6GX6GMIcptPDpe8oQqaMTZ2Ue4wLmmYW3ww6FNjQ8ZDGKPrTnaDd1LnSSlbbLELWJw4vbOBwZ_vKOAcAVe0AiXINrb0Z-zM",
      "vivo": true
     }
    ]
@@ -57,31 +57,31 @@
     {
      "titulo": "2.1 - Integración Continua: El primer paso a la automatización",
      "duracion": "0001-01-01T00:12:34Z",
-     "token": "gdmPJjYHMi6_9YKk74z06gFrtc5Sdw_bEseCqyiT4ZrxOhsnpmj3rbb-nl1OioWx0ZuUuJKwtQRShnWPUBAx0JXs3YWmLQuYUprFIIkrdYxr2s5MwJL_PtLmSXExe5muQenqNWE",
+     "token": "media:qQhZlbXpagl3KBhlG0K7uQ5GvKFOJKhvW111fTWBI2ejPHi3h1f6VG7QazStUrO616HP-Ko-GV9junfumo0DNS2rCfJ69QOKZge9R_qqPF36FzwgLBDXEM-W7qSz8rT6-2PbftA",
      "vivo": true
     },
     {
      "titulo": "2.2 - Construcción de flujos de trabajo",
      "duracion": "0001-01-01T00:17:17Z",
-     "token": "nMI1bcg8uY6azEOCkVpiM05i6GquDk3cMpBxW0AiWPktn7wthN2YCAQVp0dEdPPUh7ymtJYsd521kZRzuj5MN4GrvkUDyl22fH_7W5FujE0-tY4jqSonMDoR2guZj9wSIo0qCvc",
+     "token": "media:0Fvzav-NyxzYOpMPW2dTI7V7ylZTRJa6klTm_H7YeYIiCOrmau_Zfs-4T9UGFGNCPV5xC7lXU5WGlD0wIAKLZeMcYiqguT81v0YC31n84Azt5W6G5D2pcodMeKUzdLA5USCi5IE",
      "vivo": true
     },
     {
      "titulo": "2.3 - Pipelines y Jobs",
      "duracion": "0001-01-01T00:18:26Z",
-     "token": "vE3qEy2UyxehSPrwU1GHtucmLxXBDkLVbRBXVaboKjVoWG_W-U6lO2rP8PJvRh5Vu-pjMpHXT9tZZjNgdJcbp_B2nu_LhzE2KauEhxl0sq24F9pOJZBYn_ig5F5kUbYKoM_BghM",
+     "token": "media:CtXraBum6KH8kkM22TiAe6HHgvJvuKDRShzAdqdtwHCStgl9PNN2FhUzHfJkTjDqzM5SkjSz_JX63j6XdF2235-7G0Q6sECHSVpAwsJtn5_QC54dQG0YCBwr4T_h2_3vCBYjzVg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Artefactos",
      "duracion": "0001-01-01T00:12:20Z",
-     "token": "sa01m187WeOsj_xjBya2zhue--QBO4qKeGbyn1MG5CZ7ecZtFpJgl_KYeEMk0EvJDSyqQWObVwCJahKsoa1D-F4RcuCvpDm45eLtXQyiiFigrwV8SpH45t27MCOZ8hthkn7mHFQ",
+     "token": "media:Y3h2pjwSqiPTvbE2P6nBf1A4-EdC-5bfNAfbzf8sRCSytf8EOrghwNe08uqRPHeCqWDw3J0q-658hAn0N3yI9lwrOu8iQ8a1AtWtuHcsPVXUVAehK1-Byoqvrn8BbD270Pe-PMY",
      "vivo": true
     },
     {
      "titulo": "2.5 - Variables de entorno",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "I7rviy9_9liVlNrOL_FJY1mFLMeL8KDWCoRXpe1LqGXq_RSYMUTqaXEGBbz1N3W1Y7JcQoQ29eD1FRqA3-q8Ph8no8USdt3x8wC5w7A-0wwA6waUCvLSNsSA4s94c4o7oInygG4",
+     "token": "media:qNW-J30UUkUQqxi_DBdqUQef1NSuVoIi7b4_pSTEdBlNXJOUOn4Xfy-Gp6VAtNOacc8V3G-Ep-Fo2tDjP2p-9fEwAwugbdMjc-CQNqXq4mmSstmoR-slc5__fFHw1eq759ZM2zI",
      "vivo": true
     }
    ]
@@ -95,53 +95,54 @@
     {
      "titulo": "3.1 - Empezando a lanzar a producción",
      "duracion": "0001-01-01T00:03:39Z",
-     "token": "6KIZ32GP_IFTqb0j2BxR9-_kXatQHtnihasp__Jd74Px7od2eTgn1MNUBxqF1Fe7ZjxdzLB-oLvQDS_21j0c4Ji6h9n-Qt2kgYN1mDpjLffdJCvMqS7IzICkJOjPPRwrnbkqkX4",
+     "token": "media:-N7a0NpxRR1Y4u4Qz2mMIgMFnRT-6s_CouMXH6WG1CkRL9spsLhLCpZbciYrVtC6RNxrczwR54_c2t_NJUcR_xILHozEJdE-Nk-anuTJHrEwQGIUk9oexe7eokX69_boqHhIqPo",
      "vivo": true
     },
     {
      "titulo": "3.2 - Configuración del servidor. (Parte 1)",
      "duracion": "0001-01-01T00:09:55Z",
-     "token": "Byp6C_P_kdFKa_LI4NO4ThjnDCWvZbykxlFrSkA6zbNL0jEoYK43JmtLjfLGI7ztaF94q6KfYoWjpu4rSzAD3TUb7ZW9HrtDOifXnLcFgrPJ9y6WKtk3LXBuPW9ldikbJoy_evw",
+     "token": "media:EaqFUSgOoFhPoZ13lWJRbu_hIqohJ3zxtNl2yRSPqFrxnd-vaHevU6denKKmx9LItcOdYIiaJHksXhHB_SK9T9PV9QyYuEwOi8FnjMOPtWMPN01Z5weOnrqlRpFw3x2EMeqbgg4",
      "vivo": true
     },
     {
      "titulo": "3.3 - Configuración del servidor. (Parte 2) ",
      "duracion": "0001-01-01T00:21:10Z",
-     "token": "Ap6_D8RUTrZJy--l5UIHKfBj1SSDOs0S3ihSOZLrdDXO17ez-BQAwZxcbk3bhJRH2bo2eFjxAK5HRD_63fQJEqTPiCny41VudXfDLzsD6vAHUVny5q-cgtJpDWuHowLOrdEFI9s",
+     "token": "media:HLAo0yPMLFRBEcu8Wwt6rLJhEkV2NHTUtM4_QQyPeZydk5K8uQFO9If5yNkiWetaH5V4G6xisqaA1macUkMvMBQOP7p_AXAb8v1fpjd1KfrdLXg5h7HDCnigRP_aBK74mhLzhYM",
      "vivo": true
     },
     {
      "titulo": "3.4 - Servicios de aplicaciones",
      "duracion": "0001-01-01T00:17:01Z",
-     "token": "8RKYB28jzfjXC0mVzju_CFd2l-45-GN43SrhqQZ9MhZXejv5gn2sD4cmg_EADUz2WjPWW6J3-kOp_rf1RvN8BvFh87oqTUmY-seHM-B7qeP4NjDMfAgzE3hxVv0nJDoUmU3xYto",
+     "token": "media:CXEYE5NuwnQoUWj8_POu2G8XYeMH2KjFN3w54mo2BqiYFcpBS8jjF0LyklKryR2VrNAYeIZX28tWDg_8NC-BMsD4gJZ6nW60bQIoZjre6Hl8sKQ1f0c5PM9hzri7asCAdpYENlE",
      "vivo": true
     },
     {
      "titulo": "3.5 -  Seguridad ",
      "duracion": "0001-01-01T00:06:13Z",
-     "token": "Y9PkqSEACT9iH_Z5fPnx2tPaPR89IxEanBDnYvketvbMOTWzxPJMjnI08zephgybl--Po2OF_e2KvhSuxy8yqS7MoKYJy73TYjviQRF6fhZI6trVNUbJc-cmZEgM05tMiXoJ6yM",
+     "token": "media:7U8Gl4-dvbxiCkakgfkd9HeN2KEW5pb15Ose4SCL7M2j1P75Wu0vnSHp-qMOia8OHgi07u8L5PIvxbS9PvMGMvLq-j3b7MQE0X2VTyACIs6yl-6eiQ_gxzXfXqN_WwQuJ0SemrE",
      "vivo": true
     },
     {
      "titulo": "3.6 - Ambientes para el despliegue ",
      "duracion": "0001-01-01T00:22:58Z",
-     "token": "W1GFKlfYkNjesaYZ8qMdzvR8-RBw0xrHZLCtJWyPbJ7I0eS_GVu5wnWTj7MEsJlf9ghXcni_nYOhOu0aQjAlUJj-icYbAt2CaxHUDN-8wolRxtLTCTmNhEFR01DmlZDHWbG8aRw",
+     "token": "media:I9zoxlPq7vnV-6FdMTNtGSo5TLC22cBK0rkY4ph6DLtzONVb5B6Jx1m_JFgnf691ZegVjFK4SRNjy4-C39CPEyOLkGG4nv6-iMmFfJ2dgerm60CliscK5I2sXfquN91KTpYJ5NQ",
      "vivo": true
     },
     {
      "titulo": "3.7 - Herramientas para automatización  ",
      "duracion": "0001-01-01T00:03:30Z",
-     "token": "V_UpFq4LhESkmHBiHOUJGO2urXQGaX80oNQZZ5S-PwnphWs3eaQCgxxtk-a-qBZ4kA6Gj3QiM3CK26yt8Q8WhbNbqd7nuWYmDZ_jDHubEd4rLzSw4kF1wPnaAu5w3nxj9MiBPP8",
+     "token": "media:VNb5W4FzG9YjG60eKbJd433JqKNYNdxvqudoHqrhSGYz4Bz0jTMgUH28KVcpv7GeqyI3Gd91L3smLIPBdF1lXCxk_10GkH2ZdLZrkTGaExQV8XlQZplGWIxEupoDt3rR_tiZa_I",
      "vivo": true
     },
     {
      "titulo": "3.8 - Conclusiones y despedida",
      "duracion": "0001-01-01T00:03:30Z",
-     "token": "GR61CYAU3APSk3u43H4e2X3yLqGCUA-ajlLE4PPHy76Vmofh_oaAGnMv2QJ2ToFH1A2ZNVxmBcp6pVqZVpC-HpIlE01XsgHJCPzJ3J3E-EwFefgS0H4iTZXEdN2RCzF34CE_7As",
+     "token": "media:i7h2HVvo9pIxFjPJcuaUc21Rm33N-CEIwEY14k7eA0xvu24XJJnpndPFuoPI03Nsl5vpd_tGfWzZmSN4kxZ7Gf8DcMEv_8laPywTjKMEqb2mYwXX4vTXQvTzHZcL-Bv-zgjXOZ0",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2020-10-07T10:19:08.445948Z"
+ "creado": "2020-10-07T10:19:08.445948Z",
+ "pendiente": false
 }

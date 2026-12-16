@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Introducción",
      "duracion": "0001-01-01T00:03:37Z",
-     "token": "Ut_DY-OZVPNVrA25XNx42egayKcCfM8MtELJHO54006xYEgXdcE--YOLrmITYLAd7z1DXNdTg2TlDO6Uep3GaX2NYn7V8CW7LDro96EC0uKiR5bJsVpmI1KetREU3tTAIPudohAnvB60jXc8",
+     "token": "media:OoPoAgs0jB-gXZTQ0y0LDygl-3JKX9JBuMLG55ynXBQ0LoO2CUvD1wBsAT0Urpg7VP8EovFWhwAn8AUKOXg4KsXqiAVs81S_AQBbfHKAt0KRqorYwg6INkBWjUxpSDqSVktnav02dAVB-lNs",
      "vivo": true
     },
     {
      "titulo": "1.2 - Memento",
      "duracion": "0001-01-01T00:03:00Z",
-     "token": "tAcxw7AFVnMsxVEu9J0yyPMlwUt7c075AMuLx6tMIzzswDR6o_nijTKM3SNLV8ek-jMh08bJd4i5nTvZa6fzcJpg7bJ35xDAp-bJqztP1SSIONBHo-LBzQLBokbvivDtBsjyz651Z9baqfdx",
+     "token": "media:DMeUnHomcqesIYTuz-IILQthC23NftEGzCGmSIbF2wEkqIqifqVXtClQYUqEYDk1_eeCMLMXXEFEX4T3t-brbUXa54-rQV0UGIu4fr94phO2B7nywWRx6UQCAXO-3daaT6yeuqLuwLo7VPA_",
      "vivo": true
     },
     {
      "titulo": "1.3 - Practica memento",
      "duracion": "0001-01-01T00:16:40Z",
-     "token": "-KXeaTyfV_ruIfJYOSYJVVE-KKiIprrMupf4cnLkSwFkZm1wKYTwmvRbcbsJmUGy7UEolQ8IZN_4Z1G2pI4tBGXzrujQyK0LsDWsCYFkmqVkpduRFJAKSLLD9MATc_mGrS5zW_3raoUOce4D",
+     "token": "media:MhkfJW-dvObkoHrLhJBchUlDgrhegt9cUEIJAstiwyP7pF8sbJ5DjdWGrSXXrvDc2OkKalQoTFdVqgBOQluBE_2497bXNseHtL76X43QiJZepQUVDPz7qMOWHKPvTtb7eMY_h-1Hpe_B6sme",
      "vivo": true
     },
     {
      "titulo": "1.4 -    Teoría observador",
      "duracion": "0001-01-01T00:04:08Z",
-     "token": "D6XjFWJamU7aC9jQVT9J8deOta5hDltARMM6mZ9CfeEkn92n39AncIQPYduRlINHtJKPVlA_uqgznJXxNrGM7We8rHmwTt34rjCuz9h90CUakfMTY2YJybSrpJDrWc3XJEJNFDsYhqAO5z6G",
+     "token": "media:1std5DqzXH-UbewGkBUg7xnFmaKXNPs7eFY-ThsnwS2cBNz6MYhHDSh1BbqlJhDLOAwOJW_3QNoYw1ZKamyMCN3XNMb0jCPCibY_BPcvnRa637CsZwyYAHER2mam4og6qyQw3JNYhzVpaNz1",
      "vivo": true
     },
     {
      "titulo": "1.5 - Práctica observador",
      "duracion": "0001-01-01T00:16:59Z",
-     "token": "5WvPkdYuDSDTe684EfKYjk9QfUmqHgHSMnCIsEZtglW5khN3ShlFGEonOug7t5WaJ4FNycXWlzZfDeq5n43TFp5Qrq7gclayaH5u7nXJSKWTdlWtc7vYeG7DkGhrOWbzDYi2XDdX-D9YIfwo",
+     "token": "media:ngKv0xKLghZnMuu4eTRPuAm6d0IyTvxkHVGMqVZQwQhQ4-jbRw2OmdMN2kJ0ibw8qNBaXwYXX9MTdk0yjKEu0xdjgc-vkIPNqUzOsRs1EdiLpeWGc9Tis8BIJ4MzkiwMdXZMDKNiBKh4wGcL",
      "vivo": true
     }
    ]
@@ -51,31 +51,31 @@
     {
      "titulo": "2.1 - Teoría template",
      "duracion": "0001-01-01T00:07:30Z",
-     "token": "fuD6WfIXLIZW42jICSDaOtDv9fq33fdZrdb3RDvuzL8HNYwTpdjQXsRVps7V20yNdpGNa7B0vEjjkcAr-xzHWdBjX49kTrMWBykR2KsIsE0FdrXjjTlkNG1yE4syYZAaWaQgeui5xGqXCp41",
+     "token": "media:rsZ8heE3A2N0vpAOu4MK1fsg1Kga8djez3AUFmrzjMGAmA_-ljW1w0DkF4Z1m5KG8kfwuRjzdnAbKb0_ly71zcvnwGoY95m7FHEFz6ti4VOuMJjdWEhpFIJcKohDSHe3qBvfWAa1qEhT04ct",
      "vivo": true
     },
     {
      "titulo": "2.2 - Práctica template",
      "duracion": "0001-01-01T00:09:24Z",
-     "token": "3OX1kPuEs4CH0h8hO0DQs6SMAL95GePSkeI_goVZomlPhFqzuQJZoVEj9AXHNyxYxkI1iLTJAXwJCtiE76sJodWH6Pae12RBk0lI9NOwJzM1GFaB7m_FQFIawSe_sgn1wvcubsZQBBczyqqi",
+     "token": "media:AWnInsCD9HB7mSpHsP16ZWM6duNhB5kiue2w_ABPPZH06XaXmou-z-MkMwHhBq6rMgpDRBBeLAAgjevJ0RrTzB7D47wXRJf016TnGyNlR6QwV9FIH_qSjOMUoMek87OuzFP-zVfs1dmCx9jR",
      "vivo": true
     },
     {
      "titulo": "2.3 - Práctica template II",
      "duracion": "0001-01-01T00:08:49Z",
-     "token": "ppLvp2AcLlHVN3zLHdvhbsT4yxA1exlMx8h3VKr2Uuu0MLNe97bGHqHOr73hqWCQR8zbnxlLeNJghPsJvFPRt9KFLkPstrkza07cT38JbxEQFAudx6OiyYtYMx4i8s6-KFz16OiCr1sJFQ5Z",
+     "token": "media:-Uu_7agcJXKfzcgR5SjbNAEoJxXZX78pJquD7dOB3viMWkqXe5sLrbI_jZD1We0JhqJRirbLO_VHAAr3spH7o10MAZ9_f6ffql4nylsiaGp1GqYGTxJEmMXYd4ydFXw6G78ojaWoz3sGv-sv",
      "vivo": true
     },
     {
      "titulo": "2.4 - Teoría cadena de responsabilidad",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "t_OAj9NaWbA6SlrSIDzqcG67Xtndfxji9tbVm6Bh9cra55FZMGE6QRqizK8LSmrwYft84-EMWSy6nGGCvMrpbie3AcLP9IpWG6HSNUppxQDxn8ggQxkhuoZVl2AU7kPCcnYAm97Mub4HBNsc",
+     "token": "media:MIeyTh1wlhINFWFNtue3jpgcP4ikEySs5PuSLg5RzQqNK6aHRXBU4n574wegs_nz3B0DnnwttpcYKSf2CFPmFjxhqDRw92AfMawNr1TInM7gjPumP13n4ZOcstD4uTFy3m0viM0-6GLUQYI6",
      "vivo": true
     },
     {
      "titulo": "2.5 - Práctica cadena de responsabilidad",
      "duracion": "0001-01-01T00:12:10Z",
-     "token": "IWSyL1ixnVMUKh1zHvstUIk6r5ikShBVjpyBdTrUHHw693fmn4AdUx_FEEDS0Fw18M_0YktJ_rXizXQnScO78pFD9VtmcaOqpBcPyH27km9v5Jdbv6kNvqcdmCt9SJnvGTxPavIGMPOtKvbs",
+     "token": "media:vu8pI2C7CgjIsf_u1L-ckRCKH-WZWW3iiAMjpLDLquL7tIfWNZTDTDQ2te6_0qccpfrv3YZ3uJKjajGutvWZEc1b0jscrW5eB0YWY_m_Ov-pXHUrXxlzbZxUVtzpbKsSHqTZ0FaHJx5kBYTk",
      "vivo": true
     }
    ]
@@ -89,19 +89,19 @@
     {
      "titulo": "3.1 - Teoría iterator",
      "duracion": "0001-01-01T00:05:14Z",
-     "token": "QSSPhlJcNguSS5Fw4RmvNwllHuw8PxELquOFt8wgpkAAGgtjBhnYUwMr-YZEPgpRZJ53z2Jie9OqDQQeEidK4zvX3-LmE2oWGSBLEPzIAY2vVjLV8X2ytbhh0veMdV-V7I7MHidbq8YXFTm4",
+     "token": "media:jgMVTzrU0ync4v3BCu8hgP9n0HVB9z0JDs8xJTMd8H-hQ3opKN7kpfQfpUJePitZ7RRt7V2yeTD9BPjeS817IXzs2emwgnY2rvzn8SHYVz4YtMjE5TQgEiQriMghWIkGOUPSbVxvdunFQ1rt",
      "vivo": true
     },
     {
      "titulo": "3.2 - Práctica iterator",
      "duracion": "0001-01-01T00:12:52Z",
-     "token": "36wEScu8hAvWkpRqDWmOfS04VUvnX71f8pwd11H7XgDL8W8pO56DwILvc7tr0XgZ2NIWotcAoPhRGq57xHWKdANRvFQMfBHs5WVIjSuJQSRH4Uj57aDrSz1VV8qMnx4j0T2BwPWlHsM2RI2z",
+     "token": "media:NR8Tv1ZDFqXaK613qMnN7IbvO9rj63jIx-d7NFSsGPEcIIZCKaxQ0Ac9RBcVMq6ARSCFrK8CMRFBUXJqDcZ7pIpiEYnI42_xUih7GHxDwndBlWw44z9Z7Cgjw3LVy2SJsG8LvGNr6XBeQO8i",
      "vivo": true
     },
     {
      "titulo": "3.3 - Práctica iterator II",
      "duracion": "0001-01-01T00:18:06Z",
-     "token": "Szk0Q6JjraHtzoyNauo9XlN-cVQXEnZeGm25yxJJLUxlGgbVOhXsK9UQl5d6jL-CLA3Ma3pqUlC_OERKVPuK0seC8Y0BE_hy6dUeFe5vUc7SFftGocsnBIAif10NqD6W5RF799I0dKStUe06",
+     "token": "media:vcDKvQT4hKpoz7Dwgk2OFOdLHZJI_8G6YhZRq_jl7PFmpt7FSUgGLux8almBvBJE2zJ7TRbfTSqMLy97cVTHTHncfnaF4-0In9t1N-TWG-h9JUYuZGKlJZdRKNE8FglUybQyz7BLC2f6bDg6",
      "vivo": true
     }
    ]
@@ -115,29 +115,30 @@
     {
      "titulo": "4.1 - Teoría state",
      "duracion": "0001-01-01T00:04:54Z",
-     "token": "lQiVR7tjxqFotEfFXqJdx_d1eFV3wgq7ERKXXit8jqXXQHwoT0BL8HVe6RkMVaxqaCAvZVnvJsInubFZlnzQj-6cSoQ8pHXjYdKiJ1YyDn7bIkbr9A6Qq8MCNDVE-0vgNjbdwuk6RILw9EI9",
+     "token": "media:jKDyrbEopDKCcGCNd2E2xKRrod32Li0e5zKzq_u9wTm-ombEpl1ik-ReDrtHkUToDMTCQTkV4zW2fuA5sc-de60KdLBEkuNb16cs54hrtEcyBH8ZCLK7ROweD_GO5TFuylJROk7o6zj5BIyu",
      "vivo": true
     },
     {
      "titulo": "4.2 - Práctica state",
      "duracion": "0001-01-01T00:09:00Z",
-     "token": "5HB80ZUukkUpLYEr8MyTIaCtvTD2Suix2XyMlbBt-L8Z8Mcj1ezCwDjjkOcf8Q0vYQAOFqbZ_Uay_OfkqxNHJDGXRHAda6PtPHANMRhEopLpXdkvG7YJIrIWDwsX_hEONqnmnW0t6SfNvdKd",
+     "token": "media:HE4LDPVy77yTY6mtH0xL2zsludE5ono197QNUzQWa4qxnpGkzWv8FdKvqUqBFT1lqjIzr8Op7uXYeJAlOh5OSsZEVVp0xWd_qFJodWyFdz0mPUw2bexfqDkd5qRvoYjK8HxccfHkw6NwC8sq",
      "vivo": true
     },
     {
      "titulo": "4.3 - Práctica state II",
      "duracion": "0001-01-01T00:06:58Z",
-     "token": "rU5yiTT9mqlREqLHINd4Ou3se3ktHkcyu5g5s3eRKuDAmYBtnPoqu89WfNceFN0QGwy-j0oozqFOVnKcl1E_ow1QyVsn5hRnZr1Ry6_y8dt4UrtFvJzuB_NnBxoCqUblIP8CX_nV-vGby8GM",
+     "token": "media:CXG4uKaGfQDdDJMKsKaXvvxVpKXmu4dcuH9olkzb6lUtf5zPcW-UBPSZ-jwBJ5Tc5MnnCm9sH_MAYKONqA9_FLI3HSQdBSbVSP3iCVkufSEHEP9Y-WtFeSlDKyNI-ksGtfR9XrmB9xpfU5k-",
      "vivo": true
     },
     {
      "titulo": "4.4 - Detalles finales",
      "duracion": "0001-01-01T00:03:38Z",
-     "token": "u9ndZOfHBy2tTHBCa_Fw4v_o7JNxkBmVUYutQ26C6z7zGPMgoQZnOlE5uFJ6wGPsek27BxoYxrUwI3mAcuoLe96wU0wgvqpqSYx4saXlLTgBtwd3oHF9uweR9lxZDQaZjfiWcZoXnA7MwZ4Z",
+     "token": "media:bvesV_zXQ8BbmPEer4M123u4yCcmAq3YRbkunIFTSlCjW8thVUP0DztPpDo-FMmAIvBNvwWonOBaW8oFopefm_VkrDDc3LgCKt-j7S_7R8bpB11otDtKlHBXGMTgAN-xVeFAbqrjlKCmL3gG",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2018-08-03T11:13:21.735884Z"
+ "creado": "2018-08-03T11:13:21.735884Z",
+ "pendiente": false
 }

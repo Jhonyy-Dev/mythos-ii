@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Estado actual de CSS",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "Q-vm2E3-ZxjcIDo_XpWol6nNW-7EE6O7yE3_IjG5Ouiq3s8fOwI5FLSxFXzpfqD1qA5yTIMlG2ZUJRzKP03x-0IParQ5BdyBfrlNA-k_cqNuVCbazPbPkbguoIOxK5TyfM5wBM1YzkX3l9BiB-GT",
+     "token": "media:-zfLYYmwLqxzE-B7Sq--j_9UB6psiDqLSsPCxHkIK6a3W8oQjiV0_GLZuSO-CXgzVVoEWLsM2KBEyen7fHe5MuLWK4PlxuJb5ZlWw7o9WTdewNIHx0hbDn5QIgxkGRhPyvbTIbTqTluty52F58EF",
      "vivo": true
     },
     {
      "titulo": "1.2 - Cambios de estados y CSS Trigers",
      "duracion": "0001-01-01T00:15:41Z",
-     "token": "nCh9mu-RiTZZmguTMEm3q_JMlwqQrQizftcEDd7edg3pj_umb27KRdmP89n0sKGBXc4LUa9Gf5m8KqCK9aM-Vw75IJsorHhUsxi_UZYvi_0RFZHyBZBJRk-BFoNehpMtkEOD2wnbijAK8aKb5oT9",
+     "token": "media:gWnapv8ZUxpKsk7C_apKWRWDcyYWKwuS8J0ZxAs1YmEvvH9xzpfU9COH90YmOYvjjNiOtkeWQ4oTmyrxNZoLmEuKLcIenGeJPdidAQU62W7f3KHU7HckF7MdJ5F3SyjwKXCd1tQLqur2aNGVOimf",
      "vivo": true
     },
     {
      "titulo": "1.3 - Ejercicio CSS Triggers",
      "duracion": "0001-01-01T00:07:10Z",
-     "token": "8xFRE32tHEcTNn52Fd4da7cC15qZUO9tFPvENgMaEywdPkgOWlTQpcA-aGKwYPak8o8Q0xK7w_1ete4t7tJf3MRa6oYDnlzpOl5YLrKK8JI4g6vLn-euUtaWkLYG3nI9XgIop9yrvpRCY5fwPhpC",
+     "token": "media:mfT_bTYZgi3WUme0BsAE8Gh7rZbL9IggpmiZu9F_iX9UXrCHjRB611mZXUuOzuLQKQVIuEKMJ7x7doxFkL0nWCYYARF3oh5a45-4HBxVL8RcDY8Tovf8oToee9Eze70tOYW2HH8_xmT7DkbtNNT9",
      "vivo": true
     },
     {
      "titulo": "1.4 - Propiedades animables y no animables",
      "duracion": "0001-01-01T00:10:03Z",
-     "token": "EGz-7fndlKM_XmSPxJzMDiiamLfI7EmzqJhZG8YISH0jk2a9vMr_m2HAYUlrZNTltd2ta9jPx0EOe4yOOiqZzKI2awaWA52nxRgtY0-UyLHv57O46jQWblTAZEv64t6xJoDrQ4ZvTZsDGD7D3xGG",
+     "token": "media:bUx-I_kPJGXeXNbRVjRY8iNc4qRSYxG_qaYZoyejdW4RKIvQEk65xZJZdiE7Diynz7rHN_BYsEhzpFaXlIwtIOydX1VnqEKWG3YruYA1r2aJornFD9nnOFIaQFjBvpQ2MPw9D-Nxgk0N_8KNSAtB",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ejercicio con propiedades animables y no animables",
      "duracion": "0001-01-01T00:16:09Z",
-     "token": "dxuZvGzk31-OfezJWZUyX6i8cbqJHW47mTNG8Pszkp8hqPzk3Pg-QvUJwPwkz1GONH1oJOu8OsnH-phOzBuQv7UyXHDc0FyOdkJQyHxr-Pv4DNpAj9ZK_mFODEvwlZSo2qteBicbgC6CNzxotbu9",
+     "token": "media:2CPfRjywXK06XgaD3ECy7jyEd4X3D7vmVKoZheTjPAW7BbzYHN9_ulNfZWLgSI77YjTOmsv5tdAFJpkeIN0OlOpUQF5EGHhrgFLqLIErjycLw1_SLXRoSR81F_AoUBrfp8SWLHHfUKuwnaqszYsD",
      "vivo": true
     },
     {
      "titulo": "1.6 - Estado inicial de las propiedades",
      "duracion": "0001-01-01T00:08:05Z",
-     "token": "EmZMcFMbtmutsJ86dqDj1Mw36xZMbTLWNaV74gqvi7PQCRa8ZmyxDOB2zug3QY8wIHROWW7XYct1aNizy0uAdOBE8pK3HLEA6kXbQS-tCqjhuCHI-PdgtHDjXGdNiBdlzim1EtogNj9UVLIoG8Iy",
+     "token": "media:nYEuje3IgqINWy8aQCHD47qSgmuJ8CV9kmncNXE8aCWKiFwUQYppoymb-AhmAG13N7GKQGqBiPx-wxz4BBltPzQbpF4s7TiaraX0P9LtASFt1UUyC6m8fbUVqenMyBj2HTWIdZZaQWOJJ8rCrzSI",
      "vivo": true
     },
     {
      "titulo": "1.7 - initial, inherit, unset, rever, currentcolor",
      "duracion": "0001-01-01T00:15:13Z",
-     "token": "PK8yKsTJs4N66uCqsH3QL-M48s0XNDm8RbaWwVGWAgeT72hdB1dXaY0Kp2Wi_cmMfnzc5Q7YbuNNNuSLXg6Lxx30QkgnexDKJncWb_VfG6bWZtU3PH8fKsUz9SDYl1G6ZvHR6iQ-46gXWXTy7llX",
+     "token": "media:k83rJROxxIVaVmd_LJ1R4XFE5_7mlcQAPD3vOfS1AG7VMJymUc2nOM7ygKZR25BgrmQ56pAzawKInyKaFb3YyWJe6Bq_-Qq5LewIIGU77SyMmlQpQYJmFEKrJZEUe3ZNApYZpKH_gQlTcHxzxDgQ",
      "vivo": true
     },
     {
      "titulo": "1.8 - Ejercicio Dropdown menu",
      "duracion": "0001-01-01T00:20:48Z",
-     "token": "Zwy26oC3rAtBBhRTD_IaVszvR8f1pb8Zdig7P_z-nd91_WW__wyH1NDbeWsFchCMRCl_S4Tn8_znqzU_mVCg5kAtwdaBh0l1N_BDn_s1_0OJMUVs290eSQxE7Ta9haRUEhbJ7LV3kZWTVyc4fm8q",
+     "token": "media:2FWXxgqnNYE-S6ulCR9SXcwTitSkgLHme2uMoM0btp7fRKGEekxylFgfm_OAYfkFU1fQqSWbBaaTAveBL6hek7MUzMr5YGQVXNE9HCaKLU5BbrLtjDvJ0w2xp5XyF17pmPRmynGbkW1VftDb8fbb",
      "vivo": true
     }
    ]
@@ -69,49 +69,49 @@
     {
      "titulo": "2.1 - Introduccion a las transiciones",
      "duracion": "0001-01-01T00:14:19Z",
-     "token": "Y07hMgjCDEpwB_3is8GPiQ1pmFgWz1alsUCEc5T2eO6aSC3IzyA-tL_Zi39ZgzoYAH1pwq5og3vI5zo29KQ_ciuFOfl3JHqySmiGuYnDW5jDlwUPbU1ccNPcuXqHy-f9qbvf_dJmxHr_vRf-4ych",
+     "token": "media:ffljQoq8jhAbV2JYZU5iuzrJM90ritkLX6dJTGFfdbro7d5ll2G--MUNOz2AK5knTNjzIekxmo8JyGVopbyvj7SBDRFCkdxh7rZJUHHWuBbNSaysbeovQ8wm2hI4UgqN1S5YGTOwvA6kF9oKZq5y",
      "vivo": true
     },
     {
      "titulo": "2.2 - Transiciones de varias propiedades",
      "duracion": "0001-01-01T00:12:08Z",
-     "token": "nZvgXPoi4udEytYxOGaQr0QSdfncF_aQWYFbpUwzeT1nqwh3ifG4xjj8JC31vuXiWsgQL-aAsyeZ5haxefWQJ3hwj8aVABHddlYpROx-P33c7pYf-HLuAG8KzQ4rXNxcDE5FhyjAVq07Les75jmE",
+     "token": "media:NNNQuME2Txz4CWkonA5EsJX0a9NizevV1peME5QN0XV9atf0OPNLI5ul0mguzdDruJu5g8I8BF86p2ZtpsZULOaGIuxFVG1kATzq4-dfK7MndVd-a3-7LgmqI_ApSgux5-gVFOG-xY8uYFMA1wvG",
      "vivo": true
     },
     {
      "titulo": "2.3 - Evento transitionend",
      "duracion": "0001-01-01T00:11:41Z",
-     "token": "cfWGenO4gbDmtq47N5yq5qPSy2BNr-k4GYF766122u5Gv2ijMN_zTNE4S2mtsr5AFGTT0jBErTSuPw53A1mU_NcbtzMFqKjRapIqyBvKP3vlMC96cDca5KZOlduOSwdwIV1nS3Qp09yJ7DYsGD3z",
+     "token": "media:HaDy8Z67pEEl0m447TlWqixWLBXJvwx49b50UlBnCkKRW7XUVz7pLplmPle_XEJz16Uw_13nhI3Avc18UtZC7VOkdVxuY5iWs30XfaJ_oRhP_drpIt3QpWSMST6c3yWqNhAK2jqLu8FiiOn03YcA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Transiciones de ida y vuelta",
      "duracion": "0001-01-01T00:06:45Z",
-     "token": "YV2Dbzw1pQ7l-odSPtzMx_AgD5bZRaCNws8F1wQjOtKbs_lHUq1TPfiuSzYrSTHgHnOGJ5iF8cq97U1XYQKdEMRL2FkGHLgq4woKTT6tP4KJ3Wt0ZnIjkqil5o8g9_h59rZzg1t3nWqtmPRukmt_",
+     "token": "media:VO-ly92HovD6LFk4CMYHeedzzIphTdIFZRKVfsdA_4g2q51ZbfN5K7CErqEzQOku87TtEoMR6VnBied4_e0ySly4rnBTAZSzEkaTPUhHl86wO3WzccFaUmRa1YKtc3r9XhEZjoRDS1Gd0ATxJBT1",
      "vivo": true
     },
     {
      "titulo": "2.5 - Disparadores de transiciones con pseudoclases",
      "duracion": "0001-01-01T00:12:21Z",
-     "token": "Ykzne7zGIfl1aVyxb8xBt5HgTgvdtMk4T118CUJ8fYvYiMF_axOjr6TZxVXa8D2CxXRB_C_pGCljA-U3q4TA5NxT0myAE2o2E9Imc5A_GdjwebVIYHPyyY48cTtk_lYIYd7mh5aDU7LkECToKdwk",
+     "token": "media:gHtXr_vxf-SUxTrwQImVTM6kOiJZ3oCHQG1OlWOUcM88qqZ5AvW_D4hTqAiZJhDVhuElBNA5XoO973FuZa2JQgaIgJsnrToLjErDWwHUzEF0F1lux-Hoi5_YAr2OIf-6s4JD41_9co21utIAHbQj",
      "vivo": true
     },
     {
      "titulo": "2.6 - Disparadores de transiciones con pseudoclases en formularios",
      "duracion": "0001-01-01T00:13:05Z",
-     "token": "jW5V-s0toW218jNbgZr-pSH11CzG-KxwNUbXFeUlbSAJZRsoRRl4WNPxdh2qc8C7pgIV5_gpILTkGwDMUFFsz0nLpzt51eN4quoudQrmslBLfeVr83pp0tljZCeWltvIZqzSFbdqf3YNKLo-Sgim",
+     "token": "media:Tr4PWB0PMGpBjRKBvwWYt8N39XXKy3W4sTVqesveVt8QteIvbdpQ2h0VKkSqKr3dnXq7_JeqzMgp22raa3kMrFMQNpvKYwU3bKuRgYn247Mm-QA7wmjk39uqQPw4Hywka0nX3D0g-tm7fWJ-v1Rz",
      "vivo": true
     },
     {
      "titulo": "2.7 - Efecto tarjeta",
      "duracion": "0001-01-01T00:18:17Z",
-     "token": "GiR8zJob2S7beqP1rFqFeWvpqetUAXla2lFABza7GylAGYKVgJuT_OPhxNhZEp4rw0BsR0d4s2Z2F6B8mfCCccMx3k8p1I6TQuLROUz5auFi87QFVFfCDmpn0ToGqaibOqiqavOABjkXqBiyqlZl",
+     "token": "media:XxFUEzjnnEz36TUg_FeZYIgfKBvrTBQOUxV7Sghw-0OvnBnOSDlnk9BDb_RZFtlIgSoZBIrt0WIPgTyxPXAy_1sHGdq-iS--b1RP0ZCtz1NdQxUpGTpAIH8b3EbUnwlow2YqAAhmqT5Ub5fZlduY",
      "vivo": true
     },
     {
      "titulo": "2.8 - Menu off canvas",
      "duracion": "0001-01-01T00:13:24Z",
-     "token": "rF1OKdc0ThTUZtjjbjSaOBB4NoeiZLa3fS2mjJODmDcq5MM-4fGJwshdQI5Y_tCJa9mJxx6G8aeckzSrDPJ9n5wlrzQXSPGKA666LNUlA-mcBJxlHOg-ljUlNJ9P_6x0ohfn_MURzIrBFPZPCvcN",
+     "token": "media:ZYiFht8q0uWMs0MiSEI6Pf2B1VyfOYX4zngfUonccX5bn2Cgkr3C6fjR8PY4eEL-_z27HGgQeunpuer2_QMzmLMkVL4tND1BnjQDnd1q1G8tTL2frA9pUkxbQkUhZwyv2FB7n-vg1po3mfHAk6oo",
      "vivo": true
     }
    ]
@@ -125,49 +125,49 @@
     {
      "titulo": "3.1 - Animaciones vs Transiciones",
      "duracion": "0001-01-01T00:09:47Z",
-     "token": "6ZPyudgehJqg6mvmSDMtdCgU_yslqyM-DY92b47N89m3y7M4_u1vS72mg0ab1vd2lb3-cchCSudCIATCcrZcvomtcqkAbQiglQ7Zw-UOl8FAh5adHcvjJC8ifZpERh_GKOSdtmeCqxxKSEaH3mQT",
+     "token": "media:GwnvnbvfHQlc15UPWEZvLh6eQe_FCzVQM0Qdu41cZ_5t0CRbYWwf50MN2EU8M5X554uHXURnsTPC1sgNfp95YesZ3nztdTJF7OouZKRvKrTvoiHzHOykdm36utRpCyTvWHCwcWH4_bAQ1U86f5_Z",
      "vivo": true
     },
     {
      "titulo": "3.2 - Animation name y duration",
      "duracion": "0001-01-01T00:14:13Z",
-     "token": "QZeI-acceWmEZhjFu3ZRN9CC6FmLJQOd9bajQCvSXSBuqK6KTz95ewNkTSq0-uklW2Bzm24ERCjts7-eMaNvRc_vLzhkf9KTDLmAWpHDk_LnU0YZ7sE2sV7_P21m3HTFzbfo_F7p00CFF3G2rCqa",
+     "token": "media:9AaciJTzQ_8BocOaxuunTpCSGBBGInCgiMbSgMpToBDLE26JbIPmEezB_wTDLyw5Akp8VjGNNFFCPslWPlaws5nQSkkqPH2IFGyBCU6-VjlSHFQJHSZp3ina1IUjiNsX4t9BkmRwC6zBkp6rt8Wx",
      "vivo": true
     },
     {
      "titulo": "3.3 - Animation timing function",
      "duracion": "0001-01-01T00:12:15Z",
-     "token": "quteFFOjDwm1SG4eOO5VNUXEk57q4bGgFo5hnnNHRnvtQTHGcig256NJp-5LcM5Kpu29_SO3KqeItZnxLFPL39MCsvao9JnhZSBOeUpzfww3bF4e3p4_4VkexIpET1VP01mIPpOSytNqYokByJAl",
+     "token": "media:cjxc7S0ps2NDGXeVv7B7EavVAZ8aQ2nisprfhxnYNUFfYpK5KPU0Tng3FPir9ABrhCJxagEq5GQ9x5nEO4u-828nXkPAsIw6QfGV95F3XkVCCUZBFMzH19l87_bEhsWt7-MIGqX4ml91bQnJATJ3",
      "vivo": true
     },
     {
      "titulo": "3.4 - Animation iteration-count y direction",
      "duracion": "0001-01-01T00:16:59Z",
-     "token": "_0JicbhBqNe68_RsYGim5cJrXrTH5m15Hsn0dMtRA3QVdnLoR_gX1YepWBFRt8pfiVqdyQe2bYlSDwm_w6eavCtzaQhv6pS3mh4s8XiegddmtHEWb2c27Zh4p4E-soy_0qzc324Dno8u3EoTuOQi",
+     "token": "media:dWr-ltfmD5p5w4B1QmbdThFYjC4AfTGKjtJ-zzWyNk5cU7TBIQ2NJRuxPgb4XFCuEkeu3QzhCFk1JcpH5VyKqHj3xQ93VOvIZVFPOd_QtdI0bikhFLIakhJb5dCwvKD6ATq4GICOWEkMlWcbGNJW",
      "vivo": true
     },
     {
      "titulo": "3.5 - Animation play-state",
      "duracion": "0001-01-01T00:10:32Z",
-     "token": "-EJe4iqK4O_NG05aI4wDZdJpsVD4Hc14fCpGgVTOMnhyDL4gXB9K6ffFsU642J8HjXJRopLUQ6jkerRJZZBouu4ErzQkOogyUUlx7Rb7vwu4P_bsqDMhRicduUQZlRLWkZW5PY_sbpSNt9hLqBAP",
+     "token": "media:_VEWci1pyG065q1wEcwVEgCWwvvhENKjv3QHj4vTaUcWtkLGUPtdk8sVDGNNlJsDwWdvXkfErP0PB5Dsw72fd3ES-ThaQSZmcsewo9o5dvT6cGUNvVnC7IJvBLlwKZY_XFr-ivLTuEqC0DWwu9BY",
      "vivo": true
     },
     {
      "titulo": "3.6 - Animation delay y fill-mode",
      "duracion": "0001-01-01T00:08:51Z",
-     "token": "ULSZdtQveUmWB5R5LSDobW9YZS7iNeu-BDJQN7M-guG4kZyOjxpZwi8Ao4XdFyaAqReWEtqJg4REiQlbVOfuFbZF_UveO2mLdMAWCap73P3uFhY4MuK7Ay7hWk_teNk0SMp3w5JHAyiHvsx7saWN",
+     "token": "media:WHCdRIONPWmVoJYbSmIR4TctI9yAJiMNp6qc-gfJJO_hdwuZ18lvcIJ37s_yjkQOyDk9v191yPrHw2UZ0rwah8GkzyaVLUXIFYQJLNwz8x-s_lmXkUASSoMWNH-ak34wdkz2yNchf4MSjJdwk5Bj",
      "vivo": true
     },
     {
      "titulo": "3.7 - Shorthand animation",
      "duracion": "0001-01-01T00:08:19Z",
-     "token": "LbewNmFISMNfYsPz-BMmF2SoQCkVN51JdhI4x_Y8lUB6NMCeb8-ICG2Gbzw7_FmdhYhRBKegz2zTdrVtqR166BM5E_gcW8v8IBA_jup3LebDxVbzx_TpHazdg3GP2-fJknGfJubv0--yg9qaPN9P",
+     "token": "media:aluYJsC-4Py8CFE70rSZfSdgDsedvykbFgqErOpT7e-V5jIWttwxqPgwxYzZ-PgNeax7mFWJnv0ilIt9cQ5ogQcvCR39Nb2gyypIHIcnzwK-g1zpJuIqQjvq2bTEOPw_L9ZZvE8zJ747Q3jeNvZT",
      "vivo": true
     },
     {
      "titulo": "3.8 - Reverse animation",
      "duracion": "0001-01-01T00:19:05Z",
-     "token": "2cSRB3nX2vXJIIpeViMRlpzUiADS-xqg1HcaFWGKyyq6fL-Bdjz08o9fWSz-SkjoQyFJuEf-DTjWsuiT2NKXVmleP7zIzUtzd-SwXTnqiodA1CIh547QZG90pWDazPMQvDQnxdF46jm-t_quU4xB",
+     "token": "media:G-4l-3dnJuvVUNIWnD6pvtLHy7ttbI_8GfH8qZ_Fiu31s7cYmiyZr1Vj5iRLpkHzaJsqwIzTYHTB5WJMQkkyWNp7ScB33z4ji-iDvXMJGSWNztu8dYtHgPRMCoCMIKly3IuN6_pFZ5PSdQGChjdZ",
      "vivo": true
     }
    ]
@@ -181,37 +181,37 @@
     {
      "titulo": "4.1 - Animation event",
      "duracion": "0001-01-01T00:17:55Z",
-     "token": "5dWb6LtYeCfamvzf7ymPjYEjBZ4hJVBmvZz3o1wcuiGu3BAXIJJD1abRWewt9DgZc6K-H271ZfV7ta7ckl-9ZvEqQKKlU218kUoj1_Bx2IusKvzv0PD8NaHbItWwz4appVexdZFK_20lGtW2fy2r",
+     "token": "media:6giMTH52io4eYvBENh34NedThqZyzxbKukRi66fEADgY3jm7lTDShRmFPAdblll2UY97YcwvnDkzr6amVADOuMQ07ECZ7Bx19f19OrTErkjf8eAhk1_MkD5C0DGHHWiMe00h5YNMyX6NTQQqfyaX",
      "vivo": true
     },
     {
      "titulo": "4.2 - Controlar animaciones CSS con Javascript",
      "duracion": "0001-01-01T00:17:47Z",
-     "token": "M8ZbhhdyQdy_IIiWbQe28sSYQ4Vu12XGX_fYWmxtc4Z32EFxqjGXtHkRPUh3urPA6FqNF_4TACTB8RGp6G25XcjijSkxcqGVxGfiZY1WU_mA1N9eTgi3dhDjiYyYInH2Cn3JIjQL4g3nfqA25IfA",
+     "token": "media:uSAsWPHZkvqpm3tZ61LGgcYgo8nE5Ch1huar6RNy3vk-hnXJgO9R8hDvGTDoWWBAVZzfEOVnFJXgfI3R5sZRGmLiFyIveHT4v9DmeWK5jF_PaICxM81btV1h18FdaIhuTzflI3APcCOMmib6n782",
      "vivo": true
     },
     {
      "titulo": "4.3 - Animaciones con scroll",
      "duracion": "0001-01-01T00:15:38Z",
-     "token": "9CwSxakfAbgW-1YqQ1bB6sBAs7013rKkt1P9U23yugGM_PGm_waJyqsGz48wIouRAmZSCr8vP-a1WWBRzDsI4TFeFx4s8m_lz_LOugo-exoHehRbw0gecQKEWpQ01_xaPV7_ac7vS1NzPu5IfXtD",
+     "token": "media:AQtuf2cjwz65WeHt0j6XLvjPcak1w-jRX1kBSMgRbfl7B3qjEqnAX3oAVxZxhzp84oOf-UKZ5HXjcGQHYi3akxQgynnnDBvG-wIQ5TgEE7GO33tlPVZqt6KdZaOcSet2UKEpnR_TI6f4LUTOfHP9",
      "vivo": true
     },
     {
      "titulo": "4.4 - Cubic bezier",
      "duracion": "0001-01-01T00:11:08Z",
-     "token": "oGCAPs15F2ZhPQZlq8IM3cMoMAHFlbqp6HTQhGMkk1keIltvmXABT6xE3MMUXIy_jyubfvf8rIDMSwfP_Yb_xjt0bOapFPbED4EeQuReMcC2w0Qr6YFp_f5Qhj2wJxrowLAloWrNdpNklllmhlFt",
+     "token": "media:i8gcmXnER_QncHL_cHjW8SoGcLLejYjCt8ESmHDkTX6EoALKBFwWS_uffIvfTO-wPH9Pf2ZrBLhHOu8gBgnQH9s4gRfqZRw9WOcrzloo9Vd6YA2na2r99tPT4BYkT6nkgPw6JT9pUOLpqi9kU7hp",
      "vivo": true
     },
     {
      "titulo": "4.5 - Ejemplos de Cubic bezier",
      "duracion": "0001-01-01T00:13:39Z",
-     "token": "7LFvb3Rce9DAZXcJ9VfX8e8I6GNwCGcz1ZXk697kBytAhIzplq1Y3J93kkk7_NaCq2UjDnS3H4TaXdjrjj_CYncvrPxMu3BZq6AjRetyNVvg4gwZX4HbeFugJecfhldes3e3nLeOlB3ClZDcAoRS",
+     "token": "media:eKHV94TP1qTrKZWWWlpCSszEkF8Vo4ogQRAGmxQmNFDjCi9XsW-_-e4RmdxDmKaWHrv9BrBRk6oC0MUWM99E4-1SJxV8gKCE7HOZCchbjwstIO3h4uEE0XOTSNFjRUzhH3eX0Cc9yJdFCMIzT0cE",
      "vivo": true
     },
     {
      "titulo": "4.6 - Sprites",
      "duracion": "0001-01-01T00:19:27Z",
-     "token": "PA-jpJ0Pzav7Qptu238EWaE0uDaOaelcx3xz8A0ucScl3-b7jE5-KYzcVGjJv3Ha82tQ0SQAMfcjzOEPXwiTHnQN1Z42f61GTfrwN_shhZd65isGEwb1nvamaVDhJS9Ut2g3M2CASemtF51V0G14",
+     "token": "media:Iur5ltCOa17P8bg3iNu_kQnLPjDTq4n5neB7g-niznie3_DV3XDVUSdAjrCJhIpOF8tRMU7l_hkQflpbWisHZo6H8ZNtL0ApdWPQmkLHU3n9UzyvYF1iKJozNiV-43cLgGRJpxAqdNXpyhvglEPk",
      "vivo": true
     }
    ]
@@ -225,55 +225,55 @@
     {
      "titulo": "5.1 - Introducción al sistema de coordenadas",
      "duracion": "0001-01-01T00:07:41Z",
-     "token": "63GHGy1CS2TxGGiCBK8CpCVws0ihwvt1n-wTEVbczmUXuLIH7N2VtIQFPiIQbw3xK579Mqjrg5caGzQsmDm_LW4gPzRLlDkarEjrBeAGMlZDzd9VGTmBy_jn5974CxAISkdrPNuvoX9UyYHOwoWm",
+     "token": "media:C6V2cSArvE6QaxL1kTO3pDDW_bM6I3ib-lK8u9cLXOs8huNnZgTKUYN4LrgEsmRWh6fm1GtRuMcft8h7uqDjFBgoufLjYK9WnHHQoLLgHX_n5ftZbpNM2PTbkO3fUpi8sIMWYPweiXgnMuANpwGa",
      "vivo": true
     },
     {
      "titulo": "5.2 - Funciones de transformación 2D",
      "duracion": "0001-01-01T00:12:41Z",
-     "token": "-OrgUPh6m5odmnJHgiyOzDXuRkdSKNgPGI21cEZoTiIiHw1LMdmEB9YugCNnyjX4tTm1E30QwLsELXwa4giSEUEn98n_6e1tHkk655Y5hIhf7noSrUAVswioZCpQWLLKMxfleQk_1MLIPn4vZ2Oo",
+     "token": "media:lfw3xhkz2gYSUloluvKTmb6uZryvGHX9cMsIJm09Vx5IfG24qgIu26VcA0Lpkgx7N6023yHUoRz1apnwSMsGk9rIDdzkUQRbV0oDh_Fd4onn4why8via_S21RUaDmgFC6nYgRajKdJSLgdo5b0M1",
      "vivo": true
     },
     {
      "titulo": "5.3 - Transform origin",
      "duracion": "0001-01-01T00:10:25Z",
-     "token": "Q929pGGMxx32DEZzE9vsX6a0EOtcFc6Z2vECFcLBSu22cvOTinrHRUKKHxpFwO0tkbWZd9CtQDGnUmjGYaPN1ou_7vSVOvZWUOHYT2k_YaYUGwZORE1klGwbHswFBacuoM5Njba-B9fvDIuLoy1W",
+     "token": "media:EV69ZQz6myCHEJ-dvLB3eXCVE_MFtBEXVRa-Pj2y4HeHufJhCPj3mHxFB-j7l5DvdxNbtOlUS3sOWgqDVG9h7QTmCztUsPtC-o4-EjJEewLPniMbIr6DwjxeUovkgLvc3GLjzyEGQdiIL0Y__Y_x",
      "vivo": true
     },
     {
      "titulo": "5.4 - Orden de las transformaciones",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": "WvStOdNHHxn3wNGaIsr8R3H1A9cuz6ugHgNn8rM8Tc0LM23anFrsdRXzTnw1mOynfO-QAAlM_LD30eRTuCeLOyZN9p1Sc42ZH9HH4yMewLkYMQqwgQU96d0H-TtxyC2A27bNz8Y0xlQB9Zija9OP",
+     "token": "media:F6DKnZR63U8Ff3m5q3Nwp4_HVRHT95wDzbcXPV3ibjzLUrpr9aXfCINOb19FBcKWNM7fux0wnUS7IWnb3lBxgrrJsagia3c8xV1HQzeTRLSaaMEZ0DhMY4jStO5zMlhQmLKobH0KuN9gWlkNgCOe",
      "vivo": true
     },
     {
      "titulo": "5.5 - Ejercicio reloj",
      "duracion": "0001-01-01T00:17:50Z",
-     "token": "zDvhhLjyuW8scDT2QtEyLtXVSJ0oQudBKmTZHtMuY-t2ZFUeYJYfpCet0gKm61hIkilXPvqrvflVmvr1qmxnhpBBnK4SEHuvX5xdhO0Xy_VudhdYoInayFtva3YNmG5zu0z1anI693-4TphbKuNT",
+     "token": "media:PsZZKjJ6Vm3YYDZPnu32f7mBBX-tqheaVRatY2XaO9B0mZQGHawF0Z-j5p3ZGmhO-H4e0S7f4uZk9EVY81kXlrTzELXbCCZ9HnYnLJSVKb7D6B8P0oKCUao0VDx9110u_p8sJfWGb5SEfgTll6Cl",
      "vivo": true
     },
     {
      "titulo": "5.6 - Transformaciones 3D",
      "duracion": "0001-01-01T00:17:47Z",
-     "token": "eLwxJts3RAdNRPp32iJHmkA5CJ8BqLa7xYKNy9KmLmHk8YF1c24N4S8llW35AapX4z_IWNQ6bXwPs0d1dCe8uxd5BrIgzrNGXAuNVllR0s7ENHjB5V57kgmqYOSXFXJx-lc6hZbJxp0vYD2INkzJ",
+     "token": "media:-u8880T-pDcFZLhkSx9kbbZOF2pc1WTa7kGRhS9iKB7dUWwqnLAL-A8yvwoFbZC-L8lMhd1KE7eL8pr3_ImrNTNbMFhPBQ4ckVrDkHxKQOsBlHoetSgcYWhD5MUk7aVb5dLgtdvzZ-_4ze91taqT",
      "vivo": true
     },
     {
      "titulo": "5.7 - 3D axis y perspectiva",
      "duracion": "0001-01-01T00:16:57Z",
-     "token": "0P9pA6jXUEH85NNGCSAyqEiikNpC7se9PuAR_-9Qe_shvps5zZsvxM30-MQRVwFw6DJ_klqV2Y08Bisvr1N18yaphQAep-5I9147xI5531wVp8PptWK8OUcvIvjrboOA4YSHd4oRDXtAboYTbGIM",
+     "token": "media:6N3s47sdeZ-ieYtIwUnADQqs6xLU3uiWINf-nx_fanafx4nbZMn4SN3_wkl-rfPk-zFUEwKdzaYc4ldaVdCyF8FvwUJod7kxWZqwr0l_MzFKfMP3v8WSB2GfQbMhjC4uQyqvUUE33ojTd95hFvJY",
      "vivo": true
     },
     {
      "titulo": "5.8 - Crear un cubo 3D",
      "duracion": "0001-01-01T00:32:21Z",
-     "token": "STfizBNhn75KpiR8pDFsm2ZS2ZnfykXyXzzRR_6-4PNlBSPKNhdl9SZzaXrw5ky0-gHdalXs9_aNCGrRD8-xano7W_VPs0VXHhXhC-MBHXnMoY97uGr6u53-XqaIl6Pf_ZRahs57OKMCB_sQBMkz",
+     "token": "media:Zbq0pRR-VfiMK_ZLAbDw-Noc8JBrKy3dd9iwrNrCIxLlcNIVrf4KqZZWJ7hbobs2F6uaHbfII9BVCs4xyIO2Daa1cwDomc_RiMPtnKi-s-nfJgtlgw_cnG8TSVHVbK_8YtBYkZVVnaU58YbxxdY6",
      "vivo": true
     },
     {
      "titulo": "5.9 - Dado 3D",
      "duracion": "0001-01-01T00:23:43Z",
-     "token": "1JZo5iu8aLFmvlTCq8LxZhxEq8CMDBldQuv6yILQJPf8w16GI5RU-bDueiutYm7ls8Xmi1_W1GkfRYAccWjhnYoIFXCmoScOqa8qE27giuJV79qtIwlVJDmEeRoQW4-Iq2s-XcagtHjbp26iFZhf",
+     "token": "media:uDHZZz0SgjDrFq_VVcddl70fM1WmsWKipqrr4FigbaFB50qZjVHrl7-V8Qymoy4ho1-ZWLnuTfkQ6IbvRJDOA40h2maobcckrR8LFT1Qy2dTowtgduFciF4UtlVl4W3YWu52Gv9P1uvBUuo9-Z2K",
      "vivo": true
     }
    ]
@@ -287,49 +287,49 @@
     {
      "titulo": "6.1 - Debug, consideraciones y conceptos previos",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "mI8rMTf5ZIMZIYOTJ3hxkFIWleoJih8xGYbLIF44yVY40X0f1D8iLvM-K7aa4NDq6oGdz7RYL3eXuGI-gd3_fKslzu0NlJ_ebytdxlIr7WMuCpsW6wQWNgmGPFUXvF8c2axBfZtgaWRqJfpSeYk5",
+     "token": "media:6GA9GiW8wfwqMjUH_C7nlRrBhC99lING92yYCsnP8Bk1uSiza8EFPk59Tr7SRvIUjlnCL0fmg_Hf0KT4xqL4tPu-65Er3_d91HxvRi3ZUBkjtJe0onVNFydGWa9levdCWFq6kQbSMH5XV9Rt3eAL",
      "vivo": true
     },
     {
      "titulo": "6.2 - Debug con Firefox",
      "duracion": "0001-01-01T00:13:30Z",
-     "token": "nYK0o8kJyWwhMNEByku5Ya-Aopg3pk4IKK58anJtEDuTzRwiQXz0vyZgcLwoALN4PZuWsN4XGxAacsRvKkHucdfBo9j-E-ekR_HoT911DbxpMERYnOzbNrc0OHkCRF94FkecG34QwfHfdkOUjprS",
+     "token": "media:QxSS6E6MJV87kbiLa9aFK1WuB7YcnpSddutnMFowN4y7undBf41Zbv4SyJ7gldpOgZA_q2aV7Y1cIGXyTn3msNVthFUpnmhgh0hUIi-0pKkiIKmzmOSIFBlk2X9-b71lt1TVvfPvRr7uxj1bu1BP",
      "vivo": true
     },
     {
      "titulo": "6.3 - Debug con Chrome",
      "duracion": "0001-01-01T00:11:21Z",
-     "token": "4WuveOmCGtNE3SeMICo0ZYuHRRtqng66tX8BhOfRskWPqzEgFGwrCckWVMBeQGVweTUS0uwS3TWwLU1aBnQuEFnWVA9Dp-uoE8ptXhj-i0hguEZVNrZLShiI5YrXtcQ3FzZfzgi163cLP494mZRX",
+     "token": "media:vlkbpZBkFDH3dKv1Tmv9CzFtKZ3lS6sINLQoulIgft9MqZvo40d87pt42ptIqFaJTJ9tvCh6aQ-0Huzpn0WxW6DE9DOty6If7Vz2FB2oNizGhiDKWtZJlYZSjC9NDZDF1TQyuZ1MBFDVi-mgqKFU",
      "vivo": true
     },
     {
      "titulo": "6.4 - Usar transform para animaciones",
      "duracion": "0001-01-01T00:08:43Z",
-     "token": "WXeETxeDfE55N3V5OwbGdEuCzEmuYrAGaFy3eqNSnw6BxcV_7nNzZWI2z06dr3rFFM-WvTqOAJYLa33Zt_mbx0a0xhqqk_qjCH0-ofgBMWA77BFHyOC2s3fFqxPR0kE9CDs4IZC8Q6cbmrxyq8Fg",
+     "token": "media:NS4k1AHOPRsPMvH3Cms0pcRo-e8YY90PuUD6n00Kehv4Qvws26NQww0Pmktf1SlRSyNMqhDx-FiIUM5E_Fvu4fjmg3YvcWr9kcsdi2ioe_d7vIOweYiIp9duB8fyvmt1sBFpIDV7XjA2-IeQdui4",
      "vivo": true
     },
     {
      "titulo": "6.5 - Flip card",
      "duracion": "0001-01-01T00:15:58Z",
-     "token": "y9luuSr2uYlY_h_UCix-pxe5UkjeYVwa5w-H4y1GYpv5UlJur0-FMZoaVrRIlk7SgfXrZUYtq4SSvXUIs0SUEcQEV3KZQEVd-ypT6cvQ4b3r1wAF-_qApEI0IxzMVdPBCETNmYC_JUGrq2x5B4bM",
+     "token": "media:eEjK5Jr7Ex1Htwey8eUKwOQP9AXraR0vGtUUl80FryXBvquYnxCvOOKEz_stK4iIReU2DBEXUugu9WVamc7WvlPcnN_VXOEJ-8hvRgPDJQHq9hknshgD7NckGSEo9mhkXOC1Ob4XpAS34vzJE632",
      "vivo": true
     },
     {
      "titulo": "6.6 - Cubo 3D girando en su eje",
      "duracion": "0001-01-01T00:13:32Z",
-     "token": "eWtPuyNRvNRHSNuebhZPA66o4ecguCtj5ZQscNddp9NUBpt_ZrLOJ-Z4Jjd-g_wUWf9eEUE2XG3EhomWBcRcIFrmDLNz4ApUfCUyTpbx2WQ2OFaQUwQZQFG-chxnGMwvGfsPXT_b2XD3_g-F0C8M",
+     "token": "media:Ykiyl-SK5AUfKMtp12949OvSEH-ZuS9u0sbLrRHgVlsncwoj75-QeWDe2_jU6VSc13o-Oek2fP4x2VUF3ePWLgsG977zud4mmnZ6-SnB5GxNY0fvT5iXs477dXu0bLR_C2LtK7PL8LDd7I9z1QKk",
      "vivo": true
     },
     {
      "titulo": "6.7 - Filtros CSS",
      "duracion": "0001-01-01T00:15:30Z",
-     "token": "Hmlljqu1oZbni5aiyZ3aZxasQ5p2-BuuIo8cTNy_3gy4ByEfag_6imCRHPYS0WMGsF0khYBJXALYMJ7n8EkFgsowjDvZt1wvDwpBi3J6KGsMbKSOzeLyaF77-Jtm6DJYKJNsmqaqu5aCUYM9PtSQ",
+     "token": "media:ebE3M3ovLajna-ARBa0k85nxUaMbU3Y4xFBJcBiBKbaf57xf1Mb_wYvI8g1VTJdPSPs2I77h5WN6AX1miJ78pwEwIifuRYq93p5_a6koQRHuS9r7TGdS57rK0VxzW2LRRlGfyvY6g04-8ocxkjo5",
      "vivo": true
     },
     {
      "titulo": "6.8 - Clip-path y variables CSS",
      "duracion": "0001-01-01T00:19:34Z",
-     "token": "RpzYYihTuieDeDjMkKxeoRr7mGzfZdOkjAhYLTR5LSPVtpA0ou8hoAjPoTyOcevzZMvaqGcUwlP1ZMC3xJJydm9pmHQ2pXcmp0EeqUaarGKYdc3AoGmlyZ6ODxAMMJ_DHWPdGcMSBpnMoVKgH2wa",
+     "token": "media:JLYENfxve7qUpdZEe4Aia75ekvkKBd2877wd-88Uf8S-T6-rgawYB0w7lrwvpDhAs9MQUo-LUXzOigXq-ahI-iOM75K5Sy3LgSMWdUfY4pFx80d_Y8PPE5NKrAg-cocJ9I9U_8f-hA3nArqyALTb",
      "vivo": true
     }
    ]
@@ -343,43 +343,43 @@
     {
      "titulo": "7.1 - Insertar svg en mi web",
      "duracion": "0001-01-01T00:12:49Z",
-     "token": "C_Fr0ANGBykOXHF4LMspdnpX9DeWzRmOuTLa50uiH_0FFKicgRP2nwsvwFWeuiiaLL24o4cMcUBhOZ6KZdHtV1Q9dLJUbtlVYBT3RKIb5d227gEeOOiG5ncmTrcKrX8WKzM0xqJ1zLV5g7XYwlyi",
+     "token": "media:LuCukwr1V-YZ5fBQ9bZCI-EbN_lN4hptMBQ7GsGUEw7YzLUe-BsK8gjNg6Fxbze9iuq9rKDqcPIpnQhP2hhIEkpf0YkPfRNHJQWTjQ6sBFDIoDq5dWra3Kn7W_0KS7Iap0vyyBLkcXfue5sxI20P",
      "vivo": true
     },
     {
      "titulo": "7.2 - Software para la creación de SVG",
      "duracion": "0001-01-01T00:23:23Z",
-     "token": "aczX121hPzDRc-r3WGBwfl2MR4lVouIJuQFkym-B0LFH4cFC_cTpHZiZeBRHTwaWNrnW9LHxVH4wGjCYLNBFevrH5iaV5Rj-yxKsP-uAwWUKKRc_g3GfgpBT-NHYdNap2yg2NvlGnTZpuWcHwlnp",
+     "token": "media:vYEfaRRYlgdXbqdX74n18nGJxJvFLI67pX1q0Y6FKm3riWw_lKkc787_h0wMnhBB5BrS5pPHii9nOAiXOqdtXOX1bTn7iSZ8csx5jZ-Wo6pVxuPmEhaOy61RrTshgmBBN9mjqzM-08GD2jlZvIbL",
      "vivo": true
     },
     {
      "titulo": "7.3 - Estructura de un SVG",
      "duracion": "0001-01-01T00:11:42Z",
-     "token": "Q3dj_xEUyuawZF4gxKtuexLufAmWmKWzaF2M7shgLViAvPbepb8V_ThjKAQcUGKYVhAhtFVGGN4V4ScYAekTTgXmujRq9b244g-8hdgewlIdx1DD7QYTtu6d6I88hBwI-UxcnAs4h0sysAUf3Mv2",
+     "token": "media:VvwQP7G9K-D4gxyja0PyUDtJjQEvSKxSHSuAIYtQOH8UbycTiPnITp8mdLGpGof8dbOjip34a_2zsqwDvzizJRZ62DuW6l607VgOeFIhBcphQNw81nnAM3SI2z9L99BcUdrdbE_BS1gwmFTo7k31",
      "vivo": true
     },
     {
      "titulo": "7.4 - Texto y linea",
      "duracion": "0001-01-01T00:14:06Z",
-     "token": "osFN01sL1yFvusjpYmhgCd6bVXlRs96bEo9fztQFXPICwNhj1WNK2PRdNfp2Oh6zP88bS-yMjAL1bfyhgdhcURpr1tSdQVuJIwtkHFC_a2sorTaYCfHrTcw_GfeB3N-HoSCYf-0S-Efb9wgY1Ndx",
+     "token": "media:-Lt9tr6PmdE9STuznMT5OiPEqAxPuYAECNWKe3rzzofnF64oS_-5bvE8UxQNuMnbIi4rlnxrFeo4rOBDbE4Ps7K0meMFi_YBpSacBCYGwfVTccPtX5qfoYAcGSP0C6s7O464XRS986eGuJoc-q7z",
      "vivo": true
     },
     {
      "titulo": "7.5 - Ejercicio de linea y texto",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "YWzn0LlsLwHn2YudiNpZ9TVECSBUe3LPHc_o0k1LG_FWygVaBSb5P8U7WLlJPukq4cBNygIY0FNjnvkFdFjdukl3FJJrHcL73BiWkNQs2dIepfUCTZ2qxJqa8UAS4T9ktK4vSSjZbvPUcwVuJ4wT",
+     "token": "media:YMe5PTBKlsm-zltfePsBPJvTbLjxfGJZGBSCwxWCAs9WcJE91SZJnD9Cd94Aq277LfEU61sCZ8YfHVcbctiTed0WqBofHPjgoBvuUvkAy4waSYu6hz4g2IljfftD3SIOavX_LpTZFXs1Uy6Vtfcr",
      "vivo": true
     },
     {
      "titulo": "7.6 - Animación con el logo de Angular",
      "duracion": "0001-01-01T00:16:39Z",
-     "token": "uhdbirseGhuv310_GCb5wwOgYZKTaaxD7XFJm0MDfed_f1GZLj5_0eIJT9ZiUobuvp32dIPjktFmMsPGMzACVjrxcKzI-NjakUXGdISFuZ1S21vEV0d44a6XGCSHZarV9a6uF7PO43d5q9-GwIOl",
+     "token": "media:j__dnbXh9_ykDoaFsgLX8QsKKSbZFv7R5rn42SvUvxLD6BMOlQ-EtOc2tV_oUBjvSqqS9nUnQI04ebpOx54jKEy1wOVygI1BjTKVu2EfhJIV2_bABakmJBApNtcNhJ5pE4n6kClh9TLiB7MnZ-ji",
      "vivo": true
     },
     {
      "titulo": "7.7 - Animando el logo de EDteam",
      "duracion": "0001-01-01T00:08:06Z",
-     "token": "pKGsBcbKCENfzVb4ciNgFH1yZnmS6qWxAT8C3DkGjiimxNyRwlnf8ek65qg4UZYSOQJtUEaJSU900oICa4mjtqKMgu-0eopvqPNHDRzv2xbVukXANpTXx6fx4dOs5GgXId7DCTpMede2hXZ6x8ln",
+     "token": "media:-DMm3pVU3q57eEgLvLuu5rt6oKnUM_e-0d_OyaPeXiJvmi-309otA-3-dv_h9urkBdY8zB3U5RGE1L9Os5qovTFuFbgIHXgnH8VcDyQFf7-MXzxlhXlkKCy8baTR9xsnERU7-bVn9ijJ3Od7B0XY",
      "vivo": true
     }
    ]
@@ -393,65 +393,66 @@
     {
      "titulo": "8.1 - ¿Qué proyecto crearemos?",
      "duracion": "0001-01-01T00:13:15Z",
-     "token": "NVR1C0Pxe4gk0R_cngfGNZdIphsS-jMMei9l5aoLnmYmKVOcAYsc47E-kt866ebInR9khr2AFri9ZKHdRTjzHNxvFOzdd7dFdblxHkmHUEsujUNtbvoZn_zi5HjEjQfpcayMjH2p5i61ozqIVCz8",
+     "token": "media:yeOglhs9MNIFT5EAgWsv3zPYnyCoQmhQj-U0ZjVBwClNVbioqU4kUkmHHSJsxdrDM_DhHksLGuGyg-Xy5i6U9VuIzT5B7ykLbMGJn4ddVdXZIkMIMWYzC9ovpDECvbS0QpZJklMPc88X53h9vk1B",
      "vivo": true
     },
     {
      "titulo": "8.2 - Estructura inicial del proyecto",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "0nESxntBylCil4De_lpdsS3ipQw2yAPSw46U3lBX_9GPXnqYlKYoSWjNEkZNb8GNsrceBqgbWPjs21wF9kTm-4GLP9WQ96ggALDYSuhvKuGWlw_oBYcCwGWZ5rovzvRBEamcRxInehTAGdrL3vhw",
+     "token": "media:RjXO6RHdqQwdFCruvo_JscarHC53BiwRjxznL9-L87XbcQEqMT7apDvWikdmmLxNDqQnW1iKPabbAOt9Jg_SlcgrUFtpFSNTO68LD6LmRQMgRn8toRpd91hYK_0StVXG7SMhp01a69Acm8KtVmW2",
      "vivo": true
     },
     {
      "titulo": "8.3 - FadeIn y FadeOut",
      "duracion": "0001-01-01T00:13:14Z",
-     "token": "fqGnGb4nFWOJKHEokKmL9zYiwd-ObeiTN90fJln55UjzW2sghdo6feGejdSAIXUMoP00v5uqkP7EE_3psZ07CvMqKQSKQPVxl9OsBQshnpoPMz2zxmBMMDywRFLxLKyDvL-Ww8Ifdn-bpqR9Of8I",
+     "token": "media:eyzt_kJQYMx_w21JBeaYlVmwi0rbJ9lmkfCgnWmMi_i_s9Qm00GdN7enUJ4KF4N1odEOmMY23wYrsIGLftamfUDxbBdPeSDBNwXGMm-0l4Ehb3CZqEP2Xul_E_r-7veH7x-p140iXu_23QNHlZ_-",
      "vivo": true
     },
     {
      "titulo": "8.4 - Slide",
      "duracion": "0001-01-01T00:24:16Z",
-     "token": "GkygI_kw7IoyBlIQXGx6Xd3lPTBy3ilcVX2dm_TgYY3VKzVnCwR3U-yOb7cqoQLNOj_6MbTODpyNzW6YQuWMx3oSw6z4AtG_C1QT4CvePzvFRrBpEduSzwLwMq2N4xsz-Z9D6I6LaRr70eqGgQZ5",
+     "token": "media:iHLOHnPEjYlyBvO358tYbBmaMCgoKRtFs1xfcg5UkiObJsSTtBIdeDUXRMyhRjfFQhTYOd0bRBwkfNKt4OADg7l5r1YY1qtis1XmX1kjbGlZpCpncMg4tvewVW9UixG_NJ3xgyWP0pRDOEhG8mdH",
      "vivo": true
     },
     {
      "titulo": "8.5 - Zoom",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "LpP-4CWSNxJzD6fjVIOZWSfGdscvfpsA5H4pkfteipwcIWV96mzlXMFQQ7Sv2I56r210XymTbTxJHivdNltRldnTDynA7NcdMkMFgaMfUlkvHDk_yWmSgc5drQARci_heVZqQM-J9_lBol_t--Ck",
+     "token": "media:xajvGgfSX62DWOSVgxVVNo95xeQw1uOAv_4RgWyyPyniKZShxUuAfojB-AV4AuDJfyLmM-SMbvh1M3yXecNtErsyQ5KrXbuWrC8iauvc_4Z4uf0TsjIM9rA8ydQnpzMxyTo7FWJHQ6xnxg2-JYjO",
      "vivo": true
     },
     {
      "titulo": "8.6 - Bounce",
      "duracion": "0001-01-01T00:12:20Z",
-     "token": "3XA4yvmijfDWrosBhmVfTCUVDgTaSLiey8lBkVUXhjNav90jOuXZxQAhSOs6O_f7DQeJGuY_2-ffiqTHo6N1dm7cqvmliqpbUHPk0UV2ITZO_GXQdBrJQqDGfQfZBEYAD7kfHu8r3VpaCfQT_Pej",
+     "token": "media:J7G4vcZJxl1If6wMlO1QxyfuaORpjKJU1eJ9t0pNCYs1e5xDrWAQXZO47nLem6N8kQozEqUmsZ8s_EHUcr7ex2fhq3e9aSxyEnNscLP5uSueGBqNDg8ZhVTHzKkswwW-ziYha6wy-vZhEwkpEQQ8",
      "vivo": true
     },
     {
      "titulo": "8.7 - Animación de borde en botón",
      "duracion": "0001-01-01T00:06:38Z",
-     "token": "dVQctfIEwh1h7HsrNbkTlZ1g1J8tdvAeHpnx6uMgPQhmr1Uf5w_Aw4NoWOqkSNDTUnG_7P3C2IbQpPsBUiDmN_bIqXJZ31Iv3zLHu0oe130n59TAiVZ90m6cXrPvy7194WwIe3AlXnN6wOFEubLB",
+     "token": "media:p0PexQc35h-BVpFUtKLYt91lmqqLpn-HNsr263246wXukaiAzJ7B0Tm3GdxS68h4IcCmd0rztM4jA6EPSdH12usXwvTOGFva0UXmOny_ooe4Ba-ARwRyt6SfrWm3eTMpz4F5eoonymJ_HvObcRzh",
      "vivo": true
     },
     {
      "titulo": "8.8 - Documentación de la Libreria",
      "duracion": "0001-01-01T00:23:13Z",
-     "token": "-_fqxXxuQTkDn9mu9TRVfEzgdms74rgMw6NS-iPcUUwjXJDgGRohHEHBq7tGbZlLmLEvbM3liXxNfjn7g_0Lgsqh8-zeRkQ-8CQTR2s8UfkPy89dDK-OqTJAUxyuxF1kqE3WdLa7ZvsWCLxpX72s",
+     "token": "media:GhPJCUuRsv_ykuI5WN7GATOV6ZRyf0ewp2_yaxazt3iN1EFEEVVrzrbcsvmV4I_a-p7yoNyT5AzjLuYM32tVjI0O2VK6HYOqBjemtgCH4X0SIs_ewf3FNOzi2zwyxYoId-uq3wW5f9Ve25nEknpQ",
      "vivo": true
     },
     {
      "titulo": "8.9 - Subir proyecto a Github",
      "duracion": "0001-01-01T00:06:49Z",
-     "token": "L20RduO9UBOnY4o4k1rIPNakdWj0YT8WeeF5KkGe2gxs9rufxomFH8UM5oeUoeVe1Ugz3Q1riTvHa_n-Fg-mp8btclGzMe9P3fBEcYULc7cvP9OjATXbvXw1QSLdENd4UE3XgShL-vr4KH_wuR0x",
+     "token": "media:iJGIOWpiZ-nb2T9zY_vTO2Z0E0eCUvhGR7AB5Hu3SyD1lScDK2HC42Fnw_qpqOU1zuv-DCmv4kUS4CqlEMPdDz2ymDZAmnrUv-jVTee9WvzEIZswCzINEejVH89XfgXZ-QHms0gyf5HJlltxw20v",
      "vivo": true
     },
     {
      "titulo": "8.10 - Subir proyecto a NPM",
      "duracion": "0001-01-01T00:16:33Z",
-     "token": "O2KjJsvbBnY-ViNT5j-jNZjC0N3Tuk-jwpWvwCZEQ4hL-UNH0-kesuzLXZ-RdKmuDPfi58LtSeh_6DEzteV7ih7irPlTGFA4-GIsBBqDk5PfzY48cKZp66Y1zBRdEV7RFZe7veKope5Ng7Wj36tk",
+     "token": "media:A9jwhEjnaKJNWGpoEEzoIBG-xqdvfaQ5rrT96HpF-YcuQTAgohAhTpH6TLaJz-tSYbyXbMLUukYMOJg68rRIvdjXG6gJMxH_zODpsH8hwssrtlphANNdx9LEB6m50jOa2dHAziC9vohXajt_vR4Y",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2018-02-01T03:07:45.156659Z"
+ "creado": "2018-02-01T03:07:45.156659Z",
+ "pendiente": false
 }

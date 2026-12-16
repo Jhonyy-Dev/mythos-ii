@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:05:04Z",
-     "token": "-UnCbg9uFczx8wh21UBxl_eCua3sPbJ9wUXPBX-N5gNAg4NiX2Cc3lI9FahS2dgIag6WPwXw2p4Py18d7v2pWcakkypq5M8KjpgBlfRh5LHOtlUedRueC_c6Kf1zSpkOJX9Scdd2M7mN0nI",
+     "token": "media:VZ8oWCnQI4ts3R9BJlcn3I3CmqWtyu0p3MJIIJtT9M4BahKTfrWZvWA4AeT6xZ3V1lMP7u4suJScPuffpPaHvwt_iPhmg_9CB1rCkllo2FWQ3L21bDulS0AI5IWbBpXvmG6meK--Y98ONRU",
      "vivo": true
     },
     {
      "titulo": "1.2 - Strings como dato principal (Parte 1)",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "hQR-KPCsJHJgCZgyRS0jZq0d7XPQYvKahos40cjMlyqhMwIFN7Rh4GenQmQ5Nw7b0YTeXx4E6xaADzUJBine2FtH1ZqCq-Tio7CajgTqKvlKrwKHMsZcSRDrtGSNqVLIBQbCiQxOAk8jq-Q",
+     "token": "media:sz0NGLKPNYXxfaQmzGSWxP5kpgK3zXJhkGTKqfSa8VVb5ZY_rNa0T23OzVVCWu7yhGo4UI5vtUMFMHLG52U47GDmYo-iGVXqJxQI5ao6s9ImypEMlNCGGJFpxxQKOUMLD202XESD50vRD58",
      "vivo": true
     },
     {
      "titulo": "1.3 - Strings como dato principal (Parte 2)",
      "duracion": "0001-01-01T00:07:36Z",
-     "token": "K06BOoZzDyX1ju7OxW5QJUD-o8I-_3lVqg1vzdIPdFZNLsfeXFMrQ7DcVpW8TwltgVoSSjrrr6nIMQ8Xh4ONqOBlYxzzbKxBINYlZuffWwnM7xsawEIfc0G8CTvhAg13TO-Ey-dJE5R7KGI",
+     "token": "media:pZLC6sgYbLfpNlnSlVHXicg96Pgi7UKpYndBrB1macplIYj2KB4JtRHZxYoF7UqQWrBuYQ1I90XBnRzlQDMFx2cclPFSN_kKm2X7IeuYW2oaAGjdRt00z43iDe9EcGaUC11hQJBMyv7bG-4",
      "vivo": true
     },
     {
      "titulo": "1.4 - Explorando la conversión y formateo tipos de datos",
      "duracion": "0001-01-01T00:12:27Z",
-     "token": "6lwDmSYH8Kt1gre9TAJbb50DPNP0eEuZ47-AZNNPTPkBaitCxWm9U9Bx4EImeKJEx4IDt1dYzUunIl3IIbZMO-oKDC8B-UVgQAw0jN9AUJw0oJKXtZYGHbDG5YYMhbVhWxMw-PmLVcmIwdA",
+     "token": "media:J95MSHIDqZ7D1qJ03L3WZVGTx9lPH7L73QSTfL9jbA3Dfc1gbgkqJFLX4HTx4dH6GnWpaNnB6aEoCCUq6lSXqgbsRdv71NccgoNqEA-HcYNrhX-a7bKMIEf1UsRYLX5ubd5LjoUY27i8yR0",
      "vivo": true
     },
     {
      "titulo": "1.5 - Explorando las funciones de orden superior",
      "duracion": "0001-01-01T00:12:38Z",
-     "token": "prIsejDlVj69wZtmEA6vOL1BFzfWqbwqRVqZYu_2zAvDKZltpPpWhzP4rHaxCFPFimrm9Mx7_6iSNgeFomNgajXMw_3zogzE4kuCDS_1nT8-A_WQvJh8gMCn-SQst2JUESxjOsXYMJls8mw",
+     "token": "media:6KcFkf4aKrxJ6-n658qxVORMjly_ffjWU--igpVEEDO9Pz8QnC40HpQlmCgR4E0J4w9O1KF_zUFwl0UCy5Jh1eIe0dSVq31Nr68sPPHFAAfQDIWkLBZISwnT6oOL4O9_ORtxxiBZTSn-dYk",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:27Z",
-     "token": "FvzWbobhK_W-ve7hagHJqs3bVPcZW6-PvoL1dMJy2JtxV4wsDheOjsywldWfzX8VNIr1MMIj2bdgNFt47ue-qphwLMmmH5CQ-dYmOHnEBVjfSRx5y_nbRpwWekKP5X7FIuJPj-6kX9FnPXc",
+     "token": "media:8urztpioWiZUEwjiwPRlOgQms7JRutradLLAWdC-2WoQBhVMbI4VIbSwkxWB-WrNBg5uneOCEH0rL6rocf-GkC_jgRNXJxDso_Bl1213vau6kPLIoZHXv_CkL_Z23o-UjnkQq408nqiSuqU",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Funciones de orden superior con mayor utilidad (Parte 1)",
      "duracion": "0001-01-01T00:07:45Z",
-     "token": "QY53y0yPGO190j6SOY9LkPgDX5sc-sr3pQ-pquWUrYHHds2zucunTB-6hic63h5NRM94Pq4zFRBCAue1Z23PC_dobl8xbaWjkSxoSFeVd51FAtDenXsJSHJdJv8ORYbS96noCjqs5jxt4pE",
+     "token": "media:MDSZMAdw3lpq9HrUbnrZceoXfmlSh_yN6lBrliGKorVnjAF2KR9b7xAZf84ntAx4Q_wGHJhQAxJmmUkZPD9_Jusm8RyWDVi_wFRB4c_vHDdoqsSADf_HT0AWuMAFDY7ouj9f2wvAhfpGK5Q",
      "vivo": true
     },
     {
      "titulo": "2.2 - Funciones de orden superior con mayor utilidad (Parte 2)",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "UUYvOJxEUNweyJEon8icZP2-jfyoAt6E_8PRYVhHL9WdVJEeIIzUJLvVgm96LWC7e1lRoS-hwqs2LFsgBPBYEfqZ938aiKwxQNvk-FuYJq4zXayOxFT-wrZ0vW46M2qQYfi2uEmXshl9fnc",
+     "token": "media:7nzCHHOPmqxjaibvIk1Z_3tC6jcaXGjZ4cXbZxqzcycBkzYOQJVHx1vPwgaiakwrlWsHXJAhgvje2exS7W4pOE_e3lYsSPGAdIVL0gGcM2EWQQJtXbF-rkzo8J34ZPEgswqTpWrUAoIzqps",
      "vivo": true
     },
     {
      "titulo": "2.3 - Agregando potencia a nuestros proyectos con Closures",
      "duracion": "0001-01-01T00:09:49Z",
-     "token": "sCn8WthuWxKLHiJwM1AQeEj_UNrEWq8bXYQ_pCZulYKzRQ308rLB69AcIaY9WM2gwPhMhMiMicsnZcgzBU3eEkzJwIvG_GlhxeHSAAfB8kqDPYNOmJ0BqH9VsQeEVgk1rC3jx2eo0JfPmJk",
+     "token": "media:W7m-75NhWCW3PmRvPapFgIjRxTD6byoeREmuOwOyi8YxiiXBjLmmlYlsdMfE_h7mki9JNzUugDSD9H-qUht-fCxuhFGrovCePeCEU1CsrFDwLfIhTsMoYcZ7V_Gzr5sMHGIVzQdyVtbVkh4",
      "vivo": true
     },
     {
      "titulo": "2.4 - Explorando la consola y el debbuger (Parte 1)",
      "duracion": "0001-01-01T00:12:50Z",
-     "token": "E4IHFvGiaR--OtM37WQoQxwTK0RZUHdck6laF1ZPSUWcn8Xe0r3exm0CYMAr4pvKKEP76dp7AxkFEBlhChcXYpQl5ZDopoWHy9YFNo0uLGvICh7kgxzyXqndJq2JdNAFmN7Q6zeO7Efq6hM",
+     "token": "media:PfARpZYGtdepApfkwV4tRd4pH4Mu-f80dTbS3POn--cEydjE6ZNK8Q2GRsBPfJhiMsJfCSNPJDBWHGQK7w6e413kNQfgS1X_tXQ-bCUaoc5qbQHvPuaRSaOIhx5HS8caJp00k_p5oABwZBs",
      "vivo": true
     },
     {
      "titulo": "2.5 - Explorando la consola y el debbuger (Parte 2)",
      "duracion": "0001-01-01T00:06:13Z",
-     "token": "KtdMvu5GSMVqks6H6D8lxLWI8lV8Tb4d7u5X90Oq3cHCPcwuypMFRPc-vSTeqPYBiJXr3hFWlx6qAyxM2BfWOvYfU3pJrnxxNU0uj8NnHQKPlzlyXxIxSh1Wdpsz2Ak5FP7EIsglKNgvdaY",
+     "token": "media:GMRQR7uqAyzfXDMN8jqFYrOfSkJs4tcffbcrjxAMbjtfdwZKZQ40mWENJaiIcDNnU2GchitnqMAxFj-lqg30V1_A4jyZ5FfP4On2EqrYL3fAkAvcA16_mGecyQuYa9_3ISJG5E-nsn4bWq8",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:16Z",
-     "token": "yMaCYAD4ivGtfgdlaYUga9CyYYr2wMe0RPFw6oA5Nlq5okNjP69lEPiMgRFZx59rJY7o6L-5Il4E71aWbJSi5MbckUDZUK2TaoZFPg0_9r9aFqaDCK2COVdX6XimaDNDGKoPsU0yAytH1Pc",
+     "token": "media:Xkb5O0l8A7xy3JadUN1agMIl2WnCX7pBDwah3WblNlSwOy0DjKr3mISe71aeiUd0Nj263674vK4Z0ygYeqJtc0_w5ifFVdpgPG6dtIYWNu7YiCTefxehsdS_MppvRLun9oh5xKRX7v9jbks",
      "vivo": true
     }
    ]
@@ -101,49 +101,49 @@
     {
      "titulo": "3.1 - Introducción a datos locales (Parte 1)",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "myQ7IF3buiK8ykjNwfT6IkCAGhOZYB_3CPRuemanxKz-f6F5LIX76BwtachOvHuO-UepPLnWCf2xYtuyt5771C0bYs3FfK0xCNUj8yRne-hODHvUg6G3_WGz4TPRJlK_khWFEivbY1zsa04",
+     "token": "media:OF9FwsAEtszdjOE3MhmiCqjvf_4Y16hjAzSVUUz_xcP4GGFcmeJaSgTuGdLZ_cDcJaUG9lwX93T9Ooswc-xGNEMd1gLalZf6ECfaEvKF65S0xI-cOc9svKipvVhGe3IiCGmC-xZcdHerx_U",
      "vivo": true
     },
     {
      "titulo": "3.2 - Introducción a datos locales (Parte 2)",
      "duracion": "0001-01-01T00:07:02Z",
-     "token": "C3bw0dO-jVX8Vfr1bVYHLhk823UEBKjiwMHGVFAoCfx189VOy0JZ7CfN3GhQg6zxgsu_vBG_gV3P2Gv4yi0jzl6sFWLqIBUHv6yTvRyzeNJWy7__mMh5RJ08JOLHES1DlK5b3Mknf-ML9ZI",
+     "token": "media:4l7UueUXJmwWyzrCXXIIGbMaf2TCpqqVUs1SK3bKI_RtSwdYJpyEquwh8Y05PIc6Vt1eAjvHJJT0dq9Pi0uOt4P_qgAwK5zt3qkrgq14RlDrOUcLYHYKaq3wnNGQR7SW-hyDT38p8TqnxU8",
      "vivo": true
     },
     {
      "titulo": "3.3 - Agregando potencia a nuestros proyectos con FileManager",
      "duracion": "0001-01-01T00:09:24Z",
-     "token": "flCuJXHijqtep5J3S7N23eFS4dPU0cc5_Lb6zh16hX99qlf6KYJVtY8LvDewzh2B8VsJIePSKQEhxlyOcxkBHA44BCIJGA0Pk0P8Gqhss6GcTDhu2N52KCPySLAymDdqZJPeoSH3m8XNA4s",
+     "token": "media:1z2cTJq-tLqffpy40PxBLMiOdhWjar9XAH6lDDgs9c1XRp2zOe6L30b1gSlUJ_Ik_KoQ1EKwz_RJSu4XycRWSpbADwjOV7ixgkO4Nfazm3s1c6u_d8jfss1KGy8R7qAwUXMnofSQChImqxg",
      "vivo": true
     },
     {
      "titulo": "3.4 - Datos binarios en el código Swift",
      "duracion": "0001-01-01T00:10:54Z",
-     "token": "SFUx8ejX5n5F_s4lv_NKQI88vL2C3um-5LIKBDhcm4w-nlEly_2aJq0f4WPkAvrgo7XWCvFYIDzuEobI2RiU6Byv7RQmQVS86zBt0BsVOwJX_5ip-ilb4kqEg4UivC6n1Fy60dE7sElXA_8",
+     "token": "media:I01yXSZDr9dDe-znvE6I2djkkbvOEfOM6m_xB00T8z9X7kGiSoVFp84_dBENWzT-fQC_2wRaqEchJ2v9Z6oHtKH7VFrLYAYaX6n0IyhPsPz17NHROQwhb-UYMCLIcZzTPPSdcRmCAa8BIw8",
      "vivo": true
     },
     {
      "titulo": "3.5 - JSON con datos en el código",
      "duracion": "0001-01-01T00:13:42Z",
-     "token": "VNXSy4h6GjdbapUKCzo6cR8Ev8v0JIaflGBvQEfkfQyxqzobqq4YSQCcDmS2UpK_xGY2GkNjQlNGox50ru9YkWESeKC2GY9NNxdqgTGxvj8bZnKoRfkhfAeIDe9CES4nTSioWh2FmDFOflQ",
+     "token": "media:eEkT-C6dU2PErbVfEJdSmc8E1NUOZrf4F3_BoBIEhkSOfgKFM8BjTmzaYVwQI6wwbzNk-CRJ8Y-xP-y3kLbNvzGV5ee32FTJ9yyDdjoSXSr6NeXg6BzlzVuTT2CepEM5nyvLLwy0BiQ22lk",
      "vivo": true
     },
     {
      "titulo": "3.6 - Core Data como base de datos para nuestros proyectos (Parte 1)",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "6Ckkpp4tQs4zra6z8FJx1oCv2uhiT_f7LU5Yf2i4wChz4E1bAXJaoA0BrLkj_Ij2NreRbDIYhuOEk47gEc0HLlmZjlqKpEg6YmNciDUn-C30yh74Ad1oA_m8Y0KXm1bVOWPbiNqNzEaWjkw",
+     "token": "media:c7B9C_uS3Wd4uQ1IjQZELLdotCwoh9iQ6kZQKQ6r_U0oRXachRJ2k5quyk3ZUFfMMHqXsqWHvzucASRPiQKpr2_rsL4CPTQ_UBWHmXLdTZ9dB44F5KVYtPXDFtkU7GAClYA7-tE6cv0T7EY",
      "vivo": true
     },
     {
      "titulo": "3.7 - Core Data como base de datos para nuestros proyectos (Parte 2)",
      "duracion": "0001-01-01T00:06:10Z",
-     "token": "MmOX0rHHPo_b5psdAwUdIx3uWq8m-XkIkI_N1ZokWft3icB-HLPX33taCEv9vFk_bA0vXox9uKRMmowr4wNgEHT0MeLXHo00qxRjRYHhmJMUp3bOroVGk4NEY6NHDrqpUw-gO5CBtoDaw3s",
+     "token": "media:rpzAaxVrRSwBuZ1IzK8wEMj171_gKJp2buO-NBrjaFnHNBBhOq-GXPVLA6RJSIGcoQTBbhAeBRE3cMRa_Vm8wrL6l7g-cTz5SqBA9pT9rHqNZOvBo78TJsgpONrxT0ZL0A5ZaT9N4DGVHas",
      "vivo": true
     },
     {
      "titulo": "3.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:09Z",
-     "token": "3gBN7C0baw9ZDu9ja099gYKOX_E6aAFl5LVHAuw_PABW-gRLtzxlKWWPSO3VH1IaZV2Epo9LiA2ynEswCbZzbrjF0Z6J12q6w4BfbUvQdB9ilMNCExP1LqwUoWQ-z2kiPBKyo35qU1ginGs",
+     "token": "media:9oVZt0fDo5mLE5olH1mnJv-SoFPt4o7KJOUuodMijUscBo0suh9a4H2Bk-mBJ5Ekd1kRiQWH-oEOKDpWpJQVNZBTGMA5ffTRVBTKos0chwk9FgkNz_uZOrycaaKqGp9cPPQmSO5YFBMGPdE",
      "vivo": true
     }
    ]
@@ -157,43 +157,43 @@
     {
      "titulo": "4.1 - Firebase y sus servicios (Parte 1)",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "3cGKzqy6AuvhM1Xqf5SEpPJ4Qa91ZJAPW7JchMX5GtUcP7pO8WOFrFjeze6aX72PmgRb_Z4wfVzFVbaZEDBg2HNcxi5ntfPRn66_6SOiRWzDGf8ZFGGP3FN7nuLplJBqPUlht7_vHcT0MdE",
+     "token": "media:H4s-ql30Hzij_19eMSCvRZYM5gs_SfPjkOwmiv8-A5xS8T21WTAeWuqOJ8b970Rh3zSW6wur7KyHd6r35-GqPN9W9XG-BCnAZTiYIgM7pmRIJMiD9RZUcZVUsc2szgkbtA_fMLXSzJVhtPI",
      "vivo": true
     },
     {
      "titulo": "4.2 - Firebase y sus servicios (Parte 2)",
      "duracion": "0001-01-01T00:10:29Z",
-     "token": "lw1HLUaY0e21ZkJiAzGmbRAGmfbR72x9j-51Vuz83h0qmv9MPIfN6lYwYQ17_3pljgS_jkego-cRD_uAUX4SSVDdatLntBpPnKwimEv1P1c5eRW_9d_f7fpIZsKkIzVVqundEBRRrfVcgwI",
+     "token": "media:rJaSPjy9VN1K2r8liOsfBpP--Ork6x-qp-WMX5cbyOFYrFJvL9tiWCI6L3E9nJKzuse9Uuyl9fLw3-QXnT3au6aUSlMxbypl4txEcfK1GAQ_BRn1KIdBuMJ0NiX5pNdmrS3YYsAKKA0J7L4",
      "vivo": true
     },
     {
      "titulo": "4.3 - Creando un CRUD con Firebase",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "0kkhwoYhHkAjDc7D7zL77j1CbHVUWxrZKd97YkUSdULjrrActmsyc-F7E4MJoclMTcN7QiltSuGg5pLVmtJiyFB9cALtK1Fky17sbhq8-atSHp1k1dI1-I68yaZTHzVCnYUoYwinZsls2Q0",
+     "token": "media:eT9kdyMIKI8IiJheAPQUki9l5Ou6IWABJSSgQmdj8gHPsje2BY_GApwQkKRSRzpcbsU8KfRPNYGcO2f0r6n3nuIEm7LIBjmzViCD3J1lj_7DJI37N7N48YWRrlomk_0div_g94xK272Wf_g",
      "vivo": true
     },
     {
      "titulo": "4.4 - El servicio de guardar datos en la nube de Firebase",
      "duracion": "0001-01-01T00:11:48Z",
-     "token": "ZS7IFEjWzmzWJtdbA5MgOp9KVwZ-wtrmlXiiA2kx0qGufO6-Sl1WciAJHCd5-T5lXvqZir11_wjg0ppL2ECnu2bZ0QZI-kTahW4w8_x_LxwwIGAy8JPgnYPTZFAcNCfCjm3WZ3RMZneBnrs",
+     "token": "media:QWO94YVMNIkWXh0UweK9WIb_-Cx517JTxiUVrA6NDd01kzcB3zVj2fH5omP52hX5DiXY3yxZq8y7KapnxFmd8nXqx_Abh49NcCsIUbJRpjWNQQh3tlaulG643WO3XHutP2HeM_y0jR9Im2s",
      "vivo": true
     },
     {
      "titulo": "4.5 - Autenticación con datos con Firebase",
      "duracion": "0001-01-01T00:12:31Z",
-     "token": "II9SqNXZU6JH6ZIUvP1X3nZsrkrWSkwuaPGGhsBjfCmuKXCLajK8T-Z_MxM-2iQwPzVMvPZo_ZaNUhZf_gNANwPlvn3uUb2PVI6pAMU-28tkdJPRYEgz4Lezg3DCP_WnbPit_ySRWf2v_Q8",
+     "token": "media:xot3uDVrCT71EszdZha5_XVv5nSk_iEIxH3890nnFATIvj0zsGN7mrmlN5kWAKfOvJAIgnfegTswqCOJeJDH1gWy1F3ZC2U6fUKYKL-yAj-qYTmUXM4cIHnXKNpQTU910W4h49t18v9rCRI",
      "vivo": true
     },
     {
      "titulo": "4.6 - Funciones en la nube con Firebase",
      "duracion": "0001-01-01T00:05:37Z",
-     "token": "2njJJOlUDi_uo4kAcxEWp9dk6KhZ9aaEAqb6s9qsas4ORYyeI0K5m0e_lLEMAHciWq8QFYAp43MBwnBtVDSKz8N1ZqB7YqwDZaEkSYUHdWj29SUN6oxJsB1aYDqXfbShJDaYtpGR7m3A_gw",
+     "token": "media:mZVUZAQkmlZu8UDL5_Voh4BQCBYi3HOt9j-QfDasb9YNK4d3i4mcX5irgQ_bJScgNc05-g67fobUljCccpi3JioUT977OqUrDWx0lQqr9cZAKb1hCeBvrKASmANWmq66o2XrtOk2YpjlC9o",
      "vivo": true
     },
     {
      "titulo": "4.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:35Z",
-     "token": "e1KlHvZGJPF4tmZFEWhUXrQlhW-mm804bZz3VoNZIILYw8LgSnl0y0OGCDYfyAClWlgLG2UNorTyUB2dM8ccQOlviAoUVRHOZds8PSAq1Mavf14CrF3P_dVuGnH6EviEYSWOvmssvdWTe1Y",
+     "token": "media:_OUS6B2SPGvKuj0vTeGii9hjQULLhSfMAMYgGcMVpybc9NLXYk5d1-Hu8tptVWFnpZFv1XGhwkiWVWJ-ww0RHBJYFu_fUFo8eJx9A3W15v0VhHE8AenjP3JF-1nIvANuVfmC7BrtZWe1Q04",
      "vivo": true
     }
    ]
@@ -207,41 +207,42 @@
     {
      "titulo": "5.1 - iCloud y su potencial para nuestros proyectos",
      "duracion": "0001-01-01T00:06:42Z",
-     "token": "v49xg2YFS4mtvRnkkUXC-LukRJ_Zcwa3DgomHEQ37_uRThwRyL-uyhOpU-bIw72ibtbFGpW30w2ia_Lq75wZtgABNs2gInLULxeWewl5jQA7Zt7LKcrH7CP5zuMwNZH9Rc0OD3vEyVcrNNg",
+     "token": "media:fkjARSD5Lssena9WwvBCyoJQppEoagEiOmuLRXJ43yZZLDAg-u_OIzS8cS6njIQQR4yOtKteNoR-yBedhA_hh0t_z0ci1YZ64ShNQIL21zr6-Ho1PeAqC_af7pPesD44r3kWR1QvCxVVevE",
      "vivo": true
     },
     {
      "titulo": "5.2 - Introducción a CloudKit",
      "duracion": "0001-01-01T00:09:55Z",
-     "token": "pYWJOvG83bd6gHPjVxwUkX5ERqjSLrqQMTkMftu2Iz6hm9OSgI0CZSJlJ_hSbkB_SXM_m8F95DgN6W_q3cZXp8cQiNZ03lJpkQHhNBhxKLH4yuxzcqUQs6CAWvUhhvcZDcK3LKDcEXdx7aQ",
+     "token": "media:bktSCwi3uQNBCD7K16pM-Nzlw_FHBGM13y95WLKeJn3Y_fPlFzxMZcUl1fbQseThJmKE458Tc1qaPDm8l7lVUMbUogGvbIsZHSGMXTfrfOWjvPVh0oXazIjUvjrCsB4C4E-Cq2UCaKAc3Ik",
      "vivo": true
     },
     {
      "titulo": "5.3 - Usando el framework CloudKit",
      "duracion": "0001-01-01T00:08:13Z",
-     "token": "mzGPJSZ7hHV8bV6RrvuBdiiSuBfK032DGYHAhorhV3zLIRr_0Rcwzw_cgza2I-jj7xK5PCoeQVDtQQZxTxRUtyYhEk0iH9ACXdHdXBI2k71JGlBMb-lTwFiL9HWISTvekomLocKM-qCIXG4",
+     "token": "media:OipuriB5hG_AuwqbsRMjnrAGEubSX0WZAx1Ql4488hKbLIDHOM2Jrv8i9n6SHkCP6fBMMCAo9yAG5W7x8uoNtAq6lLKsHHXN0Nn09bfJUpmlZodRqSlObNp3emjoyMwNm-_wC1XvuxZS2Ac",
      "vivo": true
     },
     {
      "titulo": "5.4 - Reglas de CloudKit",
      "duracion": "0001-01-01T00:05:05Z",
-     "token": "PvFYjOrk_VQQShv_VhXix2uksPxS8YbZRrYUScZEXEzX6OJRF2U1FtoZgWRyfgqih62nT7n6kVkV6peD22aYfeBbHuGrzqGxwVwL23u8FeYK7oA8wHKek4S88k_MvqzsL8D38Amcg7Svq7g",
+     "token": "media:SEOZ_FOiyX2wFw5Q0ZBc0xOCp0yqXHXp74GtqO_Y3AEEUbF5jc8NrX5F115yGZ9X0U0saPQUZPrETCqO5g1MkgOA1ZSxSANwPkT1i0hK9yAVVmBzNdJajZPzDeU7MGO-VG11IY6U7w88dS8",
      "vivo": true
     },
     {
      "titulo": "5.5 - Aprendiendo del rendimiento de iCloud",
      "duracion": "0001-01-01T00:10:18Z",
-     "token": "U0Y_uIgHS-IWKy-KnTqC6qsRPahpbCCwP3MUI6DeV37Wz12iuWupkwoEivLYHNBMFFok1aHIgQO86m5y23ZpSv5aiKekdYxOdJUl_2p00y5XiKPaeDtBzR5IpPuEzT--4eV6m6XHl0kRy8g",
+     "token": "media:mn4F9PT2RmxrSBSrhApmyOXVTGyzyTIi9RSMWBEBM5CpwmCQRynDoNsVWjmYHH331bZgBzKZm7ZzzGPUdYRhchrbyf2jYHWZzs3JLwBChdPsgHeM5ILOHJjpmoydiq86mm2atmR1YTNfsaM",
      "vivo": true
     },
     {
      "titulo": "5.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:37Z",
-     "token": "EYmA9wVxWrk7E-DWLXdO0h8uLLhgkobgzUvcqt1hBpzF4HDW0xSC2R2gyeGHjjW1FTkGJCG6z6d8YjDwnZkrVmpHN6NyQryJlta4g3ZvHnfTh122bVymU6PkLSEP37ubZB45kMmtma9DceM",
+     "token": "media:CMkPLneFcyTnSZ84l6UDqyupKJETOynE55H9GZBVph3zkzUJTum8Syt_DYHYQ2O4Gx9Krn23Mjz7aUqmkC9Xdk_BQPgcLo897H6dAfQtLyuYsLDS846Bc661RSmIkDkhkLnRfq3R1ikrjzQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-06-18T16:08:26.029258Z"
+ "creado": "2024-06-18T16:08:26.029258Z",
+ "pendiente": false
 }

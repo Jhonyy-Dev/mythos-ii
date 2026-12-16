@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Presentación de herramientas a utilizarse",
      "duracion": "0001-01-01T00:06:30Z",
-     "token": "0TrsrPA-jO7tN-OzOyheYiNb-edwUcgNEubNug2X9v6Q5Altd4eYX_gWGkapsJCCcOxx-R_fAilikj3ntggnapTpjQaIX3r8FAEz8UwvFgliWiy8xhtsFWm0a90LHeq_-cnKrDLxZrgIsw",
+     "token": "media:ul0OhMhxbLWdWCty0f7lvBOtuyJ6S5XN_9UrFYB3wfOoJJC3VqYSh5opBi5GUpNVndc9eYnh8e6T6-NMv-ygF2SLoBlLvmC0nHq3XeQZ9qGS8B_1VU-ONjmMVfMEhbQIHm2cO15dzpuykQ",
      "vivo": true
     },
     {
      "titulo": "1.2 - Instalación de SQL Server 2019 en Windows 10",
      "duracion": "0001-01-01T00:13:06Z",
-     "token": "XQW6VaIosEqz1tNykat-yAhgVJDLhW7LN4_vrknuXx4kePj1jFNxQ50Txh6ccUvavy2hYSKBujom_YgY95DHpFKi0OAmoaBzWHScxoa_8mMqYZd9I7Rzjjx6fPYjSpsbvviQMC8ITi2hDg",
+     "token": "media:GAav7Mpum3K8BRwB-LrUuTcIiHNGNF176I_ZmUP8RChlEtAUTkX3-gvw-VLTSa653mrkmncoclcVPhWxiQnkCz3sWDc2mSXUEoVFFNtoV8W8ELGxDZpLmBaoiOZYfTz-eHXrT3Y78tBhww",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación de SQL Server 2019 en Ubuntu",
      "duracion": "0001-01-01T00:11:39Z",
-     "token": "EXg5QWs5GRfBzA0q-GniwJOwdf7DseJlzA0pZDl1jIjM46WhipkhgTcPDUAcOCusftrXmdtabg8Sj9F3ozbYQP5FB3OyMMFOpuYBhq-O1U6yySYqDvlGJeeYmC21zFMQsJss8usq8tYzVQ",
+     "token": "media:64QDxhUtEh7zv_bhSvxclmCTo9X3yqQdtJ9-skioBIyjvOFY1JiS0qZStFM2ans40HB90oyjb2wFxkvCf4iG9cqh8oPtZkdkIGM0OC-jJyhRyuF_vZpvhY_fkFkFzodzIWuIYE5x70vguw",
      "vivo": true
     },
     {
      "titulo": "1.4 - Instalación de MS Management Studio v.2018",
      "duracion": "0001-01-01T00:07:36Z",
-     "token": "VTfB02OaoDfuXLDr2nXI0bSPW5JAbh3eHdedgPs-A4abmwhHub-OXbcPWqoz__WTWbUys7eqvt3y0QZs52HkkRXqa2k8fOKi0O3G8bSNqdxycrC9XP_7VOyARPW73pCP3RzAtkEeTzZVmg",
+     "token": "media:sb6_isMLpKQk_nxRf2ofdvK9avCwXOb2kiV9mtRzfN3UBI-IBy8uaD2z1cnyQhivCt1ven9W37ZfT4PVw748zoY44d96m0GVPc1JmkYPKhvg7qUPnd20jph2c9WE3BcHDprs3lfwimKNyw",
      "vivo": true
     },
     {
      "titulo": "1.5 - Instalación IDE de Base de Datos Datagrip v.2021",
      "duracion": "0001-01-01T00:10:20Z",
-     "token": "sZo2JjpvPTPw_xniiLrJLNB5iImKsLZ2qp7G_hHaSkqN3gvMwxIdRrA3JkFROHijILwIQpaud0rRi5JnNr13IvfDTdT9nIvAspBmVVZIxOUrJcChOgvrw0GleKC_sF3wayphgY-C74x4VA",
+     "token": "media:4IuZlwGkMlZtCyRed8vzXU3LSqdcsfkuIdIfMFLlIrGymbYq6YpU3nVwrJkygzI5Q0Ysh0TS-1N0Z3T1caCp4j5sn_61CcAayrfctlfS7Xe_kX0BY-qYtwKPFdFVGcVZ0-x32rzGkn-jNA",
      "vivo": true
     },
     {
      "titulo": "1.6 - Presentación de la solución Hospital (Proyecto)",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "6m7V8WRgw265V74VawNXFIfCiBZDI4aAvW9pVlLRWeYIJuyX-4AGeVzxYSokREOhwVvyh9FXwgH0MxOa9_wa3bNiT2JYiSbxphU33-9z6QIqEFBCTk_144VIlY1PR6EQRW8kPKMMjVWmVA",
+     "token": "media:HyMZlwjJUNdqmfQXK-YBjEjA-0kkvXTrNMUkSZYQ_nkOFR0rsHIU8xqAO6jGMuz9mTaE9pKRBJvpa7-60iIDe3ycFP0mZNeyz-bV11EXUEAwFsqOP5q2Ms117wABQNLJCpT1RY7Ql-Kz3A",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Creación de un proyecto en Datagrip y SQL Server Management studio (SSMS)",
      "duracion": "0001-01-01T00:14:50Z",
-     "token": "3Vz2puqvQMMpqpv_CN_tbf2SOgzM3QiFpj2kBardbPljQ-wxr3kVv9GMQDslCOF8UD4tbKwYoPPfp1GJBtyqOeQiRArpAzk6IBFQon_AP4MojrDjuWzwPt2feLiN6vTPvztPsoSAiwP1bQ",
+     "token": "media:yia-6I5xkYv-oFYcP8Gd77KSiwYuXRXGZ8bbOXZkcWxDb75SXnUkKCqtVNR25NqHTxB_x3XHjxJNO8p4vXHjnxziSysIVtb1oB5yCS0QZPaRpmA-bhuqQI4S7BzGyrkifk6YaLeWykY_xw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Conexión al servidor SQL Server, creación de la BBDD Hospital, creación de tablas e insertando datos",
      "duracion": "0001-01-01T00:19:02Z",
-     "token": "zRS2Mfpa9JkOF3-qvxsa9qzhaJSg1jqCt37t55mFpsP4dtZoFbn89l50W4oYjFvSPNl1NE1y4QRparZ3JEKryYzl8Yyhcy4Ilodki2wvn_6-SepWyPCokNAvYUP6oOgZLHZthSFg02Y1OA",
+     "token": "media:QCV0ikWLMRZKnlDRmCVGqzxN_4kr2hyToYu1S8zUWAmzRnEaO6pqKMJzrhYTgGJM394d3F-cTZDWF0zWxrhxhODiTe5QghkE-bcIDwpH1jGe-_SJqmh2TxOVKoaMXwahxFrjgPCew59-iw",
      "vivo": true
     },
     {
      "titulo": "2.3 - T-SQL  programación a nivel de bases de datos",
      "duracion": "0001-01-01T00:06:49Z",
-     "token": "utSP2mHWPddZxSf7Lhuql0NqEdBnRWXHPs_EcqNpyrTfO1ecEjz63eFlBKwpBEqwACPNW_r08QM-n6lV_LWJHm-tIlCGlINrfPzTfTDZo2wvNUh-CURsh6DQkt9YTCSb07qanQxS_wTcfg",
+     "token": "media:lmR0zbycRHBnnZPZQExopYbZ4iak1YiwiEfSHaRHFtjV4jrLXFe5xSeHhEywv7pVcBtZmNdmQvtmIdisMXjYCO41OL_EJTYAagfJAXacTr3PI-2zp0vlz3cBbIig0X2n9M887exVJGhCtA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Manejo de DECLARE y SET para la declaración y asignación de variables",
      "duracion": "0001-01-01T00:16:24Z",
-     "token": "jFGLh7_n4rHENa6krI_OL625VMoGse6maD6Y8uxHO9MFm3rraoir4o1bpHsJrYi_kjyAA7LY5lsJ3WbkPt3fbNDHEeuul4F4gMpw6rNt5Yr1vQTzTLNKoYWJLSTPhCGfgLV-_bGBsNiqsQ",
+     "token": "media:-g6iHhmHvSvhwxyXv4ry-b3KkHdw5SYZ_DmBgTUwKMjj4lJBezpBIlWxUusOOKZ26lb4P_TWFkgnFD8fzgsNVC5dWUhp8XnT_FYn2-JV3AK6EVtImF6qbduovwEiRyXtOQoT9qellTGKwA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Manejo de la clausula INTO para guardar resultados de tablas",
      "duracion": "0001-01-01T00:15:48Z",
-     "token": "Ub0S6nXM2xHq1_kn5g9_ypj1XjD3u3NjpHOrCaPaNBWd01F4ouEDl2NKDP9MRbsrVJUjXpPGE8Y928hq8SSZctvZzVrSXX_lGYLtsdmADr8ovXbrEIShOae8TVjWRfjAoCzPXmD3CZkg_g",
+     "token": "media:PyZLBm9iX87dobykm_mYhtoed5SQFmiU88tjswHDwMoZIxD09FVKVBsyK7l1fUuv8jzqlBQNnuTGFmm7RJSrnv3nC8YV9_EDLMDOsmHwTvFC1DUXEUH-sev42FdZwV0oN7Evi4JLo1sxkw",
      "vivo": true
     },
     {
      "titulo": "2.6 - Manejo de validaciones simples y múltiples: IF y CASE",
      "duracion": "0001-01-01T00:19:15Z",
-     "token": "gEkErI3uB1XE-i_h1wc76hAVb9l4FRYlgRvWs32Dk3rOOjcHiOuPLh_O1HmX6MrKo6QsY5c3gWzPJ_a50cPShYFA35X7Vws_ONk1ydJSIRvOJMJT65FbO_KTByG0_MG7cJht1drQBtbxfw",
+     "token": "media:InPoVkflxjonU54UwcUNdVvRawtvVLXo7dd1xtktsdZoavf6GzGrbU3VrFg_ljpPvt8wfxNvN7-VP1YZVyZGXEoI5_dB-0v5wOIyhL77j7YjUMg4QrcdklLM4Xb7re5ImLkgXsU_jvmQjw",
      "vivo": true
     }
    ]
@@ -101,31 +101,31 @@
     {
      "titulo": "3.1 - Qué es una función y cuáles son los tipos de funciones que existe",
      "duracion": "0001-01-01T00:17:38Z",
-     "token": "cU_tTgl6qBF0zk88Wjof7pzEO7Bc0Gna3TmtHTfHBvp73YKYSu_rchdSVcLtMPlGx48KJvvZS7gjOpK3gvKO0-lcWHclK_14h0E0eqYdxoBEBMCjOjLffYj9A41H4W-607IaWov18valeg",
+     "token": "media:zU5oOPItHkjeQ9kQTqZtiTG7KjZgrrMBtFF9NFUalYMiSu7HDpz_zTlSqKchMtpC8VO5IgyOsxQI1uvmJGoFH96O5y7GIuqWgWDdsbJLqopOuckxGwTVjqwgC128fjclF-klRB7NrVlapg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creación, modificación y eliminación de funciones ",
      "duracion": "0001-01-01T00:15:46Z",
-     "token": "iui5yklWn2O1K5sC0RQp27Qyqf-Brx0FPvqbeVn6vVzjwOa5Ln425GDag91xf_x9zxllPYv7kPNMpzlL1HDQYIWITfatuZMjrtvb8icyijcErmIc5hScWtUTHQRYs43C0QLCsvViVivIiw",
+     "token": "media:frxgEdNZ1DfyHXeoubibbh3lGMTCyv_6nctZPvh0s16l9ks0YLhrJt9kSUPlQKSnD4H0hkTyitWASc-fomnrRrCkIIno0ZhQn3-69-jUVRlnuqX9xWW9WCpXdKzP0eCIvPBvesFC6eEI4w",
      "vivo": true
     },
     {
      "titulo": "3.3 - Funciones scalar ",
      "duracion": "0001-01-01T00:22:14Z",
-     "token": "2H-jrFnAQ8X0c28_K6pP2m7c6F4gg5lgjeIxQQClf_rTXlJwMnt7_KEsS3hBETwdtOy4tuBevDJ3yOwtXK4rqzy3i5BSefgrn9GZPDseVld3wmYYNgIe8tlpTVhUnPhc90TT8ACA2aGB-A",
+     "token": "media:DqNL1E2eTwu3odOJjAhbJKTvJ32Mv5LU3x7WOm66JNFnpC1E96IcjaQ0u-q8t-ZrI1SvfE9P8h4bnOeD61X5JLeKVdQ10n2yhUAGWz7KgmqSiwK8Z-kgNH1hSe2M8BupfZCcg8gYzs276w",
      "vivo": true
     },
     {
      "titulo": "3.4 - Funciones table-valued ",
      "duracion": "0001-01-01T00:20:44Z",
-     "token": "Pq3htJ9FpgGHJJFbH-KYbeGdHzPIwPEDCoYPRP2tStKOKs2m9AsfKN-1fKICn0c5Dk66Qsbz59H9U6KwlzvmCssbbkKTXJzDE5iAVq5H6wtBXiL9-keRbmwYKBXtCorKu99IxyfyJmOYaA",
+     "token": "media:ycvj6ZaRvtOZnG66fN6YMWvFOMBpi8hMLMggcEgMDVMOJyFFs5148PJO8l8LxaqvVBFus_cSxNGJlbQm7xj_-PnlkY7DSeoDYLK6__J7Y12FB5qQQgBFGkCtcAwzVakk0opv7_8eoUylyA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Funciones system ",
      "duracion": "0001-01-01T00:19:01Z",
-     "token": "4nqzpLh-G2B4mwG2eaEOEVg9CaZTRUEKC-zdXhcri9rouci-Jw0VT0M1kXefIBkeiHGCCj-YLE872FmX4Z0LC1Yjb3AFuuRRK3HD-XFVAecARfH3T_CwIxCjFlIsG_pslmjhej7zYY2ggQ",
+     "token": "media:inCh8QA2DhLGMHi3vYdooeQwAngV3H61O1VmXqfbnPkoqoBu7BrYXwbVZ2fQeeeZ1ZeFVA2Acv4Id-6aHRAUOgSfvrdtKtoQsuUJQQe0RpFnU88BJscNoCOVqGvJt_gHg7iIT5WCJvmSTQ",
      "vivo": true
     }
    ]
@@ -139,31 +139,31 @@
     {
      "titulo": "4.1 - Qué es un desencadenador (TRIGGER) y cuáles son los tipos de Triggers que existe",
      "duracion": "0001-01-01T00:20:11Z",
-     "token": "lEUUhllXbIkj4g448lAI1tO4lRXR5M2HG1Lz8rR9j7ebAx64pJl6x5GAbVPBf31rg6tZi0DP1ahLkJ_JAwanLDmRHY49A_ydsFcsjWfgVhvO4ZKKURGgQQsRPHp6MUoT4KJXuvQVZc3Y_Q",
+     "token": "media:e3rp9y05cH_U6gFid52qfnacxOCFzYY0nqDE4nSfM9zKzBxs42je9Lmju_um-vF5-ZuSTY4_FbkRxq9XmGvKgHFndhdqowEhb2hcsRf8Ojo-HuRIkp3KeI9vxejY3tzabwOdq_6osZRzjw",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creación, modificación y eliminación de triggers ",
      "duracion": "0001-01-01T00:18:49Z",
-     "token": "yj9jjKw_eCxtL5JHCS6cKhbF9uLHVL5DsXHlaA3DP1_Dvwit_irmUAOSfRi7jTjiYSzJDlBoWiSNbIJPzhC8F1V7f1AOYoTyh0Ts946CdSDhGOwoo4FGuH5ozcfvXrxSRYd0uBlZtNgUgA",
+     "token": "media:gD5miLPZxyEe04NPxSnpSRVrtYm8klTgbu9dLsZUhSFUCMQHR4V8XHBgOPt4rsNJqJxpsnPCYX-dGv380mdB2TxbyglokiIWNjEJKoO1yZpDwPP6_dYd4Z3qj6zIZwVwBpMmDZ6RHXNZ6g",
      "vivo": true
     },
     {
      "titulo": "4.3 - Triggers scalar (Validación  de datos, calculo de valores, etc.)",
      "duracion": "0001-01-01T00:19:44Z",
-     "token": "HkUHNtiYHZpGV2hPd_cN8IDi_4H8OWvk38Ab2Yxxhj_ZvuDFeDCFyn1RebL0HlOR3o9h7AyN0ab3RgwIOQ1XsUjZyftHCA_euCOhZtvMCtZYW6NylHj2NXbf93lpsZ0vGUH8SBiiPX7Y-A",
+     "token": "media:w88NNlBrmTxSEa4qPkzjHy48V8yB1KW4SmyKRmYE6Yojv7ED-wCuCV9mocA1kQC46y0c3kkV2U3IRzXfnTkgzZxDj5mffp0zDyAa-C9ALATwppWiKFDCm6fjLdj0HKGp7dRt7BHTKFtaKA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Triggers de auditoria para DML ",
      "duracion": "0001-01-01T00:18:57Z",
-     "token": "KoeSLWFooSelbw_AlxOoP5mdVxNyRBfEvpVXRm7eAd0DidgS6sXRWJLHivJ3YyrGNtW606uSOLvcRcf0OMCJWEA84jrOk4IVm7IdIdN7VCQNlJ0d8o3XpREQ3gdEG0kBqX5Y8gDhhlS2HQ",
+     "token": "media:6P0ZNwYSGkmlWLWpmr7beCxSudkyXM1elpqmdIVoNBGBLr_CszDOtTRT83ADuUPzLAeTLA_MtKYKmNJCRVKS28VE_l0qAH9rRrWq0p8AMS_XAN7f4RKSORQUKE8M8KO-ayO0RGQmMjO_WQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Triggers múltiples ",
      "duracion": "0001-01-01T00:15:21Z",
-     "token": "_puZpLryWVo0Ccf5VflZ8-kJS_UVeOEcWb5oFNo-J0spjiwTxpebgBgfBfljFi0XTj0xIDl78J1VaaEFatooi0ZdnBvqbrUv4pflH_iZvn3pNM9ST5LK67YnZGGFap2SysEauHIiHlQGZA",
+     "token": "media:ywLc-oF4dRrdsMP1HkuPJMqJ5v2dSWF67DJ9RFGmIIvuzSJMZGRb7-q7o4Kt0yJfABaTyqsaxuH8mA1UyO6SvAp7FAaEW2caftlmmHMQj2Zfj4-H0Z7f8xtXcu7X7Qidt7T8dBi686Nm5w",
      "vivo": true
     }
    ]
@@ -177,31 +177,31 @@
     {
      "titulo": "5.1 - Qué es un procedimiento almacenado (Store procedure) y cuáles son los tipos de SP que existe",
      "duracion": "0001-01-01T00:18:01Z",
-     "token": "fBE2gQieb3WI4XzkmqfN_1QYHAPdsIb4ThzMDlRQ_DYsPyNLC4ymp1K8XiaqHH-z7vKqzaIZU3oMXUopQap1REHkalQeJyGhKHbZB7UX-xBRoFgw7IarEqbDa3-GLyAIB1N98GD1cbZcXw",
+     "token": "media:wWPWEqibfIK1HeMwN990-xr2zgSFXzFETqLqgTOm3b3eScGniRNCSLPaIXR-pOBqCsVwsOkIIBWj9bOodqrGyuGyIAZAqJSjsRXUB2jxI3viFxTXrU2la1HGV04maF4owwCMeiprTPebdw",
      "vivo": true
     },
     {
      "titulo": "5.2 - Creación, modificación y eliminación de SP ",
      "duracion": "0001-01-01T00:16:33Z",
-     "token": "xNJA81ify8FLXERKdICkvDpNvOpTEfMxxkGK6v0GnxurSYP2ETy2yZ9NKXJrnahEfHB0e79FwZtoqFQg6gYnEoYFWlwQXnwGJWAItfDLHiT5DaW_0YA4kv8E-XRQKNsDIjcsZvb-YvMgcg",
+     "token": "media:y7XhbFPsk4tHBO-lXLSh8KEB6bQtLI8skjk-ISU4uFNqm9asC0I3lyYPUgGFtOhW7sBo6uwPqE4LeIRbJ5gi6toQuG7fx00Jtskr3MiFw1RFo1WyfZTuxKqMDtIID5Z09WFPnPEVfeo4UQ",
      "vivo": true
     },
     {
      "titulo": "5.3 - Procedimientos almacenados sin parámetros de entrada",
      "duracion": "0001-01-01T00:18:34Z",
-     "token": "mXNgoN0x0oUxcG2Q3CxomvnOHHEyIg-9KhWaIhZQm-GORBbjfMuU31skcKoOU9_l_RaGGVe4dyrtcb1Yyh7pc6RxQbDCcwfel-PPQ2rI3iPjoGvCdy7oQaXZWcCKvQJZYWhoeRRejx3Bbg",
+     "token": "media:JgKfXzt6NfQyat2iuSbFXaro_uhJbQltYyobZMwTlmd4Mk8IGUOWVG2CQ_n9g-6RsVb9Xq5K6MQuBqTMW8Y7X64Lvy88MWYk9kllN-GS7IoWR0s9p7-oF1mZHiVpNUwml1wwZ2bJW12V2g",
      "vivo": true
     },
     {
      "titulo": "5.4 - Procedimientos almacenados con parámetros de entrada y salida",
      "duracion": "0001-01-01T00:19:29Z",
-     "token": "vH4q1EAlZngoWs8iEqDQgrGc2unleSvI6rYHK4qmyzCdj90eGsBuusgBqAdqGavh8i0hAly3Xbix3R3WiM8nPf4VctQgAFvHFszAJNOYaUdcaoan0of5aASMM2Gxl2fc5SNsPXx0o_bJkw",
+     "token": "media:Q19jz-tz2H2OhBuWp2cdPUiOiyWjyZ9SiZ9AB3rb-Fm3AsJLmlVEn6kCZ3ovMvyGctpXJ_kMb7T--oz7euzRq7TUxk4Un-iIAPYWaSpCZcjuPL5i0Rp0-KO_5Oucz0IXFHBPJjZbCkCj9A",
      "vivo": true
     },
     {
      "titulo": "5.5 - Procedimientos almacenados y funciones",
      "duracion": "0001-01-01T00:17:35Z",
-     "token": "bLKrzYoQLLsDp5HdfpBX8wpgFqrhKP4yZApXFKKEhd3FbsUdEAE1M7V2WuMLJhJLHsgoeVsktMtwfwd4nvtN9eGudt-5kc3v8XKSS3AhNCvdHnXZshTzlgPbnUgO3MM_RiUJGyU4My7VTg",
+     "token": "media:s2I4Fy94qu4JM5UYsj_XEDKHo4MtxKmWrXEr7gafoUDJUZFjCfqfaIEKrVUKrVUeIn2U_72yDAofX6Np-JBlpyPe_f6pYYJJ8VcqTCiRlngM9jakzt38Fd4Q6wEje8CI6EfrXzmGzBCTsQ",
      "vivo": true
     }
    ]
@@ -215,41 +215,42 @@
     {
      "titulo": "6.1 - Qué es un Cursor y cuáles son los tipos de cursores que existe en SQL Server (Cursor Types)",
      "duracion": "0001-01-01T00:14:31Z",
-     "token": "Topr4lwc2PNMCOx5ctdvj2Zi6AG-Yg5AeGFoSqfFUkfvTJXGrkjiNP_uyJwCF8Lru1KPwI6ngNirGhYkOPD8hCzHa1oCFzl7x6dX8mQPlQ33oedBjedYRImIvjjD5uon1JPNJYJB52NaoQ",
+     "token": "media:iQ0U_UAmZMbGFKanZ-FuYEUEWt816n-EX_LREWoWcTU2M-LEElOG1gF8tg7EuQzdNVORVm1FZdmXKYB7GLCmSCILDRASN-LkLhgVeJTT4A4qHlLuuioxmtKv2D7BuSrmqmpoZamB8wpxaw",
      "vivo": true
     },
     {
      "titulo": "6.2 - Creación, modificación y eliminación de Cursores ",
      "duracion": "0001-01-01T00:16:53Z",
-     "token": "xCnnv4eSlaw8rzWt0IJ0AeFYJys4vAH00yaj76YzIkZMuDIj7aCeONzXKxmlvE1KR-CFu0pTHEL-ynkYAQ9opdIju0k2J8_gX4O80TOsUOyVd8A8cTIejEr4kxEKbM3PAIgLOyL0MoqzyA",
+     "token": "media:e5IZxzBcNPU2qUFlchtvUzKJXHZ1C1S1gb8KxBWQaHTcc7WeP3QdOEs3GJSKK5JbhJSkHDPfS-0Yq2CXyCX_Wjf5NRRJT4CwEoT7EYN2-6R7oyQLbq3ihxQym9-vFVp3MIrVK7omNDGQlA",
      "vivo": true
     },
     {
      "titulo": "6.3 - Cursores para generar reportes (Cursor as variable)",
      "duracion": "0001-01-01T00:19:03Z",
-     "token": "GWq1RMhhUgNgZfngouK6qBiHNHjDbN2dp8sHUDyQsp6BaRPCWaZWRn49KNagEO9C9n8DQlf1KNnUgO5PUykI1dUglbyoQbOr2Qg4eRcjFMEjKfz_XHoR7RFLasjC9JuRpzCV7m248UPHKQ",
+     "token": "media:aSqh7TdrX21cPq3RB7wqaY6HOVYXUUuyKb_SUBooe4pOAfEtxYIhpxlIHNl4tZ6Vv8Yfaf1LxrAEQ-XhllHbyCG8f_ZsZFGLeSFfa6l_ppuIqDj8NKO_6S4Y7HqlXvAfzA4gmSsQxurTiw",
      "vivo": true
     },
     {
      "titulo": "6.4 - Cursores como salida de un procedimiento almacenado (Cursor as output)",
      "duracion": "0001-01-01T00:19:04Z",
-     "token": "ELn5EbbILiDY78lEtdoak23RtmTBx9OC8IhE69FuNFQ-z6Jkn3YhXDjZNGmQm6pc20YTdKsk60XZgVl-ul57vvgPkl3LgtYPnocfbHgrIs2cvEWW5gMr4qOj1pLWF7ITA7aCrgY9NrBXsw",
+     "token": "media:e76B6VDDNsHwC6Zm25-exKheRi6YhHOgtsBcansrlkoCODRR7OeqxAzoYcRpurBGeQPPc-6WO7qsDrE0H1gtyAhC-FpDHU8gXsdWouUzYvOowfZ7kTa_uQjKdEvhsyAQI78S-zbcraZvMw",
      "vivo": true
     },
     {
      "titulo": "6.5 - Cursores utilizando ciclos (While loop)",
      "duracion": "0001-01-01T00:12:20Z",
-     "token": "jeWaBXBcSeCjaUwhGjybq4u81IhqFnSfkTiIFm0zgvmZWPJQbrl-TX6e-fTkV3L7u_Dx_13C-ZDgmwJsK986UjeeLPdtW99FANJWP1UcdIXVTzCRQzCA34dLhph7ABWTMLa3vupwDymUVw",
+     "token": "media:1QQIDzBDF5YmIKf4CRT8uWyIg4z6gJTVlbrVldxWJK6_TBhbJo8CGjgexeygYJ6tfMoTWNvKpjVgPMvWTcO6T8GyBjkZD8W4D-Xx8AGpTuX54dhl-geCFlSHBJx4SpZ0qZYriNE9bD-Mzw",
      "vivo": true
     },
     {
      "titulo": "6.6 - Verificación del correcto funcionamiento de todo lo realizado durante el taller ",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "oylEmsNFa46hTC_xTJfDAthK5fnHbSyiMB0SX109km43llEeoCx03tiZiSNBeZ8fvz9MMwAwsadZ4npaDRre0-RnLuzYP0x7jQ_qrqB75228PssIpgAZab0oLVOJcA37y7dRV15Fi7HskQ",
+     "token": "media:x6qDlWeAqa7VPb9cbNT7RJhehmZ98D2ys5_-Mh5ETNgTfriqwYLBsgwMsCGImoiAQpJ_UCEx5jqSkrXJ-yQK5t8JId2NeQfgqSx4sNgVAu3cFZXReGZ3excUXgPD6otk6IfbUwn7aA9SIg",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-12-01T16:56:41.735028Z"
+ "creado": "2021-12-01T16:56:41.735028Z",
+ "pendiente": false
 }

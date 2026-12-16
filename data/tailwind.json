@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - ¿Qué es Tailwind CSS?",
      "duracion": "0001-01-01T00:07:42Z",
-     "token": "jADcnfBnnwaXD60QJff9bktmHSASO_w9eDkjhhFPufNSt4u7SjviDy06X1xtVoibaY1ozufwmq4ToFJQEPVPrgkUc1AMuQFlpntZ1l6y4yZObDdtyFNMgBaHWO29UnyEW-H3DlyfrOc",
+     "token": "media:u3HLJppuNCq-GC5qFMyHaYYLBpzxDeseqTsTxXRwN1CA6EY_O6fBBVHmgdye4YKYxJpbAJVc_ZJhetWkTytOkHpR4s21rF7PFjYginIj6zDg-P4uOITgfqvOJODB5KDSyods4nVMRrM",
      "vivo": true
     },
     {
      "titulo": "1.2 - Instalación usando el CDN",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "QHpvDCp_J2dDWn3o51tX6Yo7dCju1HlnqrfWkvYV3XHmU7Y4UwfVeLhb5jF-kqlYLm8cokyvEFwdMh84KgyetN6B8LtE0czn-sZdrPiMUxKDi22MmD0s-lmhzErid-6YAj6jGGDGB5M",
+     "token": "media:mmq7MbtnpzdbGxIWXCfzTkKaHtc9PIKyvYHKRaFS9IPx4_sxKVm6kRx4sTsBoab6BUx8U_kIIyUN7BTeYaq6jXSMMDuzD6JUYYWI1juabkRRziWga-Z5bpFUnSXgSTV4214p6zyO2lI",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación usando en Tailwind CLI",
      "duracion": "0001-01-01T00:09:22Z",
-     "token": "fNsPISLAAZG279baGM_aYfhziOczbsee6VFqAzC9us1I-WZEym_JmUJX4yH-rH3u2jS1OnF6NdblfI5Bf5PH5eSp1BTNiheB38MEy5EM1JUxQMwnLBx63446B3ooV0JadIXC_4p2XQo",
+     "token": "media:QfSUYld9i2CXfbVTfqfxgT1iFjLlluegWPvKIFkZ2EIUJjn81JaerS0yJCC3d4ZyaquHhxIMuamBYs5cNg2T9qu8Mgqc2wKna4UQzjF-BOAqSZZbiyE10RY_aw7ND5rDq_S6grTxAGE",
      "vivo": true
     },
     {
      "titulo": "1.4 - Instalación como plugin de PostCSS",
      "duracion": "0001-01-01T00:06:58Z",
-     "token": "BEqlb5TtJjWRSNBBKYcdLHJ_IyX18X1ghpZlhPJHO7eQ4Stkl9BjOzAQlgYQRtBlh3HLrTUlGJ7HzmfCJXJigFEH0QA0dNnynykZZCTIh1W_XIdJZuroHmcO9eUtyfsfn801WkEVjNg",
+     "token": "media:G8zIK5C4YeAaTp8EDzHR64tq8iMuks1oqut3-z65wOS_ilLkZJtEHI7m_sVMmKSMPMgniNne5TSgBcdFOwHeiIAPuua_fnpQ1Y5InD_5zfCOnE9QrI9mrLmChkKFs09bnlvyWZZgq2o",
      "vivo": true
     },
     {
      "titulo": "1.5 - Iniciando el proyecto con Vite",
      "duracion": "0001-01-01T00:07:27Z",
-     "token": "lUq3WE7X3U_qg40vxV3m19tK2REoBXAHFPeEea4jyQdPLJBZScw7vw7HhCg71elApu4s1eL4-vsVZoSlTKtCQAep6nnro4cQhco_ntWcn6ZHLyK7aoMrAfKre58Yv7vSlBbX_LvSxe4",
+     "token": "media:X7gWKXsbBB9FDpX8p-R-G-oGpMHfNx8z7L7aKeubCHcWgk8-P1aIO_fseIQZ6EOX-G_obdd12sVheJxeVdBZFUTCwl7RpiWTjykq1UUc9HBo8Y3pFHlqkAOUmk9-oJh9ljSIuwNNdRc",
      "vivo": true
     },
     {
      "titulo": "1.6 - Integración con VS Code",
      "duracion": "0001-01-01T00:03:21Z",
-     "token": "a2DSZMyNEOmS9-YA7NWtKIQHFOm7qkHMqszILopfRM8oNThHeetgaqub3kgMCB-yd0Kd1fVm8X14WilApf9RalY3qh8o-4Vjv-KwyfmyHg4OYp4H6BhCsGarEphCfbjd0eT8LJ3stP0",
+     "token": "media:DY6hiIsqAAZL-cFektkxtNVtuIeQX9nqPqFvGbaKGyMsVDwYiHxXryVnWtmeFTWN73k4a3lzD0P-sDiil1FPq-aBu5APtHB6JH0b2G56gefc3Z4COKSoqr3gjtKSK1kXKDxLu-w6Ghs",
      "vivo": true
     }
    ]
@@ -57,31 +57,31 @@
     {
      "titulo": "2.1 - Flujo de trabajo básico con Utility-classes",
      "duracion": "0001-01-01T00:11:12Z",
-     "token": "U0SZR_fKxmr2SF1J6udRyevncv9bIglzIk7xGSPKbDzAm14VTvoMZ3rwSOJpeh40v9-zXjjTxd6QrzY55eg3WSjqv7RIdKEL8MIrFxWZHOiI5onY--4KIoKT6itKxjmL2GCuKOebuQc",
+     "token": "media:I--TFCAf_2SZju9i2apazPZzB5zRxRL8_WML5wTNs8CNJ-duFRPe-ajkqwqNrOcOMY-PmvFTrDHWNeT6J6XWWR4z8Vp5hX11xoclTI0aj-eZbZyRZYMG5tESbDn4egS5k8S1_S8k8dc",
      "vivo": true
     },
     {
      "titulo": "2.2 - Añadir estilos básicos globales para todo el proyecto",
      "duracion": "0001-01-01T00:08:08Z",
-     "token": "z1huxHOydBQudOnI7PUusjqYpKv32YFiqv9osdLKHDZFU5qUYmnq0SegdDoqYO1XljLJ8-PmYzTnc6Z2VIIWTxk54nW9uykot9NfKb_HKpujo1I33cxUuafSB3Dcrh4BbiZD571Vf18",
+     "token": "media:daJW5hjcx1_l1Lfn8FxFsyszPp35mVzUeMIvm-9AIUr5OroW9mPWXWsiKrmkpAGtDgDnRmnJGGcVRVQYBC6CCdeq_tBok-Gc4H82TaJIrxOS_Dyic_IEgWqbP4DZVJ6Mal0DQH_-oZg",
      "vivo": true
     },
     {
      "titulo": "2.3 - Extraer elementos comunes a componentes I",
      "duracion": "0001-01-01T00:07:36Z",
-     "token": "9E0pyqrRSEjEgllhztSvPWrnsA2yKn5rcCZ8jCc0a1eYy75NQRalrai2upzXZ44Q31gtNCtY9q_iAVcHHWQizxURlY3v0RJiDMZWlXbsjoDmnS6MzwCstbzHFOcCP4lCjfbiYsWymok",
+     "token": "media:AjJAsf_SSMGMvdTqs62ifAsRfeAxGQvmTlByPQFzdSbSPebWp5ZdP7rSqnYAiZoMDlB8HeeDMs7KhTdrTYQXLDyAY5HPuql6xgwC3PmOU3i94lAq9vDyzSZ9F7xZZ05PQNbmsUO1O-Y",
      "vivo": true
     },
     {
      "titulo": "2.4 - Extraer elementos comunes a componentes II",
      "duracion": "0001-01-01T00:11:16Z",
-     "token": "KmknOL-miQXlxA28YLQRtV7P-PMv_3nFuUprTiz8JDUZ-E719uwKaR6IdSli9snE85IE1EUgAo6UmMmqixk5bBu_J_GiHgfaew_226Pp6T44sd8ICB5WRRJnMT-aF1dUTTd22wzd5_c",
+     "token": "media:kZgyvkvkLzaoGzdIhLY42SAF1qHQRab205ITjghsyF9kfUvUkanSe_EafqMWuc3NGewruSnOu05WZey-ptjtgwXGNlcELiK6YPpCkPtWz8vTmwJPiNGCrDOVm_1YTgIALEC_6edk5tw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Personalizando fuentes y colores",
      "duracion": "0001-01-01T00:11:36Z",
-     "token": "rlrr6F1TOq0-2XJtt5mS-IuVbpOaIANXNVHUbepIR-c7MmAQhJIy2Ex-uJ_sYmtpsw4CSEJPqH8RgCu6Ow75cYDcjD_aSB4GWNVEIJg3WY-9rTEqhz5-Yco73rN-7F9UExfkzbLWVdk",
+     "token": "media:ZR74Ctkijqg4EIy8RJNCLljIxXinvFv2MMKT9fWaM8xi9F_TqBeW0r2uuZTZCv7DsklldofKhHGOlVerp_9uXoex2bf0NXpPQsv2Z2pCMzLsQGYIMvkSDqLHomKIgN9KadSMSSasgFA",
      "vivo": true
     }
    ]
@@ -95,43 +95,43 @@
     {
      "titulo": "3.1 - Barra de navegación I",
      "duracion": "0001-01-01T00:16:44Z",
-     "token": "7-LgkGvOV08C0nAvK5FaSPRP_JlidVPcEc5X6XX-WI4NzupNAJOBD-oyJ-4-iwEDbxTsLEMAXYmbQu4880OxUm91xd_htf-M-cv57_8K-pk9vF6380OYXREsd_vXePN67Xbe5iCG0_E",
+     "token": "media:q3dnGgG3dEOH6GWUgu8ohnldwCOYNLuX0h6ktzpOi9PoWu5455BewYomApGSLWMukSLAHkM6wAE8GXT8lPhA3TPOZj8KYGUcnfZ7JZwrZ_ZMP_B_j8qtvS8Oc-3C10iOMLHtxIBi1QM",
      "vivo": true
     },
     {
      "titulo": "3.2 - Barra de navegación II",
      "duracion": "0001-01-01T00:14:53Z",
-     "token": "Isf2a9tmRPwGFFW64p-s3sCCdVSJzmT1WvZHhD-IAwTg8x9KnHr_xEeKqSiVpEvTbtVnr5c4LA7ov7H0J4EZQQHR_KctkmxhB_CdGOxwGAWJM_OH-jB9EnJM77h28c-GanVGbS_-xRw",
+     "token": "media:5nJ1daoUCwn_WxJBlq-c5FzbDTpWdIZ-dOak5FopeDj_B20wzPt6BCRggDT7sJGOF5sOEnbZhsy6Sqmk1M7Rzke-kjepZqunafHZlV7uAO3bH-WXgc5fLLUd_kEcLsdFuNibup4v5Qo",
      "vivo": true
     },
     {
      "titulo": "3.3 - Estados hover, focus y active en los elementos",
      "duracion": "0001-01-01T00:10:07Z",
-     "token": "HjD0oKKiBga4XPEjGoHPyBYy0QuB4IUUYdUgwvjNqN8LQexHGY5YYOwoDZJdib1tEWIQrDmhriByydnjkF19J_Sl5pd571SPdJQWpcF38ciIOIPpfsOy21fSjf6UgaIOj_dA1TufZOc",
+     "token": "media:K9VexZYQ9IA_ojVRkjUabN23SKkuIYMU5e0cC5tpiLL0bOueRGYJWo-xJBhUpB-i2i1kz-9lrfluT-zjhP5kaIOlWH1UNW4jU95SN5ukGmCRVNuTNcGs4pht3K2xMvWl19xniji2C68",
      "vivo": true
     },
     {
      "titulo": "3.4 - Cuerpo del sitio I",
      "duracion": "0001-01-01T00:14:31Z",
-     "token": "4hvTEBN3KB6M3YTbYAyxG9wex1aeP6x3KL4UKGVBNf795x2Q-MSWw6WQt-SI-ey7m8vRaz4qq1sCVjj6euUmc5oozbrEcU--Ohk3ZmylrXqAg-ujAKWgmIJ-QBRyif4MO0LWe96-RMY",
+     "token": "media:0c17s8lKRXVct5B2WKltIwmIRtq8tVpMFlwiAmVXkqzOHngeKIHWqOLOEL8nUMbHd_pNCoX_m6tE9PKbZ6Yb5zZ-ko9lsGWtZzk0xh-3ld02rjIIvXZ6TM5eZn0t9C-7DnOD5lOn7Wg",
      "vivo": true
     },
     {
      "titulo": "3.5 - Cuerpo del sitio II",
      "duracion": "0001-01-01T00:11:43Z",
-     "token": "mM9aF9cUIbbj6Le58jrQOuC8SJFE5ivm7aDjCwcDXlPbkHI2zC4K6u1DMoHWiK6mIU03wqQDzqfXU7foAY2lRi1xEb1RyMSyilB7KQG7Yu84lrLRrPey4HZFENUsQGNiFNeN9NSlMZw",
+     "token": "media:PtKx4pf3jIW1jjgt3Tu23jfeS5vYKJy3nJDlOorj9-cy-76txRyrv91MfF8Qd70EJ5u8INOQcVc-w3MMPkGs2wL2C1rFpXzFsM2NPrJHgpg8n82GEoHaQnHLbP_UvMA9DxQsJXfsYgw",
      "vivo": true
     },
     {
      "titulo": "3.6 - Cuerpo del sitio III",
      "duracion": "0001-01-01T00:05:17Z",
-     "token": "ITQnSoBTmqq5mFjDGsXbNHD53RJmNRlcT3Zy4pwRtwdlox33CC_8aaNJVGRMQy0nzbgh0eaMRFxm5s5-eGXHa_ryCKgFe0HTgk8WrDb2LoB-4I2M5yF_bc9arF6i7_H6Zzs9DG2AQxg",
+     "token": "media:0JstJb_n6cVCv6Bayu3Gmcod4EVrS5rqrABgN7fNziOsT2L-3o0Dbop7Ral_Ce17wtHIUd-epAxjueC23vtZMXtNLXfD40IAX04kaFhGsTdYk4fAk7oRCXursWyZMrD-s8QK03Xk_Ec",
      "vivo": true
     },
     {
      "titulo": "3.7 - Cuerpo del sitio IV",
      "duracion": "0001-01-01T00:12:42Z",
-     "token": "6XCKGAiemr4T-fu7Bh91-9xYvQjNBXa4oISPPl8wvbGLZP5I51qvhLIkKpr3EP8HC91FFHZdfFL4BLL7nm7nXEx2niHfa0oMAR86JNXGG5vsiON7DllRpV-qxnpGVORTRZ2TrHFoqhY",
+     "token": "media:cGhdRN-PY5e54qgh41AeKJJA85TvRu7vLsn-fDtV8A5JCCKBHqvgSFaa-ri4sSpTix7gZm1ApmNk6D439KTRgCnC7WOJmBuBzAA4kUjMckF_H_x21EoolwuQb3fCeiTU2I3lQfX4r0w",
      "vivo": true
     }
    ]
@@ -145,37 +145,37 @@
     {
      "titulo": "4.1 - Cuerpo del sitio V",
      "duracion": "0001-01-01T00:15:14Z",
-     "token": "OjuK4o6JxfkaE1e_ZGQW-HYTjQByPYTxoPqTltLeCoeZa9jQMhv9zmJzF_6N9IxRl51KDuMoxdG6qWOdRqo6aveI_lA4Pj6tVJSsmvhzWrDZ-3ENwVg_pQcKLfXn9sBP1Hwvl619xDI",
+     "token": "media:m5wxhVFLb6OqymMO8kfPVh9Y53H5LX2eZavIVVPaFaaGrZuHdtVy8PvVa_QLnYt0vAMdNDqze9A5n0gaaU3LmL7xkiYMI0ilCkuj9FFFeaN84DkNhgzD5gwPxfYZQvD3hNijbyYhoh4",
      "vivo": true
     },
     {
      "titulo": "4.2 - Extraer elementos a componentes reutilizables",
      "duracion": "0001-01-01T00:10:45Z",
-     "token": "1VwLJxQ8TVDjPWJLWV9XVrxkOnHNd_nUeU3GjUy8CMMTKVFhZIc2NPX-ll4RI_ImRLEMc6S9xFcLOB7ZghivIiJcxwU_Y9sHlLdGR3EM12Tn8ueXVPL05ioM90ueq0XwXidEb3PWbJU",
+     "token": "media:uAGBRso8g8TBJrgLWOMztKwPU-Gd_ZHfRQJnG_aIUBxQONEVNx87nOI3amQxbmBxDR90ISci1zsj_O8kWnaa5I7UuuWrR6lCQpdVpH1A6zmDKqg6JOuPflq4UUb0l3Raz1DvhlS3gJ0",
      "vivo": true
     },
     {
      "titulo": "4.3 - Cuerpo del sitio VI",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "-19BTIO_5R7lBale0iAdIjVf90qW5qu1sXBz0IO643A2rgpNx0zMNaLtT4x3GPv9wopovK3B9sFXI-w9A373fvH-nPHbGXabmihl9wLXaaIsaeAntSRiLO5v5EFfcc1y4SMkJWGBJHI",
+     "token": "media:N_MJYUMV-iNyLI0YDNVpROsTpmWbghx2su7VrNlgMlk_JR0PKWpcN71jURqcWM1RtyX2sob-9kx38573dayUwp5FsAs_P8cH3y1ajIdeE41UJiixEn0qyX7chk5zL73uqEZmYhSf4BI",
      "vivo": true
     },
     {
      "titulo": "4.4 - Cuerpo del sitio VII",
      "duracion": "0001-01-01T00:11:12Z",
-     "token": "QGqp9quUYctsQ_CR4ltlFTcItuzXylIv1Ib_PlAOnzOE0tmoj0Qi1rDPILEAD34J_vAxXCClsUICpr6bBax74NjPriD_PMN4hMrBWYS0X3jc5AF_yuc4eAjg03NkJ4HeUhz0sV_bBOc",
+     "token": "media:bM4R0XImrz5GOl9PytS47gHyLv6cDagkP7BdwXwq_gVhgUJ2SMQVwGQfKynaYijlSznfQ7bDIqv4iwheMonfezgz2Dbq6sECuMVhuX4yNADy4sU-Cktw4J7V5HLdUqi2vrXEIwujq3c",
      "vivo": true
     },
     {
      "titulo": "4.5 Cuerpo del sitio VIII",
      "duracion": "0001-01-01T00:14:41Z",
-     "token": "vK5Q1glW9S6AFbU1ydsr-4y-sQJm0QTb396MGIo-dmTVIIVLopoamKhNUVLCJ7-dZzDUxEV1O7QjLhsXLR8DgWQQnN-KVtgN8F02IOIz8LYZNBLzl_3pCrqPq23U67snsBSL8Xg20g0",
+     "token": "media:hXJFy2ClbbA4KH3AwkSOExrzYsmp_m7519t7DWs9jvR_WCcmGdEvvTzU4d71AQbMDKEFhY2sZKdpsKVBqh6RDQjcsuKRuxGOvawW_zCU4YJkRNkH82z96fv6ANBXscM6L-LRjFpSBH0",
      "vivo": true
     },
     {
      "titulo": "4.6 - Pie de página",
      "duracion": "0001-01-01T00:15:21Z",
-     "token": "qi2CLtS7isdDuyth_CaKCxyHst_XP_Kn5jfvYnf9EG3rG7IiHVW1WMXVfJW6Si1MzYmIoT6mIfqILiLN20hjPxQtFDNbP500rSdW2yXkr3Qv4_1smt-l59ekvyWZ0XzlHrAzu8WFDMw",
+     "token": "media:RChKXvBq4v42tx4Qh5Ec3XyqJnfwLi4ELQ2ikcqXDKXaFFs-PsAjHZPQbcmaUrTnQkhqf1rceVh_aoNhxfcJF_mYT7pQKSLZ1UEwd7SZH3akDpQssJahrPXPhOCs5It3pdnuHducMRU",
      "vivo": true
     }
    ]
@@ -189,49 +189,49 @@
     {
      "titulo": "5.1 - Menú estático",
      "duracion": "0001-01-01T00:05:06Z",
-     "token": "zd7LnfFUpKZ2po4kyHA0M1_NLPFJSKODEtp_AmWfEYg6qZsWmAKaoT1JJUnDd5vL0PHl9Y2VZ9HyCkjdYH8A0GIF4rIWMvKYEspyzLEUYlDqSJC6unS0un7VAmUkOd8iy0bNjYqjtoQ",
+     "token": "media:WCgOyPwSIsCjSbCo-DHNZnLdSVsYEbcQoPHv2IEsu05JpXvVdCJb8wd1Ym8dY6D0QO6PehVua8jzsEyGjltHKIeOSVONVF1lZUanN-Q-EMbDJCQFAwLFGqAl4QNxKrWhphHx4eNdwpc",
      "vivo": true
     },
     {
      "titulo": "5.2 - Menús desplegables",
      "duracion": "0001-01-01T00:14:31Z",
-     "token": "4lnWbAB8C6iycu3dlnil4HzWF3LxOWHTb3aDgGMcnC0FHuGkZF6F-p-59aL6_DNMjG0hrW0yoYKHB8NY-FYgHvApi7DgV6rebAEACsrBH2BQWH48VOWb8YQAV86yv27SOlqEV6iUoeo",
+     "token": "media:xp_nn8zbY14AJgyEF5FtUYv_GBEQz759A_2GIutfvW6JbN0LbvTnEKjh1Ejwk9c5FlX9CdGMPVKVK-n6mO-fV3wzDnkmUB3jYmliFmT_gvQNqIhmwJcaQ1eTvqeRE6-V2X6YZQABd4c",
      "vivo": true
     },
     {
      "titulo": "5.3 - Intro a utility-classes para responsive design",
      "duracion": "0001-01-01T00:13:31Z",
-     "token": "r3T_FkHCVzG6IZt0DGq0V-mWWJ3Zcmw1MqEpX_39NhM_jMyTSmQL-tlMea_kRBnSVIEUg24CCs2Hu-X837fA_mAK6jQFVU1sRAcKlqGRXNqwsiZweJLQ6q28GcoPmyla88-geRAgajU",
+     "token": "media:__rXIVaInZGdEjCi6kDFHIelEbVPWHZNMeMqIYPeePrlR2_5AwdWt17YiWzXPgxIGBjAyc3iQqfE9efPeeHy2x9aAKGwRuYFz0Qv3gOr1NRyDC8n7UJxTstVbCC1k1PqmLu_k2foRrg",
      "vivo": true
     },
     {
      "titulo": "5.4 - Sitio responsive I",
      "duracion": "0001-01-01T00:09:54Z",
-     "token": "b2-SxRGhfi-W6Br_28x_KfjYPyXobjLXSfZ3-htZUdYdeMrLHXsaJa7C_J8EtrvqeyDQeOeQz7V3zmVjXsoWuqDUy0uAaoAIDsvKsYcs8QuQkWvYiV5sHu1I2G3fimrkHplzJvrszuY",
+     "token": "media:d9pGuFEFutKLCzMk4Y-cB5Mt8H109uD2CsnZiP8R9U59Rvm8vEPEUHgaTyL7kQWaU4EXq9wCp8k0vBLE64guD2E977Zb7spnQApsRHzoNj1xe9MlW76oY3Jg78xa4GUe3nsXlxPdBuA",
      "vivo": true
     },
     {
      "titulo": "5.5 - Sitio responsive II",
      "duracion": "0001-01-01T00:06:58Z",
-     "token": "53ukkSCoumbDL2smHCDib2L8IH_e2JYGtYOeJW3bTZ2G-m1T_0EOO2Gbn4pA3OuLYEoVxGSd_foIo5SA_o2NS1IDuuTmQYAjK2wBD5opLaSiw37W46hRDQ-g9gND1EP4dmdA7DseVag",
+     "token": "media:v05PkUMVcxn1BUVYZEN5iATfDSCULPVVq9ev2T3AKsLbcfgkkbr_RvFL9CGbKi0b1lFZg8ahpEnEomkIPVYch8F6NSE3yo7Y_DqoR8flHI4zjbt7hw5WQ9OUiKbR9cqzNJO3Irfzs28",
      "vivo": true
     },
     {
      "titulo": "5.6 - Sitio responsive III",
      "duracion": "0001-01-01T00:13:22Z",
-     "token": "2gWlujdL1A9TvKrjD_l9I2xN1NGfGd9ktDo8g0dQmYkjyZ_uK9VCXNUOokrV67x7tABmHdiF0xAsC8MZpjHW9jASW6y3CQrbFI7e37Vr77iRPAIox-Rek-u-751TKEKetoC6lEjz2YY",
+     "token": "media:zSGKNOC2XErrn9IvbsINrwFq38LNzuC4cKw4lvcAUiNCfsOTUdJ2yayl-e7Kgk3xOf66V2AvHCaO693Nwob1WOc24p93hyNYpCjPozE78lXs5OH31F7FYb7UuPUDhEOVGGNfJZN1nAo",
      "vivo": true
     },
     {
      "titulo": "5.7 - Sitio responsive IV",
      "duracion": "0001-01-01T00:10:12Z",
-     "token": "Xy-wgBa9gak34Zf8CY1zsfV-mfuU6QHwS9q-BQVsZaiL_Up-uVglPQaj7jNPFhrK40PGMdFD_nCKCZcGCNr2kyjDEUd8gKIBdtMaFpIVx6gjiRzkOtWch3doWiUf6kEGkUW6K-0r0dg",
+     "token": "media:lZifQsaATVG4OAKLleH4ZZtJQIgxfbb5t3DaFJ6H-7Y5ul81aZps0RgSNezJ1ZYcegdLZ3FYBdRy6N96wc3fC5gjWB_k3oFzYQ5pSKpg5rEERsJFx6kheuoR2cYQ3tJWsAxCMb70eug",
      "vivo": true
     },
     {
      "titulo": "5.8 - Sitio responsive V",
      "duracion": "0001-01-01T00:06:33Z",
-     "token": "yi0poCCc5pDgJgp591yrT_2VeJkk0T6_tSmR2HmySIqePFsrzNDSNb9LpYJrVKcTLiSj8SYQRZ5SK-cFgtGJSJOPQU2F5N1Y62c2YOVEyRiFp_45EyN5B_8ABrQNvhJSdPGRsr7zI7M",
+     "token": "media:45egX8Lkpkir4OVgPs5FKUV49edVjFRrSciE5678PbzS_mfbhFiD95NvO9OQtDGAwNTPNOFLa5KkdinsyRVOKuZLpS8Xc4lkTd1mbsqG5KlOxxNqTK7h4YJEkbAZVRmKrRZrI-xUwIw",
      "vivo": true
     }
    ]
@@ -245,43 +245,43 @@
     {
      "titulo": "6.1 - Transformaciones de elementos",
      "duracion": "0001-01-01T00:10:49Z",
-     "token": "i81XZrjmh_gcC_hrGRKnotxV-mz0dviZujYYyfZw8gZyhzLsHE1ya_nczhfWm_fP7DK_V2OOE9PHhlerUyrldt5b6Cur1fMtD0P-BegAvO7XpkznT_K8TfFqasjv_HGaGrcbLInW3Xo",
+     "token": "media:zoXOk2Ku8TQhARYSj__bM-BoNHmOl74dUCTOf_A293xqqeoh9NWi1IrriM1xTYcmFX43jaDN4QAFVPBpV4iAypxifPtqs2pANUDgCugv_mrhzjfNxy-9ibAUYpqILShkRXMvSSN3a1I",
      "vivo": true
     },
     {
      "titulo": "6.2 - Transiciones en elementos",
      "duracion": "0001-01-01T00:07:34Z",
-     "token": "KOoCQafL7TyIoTyvlDRVEpNpcFGq1BbjP8YI_6iK8pl1EcMA3QfNDT-tHaR1FOPg2H9Js4FaIXoUkQH-eW4wuYf3BGcsR9CErdFPouAhTV3cE4VN78MqaGpxZcxpzzBipOOIGrXZUII",
+     "token": "media:2sD5HuzX1ra6pCkfMbUHlPfl35yfllsBugUDDbOYXkMvR7yvMH2bSJkWZAEO05j8XhQD0E5pHrZZREa0F-FC14fJVxY6I8WGkZxNXkzA5d4AwtOFrNH1nkio0VBnaaS7mYlLYmK39eU",
      "vivo": true
     },
     {
      "titulo": "6.3 - Duración de transiciones",
      "duracion": "0001-01-01T00:04:39Z",
-     "token": "irreUCEdFF6UQSiyDgESYzs4hiKjXgZ_-o7oJGtg8Q9gMEqCI0eQ4pPSYzAbt3RtrvJ0lDS6aIZJAMVv3szJ2RCGAD79ph55gQoRuBvh_gNXCUqlbC5_lPLE_qH0QC2zmw_H41_fWLQ",
+     "token": "media:uT9lKIxJVMqZvfPpYAcTqRdV133b62vwBYKtiMILPMzvWEhQLNtJJhmBSDcMyMXRTtnrYFhWHgTegRKyxbw74CFvbNkJJsWYXmmRjJsgsX5toVBpCQLF_i6sxqlGNLXeEZdeopWbHPE",
      "vivo": true
     },
     {
      "titulo": "6.4 - Delay de transiciones",
      "duracion": "0001-01-01T00:04:07Z",
-     "token": "nwgAi_3GMB0fky38DS8Yshs-7IZ7Nz7imVU8cdwTXtezjeAdhnMCOAojqGrGxz53Q_7zugWCtPfTRdU7xyZftDdI61VJIIK4oVMbHfU4F5Xp7x-NQUnihckB36UcJyuvzJEcvIg-TnQ",
+     "token": "media:fLO7rDo2QHuy-m_kEBgUlQcUIyYwR5QNZeMdtI-D3KoQahIy-laE9MQn6Z2IAjnvLaM-qUkRk9AETjpgAkVMJCrf9CdGvY-bh8gbMO99ifbqNcBnNEBADeSNr9eGU59HsbKcUYoej7A",
      "vivo": true
     },
     {
      "titulo": "6.5 - Timing de transiciones",
      "duracion": "0001-01-01T00:05:58Z",
-     "token": "MnYIh_9sIsuh2om5jWihYC4RZ5MeDp-ove6cU70gJwg9OxMZcbP3FMPfVntOw5gyCYjeuFBBTgS45LvNfD4rTAmYD8dxARTu7jIDCTyWCajZ1fsuQbH1y-WnUOCp0fThDRNEzxcIBf4",
+     "token": "media:KFXyq_XiXNcM0ssZ7DFF8J6T-CO2CnpA4u6mo8s7bLCK2zgywCpy-iYoL8W91bSlDCtF4h2SCu6XMy2Zsntni4E3NeY3EmzFo9YMAAXXU8PXqwAfU_jpA8hbPYFjIYCUklzpg7d7enE",
      "vivo": true
     },
     {
      "titulo": "6.6 - Animaciones en elementos",
      "duracion": "0001-01-01T00:03:18Z",
-     "token": "uQPPnKi-izv-lSnFJSzUq6Eh88A_nIkfgVN9OrP3P2cDm8DsEag0S1YlRrKLf93zots7JoAcOAvl6z6ZT0a4OqeSYhLmgF_XN_e4wXFbB8DVlexrH4l1n4Y-QwHEQLi9203667J93qU",
+     "token": "media:AD9avovR2UboSH2TPg0pd-eN_VRAfExuKGMzvN5Q_bQ1vchU9xWSYy4lNp18P940iUagGP8M7Lq06H4emHumzhxIGbWyN1eCTfHmwffzJX6atcJ6QHBwFUyYL1GHbjgiuSlTjBwRgqc",
      "vivo": true
     },
     {
      "titulo": "6.7 - Tema Oscuro",
      "duracion": "0001-01-01T00:11:48Z",
-     "token": "SF_uA3ZAvOzJWdM-7II2WpJeb2QwJzAWPLYNaEQUbcrjp4LvtRcbAWlhaoN2Fs0r_381xSup07HeO4r16v4B5YEl1DGLn49FVGYcAyr5A6KylGLYrOd5gl7kM_XvrgukDtHIfK3uTl0",
+     "token": "media:Mzm5KE_GgloHWIWbttzTrBkZ27IoVW8Wk0D-UUG3YeIeYCnz3ckwKDl9Sdigwb0nqx1d4e5d9VCWhXIK8FsDJtU_qLwhvZx-qcu0VeaeMNuTct4oSNNph0m5HIozEIPJO0YopyP5JzY",
      "vivo": true
     }
    ]
@@ -295,29 +295,30 @@
     {
      "titulo": "7.1 - Dando estilo a formularios con Tailwind Forms",
      "duracion": "0001-01-01T00:17:03Z",
-     "token": "AyRlk1BZQHRb9BbtkJ9JFmnCy0VNthS-O2FqyJkT2oa4Fi4FQg-iJ82g39oN7obXjWjtgMn3sOYYBDqjHc9hz1zDF34x39sXDxfBZr2h4L8MFkBZ8N0w48ANNX9Wwcs26ODqsD1Ja68",
+     "token": "media:0nNKMb9f73uvwdDkecZheuUNZmipbkQ2IPX2wFwHDggbcoWY6tsoOesm91Qi4eXNYL4vok33CqVEI-0dFy1mN6Qsg1RBOLgYSAFApUvfLSSFTDBcPexOcconZ9Z7sajrEsBWaqZWGNc",
      "vivo": true
     },
     {
      "titulo": "7.2 - Just in time y valores arbitrarios",
      "duracion": "0001-01-01T00:10:35Z",
-     "token": "9kcoZpQs0aGOzRCL9_mXjvG1vFVF9YIRg7PGgywLjoIxweQopgetT59y9p7fQd6Z5fk3PG7UH1Bk7QdEvDZ5o5I_I5-RVmk6bqA-cqXBJYCv67Cls2Gevbtshq5gtzS0_WeFY5fO8tg",
+     "token": "media:N10FoyqWCA0aI4wZxquLEbGr6Ss1kfr4Gd0-uC195JMx3YyYbmzWpATyDzgQslCRZs_i67zHDWsdAsJ-EzMg4FkOZ_bOzXMy7yG9gX0fn3MTq9_paHvNIcqN98di1kNAGADZ-fPhJIA",
      "vivo": true
     },
     {
      "titulo": "7.3 - Optimización para producción",
      "duracion": "0001-01-01T00:12:59Z",
-     "token": "UiAyoxlviNTnX228lFm6z21hNomKCgjRCy7c7NfiRGEMTHCyWqldMMKIHWlYm6JsZxatq6Y_CpCy86E2W0gwidqkFYqUT_JwaZaYUmv24lv0PnNoEdDbAXX6970fyTWRWwu4te1LzWU",
+     "token": "media:0wyUefrMtB34AlsahTILvH4-0YFR6nHUnmgX2LxL_SPV0ZJyR45DvDN2lu9bwi-NNWaUg3j8Nqfv5zwqJVAc0Z0x96J9RrMKXmnRxI5U4MzoqWVDmV-BdyL89oHDezOLFv4y4udYufI",
      "vivo": true
     },
     {
      "titulo": "7.4 - Recursos útiles para el desarrollo con Tailwind CSS",
      "duracion": "0001-01-01T00:15:16Z",
-     "token": "Du5OzNPT8H1lruDV3qlXRk3bVLaZ1jSZ2wtmByy-v_v_-O_opSCFMyO6uw6uQRoip1pJs0PgnuJ52HGGWqkdVaaA5katUgVsV_cueNOiJLPRMSdeCyJ59k4vpDZzr2UxJ5zrhPsQcjM",
+     "token": "media:FJz02UXP9JSPNV-zMHCFD8N1Sfyy_cXmBYxk-9guYXJH2Z5FC1XmBU3Bm8dcOddp827xmDHqHemEOsPA5_BLgtkJjbIM2EUYVunuydoVVOtMxAn87gczhOqciYhJ4OK1vYeJ4wAlv5Y",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-12-24T13:52:51.758759Z"
+ "creado": "2021-12-24T13:52:51.758759Z",
+ "pendiente": false
 }

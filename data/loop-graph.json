@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - El problema: prompt a prompt no escala",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:i_GGoqh_7j-AhibevqRUByskMfNT2rKKSqBJJjkHxLjrpqCVErVzJSnHIRn64TYPEO8UhlX77pBBhdo6XBRLIJbRaTYODFmOYi4-iYSqEewhwtjToHnx5n7mUfUCIjFNlHiApK74lqrBfxs",
      "vivo": false
     },
     {
      "titulo": "1.2 - La escalera: prompt, contexto, loop y grafo",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:EFw-BDUnyDs-96Ih12mS4lhpJnMNsHOuqjQ_YqkdTkpt61-hhZ5Fb5lQ91hXM87hJl_a9Ix7jX6xRUFWOuuFI4KQqKI4meg98peKtwjGE2LOrtW7N-iTm8gc3ZmUHS6Uxxfv78Ukboi8rUk",
      "vivo": false
     },
     {
      "titulo": "1.3 - Las seis primitivas del sistema",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:4Ys_EF-juQYB_GBeaDsAgIuAT2MvC9gYe5qXLIz1DsVFuhszHNaolMPRl2EwBc3WT3eiKoX9dw7Jirt5ge0ds-4GpbIy00delf8-5xNhj1XNRlIuu9HGk1u46oB3TO-m5srEE1yAOIyH9ac",
      "vivo": false
     },
     {
      "titulo": "1.4 - Diagnostica un flujo prompt-only",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:kkP-Ssr5UoJMo_a0XLfTMyx2sI_CsaRq1oEl9iAJbc9pzUeq3yp0bJb7_-mbirtQUqYyNaUcOQbOTcdiUWiNl78gQw9gqOCRyX-5-zRd91s3_u_YhFy1KHQ4ohT_OsgNv2DIw9ygVENwVxY",
      "vivo": false
     },
     {
      "titulo": "1.5- El contrato del Blueprint",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:wzAWkap6pXtFiqWvTM8rkG8H_NseW4EV666R4LH-vH8lnK0IcysSGzcgumqP4nEFzhfHUNefdRp5GPTCguhnb0W5ufaje4dhr0cWoq53keJx0PUp4pX77hmtVCAjA_4aygC3N5QUT1-0PP8",
      "vivo": false
     },
     {
@@ -57,25 +57,25 @@
     {
      "titulo": "2.1 - Qué es un conector y por qué MCP",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:M9hlyHKBIxe2sP9H0hCFwAKLtfiBqygUJidJ_8_YKfimUSb8Qsz_XU5Oz2K4cum7KZvrwFqZ_qOzGVKhUKtVrcV5rTDiRVsOSe0n9lLlqgmEIxw-QCbIqO59yv3rk_m__AwBe17mqpyluOk",
      "vivo": false
     },
     {
      "titulo": "2.2 - Inventario del entorno de desarrollo",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:ybCXPhKu3DbvPH7uKup7xN3VcdHxtIdAh0AupVC3z_HNeOWEziyEJt21FSAj2qQ172yyxh9NqOKujk-U53B4Kbb3FkvXneRf1jRSAhoaexJxIb9YwIb7AUTTKVa8ZN1e0Z93Asvv0wtrEus",
      "vivo": false
     },
     {
      "titulo": "2.3 - Permisos, alcance y riesgo",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:P3jo6oQhM_8W8Cmnq9mLdwAkUC1TZIp5E8IB84qibM9zRQrWLpk6YessZ23L9CT-OtuyZ-7c8FRv4-eeM0wtqvkinWPth4e-KR41M7q9f9cuCABmoVp3LP5kke-hraWIlDPjuBAzozmahqA",
      "vivo": false
     },
     {
      "titulo": "2.4 - El contrato de lectura y escritura",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:4qhXfXqSGc8nPfvJssEZZeKV2AJxxrd1EUYSA7mc9fCoMO_Gq1G3s7rQGsqJ2MU4rkgcwEyhU3zVIvykAFM6nXle-4g7xIzNsTpmI1aViwsJnCxehfSfbpXw_dLtKPsZayvNSCQxY0iuMwE",
      "vivo": false
     },
     {
@@ -101,31 +101,31 @@
     {
      "titulo": "3.1 - Intent debt: el agente empieza en frío",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:dCQGBJsoJ8P7QeyqvJMccnyNF1JnzBtKCbq431igRUQn-SmMEXvb1vfECDl0DIwPz4vHpnh3fb_1i1KD1WFQ0BLz9aUbhtpKu9-H0FD7jqJ624sYG7jYxNFUBtLEq-Uz1L7eWNkjAQldhNU",
      "vivo": false
     },
     {
      "titulo": "3.2 - El estándar SKILL.md",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:EQ3uUgt29Pvy-hHvGZRSeJ2luWwItxXQY7O3inwdtX2oMfDQIp19Xedwoz_14M8dQv_3N1dQ3gDFK5hsoe0vEmeFAjmP5dpEZ8X2mE78rKtEOIBiVq9tm29xbzET-VtvY9VVRDY4eoIJtWw",
      "vivo": false
     },
     {
      "titulo": "3.3 - Descripción vs instrucciones",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:lA-SF1sXSbex26XrCcWFuAaeGn_RGfTqICWndfw_Aqzgm3KAmyg88hqyL6M0iEKKlafcGNZZFtYvN2OMK7oQKGXki_WiO7boj5766jM2vbZWY9Y68oSTiqdTKLQ72lnmKv1XlM0ijzkM-4c",
      "vivo": false
     },
     {
      "titulo": "3.4 - El catálogo mínimo del proyecto",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:Q_EESg2UslUojyMrsQ4DjTGd6JSNmfLrnEF8HZ5TY_uzqu8U078yO_ECkhu7SfUJ7OgEpJd-Q_rBIdAAj6tyLtDmbDNyVb2zwjC1C2dL9gDetpu5QMGUxPyRzz-WDfgWvddjX_zj5D_C0oY",
      "vivo": false
     },
     {
      "titulo": "3.5 - Skill, plugin e instrucción de sesión",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:RD_DppE-2voz0npp7bDEZFyQn4TZSecKlp0vTzN1yJUrSE96mN45eqst6Aj8Mp1ou50U4MICO4c6smA9BBoInDFYROjAEtQxvXK8KKe1I_yFEaC4XOAtjBQk0XWvMQKM6vrcngaHRF2R9fU",
      "vivo": false
     },
     {
@@ -145,19 +145,19 @@
     {
      "titulo": "4.1 - El maker no puede ser el checker",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:sl-Xy5_caiLkRK61t-NkdlSuOfGnNRgDrl_Jva2wLL10IvhpuFDEQs75SeGaOY7RZopqMT01zze_-NgB3diyaTzMdehEewNuK4uywrTnSzGAjnwtscBLFMG-rHN1OcMSwFtypuRTcmQifOY",
      "vivo": false
     },
     {
      "titulo": "4.2 - Roles: explorar, implementar, verificar",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:QRPchiTbDpurIuSCXju89UJZWcVn47ZthAM4JCifHkVrcIhWbrkWCYGvQqPwOYELVdzjWZPf9bIXArQfvItWiyag49TheQLFJiVEmJysvdtyfMa3zK9ddEFKT4cD86teSWkXwapnxVMuYwk",
      "vivo": false
     },
     {
      "titulo": "4.3 - Conectar skills con subagentes",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:iKomevZ0GtlaULVlmcM_mHq-CDP3DZRF8C5GlydSyXCicZr_pQ8xSQ45_Opqop_Md7fg4cflyRsP2btsf26fgIYiTtA48K_zG_5m_SBUO89B_OCWFCbiUVKAyiVsd_kcKSwEtj-KipaW340",
      "vivo": false
     },
     {
@@ -269,5 +269,6 @@
    ]
   }
  ],
- "creado": "2026-08-21T13:11:06.600471Z"
+ "creado": "2026-08-21T13:11:06.600471Z",
+ "pendiente": false
 }

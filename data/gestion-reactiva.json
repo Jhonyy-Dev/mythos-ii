@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenida e introducción al curso",
      "duracion": "0001-01-01T00:07:46Z",
-     "token": "2FvgWov1aPAb_ynNo7hEQ_71AiohPjIZyezS13mBWkbtiyzDQh-oS74TYowIRfwUtDnDzyZ9yVd1OI3MIxkZfDqF4B0THkLCp2OWxCMmcGawKjwymO13K4G927I1CZxtz8AHNkscpWdEWChEFPvCZkQ",
+     "token": "media:pKNLAet50P3hXTGeNc501QZyxQDmvUv3lhQnzqUjdFgLSceQz7p9P9h5FWeP-SKOgS3dc8PDT62fV5aQqh2UGPVQQuX3MZNUYVmBxDkUZRVT8tZ7Wi-GXRmO9ZC0JWqkjxQLQ-bUrh6w9rlYwv-cl_U",
      "vivo": true
     },
     {
      "titulo": "1.2 - Limitaciones del estilo imperativo",
      "duracion": "0001-01-01T00:10:04Z",
-     "token": "XedDu4PVyWnNhzAFwsQGpxnw2L-BQE4s8CIwbPfo4AAMaoZKbnrRrGDABBPVNcv2dL4-ARZ4pSmSiZ0C0oOjQa3sgg0HA7qbzhhqVlem9vBDeBxYG4Ck_iaLwjdRiWH0W6ilRR7PRSon8YBtZss37h8",
+     "token": "media:14Qr99GQdxUlbzwqBdeg57GW6ycwItOA_EHDHXtB09WAO2Ivyfpdag_UdyUvRSYSYcpn3AJzqBKeDDMqxQxPWWKm1-t84OpBOy-1N_Gg4rPa72-L_elvWkO4rtrC0uChpg1muzqi1fmavqSUJdVPLHs",
      "vivo": true
     },
     {
      "titulo": "1.3 - El patrón Stateless Observable",
      "duracion": "0001-01-01T00:11:07Z",
-     "token": "TDfPHqHBASOo-ibGKIpK0ajV3xEtJ9TwMxjSyPvEFbR-rQyyD7WomUA-vdcAmNwjjfKL5lcNyhdvo40a2SOQlBnIHcx6g0mr381MJgstelKC4Lv6GHLLb5Dqwuz1FSJGy_FxxN7F-BmI1u7t0PpN1iA",
+     "token": "media:hf3DwoILFEU5JvLR_3QXRKmnmhWj1ruWWVrPZyYklubRYxy0G6nt4sUVO0uMtNL1KyeNmIHFUx6B-TXDy7QmOrFIVs9tVdht-08VyFu-kdXYUg2dVbj0PehKaY2YktxTs3jPEj0fcAr2mnrAT1iYWWA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Patrón Stateless Observable + Async pipe",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": "HnyRW4nXqNgSRHrtbGTqqhZZXOjgtIrMD4FoDvrU3hAyUGmaTQ3lR8Xc9N4Wlc8ces7iZJ8lZp-sCRYtDCipLLfQTfHeSsDZLAkZ7T1aCIZQNoBukhhGJTSbjpWgLNM2Od7ue0ep4hAxizRTbiWGszY",
+     "token": "media:L4b_eibH4Gv1M8pD2YDhCvb6kQ6DMLczYEoet-29ZWtWU-e-J7fJoarzEWd7-CH_o3pCqErAdzO76i0A1YuTdJViyAac4V1DvMUcVThKxTpOMt6pseO2SOciQNRSQoFz8hf9layWiJzgwDDSbfBJeEw",
      "vivo": true
     },
     {
      "titulo": "1.5 - El operador ShareReplay",
      "duracion": "0001-01-01T00:08:17Z",
-     "token": "tbG4ZGGSOZMbdRObALHPZsUBYP9xXa-NxxlLjV4ueGl5tRaC1YjIs-0tUCJU1fGjyjurhEIMFth1apnPw8C-ENziPWZuc990hvRSW7pb427NkpCHTCeMTWp4sdCIXPbFpgHkSVkUWGBYcy4hcex0gyg",
+     "token": "media:JkZpn4-zpPQZvOKD_zOYlM-eE1xYBR0Y4swzxVxPMUhY-uIpNzi2fdDe_P1ZUrpCDBFyahMSz_1C4i0iz77NvNpOMIqE-dcVLCd063S_lZXkuM1dH8rU5pK4Z9Q1FjE0TDkibGZA8HoutplTTjGGsfg",
      "vivo": true
     },
     {
      "titulo": "1.6 - Componentes Presentacionales vs Inteligentes",
      "duracion": "0001-01-01T00:07:25Z",
-     "token": "uT3pPP8kDs43k1RCg14pFwIyUnj3jcwP1lPUihzs2OL01L8V6l1idB-e5dkgPvmSVm_pHL9UB2-aPtgnjYuVjG8XVxIEPwtExiN5h54XWOX8lX5p700mD9L9o17wOdmK_nrtO0rxNY3iSq6df5tlygo",
+     "token": "media:qELMfRoio5bYqJ3PDX6RBcx3c6nawf_vv60EIWcWAa8fAcdnxy1lh_0i8YkNIntkZvKnvjvuuiBsB0XT2ihEfJGD6_rEOSt7sFgEmmnmOmXb8U5Bg6TVUxqNOAe6qyVtY18n3fFfNmer9DNDcFewsHY",
      "vivo": true
     },
     {
      "titulo": "1.7 - Demo: Una vista del proyecto final",
      "duracion": "0001-01-01T00:04:10Z",
-     "token": "zvHXBvyfgAWIl1mvLNV-Fo84hzFc_QbRCO6tfm8a_F0lVIs-4h43_MxOxN9RxoyFbGp3j-inIcrfz9N_7_RIe_jfyv7TiDyEvYFfVjWx9BwapqHRc_Kfwk8zSTEHQ7Kb35UhT0LSPHoG5T-NHW89hFs",
+     "token": "media:h18Qdy0QdeXDsS7ipykAwvGB8346yb-CXXatxGFlINGQguv72nx1Tt1nW67VXMV0R3d0ppYWb6FLc2n0idecuKxSOLO0ULjSQXYyVfKA-EptAdsUx8FYm0FhG73Snn2y7afHsxtH-E6Krzn8tlUrtL0",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:51Z",
-     "token": "03vRY5B0dxSLdqey8xMRZtIXlA1SP3QzQiGifWM5_oBIY2pm6CMonaJzuzmrhg2cToChzMWoSlUW6Qq4Yr_S6WmjzSnCmd1rzyItqBVQt5_-79PmMni5uGZG0ppFGmjaAPIbXFd459fqVXfi9aSgqr0",
+     "token": "media:pWyKveyhMXPY5bgDZmDEr_tLn-2DGvqDdww2qAJ1afSH2JQtrJ4Af3xWDpuOI24LGZjwYuqZhM7-qLkFEr-Rd1tLPmnJhxLYBuPn2Me5WVSbGHRk8ZLXI_O5gF3DB8CHNO_UAZWtU3wbsd3fWLu3bow",
      "vivo": true
     }
    ]
@@ -69,43 +69,43 @@
     {
      "titulo": "2.1 - Comunicación entre componentes",
      "duracion": "0001-01-01T00:07:16Z",
-     "token": "xm6L_TsriQrO4gYNkFuJqq3CRUD43BRCICcoPJ0ir6cWnK_Gups53a9FGtxbszzA0Xiw2lr6elcp5RDNiFwagD09UZzOJ4r7P73OWaonYVSWXVueu7IhcntWYINaejiqzh1qmE9Tg2uUYP6N4dKu3-w",
+     "token": "media:pgpS2Donvk3_DH2KCqddPrmJofy6UbzODS7LEV__MpwBTv8oN-OAxK-649BcpvMf1-dgOfbSRpBP_1B04-kNU2loPCVAw0TwHXQwT0iF1GlrpIfj48oyANgwGGkWVOYY4Q_ETL9HbhRJxaOsPXvnWmU",
      "vivo": true
     },
     {
      "titulo": "2.2 - Comunicación reactiva usando EventEmitter",
      "duracion": "0001-01-01T00:12:51Z",
-     "token": "mj_mhM437lMONvdxJHeSUm8prRHGpvfFw7a_44C01SfB-r_gHyaEYVFWluy3I8_csVyOdzEHaCKfWMuAUVEAAvRNLLdBBLQ2qVQRRWug77geotAp_8V6SC3E0EPHPK7XHFHZeBIpL7-kUAjvI0HBFic",
+     "token": "media:XmRZCEzfEayi0tB525OwFoL-5DOsxXdaJKcPQROlGMn1MUEnwW2yZUtJFG2lBv8w6h_wwO3xQInN6DHyrTVfhmY0mjyjeDo0cul7YmN4PFQ274ezeTy7Czfpft_dtmJRAoQ8TFp5Z0ZnE3TeTUaehCQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Subject y BehaviorSubject",
      "duracion": "0001-01-01T00:09:27Z",
-     "token": "sKGY7KMROHYV78C0_lZzn33LpkFosMQIMYGHOkjYXi5GKGK155-tC7YB7aWXacN3RNhpMFOxyGtWEPRv4qFpzdDMO68U8-RUx3Kph7v1A0CbISe8WWJIRbtXboP9xlOSHehHg_ywn3CulW2mfDFUxMY",
+     "token": "media:4XIjKGcgeT5cXOBmY4GhjWJJs4mNGw1GcqZq5tqDV6_AZ7LGKYpZ5BK5tcAxNjRQJW_xU4bjhhPLpyzXk4iEkm3Kad5yLOTlCUfP_WJ5NsqKJ3p3z8U3WfGrqbPWr_4eVfAVOIS7zZWKwYI24b_R1C0",
      "vivo": true
     },
     {
      "titulo": "2.4 - El patrón Subject",
      "duracion": "0001-01-01T00:08:43Z",
-     "token": "tVM5HQdukCizSJ3vKIz4aUcnvPLHXAp8ft870Bxg5RZ9bDxMi-zDZ4lzzTu_GIlCLvMQkdQQzzQ5519aamMSJk8M_IO8jYJ1fHm-mKOcsrnVYSsuZPjYR8JQfDh1zFwPcLZc6x4z0Sut_hTUihvbxG0",
+     "token": "media:mT9ryQPZr2hmKiCDhYgvBrttZz-TYWwo9y4NSVBGx-Mw83bw-QTpBf2wulCFbzeVX9YUQbu5EsDDBtjVIyUtaaPihVXUzCdMniB4DFQ98kIP4PFgunC-JqzwND56iB1Q5fzgsCo2sVGrVhvZ-Pq0YF4",
      "vivo": true
     },
     {
      "titulo": "2.5 - Patrón Subject en un loader",
      "duracion": "0001-01-01T00:15:57Z",
-     "token": "oRGebwfMc7D_Gz47EBl7AeJexELLHK6eNGbvgtJIFeMjMC9X6pOE48bT792C2WxryVZ8GiEVGyHAY9iX9Yxd02v_qxCcCDTs1JXjbX3haWFBkO-v_dV_PwW2gU_DhlX19dnKYG6ARQVFzu6tAl8Cr2k",
+     "token": "media:WtDGqCkjoc-t6nWzb_r_D7wcbIAE5BNf_O-tQ2VV-yRBlgM4zUwlw-fKZmc86nOIcGwF8Mmy2NhNMvRQ8hL4MEQJ-jZ5tcIXsZ4ZWyGjqiCvkWw6DmAzhHQKE-J3OHbzqjusEh6LJPpETdDA3_YF7C8",
      "vivo": true
     },
     {
      "titulo": "2.6 - Inyección de servicios en Providers del componente",
      "duracion": "0001-01-01T00:09:20Z",
-     "token": "JnbEtRe5kOh92szPeRqIrQqnFSsolcw1Yf6SomxKfPyzxUOfn5qnx0i--E42GSl-88PsIp-mPDgPyQczktIfmhUpoFYwk24uiEWfDbn__GwkkBF3xoejw-0lTnONaUF5S4ZDYSVtkFTHeaJCoPZQJac",
+     "token": "media:aTESkhb_iiktlMOWGrGh0efeRhfqQ9UF_IXWT5-im2s0EG91403FY8LQQzwcSeabTWCJy-39tm39y6enbhhP9eRYOHoSff4LeUCwD5utZTQaaMlDY4-D3D1eN2qfYajiTHDz4vdOG3OGjDND1d8zLPs",
      "vivo": true
     },
     {
      "titulo": "2.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:33Z",
-     "token": "MM8rCQti9cieyAnp2kAny-MILgWzz_u7JHo-N8k_781T1wJRx1TMSYBqRM65l0qAQ6y2FvO7Q7UYVP7uW89DF-pRnsPUZCjsktTiH2-zV8MqJx8kLLwng6RCekkR5vcbffSvnaoxa9lZ_wG6pZzZXpE",
+     "token": "media:mVefPU6TmPYqDBOlt_td5EmLNnvABK1EhY7n4u_i1vx2LGfHmSOdxAS_EK_Ewxp-4UQtFA_LwuXCen8b5XKGEwEoC6P1Jr2GUG-XxKjY6ksODy1OH876ruQSW9N3BpYZiavq3-Q7Gvdjk5ESQaI0Jpw",
      "vivo": true
     }
    ]
@@ -119,37 +119,37 @@
     {
      "titulo": "3.1 - Importancia de un gestor de estados",
      "duracion": "0001-01-01T00:08:50Z",
-     "token": "-Ta7a4_BIHmeSdQldLzL7TRgCUtY0HJZajv_i-WC7Umb7V67Fn6RFAs84DQV7UPWPa2WGTIAm-7A6Xua2u0IsQtbJcpUTo8eKbQvtBKAEp6iY4HDBu2g6nj_xiFDFc5AXT6155BbhCro-L9CfLDjc9g",
+     "token": "media:dY8PGmiFPc0RyTOTK--JEwRlpb3cOT4WA14kWexql3X9tMvkauRatdPiUaNFJCuBI-wGtszjSygPbdveIsX3HT-kkKeupSH7vCW0fOlVPHe6kKsVIe3ae4Tph-RZhIz9WaZLXObaKbhaqonihhIgMvw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creación de un Store Service",
      "duracion": "0001-01-01T00:12:55Z",
-     "token": "4t81w49wJJZ5BwXFF1smmJ3wxAMQbJbBW0TQIwNj_DKju2zig24ItopxhdY_lpzm1ktsJ1nxv8LMQcY3733XjroFL_ISDcF6mCIQ3VtYwZaQcSJD6r93l9ajf4mDe8LR6to9E-ssdv3YBwYRoMk-6Sg",
+     "token": "media:WdBFCdyodlJvvMhxxfwu9673MRZ6zUBbmnWL-2XO3Ve9pYubtjTyQ-0w-AIhX8K-h3j9XFVTytY2u_DYtdTKX1KnVdnfCiD3MfyGYouDoGJHo7d-B-bskzmPCZTjc6OUm6gKblYHG4bdsmA6F4I95DQ",
      "vivo": true
     },
     {
      "titulo": "3.3 - El patrón Optimistic UI",
      "duracion": "0001-01-01T00:04:42Z",
-     "token": "Zes_I9s09HjIZSPigdibcKMfMyFcthdVqH-g-JE_mXRYr7sSxrDSLyJTN9LfcReokz1TP_oyMa-w6d9CCmjrgmN2lXzEPQ2lEFI5Va-AuF44nI94z5yGgtvXPD6BTFyu_nBt6Nlj_Wc20Hpgy4YHW2U",
+     "token": "media:UO40h8vf9StdYBdCTkzW1Ef7ZRML_DuhhiZ1FJw6-tckMVdKK0ekKuzO3pCCeyEbTTUPZVTqxNzcWDAcjn2W3ByOVr-tG4AbPmzWpvS3iysPSF3IzFJLyiE6Z6xb0TqfhlSjYU3naU0mRf1jR-vBckc",
      "vivo": true
     },
     {
      "titulo": "3.4 - Implementación práctica del patrón Optimistic UI",
      "duracion": "0001-01-01T00:12:27Z",
-     "token": "1KQK8WBhYAoxXy0SITxSkMIP5BKOl8jMC3vomir6Iqv7BFBkBKlaCoUrH2wJ4d0GaHQVWCvsEVsLQId09116if_FlUT0kYkgLUm2y9Z1e1gbrC5q_rSbx1LLRGQrV-MnU7MYTQUgp95ra5kSk9eJ_Oo",
+     "token": "media:8rvv8vKYz87ElVxfmrbrIoy2Izhht-H-jSGyl1kaq71H102wx4i8ODv2cM3_5mvbDoehpYCTORok2k0IFnTmOWsdKW53DC5n-XV9Ui12jyyu9dD0D5Y7OyZVpSoXE0wC_2Xb5Ata5xBvcpebzRNk8ig",
      "vivo": true
     },
     {
      "titulo": "3.5 - Persistencia en caché",
      "duracion": "0001-01-01T00:12:48Z",
-     "token": "IhTDwW_sAoGNASTULX41QkDPjL51nOOFKX8dCX7WH_M_doHyGAJO7ICrWTiZsiFq9u5UMOGISK17dDqsyj01JvuX04Q_lmopD1O_wDWJ0NDxv3EJ-CkFpj2WAQfvczcQX7Fam3x5oqUF9ja5FXyhiIs",
+     "token": "media:NSUn0gn9pdH_RPQGXqPKBhgXPh9Z4HQRzLw1dBH-RQCEIxgwTUhqDeZpXuU9RvX6HmQYWs-2Y5fgv09_fYRs65-wcEs6p78Tw-MliLZQhAElT8IqEDOQSOJCBO_5JA5suIHT6TtwJlzdIDrRa4jqF40",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:42Z",
-     "token": "C0xeENJS6eRYu7T_k4GovmFBpoS4Uor3WhxfYOiDvCCN4f8Gy5RSM-7U5Uw5Py2OtDLIJTuOMG_4QfRTWSKKITxvfodeWYLfSVMIW5JjTg_RYl4gvYktlkMwxFGN8A7-QqmjziJO5-bHFp7cggSGPcE",
+     "token": "media:wQ8l2idnr8mpBDcoljMrAJH_dXJBCJNY6QWJ3-gE154qYzqlpDbCYXMTmf891JNniBv6Dp_M0MjFCXxkLTw4zeTDnHI6LFVCAY8j_BA2vI_nFyYtiEhTZV4c6aR-gMZHpqzEqoxoqgOP7hsRWi7UgBY",
      "vivo": true
     }
    ]
@@ -163,49 +163,49 @@
     {
      "titulo": "4.1 - El patrón Master - Detail",
      "duracion": "0001-01-01T00:04:10Z",
-     "token": "5omVE-tA4gpo0i4k7RB-48qVwVbYbqcFGZpT_bTBLqISWJw8V1C0dSX-sk5fhq3YsQZ4OIsjQPiEWOV5r_gQHC7uxichCCCh77NYN9bMpGfwrNJ7hx7ZtrEIwv4GB_lXs6e4IPgBcSXqgwFLRffL-Qg",
+     "token": "media:fkdRZCyuRAbCPGRpzq7CSbZB3UI5bhODdJF1g1GJJWpjxOhhdUBUFO7OA6eUslWLHPzhlq4xf5c4Mw-6MNkdfHr4He7ud75M3QfuHDHd9zSit3Li5VaRA2UnSDaRXNPueYaJjnLcJfDFTJebztGn8U0",
      "vivo": true
     },
     {
      "titulo": "4.2 - Implementando el componente Maestro",
      "duracion": "0001-01-01T00:18:25Z",
-     "token": "k2wlar998D9582y8is5nz8-j0x7l6IiR7Sm3ZUPOs5pnYi23FHbOetlxxtjyADpPtlE0a3jUGu8xmq4OnYx0eQ2cr4bp6nrPhoFb7GykJy2W8-yoen1Df6sD954KCiBEF0tIoQAP75ACa7vTFkBtyTI",
+     "token": "media:Z_g6dzNvfsCIhO5vNqtPvNKzoL-68zVpgWhDEpkSf5BJpj7WHV02BisX_WUe7uIF35zuTrfOgU2LvyY1q4WqmUAf0XFVkQK1IRKZ_q9z3qrffd-uTdb5lekHdtkT_3bezYxDuW5mU6pZWRyzUQ2jWRw",
      "vivo": true
     },
     {
      "titulo": "4.3 - Implementando el componente Detalle",
      "duracion": "0001-01-01T00:17:20Z",
-     "token": "NenjlFLIPAwb8O6BvQVa98cpbumjDj64gSLlGjdJ2h3-JFeAXfVt_KOS11fObFXh2Yyho96oRrsVFpUfiOtwpRmZWZL82HwvDl481CQHxEiweG32Q5oy0CeEcAKaeTVDC-CYq9E628kbbkg1ESLuR3Q",
+     "token": "media:5MvzXH2JfXYWPuA55MbL56BfHdLkh77JNOZ0XcLxJ1nu60YKygi6Er5Ir8x3Oqp9rLm45k0zlk0uBFO8cze_Iq_0n698SwC7qgv1DWJ1Zu4mMUlccIsQtDaeHd1SVBZMKqIWrn0GyYp-QClicjocMu4",
      "vivo": true
     },
     {
      "titulo": "4.4 - El antipatrón Nested Observables",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "QOp3M6xlTKgachdqA9j6--iSeXvmeottnobpbr8DhLABEEhqnMO1qLb-qmTPkraf3aXWck3eEIgFLLIvhUGzkTViYAJOzqkREHZvfA34dWvFjOVkJUQ1mjRRVDM3far2q-odYT4R5l4P7AGrsSzUyBw",
+     "token": "media:HUQiWdnCx3-qV4UHEFOeMIryTlxiKsMxJRwPMew-CcBw9QmEUzFmrU_x_9b_AmlpDDfga5jbKEmKPidyrtw-96UUsbXEp8RRzgqFifoGee1tNqIwwjsEFK-He7oXM7fQY-0k0pVaqmm3NjtoiNUPVvI",
      "vivo": true
     },
     {
      "titulo": "4.5 - El patrón Reactive Composition",
      "duracion": "0001-01-01T00:09:29Z",
-     "token": "ptSabGa4PRuG4dJS6GsZw9XDktrK8cg3QcJerv9lVUaPi7dJ8blCuhHAS9QBP587NyLcNZDJo5d0Ug6H32CrXPy0Iryd67TpM27GTTVTUWr1GMqReG9dw2U6etFJ9zqLm2im-O7xY7YT5oM9cJfcakw",
+     "token": "media:yry2KmYsZfrGALJPVDNtuX7V-dPRCw2jW1kpZjVqOzo3l5v0btvYK_8_tzqjNZ47eQ3IE5WxZmGrXOp3BR-gFIoAbaCLhOObYnWpu5YLgAykXIwdCWFxzgtbmpcF_XMV96UBpP_h4PMxrXC5zr7WkIg",
      "vivo": true
     },
     {
      "titulo": "4.6 - Manejo de valores por default",
      "duracion": "0001-01-01T00:06:16Z",
-     "token": "t7WUiJf6kT6LdPAbWhhk-CYOKYSR-hg3IeGBOBSVBIJvCkfA932nRM-X6veCCrPYhavdwwuuqWVydskbtIhSOCFtQm_Vd-3wXuHUob5yLnWICL_2i6kGJ6SPo0iXsZgzc9C22Ie5qU45QFWoyUvVx-c",
+     "token": "media:Zth9fn_oOz25xRMveZkon-TO-MbXWFxkMh31Su6uRAwH_EVo9fX9dx1X4inYOmWDy_xMWxMx7RuSDXimWjpliUzcG41GvrEiU6x4kZaJA2qRW7R9Qr9BBiIcuKFXZMDZRN8nT4vVueCCUi4jP06I68k",
      "vivo": true
     },
     {
      "titulo": "4.7 - Optimizando con la D.C OnPush",
      "duracion": "0001-01-01T00:06:05Z",
-     "token": "2qJrFLt1EXK2tq_rWp38leS2pJ5TEXDbeaBz3yK-exdT7SSONT05PPPv6khAAW6VjYQm1VE7FCkOT2pi8xC6IVG9LNiQCCrt5IiJcrZfdz4Q7So3jZBZ7ZdFxOkj9bvo5hBVIJhzb3DfvqlKUPE5V_0",
+     "token": "media:OJZksl9B4Y4oxTiL_KRL7KNyWpbxEMwPCN3-G9Nl-gUsTcy6rLg1x7jdBHAbHatNW0hqYYJUG4pUSXXW6qeyI4vj-xuLlAsIrjCxc_q3s6VaR44RYyMtyzrOMDuixaIfGFH95eOC7Jx0ldbYkV9GhRs",
      "vivo": true
     },
     {
      "titulo": "4.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:38Z",
-     "token": "wCfsIYVXZD9NaWxeZhXHkaquIuvLQGyFjZ20dW_xGc60j9E6p7F9bv5CStNXrcJjWOrf2HQ3JfOd3vD36yddIP_6a4D_60VAzO2iKvo5QYKhR5GJPe5sWPU9Pj97clqWz0LUR6AAeM5Ug4kqr-Cmuno",
+     "token": "media:Zi-ZzZTztQG30qKWyyY2WiSh_nWlcyd4UeaIMwvTseoMJLuG9hihjguTWo2x_aAxMmv4t8xY4iebwsJe_nuXSZ3h9s-O5FCJ2g0W_j1o786CdR8YG5Xj4Ux8Qf-fPNZdXrGy_jcJ6kv3FLZChIzxaOk",
      "vivo": true
     }
    ]
@@ -219,53 +219,54 @@
     {
      "titulo": "5.1 - Introducción al proyecto final",
      "duracion": "0001-01-01T00:06:37Z",
-     "token": "1gLLFK7vG4upWaAhJSCgQQd6Xb5xOTKn-UumSzrr9RSrgvS50bfDifXusrr9fn9pNJclLMKIlTlltTUeVI2ZqQ0fuSlLeTGlgV1j9J0DyGOlZ3f5FdwvUVZ78jVwV47BO2dR7kBEk4673Rrv4CC_of4",
+     "token": "media:JH0eEw4BZmRKgp-4m4vlYrhjh2UjxvOS8BpyDjVREWfvJ-qPk-rnBfD8yOD9qJB09nAKmhFTr7OcXdkqq3mfO-BZg_zPxcs8QYdTLRUj6Uqb0e9FOkO_Rjzvw-L1U_fUf3pLRkkVmwi-5gZBTgEHh7s",
      "vivo": true
     },
     {
      "titulo": "5.2 - Revisando el proceso de autenticación",
      "duracion": "0001-01-01T00:13:23Z",
-     "token": "D-PtgeEQOGNaXYhtgY_ULkNrMrRuhbB5H3TNrV5D3ZZVltXuTZ9uZoViQri6bRwbFv4dZtzpUM02Iu9a7hUOgjweM96aI5bibaECpH4xUTTYZ8aYsYSQxia6nkOhV7THKDQrdeGmmVd6rdsxqesa1hI",
+     "token": "media:_YpOK75A_CP-I0PIDk7Ua2oiWa88lpqM2X86e4X484GkzE9tb7vQ1ZoSUkZ5v2cQEVSos3nIbYeTNDJYDpwAmQ8xxGdR6Hh3NIouCpNcCh0sfDng9Pop0fNgtJ3ugy9lA1oGk4BnyLC2ECJVSD4CsxA",
      "vivo": true
     },
     {
      "titulo": "5.3 - Creando y usando un Authentication Store",
      "duracion": "0001-01-01T00:15:34Z",
-     "token": "wqC_oKDQseLw_erq06yy7SlMutcvSkx-ukH7qIxnEzEiTlYfpGn3q50WS8SV3lxXNJWH46ynQkGCDC-bIjdTpSIqyc48F57oF4u_QpDjFw8aC9hV_ES-tg5whMm-6WrxcyrO5y30OxaMymhaKWmg5kc",
+     "token": "media:c-uiXwCa8_ZxbK6795UFVNzRYpCMvr_VBvdLqGfHauXvZETNeh7w3oBV32Y9uCrNXkZx8XyspC7wxKigobTAUNndOBTmYu2TErSJ_oD8WA4uyNqURKme_e6ob6APC44iNbVE8z53NuFE3DKAME_yfFU",
      "vivo": true
     },
     {
      "titulo": "5.4 - Manejo de errores con un Info Error",
      "duracion": "0001-01-01T00:11:32Z",
-     "token": "dd6OERcOv9eR_enQyuAp6E_PxfJyfxg43fVahFsWutOcZ4rgEYB7v_t08ZAgABiX9xchah36GQqdHoOMvjpT1XDLke43eXWP0EPTS6cncOb3_KSQGJmQqBXNIK9uvkozkccYZh2_fbdgrQDjtsTGL8Q",
+     "token": "media:93Ih2ls10pyZ4fDY4cdTeJLG67RbwBMgXnwwZ8DbZ8JyaVyhqcWYYzQqz1hvu5Km1pp_4e_kGTBEjJ4UzGLxDQEYu1NPMPo8O2iHMLVnwgpJc_wO2SYfqn2-1fysFMcV7qWOoTg8ODYi8uC7w0fXCyI",
      "vivo": true
     },
     {
      "titulo": "5.5 - Optimización del componente Loader",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "Wube0PvQprrS_BUDKeIKnKaMTFlBhVdrSC3GpJqdzS7S54VY4djTqx8b-pcj_-gXAQORpDgCYEDvEw9RoknnkrIzjXLeqnzl8bctqLX4wCJOrNmIrAFrOh57oqlppAvcvBISz2ZD9tM9G6TIV3q_HYg",
+     "token": "media:emjzz-BWpRaAlp4xupljSqPxTdeGy_uhYxQtlZNdOyzVJsjwfsmVfY2nowHO1f6ISPjXF9z64Dw0NTtoITAjvNN99492CJlWUay9mjezrJ48GtlpsFmgSdZ3zefOs1q-ydBUD9wz3_RP-5prcSGoYTc",
      "vivo": true
     },
     {
      "titulo": "5.6 - Revisando el proceso del perfil",
      "duracion": "0001-01-01T00:05:05Z",
-     "token": "pFuIYuRghsg4BnZAKUQJ5zyDOBPqRHKNQEPTaniyrHCy5KvHPQMMIzWFoIQ5uSb1ZEtHzkN2zOwoCOHpyhLNr6kVjRYctsyA_Oo8dQqWNnhxjuc8suvVFebOMgY-D2jDPGBImOsu3WeEeIe2fsYiUL0",
+     "token": "media:-PYlUlkjX4lJ6B_yJ2yCZZSkrgjtwpkHWhOSPVfJr6A60oTduk3m-ZAiqJ0cLZWucv9x5HpmURIDP292BR7F6ulNXiY75qtR8ms3u072xfFVBYCLQWhWN5gozBf9Od1YZZ02KHD868PQ8fZyXUkrYPk",
      "vivo": true
     },
     {
      "titulo": "5.7 - Consumiendo los datos para el perfil",
      "duracion": "0001-01-01T00:16:07Z",
-     "token": "ocmu4bddtyxVWjiMMicJR7D_J6dtq6YbXqiJa6vvoeH0C7H5srMZ2qlHuJ5vYvp9URpoQiYsel48G7higaf0w96eepsYvYAPtwu3tfrEZdtd1xs4R_u0_f6p3ZHP-cOqAHyjLhPFa4UxE72K73RlRDY",
+     "token": "media:DvC0JYP4Ou77HOq019JaRV4YrJcI74ykfU2ftdcQxq3hI4DhuXDW6Tg099XYWnvvJGJMFQ61oWInOE0dtUcMe_MS-WSwAFSU8d4SOGM6jH43rwF_YlccycHjle_7VodeLJo1DPppuN2ib-zQfvTsCGk",
      "vivo": true
     },
     {
      "titulo": "5.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "aCfZua9ZkkzszKvfVRwCkXE4CO5vgy-KWKphFHC0IsmXsN6AkLg_Tax0AF-qf629r0UgNyanj1BVh-2VtK1L6_g8AnXxGs17XGKKM8CkdEAIBB3KJIqCvrYgxIafUJ0gPWGyDQkD2uahydxKXEumynw",
+     "token": "media:dM_cuU6Kks6GgM5j5PasO2j99KPX000maNrCfpNVW7YTGdTk-BCVwtWNHgzJyL1oXmMUYex6HyyzfZ8g5pD4Rm-yY_EhAwpuLyi_TIYDgfRYDB7_rChnj4a3bo-BZDrP0Aa7Fylx1OsZHZ4bWAo-HOc",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-11-12T11:53:33.867808Z"
+ "creado": "2024-11-12T11:53:33.867808Z",
+ "pendiente": false
 }

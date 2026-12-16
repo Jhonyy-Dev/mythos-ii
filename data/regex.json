@@ -13,25 +13,25 @@
     {
      "titulo": "1.1 - Bienvenida e introducción al curso",
      "duracion": "0001-01-01T00:05:42Z",
-     "token": "LmQwcxrcrOU7N4tAaMWjnBvxKatdRlti-czZ7Wyz4uJqdTDoWTv89oc03vRtCWwUg-yg-7qDf81OQ5rSvyJDjAqRJWoD5E3AZJkUj4n1kgYsCLT1YGXAlicrGZ0-jdr3y51Wohk",
+     "token": "media:rZzk3prM-DbognR6KXhNiL3Q0VJCUN4w7Xf8RlFOj6OigeNJe4QBGSPhgRRh3xr1IOG0_sy8DAn9Ek9CkVoSUpdXudL2o_9OxF2kx7tRYcfXbVuBkTlkrVlTUyn2LPRS6m15RXc",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué son las expresiones regulares y cuando usarlas?",
      "duracion": "0001-01-01T00:07:46Z",
-     "token": "Ix00K2ekWTZ8oijj2IcyJrDeAa6pfuYlENbZqXyPSD8YycO1KBv9sq7uunIhGWtPgVrMVl20PuxDwBB-4Ki07lTcw2HKsayh6AFSBxuxjyAzViBDMj4iLwc98KkK8EvR7sRfuyQ",
+     "token": "media:2g2n3qIhibCULP4NMBNYRV6NixcehIKJHg8xFPJK2LuhHq4tRjAflGqP7q_CX2FIL_YUuD0nZQLl8iZKMmwuwfThWvIN7_Zcw6349dvs4v5nfgPeBLZR9SS8daQ3WO6Amuc3I_8",
      "vivo": true
     },
     {
      "titulo": "1.3 - Conociendo los caracteres alfanuméricos - ASCII",
      "duracion": "0001-01-01T00:06:21Z",
-     "token": "iND4JXNgm-YIOcg12EmRsHV30TIGtc3qMCfIGHeSDJPWBQYSWnETM9sQBJ9AEOsQ-nXQInF1t3HXUlNJ8hcfGAFT_GLx4ZO591oKrhazXIZhl35oJUkjC6o4ulqYkM6bCOumI70",
+     "token": "media:YkviF1iOgqKqi8xzgH3MFL2zx2qxykIGMmPlRSixFB_F2thyz_UuNSjo3vfwtK0KoAdhIGEZkn-UIg4-Jjn1obiBM6E45DCsgXkJ36SOkBZEK3-0FFIYRojRzYdhrFFqEhJl06M",
      "vivo": true
     },
     {
      "titulo": "1.4 - Herramienta de trabajo Regexr",
      "duracion": "0001-01-01T00:02:34Z",
-     "token": "vebgCWadx4C2cIKu_Avmw0a2qrI5qVc1MGfxAzV1F1SWCvE8JcSX5dIq0tVrz-4LKohV0YLe32xFMb72ViER7OfcqbRfxuLhzZE-_Cbxq7by--w1beuTE-1wm0SUmEucDsF5VY8",
+     "token": "media:_nljmoB2I61NAvqIp-bIhaxBzwiiBXFbVUGznT11qenP-P0Yb8M-4IUwSnuxWDnKyQ96bXmuVbTz2btzZOf9aaDHLa1qk1RwgGG0IOEWOQiLZGf_d9Jmghc5DtQjQHmju4LfWjY",
      "vivo": true
     }
    ]
@@ -45,37 +45,37 @@
     {
      "titulo": "2.1 - Haciendo Match con DOT (.)",
      "duracion": "0001-01-01T00:08:33Z",
-     "token": "36ig79ueDWZq5jI00zfuz0UGUN2u7BkmAVkwJw88XYpgnTQI61U9u3_s82RlpZmI7uSe-K5jjh3iuyxQwf6pmmBnq6zpx9h7WYEdpBDC1poxePJVog3wlr5mmOrFsLOS3V0b2ug",
+     "token": "media:2owx_ODxu-v0d1bB6YDxbbPZzW0SPU1kOzBAYUNZr5JnvBTruLtGvmUCz_DSXt-ghcOkYM-JuM9Q3sRtikkcLtXHtfy8gnIh25HBeNXXVfKDswNnTpQb6SrmkWJ5f-jrsDzsn2s",
      "vivo": true
     },
     {
      "titulo": "2.2 - Filtrando caracteres",
      "duracion": "0001-01-01T00:08:42Z",
-     "token": "oU6jGqGc_sdQRR90c9Z_FA-kU5J7WrI3Z5-cUy1RUgupVB6x6V-8JSGA9Jz0BuEljMQf3doT_2z-lmxAgIrc-RH161fUOlkyPaScMxXAoTIQjHU_d9uzP1En1vtZcOB7t1g5Fd4",
+     "token": "media:qwkwaONNgqRSMuBXsPPltmrt-F37N__TcIJi3qajKpv51ZTq69lR1uhh8pmdhgpu1U43dXOl1sMrvk1qHmrUG81EvFRWfYNwecQG7yGCQLxgXt5zS8C4vpF61vVo7CSb3WX4AAs",
      "vivo": true
     },
     {
      "titulo": "2.3 - Filtrando números",
      "duracion": "0001-01-01T00:03:55Z",
-     "token": "W7yTH9Kkc-Dr3y_0k2hWIWwaSyW5w9ze6O2LNEGlKz11z1aAj5xSxI85A2BML-xvBJzJGVHidycTKF4_vdk8qrHX1CZp7zBMxmX1m2E5f69km52c7ljv9vaS45KmJp5yQwivF14",
+     "token": "media:APA8Z8LSlM3I6hOm0c11jo6vd9K_cDpYTo-4wbSvC4xBNQVNFjtGiZoNkqnY16cqDrbaemkr5sWUefcVGEMDEZAVi5k98jM4NThcEQVrU6bjwXUzeYeEPJGNuUJsyrliZAZoWJM",
      "vivo": true
     },
     {
      "titulo": "2.4 - Combinando los rangos",
      "duracion": "0001-01-01T00:02:28Z",
-     "token": "FjE1ZA3rTEOEhsW2miFKOh8g6DNDcXv49t90ZgIIqaCfsMC0e5eOiQnVug9OUjUvmDhKdiBix6Qs3HOQ_a2FPGz2aMgt7v9J21Xce4sy2R-4BIeeFK4zrUgQDfzVqtTic3gB4Gg",
+     "token": "media:0tf5bSVRzd8qob937ZqHLFegYkHQfueoJSBUsCkHAiDin5ETbGFzwyUUXNFEw0dFk3Xu8WO14a2UMT2XgpSaAWFa-vQEaUsg781WlGriObHq86WeV1G9ZkSO1De81m77QywLLS8",
      "vivo": true
     },
     {
      "titulo": "2.5 - Escapando caracteres",
      "duracion": "0001-01-01T00:02:52Z",
-     "token": "Z5w9Mop_z1Il1vbGnKaRAs9_zem0MQvzsdjCrwaRa5YlTbAAqbPmjmhLRt4LPt7llMcV5NhDJwXxn334Yay71tcCsRX3c-XOOBUHsvgAz71QHasLypG1FNXt0HBhfXH9hl-I8UA",
+     "token": "media:NXvCfa5rlmGTpw7d4VJQQUC3JlSnxoMrachEvGb8pQPo2m2x4p5S2GnZWIU-0_w2uCFlz6xlwPpAX_Rqguha1Ix4lazedsPow_I84y3GS5RC9EEtuPpQeayrGRoOtsX9xCL59ck",
      "vivo": true
     },
     {
      "titulo": "2.6 - Mi primera expresión regular",
      "duracion": "0001-01-01T00:04:12Z",
-     "token": "jH9nEku8Ghr9Tkf68eTWPwUK9KDhfysi46cWlBLWImHVgA-3J4UQZi23k-fxXlEtn5E1DSa4ETuXtBC1cp3WB3HELQ2ceXyA1JsX28_nwrmi_HiHtcE9m1zcrKTDU4JqNkl4-yc",
+     "token": "media:7VL2Zykv1-zbXQG4r9VVwDrfhQyhjy0xS5QceV6B-iPll3q-NDGuDYpbOhgymCmCfEUIMyNfMY0HNB_TB11zWPWcncwgBsY_xXy8rH3hTjhsrWeDTkRKADXkuwvx-nkjzEZa3hE",
      "vivo": true
     }
    ]
@@ -89,25 +89,25 @@
     {
      "titulo": "3.1 - Introducción a delimitadores",
      "duracion": "0001-01-01T00:04:05Z",
-     "token": "_jH9EDH3Ag4dFhU6lkaGOQsqoi9dh2G3nVhhaSun7UgSNxqcwbSsjzIFXBnU0bjRKQ3WKH2ogfTAHiNRgp-oCOPGAtDcuPxdaJNqh8sREw_TPMtrvGvjBv5DRHTa3YSbvG7fIq0",
+     "token": "media:pQopLrgmiqgu0xAwTDoQ30wKrBxFz819FsX08rqy0Pe4YD6JsSSYStagHetUUOcSAxdUBWmdxu3v3AFZa5QqzYRIM-j-oqW8FdY6KoNtFuq5MsUYCqtcQuO2oF8hTPDbpzYjtNU",
      "vivo": true
     },
     {
      "titulo": "3.2 - Conociendo los delimitadores",
      "duracion": "0001-01-01T00:10:46Z",
-     "token": "iaidgs3JbXW1QBNmP1OTmXpg8oeMTQwiWPhOkVPHWV45RYXxsEmhv4j6tIctJHUQ8Yki1Ux_d75nhJFGyqN4lcJNzAhfwTyYdFCIFY23aLOj73ItHtPf3KxsF5uuM5DoN7lywGA",
+     "token": "media:6bkddHVo-pd8mkrL50RFRRUpx0TQnTpNYG9bsBCeENiubhsnJimqHak-RRqVG9M-jKPNyZtkqcc6iZn3z6SKCe05HK1oqLupoC232gwzOUjtxTNebT3cbaiNK-T4Tc5hKlwfWE0",
      "vivo": true
     },
     {
      "titulo": "3.3 - Limitando nuestras búsquedas",
      "duracion": "0001-01-01T00:08:44Z",
-     "token": "tgvHC2bBpLO9L3t8hSUBXrBrJX1iwgxYuzYubZwg2V8aFdRTSr4cWiqLB8hnRnQxHBqqFk2mBEFC5mNhHykWBQArPJxl5JQhvHBOAps0LmeaUuJPcO5SdCVm_eCiPgHtfdZnK_4",
+     "token": "media:FUJaavWNV5l3w_xbkAMBA5FRlQYS1fdAaUr-KsjNwphYGvtjy6tqh2BPpqPvbfmoCHM6UvivFfGDotovF1LEUObt6AcqlbGcnYEpR9RjmiwG6Ni9zdoIXdgN0uA1jMtu0iICY64",
      "vivo": true
     },
     {
      "titulo": "3.4 - La negación",
      "duracion": "0001-01-01T00:03:57Z",
-     "token": "55MIK4SdW_POVeazyTmVM3zcmogG7j4ZtAHck9FvY2TF37ue2mNj8Sk85zNL7o7ucTF0GMYNVtXuhjqCdMDg5bYLOamWom1SlTn4Ap7oPcqQ295KIs61z4fTYkpU7-rL8VfNChE",
+     "token": "media:BWi1TTF35jfR7kzv1bKv0ZIxquVjqeqJjCidBz6X6zBPJXl65yk_ofJ4NcgJm9UV7Pn0pCurViyQcdf7TAVVQcUI3jDYET1ZyxsP2RkGMj-v8tlNLXLvylypaiUO9DFLsgUgabM",
      "vivo": true
     }
    ]
@@ -121,29 +121,30 @@
     {
      "titulo": "4.1 - Principio y final de la cadena",
      "duracion": "0001-01-01T00:10:41Z",
-     "token": "zOnvhOTcKkLPySYF_Rdwxbn5clfz92HbhmdfhT68JQX4yUuaZ0zk6QSXeMAYNvGF0RH8GWjXuZsqRxYpZ5eaUdB8dncfpIRwbVPTx41aYn2u8ftW9YtraxLjN_QIw5LGQ1ypXrw",
+     "token": "media:T7mxw1URhFWDRqYt6DCj2pgBfJmM_JAczROcY6u5NdZZxZcmktEnvbMIB2BnUa1Zdg5EED9hNb3pkdd7BSmr7hZr_zU2rqarnBO73orOuqJgFKALJgDmxf5xCy6zBbUhZyhn-7k",
      "vivo": true
     },
     {
      "titulo": "4.2 - Match de teléfonos",
      "duracion": "0001-01-01T00:05:25Z",
-     "token": "jzYZF5MBJqrWS_rPJogcWpbCOyZV4yL9RXUcQZnsmM37xyBcarVAiTt35RvnSz4qvf5ukFCKq3EeKPTu6bVBsMvOrTV05pvyUlPpyyKuoC-Qc0ZYPJcU3TW2FODigSN26lPKvlY",
+     "token": "media:dwEKxOcz8DoYrH16cKgWCvdMajndOYgyAAmpzyYDlS7YL_by7USJ28UPDCcnuCO269GWtYN5BOF-pxgJUdk--VvKjiw30Nu6GEqZQknuS1DnKRunHSC6BDFAJsekxz9M6wD2uLE",
      "vivo": true
     },
     {
      "titulo": "4.3 - Match de URL",
      "duracion": "0001-01-01T00:03:48Z",
-     "token": "_jvp_OZRR3ZSkJyY3ExE7ljyFyl0vJJ3bob28oL573rtEyrgKerK_y5AM6Gx2Sd5TIeC19_DnAdxVKhN7-YRpDdt2GYVGJXPC_pqpwzjLm946F5PaozvArt5uDgGolqAX3cjsI8",
+     "token": "media:I7om02BjiVulX_UwlB1hFwZvoMqzaNt9CCImeGLTXA1qOge8kMc1v_kprvRaiGWmE4G_1AnO8uUfTkeQpDqJmqEJaW-T3Dc5dCJ_uqQmDK--HE-7oTG2sdeAXyAWHc9kpfKOH0E",
      "vivo": true
     },
     {
      "titulo": "4.4 Conclusiones y fin del curso",
      "duracion": "0001-01-01T00:01:15Z",
-     "token": "h3-whv2e694zqw2mpVtX1_ofy-aqcvbSDYVheIG3Izeq7EJUrcY4H_uNv6ck3UjXH_1lkOX0ntfJUj8mvlqJBx3QckrdMtN7c9953gU7CnnS_g0WFA7yvDXYYXfu0viAYjaCehA",
+     "token": "media:KTFspHVjd5nqAOf3ebrCevPd4ulnh58NSiGMwP9pL6i3jojYy5RGsOGPeaJx16MTYkK1qgZn75TIMdXvc29oc1qH1h7muKUt9opMkVMUEkL2XItTfSssVsxs-xjqu8ZK3Q13H6M",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-01-15T17:45:35.998991Z"
+ "creado": "2021-01-15T17:45:35.998991Z",
+ "pendiente": false
 }

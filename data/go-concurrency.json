@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:01:20Z",
-     "token": "2qsvGISCgO1QGx5OwP_sAP47WhVR3oLERChSVEQaMmWUMwcYruT7E3H8KjN7fvvp4Bu4EmLr88xdEgc_1dFZQRiXW0Gu8R4kRxOC8UblXUHyZWGU3IRyBmKJS0X2diMK6zQBasOmyzyGmqh3UxI",
+     "token": "media:JXYY5xgBOsK4kQaIscjtt1089Fqta8QqjPr95ajYfFju2MnzJiDFKpYlXA3tghcPk-4UCule8nhJt7x8eO0SlaqdNr-V9iQyQpFKyGcyMjEgmnbF1w2nzHi3Co20njYWPXAzsn84iZLuePYC7wc",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es la concurrencia y qué es el paralelismo?",
      "duracion": "0001-01-01T00:06:38Z",
-     "token": "j7uAalLTuJN3tNgD6NRLrbk9ZQTb3k3GRatBQbHMVuN1nO3NPnEg9_Luk9w5fOi48KFDH_LxsSe8jDxdzEE3e_w2ks5MlDJld5GcaYEo00sPYD9S8K7bdPBX1PO4kfvYz28B6IywjR2M5ShssJ0",
+     "token": "media:LOYgq4arkWRorfKFZ0SWDhzU_k_jqYUHI-kMT2hCGQTW8CMqqSJQz7wkMxyPtjVUAcHtQ1cNFsG5Cq4XnwJQXIs5FQ0Gebb6uTrVcpyBZUadTX8Pt8E-SMYFo1zAHUEK79ItVFr3PbNlxRQQGFQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - ¿Qué son las gorutinas? y el modelo \"fork-join\"",
      "duracion": "0001-01-01T00:12:59Z",
-     "token": "DkAv3z1YD02xcHBqRfRijy_xSq6zUcVMJp5sthOLAIWd58t_N21yLVgMofPHD9KBfk94FtYfYzbYesibo-efpj9wg4Zp9Bmw0psN3wLBzkrGbfIeodQf1J-L_DdLCBTmMg3PZXhqd3xnoYPJTgQ",
+     "token": "media:-pX_ssGUePMTynBixCwlFXxwo0CAOwgYBPZ-HG7J9z5yJZBvfpA5cKm6f9QgiipVefFLGVh9JpMNkEL9w3Ip3mLmaV4iS2ocsjglT889xrXiHAKTobmmXgd7hzl6wCKJgx3VZTCSFzHPYLU4uAE",
      "vivo": true
     },
     {
      "titulo": "1.4 - Dos enfoques para trabajar con concurrencia",
      "duracion": "0001-01-01T00:04:02Z",
-     "token": "YR-dDSjDPB9wqps53BUHdyiu2wKcIN-S8E5cXqjVRMkJFfGL9VZsDphiCzzPqEoZ1zjzZ2cjPv6oHKlOlFCGA52aZJFOmHouVEawo7q2mr48bNB39lnUlYeyo0ok9GVJngeLCplvAJmgAEOFE6Q",
+     "token": "media:yWRnBRc7EQf_yGVtDQccw7GrcXCtWoNQJYFD_z9Uz5DFBewcg5SUUbH-IS48MP0dLup3-7YFN6GaueAOXwo8qPnu-4JkUMOreQjR9YkmrcbUl7LA1ieg2AvOvKa4D163B86CCp2f6eqOOoef47Q",
      "vivo": true
     },
     {
      "titulo": "1.5 - Problemas de concurrencia: data race",
      "duracion": "0001-01-01T00:05:05Z",
-     "token": "81ScyqUfLE0WM8a9ujJ2j4iNgMeOYOtbft2vbINWdDKxPZ7mdEXJFkFuV50mUuXBQNnAJHvFWkUbMfow2SodEQRbeml_-iEJEJVojl8at8VnsxkPOe8ecJYI9EHDP_ACzrLXYBcZciB3qG3o0wQ",
+     "token": "media:wWqCJsyIGqiBeTzfs4z0nHhhNYBXbz6YXYjecvNHD3ZhbdHvNbo9u9InuFwD5GkXsverxBJyGf_g56kc4yN1le8SNxJZ9iwcwu8HzAYt1a4sUL4EOItt-JjTaFlCeZTcwAL9F05qXMNigkRj48U",
      "vivo": true
     },
     {
      "titulo": "1.6 - Problemas de concurrencia: race condition",
      "duracion": "0001-01-01T00:11:50Z",
-     "token": "bRAgJGG7tsO8Z3OlYd4V_rg3bNYHdd5Hpb4CYz7hbGy8CiFWhPk7PzbYgozMr6l3clCTL4tIWSF-fWJ2g0oyIpG7ZcKolcu78QhZr6GOtKf9UF5uoem8Hbd9oFuscFWVc2F83p1H_HuPMmfKL4k",
+     "token": "media:FhR8ojBERaUvRSblAx3xsAq6-5xDvlNa2Fyi0NuF-nZ9TyDvrbCzhtuYvmugF9QW_2y37JWrp8uZafDrDwwVG36TkWC5erDgMdF9tZRyfze1WfqSvrtNBiNCytKHQp2ahYGjltpv9VjPnB9SsL4",
      "vivo": true
     },
     {
      "titulo": "1.7 - Problemas de concurrencia: deadlock",
      "duracion": "0001-01-01T00:04:42Z",
-     "token": "MJyHyIhAMMpTpRvIoyXzbOY1OjfuHgrHs98-YJUkjW-vOG27aFlMGTNBr1wjpZLqOwrH46x0kObak-BW8t2m3bqhkFCanwJ5By0Enyy08CoeGna7xvEpTIE9e3ZYsm73bR31NGhf4kQIFTXn1uQ",
+     "token": "media:-y79Wu1r_gj8zNKjmaf67d-68Ooi658iqm-V29pZ_fDKuCOEnKw7x__9roR5oY8U-nYP-oAeUtPZeQpjQbWsa7WKU0eFoqRB7V2MpuBiNG__d4GmdghsgNDzU5mEEM8VzFwTrtUXi-zWgt-1Bd0",
      "vivo": true
     },
     {
      "titulo": "1.8 - Problemas de concurrencia: livelock",
      "duracion": "0001-01-01T00:09:13Z",
-     "token": "BFkqhuKxPonBvp7oOd6UiC5p-AhFhtDNM2p8r9JKiJh4NXTnU0zpSwjuTR21bMWL31aXfiDF9WY4-ZvToazcUyGDp6jTbzLb7g3qPKxrfUHu-rBw7OEXA0Z0D8bvSO1awmGwblANgmUFVi56yBY",
+     "token": "media:XRuqy2LMl9EzRzSUFsaGl5v7SKWELLXd8H38ZczMcohSG8WPfyB-hguvOvssXzMgnyy6NwHdAkIHSH7jm_CmKFmMU2q8yT0PqNFNkVG0VJmk9w1UmBcqcZDY-gMCbiC4fMH6SeodumrdgjgAaBE",
      "vivo": true
     },
     {
      "titulo": "1.9 - Starvation",
      "duracion": "0001-01-01T00:04:09Z",
-     "token": "6e6R7-8P2cMVgZ9BInHGH1DG5jPtV-GNbEP6hzjCojOv4cZ7rbN1DlkdKYyU73pIIyKyhLHk68YCj5Di2lMgigfHIIRrMIBz6U8StSlBpq80svg3Xn1vdwMijjfG94AVj9TAVqZLcaU2HOH1iVI",
+     "token": "media:sTrn4Tmb-EmMLiGjSEYSerHzh1anxzuV9IbKlcj-0Y_74HYSxpmIyXU5fAkX23qJsVeWOcschdZAJu7Y2YquxTAcfw153kCcHpvm-_YvW_kkX_0cNUXlmrZ7-WYfPzgid8EtCZL-ovgGBVM2EjY",
      "vivo": true
     },
     {
      "titulo": "1.10 - Demo del proyecto final",
      "duracion": "0001-01-01T00:00:51Z",
-     "token": "D4aQyrWBGJmcroHUn67bHqeupZylfyJ8TZMJq7iN7yH75mJpyfV7LKszZyTav6IbKBFCyj8RhiF5sfo-ItmD1lHco2KuM_J_WB6fUU-2FSaZjRJZ9HAJqSISqfyA_qyRcqkd7QEiqBQzWoYWAiY",
+     "token": "media:N7Zj8K_ftuWdWHrpm6XJix68T4BTcdchHNyvlM1jkCbRHg0CjKexIzTag_xHlNhrvj8A7yvJieuMT8El7xSvCeRhsZpuQjMFt2qyymMN_pH5ht-ssS2-wpFL-2B7iseTx2KaqAzIIclguCL32S0",
      "vivo": true
     }
    ]
@@ -81,25 +81,25 @@
     {
      "titulo": "2.1 - Introducción al paquete sync",
      "duracion": "0001-01-01T00:01:05Z",
-     "token": "46pBIfrSSJUiZRrerDzrLEmM0g2fqPe1uT5CT88JbkNQ4QT0060ieZncaLQolr_zg_AsBvCcvYRgEZoUu6qZHNS439j4FCbjJcAxfE-pgqWLlAGC4P9VGAEXDu1wXe334I6go3YPCC7aY6-RLMU",
+     "token": "media:mztJbeTov-Gm9ii0PaQSKHxsewKkKkRigWV6n-sxuPLOuuYGaCsQ1LRhR10uPlNiceEi3RBtkl2-Lqy84lDopVTZ2cMB76kf4cRx09GlS0Dj4aJ2NR3v40HlI7AvFW2P7K_C1KwVA9r5-IFkMq0",
      "vivo": true
     },
     {
      "titulo": "2.2 - Esperando a que las gorutinas terminen (sync.WaitGroup)",
      "duracion": "0001-01-01T00:14:33Z",
-     "token": "xLTnREKYgJmwkNBc7UCYykzQE4lMMDZ20l86dLl8LVOjE3Qetic15-EplnNRIP8eY74hq4GUGaA6T4OzXEEAOQJH8Z59ryc47YOy-xORuq8anoZ4iu3SCvS8Q-hyxq6Ioue81DrUl8m5imULwQg",
+     "token": "media:T6IjDA-1doAQoWACzpSTRawI_DnQQdhG2f_ZgH3VcIRE03_rL1OMR6C04U90LYvrYqmtC4S7jam5RVlFKp49Bx_q0ARhadYBVS7_brmFhPSW9vUZEGC6IxecS_1delDcl7ymEYyJIB-aPm1QGQM",
      "vivo": true
     },
     {
      "titulo": "2.3 - Exclusión Mutua (sync.Mutex)",
      "duracion": "0001-01-01T00:11:21Z",
-     "token": "A3npZ6lDQ1eIuwkGNV4tBxryjGAiA-fUfo6WiRzK9FlXa_i8XTpQSKNr1AILwcaxVtIPgd_Ilbpl-FkdWkgDfh8jvkEz-_uXXfJYKO0K6QxuCRiiRuuuRZ3JV1L7uGZunhEffEaMQhJZ6dPDix4",
+     "token": "media:bRSHGv1D2xKOVUTfRylwnZvgCSd0HdMS0kURZQX5b5sl8jlOQDpjmOtzAYWerytbQ5aW8ZTOSR2vtnsMexzdkmb4UwVTu6laZ9uR5JLubLfRgAiWypgxprG2NMg5baeV9ot6rpaC1JpqHAoTy0M",
      "vivo": true
     },
     {
      "titulo": "2.4 - Usando el \"Data Race Detector\" para solucionar problemas comunes de carreras de datos",
      "duracion": "0001-01-01T00:19:47Z",
-     "token": "KWpthJ6QM3qOXQLOfWYMdw7ekDy4rddBiwDmMqougn0aP0ontf4YrfbPf4PX5x6-pffpaOVzXLh7UM6OyVjtIY6zPx6kjIox-hHYDpLAgsr5rG0cLGjwUHVKpLghjV5jMAPPTJZUUIhrG67we5M",
+     "token": "media:GSBwzGphmzB8RRWydXyPHE6Prsh-nMapZUDLAF4cPGqhD_guZKotOb7pYTlqZK5H7xGoEoU8_CSdlayOk1XMaosNHgBK2m_w047pDuKSosyk9YNmJkTJ1BAW6apQvEeJy9o70z8w5nhkFg-0JQ4",
      "vivo": true
     }
    ]
@@ -113,31 +113,31 @@
     {
      "titulo": "3.1 - El modelo CSP",
      "duracion": "0001-01-01T00:02:05Z",
-     "token": "SdNSPO4USXRHfuSBvQ8g5hsUi5eFaGuqdIidwE06d75oOuzGaCsDyvJOBKAmybT02hsXJsk1AC5GcIn_yOxHixY7wR21AYpqMD4ICARn2LE85JQmC0fYjjnWrR5ImEHBdArHO78qILgFvDoMWo0",
+     "token": "media:B_rCh2ZnJYcuP7isl951dtnDAKCh20sVEu9lDFy_9gnSHPgCKpNqtj41ojS5f6vM8Y3raajrrcKqwbswGxurmmqAdp8WSznUnfLA_s0PRUidhzs_Mk3tUebLu1Kh3KP8w4Jis9AJND9LPyNx4ws",
      "vivo": true
     },
     {
      "titulo": "3.2 - Canales",
      "duracion": "0001-01-01T00:07:37Z",
-     "token": "frtO0lsXIC8Lfb0Kl6rkwo4lKhVUK5N7cvWQd7_mKrFJIaArzlp5uaAR7y1pQutTtQ1NtIjElHiUhqCjWDjDrqPOTV8C8BbG01_8j601XFAw1oK9DDnxnytP3SpzEAHoaFGtEY7QL1XDMQuqCQ0",
+     "token": "media:r6mWNm28dQbi_4ZMYl3YzukJHH3o7HgnvneQLYMXpSxDO74vasGO9_ZfgBd4uPN3u2ZONWtWaz2MOyWM7RECdp4P0P4Q4NOBZSbE1oi8YyYEOCzLcsywsTVKulU31XB_tbVjizjhkSFteFmNOgs",
      "vivo": true
     },
     {
      "titulo": "3.3 - Los canales deben tener un único sentido (Canales unidireccionales)",
      "duracion": "0001-01-01T00:06:38Z",
-     "token": "y5u9GU6RBQ5QJevoYVSb4QGCtIADDpxhNPAKQPTAFQ8KAgMUok-5CX1AA-aHsyU9VKfQEp57nFXGsUIwOh2_7Ut-n-rWHxPhz-grJAPlbn3TWAwwNX9xUVEj4kpGYVIf-u3gHou-NnxO_EwOwoU",
+     "token": "media:Z0bBKw9hlRr6M4QVNxgih2dz2b0Lz4KueXHOCOUrt1PHoSfLWeNFWrfamCGy_JOV105Ro0VfrTSERQlMDLvNVhi4YR8zj3jzfjsjbTcjtl1vQw2KT539-BMok2J8NWscnXpFXt4U4mSxzDSQPWU",
      "vivo": true
     },
     {
      "titulo": "3.4 - Enviar y recibir múltiples datos en un canal (Buffers)",
      "duracion": "0001-01-01T00:11:18Z",
-     "token": "6DQVn99TL4h2HMhbbbWKm4GX1dMHnLpmRVQdF6CQoV3tgd5Z6qWxG0eGliT2T1a0mAejrw_f1efjCDu6AMz4oIl4RmnYLiz90023Yfo2it0ungcpPC5WwwxIgswDqRprpdnbP2ZUy9umX4wBN00",
+     "token": "media:lUvePlSNM6g103NbhWDCo3SxRtL1cPck2BXChozWBzGI0_p0s_i91LNZLbkg__nsnYL0N1e8FD0Cn0phrH8_KghSEhT7XcuPBbPUymcQLJwFq2c930qc2wr1p2Y8OvrH2RHL6Lmj34foPpRL5-E",
      "vivo": true
     },
     {
      "titulo": "3.5 - Refactorizar nuestros ejemplos de concurrencia tradicional utilizando canales ",
      "duracion": "0001-01-01T00:16:43Z",
-     "token": "N5e5QD6N4mQMX-eXIH3WobNVeTSXvgARRSi9a1OyzknGUGtiQoc6oaGRA9FUUziFeFLp7d_fto5uVK4W1KQUmMLrl5JoOYq34U3EDcZqFuLdZd11FuT8qdF2APfRhwJhFExBtcHw3mCLzJf1qNA",
+     "token": "media:jggEoqnEiLF9lGeQv0N439x_z0pMWIOch-Z8-hHrkw4IY9WjX_tbaGA7p-dQKDUCaACvhuDYTXQkDT-T52_LUUatIsWZCdqUPzVAJR17vZP1KcsrNNDmlUZTcuRvu6sQ65EeqfOGe1jwWVw1GIU",
      "vivo": true
     }
    ]
@@ -151,25 +151,25 @@
     {
      "titulo": "4.1 - Terminar la comunicación cerrando el canal",
      "duracion": "0001-01-01T00:05:12Z",
-     "token": "euPX9Y5rNGc7K27ObxqLCySBlF8hKC_Ct_VQtSRdpjzT9L8t1-Ar_DbFlIP6VueQRyRSUpJ7bEPlLPCjyUQbpslOB41XeYtKAGbX66eMI7bmoCQEBPxhoK4yA2Xr2Rfn2SMh9bXmGvGE1d93MXA",
+     "token": "media:XLMw54nBYdSBcP7koZ9BQT6YkbF3ZREuiSkow_5Q3Gnb9my_0mUEi7BSRo0-wrU4Yt9UonYD5O-zLXsPltzDV4h_JxGnPnjTOv4UZKmx-9L7QRGlz0xld3uy7o22Vq0iYmOX63wR9_u-OzlSfl8",
      "vivo": true
     },
     {
      "titulo": "4.2 - Escuchar repetidamente datos del canal con for range",
      "duracion": "0001-01-01T00:01:37Z",
-     "token": "Hc-qwKnAgVCIu8iMnwFX23aBQhXXFhhINOYgFpliSAYTxHnhgAmb25heShTV5mj9XyKREOvSPb6Jg0lChhEbjI85nwSgGfx0l6iPp5cUEMu3hP6_WrWb8n-1URBZbvyqVj7-aEU9Zm_aRl2Rx0I",
+     "token": "media:bVbo8ydx04VTSF_ZftTgQdblnNUGjcGvB1P29SaSd155ckkznfVvq-1AmW_NR6oLhlY_j6KKpOjFfi_k4-8FkgkYrnKKtyd-unxuZ_beZWkxmt1ECtab5D7iqYA1k3HB4WXKUI7DAPzGvYTlvDQ",
      "vivo": true
     },
     {
      "titulo": "4.3 - Múltiples operaciones de comunicación con la sentencia select",
      "duracion": "0001-01-01T00:06:49Z",
-     "token": "rzyHATgKWlO9_KskKnQkSv7B1Ys44sw1V0ABfU1tjJkjYzxDWJbaDZ5bn2Gtrn3YTqjipA_q85IFUe9J5Mfl6l-vmSr197jK88RFtUfCYFT0xQDMldaEoOo_GlsFKWSqxPeWvMan3uVeM65zGfk",
+     "token": "media:ptezb1Hg11x7SwGJUrVPbZOWlZpaqfqUovN4dltf3hjarMB6i06iiFyPj9gzqEPAWnZnlVDnDMLH4r2Y8MuzXUrsxWcrs4GZWb2PLO51z5W82_CBTmH6ApijRAC_zUjoKNnQBBcssJ43qn6QfiU",
      "vivo": true
     },
     {
      "titulo": "4.4 - Cancelación explicita para detener las goroutinas (done)",
      "duracion": "0001-01-01T00:05:36Z",
-     "token": "8qdA1_FnQbiZqu3l5DhKymenOrPR7askdb1MU3DnX0LbKVsivwNHlEMD8CFODj2BYvOMShoM2zpA0KTpNyLgznsI5T9wVatUDDdrfRWrrQxnzC2jP6HleL6_zjxD9EPk-42Lwk1IFAytWEPQYJk",
+     "token": "media:DQ0ECHiLdgXGz8l-_B4AioSkyjszoCpIe7TsCKrsLgtNrDEWWYb4IDv2BDsBAZ9CTgAP-6ziY99rXWweos-Y-72FE0ufC00zazs7bNCWqMkY3Xm-qnlxaBYFhb_-qh_DknLz3zEZR9r56m_datY",
      "vivo": true
     }
    ]
@@ -183,47 +183,48 @@
     {
      "titulo": "5.1 - Revisando el frontend del EDWhatsApp",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": "HLIsWHCval1PP5lRHigQRkbRfhxJsJMy72ig0t6fFxMloUL995sLWrn0Wj10mgUIOljG7_t6BGNZUwy6t90mt-tqhwEGf-WQiKjhAjyyukvrIIqaaAEO-uAnGF15IER_53t4djOYp8HF838Mwu8",
+     "token": "media:Z5pHoWA1biaQ-D_VjB3VPQ0e0A9uQy2aNr8ELwnMNONcKlx6Dgi_wkf0I7bNKtMeI59UHwawEVd0GXUNzNUIZThGfMICGsatnTHGOQ1vCNCadq_YjNlFZSMCxXhEBPs-6bvS0jnG8UFWOzQMyjc",
      "vivo": true
     },
     {
      "titulo": "5.2 - Estructura de nuestro proyecto",
      "duracion": "0001-01-01T00:13:11Z",
-     "token": "6WQdMzTx1KahMzkSI__NhXJ1Y8IH3rLG7xOF68sOn8tBIiJCNujaa6pJw7RJuRUVz4QvW-BiNOyl4_Qxu7JLzPLh9XXRmCyzOkn1uTId1WLxfCLgJ1mIlhMlOM-nER0lAWj-PMn3rGdblazZ8PU",
+     "token": "media:8_8stCWAH0pMsUOdp1k8pvWvHYdoWxu5iymIEmTAamDw2tCSM9ijo4ahvS0JRNNI1wAL4uWGnp9UaCu6AbKr072gmZOcaFHqnX5ng7LfUKB6DfeFrVmIsJsEXFWr5MVG3Qw6G2-Jngzpb1aOLag",
      "vivo": true
     },
     {
      "titulo": "5.3 - Creando la estructura base y el handler del websocket",
      "duracion": "0001-01-01T00:21:53Z",
-     "token": "EMZVb6zD7D8TUkTbEOP_YS00M37I91xFmWz1KC3G3g5g1kQ3PDqljfZBPLZIUEJA1UEHvRKXFOipZSU-ObnibUhSOW8b0Bi6G5VFua09K4siIs64lsQd881FOLbTnFELDA1DDTXjNxBB9_ZNPUI",
+     "token": "media:HAo93Vi_gRJiCQ6EmUBmH8FYk59zVyftw5zqIkLP6W3HkpkoAbTeWI_OgJyQB7idlRAwQNwKJDBulJA63q8LKwFEQ2-AMacE4rTOEtjGJUNwayQrXMp03mstzKAx8V6jRu_FryX4keMidxP7vf8",
      "vivo": true
     },
     {
      "titulo": "5.4 - Gestionando la comunicación con el Hub",
      "duracion": "0001-01-01T00:17:18Z",
-     "token": "bhTN4zqke4HS95rV6QisH5KXoqOJezwHQN1xbfN9_UYoYrGl_x9m5ZhUtci_jF23xw1q8RtM1LXarAb-0b-_fegKVfIuKBcsBfqHF5bVKqsJeRU_0cnbRVZK8reEJRwQ7tVLakWrXNXBaX3MN0Y",
+     "token": "media:NNRlIL28jan8YkufUlIJ3G0a4t0_k1lPxS18zkeY3Vpm_lAONgKzpXsv6O10dirRO8xwdnnYQ0o_dzb5TBhYYa4scfLTmW9g6z5Wwt5XR0oLcAmKcj1Ht5sondFLqPYqvEjxy3W7YF9t31zkFT4",
      "vivo": true
     },
     {
      "titulo": "5.5 - Leyendo y escribiendo mensajes",
      "duracion": "0001-01-01T00:22:40Z",
-     "token": "uVi14s3WXy9OOBcr-0ACQHd0muhoUrNuVP-PQPugOGhh_o_xGwN339SUAMAmMZtMAQlfAks5BAk45-2Zk2WSlT3CpgqvdrFhEcvwvFlaPac2giuxBPdHB9I5886KH5NpS2FWiHoyqtrxBq0NlLE",
+     "token": "media:bjyo_8_FU1WhC602YCwcDldVZZG_I1FjfzXplubdj9eSTnI-loHox4Vz2AjB3nvNrXMh1FmE-g6g7JDO02GdtPqWjogCMemzl_nYIy6VNJ2de379f6xyFySCMPGxLJCHSYTNOGOUsPT5T6ZdBoQ",
      "vivo": true
     },
     {
      "titulo": "5.6 - Configurando el ping-pong del websocket",
      "duracion": "0001-01-01T00:09:33Z",
-     "token": "udxEZYSkhq5GlshNI0PTAvrsQ1lISNPULB-b0tMRasmqeI1MAgXpKLkVSL84XSokn7zjbtVBPdBC8rzlfjVB7Wvu-r84cR7OwuxWYitWIk9pfgTBk2ZthW9dcxgYZolorfqllA9dvF7V7sHZ0P8",
+     "token": "media:g1KHxcophdSpvRAq0R9Z_Uly8Joo3gCVxaAJQOkJU8RerKvDbLCeMK4nvukL9J1nzccQcwaOsWD4Ia1Sh0ZgRGygrAYDGXhj848A-qaJmamydeQHPsO-EXReMVocdNOWUXRxONNQ-AcRBE2klPw",
      "vivo": true
     },
     {
      "titulo": "5.7 - Despedida",
      "duracion": "0001-01-01T00:00:37Z",
-     "token": "iFXqhltP_kxRUHDYC3urgMdFzmbEDFtfe0Gbmsk3_x_AXcHC5JIEIqAlhXfPa6LwQNTlA1xF5oizxzO2gS30YF02fXNbL2iVx9EHG86pIh8DZsQYd3ALXfTg8bwjJvvcuUAS-XcfHIDCB0g1GRY",
+     "token": "media:AjiMj6-gIOTzacAK5bKGAEoh92AGsZssWhCf0e0I-yyoF_7vYfcCJUVax0GK6Ft-mdlIF1BKM-4XDE1SeGgv3YgYvFRUxfvXNcUgLU3yvaTMc2wTvNTbLWmBzDnMZU5qOEcHHoIbyXTxRVw6m0Y",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-05-31T16:21:17.787663Z"
+ "creado": "2021-05-31T16:21:17.787663Z",
+ "pendiente": false
 }

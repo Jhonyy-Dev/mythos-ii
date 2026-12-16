@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida e Introducción",
      "duracion": "0001-01-01T00:02:42Z",
-     "token": "edmCLylDND7dPxL1sRxrxy2dXdljLZldubnEHOQr3NpX3d3nkvR69FvaDQa5v5zAuMdSZpdNTqSxIQ0hgPHvADY6BRocfqviwdhs4Cz9Eh47nJGb7T2qWOcthN9vTGIWv8OpNcn8U8Gw",
+     "token": "media:ZxkoD3i6qUZpa8xDjQqfvWAC6Wr548VtZ6I91lsvgUBnVOx39JUdaqnhNQa2CtOCF6RScL1fLBpWCl-vXew-ivp5N10c6A8ziCtgE7QdQe__hl9c6XmsPTcwzh8t3NEnGZYDim4ULEgK",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es MCP y para qué sirve?",
      "duracion": "0001-01-01T00:08:56Z",
-     "token": "HFJVS1Gq2FkGKeCp8Ca3Vuf-G6B_W37mI78Fh2saY1t-Nv_iGuF8749UWw8NSvlk1T9p2g66G2zatq3GipXcbSxm8dj_TbVsGQSaXGASIiknUezCy4BsxVTZWFVIYB07dhaTQPeFSkZj",
+     "token": "media:-a7ZswF8FoFtoY6bphShiB5YWyiTVQX8To7nLmkWUoVBMf1h0rZMkr0UyPPRViulWi6Jp2H4l3SJ6VL0I_1AhcUKmUsKF0yiTWUY8mCo5j1A610jqZMVBVWIxDC0q2U33i6lUthgVn-g",
      "vivo": true
     },
     {
      "titulo": "1.3 - Organizar contactos, correos y agenda desde Claude y MCP: Gmail y Calendar",
      "duracion": "0001-01-01T00:08:17Z",
-     "token": "xsnWPXhPEiiRniCWJRxDFTr0pS4TAVluTdg01tr0SrEtaaBdvsnxfHJoDYfLZJdrZvw_LeRvKgcQqbhL7jyLwyI0bewGPo8Uk4kzouLNZwXmWWFr1-Ay4UkV_aOt3QwL97wFDCUuewbH",
+     "token": "media:u-WbntNpBRkJxxVEo2rANv7RH8P_JVHgUWR4PNvLQlQaRpoVJiwsTGU7MwnEwCtU86Bi9q5xblSlDPWAk88omjF57dVwKt9L3tPIy0JGTf_vCpa7bGVdqmelbZOsdjVJBq2gZQtDTa5r",
      "vivo": true
     },
     {
      "titulo": "1.4 - Conexión a Excel: registro y actualización de prospectos, estado y correos enviados",
      "duracion": "0001-01-01T00:09:31Z",
-     "token": "zhcGKBFxDnJdkJfke7bztFgnDsOfC27Tzh371e5UFczn8TGBe1LzrNxRRi3KhAfUNYbA9bvs4Tv1Naj7MW4BspN3Z95vqibkZAsCfVzqzRsyneqhvW0EbyEh4gnLuRlGrIusx0yAaBun",
+     "token": "media:tmbShdplb3DmFBkxrWpolpp3jrBs6LCqV_yv0U1J_2W9bYcLlttJcOGnv889v81LPJwzHm93LwYOPsiGoOMqenWIZ4ghesKZg9tYPw5tXT89o49M2RHDz1vYavW2UxdHoH0lgRP8MrQQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Ejecución del flujo completo desde Claude usando MCP (Excel + Gmail + Calendar)",
      "duracion": "0001-01-01T00:10:50Z",
-     "token": "sMWmODr-66ChG7rFio7m7U5bFVf0E5GZF9LYdeTi92sUqFwZeojiCrju1zx2zeblcR73H3a-dR7ayQXSS2HSxXHlRWfsgCdkw-kE_5agyOcQSwO3-XY9__oBziP2wa-GE4lQasMwCSzQ",
+     "token": "media:I752UfHawvmgoDGR8ozxMGNbI6DhRa8kqjsQa1p4roFnQgN1C6dzuVhMmdRq0Zj34AlgOeyt48lI0vLRL9OzWZwvtQzFgoUtIF6qXQG4w9xUcuol1UaMrVedrabJDShmvkEWJWmqPHNE",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:23Z",
-     "token": "L3rQphXxOYrZRT7DxztxEKZX6hGZNwnbU3-O6RGoG43Tn6yTOdGsb10J-79PFDwfes5zJ1xNdL3XXVj6VJDw-rMV0rwM6Okit16S_ofU8EjRff5LfYWmGJ6LS_WlSk8k9fc04VmUQ4KV",
+     "token": "media:Y625fEFMZSyfXaW8ZGAiLpTsEcZM5xxlX2BNDPLbpP7q5Wgc1WCfzVW1ePnx_bWHO_mMpddFeVIr2tvI07hfvbgcRtadzcP26fAcWjRXonqNkjoHGz_Lyo6BeUZg6-egi9-yVcFrrn1j",
      "vivo": true
     }
    ]
@@ -57,41 +57,42 @@
     {
      "titulo": "2.1 - Flujo de trabajo con ChatGPT, Notion y Slack",
      "duracion": "0001-01-01T00:07:13Z",
-     "token": "sma0uokY3o_TJkjlc6WNuYaC2KzOipTkHQK4utnZiqK3RyA5Rv1wN0gAHTmx3BNGAKDpDnB8W3jbyCesQ_scPZgabIGsLU3_OoJqE2FvSfHaUEwUiT7rNEPrVj9ieYlato7yNerK2BHW",
+     "token": "media:liMGUwFJ8fqTiR4tsYL1GglFgVCHgtv4kfLHHWwweZGXcD7sfaxdEFsW7r3hX2_2wmOWE4ZXAh3mZYfp3uOwCQkH36lnZcqr0V2rGFHl1vryNcN3iGFTXsf2LpmlfH9CfbDb1tQlhHeH",
      "vivo": true
     },
     {
      "titulo": "2.2 - Flujo creación de diapositivas con ChatGPT y Powerpoint",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "5F8w_gPUtxxeID_gU58gn3rIRtqtseubQDY9L5EEzJsCES4GWE9gRm08edzrSSjan-5K-LvzAzco9s4MCJFdXGiCYIeingoIy_9Dv7C0XcNZp-eyfKeH6ogy1vv5v-1OM8YppeI6eEJ6",
+     "token": "media:ff4GUrmMoOlNjVCmu2PB9UK0NVjLKbroEjqCzijrM7njxPcvQ7h8TAlJ6oyuov3dzWWKcs0zJV1VPIrxQfOwYxkFdnqkr4soLRnTVZ0CfkW5wh2biDVvxaOVirYyU35Sp8YmVaz7Y4Ti",
      "vivo": true
     },
     {
      "titulo": "2.3 - Flujo de noticias y gráficos con ChatGPT, Canva y Figma",
      "duracion": "0001-01-01T00:06:06Z",
-     "token": "h4K0wAO5tpHr_PisL0Ir-F_SRwq05LICpfJTCUZILmjVSN7UXZtx5dGiRFsyGi8xGc7Ybex7z6vyGtnQPEAfnkOHYGmPpecwjDFVL3djOAzLKR1JwjA9pkNV-Qpx84npwbLQNZNVZECY",
+     "token": "media:hVGkMQWNd5BfpbrxWWTzrP6YQGLGe6uRw-Khl3A6q80hdGZBVTIN-fxrtt1G_EBUEYfBUcmVZEmB-yS-QG5X1JbBSDDjz3AWIXn8FmXi1C3wUzi9iffOVbsfh6uKFi848H87AAR6bxkN",
      "vivo": true
     },
     {
      "titulo": "2.4 - Flujo de video con Gemini y YouTube",
      "duracion": "0001-01-01T00:06:34Z",
-     "token": "ewaqa81VATE9yZwgwpbsbE9Lhqy5ElE4OLFGNYl-AGUEx4d4gVal7MUWTMa_MMwHaMTJ2f9At3hSgGZFVDnoBV9wvRuZ-kNzpEMv2szltNInc0p5iW5O4VSiiVgZnvpRwBez_uX1n5eW",
+     "token": "media:N4bqpQ8eHvEIaiciWX7olPhB7Rz_SFth-7jR6ErW9ZP9vIky6Ryk6OjPNGOVFIdWpikWzgNbrDrCsGVXsf6hX4c4AL_ghezirdlY831YQnzuP6wBgv7flY7-TO-aWEzSKQUsdmF9Ggiq",
      "vivo": true
     },
     {
      "titulo": "2.5 - Otras herramientas disponibles para usar con MCP: Google Drive, Zoom, Zapier, Miro",
      "duracion": "0001-01-01T00:04:16Z",
-     "token": "X9hu2CxIJcYhq_FlTLqNToDRzB5H6zwstwaGeRZmH5qpn8uEeQaxwFvwjw5FRRYvPh5TegbQcKuaSrMSq33QshyyUmrDZoHtLVeZ85RQ7IzJYHyDBu4LLYbMyLnhmZ6Fs701_fhyQiXU",
+     "token": "media:lt1seFkkfXj9Pe8BQ_1mQb7O1EEBf9Ktd0WM-usRZOXbKUdzz6Yhszh6YIykgO_aK1BvkjnslHCixPdmQEauQCetXLSgSFA1LuSqkxWkDZG82-deL0mB4kqAEGLS5gqdFMAHSYwshQUD",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:27Z",
-     "token": "ftd-LcOYFDCRBjhkU39nfornlHaqsO8D_v88RUTn9bfBFZbxvtAlDbrp8_nqGA6lNVzToD1RBwvfL5mbpI5Rv0dnOMrQREInwlW-sMNBE9xO1tD-I4OGleoVyFSBOsSTsBIVjWcFZ3bB",
+     "token": "media:BY9dc1FXRFDLZ82820e86iBz69_jSLz7pQrNd9TIe8W83abchrOaIWa9XMfTkhxpE_08RgFGDNsJ9qG3IJrjThadaDln8TBN02JOmtGuNNXzM5uGtgVpm3EFaPfP8-s8cUxAHo7_n54g",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-07-20T17:26:13.080364Z"
+ "creado": "2026-07-20T17:26:13.080364Z",
+ "pendiente": false
 }

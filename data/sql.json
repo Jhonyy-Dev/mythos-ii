@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Conceptos",
      "duracion": "0001-01-01T00:08:04Z",
-     "token": "VWAFy5HraIvQ4yVNeSWuzSlSDhirynrKn56m5pYXeCb8rz2CZdledP-ztm5yLI35gQzDc8Pp702cwyaxlKgHM6S1OBi4SIFqn9uOtKi2M7IYgnza-oqyMOr6krliy1FYU66l",
+     "token": "media:1ZyMygLlMjP-FPi51FsT-2PNeRSEkesMSV5NmT4oJXoiUQGv5w3hJ4Ia0oC6Mk-kT0d5UQWAaXnmKf1_xezPeGY9LG-WxePEbvHPiHqxcrch5dBSwu2G6zpUZU89VYUTNSAB",
      "vivo": true
     },
     {
      "titulo": "1.2 - Aclaraciones del curso",
      "duracion": "0001-01-01T00:09:38Z",
-     "token": "w-8FETQXn7QZsNMIDA7SjmPsdMDyinxKJliWTSESojpK3CtfezzJs6mFPtaWObDEB7rAWI-iQGF3TTmPye-prey3Ryd_MPfjJqfOJjmfkY438JDeyOlg9l7Ml8xKcI_Fb2X2",
+     "token": "media:kvkpvO9nZtthVJooz1UgJ855hHaIILdy50FP4RUInGfVIyh4v9RMOti7BuKHrfpfPf-J8jZqtVPXBx55hLxCMFALueQA1fueKcqZOqs7fjFLPXqP8pZXK_OlsBJ-gvEAuJLG",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación en windows",
      "duracion": "0001-01-01T00:08:54Z",
-     "token": "7ro_rUCK6NA4KrxboUkK11lEWRmbZdK1AY9eUiTJVNtEg4gTFtV_QxxJkN40fDjbMTKwiNMG_0FXTiED-Vb0jTVPfM06wWHqG8Jt1maccITht-AP_01skHouTsexjATrQa8V",
+     "token": "media:miSBsHKNKOpABb7sx0WTyKsvmJP7B_XPQRsKxfaRh3U2dtuCPIOde7s4gBVVVTz2CW92Xu8OQoVFwReIr-uIUm9bYHHqhJdHD7JXbr7i5lu-a7W7GcWAOeHxQ2huvrBwjh3t",
      "vivo": true
     },
     {
      "titulo": "1.4 - Instalación en linux",
      "duracion": "0001-01-01T00:05:43Z",
-     "token": "oc9qByjrimbfpQABp1HFjmK7_f1Her6aMLpHfOTRsCEIDksAcz44vzGZvpgLZBsc2ayR4q9vBS4jBySY1FHbPQjeL-gpOWFF_VZvUEmqz9A9SOyh08AodU4gbgfeVKYsjSGv",
+     "token": "media:4ruVv57XHq78-Fny9f5KabMmjT8Xs_xxQJGLdjh15mcbQAf9I1Gtj_rzWqMFqTpxmvUTyAELPcAjE76f0hV6M7Y6EN2eVeRe8Qiy0O0-d8rvnwxu4zWQMYCZOjOtQSOohy3n",
      "vivo": true
     },
     {
      "titulo": "1.5 - Archivos - configuración",
      "duracion": "0001-01-01T00:08:29Z",
-     "token": "_EjAgHl2w87YpUG67sbQQn2Jw4AE-3KsX3c5i0wXTraoxyfu5z1C2Tb4OTgcCGHPo8yXLuu5XHSIK3X9ic6aX87zjsYi7UndG97pQhmQyUHzPt55pdrH2ANWR1m7sIXuluPl",
+     "token": "media:EK226dE24QoTYI-nQQjK-79gtyVHLVc3P83AxCJhpqimiSBHwRil0Hyq0FqIXweUXc8VAU2fTT4sRKYGZRXwgu5DJq0JGUEP-xEdttP4yQeF7leK_qR7mTjFZYuGWAmEzuHK",
      "vivo": true
     },
     {
      "titulo": "1.6 - Instalación docker",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": "Q047_tgh4kqkD5gA2UbZoo4Gc5ndiYYugXWx1fsDuV494Ulzh61OfPmxUZXF10lO8q6TkhzORdWoYwlDowU2cjS0aLtKeLjEH1batt_LL67pcVGCU6_LBpxkY7uT6hFa6-UX",
+     "token": "media:ShnkmVuxjg2qv4NeEu0rquCImg3zUo5jPOtetrIOKpkLd5Ej3M41HPKw-1ZPs7Fj8d5nkRgq35BolfjWE990gW3FlQbpNT8M_dvfC4Z58HwZ_mMB_vRJWrb97PyqrEe9F6Lo",
      "vivo": true
     }
    ]
@@ -57,25 +57,25 @@
     {
      "titulo": "2.1 - Cliente psql",
      "duracion": "0001-01-01T00:05:53Z",
-     "token": "oo-HgtVIPe7a2RWFMFjE42BMIcNr-Y67_hKQhpINLtDEnOJ-qrUVNlmRtfsZVvARY8LS7Zs6nz89tKqPUEhv5UPUzSQSAGaiJyBfJM5psyN2pTOGDzRoh1HujA-JlrIB9JQ-",
+     "token": "media:YAQdb0ofiOW8TUHm9GCNGu9E2EU9CDp8tPwDlajv0QnfKyXZZNFmb5dWFTp67m-0QayErePFechoNgqPz606BCNOoR7JlJ_LCgrtQkbkqfs-gYNvGQ8sAPya6qsz00tgILzl",
      "vivo": true
     },
     {
      "titulo": "2.2 - Metacomandos psql",
      "duracion": "0001-01-01T00:09:25Z",
-     "token": "nggnS5lVWq-r9V50aLlC1mlv2Z_P8WoUrWEuTC3GTG4DvCO_VmAheoVWf_v7yvkHcll8qiXl12KsmTBzko3gZfbIht3xKx5Jdta6v4kTq7SVCPng61SNBmwrAfKwYBOx2sK-",
+     "token": "media:cOwUWqoF4bmfOSUf83eMbHOwwAApm-P_ncM6Eus6VZa_SZJzsGaBD2NGid1XyL3Mhnaf9QYq5CgUgkk6i-af3PbyClRHFWDHe8ZraQii3Odt2wgQRutSSBMo3wDLQsZr4rAV",
      "vivo": true
     },
     {
      "titulo": "2.3 - pgAdmin 4",
      "duracion": "0001-01-01T00:06:34Z",
-     "token": "C9VhdmVi7UXA0yDVqBNn9CFbffUt3eFCE3vmnZV0NTYCSGYKEXl8ZOZWH9oLW6CtDEZP7AAYQdpfRQaQe5QZNnoxz2iAHUyG7ZMYIUrGGH9V5b7JKRbS3NhnavwzZNCtGLPs",
+     "token": "media:8Jc1L9ftp8FdOlulg4HKTNiQw85ua50S5A-YhKCphyQJS7aaHKrcb9otBw8Q8XNuvs92sxXLyHvsPw-3tsTUkpndHngShrJcaFvGTJYyQvU2WBl-jnrLZdYYcMS7SVcM9kAc",
      "vivo": true
     },
     {
      "titulo": "2.4 - Visual Studio Code",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": "KrayGWGhLRhpq6NQjTpRGyiona4ZJ3Z1uI8cJY5ezBc7qx5k5HeblTXJTqdEcTNpH5radacpR-hfwUpj5EZnk8tzw-ibewZpW9YWAScLESoRd4epJldjIl8UL1-iQoPKYIiO",
+     "token": "media:7qZBizHsFbw5C7dCKTpd4yeaq8f8qyiFAiCtf9tERpMbrEPCyXAihZqqB3MUeRFFg6B5ua34PGK8uOYgCtB7iDCR-qJFhwK8vXgjbZpWWYR2PrziwlJnWRDvo7jDnu0-SU0m",
      "vivo": true
     }
    ]
@@ -89,37 +89,37 @@
     {
      "titulo": "3.1 - Conceptos",
      "duracion": "0001-01-01T00:01:10Z",
-     "token": "-LY4SXsPra3hVRlxkdnthm41_JZNsTYzfkOAvrmaMy0uVMSxT_N6v4q_FYb3T3_kIPGvLPfMVpJE479ceuledpjKa0i7mNasD34ouzYkZdSHkDcVwOli9K0UjW4Os327PgRn",
+     "token": "media:34zIsH2kkeCXI7QMQ-pv2frdMYt2tnrRkk0yyLsr2eobnX5DhdMU5WNKzD5osZpBHY4abttfS4-OqmEuvTgPn6TvZq020LDpfvth7ykk0BmKxJDtSiYEA0Rvo07fYK9rAMAs",
      "vivo": true
     },
     {
      "titulo": "3.2 - Crear base y usuario",
      "duracion": "0001-01-01T00:11:29Z",
-     "token": "6X_jcrxJiFVcPoLmPfRH_Sv1kyJDplh3Ir6i0YZlNS21dD_Cz1rTXvSmWT2kvPKBIJSxztabv0XiCpgN8ZCHiroq0RbQiabm3758nOIvWlGPUdiCrAK_17JbvsRFHKy7rhvS",
+     "token": "media:IyBdaBSYHBa93TKLOCWZyPoFvDRAsYUFPe3UTHfsj2nliAE7bCg-X9CjN9AUhN_SGDDVE2cUI-cchQOZd_UJbe4Qp9i4nBTZ-jaJHB2PWcFzbbdGM9k9Gr7NILsBQMoY2jcM",
      "vivo": true
     },
     {
      "titulo": "3.3 - Tipos de datos",
      "duracion": "0001-01-01T00:14:09Z",
-     "token": "BTlK3rWknjI1-ofkGZfZFwsysTbiGqAX4ww4RzYV8xBOdC0Vl5dB9mDUZjx6gZt0sP056UoMc84tOrSItnrv6dYcrtI942tcnOyiwTbUFUx--uS_BuuDqJq4M_JYsQJVc_9-",
+     "token": "media:Al7MHRpMzBvwIFBQNZCM0aStLui7AraEPTixh7Sa7kOvWLF3RIacuaZPiGewCI1A8jUH8YUjAmGfpLbVGVSnwAGUB_6U6LKQb1nVti9j5AXOaz11UFXye3XpNvjEGYf34m0L",
      "vivo": true
     },
     {
      "titulo": "3.4 - Crear tablas",
      "duracion": "0001-01-01T00:12:28Z",
-     "token": "xNBoTWpyD0j3G4O9ig-kyLmVnu44L92bbhOSZE321tcXuz5G8cgjdZaB6JoBW5B6Qh92vkG9JR6xdUH2ulZL-5UKBzN-QcG52CitcCAAZGPvZOVCftO4jQbubIiKq_qj9hN5",
+     "token": "media:8649aGISslLSfR42B0yJCmfP06mTzDkaabZieH56IGkl1mvS3t8oQwmBi_xU3mlur2Dj79RTsxJPjBHSbDf-L44Lzn_AnuT-HjogGSJ8cmJC_00LiJaGwY5qLdxYyzekWF7K",
      "vivo": true
     },
     {
      "titulo": "3.5 - Modificar y borrar tablas",
      "duracion": "0001-01-01T00:09:28Z",
-     "token": "AAmGRQ_Hx360HEuPmYLhaZCTQKOGxpK0zkam_KkNNp7YPtc7pPGDeq-VJCv5cRMu8ExQdZ0YBiHILhXVLarMFx0xIUoftIMeht-v1W2xrhE52epOKXy37CgedwSMNjKzMJrD",
+     "token": "media:7Y58gRsbCSj_RCPM7XYS7fF77xRA0ooTWC_zGrXFlyeOwz60P29AXXipw6ffgQvNqKQNOFlpk98NDGksVA-vXXd7qpArezBujDssozSXaP_JIeZcheAJwi36aVxEtARIHdjR",
      "vivo": true
     },
     {
      "titulo": "3.6 - Otorgar y revocar permisos",
      "duracion": "0001-01-01T00:05:16Z",
-     "token": "barjpw3C4ibaedTK92m1AATPxj83QFAEWL26b4jI2Tn7y_4XBlosKP1_OSspGQyQG_T3usnbHEvWsWKjwwG_8LeLdJiOabinRq8jC7VZIS2gENLaDo3MAoYYt4veqj_K7v_V",
+     "token": "media:_accZ2QTmM0PI9lDv24p1So-7tuwaqv3QEBNJvj91KI6Qgb_W1EzlAkNQ61OUjh6LI0ZsIxKF1DhnXX9__nHMvfBeNRVohYdhNGHQyyR0YpmfSzqmlVmY5zvQaog0AyaZ-0O",
      "vivo": true
     }
    ]
@@ -133,31 +133,31 @@
     {
      "titulo": "4.1 - Insertar datos (Parte 1)",
      "duracion": "0001-01-01T00:15:42Z",
-     "token": "Aw3dt0-1gs1rKcLFo7jdzhs3Hg2B7IEv-2d4m8m43-t4xtH1dPQuEwdWkui8sWoqc3HsFcjbnnOWHpXIwiDXS1s26aDXwzbZR_DFPxWUA61YL54iVXXvts88uY_aRFjQqzdV",
+     "token": "media:QO2KMbnRAbQAmJuQDTBKZmHVMtSqaPCu3GEvNUQNLe3nAiOC2p8gtRVPin40r1BXPI82QhVTPxi4Eq3-V290ddxE9QYgyv6QZqdTxlZnhOxWFGDmY51tg_4chXYZ8jEhCV6Z",
      "vivo": true
     },
     {
      "titulo": "4.2 - Insertar datos (Parte 2)",
      "duracion": "0001-01-01T00:15:23Z",
-     "token": "oSiide6kLzF5eMh-c9aoUwSC_Vp4PhI7ugBEY-jthjGLa7sjl8Te85qH8XHZwU_14Y7VKgi98pKU3Rsv-epRFR-nHbKpdAGXMMtbYPyeydv9aek9XZdHa-FmpYBjRm30cazo",
+     "token": "media:N6rTl5Ou1357gXETQ8Qtea_jCqEcc4dSjeFF3Rlp26jLihZXmh1EnT4CFVvgCHQdAYbJKBNgJnDxMr9OiEimqKxPQCWu19ZmriV08PrE3F8P0okAq4dk5P8XuhJTg-gpMOJu",
      "vivo": true
     },
     {
      "titulo": "4.3 - Actualizar y borrar datos",
      "duracion": "0001-01-01T00:11:36Z",
-     "token": "uuhw-yjNPrPBgKFDpm_LC_var0qAZME4hqdHFkPzyUmUNp9aVdwgl-xZjGvbRl-YZ6h_hqUa1qe9Deccss15NzJ3_SwUWDLZsW2l5vrCe4SFR7Rxf_MRQhpPy22gor1vLodZ",
+     "token": "media:jWAhnM9KKDPNmq2NmaqXJ-wzctS32ox2ZNZuOM2yYVq0BspCjAk2us8WYpriqUfUsp80KwQ25vnrHcRTjXX6V5QVuM4a66h_p1wfErFxuM7CRcbLqpP8j_0M4UNNr8BCVoOq",
      "vivo": true
     },
     {
      "titulo": "4.4 - Restricciones (Constraints - Parte 1)",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "Ll7x0PiYrSW0X8ReNqiyhZ63Of2iLKPeAyU2YEVQ72IctW0hd6Pex01WSt0eithEoA7gntn4K3PM88GBtsHWhT-NwYhedVBegIPTx6BKqGJhFp5CdGcm9baQMhAYCRY5dELl",
+     "token": "media:z2-txRo56PtvGra-r3Z2nOqfD3vGmBdlpiSvPDwHfQtq6D6ROhZ3pRbTgYUETEorfosygKqsKOL9TTEc2tQkNtu_Sz7boD-faimmD5dQz5wb8aTnBKS1_JC8wmxu4qqkfrSm",
      "vivo": true
     },
     {
      "titulo": "4.5 - Restricciones (Constraints - Parte 2)",
      "duracion": "0001-01-01T00:14:25Z",
-     "token": "sbJVwT1o6xDRZBw2Hg-KdnaWFm4auR-7Z5dRlErnYOJR3_j2-vDqPPsQy4ZkpbKvSbn_R6DIxOGyvqKJ4Ft4Jvq3jXgnSG7GnY6g4fc7dfqrxdt1iGTAlRfWWvgWRHamhmQU",
+     "token": "media:Le8eIfbxjpbX4GXKVx3-L5vE8km76JFS8HY8YDqNJENDYeskVf9aBJOnhLdYlke25pEi9f14d2_MER7fNFCjCyBorQDjPfhITZhkvsch5ODPN1xyx7IybG9sJerBVjkyMrfa",
      "vivo": true
     }
    ]
@@ -171,25 +171,25 @@
     {
      "titulo": "5.1 - La clausula Select",
      "duracion": "0001-01-01T00:13:55Z",
-     "token": "gRSEYVbRpQA6-r4m-8thdhmuPuVcTD5iQWuVlKGvQibsitTqnqsKCKYnJak2iAcKVgrUzYDY5gtVeXHj5dpM-5hWNkeKPJ3kalMtAlER2P4eNUFm1jveBoIG5EMjHI72NlZF",
+     "token": "media:9LoTuIb758r7Mh5gokRRXuAm4wKsBG_TEies_N13UBLzBgg2rB4G6wzuv0QvoRDsu_n_FcfBek4TOq1dtpW5N2FjgfQiRAkI81Y_OGhBWUtHQUwfLhZ95xColD03ln0aTbZl",
      "vivo": true
     },
     {
      "titulo": "5.2 - Filtros (Where - Parte 1)",
      "duracion": "0001-01-01T00:17:37Z",
-     "token": "kSwrPXYccBbMY_XAYiiWVAysiORRMUy6UvLeh9tubYi63hmvYn8AoCSq4qQM7HMKdO3nXm4p_3VlV97JQgESC3lkKj0SCUCoCuOJtL30YBxP9MA_LtVHvdBph1GE6BSxEQs3",
+     "token": "media:9q0K0QA-P8Yh9Jns_rN8Fg6MQhNjWB6DhtgCpzMsbsq5a_uT_1LibEuriUFaq6tiCjjEqvjstehEpJ-5PacZddGga6f8BsVWx-oVlj9Y8aIBM8Gg3X0bEHMAQDK6MW_uKtpQ",
      "vivo": true
     },
     {
      "titulo": "5.3 - Filtros (Where - Parte 2)",
      "duracion": "0001-01-01T00:10:19Z",
-     "token": "n3VVTrKcyeXtBU1JUDz9uNC9YFEZmEuaLikpC80InkAUoT7eP9lwKm-X4IONxzkcBrbE66lG5plYp_5jY2IbQ5_27JPSG45BnEcvrSjaFk_3KvYvbuRoDEDgYanzDCkRgTMa",
+     "token": "media:iO2ao_FpM_K0mebSf83PXx08_PnvCPjfMmnU46Dmxdc3IzjpUhBHBi68Ksi0Cb9noU1BGJAiUiGKkt2RYnFV1OLZPgDAa5AmFSjlmhk8iaKa1TJCdQaIQkaqgeh18rkMAWCa",
      "vivo": true
     },
     {
      "titulo": "5.4 - Ordenamiento",
      "duracion": "0001-01-01T00:05:49Z",
-     "token": "J0ph99HbWTBhiHm8cPlyS9pnaZ24TROxFQLLReK-fthaCbCHeiYXOhB40P0z5CSUATcKWreaU57jyELPkp9sbyGND5K2XGU22xfUOFgOTzXaKlGavsuFaD4FHfsorNppxaCB",
+     "token": "media:CiddvSPdo--8Lm8YhSi3lEacPVkZqfc4hEu_NF2MUBYcUhBwqyL44cunZpUP03azuBvJYakjASkloaL3cLE2D2CiKPq1biW2hsnFaQTjVAzVPA43HiCS1_w-stIaQvJqnM-8",
      "vivo": true
     }
    ]
@@ -203,31 +203,31 @@
     {
      "titulo": "6.1 - Preparando base de datos",
      "duracion": "0001-01-01T00:14:19Z",
-     "token": "hucWHAkIBf9vCqV3pIEI486UBfV-9DoX87wBHMEz37Hinn46XXt0ORYHeL9rz06VleumR8yH5Gc1pp8bKxpr05FtJcXmW8P0W94oAmj53I4lDZS8DXQg8FIpqlLCz5-I-e4S",
+     "token": "media:uU1UcODMKxmS6B8gui09mkoaoVCaF62YAHIiL8Aoavd3QyltvrziLIvRBKapMs-Zda5JXOCACRBEOD44vksDqYSJhHTtEFZD1Ho3SO539-HJnMVinvS_hdvUg05ton0sYRDl",
      "vivo": true
     },
     {
      "titulo": "6.2 - GROUP BY (Parte 1)",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "DDqqq2PwCfihvaA6K5WwBQC8QMP54xTjRRcls0IlFYwR3s6tvZ3fCE0X9nA-fY0qgeBE1bY_612L_kzdlPiS7sIKL4R-ccQ8IiZJluPWPkIXPwYPvGoLTOA3wR2VerifB1ld",
+     "token": "media:SLaoVpClmiImAsuPpzaWutUXLOe96e8jk0osEZiy0Brd15rxRbk0dEaoS-43_iADGm-EIAXcASMCu9KRuyNk4bP1r69_xXdNlJzptsSvO2BgOFHCpTbcj3NY-p9RViL3vUEj",
      "vivo": true
     },
     {
      "titulo": "6.3 - GROUP BY (Parte 2)",
      "duracion": "0001-01-01T00:19:13Z",
-     "token": "vxLr0iXHe7y-FH1DMz1hDuun4EWgJaVSB3SG10IscM9peKdDmq10ZPwvn6fPooT3_inwaFIOxw4sdZPUeSIHyETdomJfjU-XPBg4zNTeTS-UJuxAIZPSpenzeBhh5uA5CwV2",
+     "token": "media:HuLRLcW_UnsY20BEIkBxyvxNSEvUV_703NuIWCEV3z_bFbA7J3JoPEaX1QZ_tExnhccL6RLPFUaQ323pl7Yry4ASAcfh5xrmo6zSjcy-GgH0saNAsogOtDK3JnuQG3w5bDYH",
      "vivo": true
     },
     {
      "titulo": "6.4 - HAVING",
      "duracion": "0001-01-01T00:05:54Z",
-     "token": "K6YCPnrL0TtZdzPzS6i6XXkIRdcz96yUWJaDJMBJQjklbgxwOPCxhY4zmco1xhstxb4YQVVbhBW0MBXN2J-MDkpzhzSIWZlP7CUIv6XOI25eUpQafZnGoNFF0RBaq5taVHZi",
+     "token": "media:2YKNf9fclU-Fs4HF3cCrrUD1GmxRlNsVDjmKWLqyM7VYwgfyqhFTdnBW51bLsMoJ3xd6saA2H3Aa7Gw7qznqKi1PAMeyaSXHiczGPq4BWchg8oDDxXDsj14EK5dnFbvz5VVm",
      "vivo": true
     },
     {
      "titulo": "6.5 - LIMIT Y OFFSET",
      "duracion": "0001-01-01T00:08:30Z",
-     "token": "I16BXcZQJFJvrupD5JHbKXD3vgLoiT46Q4x63yDb2LCte6GYwzUyui7-6LkGn9hgF8_sIAW9fYlJPjYXk-XcZbCDuDXJxr5to8ra60V6cTDgBLwZM982xCXR8xBL4WhHktBu",
+     "token": "media:xl5FfspJShDich9Q3Lpnz_myY3aizhwo98_MoAD-cVGA5U1KVhQT8w7V4-LeJE4GSGn1blTvacDqAKcOe1FVwSFXMIQitwTk9tl_pqSK9ZQizbZf1fXwYBUbRN16y5GkW8L1",
      "vivo": true
     }
    ]
@@ -241,29 +241,30 @@
     {
      "titulo": "7.1 - Cross join",
      "duracion": "0001-01-01T00:15:28Z",
-     "token": "G_yfWJFmgdI1Hv_NVUE0cN8PqHYIgzQIgg_1igugd20qTKvqQglaF_It8-rNltyyaiGO7Kv4uK5syya2KXZj22FR5_-YNdF3CwodVX1yrBcivRvQ8Xk6B2R_NaEt0_MGJXr6",
+     "token": "media:Lx1uWyC7T6x6cf3MGXJJb7U8-p19sO7DkJXQAQYocB3pezefPTYKk5PmmDp_I8Dj29a84k1Q-rGdj1Nq6yXIQ7IHWmGRi6-yCluAyxPMlDSHZeX0BZqnyu_jJdgY-kMHFyQX",
      "vivo": true
     },
     {
      "titulo": "7.2 - Natural join / Inner join",
      "duracion": "0001-01-01T00:15:48Z",
-     "token": "MMHCC7C0pRY4n4zkJWPzRKQ59JIDiRlBi5eZly34rLG1OWQ4wdnhawx_utlJIeIIWQ_nVZ8_0EhkQI6eK3xSocVVBVv_PWk5ZqLFpWkDukhwhIo7pP160XZfvCsPe1dFq4hD",
+     "token": "media:_kmFh3jwRJTVYKt19iYLqTeE06jEV0mbCvlWUqvHmjjJFKJ47VDGhR7O9ttHd6KgcbxRNMBoQX_cJ7cAgUV58tdZJ3NGKzgKqdykAB6-GxfNhaNJuWOC_JWbQNqhtENIiof3",
      "vivo": true
     },
     {
      "titulo": "7.3 - Left, Right y Full join",
      "duracion": "0001-01-01T00:12:46Z",
-     "token": "dPVwVTkWVcXRkpKNXqBkWT9SNiehp3Fmsi6m691oo08JqkVFoUSlBCAZyNS_O0lReghXynw38fqa7tjUD8vR-qX9yFe8tWVn0-wY7KAAXgXIHWzgvz2-4TBwuGuytIMB22UJ",
+     "token": "media:ilLTLNDD8HDAXMHDHI500xUmDEGwvhzeihlCnhBU56lMHSJQMMY72gqnJR-8j1_0zXWGrGPb2gtqmdKf-J5vO01DU3Ck7ccDtBvmYapfLz51jyBcRvrcHEK6bz2D0H2P3Pt9",
      "vivo": true
     },
     {
      "titulo": "7.4 - Clase extra: Generar backups y restaurarlos",
      "duracion": "0001-01-01T00:17:33Z",
-     "token": "7Y3yXYsfRgVT2KaQQFgwMSa7C8PxgBjWeBw6MAJAKjwCHs2kwJgxc3ncSoLXBGmzWp3ZZizFKJJrHRU25n-v1XrhdcyUwrmJkl0Q25PQSZeE0lwcAfIMrq2PqvmDKsvVA5WH",
+     "token": "media:afF4MOUQw7iJd5DGfiZ6A-2WWWgDRqW02nHOJ57hVs6p6eCSY3ToAomcKLspUyQ1HDOGUqAkHeVQRcDFRVF5Gy56liFbnrMFBD2DD6IzIj7RO8ZqKWLHwRtGbL0lVEBcSR_J",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-05-31T15:45:38.706184Z"
+ "creado": "2021-05-31T15:45:38.706184Z",
+ "pendiente": false
 }

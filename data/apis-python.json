@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - ¿Qué es una API?",
      "duracion": "0001-01-01T00:06:05Z",
-     "token": "3rcdLFo4kW7_VpFg0XvfuvzSeCjWvynUXn6yvJUr-bXVDqRqbIs68lBh7NgGiljbcV21tUCb2Ga3Tv_GGAiYDjwvj4QoTyTfC3Iqb2REqFqfRmL8sPRTGLHv1cztHL_WHOvw5iyJk2rdG8M",
+     "token": "media:d-sTNomGL1rBTjGAYnyNokbwPC_iMfyMGKPvS8R14zAYLZSWsTsbTWzIpQJXydP5UwrKq8rdXLH49t4LJ-I4ZMQhQLRPOAxg1mjAakaL9kvLpCEagQHmMtph3-XW3xAL4vZp_8vxdckLC5k",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es FastAPI? ",
      "duracion": "0001-01-01T00:06:20Z",
-     "token": "bUNTe5THIWogIJdo87fnTxr4z0y_S1TmaQnMSLPC5XRKqbNS6SBKniJzLkDnUNfh1-MQB7OZFXlD5JbataaD145ngjwvoE-x1LLvmHfDpVvo94Ex_8QUwFg1ElOzt8mbZGVGhQL29JuAH9s",
+     "token": "media:l_nLlcqln301nEsTnmE3ys_97Fqa8pgLQe2B4zQuWHqEwqXy2QsQchY3mp4kNqk6h-Dfx5tN9lxbb0hNYATMjUd6NHSTN7BR_lwu9_HkczsMq8kRM1nde7-16MnBreDu5QwnNn3-jzrj1uw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Proyecto a realizar en el curso",
      "duracion": "0001-01-01T00:02:01Z",
-     "token": "-CE_rS_s_Af9kU79S-1rL5zZIN7TvRJjXhnU4krQW_paPrJdx00N9K4HwwR9N8j1cwCiT0VYefeH66iJ9SCniiPnT_OyZH5w5gjZiXgIEVBosn0fs-5sq6yypiPcqNzKNQqv91FGCHEVW90",
+     "token": "media:Yg9RSCpTL0KoWjAkk8XbZBBMzXNw__TYlhenDCGQE9nbNRlAi3lNXoILXTHFwBSr674-PQ0Jx6Xn-NrS9BCNUnhF84FEUhjgrAp18v1jPau_xBoSVBX2pkCy9ysYNDGvQ9T2c4R5BQDh3UI",
      "vivo": true
     },
     {
      "titulo": "1.4 - Instalación de herramientas de trabajo ",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "WV5xPHAkd3IL-TJtTQ1HmEOYwGtLE0OJi3fpjZ6GMTrkKP6ibuJpFvssam0plPboIXPBx65G0PT0O1MTBCSwCAB3zH1Ytwob4YfJOnbzmuvPb_Ua8W_MJYzKbXEiOcmqdMBWcUdLmFJjmVo",
+     "token": "media:Z7Zg7cK1yc5Uhr2yeYOnl0DQ-CGq7_ogd-8gU0leLLHdMWQofjL-uSVmLMjWCyrrp6hpVHnvAnVcIDt_icZwQnBdhcXynYYjYEaCayUFJm8pWNzwKJIJyTMhvxeJ9wBY9uoRAChg2PtWmkQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Uso de Uvicorn",
      "duracion": "0001-01-01T00:08:32Z",
-     "token": "gChVSr7l-A1KVFt981hzN0leOeth51mIr7bDsa3N7_LN9tVj98IOZmw3VrYbAyCA5ziVq6XFzMrDzCiEV4x5ThHqkXYyqCXtm7u3OcoXLPVHet6NNn4QphsfngcoaW2O5P8eo7L-OonZ-AE",
+     "token": "media:zhJqJA0H0aRoA4XyQKuhCngJRkjrcnR7FXoLJTdxCllHgARU9VWKo2DEtyNab1kecSOff9QbXaTnUugpsR1f2QKvj87SBUgHQWOq40eJp8XA9jPiPmuOOXHwHTkAKZAayoV1ByXAC76KMFE",
      "vivo": true
     }
    ]
@@ -51,37 +51,37 @@
     {
      "titulo": "2.1 - Uso de método GET ",
      "duracion": "0001-01-01T00:07:54Z",
-     "token": "3CRXd05JiaPF6WZR6-Z64mhDYmu02TytqHyGmqr6_oN0MJ8KtUIjMF-xPKyc3Dpkv3ZvJNUhaTZMbKR5HrjUrbzugH9wLpXFHM9PDjmjMj5e6C15CUQLSl2bCL4cMmIq4gIdh1kmOWNjzyM",
+     "token": "media:mp293jpBupNIb2pTwfZMO4QwijTdeqGanym4BDuIyQzcKkFP4tAyaIKGUxFIGSMmiGZftqn3yYLQISEEVtDT1jq355bWsiTP95vlUqqcdehV_kMwEvCIGMLVAlLxANUSLVzro8XI1gOQJa0",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creación de rutas con parámetros ",
      "duracion": "0001-01-01T00:09:23Z",
-     "token": "BLEzifl7TuOBBdvumtZUDc315dYzvy05lHv8nGXVuxyEobJtaOT9aoxrsAzAinyhooYXUf08t3cJVq7jBDH3XN9nEf3YrTsU24f30FTDSX-wMYZ3DxZdgdTi8jjQAJH2NfY4ta2pLxmdhxU",
+     "token": "media:4Zkf4Fr3lQcktFOw5AuuYyUfrpu0xZ-ZvMDgGfENsK6bZJGhG9aBat4uhWK2GRjVeDdArOUamMgFYE-pdJbnMCH_4OD15uaQGSvz0rKM5IxjKNQgZLwc31Fg3Iw5lBzPUcx74hZmCrldQl0",
      "vivo": true
     },
     {
      "titulo": "2.3 - Rutas con parámetros query",
      "duracion": "0001-01-01T00:07:28Z",
-     "token": "1JUkn7YWG2fjj0dKj32tUFJTRyv5cnN5vfhmyskQ3TWPeDrfd-WqhzoqiVUloylfNVM1vsd9Mj3UX_JhZtj73bafd4n_w61sTbXk6rUkQg2kYu7k5z8XI4BfAkXOYSNucN4KY8Eum-xL8-4",
+     "token": "media:bmQAcJhrQ145TOlaxtF9rPMfELFtGkv0RP3yOpN7NpTQcgCtb4inm_i7OisrulaIUG7Gh_M6cyIKXfgWnv9K20YBnHNDufYpBet3mwO2PzLYpHUiD7r3fhwYxvlqmBzoBHXgsPo-A3NVObY",
      "vivo": true
     },
     {
      "titulo": "2.4 - Acceso a documentación generada de API",
      "duracion": "0001-01-01T00:07:45Z",
-     "token": "fymZHaZdktafmBW6LdPtf_9d_LhOh30RZRPDGNVntxrAb0yg7OLOWHT9vpql6k-V2xAfixypJZ984sXZrDzewPdaTXrIiNoMQYI9yLRFaurhn32hMV6TyvnaqO9fjHmlmvsr6kt6Lu0RThc",
+     "token": "media:5WujR9t1facAXOoS2ZfqBY6qFDE5uBet9EtLBkch3R0AJEhjBnoMlL8QbIWUDFVD6bWqozfbFE1FU2CtBo9T1DxQK0gIq7q3aNKl02OwpSB7xB71LyNVv3ZYiDKWtR4XJe5xn8R1aIjPHH4",
      "vivo": true
     },
     {
      "titulo": "2.5 - Especificación y validación de tipos de datos ",
      "duracion": "0001-01-01T00:08:58Z",
-     "token": "AZdqX5bmWHEpm35SYB_TgGnlFl8nQXMg2rnaSgq9dOPRMKgNjsZt68Y5yQQn_N8F1Q-BhX_5NX6OfnciHqR0Ti7YqIxN1UQT3fv4748TS2KW5fXWlmtkF_26RaltewPIVu8k8ACfa84SVII",
+     "token": "media:6xpOVHSijuWkCyrX2oWwP1u2IqecMH8llH5Q-_X-UrSigGTLXI0CtOJD_ukYu3GzVSF3hLDjus67eYH-BimTmMlnC9iTpupy-oo7wgylVvd3nD8y_M6ixkDinxo47WGEwyTL9Y0vaNHrQOk",
      "vivo": true
     },
     {
      "titulo": "2.6 - Envíos de respuestas del servidor ",
      "duracion": "0001-01-01T00:05:48Z",
-     "token": "ffmZaHaP70B4TdDWbHGUDIhDAwtvPJRiQKvtD7QdETmhzp1mlo5Hf4GwJ1Zfqy-Ca80HZRW0rcVtkIwgz9T-J571HM2EB5B6LlxYExH7Qn--3X8IjXVEDHUnLY5_QaYKaq6rCbkP0tYM9jA",
+     "token": "media:rkjD3VwehJxvapymfRugaee4RDbNP9XJwdGa-SAutcEBBQIIz20vUNPub_qfeo0amUmXxEX63y4h0E59BCQC96PnZdFPiShiboIAszbwZ76Z97cB0L3M7W5Z78giE1sQN0YtnzZOJPL_KN8",
      "vivo": true
     }
    ]
@@ -95,37 +95,37 @@
     {
      "titulo": "3.1 - Uso de método POST ",
      "duracion": "0001-01-01T00:11:21Z",
-     "token": "_chrpXfJ_5IIJalXvFe_9hSQN5q8OA2RPt59PRQMCPNNsOxlNiVXaw5vPopYMMp9xfl_K2LJSD1YK54vlKZYaiwiEJbs0C_OPlsqsEA8NEXD2g3eOj60BRctaD5JY5jLJEzNPzae8P1GWRQ",
+     "token": "media:OAseHj-he8sV_G4fVXJy8o_zidMK72pwjzGGUSJbEwQbOw3XIzqwfJLnac8lIj7WDNS1zZ4P1EdHNZe735i4MY9wtTQ-V_5ur784EisAH3Q_1tRF2VNSsd6DOUNZBM0nr-laVsjXJzQ0xu0",
      "vivo": true
     },
     {
      "titulo": "3.2 - Uso de clases",
      "duracion": "0001-01-01T00:13:32Z",
-     "token": "EaKDCHUUoBK2bZDSmMJeBEvda2BMtUbsqZzLbe4sjV5pYLFta8DuPx7zVPRjKURzzr4HhtbORGxmU-CLnKizG7zjuPCLNrR_qLJXNH3ErGN768dpRAZqEfoAABcIERDo4U02i91Hl_lwr0g",
+     "token": "media:SrwXhrjhudyWtWfIsVykQtoxfMrlqFkV56DC1TvB_ubD1vwlW__QZmPHRUgjdr8y-ArcsuC_eCxgfaoDuIWJ_5y_TRIDvGFtm6SQDT-7LncVsmaIHIZaHDc1aPqzGGZcTB1eFjZmTCD5ZaA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Uso de método PUT y DELETE ",
      "duracion": "0001-01-01T00:09:59Z",
-     "token": "7pvXjmHnseXG7kQaI39_6TnBEB1OICZ9t-NoALdaid9evW7CHvfc1RvE4obLveZcXsGXO5jKlGEky5fb8KUIPQ-OoS_SoSNsfhQCmvtkcDzMLg5Ziy7RMAE_L9k_cihDDJf37Q83Bidc0c8",
+     "token": "media:6Xx-Wvs7Wpr7dr8cXNRg8wq-h1xjjqz_I97Az4BSRer21dcWBu76bGmPlyG2NUR7V9vsEUEUsf5phD_m9TJAwdQl27plt3CO9ev3wCvLhgZFWjRUyk3QfxHWBJUQJiR-b70nDjoXCira7mw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Manejo de errores  ",
      "duracion": "0001-01-01T00:07:10Z",
-     "token": "5vtyeOykM5KOJEKoJxnrgR9Ig6gTRCxLyT-LSoiaGcwRYyuatzsoGZeQ8V1AsgwYPsul0Ra6HPh-cikYWQUL-n9ly4hZdCvcvrDtDPObuG0_E5HTBdeDBindonyv5fs7LJcFLezrqjvx6vs",
+     "token": "media:dEHEbouOBiPdJPfO_-fCB6IYNInDr664nxTukkLRw4UXcSN2xqdbd30vnChNncoDvGl2yb3kf-ot7-ttVzb33R_VMBB4O0IhcAulLJqVvUzJrNMVnkkcvWPTQqx-4AAr_1-EG4c97w53ta0",
      "vivo": true
     },
     {
      "titulo": "3.5 - Creación de middlewares",
      "duracion": "0001-01-01T00:06:39Z",
-     "token": "nUUekjHVZck6x4hJEiQUS_snnyoJBlHvoOZkDN6Fg68-kY1J9GT2Y4b9FFEZaW-huUEpTevJE3T_Wh7VWzRAxEr2lozxb3iPovwFuVNIkx8UHL9hhoRsbV-05AjG_lmyctgYbLsxw3QrN-A",
+     "token": "media:rYCNELDf_4WQikXNW52BE87HqnuncIkfgfvvxm36He8sVHVnVDBMszKB37ZbVajN9L4HQpmi7PcDeFeV80Bbo1YftMORH61jy1dh95YEyvZx2bV_JTIeAPBWJFenFZOpA0i6zuth2s_P4PI",
      "vivo": true
     },
     {
      "titulo": "3.6 -  Autenticación y autorización",
      "duracion": "0001-01-01T00:14:02Z",
-     "token": "3JYjqgJqf_HfuX7U4_6NJt-PHUeEclqvg0nmUaihVOZELS8cliTdOiLaKPrwlb0ECFOHF6TDVyQrXqaHFzph8uCaYtF-xSerNpoF_xHIy8Tx9eQoS3wffiHmizxQdQK6XgFglWJmbxKEcno",
+     "token": "media:kxLPQj8ZlGNP7VNoIGB7Ko2N03XRnhwApfPmvbi2J7j0CxrLVCFUO_s_LAj6ZwzsljIs8knprQsPnxTR8znmP5iWKi692rQwwJgOUxE3-LlBeAzqX1-TXUWBqCF5ZoqKv5rGweIpWiMKjOA",
      "vivo": true
     }
    ]
@@ -139,35 +139,36 @@
     {
      "titulo": "4.1 - Conexión con base de datos",
      "duracion": "0001-01-01T00:06:29Z",
-     "token": "Au2muUv5ERsV3wgwpW43skhJYTIwXA-X4ls3qGdHlYNw3ZNPnS9ibEwVToE-OJXNfA8vuabiq_giyw3h73cpx96A89Bzrq45ctNEZS5F8FIncOI3h9V6d5rSzilXOP8mOz8m4GBLUY8j2LE",
+     "token": "media:d88abw4hivQmReOFJxwkcwZRdNk6gYmtgPinJZ9RTOTMULOnIiTM8Z4gCvmW5immz1TOnKJelpCTFS1J1EItFhnFVEoiQTNLGb-HXxTnB_aVZ6HWbP5sYkeE42M4tXGEvw5q20KaBZN4gJ4",
      "vivo": true
     },
     {
      "titulo": "4.2 - Registro en base de datos",
      "duracion": "0001-01-01T00:06:08Z",
-     "token": "bE6VDO5HTOOnuhz4LWCBdx_XT9RFdLTyq7b5hl7DxmNMaQq5V7J6yx1sVOExKCdDtTo8iW0YjXdYhK8N1X6-mO9u5n-ymXOBY7r64zGo_EDcNc0aKP-9fpNt0fbQIfCJ-aKJWUKVXk-8S0Q",
+     "token": "media:6P0gIubesxNeowT5QKGiEqqJfKYrhDMYStxJADvNA0lVLZOWyXovC6E0zGj65rELwCxVCdyMEpv2UMy8tvTvDSEDfzfup0by-94zCcJRLM5ZrKeskFcB1n6c5IGPe0TtWXx8YAzJgFj8MZY",
      "vivo": true
     },
     {
      "titulo": "4.3 - Consulta de datos ",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "JLR_hyIkvtBv1hvX6jPyA4ygOOReU5zoIVZODL3nmzRfy7S-DX-7NGvb_vZDtRLgVJncwcFyoxM0O1ljqrfvTN7fJhPbbcWbzyykWIknyWa6cYgRDjPgvXOlrKl6WnwbZMxF0wf0IhlLuQc",
+     "token": "media:81XECjlsY8UcC9udhPbtqkbYlD7dgl6zRhDqChIxO7eB3TlXjOs6oVe8b7oE6PSgS6inv0ikg8q7ioIgm1dTSWbexuCeM3riwm92YR60Blg1I2neTaTqY1OjVSg6oEObJSSxI9ceSKe0qt0",
      "vivo": true
     },
     {
      "titulo": "4.4 - Modificación y eliminación de datos",
      "duracion": "0001-01-01T00:07:26Z",
-     "token": "KLdxV7DmZc1J7h0gs5SygNsed9aRnSoVL46dCASnoELOvI8xHvxZ7J1zapSzCn47lS1wny6Ro6V3GN1cnqVp3iHTmzT8l6DJOPEjMFxFls2_LkvSiJ_-vnDt7bzXL4dw3oxZjcRW3gFabvw",
+     "token": "media:wEQ3K1YwqVYQVYhfHH7NjALHU8rlsHvq9bkBCZ9tYG7SFFY-Tn0AtbX-nQA92L-CqIQiflfEtm8WedIJCBvOvhdSoUTx0C8A3wqnExUoPDTmWKG8Pqx292Ahn4O8KXlnQochNUuMiRj7m-M",
      "vivo": true
     },
     {
      "titulo": "4.5 - Testing ",
      "duracion": "0001-01-01T00:10:54Z",
-     "token": "NSRgmo8pd2V68v0vOyIPn9IhLkQ9C8RXyA_Q0v0LyZ7rqB8n7JIweg12-_Z-P19XxqyZW6Yxy8M0J6VlV3MpkHacCOqycuLG4OO7KtwBu11j1nYDcWUGk4CpwYQZxDlF2QqNOQUOSgph2_Y",
+     "token": "media:FwS9km4uwZk9yIpRyCmpQoGinXc99X-wXBADTuTiHpG_tJrIbQlVB5t6zq2aMuwvlSSc9bXsJW9kKE2SKozYAlAZhqUVLN0ufv3MArdRbjeMUGPbBp0lI4PyKajCPJtTTlhG-nRCZU9wQZs",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-04-07T20:52:30.563628Z"
+ "creado": "2022-04-07T20:52:30.563628Z",
+ "pendiente": false
 }

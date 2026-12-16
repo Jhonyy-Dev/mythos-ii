@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida al curso de Python",
      "duracion": "0001-01-01T00:02:03Z",
-     "token": "jrFVhw8YaXb_S4evrEk3BZvcQfpDR9gXJL3iQzGc-FD3ZM8vO3t_dhgiOWSBZJwE_pCJqgplNgV-Ia2DnaAK-1HMOnT7GvlHlTKAt96P-9QrX8moma5lvj6xM3iOGbHirWWM7LSO",
+     "token": "media:-qGxUoAzxVpoD5QL-Tu7a-hUJSVI39xzXMWHPEvtlB7Zpd-2KKDaXcMrdGBCTBXqdwUrmE7RBUgat4sCXwRu7SaQUthgPoZJN4xwHQuhMIACx6cv3jLbShJnwYerp-hAw2VA8oab",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es Python y porqué aprenderlo?",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "RFZToHuCSf-TG8RjRO2nOH-tMLaPe-IZE2jUiagT38nbtfgZ-eJL9xTb5fXPPUAKhH-_RG__NrdC2vt7MyZ9CcuvD7fm2SEhYygcp7zT_ZCF-eHm8L64ae_BXhYGc939y3yl7mRg",
+     "token": "media:WOUPhy7B4mxwgOAZKPZy7tpk3YWeGrCpr_xo5_eWzuDOiZLEGKEFmpwHpZc8Oi03qQcC40VvJDHbJmn7q7vjx5xrXd7SI9OFuabNfXT3_kH-EiUdM8cNQjVPqVsVM0_6mGTkDsLo",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación de Python en Windows",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "q6onSaAel90xhUiMZ91E4Z9Ijpg9mFIy7g1REFgPIrJHDc4QbSoick3N8KjYRpJZSNRiGYvRB8eKdWi7H0scu05enCLxAArU5xNZdAt4Cct2hNLHUAkfq6razqlU-QFF2zNpW64Z",
+     "token": "media:mSDZM7tfeTsGHoaGzz4CAiQ_Bg3Nv0x81r9ISlzhjNRfEJLboQ7Eq6tM_bOSaZm6soujMcGmLSB9USq0gKGg5_AxVUgbDpI-Vw-ZGLLdGwcK9dGtHQznUcOT3ImgyRwHk0v16Z-R",
      "vivo": true
     },
     {
      "titulo": "1.4 - Introducción al modo interactivo de Python",
      "duracion": "0001-01-01T00:14:44Z",
-     "token": "b1kwwwZtHp3UOZbeajVC5Iumo5X5vZraIXViAN_JQwB2dclqoNT6JstD3hBvVXAHFNziat_A450_xJ-gTxfhupFOHR9vSGbBCf7CPDZm4mztW4rcWl99gyMJffyuRA_-leXPhHp6",
+     "token": "media:wXgh6UhG-TnpSkd1HM7SC8LsnUGGGRezTdJTymCGzxZ7J1rOsIBFqr_wifplZsSe1AilQuuxLxzElQJTtXLZQEDKwvkPcbbeanYD2h4oQCY-hfP0slZFB72iJccZk3rkfVJGF7xn",
      "vivo": true
     },
     {
      "titulo": "1.5 - Operadores matemáticos, lógicos y relacionales",
      "duracion": "0001-01-01T00:20:22Z",
-     "token": "5zQTPxG2ANnSZpS9XXbBgd1hveQPS-lD6OXVnAbKB3yLUV5IVYTyWTcd6SJsvtkLxmj8eeNL93rF_H2XhTc6nirHenPopaVuTKPSOGwGfVC8ZDGD9v9r1CxdZJg_e8b-2gT23ira",
+     "token": "media:Em4CYErJ9VJWhmffg-EgFC3ByTmwhTyD8yNoJ_vZU1YidsNgUdWoTO_3sivaYxe2W7rZgJD5ZLhcZRguL1_gKxu09srne_KNqApvoOGMCHjHGqz7RLGoVqtiQ-foRiPxOd2buzzA",
      "vivo": true
     },
     {
      "titulo": "1.6 - Palabras reservadas en Python",
      "duracion": "0001-01-01T00:07:01Z",
-     "token": "6AdlAFhj7PKl596Wk9Yp3kDfgSazSgmG6Uj3ISLNUZyHac_chiCuwQAFOYyZH9MWp1GGhuwqsF-rw4X6i2Vhhj1C3Ex08kk4ZqY-_7f7mn9YbulHGHjW_R_qdKb8fTOjUU0XFHm5",
+     "token": "media:FsEmsYnqj7r2NfvGE9jtGxBtuQ8SK4z_3lORXkc42eAO8m1X4G4c5RTwejm5Esp2pqgpYbXagZo0aWI6wOXjFCaaDbUC9LEs09ABe2tKI5P3nJ2MMUL_FIxGL9Jz-eDkOHBWNvLz",
      "vivo": true
     },
     {
      "titulo": "1.7 - Entrada de usuario por modo interactivo",
      "duracion": "0001-01-01T00:09:20Z",
-     "token": "756JVxbJQMFT4kVdl53yGIJQGM8eKHnErwrqakM8F6SHsfRMZE3WiGx2zvHBxivKXYsjVhw39edx-aCy_pgQWBhrzSNzj5f-T_rmPIbpXuR5K_pGis8KIdMS96kC4EeAqNLiux44",
+     "token": "media:Ci99VM1_imwCUGX0j_-7IV34WxaO3pY-CIeI-PeYJjzJu9G-2V1Uuz1ZgNPqd6X-4blvrwA3xelLDkhXvzuj6OT8GsY_ewKJsQCZ8Qtoi03kRlh7WP7hMk-DuoSi48goI4LjQLDO",
      "vivo": true
     }
    ]
@@ -63,49 +63,49 @@
     {
      "titulo": "2.1 - Variables y constantes",
      "duracion": "0001-01-01T00:19:29Z",
-     "token": "VZ0WKc3hiq-nP9gOVxgM5Orw1CyX3Y9bl_VmoPiJAWX1FDCqvbg1qYyIbQRlagGcEyx93YgjMbB__QgX4Y_I4Jl4AonOCpO0kIHuHuSEYcZX5wVdn7C9x0EYmo0SiNzX-nZy_oYe",
+     "token": "media:iMACg2wdX8FksxNsEgAsqcj0o-AY-fMpA_n3ue5MzhubewD31FRFIlp2xUnP7z6IL-OFhPWqluP15OABsGDZWHqGtJL-FzA9_gkS7tZeXykGyxQh2BuSL4tDPM_OXkw3iBek7alq",
      "vivo": true
     },
     {
      "titulo": "2.2 - Tipos de datos básicos (Numéricos, cadenas y booleanos)",
      "duracion": "0001-01-01T00:17:41Z",
-     "token": "rGFzC6O4yVOhdftU2Fb9faYka1IB4LvGabnpM_LrglrDFppnZqkc2lLHazrnf8xyTGPY_FPPH-eNZU-xJMjii0SQ_xuIv4S2YbsOC5IVI_u09FlAEcbngW-i9kq0TKSJCwDfhWF6",
+     "token": "media:7LiCQqMADeThm3h4ZDUl5vBBH3EWCL2t4RzQU35M0RdXHqEzTbRTJewzjLMEUyFfkOWoPanXn7825TGciaRm_CsuLvkplFl0PrgSA4-eynmyapdxuxn37cOxyK8CQ--PJHXW_qEL",
      "vivo": true
     },
     {
      "titulo": "2.3 - Conversión de tipos de datos",
      "duracion": "0001-01-01T00:10:41Z",
-     "token": "X0l6JohHS_cxWmRA0H8kcipYx14lG4_VMR5vyUTKCMK8LZzUav3Mp4Gi9rk4SKcaPziSxl6D9egKDdLfxxNvx8o42DkG-TyFeDG3a_0uq5ZkwFmDisoiekWlywykE2vuExq3Z_HT",
+     "token": "media:ZGknJ3LaWhCSDXFN0mAwp-PGcjiJPBssr32t2-pgh4fQeq0ai6CQ-akA_ymcbomxI_5h5d3baJcNgSXS6F3doeYVlTj4mQE6lTF2xF20QBaeQWO3E4INnFnQIZkJ9W3oQbxVezKE",
      "vivo": true
     },
     {
      "titulo": "2.4 - Listas",
      "duracion": "0001-01-01T00:23:14Z",
-     "token": "KZb_P3J_2YGwbV8BaO_0MPwYtp_t5o_5GdFEji_SHq5VnU_ZP__G0nSM-rt5LzGYCDneFXlac-I9cU_C8k64aWaLXLR78gS2r1vfu5Oh4VQz843cC9JdaRrzfX61Xww-Sc2y71Uy",
+     "token": "media:896h8iBamaW4-Ih1DKHzhfmtB5xWkLO5TuUDYalUHPVqAfKtLDOAr04cTnuMYLE6KwquQB9qgKSkOGS9mklNpqt12Sqg2MPeB6Lto8hrj7DGwFHN47oos40PaXElxBbnKDle-KZC",
      "vivo": true
     },
     {
      "titulo": "2.5 - Tuplas",
      "duracion": "0001-01-01T00:08:09Z",
-     "token": "bZiGpWjAeiBonmZSV-qfzQTiFr_6QjnLgdmlc6g_yP8tinElD5XyLBeYgyUNGeDwbQs7EiQj26NRGkKX4DNkfAidpcoPHYFWkfm5zZtYeegmlah6U0s2m3Fibt7b2Pfmd25scy-J",
+     "token": "media:4g3gbFelLwQu-lt-4_5b-QYlhgxiKN6xPii6JLUdCAmz8Hbw7IT9IGRbm2QqSTylV7Gs44eDwQL04K16JNSAwd3jo3Dh5hUp_RyqarJZX_aixhMROF-mnvVRTkqp1kSSKe6WLCc_",
      "vivo": true
     },
     {
      "titulo": "2.6 - Diccionarios",
      "duracion": "0001-01-01T00:12:34Z",
-     "token": "Z0lYwsM4p9BX71H8qbEV8ZIeyob7CHfnltfftIRar1CNIb_-q2F_PFcQwSDYA6_9Zyiw9MV1hIVTLF0abmwucnsrERcWqCstiP55e6gWvd8Mq9vkNtrn3DIkOHDSgl7MiWZy8HDF",
+     "token": "media:zotY585bURXsHGJdIUpDUIto5awfGZg3NK3BlFxXY3Yh8dXPmyuFcINdFNNPe76GsKOpd76Onx1m3ZLZcYBHJ2UUM_d1YZ4dwMKiI28-5yiCz2-lCiYK_Og4ev0kW-JsqdxDxato",
      "vivo": true
     },
     {
      "titulo": "2.7 - Sets",
      "duracion": "0001-01-01T00:08:04Z",
-     "token": "yPu6XoI-yJEDvtYtEo_AEiBthUZWX-AX5dT7BKISTiSDrdOtcxvgGvRHDYTi6UZIEdA8Es6pMUxBysekfA8q2a0fQZqqAna8ZXlcdy1_LAsrnv7SlAhWhq9hgBN2yKQPuG7uMrLF",
+     "token": "media:wPY_OMNxzJomjfcNUrRh4irHlcaOFi0G1En-bHFdwVPlFDspyIAU8z9D_Qu5VT-2i45DuEUMWiQCKTEwBJ8haVwrZZvLbLxu7xqjTHB6bIvz0nJpeiKQJbIFbakMixTo1TKcSGvt",
      "vivo": true
     },
     {
      "titulo": "2.8 - None y Null",
      "duracion": "0001-01-01T00:07:19Z",
-     "token": "pQdSOPb0-nEfWd1dab3xhNkDALxkwulegNMMygZdvTRW6mk_vNLZR4kE4zmpY10P49BtfmVP0u_520mGFiAOCtQvfUk0ReVsKAZ0izbrafKm2oQlyE01TaTmnR-2ZqCUOUczApyr",
+     "token": "media:qCqs38cduX3BOymQjQo01QiFv8j1w07Y-gTFJiUo-DOKt4R3T0poJq__cDxYZKdYA18_6D6j3qOJkW36sfmi4aMgJgMLaGAnrDJKoEKlhzLzo6DEd5y5C6Q_gt8htzhc4PCAwBqg",
      "vivo": true
     }
    ]
@@ -119,37 +119,37 @@
     {
      "titulo": "3.1 - Condiciones: If y Else",
      "duracion": "0001-01-01T00:16:29Z",
-     "token": "J5c9zy_zUuwIfPTh-2B3s2V1Peh7_-gPnTCNvQgL018cVcBCwo1FdopbHYO8HxxFaopre-AqtMNCi6lgrxmxcOscYW-zNvNdTO0g4pFjFR5RPXz9IzD3ay8WOtSWwl_6WWL1jKxo",
+     "token": "media:o130q_bVIm5bUPrw_pTHQI3aRNw0WbADwH59gZKdamC1A9ZB8jicNdfcliXFkG1D3GfAkG9iVN9mpOZu-Rz8kHG1Re1YwKLyXw5tK7cIYIHGwz8z_X1c5Mdw2aExdiDtgdo6BTh9",
      "vivo": true
     },
     {
      "titulo": "3.2 - Bucle While",
      "duracion": "0001-01-01T00:09:50Z",
-     "token": "1it39On3Dsa75U3vjaOQYx_YRLOwHmQuByGroxg6_jBnlCi8Jf6_eFK850NIb7Rf70YvnbqaL2do_Oofq5fKFgzlu8tAEJpc4T9-e-OF8Pg7NDVRa2YbT0ztMEqQRC9u3C3px2Ap",
+     "token": "media:71tRS5LuwfwQ4t7oeJugavhEPqDE7813oiWN4CNZuTjQ9zgspvxyVGW4QZL-yxhFZnh8rd5CVPjT5Mgq398AGbguf3Rd-hKcq1WI4e7ghN145Xh7_j-xnbIIelNamh0wZmD1a__d",
      "vivo": true
     },
     {
      "titulo": "3.3 - Bucle For",
      "duracion": "0001-01-01T00:13:42Z",
-     "token": "ACTQqlDX-dbJNNXa_9nAo02YYN09Hn-lmsxsCdtmBHt-3kw7epdJaxI1pOq1tGYfEa_LPGfBD3n2lyGbZbvK5DqchrRzCxYf55MTY0nn3sduH6Ih5FQRQixjyPzGoaZ0czOsVdm4",
+     "token": "media:cpivYwMDdsqD8hnYft6Gc4SvM0Mav5LTCNshH5K8g5NcT3mPT_DobVZGLcVGAMLTuNO535ovTlJv3x71hOCbpXFdRvYrN6cchAZKVyvJwCDjjyAUx_6v0B1G0AVVPIqAuiapwm-e",
      "vivo": true
     },
     {
      "titulo": "3.4 - Continue, Break y Else en bucle For",
      "duracion": "0001-01-01T00:14:04Z",
-     "token": "6t6hc3jypjOEU83IAfQRchVkAgb_HgqbuW8T20vM_cw_pY_Lpl1RKmniZS6KFKls9LtwlVo_GLHE6MgLGA9maEY-RBvIzp8j5ZlLBFXiyWMNskgJq1yQY7acfqEEJodgzq6YCm3G",
+     "token": "media:6IWmz8-DM4xOnd5CNUqmb5zUY-Q1oW_MgBOOR-M4BqL3WypLkOiRXPCTv3HpxQ2DQ-uxvrFGHlK8U39KtUZW-cLhsRjJg2w_wvEGC1medrcDXP1Ft3nAp0peX_WOb42ztnHi019D",
      "vivo": true
     },
     {
      "titulo": "3.5 - Declaración Match (Switch)",
      "duracion": "0001-01-01T00:09:34Z",
-     "token": "W_W4gmX-IPuJ-Y-sjQioHg0mYkXLjzHZvF39p2Dfw2a4N-2qhP1evD7T95ATIIXt98BAD2j0P1mmeBDBDvKLQs6KJAYV1qPoe2pfVfE4h-K7q0PA5IgjzsWwGjSsJh2iVJw9Jm2L",
+     "token": "media:5cY6zyS41U8myF09bt8YUmziTyI7ez17FEDIums3LT8ah1bO2YY7EjCHPZG_AWOphYGzAL4ETQrZIP1NOKW3UM7-OEaTSeMNeaLiS9shPp7dtJaMy6WrKnP_kxi4oLAppUjNVtKR",
      "vivo": true
     },
     {
      "titulo": "3.6 - Manejo de errores con Try, Except y Finally",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "-WY5GOcLvxnkS4j_fHq07ushBUbB4zBBbaVB-Q0LUCJolzibcwV2IT0FwJ9BwGlWuA4gTQHiUwv3thDCe4BDVLSJjFM2EL9p4uUZBcn48TjcCs1gYt0ak__0rfGnQ63XfQjjgWPF",
+     "token": "media:Hzk4hN2V42WZPKxaZAAVw-PRMQfEs6e4isZa79b4xKLPf_5R2clXruw6kYkxmVAASO8kS2M2mQEV2c8FYVLcl9MQP7pSZ6hRgjFTpwB571CSNJkd7DDb58Zq6HgYE2GmuOgNeDsy",
      "vivo": true
     }
    ]
@@ -163,37 +163,37 @@
     {
      "titulo": "4.1 - ¿Qué son las funciones?",
      "duracion": "0001-01-01T00:06:43Z",
-     "token": "ugsOfAJyXScbWnLPFG0w0QUp1bL-Pqm2FifjhLpmoE4LuAfc_CMI3QPlkG8FNAK_Saba0Yr075_YmcDYyXSTxVzhs6kYlJAT52b3sE1YEXAuj14K15N8TRCRvey-c3sWjq8EnQRT",
+     "token": "media:eYZJ30smtcfK2kKPvJbW9F-jztBhE_d6uK2PBIpCLL1jZLxxJY_w7MfVHR680--imM0898zOhjSQuT-t2qTjljtiDwgsXiiC3g7yjyq1vTNfQvH87iyeYuvncM4GMN_7V2F_ln6S",
      "vivo": true
     },
     {
      "titulo": "4.2 - Estructura de una Función Python",
      "duracion": "0001-01-01T00:14:01Z",
-     "token": "JEBIC6hK9sDCp-7DEZkd4Uzh3kOlEgd6czYblWFox9em71AfN9Dt4R-2Cf7IiWBoc9U_PxJEZYE2q17kBMq4Bzj90bI2tjkjZHbVE9Ykv3AHcHSEDSwie8EjQ2nnywzuR7WidD4Q",
+     "token": "media:rkuvQAAVtRlE4qxlxbHY6Cp4GXu2nrrdG8Tl7Jn7ho6hxhNXoFZ_4eRQGMH9U3XJyiaM_8pavQHWfp7tKn2SKjb9qJx6swydP3bqeDjHwFPh-Dr9rqY81BLFiyq-J2k2NTsqkl-g",
      "vivo": true
     },
     {
      "titulo": "4.3 - Retornar múltiples valores desde una función",
      "duracion": "0001-01-01T00:12:34Z",
-     "token": "HGJcBcJYDHcyidPRk87RWsD2rAsRIvPLk4XOIZtHwKsmFvrPy5khXbmdfeUc36fAfR2tIM7qoqFtX4Cp7y5d6ZtHBuvSFKiUaXexufDoFUBkgdbSZTfTnd_7jnUdm-dKxWPcaZWW",
+     "token": "media:W3Wq-3L-05-aNtkri1u4-HQ5HlZ4EEDHlFyxsZKu3CHFkTEjbB6uOX_bjeSZfKjA9M702fPOT5swMA-wMEXRpL0ghBcEF_Mlbwfqu0KBJ0_M1PeOB6mCA841OnuwQjF0Ah84Adfb",
      "vivo": true
     },
     {
      "titulo": "4.4 - Funciones y no procedimientos",
      "duracion": "0001-01-01T00:10:37Z",
-     "token": "fLiRHNFlQNDe1Fo-YfbV4ZcyiZ9Rjp7OCno-voCmWgJSzGEpEp7tMYnDq0ovuvS-_H3vA_0LkLvvlrz3HkZ0B6z3OYw17LRwgjaJrVNjSMZH_93HhELQ96dTw7IlXBHcC31S0c7i",
+     "token": "media:zSRZsFZ4KSS1kRY5FENz142uv8imh8VTFbziF2_J7fL-DmdnGt_CJMsd570vnj9KH7X4xENXe3NhSA7u9pR7iR4Ic-B-XDowCIKfvPKlEQNTyw0uMBFrQEVUQVDhe6Lk8FlyBDpV",
      "vivo": true
     },
     {
      "titulo": "4.5 - Parámetros especiales y argumentos de funciones",
      "duracion": "0001-01-01T00:12:08Z",
-     "token": "XVcpo6a2wFwOJ8faHz47HDz6QWI6rGMp37t6uCFEFTaBLzPwXzaF7wK6H8JTmtG8VLkqqBKXmRtDFSSOg79DFASzv7PNeTT6ikItf0IMT1pLCIIwA30Sug4o78RDhhn7xEfJ9psX",
+     "token": "media:sQijCIYBuLCKB1V4ULFKMjr6yQa4YX9F7TxY6jux5rU8wKrqZpFGViXTB-6xVcAKiX2KFwHoqUTYVEy7ddts7rTpj83Q8dqtTdQev_1k0xzS7x0XMFU2ifwuiSQ8U9i1tysK1aQQ",
      "vivo": true
     },
     {
      "titulo": "4.6 - Parámetros args y kargs",
      "duracion": "0001-01-01T00:13:06Z",
-     "token": "DeiB781hJd2R8UD9Rg8wWmUSY-t4i1ZvArA-Y5E9sW3QKZ86-lai7VuNo8Oq1PrVwuVWqCq8ZFp6dGMdT0N_zJ55vbEBdH-zvSbCA4Lv4z0GA-DQWqxjV9R4CZ9QUDLgxwtrikSq",
+     "token": "media:hbHo1yyMqfR5cAg_W7gHy6N_a27aPVekHKweJ8BT3lQ9CzxEYIVQN_GaGZrYs1_ljho7uwcWo1wJ0NLIRITT4_GpMsbVSQ0bAH-iP77ok59d2s9af_rbbjmFkBSxVLST5QOlHH5i",
      "vivo": true
     }
    ]
@@ -207,41 +207,42 @@
     {
      "titulo": "5.1 - Creación de la función principal y punto de entrada",
      "duracion": "0001-01-01T00:06:08Z",
-     "token": "j5cOV-iZhsA8sQ9yesAFenPL2-yxkgJ-PYxYo-xsyUcphOejunAS8MswahB4W-UVj8fDZJTo3TzJ3Wr8-eYK-mFcgTgOpomYLZpDY_ihUv3_EJvGNh1jOpRSL_JKErmzJyOF-OKY",
+     "token": "media:2_5dY8Epqt7cu_19YjSpLNTudVJ5gBcVIbY6E3kbErilYuAK-YMYWiXgSBc7gzzr_flSlp5UfctHatiNpLVhHid1HcZu4q8nTI8V18euEQ0F8m42by36KNJL75B04iZc7ozfdQeO",
      "vivo": true
     },
     {
      "titulo": "5.2 - Menú de opciones del To Do",
      "duracion": "0001-01-01T00:11:59Z",
-     "token": "Pd4mnJTtXGpC-Gku_kPRqom48equY4VI0sr6-GueMj41qdkqHKiCZYF6gQBQWe3UkZdM3FF1yZ554WobPZDn3iNngl3_rKkFv5BcukEa4J8AeCZ23FxDiHXqGNsZNJL4MArWAtWf",
+     "token": "media:EMKkFzqixzpK-u5wMvAGBpdrafr5jrBcK-5nZnvYHm51M3wdAWTI7tElWP7EUiLgWTtqSDxy2bi1gISRtWGT3Gk7zmvxk-XOhWL9NIxOEaMs1U7LZijidTq0Q-xH57_5z-beLuNi",
      "vivo": true
     },
     {
      "titulo": "5.3 - Mostrando el listado de tareas",
      "duracion": "0001-01-01T00:07:47Z",
-     "token": "UuWK2odem6-lIPBH_tmWVYQdPetRkHMiYC0ljkylnp_nMLAXfEWNVOaW2dOAAdBG0qwWNk4ylh9EL5f7-K0j4zCxrdqihz4qjFLL7x1mMeFvUS3BVLAaqxjqkDzXhSrDS6dv03lA",
+     "token": "media:kq69ODwDPSLMmIOXK066LMjHO6WBBNh5Tf3bvS4oEYgnwBjRd9c5u9eVBu3waRNbmArpZaxbGL96bK07trbjGHQJPETf_3IQAQWTEemcYawEleyyN1olURY-r7urDXSytdrWRNNY",
      "vivo": true
     },
     {
      "titulo": "5.4 - Agregar una tarea a la lista",
      "duracion": "0001-01-01T00:08:23Z",
-     "token": "Dxjs2j_zoZTNjS7t1UFbRbTqhIXilumrfB_vLs7o2GpFRJzXvjDd-H-yviOWiV2mTTbHJ01hMBfZ9NEuUbefky2ipG2XRWWwB8XwVKOk5b4WbG2z047Gz8ZgqV8SXx4mlZCWjtsN",
+     "token": "media:1RMXmC0EakT9vD9FBw5XYySL-tSM6NQdbvumYY58zg6e3fkyz6dG2ezzI46QUA4MowF5fPklmjE1eyT0c0gTQ34ylRAohzwJDh2LnP0gHiqwyfX2cTM5dgFEpLi9c6tPVVf_iNSM",
      "vivo": true
     },
     {
      "titulo": "5.5 - Marcar una tarea como “realizada” ",
      "duracion": "0001-01-01T00:11:38Z",
-     "token": "nO2zQ7gy-iL-k5YU-Tu-Ns0MJaPEk8ldlBd6BYo-PWP70bRULHfnCmWLuSpMC1jUGzYhg2COFYM_26Wcf8bEmS7BUn-Cio8dXRU-PmDf9jrDVxr2dbHSQscXaDYysftTXRW-B-OA",
+     "token": "media:ArbUjErcP0Pm_SOOVSLXfVyisQ58j0VMfNylLjyeS5CtGrd_f-T8NpX0EuwnHiluAzE5csgoUEA1R-Jd4VwGHVEvEn9PDzqJ-5YicH5J_FA0rzdpYqDqG2YzELungygwLf0uAqdE",
      "vivo": true
     },
     {
      "titulo": "5.6 - Eliminar tareas de la lista",
      "duracion": "0001-01-01T00:11:40Z",
-     "token": "z6059NKB_CTOFKQLWbL_he4LlOhFg8wuufYo-yrHEEKhGzps0RPERUmKT5l6eBzmk6PXoVvSnatTEhDk4TzHB6InJVnKxAEDHQY_V8iQg46JiN52D9iM3gPp-GcM7gJHBFCp0ZaY",
+     "token": "media:U_NeR2Ebm0Ef9pcQznWLB52obzPMRMIFqGD-sThMUfGLHgK16sYpFBfHhBtI4egW30Jf0TyKojAygOO1draymCAL_SF8n-CkiMordGiMhB_SVc1l7FHPxpcG_rP6osAMHuOnhkA8",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-02-15T19:17:22.433282Z"
+ "creado": "2023-02-15T19:17:22.433282Z",
+ "pendiente": false
 }

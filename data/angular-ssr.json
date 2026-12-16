@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - Bienvenida e introducción al taller",
      "duracion": "0001-01-01T00:04:23Z",
-     "token": "bCkYedrUjBfeT0IlhTcLpEW8mmY40qsgItz3jeosV6TOT0f-XBuWdF8GkxkJvHPsCZ_se2HRXSRt1SYKnoW097arzNPRZ7AjRtEn4sLm1jtb2VAb-AUewxV5lbi2O3wqkITDnenJZrrKX9Lt",
+     "token": "media:Fd81PRcqwc1CwQgliTDKvz23YAMv2SXATtFtsny4RI82ERb9jVjWTQVenSUtUtWjvBIs347txy1hag3WRYPKLtw2sTkdnPwlswItZkY3tp0mTWEWaiHncE2shJtget1VqFYThbn0ARdgKRbd",
      "vivo": true
     },
     {
      "titulo": "1.2 - Creación del Proyecto con SSR: Configuración y estructura inicial",
      "duracion": "0001-01-01T00:08:49Z",
-     "token": "GXPFyam8vC9nbzLev3I-rsCbaNUauLAc4pgA_MZFMCC_jtU7HW7VsRWvIZB56bTk5snjodXqte6RrtB27ieRmBMvDUutOMLCZqN13B4ivPeu9khL512v3be2W9ao7MjzZE9orcKkXMNP-gV_",
+     "token": "media:zUgyyXpex1sF_FI2Ag4K9rJxupO3ymNqrx2BNDT2euvfQkHLHHiTSET7mIO1OUjalwKolRhyimfOQ80ZUcx3D01Rl9m6RcRPsmB7FgovRiwPItO_J9ho4C686rScUB_QRyjVlgZJe22QPU8d",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creación del Proyecto con SSR: Renderizado en servidor",
      "duracion": "0001-01-01T00:08:11Z",
-     "token": "ZBw1_z-vOkot5oASZ00p7AYJWeiEhPxtneEN-fquD0mQQ_DptqxU7U2Zdp-ksHJ0t32_Jrl30j0ky1XlpSsoro0RWuBzjFRNYMrAKtIR74g5RFsHlVKOvV4Ene8_8Go_JLEgd0krFePu5dAK",
+     "token": "media:JfDbCqrN4VOigR80vABiCrRICPLGUAN9wD6ZX3hkrYWaqJ0ZOCNBvpYSKzUpU20cAwsx92bWS7vdoYJlGE_23O1AK_PNJkSWJXV4_y0SvmFlFn0IUnMNDdKvV-DCKMC3vqhM5rWfU8c1U4Kk",
      "vivo": true
     },
     {
      "titulo": "1.4 - Entorno de desarrollo: Instalación y configuración inicial",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "Rec4rPBNS2RGC0bSs3sBtJzDvUr1Kd3cIiN0qCvWFevdZ8QtW3KSKtzCejLNOOjrnESlcFPiXrsZsiGtcSqD4GCH6BmttnBdTNfObZZGOqSI9D01J-jXnm_Y6qHf7ApK_mgKN3QNTKpx29bJ",
+     "token": "media:Sa_3lsPq2J7jXcHCYZoMiIrcUcSHrWu4HazJnLDzpNCK4bH1U9IO4XyfL8DTC8tUSYK6VB3yMsNHcow73s6ih5uqEinlrO_MS0FQUkzLInc-2dGMd1qzaD8PjPqBcErqMkFpQoDvdCg34NW-",
      "vivo": true
     },
     {
      "titulo": "1.5 -  Primer proyecto en Angular: estructura y ejecución",
      "duracion": "0001-01-01T00:03:42Z",
-     "token": "AWna5eBD2Nsh0tMsJuIC7Wp2dGVAEsW5PtjiwuNBBjgBSiCVQ7g9TAWiE15dHgVSQT35c8o2ZNRggus1PNz7dlEunIxspkXQUfcI14IH8wpD5dEj6AatwBCIHl-BmJzozN_qe8gncE4qMTiJ",
+     "token": "media:OWFA01tPuPVEVlxgqTFGaxMaMpVSsNWg6tNjpZISpbyeHIvMkOiKJOSlXJJOyCDs_rg-lu30vMP0X6wxpJvFZ2LNmw0m2VQehf058-YttuFoyaI6C2FR6m_BSedLCpHrZnkf-MNvekuiGdSn",
      "vivo": true
     },
     {
      "titulo": "1.6 - Componentes header y footer: estructura base",
      "duracion": "0001-01-01T00:05:47Z",
-     "token": "2AAYoiJ20vcmj_4xG0RxNQwVi54-vBSo95J47XbG1iMwFpzgGZ1qW0B70X-jOMkiaE8yD2a_0_HV1dZwgRIpY4jzGWDz7-2EdIGpX1ms3AY0YSGRs9n5xGR0MutYgf9BXwRzJyYjMuP-i6rE",
+     "token": "media:tEXLicisi7z7rdIYF-D4WCia0XEBV3QOe96vAKHcZvCCDTo5TCmFPqc0RUhrFEWkvfYpe--8XVfYSwvMVRCz9kUY7_ce56GsoGzmN-M0Vrdfh6gAecRvD5MYo4b1NDt3R2CLPhDaOqrW0oz-",
      "vivo": true
     },
     {
      "titulo": "1.7 - Implementación del header: navegación y diseño",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "8_LbNjoQQyb8iNNF4I6RddTdgavXnY6omEAeyJ6uzf6GH8jKHa-6cT2rwH9AGA7NAh25RqoIw9VyDiwgHVd4uv35Xd5NB3EbTwN_Yj-SDtbALC43UOA0COrhIHJMkT9hpZzFAp8hgCbXGL2m",
+     "token": "media:i1UP6OLdF08cUl9WdVP9tUpyajgp4pVoCJmbfTK7b-9O-EM0jgwHpj2KKeGAscW7MMzp26BCZbJdlHFbrvVAFmBQOKTvyOMlPuwEFOFWqYNWhQIlsIkgNEqNI7D21JGWJBroh4Ptb6cmlTF5",
      "vivo": true
     },
     {
      "titulo": "1.8 - Implementación del footer: secciones y enlaces",
      "duracion": "0001-01-01T00:09:34Z",
-     "token": "2ftNovACxu5P0fYUO1OErYN8GxtV--EP1rHP3K8aM3T6EYIVocrVpN3KERIcoJANMqgyZcWSwHoFy012IQ69wI4BaxXlPIM9Ep9EosEdXMcTuZh031F8UWrMcFmxQvJCYJPjlIHfxECxzD31",
+     "token": "media:Eqfdt_HejORW7b9AcMIDAPs27C-EsjU2XvxNxgAlYMAPcYTKM1p585STp8NJrZSngjHx8ULYndK0dbxpqdMmIS1HWcij9yXVn0sMkqUR5QxnUj5R3y28u6fgv8L2z_g6W7SknuZsIRVO_DqI",
      "vivo": true
     },
     {
      "titulo": "1.9 - Revisión final: header y footer integrados",
      "duracion": "0001-01-01T00:05:18Z",
-     "token": "jva6Fgq3T6akl4aZrtkLnaSg0BnXbcN7PoDkh9Zq2h8wfd9t1MbIP4NkGKatMaQEqNAzD2soJ1qAxZ6xhfNxzkOKguc95gXNufDjL3S4gS-S1yyHlI_tAuhSRToJgjE-HKCFBIKVyW1hFn8K",
+     "token": "media:5PQ6IGZ1tftf5-Dnlii8WWS0f8eBqcDoO5GcLvFYFGY4FVVZ4NJ_kNGXGt_Q3gNHvVMNeAy-R7AuUnc6Ouk6tBS1uXXsGbx03nw6EalihcQ-wcqIaDJWwMa1B95eyLYQHA1aSDq0FPQRj1yE",
      "vivo": true
     },
     {
      "titulo": "1.10 - Demo del Proyecto: EDposts",
      "duracion": "0001-01-01T00:03:14Z",
-     "token": "jioZtW-AYgQwTcZwISv9K3L-MCKxHWrhFFXms6prxd9t8Jz0HKhg_H3iWZq2yL0f1Ti3_JfrtT79_TRjtsfW4k-jzqpJWM9IDc1k8J99OchZui_Mu-jB2JJBfg18d-eZFpJeqZnLGSnbDfT_",
+     "token": "media:rRDAoi3Uz7sedfwP3JLNM_6vzhDpTEMnvrzSxKPmDrFRB2H56BNOFjrOfgLkGi9Ca-luQdjmuNq8hs6Qiy2nab4RQ-pPbx3iOs3D4sAkk7Np3YBwwqU2luHv4LgUlxLDgDVwSk8gbZ_Wz78o",
      "vivo": true
     }
    ]
@@ -81,37 +81,37 @@
     {
      "titulo": "2.1 - Implementación de la sección servicios: Creación",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "jw7c3xsA0mSHjIvdDA0P7ZkRpoybUBKWThJwM25kY39wlN7D7NXuujsJnClpPFJEYJdb9TzrCqrxXaUO8QqURY88snOrOCQ0lXjD6cZkezxiCB7BQ6LJlYfH8TRkJCwsX2UmzKswDPY9InPf",
+     "token": "media:Y2ziSx_aKSeRcDgtGlTYz1KzcI-XQzVN4twiXvwSAumpOBW2t64pPqWVfqFrj4XnIqY3B_yP9bURjppD4hHvvLpzTooM35hn1m78Xhixsvjf6U6YsEjSGzGPIWozYStljjwj5Pwfybc8U-dO",
      "vivo": true
     },
     {
      "titulo": "2.2 - Funciones personalizadas dentro del servicio",
      "duracion": "0001-01-01T00:10:14Z",
-     "token": "bXZoSsg19dMtXybgTtQq4utlJHcmhXF8WwSHB16EBjBAISEvQF1CsylRK7Br0l8DV6OZuZ-7jUvpafzhli4iM6WxzU82kQ43Dze7B9R3clGogU0PL8Z9pD4BA5atA9uFzquiYXbAE6idYSQB",
+     "token": "media:ZRQxukZ7v8zTnhdlkA_JbUSobflHiyfv6nXO-FW_RnQXmFMoLokXr-Y_TVMUYqdiQEakEZn04TDWTp2jPOFffoqKXNudN79SIDWsuagIogK75ppLLmInoJat7S-coHVauE_7WjIEHSGsW2ff",
      "vivo": true
     },
     {
      "titulo": "2.3 - Uso del servicio desde los componentes",
      "duracion": "0001-01-01T00:07:17Z",
-     "token": "Gj49pwCz1t87P2vR-FKKEr0d9t3o7GYrasLdWxa-RuYrQVhu9zXygi4j_1ZuaweLx1Tm4KWAm0wp3VxsdP55rLlXId0ZIFdlroJbUp2sF1WiSIgzONlfXcvDsIVazK869p_QJyKiiTnS4j3N",
+     "token": "media:hCPONQHUGRWbasty155q8AtF3OLxQTwrEc3EVCtDyEre8YigqLCuchu8nyIx7vNf0xUilBNrLqQarioaDWafvb2ET3fQ5JUGlVBoPu5xs4tGCCSPIglAkuzzQWj_uAiSbYl0U45poFl2v2Ge",
      "vivo": true
     },
     {
      "titulo": "2.4 - Construcción inicial del componente IAUS",
      "duracion": "0001-01-01T00:10:44Z",
-     "token": "PhNc-WqPTR3q1pJbGiGUp5nZtG2Jox0w4SE7S-l8A25UfxYE4dn6VMvmZ3QQC_Qba6vzv7g75SuofO8REX3bH4sD-epe9lNQ2v0eNXrG7X2bMHbFrnPcI9pIncCA_9jViwkj7dCIPdNZGsyE",
+     "token": "media:IC_eLToJYvjcldugSjxTY0ZqEBzron9Z2atYSTK97iwPQvDM_MAlVv5KleRP81JXaYazKjjJNN6pxgiI24HJOG8pJm1rNmfgTbPLIs1WG2KR3vRqP3MYGaI44LmUtm231nfhxZ4TSTOor3oA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Consumo de datos e integración con IAUS",
      "duracion": "0001-01-01T00:02:46Z",
-     "token": "YW7qTtSaU2BwG4wol2ZXAvEfpfvmi_a-S5bgiSzijkd719D0nsJMY7MnYxfIZK6i86puM-LsIM-8zEc-jF0BzlW_-dJf_E4NhdMfr2Uh7-INXQlPVr_I0SzY9R0y_CQrev93M1l1R9I1guav",
+     "token": "media:hmSPTUOwHTUb_WShPWE2Lnrl_6lrYg1RO2QtMto0nb0G5M35iZLD_y_IRwT_0qWWsySBXSd0w5EefildLvxUkzMjCv_mCTsxo3qMkMOMZFzMSPu2NOstKEghAJhhz-eE6MKFezZE9tJt60Jg",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:13Z",
-     "token": "J39aRIRNRvs2do6-HspREBZbi_uNSxVfN7FaftvD0OQd8m4OZj5oep1PhLHKp4joc4a3x_HaazMmMuoi-1xf1JUrnkDvCa0K5Svsp_6KlN2PgJ2YnouHe0HO8PfcDJCZVeJ3kaTPIgSMr0ub",
+     "token": "media:-2ry5wtaMYV703FmaDU5y8l5R8KR4pzBolN_9TMA8fmACS2uFQbFIttYuquORg5OelZLZkOmhwXffPwm7Krve9wO5vCrr2KOm0zb5GykxIHdhbRX873f1ukXn3FoPstC0XvHQETSmauiia0Q",
      "vivo": true
     }
    ]
@@ -125,73 +125,73 @@
     {
      "titulo": "3.1 - Estructura general de la sección Actualidad",
      "duracion": "0001-01-01T00:10:30Z",
-     "token": "D0uV0yZ312YmUO61itcC6EmoaBIXd5XTM7PhZwH6Bip5PcRVGJ-OaO1N5RIfP_S_x029PjAI5WjQa_v1oDVo-kLz7t7h_a04sPcrdxLSQH4BnmXI5GjMLC5WvpiI3F5kK6IZHzTxijAGHeM5",
+     "token": "media:hocn8WdFgJ7GmVRVUaGaI1vCHyPu3-azqnDkIhY8-g4CINLPyx44X_ikwG-Ont_DGxFiJEp4BZDmgdElq9IOpetwWiefvmD7vzm-bAkrH6qIwDRd-zaQvVNH8tNvqfJJFhdiiMNDsUAOHqK1",
      "vivo": true
     },
     {
      "titulo": "3.2 - Implementación del contenedor de noticias",
      "duracion": "0001-01-01T00:10:32Z",
-     "token": "aggc5hiGkS9pGjGR0xrO8Tll5Wg16y6f0oMuvdS7NGNm2KaHkodJphcO8US-A_7OaMIXtrUu9Dgj93Lj-9sZCm9drUbFCIpTnOXOIYR-29wBJjXnkxpjA98Pss7ky5IaKMmafzc1hn6anJJI",
+     "token": "media:0ndyQut-Wbk3WaXaNA0r1WgycaVGMYvimzMIa50VUP8Nuu6Rx6dS8ASvsYZonx4-A1-ZbBgFys4WL8xqFbFaUAdjX1AFIzskItGlZMkMngjNSEGmQ-EeWeTk56mOG-3FUTz-etdpOF4XLh8H",
      "vivo": true
     },
     {
      "titulo": "3.3 - Maquetación del layout base con Angular Material",
      "duracion": "0001-01-01T00:08:44Z",
-     "token": "rL7pc8J-WUkw_SGo4EiqlG99PFGhgbtuEu79WeycvNt7HYSquuPp-Nglhv_39NYu1Ppb6Q55-pXxqlLzIXBsBc_2ZMKo62eeVPHSLZC6784rycGmLYWjl21yqyuVnoOtPN34fWRhnc11_HJv",
+     "token": "media:YQNJ2-le8oBgjYntAz4EFgChTd03EMlfvB3beWzIagOk8hBkfpeBYoW6EjFnXpOzFrcLi8EYa3CQkqLS3iow5CS7bJOB32J7Vl4VFDNLy8CZR3CxOeo7PWAeeqvfOaqKgYtry_v8alCFAdF1",
      "vivo": true
     },
     {
      "titulo": "3.4 - Maquetación del sidenav y toolbar",
      "duracion": "0001-01-01T00:10:13Z",
-     "token": "s0qTcbxObfBp9BavDZoByGI2Trb-UuXv9FArw3tAVNg4Z8xKN07VcxUprHR_HgyO85pqQfW_MAhumy9dm_8TXFKuvGYnkDPIHv8jbxMQSzqtY1dcujFlmo4Yt76UnRTdewpsnYZHvAlTXVn5",
+     "token": "media:hR5krmX0PD3sWZdtDZlYQCeGXgp5scYnyf92eMDCDaqQxhxkMHTlnX7Q2xMgQOEs7RUyqQhkRUf6TCTfYfXdHmYrxw3v3Iigo7pfWcWtEaeTZ7id1IqZO1VVrXI6JRcnkUD0gfdKkqWwZX4l",
      "vivo": true
     },
     {
      "titulo": "3.5 - Maquetación responsive y ajustes visuales",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "IbNkanmhPuBJYdx8lKTqnX8ssw0YV0KGZ2Wz9FobkGmaxv7EHCwMsEoeDs0UJRIqiEV-qlbDNzpTdA7uMsjNXAe5iZCbKAmavFmYXT0w7B9WI377z2oDRYal-ZJ7Kz4xvhy_cwGtSpyIDQ1N",
+     "token": "media:sseE00JW5LSehf1B0zpTqM8FYMT1qZvG4altSjo5MNeY38XtAnmjPGcgc9SvXtAShNNO9_t3N-AoYlRKdoyPfK-28ofOmtQnQ21Lag-8ZltRt_eZkd6zBCPAornAJp4SDS5Ov2TFEnRQ0LbF",
      "vivo": true
     },
     {
      "titulo": "3.6 - Creación del servicio de contenido dinámico",
      "duracion": "0001-01-01T00:08:57Z",
-     "token": "lEDzl8egbiRDG51u9hvXtX-cH1rqM60sL6xB606VeLyuq-r64P7w0wxCmQ-_jhB7hjNTva1r8bEUr4Rj6P9URovny1A0AC5k5-55yBgiemCy5Up-7yHv-ablPlrcH2PQ82OzqUT6ZZj2w6-R",
+     "token": "media:d4G5eKxkxhsa9Ec9M1q1C9FWJqEqECdTexFCMuGYrUyJUdUQdPMf4AAJFtWqdRo7pirgHeSyYXkldMdFei9-VPZPDLpi3_mrJi2SNzXPOqrk4CoLKFsXObJqlANyNXcmy81tgYKDbeRhUS25",
      "vivo": true
     },
     {
      "titulo": "3.7 - Integración del servicio en el componente",
      "duracion": "0001-01-01T00:10:40Z",
-     "token": "Lh6L20QO_ZyddQcGmJ8FkwboRQywDLp-66AKLuKprdITKccuy6emKxNc8z2qwtFLw82ItGlgGIki876GZ8luJctXde0ASLeuvMI_rJUDExbKV_HybHhcy_kBZx881W0567qP8BEVVO5XtCcs",
+     "token": "media:pXqSlZ98mphMrVKTNjOPPibl24pFvvz-00BS8Y0T1EVEr3KZBOs8rVwaC5_mjeV5QSzRhsgzcFQYHo9lotpfN0ggmljUeM1uGOBMVURlfQp2n5LhElnGzMWUd4J1nrsKKkbIXNBy4PO3Khzu",
      "vivo": true
     },
     {
      "titulo": "3.8 - Visualización del contenido dinámico en la interfaz",
      "duracion": "0001-01-01T00:04:17Z",
-     "token": "nYv4F2G42-qNNR4_xjMdtEhqT5yHigV8CJmw_36swePtDkTNjBsdjAXA14keSqbzKCMubD8gFxmDo1ly6tL3wYVmnganSWDkO8Kves5RjRWRIuYAJwrNICZgqipBRDrgAOSdbJg7U698d3YQ",
+     "token": "media:OumY7eVGbx6GnABxVe1cqCnjy9lnkg1buC_ZcIvJn1uSiFOIXm40KkVdMVgy72I3LR3cY6MbxUXiIp24nMwATkoxX9x9MNjq01caw-wcEkYKuTVKlQxSKn--4gHwlhDCjpWIR0K9cq1W_pAY",
      "vivo": true
     },
     {
      "titulo": "3.9 - Verificación de hydration inicial",
      "duracion": "0001-01-01T00:07:59Z",
-     "token": "Ed3cOQ54SmFZWbv2zZsJZsodfbuHOCdBJirMW0dOcFdSLfiWNhQbuKHYbc4B7_F6ECN8LXb7Xek8Why_YH56XkAxqS5Uvp-OpYsVny9G0i7BYDlEUdF8LwSj0UxCKJCzIM6XmKZJI2guW5Rv",
+     "token": "media:FicQ8q1JdnOlktohO-tJoh5_HwOTVlU2JyAB4aLvAFhu4oZ2g8zJ-lFjGy41v8r8-ddHZqU6Qz0UOaxGEDSrQG3pSUAinqvvRYn1IkuzIqUd856ee1_VEM0zZx495gN6mHJfJeSt6ZXZ_NFE",
      "vivo": true
     },
     {
      "titulo": "3.10 - Comprobación final de hydration",
      "duracion": "0001-01-01T00:05:06Z",
-     "token": "-HhThfU1x_mFcTcwiWUSPM6tHZP43vM21aT9CfoN_4kGAvVInEFeeRCawU_etrxW8-jdol4eHhw7_5mELp3CztUKjwtB6eTiC76TQEXCezlU99OQUHkdpv-IdECgikB1o2-tX8fqapxI-zxw",
+     "token": "media:i5akmdaImSD51szyxiTEsdfsYXILVWJLvVbaQNyWyBc_HPvoxG0oIHWADwg3BewvC1ThF1Vf0aWJjYrWFEJH8t-SwPkVkl1uN3kglCexrwfWwYfmNEgfWSCQa6RhYOqWJEwMb218laJBH5B2",
      "vivo": true
     },
     {
      "titulo": "3.11 - SEO estático y modularización",
      "duracion": "0001-01-01T00:10:49Z",
-     "token": "zswcQRiGpEarc4aztGoULwTOs-GaySt2_1h4NY22BcBgENOuJ0yUoSdZGprzCzuSM-ghO_Qki4Y_KiICKEmUXP2YYuSuodS-y9F62FKb48hxjveK3OS_tkdWLF6PEmIY9eZjcMMIbz1-_K4P",
+     "token": "media:3S-R8Dh5cEh4iX6SjDe8BYrD8FkEm19XJkqZEKsU1oTpUEwLEZkw6j6Af9KnOSE66aI-Qcx5TDfGjel1MZuESZrVLZwWbhLRwowvtDFmglTvij1X7z8j2fYg5tN_iqL1oa4kQPHGlp4a4-PS",
      "vivo": true
     },
     {
      "titulo": "3.12 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:24Z",
-     "token": "dppOv91_yJfxjvxhR7kOacok3DiL3n5bL1BL2o3IYWfyLTRdw47q3nG_OGIpPotH-QMWqgcBVaWdeToXNSN2bhkJS_SBPKIv2nKktZQ6DvntO9YydorJ_0tukGQvFe7TxYTtD95rNYwtvurk",
+     "token": "media:waddcTmATcPULaEVJSbTH6fG2RLKFjXdoyYwHcech6zyfmP4YV2DEFHW3uVoaJ6LFOP-cyuaXAErVvBHPLBPuvzY-Fma8BnVH0b44fuwmmT4sL67OsnAFvHMtcABVKw0vOLPEQR-aOI5qjNv",
      "vivo": true
     }
    ]
@@ -205,61 +205,61 @@
     {
      "titulo": "4.1 - Creación de la página de detalle de publicación",
      "duracion": "0001-01-01T00:05:56Z",
-     "token": "S4BtBv8AOI4s1yLa1rF7Z3ZrtBMnUhf4xfZeyHiHDECTKX7xw0vbY6TzsHsagimrjCl_6qXtMXRs9kaEKSodyGPgOV-PYxpsWcYavEHGewD7F9LmZfZHD0JEUDClJObfZ6lCjOpX3UpSSBKt",
+     "token": "media:12Yn-r9PH69SPx6j3kq4w4Gi73uwMys21GbsHXaiMpKgG55F97xDxoI3TWdffuAgA4qFXFrUq3oVuBxo0acq4uuE2WypadUowO5hrLw8m4iyD9Oj7T0eBy3ko74XDsrQ6xxlqYVa0C6fXIXq",
      "vivo": true
     },
     {
      "titulo": "4.2 - Servicio para obtener publicaciones por slug",
      "duracion": "0001-01-01T00:09:25Z",
-     "token": "2bHHDJ15c3MJ4YpNM1QHY4PFDxO0cLnJbfsCLK-L-ODwDvVNK8s_CYM308D0pHp4I3mZBkQiODf64DlHqyOlg3v19BXl9WpiGgUOmOmZWtTwSUYSMtYEY_Z9Keir42eVdr7T13tAKHTrjFdL",
+     "token": "media:yAhN3UMYT1CQkE-90ZaWzvrp5-nozfVoWRvReDp8CqLB-mahe_d62xXDTNr7duzWcDh90iepnjAhWZ2u-d7KEnrqDQCbDhNEZAe972YRf8lCTLGpchCtsivDhqD0KmGzeOjdhYwyTSMD1dL6",
      "vivo": true
     },
     {
      "titulo": "4.3 - Uso del servicio en el componente de publicación",
      "duracion": "0001-01-01T00:10:36Z",
-     "token": "euTG5QL05HQNt_45tNRF_AIdgaHZOXLhDViZgqbPS2P4q_j0FkspnvCmHnPwxb_F6rC_vBduzuiI-fkgtyJLbzSzddt1h4FUPvX9oxbnVeItTlKEc-L1W2AJUUG9pX9u5B-XuFG-HaibqSht",
+     "token": "media:_pwDnhxzNvk4z37NxMCk_8ttUiT8V-F7tIqiEFi-aHR9jmlXTGLvbeYRQSBMHAKDx5uIjhExCTqJLZY3TmIIZuLLtJKUtmK3oBcma8tO3pHMIbdVPjHMwhYjdQ1U-0-6feBzhY0e3b1hZkGK",
      "vivo": true
     },
     {
      "titulo": "4.4 - Visualización de la publicación obtenida por slug",
      "duracion": "0001-01-01T00:01:28Z",
-     "token": "rH016jCl8S8d2H1loGubUbfNvCjClieMnY0t2W1Rc1z93DSeXARGu8BuoT8aZV7EjOwf1aEXBfcrkToBADEnxQCsM7NQEFoNp7q0lW9mXxNfKOP35Avm2hW-e16i8GGlN-5xuKboxfOMAkG1",
+     "token": "media:ml40am-UvFBmHb3aA5xSkSPlN-Ib4Ce-ZsEFKEiZEmMbZp16Ep6ZNHwoYXHiUv9rbGmBvoeFrjQzZjxes4oy2OocYqiTDIn3DqTno0gSrAucJM-DUcpj-2o0izETzRd0VwsqroRcNbdgQzmt",
      "vivo": true
     },
     {
      "titulo": "4.5 - Renderizado visual del contenido del post",
      "duracion": "0001-01-01T00:10:16Z",
-     "token": "SQyI_nL5LQ3-EWVFR3jlQlQdwcQS0Xn1PiDszXg9nU3uuRChPJOsshnpETwTABrNd4mO5mX2ZRB1bqcNV3OYz3yhdEvb6w-P_JKWt4j91hk-2obVXMOoWXzuWlOj1_ehsacJhylsnodpDzW_",
+     "token": "media:yNbaa3HtB3INvHQZdl9vCLIev98aYZ09N3rK4iCWf9R6z-L3GWYVkcHVScm4wP2sBnOkkXizWrhSX514HYgH5MMP3aNtRD1Psu85jpFlWjzH-rQvsM4a_XDCELcEFsVMBYAsAZWTV3fihy5R",
      "vivo": true
     },
     {
      "titulo": "4.6 - Configuración de prerendering en el proyecto",
      "duracion": "0001-01-01T00:10:49Z",
-     "token": "7wohsxognWyCsKxCl1_ZChfQHYXAk0NnGh5V0CWma55xi4fSvvxrmW7y1WJIKSFCxedxZwMenZwIN0OAUeG2QRlcLZ06esVBobVJiC4_KHkYdooUqVbdV7uUg1tq_hPVO2W0p6ksELn0VFzq",
+     "token": "media:JRZCQeKNS8xVfWgRxOeKpyIdlUXJfH75t-cfp8j2lBh1WnDOK7u84j2TzxfUgzLoFK8kuTEl30mvr_NJCdnnxHUOvEzu27O8VOhLGiwGLpPpBpHv-XDMjNu7lXTwb6q-goUcPlE3v6vreVL1",
      "vivo": true
     },
     {
      "titulo": "4.7 - Generación de rutas estáticas con datos dinámicos",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "cwfuLvCBdq3o0rDYP9buhYLEYxEDsgxzyjRaIKr7f_T6XCcPyVy_GDExog-oLsz5J6qfjZblLqZ6sgkwYCQav_z8YN1lFioTufU2AbMqDlmtG4kWAWNe9mvjAY2KTFXFE8tscNJHct-jMic9",
+     "token": "media:41L6Hdf9LTcBex0jbXyK8zmxCVwhKIEscRoDjzdFp3ZFSQEEDyAtuFtSSdnAvAcWMhFJfIal9Mmg8NFPcIUcAwrwQdAdBDvTqa5TVR3RPMjuJf3A-92rFm-916Mj9PlY2Gk9l7TA1TnEEf23",
      "vivo": true
     },
     {
      "titulo": "4.8 - Mejoras visuales para experiencia de lectura",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "E63wIZL1HsQ2aAEOHQLBy0dONl87e_wYnJHRmgsP55CuCQ_tslwQi_sBc0OUpUJuYCHVtN3wu5GEYPTb1f6qCHk51pIjXaUYbl_xciJdchaZBxwcocLrcmVGbF6-ybRW212_-NT4iqFbRIP2",
+     "token": "media:AgoLy1etqT7lROW6AruusMI3ck5fBxUgHxiek3N7lnsanhnNjN4B1lZpJW9ZhZlC3kaYi6pIlew7qXLsdGDl4YuxFLaH4oHToT6Wfdvdio7EDV9FW5g1Kv8elv18MuJ_UsHBgrqCok1dMkH4",
      "vivo": true
     },
     {
      "titulo": "4.9 - SEO dinámico aplicado a publicaciones",
      "duracion": "0001-01-01T00:10:55Z",
-     "token": "a8gcCUQs6irrTEgZjdrZcIK6H7GZ60irW7AxqteDJBHZx6DLe-oWn-W64nu7EgMpYA5Ytd-LE8wUOm62YS7u42RGl9YGk4To3ocYCApK0ocoZIMmP5HSfrSkYTNE_6O9weFMPd8Qh3uCZoPA",
+     "token": "media:bspZYtIZHP63t-3fowKrCurqCmjCQznMjhGgWETSaAY84x73TDZ8JhljsVzSHvpu0IU43U9P-iDwipFWiiheKILZIIgnad3mSVjbfn7UAHJJs5IW_JijZA6Ai2nH3AUZ0HnPOHXZurIZN-Gl",
      "vivo": true
     },
     {
      "titulo": "4.10 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:48Z",
-     "token": "gzxzbXmZVqGiH7EgWCpEujNh35rhO2sa4-blp62ch9LmtCooFH33UyCoux04WoliD64IV5aDOqyxgNUiu5Oa_QSIg-CUfwwUW_Zo7ua9KJNFRunksn7H3_pOmJfys8uWyYhXB7n0VHv_SvTT",
+     "token": "media:irmrAAImqYOzJoqrwtwO7XZtY_mBP_UZdnrZsuKIZvy3JUAn5N1__83iWgBEa6yjD-SButCH_exVLYtBf1RoLH9Y5Xhajk2XK0HcKglRXrtYkclTy2MJpGq1Db6d6upfWfG0UyLqIR4lARB3",
      "vivo": true
     }
    ]
@@ -273,59 +273,60 @@
     {
      "titulo": "5.1 - Métricas web modernas en apps Angular SSR",
      "duracion": "0001-01-01T00:09:57Z",
-     "token": "MOfGNd1_-XIAFFrkeXjSwuyeS-0eAQDWso0igWw_FYDxjhKXRNAf6LHRG2XN5PIKGRkGAcb2nr1qKlgDtHLmDMuOFEao68AkMBjYQN3UHvBNzZf2P6PiUbCLUIq3jnZCH6CyP3o46sipxIW_",
+     "token": "media:kqiMsNP4apHG-yPNTacD76SNHs1Qb1CLxuBHMsQ-S6cIdseB6hIeb7j54dRhgO_MBJlOoyeKERCAItS6y3s3wNqw07QymxMmtZtYAqWzCrUiV9q--uX7umUlNTCzItXmgddY2Lr8lAsR915W",
      "vivo": true
     },
     {
      "titulo": "5.2 - Preparación del entorno para EDPost",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "KVF4Iefr2wxxweAsMt084xF4wcukAGUtwsLDkTx19zMenBen4Xzh8_-kRJHFFmvTfeQK9VZTZHLfasC70VNro4RVqiMELCf4yCGEhc89UnGO2QKtpq2QCMBr1zIuP_1pQU94CYh42m335LY4",
+     "token": "media:VANGFWdSv1WS1RynedS6f7RElXJnKI2YTvNGGexWUOt_LUWN0ScFKBugpSglHPQZi5G9-Yi9y4ggxgrcHkGoXq3LpYSWjUik-c4DBTXwNqASI2PODAjixtmeARpmZWTSZdRY62uPvDVWzkam",
      "vivo": true
     },
     {
      "titulo": "5.3 - Configuración de EDPost en Node.js",
      "duracion": "0001-01-01T00:09:17Z",
-     "token": "x6Pf94wL9dqgdBDP9Am6FQX6-by1yfyErfLfa-UUK889GKCUptUQPX5mYf9vEUl-M3OQqFcuFlqfkHg_0ZEgY-Kg4almEVbMWRVBSeVxNARcY2EwsX0BfM7rPLh65gn14YxQ8ereMB9l0Gbt",
+     "token": "media:bXjue3zteLB_wGj56ZVunn2bFjU_9fwhLlMy7BXmKlYLdvaWSMKxoIQZ09tL58-0ctLDDt337F-zfrK_OCRi9DnF9A5_N_OJLkYoH0tYpuMM2WD3J9usaHxb4alXmz8ikCPjuB-6NBMetaTr",
      "vivo": true
     },
     {
      "titulo": "5.4 - Despliegue funcional de EDPost SSR",
      "duracion": "0001-01-01T00:09:30Z",
-     "token": "XuLxwIX5D41dE9eK4S3NzjdnECo4TvaWMRoVr1xbQlKDrmpo3WGokjaVe3onTEWWZycYduQVxUImo-_GVZyRz2WAuPLEQmrHCX9acuKVI1uKYzHX58I9DaRGBBtNviWYRG-wUFxKsYGySdik",
+     "token": "media:ykXJEbrOYQqtvnf9gQTM5Qe2b6-vlcX88SdEi87L1PsJq1EVZCXQQSapDr_8R0xgk6-LisviIJEHzsHp67juObqa1IRil1dsVAXGyuyy9A2n51K0q-UspYOGmxwjsTeDEvdGIydwcT2BSYN1",
      "vivo": true
     },
     {
      "titulo": "5.5 - Diagnóstico con Chrome DevTools",
      "duracion": "0001-01-01T00:08:10Z",
-     "token": "4TRzZHTwiLo8tAcGdBGhUDK2e85De5kpLelTX-oMNPL4N1jjaALH4sTCpUpB6UBMtHQwIw4X4gkXgxkANMRcc9Ww8nt_nIKBlOKuEErkUXZbiVTVeYgg3rI1ZnT6-ssJzU83pV7QnwJXqLJJ",
+     "token": "media:EzwZSnNR3kPQ_Por9fSuFtvJy8reir-KXgDZK3hbbwnaklQE2S330vttiCkxeb01LV7aZq057P3NJIGrgPnwrZdTXL_AkyvpgdYiYZPuQsyFtg7dNRGtbTHP2rqbhoUCm7XyQEH69kjUd68x",
      "vivo": true
     },
     {
      "titulo": "5.6 - Evaluación de EDPost con Lighthouse",
      "duracion": "0001-01-01T00:06:40Z",
-     "token": "Tzc7NWmkAh4hsOGWygmtB0i0WBmQYz-sT3-2VE2AXISeMZv9pr8Kjqbc2ajJY4UyiuEkqqRWqU-MC27xCYFWEFRrNLJqdP_4f8Ama5m6qpPUyqxgcQ53Qjf3JsBmHluaQNvdXccmxSy7ZHtb",
+     "token": "media:Ga75pIoVvJumSGkCMzRMM7Nf2SlxAiVRmJ4U3KjUZozJROCtvbgrLNqW1j6m46Umlma1HjuVTMlq6769Lv93koklsrHOMBrDcwaWtihilX4LIqRgStDJOOIeeNQgLUWLqoqzNbY4KDGyU567",
      "vivo": true
     },
     {
      "titulo": "5.7 - Análisis y mejoras tras Lighthouse",
      "duracion": "0001-01-01T00:06:49Z",
-     "token": "DluAYpqU7BFA5974FroiySy1qOEoj5-dPFdOHxqva9sSbZTkUFVrsiJzctLgEq2RqKslGbcACiI2gyQKjrNocQRZDFJzkaRDzaKNAzE2xQ082js8XzXeIEs7qcmwkubNIBci_38CLlOsF8sw",
+     "token": "media:ttnlrFqe58SIVOWugL85qph8xG66GUG0KnNcfCfjQDNGoHCU-EHZiVDD3V9kqSH6dCddSMhmtpYIlg4IP6CWiB6VDI-2u7xGrUg9WXwmMR3v7c8cFdus5NxmqpgiFDM90RTkO-Sk-8moGMPF",
      "vivo": true
     },
     {
      "titulo": "5.8 - Cierre del taller y oportunidades de mejora",
      "duracion": "0001-01-01T00:05:02Z",
-     "token": "tnu02Ssn7ivO7lciIRwezU-X7M1BI6Be4Ap1Em8qENdyMwvcg5d3fae6m5q7ELj707-CHN1mv65NUJcuk8KN_3UuM1MWr-Ai27dUKZomFYeyqg0gFwFJxtbp2tPn5q56ofp6a0mZZ4Tx-Bu3",
+     "token": "media:2HMeHJgVEKR0br16VrGN1QDKzeIETMhimL-RdZRUtSvliNb-weuXYmvYptrhzkoyWv84AXO1_LzvkiLJzsMQAiiKilLmoZxjWsuhdLYN5BkiPcZBvcri8c5WX3LtzJaBM-QNp5IZdhEKdUut",
      "vivo": true
     },
     {
      "titulo": "5.9 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:58Z",
-     "token": "KmoZDWwoWMoK6OqUGWylsp-jrsUL2q_dAfoVYECxHndfqG-pm7a4FzqIskw2gKjstzh8zfrUfn0EQQ7x485JRFd1JUeMKxs6gHBoMqT6JAg91jkbeqNBnqxcDSdGUDpJ6c3oKd1O7wM5cRyJ",
+     "token": "media:UOMR_knw_beWxouNLIqo6xNCq-t5wJdl2LwolLQa6yELdMwS0sgUK1QIQf5BpNDHPbnQIXp9hWa-5oBZbhvq893jMSj1J8L4aT4sc35knhSRfB1C8p9dQlzGg8dxSk9JjDPs9WlGYcAadFHQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-07-24T16:57:54.704082Z"
+ "creado": "2025-07-24T16:57:54.704082Z",
+ "pendiente": false
 }

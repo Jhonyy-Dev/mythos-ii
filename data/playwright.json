@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 -  El problema del testing manual",
      "duracion": "0001-01-01T00:06:55Z",
-     "token": "NtkArZMXFkqwqoqIcmynsFvgdetJdIdrQ11qIaaauND56zmLJ8iMkb93RHg_4hM4SAcPncgw5Y6xaSrwjXoDnxL7EQFSuiIlVgYoYnffgfZWMVw1pkcC06Jxjxyk8Ai2I-hM5-IwYYnX5gM",
+     "token": "media:hJK3S7dsCC8fNRoTiV0Tt8Yldfp5IlG3WX6T0Hj2vppZiz9EXPB6D-sRuiWhH0sOrbFQrgWffWTiSlterf1Pl-pNicYqaazVXfH_meSum9Xti5tdFxXvskG77jM0GCl1zP9zkxlfogTC-W0",
      "vivo": true
     },
     {
      "titulo": "1.2 - De casos manuales a código",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": "3zVjoWA45f3vLsBN4MJm9xRAUspqolXXChsOeJsDfanqGVjDq49wNNckBJM-4fBdTQtzVeH1ppRqR-5sX-eN0xuxZZdHdobPIiL9wfFJN7dH_RpPfg8livr2ItI1myB4Qf_5LBmdJXHFI0E",
+     "token": "media:aqiR_W_8H_-Ifjn_3dpnUTx4-m3EhGYyUZljAfmqJEfUwcIwiCpWEf2ffBL0C-sBxhLObiAtXztWIuOP_Q-gG4u9srPC18dfhvKKA_GGLAydPZfDCUrUKf2vCwoSkilK4TzMWU1SHqfN2cs",
      "vivo": true
     },
     {
      "titulo": "1.3 - Entendiendo el test generado",
      "duracion": "0001-01-01T00:06:36Z",
-     "token": "ors6cWauBdMsehTGnkGGWgrDwcwyJm6bnGMlkqtihRfqOeUFGqB8zGEws_qJZsltR8TQXq3jrZkJx_jYjlFt0G9_qVsHFmupi22kIB5JLu9kaMdX7DNs4KSAHCYPoU0IS0kBAO7lJEkm1o0",
+     "token": "media:N4xQwAZirqn0f2TJ0OMM9hFpuKAjsRyWQ3y-sc80UWRYW3YanR2Lvpj1m97ETCseYEyAsD5XIXbIDO4QnkGNwTz3DnTJa3KdBQ1hF7jSAhBZm2fG4mFud3NZ5LUEsUuA7YUwGmUKhDbsYwM",
      "vivo": true
     },
     {
      "titulo": "1.4 - Reutilizando el flujo automatizado",
      "duracion": "0001-01-01T00:09:06Z",
-     "token": "oKgGD3hLpGzCjln8xttAOyRW3cT0ChWAT63uPU4Mei_Y8e7oF9idreSCfdxjkEGY5neDMK_2EOjEag5ARdEKtEmG7mVx49Y7chq3SbmcuaofT8RcOklRMdxXhyvnhn9vZpRU2z0OJV6og9g",
+     "token": "media:pKhB2ZLlmmHJmGQK3FchmNamymCOQUGSJbSAv3cKbaVZVx6JfZ3_zd6VKXU5rt1XlCu4l3Gom85r0Uv0Y0_r_64txnOE4th96RTNZ-MwcJKOH8ahul4odUALjkQt7mjJm0FfVDXwtzn8zPA",
      "vivo": true
     },
     {
      "titulo": "1.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:58Z",
-     "token": "HWB9g_c2cDvo1D4-gDg8TCtzqIr3HhR_rr2sMVrEX85nHlckrjiaXL0oHDKBPebXWDDJV3KFhezlcOuKSXQqvWswOyUrGbzni-6oUAkXFa4lDmgVmBp0iYvQgCKAQkdvMaIsWPDbS3NtzTs",
+     "token": "media:5lk4-lbIQ-4uW1g1eEMxQzc67IK8ECLm4zCPoG0MZsncCQ3M1Jvx4EsB0des-L7EQXEfX5RkbRy8U2106W2fpoX4UTNZnaBxs2YIVIvMw1-ABt8IJVNm3GR8DeOHuNTFoaoDBHTWavBqdsk",
      "vivo": true
     }
    ]
@@ -51,31 +51,31 @@
     {
      "titulo": "2.1 - Preparando el proyecto",
      "duracion": "0001-01-01T00:08:52Z",
-     "token": "tcg5WS72V6va01AG6DPVwf29s0ZFHZihdryb3ayz4T5baaySOt6Hv8ZjO3rvF4x3vc51E6-iCEAupuox0hM9zt0ucP9M9ssoWjFjgVlmpLs8E-Np_dNV6yqwccrKxOfGNFRQ0JqDZotjyLA",
+     "token": "media:Alx55o5ZTdWfQtFqxwj1dZVk3iTnKIhBWZbuNkSCshdtcHLBTRJXo65oQ-qlwcG4gHLAhODR_IrAYoTmCxa-hUAEvKFOindcvULV63AtuISDfvFVW4asTQ_2u4iV5F3DzZicWAn8mn6bUfo",
      "vivo": true
     },
     {
      "titulo": "2.2 - Organizando los tests",
      "duracion": "0001-01-01T00:09:32Z",
-     "token": "_7MkhQDtiG13hJLniNgRhhCiXeLhqliDAHz8fmlMFTUVpCS2X54eMBo5svSPVUgu28_cZaLddn2tioBruncQiaF14HcSkKfGzx0f4sB6xtxmcxwIwN7oLB0pI6Rgcgyn5CSTtbvb5jyIAnQ",
+     "token": "media:A6Vm93FsUavpUcca3ZJV1naYZis3iO7iBrpFVaOcE9woeXN1BIPHpkD416iqnp4mkFYvjoA5EuT6rj-8d-XomqsM1vvMobdZXb8AyKbxURW6sqLzhVUm3a_o_D-4YTixBb176eDG0Jzne8Q",
      "vivo": true
     },
     {
      "titulo": "2.3 - Introducción a Page Object Model",
      "duracion": "0001-01-01T00:10:04Z",
-     "token": "tYmzSybHdYhNfhylAbgkyziw0qzX_mCPyJkEQ6kQ8wslMPtrf1SKySXp1pHG_mWFzNCbrungZo9v3JgpdmaZDutTv0PiwHwFP5s6a1gRalA53EDjfpGGbHviDv_O24MuE4EKVsw3AMPVRRg",
+     "token": "media:2BMXvUPSj7E6w4S09m87ugRNiB-NM7Hf7iBT4X8Wa-JzE_NLC7RbUV8O2iTs5425vGPQSDrdksT25_Upjy6gPyOMYpRuM3lLh1E86lLgENet7B0tP41v04cduk77u3BrEnkHnIVELyXnw3w",
      "vivo": true
     },
     {
      "titulo": "2.4 - Aplicando POM al flujo de login",
      "duracion": "0001-01-01T00:09:14Z",
-     "token": "BXp-2mxStj5iUJ6IWAvEjujAckc5tkrlmOVK5EknvzjKruqamn4btqqpoXhV_sR9CJ2LmXAklraIICqa-MuI2lSacLgKCo2oB38aMxyNxfplgQ8seV9zmbCDkm4sUU_f79BvIah31MKbcIw",
+     "token": "media:sfDit8m-fDLETkTf8WzD0HsT9WrV_CUTfJMYl9V-f7YWyp5jCAjeWI6KE0Ub2vG5JV31S3seaE9iEIY2oh_gOMrZrAnFm3iMDkLOHKCb0v53-foQ-Fj9KDM6HC9-1bCs0z3ydqht7081YtU",
      "vivo": true
     },
     {
      "titulo": "2.5 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:52Z",
-     "token": "aTLM89dU6t2oa1IlFr6UKhFOhQmju_LFWx71ggxOjPfXg1caQaqw1_yKQOsWA1mo06ZbNEas8ng-JAJMwyITuywRukXs-X9xlWzDBcNSb4AAKK1dhHX0JOjwG0lVBWWV2XNRXPQnxv-czr8",
+     "token": "media:K7oiSMtU9RsXYV0CTyZiZh4QBBzV-xXIXbrh7-2EyQZQXRlnaF_PtiKs2lZcjAAmlt1Fb9DU_PqMv1738aUmsh3AEGnkuMzFDKI5VPMBP4xBnwmtwr_SZX6f2ZetvyAIsyZHIf8sVPwalnM",
      "vivo": true
     }
    ]
@@ -89,47 +89,48 @@
     {
      "titulo": "3.1 - Buenas prácticas en testing automatizado",
      "duracion": "0001-01-01T00:07:44Z",
-     "token": "Rc10SU2_zyHvoU0bGK2-eD59ZYSPQ2igC2NNsN_8r3YFjOGNjAl1hbG2i75dTi3_XRxmZqfwMTuQIysajI2FsVHGi9LFEQUIL0BCTuJTYsuvmdJMov3fNokxV8psWMUUGzeyRhn4JAHDL50",
+     "token": "media:UNn94OIMEsw-y4svjF_RlKSL2vEi6B-gBvxTkgfpFLutMzsVT7Ot003hLACEj3NTvzZbMPrYxdibUn4btMn6Ipb0g0qiKS24mz0nQ1j9ehlkD6h_o_bNq3JuZ_7fv8-l2ffspmcn1S5fESY",
      "vivo": true
     },
     {
      "titulo": "3.2 - Esperas dinámicas en tests automatizados",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": "h_fRgcPBGhJHt2SDzaoJ4sSWiED6ehxZUHNDIBE8_h2Wxmh3KMX2Kdn_jXtMTjbu8Ffs5bA3R7V-bDb8E-fjHROYshLYOhKjaD7haodZXQ_Be3KBcNemp-i7v8gI4lfdDmzukenL5Q-zqK0",
+     "token": "media:8piIUa523szp4-I3AcqhGYBg_7-R1ZpDjtZfeTt-pEE_oyYzFJ6hIV-Q9xh7-eVvHK5lzZ2YwEztcIXhjkrwIUPQQtTzWtdyxSbGIqoZDbpw-rduGlbHY4sRWZEGiZwGmJvu8pWzBgPgEq8",
      "vivo": true
     },
     {
      "titulo": "3.3 - Debugging y análisis de errores",
      "duracion": "0001-01-01T00:09:04Z",
-     "token": "jKrYYE91WU9NPqrryX4F2w5ykcCpu0MCDhCA6dZ6quPGVXOoJoOiEy2ZvmlfmmhL24A41LrU5E0SghJMFZ2k95HCkKApFRNzJtPjZBNyYcuHiT0n8LzE27O68TzNZa5C0GG0iBTeqM3Ow-M",
+     "token": "media:aJiXN_ySWqiBlYT7p_C0IY-y7MVCGI_DMX435sERifCIhCfaSoNwEuBDtN2gSCX1F3t23osUr1txPMYqadwQsnK1F3tWf9xMtuW0EMUoZZUvT8-217Dw4Fmc4Uq4QCe4XcdsiezXPBzKlew",
      "vivo": true
     },
     {
      "titulo": "3.4 - Errores comunes en tests automatizados",
      "duracion": "0001-01-01T00:05:07Z",
-     "token": "TKQTRGwP7aBv7tSlT34w7w8F-xmOzFkZr0pFuA4TT9tIJtqqRBLA1winbJAE1250QS5Ge65XwFaI-7IYIn9phe1IzxGCUvQeUZKsSH9GiYhQTaa8DJYve2iG1Zhkb0TiV4oX8HRBZ6mb4mo",
+     "token": "media:MBQzstN-ycHYWyFOJDX_LMBRZpIR8iSeR7-fIr7Iq1rPlN5oheor_RQE8ek7qjcXX1d_QA0Cpw9Jy-TQTwR1I6ocAiCQ9LO14VBpQYAJ6egtsVPxKErRJCFBWnfkuP3XTTXzkCE-cCbUWCc",
      "vivo": true
     },
     {
      "titulo": "3.5 - Estrategia de automatización",
      "duracion": "0001-01-01T00:06:48Z",
-     "token": "PsoXAPhV0adMnRLWkbY095OR4gRKJwz4yWIfCakCpspnHQc7AOMr_JGcUY0TlhtZjU8n_gnHzWVn6NdJboIDqBdfL2SJORMhxCe19LAcjK03lQr8Y562oQGVEijJM0NfDIovcThXobdrWeY",
+     "token": "media:x60mGlKi8gy6xn9sPXLo3C3UWdxffjkqz55xwKTA9O7yairYwWfC1skbX0FJ14yh0-YdgOPqHcTuNEPz0MdSi0GtCuUID5_Lzq0yUL97mG35w0sl0_eRLBEKIywh8nEqga9JZhe8-ln2gVg",
      "vivo": true
     },
     {
      "titulo": "3.6 - Cierre y desafío final",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "d3CjKSMjEecrAc3QOKti081n_ueU1dzNyBRojgQvwqZqBGAQJVXDXTd-Y7lter5HO0GCeEAQRnOL6pOVLudTb3PUebYhprGJDgEqu6Z-YoUpGtoPZlg2gfYCU3jbqYK6YBBJpgt1y7mYwzE",
+     "token": "media:8vTKbR6OZ-zzOttjHEjmV2PgqWLSyutL4XCs_Qv9wClt-Z6R9LfPKPLWEnBNgIJAatuaulOzIDZrUeC2wTsPkiHZOU28JP-yqnmJuni8B8i52WfgbkX6WGsYsYFsb2IFMbnMmncXEOGpWPw",
      "vivo": true
     },
     {
      "titulo": "3.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:03Z",
-     "token": "uSLK3SmLX5srEO35qkXeH3XaUAh5jNnZx1-Lgddfu1QPP2yayvPulBiIZWY85Ob04gtkVLf7F1Sab6rHkUkVqYVCV9K47ZduPpDB8QVFYqegnbjm7rTkHD6gjsNSu34EUTqNKU8peOjCQVQ",
+     "token": "media:Y6iK0dGqeUZxOlEfaJ-WhGp_wTKqL4AmZVO_-2Kz_R_fIJnT0avneq_J6ykSzPb2K5JdeZ68-Wgu3KBdkgBQPUqp3eGB4iA4PwzGE7H02a9ntx9QJhNZ4Md81vBD_I03d590LEWS7ORwZTE",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-05-15T10:56:28.01181Z"
+ "creado": "2026-05-15T10:56:28.01181Z",
+ "pendiente": false
 }

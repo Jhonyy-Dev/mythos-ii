@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:02:58Z",
-     "token": "FZ7BF7xqdKPbgdKcMboQj44-Eg_NU1zq-S_BrI6GgZx9Svyooddti5i8TxcyzaAdhaVEELemaKJsDia4pEyg4MXBC4piAYF08kymELfBtyGIJHfmgN3HQKrKCVNl6nmpKA0fyevJvgnOAjJrSCHuzSQK",
+     "token": "media:ap-4r_Exzqb9LT5bMSycrw8bkj87IKJQR5CJi9ZSwRiGcMe_aw7fEAJh5_pcwP5lt9A19N82YkSRyE7pgdRczLvZCCLO0FiVxkTren-o96yISBTmxhkvfPjphSTyGUhRXtHkVVa2RaWS0hhXUEUGwub8",
      "vivo": true
     },
     {
      "titulo": "1.2 - Análisis exploratorio de datos (EDA)",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "ffLFLe_Qmy-8URHfGMQs26cLLX-uO091vPzvMeDr214328gD0eHagJrwptW4Wmxwvx_8KmlJ--YX4EqeHzHUBGVCIy4hJCP68k4-LOPasGDe5SHfFmqtwFt3SrOf2E9u1gRJsPacJs2eUzHlgee7rVd8",
+     "token": "media:iNVeE21LyelOvj3J6kVKPiwnw_A9QwfqNjyw-QvAzePDWM-xn9WnkyiL0CSatejZqus-dhw1X7Ft0-ynnO3g3q_ZT4y_d6JZZRKiiKWbIHq5dNSdzVkMiIX3XjeUB7kYbQLlhr3xyWEG4gQ3XqBVZbw5",
      "vivo": true
     },
     {
      "titulo": "1.3 - Preparación de los datos y Revisiones estadísticas",
      "duracion": "0001-01-01T00:06:24Z",
-     "token": "nnZYEco9MspMDBEgwFtJqDimNgiM0bBiAiUmSmXd5N88a3q0wg-RdfaAq4kmMHeO8lmjfzeXYnRB-h7K9ID4cAWzx8q1bavZNZHBImrTi5w03xmEl8Yn02S50Nykov2Hggxfve0_g734EX3X2o5nAYSF",
+     "token": "media:U5GzLDr6_Iyr7DnDOtS2ENzhRkh6Ets__JpqSR5SVMAqAcMbisTSMdd1epXopNK-ftO3aSsn0WXDgcTc_kEM4kqv8f8zmVzGLyro8Fz8DUB0zA-nxfF6cPB17Mivz7vHspyf7wcEp_gwD99SC4Eypkzc",
      "vivo": true
     },
     {
      "titulo": "1.4 - Aplicación matemática y estadística de la serie",
      "duracion": "0001-01-01T00:13:45Z",
-     "token": "-zI4R31vgPYcCyH3k24lzOcvY6Mkh4CJL7zn2lD_G-VUe0F8QRktwdYQCbiRQeyy3NDiaQt09XvG0UeoYzrZmdAGpoATsW64kuqM4RI-cA0sB5xuFZF1KHt_IJPcsRj2WB5vZfobw_-oEaPKPM5OKNyY",
+     "token": "media:ojNGJpLFt0xOgwne1YTphIUMohZYfhvbiY5oaLEXdybpSinrhyWT-4ERDqXMcCUWPTEJFguscufpoKrGnGPCdwH8U2A2ifkWl62eDc6Tfjlt6gCaG-kcNii7SXCYdduEuuldkFsPINLF_OGl08SvATti",
      "vivo": true
     },
     {
      "titulo": "1.5 -  Evaluación de resultados y conclusiones del caso empresarial",
      "duracion": "0001-01-01T00:09:26Z",
-     "token": "AV_7s206hBsrZkj31G5WOM3uGn7RfHQ38yPPDMhaXVxE7jdJLJTldKt12dBDhagE0ElMwCq03rfjLCacOru2bpBUSH4ds5-8sWu1D7CBxcOyo3Pa11gohdI_X9TrbtJkbMKdAAfphAg9EQIEmnX7fwj3",
+     "token": "media:Uf1ogflZa_Na4DNXVgJ6pbQC2OfBNz-0ducVY3X99jXB8B5Q7RrdXVPywkgHWsl2CxZjYi9vq3PMDzLJGR5kbzo_0uf7Id5l8ZL_HaEv5CfnH0iIBhVbkVvz8D9n5XUheQc-FbbLPU4q9sCjehZux3Pl",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:44Z",
-     "token": "rpTb_7GnWzegyxk-KOkCdODQ4ffgBkrWoHcr7JvQH9Ss5EXvpnoTHLZmFcTfTsQ9mG3tUTRLUUuFvIt94ECh2WUhhoq9-soAQSntJHVI7ldqm5JtQK8T2NP5K2sviKrxIDT6WSW5TZmwZKFUMvrG0jPG",
+     "token": "media:yEU_BqvR7xBc25nTc33LLA9sKENWl1WvDRObvvAFTEGbe5kDwkktVFEWGEa1eIjxDcByMCJha7381gtY4KP0ij5HMJZiMdHmmcl44dyTDTnKv5oN75jWxIIlud6_5rE3V8j58mzuJtUBwl1aIXt5zFac",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Fundamentos teóricos del despliegue de modelos del Machine Learning",
      "duracion": "0001-01-01T00:11:10Z",
-     "token": "UvXRHj-Es4PPExlJlcAiRQzNwK15PSFDtm2fw795KxkLEFaFhaPZqaGZ_kn4octlrQHSikH4g207R27K7GuM-jjz68EgvPhUWZi_aJw35GSo49FdSKKPBb5bSw6-BGaK7qkPFnvpwNM49lsXBjjfgb4e",
+     "token": "media:JEo8MI2roGJr38FsEXLZhrwKO5gmQomGzDVpcnu7v9mFaJcd4nPKQfBXrZuEmuxR4g5njSVe7c2cmhbCO6Efv2EXWc7VYlHlddrX-FhUlRiL1ZRiZMuv2ofNlYKlge1SSHBais0Mos9y-CbKpubEGHxP",
      "vivo": true
     },
     {
      "titulo": "2.2 - MLOps: Despliegue y Perspectivas Futuras",
      "duracion": "0001-01-01T00:07:12Z",
-     "token": "SfR7cw5xzKTiTUgMsUHYqm_xZi1FDD0SJ7oVoLukRqRxtEO2_qDBe3EgbUo0gtjz-ANI0S-7Rw_mELvqZiF4s3bk0eGeqO9_9S4uTok31oxYpGQgbc9Jn8Zln8gR0d4nSExOrZPWuwgOz3Scnb6jk-vS",
+     "token": "media:BRodsFRQRckucvfcNP2P2gQ5fxLiJ9Nx0ne-Mir999PC_RPtHilUZKkahlmBrVOWzybK5qcag0kHcba6DF9yzcr5pu58z6gtUji5WPAlZKRW5NXmnKfCqLUHP8TBl9aftC0ZF5pSsCnjUUUIvtekSqqZ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Series temporales en inversiones: contexto y beneficios",
      "duracion": "0001-01-01T00:10:16Z",
-     "token": "V71aeU0n9tlOikAStWOdB-6_2-q_U5vaUsOrm38kIRqLT8XTPbjMNQuSiEsc7CuA_83DgJbgacTqFQJIf5efuRwJuZoPFpqI56Grn_ctvI_Cxu09JqdrN4qDSzvC7VQ5WG-zOKpBz0yUIDJFReK2xbJc",
+     "token": "media:99K9yb0Zxaq34PuDucaxESrfFldjIaI0cWzpVODIRJSinqsMF2_7LscoAHksDhSxbVuRrqjfg-dZEnuidS-S62_iMwTnK_jRD2s0xEy7aYC-GjHN1rvfEqDNhyZOGvDZk8o3FeJ89PxMBxFF0ZJsWblf",
      "vivo": true
     },
     {
      "titulo": "2.4 - EDA del ejercicio a realizar",
      "duracion": "0001-01-01T00:08:35Z",
-     "token": "iXyFEsJrgtzXKyblsw_v_JTuPbQFqSXfWMPfbFhg8gisRpM7MMN38k6WE_lrQ2xzcjkeo2z-ruUpw2XP68NhCz5sdtFbR63kmgq0pMuy3HfGs3JnxZ3evMG-sQOj98gkYTfB4uPGC919lx65i5MjTcJ3",
+     "token": "media:t3CEuB9CSlMw-eHma_q-WwQCHjz_Rr-l7ecpW3oQVzNh0x6NBFgzCgYkXSeGZoBwDiRI1pS74Dc-gMHaM-79sB3wDewGkfefxqIyax28jakyhf_wpNZqWluohwecKsLn4PYMnLpGZAy9Hq2bHOMoUIhQ",
      "vivo": true
     },
     {
      "titulo": "2.5 - Pruebas estadísticas y validación de la serie temporal",
      "duracion": "0001-01-01T00:11:32Z",
-     "token": "_PutMqKUv-V9Qprs7MB5RTCgnDD7-VYjtZ5G0ZHkcyvUK0LJaakz4uEjhS4RgaBbRw6cKFTPjZMyq3OugjPNJLxUgbYw-D2luR65Rs9SOzQe6B_PLG4X88DJXn70dM7IepXHFv-DkcOmsaU9z0kHTV9L",
+     "token": "media:Q3y-2YUebSshHix8KsZGlFsg_zZaX1-XB-Iq8o_b9-YazHZNdoGok3EsMpKKTpkAtIA94A5tWyA_HNg9czwuwlM5EJfMx_5KKpCCy_2nNIS_Dv8DSCgta8Hb7xNP4utMRvCHMgjadLfXsebnkfpaAXU0",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:59Z",
-     "token": "Lw9OavfTvvsO8c1Yw7vhnUCDppXNfbKjkXFJ1B26TSX6IySFiDGZW7vGtRqZbCnvgyR1SjC4MARsrmhXCYLA5oBw-SC9CDPEgXYB2wudq1LcuEKS2Zu-8pxccu9C2xJioUcuV1av0AZmkclHiq68_x-R",
+     "token": "media:pyhbUeI6rAldLl9pBC0d8pW7okoiF4oWE8Syc2tgCDaX5U4PgawEZBBU0CDYtFoc-Tqbu2VJWSFrBdHAW6dIfKWLqOhUfy_0zoK7UHmVV-sC15tIWH-6FP0L9yDe7x81atywNoLOmzXrwJ9E0WqJLrTE",
      "vivo": true
     }
    ]
@@ -101,41 +101,42 @@
     {
      "titulo": "3.1 - Análisis avanzado y patrones estacionales en series temporales ",
      "duracion": "0001-01-01T00:10:54Z",
-     "token": "sZXvn5DrZdQZWxyNGa6076QDGE2X9VGJ5hjy8mtE2V86VH03cY6kibfNJqkgnXDxAs6ANUH-iT6as3ZLDkhPJQzeAenja5ZtAQ_wtYHxxxFS9VI-yIpYdbs_uTKivFG4S6oXjGGMoaskUrRSfwSGwU_q",
+     "token": "media:telXZJv2ps9SfdUCC8vfi2NRMF_cMlZKcNuTv-E6g2I4wh7R8XFQulG0Qhtn9MESN2cs-FtfftFsJlQ2_hQRLK6jcNDRVX-DYMaG1D19GRsEmRmEZWplLJ0GZ5lEuoostC9EdtFEsQjvYAkCNY_uM5aR",
      "vivo": true
     },
     {
      "titulo": "3.2 - Descubrimiento de patrones y análisis preliminar de resultados",
      "duracion": "0001-01-01T00:10:05Z",
-     "token": "7qXKEwQkmOc6QQDrJ1eIboijUnBn1b3l6Hk4BxdgsWQ9rZehDiUekfPwR553SU51798yhoScXNJ2Wx9BSOapy_UBEjUxLjpr3nofTb4OXYqPy6B9kS5U4SS6eQm-fAkM321hkaogxRzAcq82UiKC6qCL",
+     "token": "media:clA5DgYcWXxwSFpwQ_7l5Rsg_ppHOiVl86olUj9zbYP-3ppBv1J8C10Xqu1dRoEzNA9cHde9LGbKPyT0VDwPSxAILCPr_HsITXpMiSCrjjFVEySR_kIVwgLgnB5mZySO7ahEytYIAOsRklHLgugM-ALf",
      "vivo": true
     },
     {
      "titulo": "3.3 - Fundamentos teóricos que respaldan los resultados ",
      "duracion": "0001-01-01T00:09:51Z",
-     "token": "RvGqDIYDe6zN37eE8f1yxEyDBf-ecIntYX4ocOrCGjKUKqR5-VmLxXYjOefQvmxGDccu7H1I7ag_wT1QbmGgwFtlHWUDyCvjpiJ2-558lNb85J52kdO_0RnZYaFOmd9tZ78OuXKBtuaub01G76STmNbY",
+     "token": "media:601bIxkeRUv_ZCy5dcFpTQi8OQQagodGYocHYg51PXXEu_vXQYejJsnmgsksaPfOq1CF9lXfTXHIPNa7NU0HzdVqgIs7KvNjJdB9jk6Gs-ZD2hK_kp6Sh4MbObXOI1dQmqTeLe6NRaAD6t6EKYqhSWO5",
      "vivo": true
     },
     {
      "titulo": "3.4 - Evaluación de métricas y análisis económico del modelo",
      "duracion": "0001-01-01T00:08:14Z",
-     "token": "fJAImCw-FByRGWhA3kcrml2gjjnCopPHzL_TtxavT3QBzfCYz52AY1vUEIkYhnLoiiGTl88DSMhN6qGc5tpk4hBm2ii20wiiFA4bBDbQEaq_6MkK9bMOsn3wmWLnYbtkZsAEx4EnFc-lZW-Ce8O1s54M",
+     "token": "media:JXF64osTr7bDXsahg4F9SW3Guj4BIIhLMQ3bWa-PgpFAtR7HohlwqSQ4x6_3wz5unaGuMggj4t94WN2tRudD0Q8fDQFNf5GhJbae9pbe7KofhFwK8Qm5Ds8RXnxn9pass4zJ0kOvyiI-427tdd-w1vZU",
      "vivo": true
     },
     {
      "titulo": "3.5 - Despliegue de la serie temporal mediante MLOps",
      "duracion": "0001-01-01T00:09:52Z",
-     "token": "C-D-Re2jptnZKKSV6sHiyBm3D_VvidEte7jB9GfF6wIvOx2N_vpvfT5hDj-iogs3xKTb-McAatsyNoI602tHjrcuCrQotkZ4V_4KahPsxk-ddr84PdoRyL5MSSJC3VQKiuGX-hV2XG9HOyRykweBWA0w",
+     "token": "media:mERJvKduwJB69NgAB2-1FlY99HBqdiq5LsP_lmAJCmKgSmfJyOZ92VyYu8XTBVyY64kPiSkYqZvi5p3v6TT6ZgXOfJgB87vuH0vvrvLxhbAI0XBLheUhcOy_t8hISVOcjc_upwC2fmJW942qJs8PXW77",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:59Z",
-     "token": "FSVYDsIvEn5vKeJ8BIQVkWNZXw4sPb0F_92u57Jlwe-bWoAaJ0i5bfPdnm739Pw5an2yhPw_DUcR5ny0MxCKVSZj-w7-bzlg5gVcR2RPEhr4iQT-rU-mt4hkJTcpLj9WHBMkm-8ajiv4DnKPV3xcdq_V",
+     "token": "media:mkqrZYHcX2fg4ap4Hn1kkqzFFvK1jkBsUULRmgubDUwCBARRh8VIpvav8zmOGynI2gtppIYp9bw_0ByI5gJxEoa-5A6wO1ccnWy_atqd6PXx9S5VvHCGYkw7AhF98CqejPllxH0wlhouY3wCzkgHvc7y",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-06-25T18:07:13.405765Z"
+ "creado": "2025-06-25T18:07:13.405765Z",
+ "pendiente": false
 }

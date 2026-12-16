@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:01:11Z",
-     "token": "3HjaQ3DLnCWPLALssZSuCca3j7BK0P7gDb-hY6ut4MJ8bxcJgj0Xhi7cJvO9b2x13GbVJbvVVs-KLS-lKY1MMJTeOjA8J4P4XJRzvrbal3Qmvlxo0j5kwwKLNEY2WPr6dlaQMZObW83tWQ",
+     "token": "media:qQ0PQyffn68NdShJz_vMOVQqMcQMoXbUvRz6vMCwWLzXHa9Yss5eg76w2Fiei4rbxBO-dmDN5a5l_4YfWJQo_Jhw8boBOxYyNLj0B1gtiU3t1so1JPHLp-Crx1rCdkHWdxB_RvzqEGXx4w",
      "vivo": true
     },
     {
      "titulo": "1.2 - Historia de Watson",
      "duracion": "0001-01-01T00:03:42Z",
-     "token": "PIBwNBdWfbRKv4LW191Oif-uVBfPK3P5aGX-cCI1YzvU4fO2RbyNE9zPGqorjsp98s4lpjIZpM6e9JRCj3OMZ5jHCL9mdgDVN2DpmKDDIyHATKhwtX8Dzg73OvltdJp_UIsfFyheFKGVrA",
+     "token": "media:FQZ6txMGxbh8YOPyYbiAtnc896czEpBW758yApLiqti2cpcxOBlh__bqWRrXEiShMHbHHk6dtAPe7WEAAFRsJGgvRVTdpZxKTuNf1KUfE_VgaNeMk4Og2N6ggENmDy2_6L1c4rs6iIOrqg",
      "vivo": true
     },
     {
      "titulo": "1.3 - ¿Qué es y como funciona Watson?",
      "duracion": "0001-01-01T00:11:50Z",
-     "token": "-gDKzPhiZoTvfBPTGPiTVuEbFBXVfMfYOtiZZSycxAqiGWP9ohveMttBoUUZBWJn7agIUfcrJ4Y9FrvwRU2WinkqY6Fm2KMxdmRhZd4wJqy-E4pEzEo2Tq5uK1KZOYFwtw1Kzl4NqPJpug",
+     "token": "media:ugiHvor91AUVKxRU45lJqoRHuZLNFghcT4ASFg-We-CFHDBCQ_H_Mk-S2PMlisqr-7jsYC9_IJQqvX1Eyg4AAcZ8gCvrPK8yJFR4QuODrSYlt_hfzYc4PjyJt6Y88WQnl75yaOuoIuCsMg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Catálogo de servicios",
      "duracion": "0001-01-01T00:08:42Z",
-     "token": "5IunGrG1xgPmbcFlwLTJRcBKuZbfPjNDDa8863cDI7HiZKPoM812x1ZVtvMqlmeq0VlwDIyOeqVsSk7TrpvKCrS9yP3T8DdTWVAMjo0AW46KmELRY_jtfLeDayg204tQebvUx8RPQaAlgA",
+     "token": "media:FFyU9bYpG_KT6bLw4hsY5MKExM7xbeYq2uTxOXs4oEFqgQoRipvUGITUaYcSe9lWZ-QZHLJ24T3qb01lLmxZ6_hdVNBty_5wCihFo4GBvnren_yJWJ2HRlXT_AaQe-hKiA2mZcZHxIR9_Q",
      "vivo": true
     },
     {
      "titulo": "1.5 - Demo proyecto - EDybot",
      "duracion": "0001-01-01T00:05:29Z",
-     "token": "6wT_8hGScKp2sQu5jD-mASk8FhumAJsVVtUvaQhgsjtYGrCOr0Yjt9oskJWgXTYijAYdLQR-v6fSyFRLTY0-AaN92vp_ZPpwdHKwYJiGcjSakmws-1TRjZqsD-lJPodEnGa2HKjFcbsoDQ",
+     "token": "media:TDKGSGTyldtEePUSCX52wRnM_l67FA8iKLyNuOk7NgudMkGp48qLEIz6BibT3sbiQyZ2zMTXGkh1XMJ7yqUAXLnUF81e4vn8unCMoehHYIxYYbK5IEV2vJfliNahJsI8ONmwpwGNTTSOXQ",
      "vivo": true
     }
    ]
@@ -51,31 +51,31 @@
     {
      "titulo": "2.1 - Creación de cuenta",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "uhv9QnXaKXXoYUM5WqUTog7ORPuFrvJIkoVffRgfSjFVaWad8ExN_MgtWkCu8K7mBaQ3YtznRyLkTE1edxbYGFsPY-klh9Fl5RO6SX13jDV-8aKda5DTxbXz7WEJ9WBMD_663YAGaUmAdw",
+     "token": "media:TGqba-1IbaEjWQOGezV-YjFeV4FSvIT6v_qaz7eTul6KBonnrkqAPt_tnO-TWs6FL2XlJSSWfXJYv-GvLmVj8DvDvQ-pjRmhmdRNV9C3-eQMgJLm6qnD3B0qmsZ0k28AJP74jqzgiIkIXg",
      "vivo": true
     },
     {
      "titulo": "2.2 - Instalación cURL",
      "duracion": "0001-01-01T00:04:51Z",
-     "token": "ttZhzP6uWUfVghYfsKzoKw3ZARka9z6v0Ywo5-xwd7JhumB3pj6pt8zP7maASlS0zZLHM5Qc-eC5hbQp4ANcSZOsa4hqPYyWmp1klBDyGyD2xRpsA419Hq1lfWFzKVNNNdilqXfE4sq62A",
+     "token": "media:jWXCXlPoDoqY_i8XVCyS5GEtC5uakh5fbdY6ra_lUSx9kstJoUp1G88-dveXF-dU2ElA0qTijaqNOUxKJiG6rXRYQQBKf_3Ff594UpIDv9rSDCxTrKVgVe3TIjCzX8ZvSarVvzsNip9vgA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Instalación CLI",
      "duracion": "0001-01-01T00:04:47Z",
-     "token": "Q3tO6cdrohxmv3PMwZjLssQqk6mZsnO102p43DIS5B9a_A7n-ePsRAjgBu3Jpmpf-CBEMrUERXi6mjvaSWhp9iPwDqfXE7RMjxCWT3IMkIA0KmawYu30Gp5T372nM8yL7DD7C1KQ3mKRZg",
+     "token": "media:gldMvNKNQBa24-g9Tn2P-Gk_4aG9NallKLTSSnxl90Jbx8UN_1eR-3_z3Bj_XOh11saqg6kevPF5APNooGWeKrOkX4kHHjvMafrkMOtWKUVhDd1u7Bh3CA2wo2WbMIGmXKj01gbENUddRA",
      "vivo": true
     },
     {
      "titulo": "2.4 - Usos de Watson",
      "duracion": "0001-01-01T00:18:54Z",
-     "token": "nMC29RryvlQ5zdBDjl8B8qmRjbKyaznL989kEoptOsgRg-zOYUWKbP1Pw55wX2ezqvVWQkmcOQZnRDXS0KCrqk6o9LYov39ny2jqi1TY98LjmUQxJByZTaR-QeHy3JrT3Fusth0lIEWoOg",
+     "token": "media:LyYN_wT6T2JfXYpy7q-qoXHw86_yM6d7f4SSdXJPSEJNg6gGIZJfgv_MHwZDJQCNrnq2ayX7KK4D_HKB38fmjHGb5Vx9wRx8arMyUtNHDN1bV0rE285rwKipnm924v2WfVEUt9yhfBvWAA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Primeros pasos",
      "duracion": "0001-01-01T00:08:31Z",
-     "token": "Z-r8VpDBk1DqA4VuxfanuKzb4se5I8uiufr5P9yqmCAR34SfEvGuDBZ2jA-wKjjdJWVReTYwpdBYVKw1N_uBM66wlodYtODAYLhIM19ksoP2E_uiCw-v12-J6BOtviVq72vp-TP57stSwA",
+     "token": "media:LGADnI_2wnXmfhrmQencGmjD4z4oWVnJO7mIis3JIaiRMbGtBaheUu6o6ZMHTr7b66xwffZ_5J28a2jRzmqWwFVCEhgyN1Od84gItKLZJvvOeGLiZvPIruA5uj0yWBHa357aR9xY0GiHxQ",
      "vivo": true
     }
    ]
@@ -89,37 +89,37 @@
     {
      "titulo": "3.1 - Natural Language Understanding",
      "duracion": "0001-01-01T00:14:12Z",
-     "token": "vZn-agkMc2z07iQTOIeF_4ze46_m-19Pzl0WVruLEvixbOxGsuWUDFUE7TFjzKOKsomFvh6sXdVFwOfJIvd8xV4T8TsdSG6gzfhPpI-k1QbULauCRYSFDeN4e2Q7VfFiXmMHD34eYhuAkw",
+     "token": "media:eV4ls-oE7AlnErBbwH4ZY9stF66DNaj1-QtmJCG0jisWa0wHPoRvPFVtzPaxe3cqzHnjluWKOSRE4YcVeoH1Rh9IEaJWcME5d0pfpzrgtUVlKLCFXclLv-jM5GMVApQvBtUwBkrUHPomqg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Práctica 1: Sentimientos",
      "duracion": "0001-01-01T00:14:06Z",
-     "token": "fD1TO27hS2ZYHcZJU4E5fTZeJKullloWJq9Z3JttBIpLIvLMsyXzbX97-NVMIl04o7BeziR1UbPRgi8efzXp6HN8S4dnNbXTegNPYj4Xjk4UsxgP86N5TORHMuPXkY5nzPLvjq4qOOfXjg",
+     "token": "media:BTWMvdG9OBJ0A1ZMyvOCnzE-MwxeZyhKRtb6miHjBqylJGFQKKBcKmuFmlDk2gj3pMCVMNgqEVEJVCLEHsR2BvGfCx3QnKkV39IvMsfkh6GSIGXmfN8yZHgKwGnoAF7jwB5MkdXLXVyNCg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Knowledge Studio",
      "duracion": "0001-01-01T00:11:25Z",
-     "token": "fxcZ92b-gH1zqtEH5qMSjX8CEBc-x5db-FP9HqyowK3f5c3ReW0V3KiO5mr-Gv2u33sPzH0p_OZnjaW-frMINGhO20tiA1prXWfXfVZUomihuYs_A0jZG_ozZA0vZY26ezGNXA8FId4k8g",
+     "token": "media:cH4ElOCTktTz_Pg8E0fEmeLV5UhoQn1eIF_4YYLaG3ocnnDpF5Jvw5MJVhlcn7LoJJTAMWZRRvA4yNKIy00OOFwnWdtctY4pyghESsvyfRmjPMi49MrZ7L2oJb3qTRnKRl3CxhaOy3zxrw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Práctica 2:  Creación de modelo con Knowledge Studio",
      "duracion": "0001-01-01T00:16:56Z",
-     "token": "4mGZwR-p9_19jZynOr4Q4b3CTPZAoR99p1keMqMiIfSJR5RK56-HStluSM9NOAUgIOdF59_hPJcDIqrKQPxs5djcH5pRVVBbDxvL_52uoYLfgyAnDuNR4CYhOf2kvECFa6S5Tpz6hd_Bkg",
+     "token": "media:XYCKKTo7Dh8nC3-hKbtimkxP3bJ-pmr76C2Kw-rCepIAwJPGkMRl-eyQB0xdxs3OUatLyTPN29tivqzTjOVuvWf2gxMqkVqv0mFV6WN1jm6YLcThGDIXZ9v_2CpAaprVXhI4kjjFiMjfTA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Annotator for Clinical Data",
      "duracion": "0001-01-01T00:13:26Z",
-     "token": "KY2d7E_xzia51e-s3J6W1W_UTN65sObjb6ioAeTInzv2D6GjS4TxaRnSc8Hqh2fkVTWZ-G3OuXjrGdmlzsoGwHIcEUGzo-iTMhjgU4JZfNjJ5YakKNYPJ9n8eAYY0LVc6v1d_uF8zDTjfA",
+     "token": "media:PbyLKpZiY2l6RYVZVey4wIL6SjHi2UovY7nXLfYModcvn_IC_5wmnmSOqfHF_hAgSv4HEyXcJ6NAqH1y7bBG-VkBs-27P_KguBMd_bTdjcEpQ0ig3q8gw66HPgIKAVbv4i__EXi7HzelUg",
      "vivo": true
     },
     {
      "titulo": "3.6 - Práctica 3: Análisis de resultados clínicos ",
      "duracion": "0001-01-01T00:11:53Z",
-     "token": "b0p6VAGESqvExY3DQy_QeDMw84u-K8f7H3kF3pjMPIFeql7TgfNNe8cPVU3Y8mQQ4F0yGeiYo1oeriXYP1Z5uhqD2NMLPC75tn8loRAQmtJ3YLP5Gbcomwq3zSonivViq1psJMqc3jC9wQ",
+     "token": "media:6A0uNEVJlEOeXhBwPd8DVFk3eX37T4bJv_uJMb8dm9iZ2kKKJ-CtSaZQCAL3Wy80MSyY-A-05y4ZTcQdubw1knTrawuCg0yVgNRLvV7ezJcv6BDvq5ieJUZjuTnyHAVdxYUlra650BJQYQ",
      "vivo": true
     }
    ]
@@ -133,37 +133,37 @@
     {
      "titulo": "4.1 - Speech to text",
      "duracion": "0001-01-01T00:13:21Z",
-     "token": "_LCXkoc-0oTTRq1KUIw_zajJMuYMTzUi4xF4ARyU4A9oZg_i4_Xf8hqdsierSNR6goikJfRGtqQ8dMN696XSLN6h8KHd1p0Pj6_qMC5VCVrz_539Mtyq1EJyrrgtVmrPd66ISghrso0ULA",
+     "token": "media:H9071SOdjn-dE8uTF5ZX-wCDTjzzs412Zwm6MDHLHnPgmtgoMndYwiZJibU7-bE6Ifq0fo2lXTxL51RZx8Xh0vV56O61rQczZ0kmHRgc0mC7W5UE5YpX7spN5nDoUB3g_oN5um-4-MqVPA",
      "vivo": true
     },
     {
      "titulo": "4.2 - Práctica 4: Watson escribe",
      "duracion": "0001-01-01T00:12:59Z",
-     "token": "aHezUB3VN4pYHJ-1HGOW2UsUTUeV6gBZ0IyPde3L6i2a5o6uqtbzmtnV2JHxcUGgV1SZsYSHtHBtOOpC5dJDGSQArJfkJMxOWi-av7ybu0E_OxCGa_Ll8PibjGBhTDOAAkA4eDsNCP-P-g",
+     "token": "media:hwEOIohaYXx_9twFqg0-7vCv11l7UcPk17UY00RPo3WNvID8HM-LsFBgL6yboX_zUhDwfOHWPnDbDHbRS0mt0D1YlfnIyxnKmNLpQqDzKjB4AKSvXHjvZCXlrMlndOXhimvExAZav3Cz2A",
      "vivo": true
     },
     {
      "titulo": "4.3 - Text to Speech",
      "duracion": "0001-01-01T00:11:52Z",
-     "token": "igdDS9uWHWxZe9NTGotn0_j6T1iflcysjvLFKywOQcvIUVsmxFHUUgizfLyLoDwmO1Ggl5OUuD_BNjFSPEvsrFsEoaxrlmP4znry77hQHQiT3C2OjbktcJUWP-7hfoYAwOF1E1lXatXgYQ",
+     "token": "media:pWQhbJZiBxWR-zs_b3nYFN1x2MKnXTp22XUI6olB1nBr9pXC6LVT81d3Yz2ZJvOUje-T0RYM0_WNGPawz5kQ2aHkNGTATbtEEaRR7Yz3frDhetvhgH3aLLmqPWQa8bloVw9xiIeKyZZ3AA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Práctica 5: Hola Watson",
      "duracion": "0001-01-01T00:10:48Z",
-     "token": "QXq7_PKtOEOtl8NvuSMsLU7eKp9A74sNkNEfHDTc1WSasnjwjehtyESzAhVq6fuxRoddy1TtS7PrRj2Lp2Osck7-7AJbUrBcqFnRId8Sczox9OzURENPxUOzcK9_qYEElNxouUtn0R_6ig",
+     "token": "media:2rrEOQq9zhWhAHXnBocoevBFjZ3sFHZ01UW9j-kEtCMxvd5J5u3ZXM6NNNi8vhX-oWDvGOuPVaxlDktu1AgZTMOIQyPgobqoPFs7Q0A2U67MwuXAhDgdUL2CfBDW6aTBUJt3n_YCJCfgEw",
      "vivo": true
     },
     {
      "titulo": "4.5 - Tone Analyzer",
      "duracion": "0001-01-01T00:11:53Z",
-     "token": "KnbfZeeEW5jDlvyev2RkYH4VbaU3Ir1yjHMgG9mixG8gw-m8Ej9YeP3UQ47NVgcdR74ZEYy0CCZ4-LB_cnc23p_3Oglm9KtUe3GbtvPNPpLmkmtLu_XxHfpxFC5UXKywzl5354N_lWbdtw",
+     "token": "media:l-iBS_-PUFrbZfMEVtO1FUzBPC3UoFiVX8ydNqnltKRwTf8VowasNY6wSZNrPhyy1VsKnW0mSpDpWNFvW8MMoU5MOBPjOwYi1n6F8RLM4x8GNbxrteAH53CafO6JljTimzHdRSiUsUDk6w",
      "vivo": true
     },
     {
      "titulo": "4.6 - Práctica 6: Análisis de tono",
      "duracion": "0001-01-01T00:14:44Z",
-     "token": "mdYVL-rJzvUKUycChXRIJxKHlcBPArqf50oPsgyEjI-tOVMhrn_4xswFubjDht3KOSkUBJpAoVRSNxvACsPC2tccDhBgA3N4leiAeYVh4P621kbluZnEQj6zLAtnBydlTej16gmsfcgZIQ",
+     "token": "media:IT9ood6vt47Pb-a1v7ObC-chgr5jE8zv-q_lBaSA2Ck3AE41q0sTeFTNz0CzPm_qOIFcBCxQFngjU1cA8PtFNXOHU76Ts3eqXG1u4dLkOA1EpfThETZATl6bzdD95VT22EAGri6h6SiXjA",
      "vivo": true
     }
    ]
@@ -177,35 +177,36 @@
     {
      "titulo": "5.1 - Watson assistant",
      "duracion": "0001-01-01T00:13:46Z",
-     "token": "ZCbyhq0aVBEhc91NUvIzE672begV7ehFuPuzhU32UuB44u7n52JuOquix5PUYZa8ON81TtMKH7s680FpuwidNlPzLWJfXLucKNItj4DrqyaFYdj8uYmz9Sc61aav2Pd79GO8nejzdKXcmg",
+     "token": "media:po_fRJoz8ZrPIEH5wVNpZuCYQ8aLMPmaglPiMqNvJ_6aXXTagS_2GqC7xB2ir1hYU9McwgGp7r_QEHdYWsGVRmmZ22v9k8hja8XjPa3blKp22R5wLitnruN_qAgHdtcuFCAcOhoNEAZ8Dg",
      "vivo": true
     },
     {
      "titulo": "5.2 - Intenciones",
      "duracion": "0001-01-01T00:11:05Z",
-     "token": "AtsZSatUtMMfNipDN9AlkHg2bqX4cBTyXZ4LlnA8wBbMdTOf_WzmNbHZciYJBrKrwhj2EeQJfHxQDtGLmPgbQVAbNy7lbOEVKNhpaQhEeSFtYXPHmWfChHiLGKxErN_088szV3ZkvSBawQ",
+     "token": "media:YvuXmNj08resvRQm_vWwptYXKCYIHTTQ2j3jobzMV1b2ldl1mYHTnophWBhCxWBUpaDo30gdv56ETckNJjm-N8iKK4-K8munkRgHPgSQnfO8iOrwvuzNLw0x14W_kxFP4UGhXOS3vrfEaQ",
      "vivo": true
     },
     {
      "titulo": "5.3 - Entidades",
      "duracion": "0001-01-01T00:10:51Z",
-     "token": "xzbZCk-WA5oHI6dmEpd3C_ayuzX72twpFvNUIsV_ObZ9RrHzWlQzoZiFEgIigKPskYmgYPu7ukfRk8K1JSFjsK9We-pzuj5-YUO8Fn5FSSylUNNiwCwVRUKIDc4YufTWmQpL1vo4g722EQ",
+     "token": "media:BJ0hQTazb_qriRWWnTv3ieTozWLbubCJnx858cam0HByzPKJELCIuZyMkvxs4U81Vzz4CRTfZw_aJ-HO50Tt85Ps0EL0KlrsiDRkSynu7z20QevnQEWbxX4-Zq53BrPINlifJczfpqI5Kg",
      "vivo": true
     },
     {
      "titulo": "5.4 - Flujo de diálogo",
      "duracion": "0001-01-01T00:19:10Z",
-     "token": "Pf7dzJBUshqi-MhPpBkyzmLG3pWpoDXdqe8YED1vVPmpig1mvUKcbCD7IliclKxpMeDaPAQu51TP_NQF13Nm1HqsHk2NJpuyXNmYyg3JPYnQHMdzpHWPuUu33OMBrDCacB5Qn3I1jI-s2A",
+     "token": "media:FDZj1K62ahccOYtqJT5MjKQ4AnrF8rN4hBDhX6UfBpWwnbMOwIL0j_1GasFbZ850T_TNTFT9mif3TiTEWvKzQC9wrODU_DVe_SEgVRojRYKzroR6rAXfUJjSU6gyexUOMamTINMiHGhX-Q",
      "vivo": true
     },
     {
      "titulo": "5.5 - Integración (incluir el bot en tu sitio web)",
      "duracion": "0001-01-01T00:18:42Z",
-     "token": "Q9Ijq952Ya7w-wJD6aoVlFl6Gku-JOUuokW3g50s2jHxDGcxEM8lWs-G1OmjXoqPnbLAghQ8wUnEuLYcT5Uc_LsIaIr4LG8i1rgHGjLTgOZqVqwMbaA3TY6rquPB_BVQxGjGf1DlDLuGyg",
+     "token": "media:I-8rPFbLBPA6HJVzAMN5rFiPpVOyXdgurgxB9ocbv5L9gt0CzgjETgRLjM0TJRPvXlUePJ6aVHT9p-nR2ytysXhLZiHOjpe-s-Bgh_qD4asHNI8sZyffq2Pah_djqKinXjBApm2LWiDyZQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-11-10T14:24:57.001638Z"
+ "creado": "2021-11-10T14:24:57.001638Z",
+ "pendiente": false
 }

@@ -15,43 +15,43 @@
      "titulo": "1.1- Bienvenida",
      "slug": "01",
      "duracion": "0001-01-01T00:02:39Z",
-     "token": "vimeo:1240035594"
+     "token": "media:HQXAvqgZZwuLtSkC7VwpMJPx8RE1owCo6Icfu6qOVKW_W7Cya22YWucAwaCixfRkQxRsTpBvMGEWhEVAiNiLojZHZSGbrSPUjmbhjBksZ2Mdgco_Pte3lvOlgwe5o3_1_UBH8Q"
     },
     {
      "titulo": "1.2 - Demo de la cafetería con agentes",
      "slug": "02",
      "duracion": "0001-01-01T00:05:03Z",
-     "token": null
+     "token": "media:JV65yRenFWOjJ532YcE_HynUPpfZkHMZdNyjZUBqajWcs5rM9_5rS2q21I1V8bmEImPWXaEnqTLjZVUoI3lvbvpN7-gRHwsX54mDjUfWFEy8XRdvYJSdKwCoRkUhJX2xkF4PWw"
     },
     {
      "titulo": "1.3 - El modelo mental de ADK: agente, runner, sesión y eventos",
      "slug": "03",
      "duracion": "0001-01-01T00:03:56Z",
-     "token": null
+     "token": "media:f2ZCY2HJp7j77m9q51Ks-vuZjKaQZekSy78TqLR0mUxvJOJHX8k8uMezgiDPXRTLIBklt6986cQ6iDM2kn8kUTeYe6NJgj-DpBC969kr79qWSRJV0tXwcIfAf26RbArrZW6KJg"
     },
     {
      "titulo": "1.4 - Crear el agente: nombre, descripción, instrucción y modelo",
      "slug": "04",
      "duracion": "0001-01-01T00:01:22Z",
-     "token": "vimeo:1240035593"
+     "token": "media:er3lyxSULGwsmi_lvd5XIDf3kC-2uVCTyk5wQfEkBAEN9J6CaRnzdDpKrm_gGp5BbnaWxqFKW8PKH8vS-ZCyqkOaQxLSXiqY5yoKnQBtnHvEUYMiS-7_NsjQAhyuqNPrLGshhA"
     },
     {
      "titulo": "1.5 - El runner y el flujo de eventos",
      "slug": "05",
      "duracion": "0001-01-01T00:02:57Z",
-     "token": null
+     "token": "media:hfXRTGDlDkNe_uPz-gosFdKXRb0TD-cxXFWRpFCfdWkOMyoEmDf77g0vYEco5oGldq1UP-kIDJ1tiTyTXZNOJJM3ExBbRlWxYUOJwOVaPuiSxwchNkln1J5D9GAVN6OgEyA8-w"
     },
     {
      "titulo": "1.6 - Consola e interfaz web con el mismo programa",
      "slug": "06",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": null
+     "token": "media:W4f9tc_rkLECLFcReLL5S9DXwkE9D1O3Po3IKYmzc1tIDAt7-ZinDU8Vl5ZSjvkxTLEL3WQorntFHNvdK7AoD-uK3fQ2oiq1bBTrJz-8Q9JMeelxHnNE7iLHx4hzfzAez9fvRw"
     },
     {
      "titulo": "1.7 - El mismo agente con Gemini, OpenAI o Anthropic",
      "slug": "07",
      "duracion": "0001-01-01T00:04:58Z",
-     "token": "vimeo:1240035665"
+     "token": "media:blCIAusAVSepS64KoTdsDM28OhCiSLuZbD0IC7qYZKTpj0Z3LhAhbvxxW2MWsHP5MzdjffrsGxTuh_sDMGaBWhp4tZXVBkZbrNr_yDeVA6PY0Jx9lTqdcumPMDmDwq6kywhcng"
     }
    ]
   },
@@ -66,55 +66,55 @@
      "titulo": "2.1 - De texto a acción: cómo el modelo decide usar una herramienta",
      "slug": "01",
      "duracion": "0001-01-01T00:02:44Z",
-     "token": null
+     "token": "media:KbgotWk-uwmlodG2VE7bxeTTVROcwIixsV8c50dBf9EPlxuzUtXRA-N5f_3OzTcYfYNp2dRGFf9rnz5kUdXhRiNuWrjlxyM5iQMLO3duaz6e9JlP4XdOjlcuWwDiV6RIRyaRrA"
     },
     {
      "titulo": "2.2 - Herramientas que ya vienen en ADK",
      "slug": "02",
      "duracion": "0001-01-01T00:04:11Z",
-     "token": null
+     "token": "media:CryClVW6egBl8Q1T8plIj4XXnbQoYQowhxW2l0hNeOxSM8Exo6qi_efEqH45p6uDKVc4dVmh0nQSTrv0e1hu-0v7WvcN5IgC4i7bR9uuOz3WOAdrQRWuC00fDg1buHIaPi8VEg"
     },
     {
      "titulo": "2.3 - Exponer una función como herramienta del agente",
      "slug": "03",
      "duracion": "0001-01-01T00:03:32Z",
-     "token": null
+     "token": "media:pRpPP7o3w4tjbQvMx4msWZ8zAxzYrIx6kZxkTI7AydvGmVGux5gzpZaIEE-KPpH8ZAntg9zGIbl12Y2u-Qtk6i9v6t32EIIc5BhpP_98RDiJeqEMDi5-JvZfb9sXEYmtN38r2Q"
     },
     {
      "titulo": "2.4 - El nombre y la descripción son el contrato",
      "slug": "04",
      "duracion": "0001-01-01T00:03:14Z",
-     "token": null
+     "token": "media:zUiXpevqenwxrt-XWKoQxA6Sr2TlqCbsUoa5f0Hee1iYQmSIVBllNFnYDCKDD0e4SihUgBnosXsDzo0wzY_p4KIcM7ZX9kzpZLVnGj4s8-WyFrDwuXX-lhF3QuN8xzKcX1xt3Q"
     },
     {
      "titulo": "2.5 - Acciones irreversibles: pedir confirmación humana",
      "slug": "05",
      "duracion": "0001-01-01T00:01:07Z",
-     "token": null
+     "token": "media:3mWdat2YEYl2LmmzJg1e1AFK7U0kJYHGo_VjIszs8pLV6AHdRnlIDlCR_4IxqeTXx_W4_ycLBdquN5CymhBnYAkqsPHNxfXb_OAJqFstxak8qg23-tz3dNFCUugWvLjnRNBC6g"
     },
     {
      "titulo": "2.6 - Confirmar y modificar: aprobar un descuento distinto",
      "slug": "06",
      "duracion": "0001-01-01T00:04:43Z",
-     "token": null
+     "token": "media:6QtJmuN5yIEZ-iUU-imyLATIEIhiVjHwmqbpOhY5lA8pukoqNGA6Kw9D68hxsjy8hLzZ_sfc_eET4EVnNPPg32T_L58KLen5bOQQQumEVNeNEcHNPBEJ39cbaND435gg75u6fA"
     },
     {
      "titulo": "2.7 - MCP en la práctica: Un servidor local por stdio",
      "slug": "07",
      "duracion": "0001-01-01T00:07:34Z",
-     "token": null
+     "token": "media:cKtDWYVcz33rimfNVKGPeDjgyEryiDrmxdbM2AQWQQmKWSaZ_VLiOsNW9QnRO3fSYNVcDUJealAPo5flXC6DlUm_26LbMBJq6BpdH9tIwSRg-k5Y9PVSAL5WB_jxkpb-EIY9yA"
     },
     {
      "titulo": "2.8 - MCP remoto por HTTP con token",
      "slug": "08",
      "duracion": "0001-01-01T00:04:07Z",
-     "token": null
+     "token": "media:z3JOmCGDRcN3Ea2oLeSdNNeMrj1Mg4Rg7uwkCQEsPnZRrsAhpBl6cMV-eASHCkI8GmIL6mSYDT7nC7xxlrmlZatRDNOdEHZmNPOSlT-pNNuN3vZmXKY-S_Om3U7sQ67H784KlQ"
     },
     {
      "titulo": "2.9 - MCP remoto con inicio de sesión (OAuth)",
      "slug": "09",
      "duracion": "0001-01-01T00:04:53Z",
-     "token": null
+     "token": "media:r0qDXJyNHqSTaHbbIkgFwA4Mcz0s8TKiO_Ao2ETu1y4K6AJQrwfpxLTXLs1NGQolaiAjtNw3LXJzEH_if_sEB3DkDlu-MOYwbZqAqi6LwYqhwbViabxwD2wadJkYwfhIBvz9aQ"
     }
    ]
   },
@@ -129,37 +129,37 @@
      "titulo": "3.1 - Skill, herramienta o MCP: cuándo usar cada una",
      "slug": "01",
      "duracion": "0001-01-01T00:02:33Z",
-     "token": null
+     "token": "media:v2KwsYfGWQ1vL7ee6d3fJPCFIzeyBK65eL1vXQN2aZuHKSpWVaoia1nvIsBNY6B7CGpuzoXkJXN6u_GwOu2gObVH2oNs13niHYL2UWGbOOqjOCE4coI8mOyaT4PYepCq9ll5pw"
     },
     {
      "titulo": "3.2 - Anatomía de una skill y cómo la descubre el agente",
      "slug": "02",
      "duracion": "0001-01-01T00:02:51Z",
-     "token": null
+     "token": "media:kdNpnGJYkpmpTuG1VVsDdwXmB63kUdwuibtoqc6_5JuhPOYStgsoILf19xdxABa_F_ExLi1CgMwjBG9nZVTBsNK77ONuXBjnlhO0z82zc-bB6vKjrt3vl1e6j24YsXnvpbwvgQ"
     },
     {
      "titulo": "3.3 - Recargar skills sin reiniciar el agente",
      "slug": "03",
      "duracion": "0001-01-01T00:08:30Z",
-     "token": null
+     "token": "media:XtUda91KkeC5D8dLqvPfTliawTsB07QdmGfxXly4xmdsnQMYpUUB7JSuSvsUtzJ60Mv1vwpB07ng-KJcHCsXB3dbGt1ZMaIjPfUSqDvKVu8dHaYqXqVjsCYuumCrqex6SKA6yw"
     },
     {
      "titulo": "3.4 - Sesiones y estado",
      "slug": "04",
      "duracion": "0001-01-01T00:06:14Z",
-     "token": null
+     "token": "media:ACOazZvXPwSPEHh6r-fHNqP46rAy6D812DdpyE9hLUB2KAPjgGNUjbznzSIqEY0kFtPG__bl2gZil7KWLS2ZtxdPgkUMPLP0ZiH9OYy61oHb6cYRzZK7aA5Yy3XSRrHsYnMrvQ"
     },
     {
      "titulo": "3.5 - Sesiones persistentes con SQLite",
      "slug": "05",
      "duracion": "0001-01-01T00:03:08Z",
-     "token": null
+     "token": "media:m0wZsg04WgRoJ2sV7XSShVTTUTCKDelWhWmSXP9s01Fgya5wJnq4X4jatsfdvd5fvg0ubrYAwwfxu9uOuigDE9wmxLembhKuZq03BUERpM4ZfKJIIvXAtXGD9mvJ3DIpl5_o-A"
     },
     {
      "titulo": "3.6 -  Salida estructurada y OutputKey",
      "slug": "06",
      "duracion": "0001-01-01T00:06:13Z",
-     "token": null
+     "token": "media:GUyc5o32aUNOC7B0YSpP8hZwfS0anw7hEAfL0ZIPcq-idP3uyZjwIQq3qbTELDmaS0nzJK5yzn_M4tOaOtT9oPXaZ35-UX_CP3VHHjGeZCizBeZ5kAqPBBdOKP1jBa6V3qmGdg"
     }
    ]
   },
@@ -174,43 +174,43 @@
      "titulo": "4.1 - Los patrones de orquestación y cuándo usar cada uno",
      "slug": "01",
      "duracion": "0001-01-01T00:03:38Z",
-     "token": null
+     "token": "media:NL83QIiv30oy3WWjKOJESQer3VNcmqfFCwupkO9kKogWlnXdhlgPNziePo9YFibWg4lV1CVgKkGBLb5p092XhU48hS9-PSfHw5kVofizAz96Z2vDBwV7W7_FB78XqSxgZrQeeg"
     },
     {
      "titulo": "4.2 - Delegación automática: el coordinador reparte el trabajo",
      "slug": "02",
      "duracion": "0001-01-01T00:05:22Z",
-     "token": null
+     "token": "media:TmJyDmCMKriXhBvL8dYdqW2AdluEDyC_gkuQmqSOR3baoWxFcTDkaTwxzkHJHZTtZy07HZgbhbTLEvR96ppHrC47-PaELVj6E10tpNf3_Ml0zUV-wOMjkp5l7oKUPBSSvF0tpQ"
     },
     {
      "titulo": "4.3 - Los tres modos de sub-agente",
      "slug": "03",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": null
+     "token": "media:OS-voyOjRcD-QfMX-E9TJ7SpAsZ5yaFr-aH-IPzs4pXZzG9AW8OFIRHyLo-GrMxTHhMbW6m6FfEpVf1-xQbGqnopxB9hlx97PeBCm1s2piyUWcA6fpuNaHpZlNDhfpLsUyuQbg"
     },
     {
      "titulo": "4.4 - Flujo secuencial: pasos que dependen del anterior",
      "slug": "04",
      "duracion": "0001-01-01T00:04:15Z",
-     "token": null
+     "token": "media:39y-1yXm-DrLWUBXu5CkFJZvpWZfs5UNWWNG660GxpoM6kWUrPY0SOzyFg6mwIu7ADH3zJbovp5MDiwNBoX05x41zHlASEDSL4Oi5NHvo8GHfyvbZjbSYbiUr9f33l4Ig_hV1g"
     },
     {
      "titulo": "4.5 - Flujo paralelo: tareas independientes a la vez",
      "slug": "05",
      "duracion": "0001-01-01T00:03:42Z",
-     "token": null
+     "token": "media:YikaejHc0-nxCTXViEPU6twVecNiBVa-pca0vaL1R9oPi1DeNNdRsLb079_2A966NGW1EaO0B_TmhX5IxTC1pFPhgW4ytq2Fw600M1i2eD5feVvEZHxNVjq2yBLdT7BHM9KXog"
     },
     {
      "titulo": "4.6 - Flujo en bucle: un agente revisa el trabajo de otro",
      "slug": "06",
      "duracion": "0001-01-01T00:04:40Z",
-     "token": null
+     "token": "media:TiHiAB_uMDdYrw13r2e7I_8uGQ0L1vJCpPYAp10-3GX8p0Ox0PPRe9gcGN7aJRm4hofiSdmNMJiiEgYD9y303OM1ZrsvYdZcu43iMijXal0636usFRkfaYwZgrRWHAzkNOUFpg"
     },
     {
      "titulo": "4.7 - A2A: un agente de otra empresa como sub-agente",
      "slug": "07",
      "duracion": "0001-01-01T00:04:52Z",
-     "token": null
+     "token": "media:UIWjYEjUnv6YxLondmJQYABjb6eP1hpqw_bkmuqFcqZ2BqfyikPN1F12iqkE6O3XGJjZSYbr0alRtZTmxSD0--3z93O4jGOU92IAR3Sa9sRxwt-FpNFf-YwwS54otAMwmuRvMQ"
     }
    ]
   },
@@ -225,49 +225,49 @@
      "titulo": "5.1 - La arquitectura: app, servidor MCP, agentes y panadería",
      "slug": "01",
      "duracion": "0001-01-01T00:02:43Z",
-     "token": null
+     "token": "media:nsZt2DFJFG76t6q0fr68tQZY_l-TUm07QtLRyf3uQ_L4q1MU3Yx5VToO1xfVi7KxuPz8FOkkiRkJmJhGNHZ-SkZqL8QOfWDAocDeEswJzIF1Urm7RGJQ7W-jD6drXmI0Nnwkjg"
     },
     {
      "titulo": "5.2 - El servidor MCP propio de la app, protegido con token",
      "slug": "02",
      "duracion": "0001-01-01T00:02:54Z",
-     "token": null
+     "token": "media:mRzqPIV6w1yb3vlnmshEFn_tNnSX5epk1QAzU9xeiV-9GLWzhEx3KJoygJqbS9OmRXoyAbsRO7832DsAidkLzyN2XPE_N4GQyPd_vDhlP9H7It0Qp3MEuUeW-qzWnPGbTUXD2g"
     },
     {
      "titulo": "5.3 - Coordinador y barista: la venta se aprueba con una tarjeta",
      "slug": "03",
      "duracion": "0001-01-01T00:05:27Z",
-     "token": null
+     "token": "media:ygb-HtQVRzcREo_Zi9XpmZn4uLiwnrx4nJ9CuN-1QsT7pRNJcnHciafO4LAdQDy3qi8Dbfu-2hPXvpCQ2AWCKDEsmlW8JUYTi-WAhAsdGOG_XdrnknE0RvzPNGlXfJ4uRAVfcg"
     },
     {
      "titulo": "5.4 - El administrador herramientas propias frente a MCP",
      "slug": "04",
      "duracion": "0001-01-01T00:02:38Z",
-     "token": null
+     "token": "media:s5HUe0ssG5ARWxClHCHHJrUutTA8ORInyb6wOdo8OgtY7673JuFeWNwlAfgwNeikwjXsIKH4_KAv06_zAxXdMvD0THijMVhv6Er1SN7_CHpo4TVGc-XJlgEkj0anc7eJ6x-DtA"
     },
     {
      "titulo": "5.5 - El analista: paralelo, secuencial, skill y salida estructurada",
      "slug": "05",
      "duracion": "0001-01-01T00:02:36Z",
-     "token": null
+     "token": "media:fbb56ho8w_oMXJKoA4ugOihOSikrUmN-EaT8tArBXA2OdLujlDLTrbKuzD1HADwZSpSDpq8K6BY-mHp23fQnpvY3kK6mjtosUOhelmMdDxYx5HSbXBNAk_IGT-xlLpf2sAvTEQ"
     },
     {
      "titulo": "5.6 - Flujos: el modelo entiende, el código calcula",
      "slug": "06",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": null
+     "token": "media:jI-0k9Qcz9pJ35copJuISGdtxCAZSzKOGixF7kCmRAaR9f3XLquIpNQw9Nndnpywr98eNKMwx99BF_8vhcDec1AlxtzntVYaR27L8xrlvGO4KzN06yQ5XzV4wLpQ5aZZ644Vgw"
     },
     {
      "titulo": "5.7 - Memoria: conversación, usuario y toda la app",
      "slug": "07",
      "duracion": "0001-01-01T00:02:35Z",
-     "token": null
+     "token": "media:kLxdk-inn1e22vvlGkF17ypDTlsha7AjiIEuXQVT4gcY5_VN5Fy3teaKbek8jv8CUv4zM9IACkxplwqlGFQrLXYMH_cdp68udjQfuWkutkiIQGnVScnK6dRwiYyBpRg9wjMfQg"
     },
     {
      "titulo": "5.8 - Reabastecimiento con la panadería por A2A",
      "slug": "08",
      "duracion": "0001-01-01T00:03:02Z",
-     "token": null
+     "token": "media:9mVf9Y7KVrsb92DTCRBNN7IgZgUD_ABiomZ9PMc1ieONnRDjmXv1uFSOuERWbNQ_EQe81dkRqBysC3aPqZgpbE8u5WyTyMstBC_uh2VpaC_oQWD2ROeFLzkHgGsR55_CfaDT3g"
     }
    ]
   }

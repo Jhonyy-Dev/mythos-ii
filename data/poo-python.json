@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:01:49Z",
-     "token": "Xadka2QAFMB-4Cvf3QDUH5CbGZv0bG7Cb3GkxpJ79XAvDkV9Nt4wugHJ1kf7qcDtsdb8RwIFnc7ZCqAix2uliTao71O_iPRflKUdcZ7VOtQKB_veZMAVUTvFe5uihkVaQHDSNxKibmEDMw",
+     "token": "media:SOUtkLSoyvlqNVqynobINViUVBrD4_-lMXSlMd3TfGNXdU9DAb8Tdh-AvRoCshzKAQoFy8piIoYtjUpbmn9viW5VEXCVopHp857iA8gPRqFPJ_giSCNi441FXbShdUvlW9w_FsNVgiTltg",
      "vivo": true
     },
     {
      "titulo": "1.2 - Clases",
      "duracion": "0001-01-01T00:10:35Z",
-     "token": "wny_PyaAJmGrWDmTuVofw9XcNHROUpmBRgorus7qlbJ9QNwj3cXBIojh-6bTZkP4U49LDjW762479Z5CA2axDN-jp6yOO2iMQUt-D1LxyljBy74sJ8mJT6kT9WcQKJnUHQCb88z3WiuhKQ",
+     "token": "media:v8Cl32f3c3a7pVhVdP5mqkbB_4Ymc5bfFH7ZVUkGCsvB5T2DA6Tv1e3evOQsahat1E8wH955pPLazP5xl832NM-ATXst0S-xdGh4JOA891gvMm_PqU_Buz8zGzw8Ud1zRQde4CjGYdDxJw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Objetos",
      "duracion": "0001-01-01T00:22:27Z",
-     "token": "nRvk3WDgnGSE7TvrMhGs8uat8NFSwvabVZ_PASvoTmtRMhoD2M8V8wXbQ14VxriQP3vaUVQwu6Z_ixbRqXjMO-FWL0H6nNhZzufd9AaKAQOfYGi924iTkQdZ4sUMMWTkAp9cw1W2hUULfg",
+     "token": "media:L2AIkULykrtoFSgbaB9XzfTMe4KTefLQwUS9lPxC8DovAUT84lWTVc_WfqsNwcBMuOLK6bi2R7HTlP6KVwc-nso02M1a4eApwVWMMd4pwf9HV_NxYOzhOjFrusi1ivdXFLnXoOOG8mNvTw",
      "vivo": true
     },
     {
      "titulo": "1.4 - Herencia",
      "duracion": "0001-01-01T00:26:20Z",
-     "token": "whS3EGd9DyqirS01dNy_uUnhpfUYJj2WlpCh9EwTWXFgQCLpuoIwkvr5hfe1GC95Vh4VYkez0Lu3ho1JjV7P5LftWHDsuHryyyYly9K3N3R7_5xcQyJR2LR5WloezwLAwsLqGQExq87wqA",
+     "token": "media:7ymUd6nqCgTeVQnJM_f2eu-jtaU0h-2VoNNou1FnJUNsscIJZ_GzzjXvtj7_NrwxGnU7TUaNM0oBOPNvpkc9PbYcR-2euSoBBSGNXDCldSheBzIVhiVS46K8d7wqWlpZFM99YtnAf_dq5g",
      "vivo": true
     },
     {
      "titulo": "1.5 - Abstracción",
      "duracion": "0001-01-01T00:22:40Z",
-     "token": "N9ZcMbH65o1XnSW9S6QIWnOqJBvjpRfyNWD6pAAFq4YSYXGyi5HSOuB-DvdcGCSdDAIKYjUqszLNrn_9HAK7wxZpkYEQgYdYnIFzHGLjYh14ii214icKTnGVcPMt-ZrmYm2Q8r84APbdOg",
+     "token": "media:oyDWSYsKiY2LqwsqQwXUn9Mtp8xr6D6FIRf56Wu7NSZtZ9Lw2i5gbOszxLdEwDu0xYDSZBhfoOzSlYJToDKRrQX6bkL_V_KwdXHEX72HL6BdU6r7luKse_HbRcDCvuKPCE0uCNUpWO_c6Q",
      "vivo": true
     },
     {
      "titulo": "1.6 - Polimorfismo",
      "duracion": "0001-01-01T00:26:56Z",
-     "token": "TxzpADK9jG28casKP-JTPPN25qgevypNjjFqpslPoz0rftjh-H5rmQaKGO8HL5L-2hK-0h4VoH2KEkkcL988XZ-Iy3Fsdn0LMiuHxRAK0IQ6p7qPPC022709kdkSH6njv8LYCeikcqaxFg",
+     "token": "media:Po7mEksbQzQJifYP_kByIU-AE5-F-WXdiNW9Qw_6kXYyjvcRcG_5mwhWS7ny2sYaR9BLYlPEnM_uxcNdNeIceBRBdr-4nLSsAV1G1vUqsnky5mIVDAg-GmkuuyOWWOSiHPn83nXBx6JUpA",
      "vivo": true
     },
     {
      "titulo": "1.7 - Encapsulación",
      "duracion": "0001-01-01T00:16:56Z",
-     "token": "t6j0UHcFd_obF-utdMdgi8bcVGygzWfU_wsEYvD3S9BmP1-hjSimXBK4o_czgIF7Z2DccESuUvr0OQk2w58q-DeAqleIP0GRRrtuafazeungXU515HhFiyUJPu1JFdhvlE_fRKMO4uqJ8Q",
+     "token": "media:TfOHjUGJqV1A_jQ81sJiz5y4meB79iGok68w5KWs0WUtfIZGBtZ6ZvoOyA6_-sk3kjBA4QDkMcMSJOIjwoag0vB5YfPnwkCEnDwTDQcwmfs0wc2TiMuK_nawZArHP_lS4m6gbqDZzLIOXA",
      "vivo": true
     }
    ]
@@ -63,31 +63,31 @@
     {
      "titulo": "2.1 - Getter y Setter con @property en Python",
      "duracion": "0001-01-01T00:14:46Z",
-     "token": "3WQKpHYfOtvCkaFUZsDB0grPEdPjwPZcqmYuMXpdWt-V3gvitj-Zn09N7O_D_yi4frJ7gAQ7W3K9XsTJAsqiFHK6wjVrNxss33LBXbjVID9k5fFYSWa_TaJ1IgyWCWAJMSVWhmd0ABm51g",
+     "token": "media:MYjA48CR7lXGUm_kZ1kgq3zr6qFNxnlUznQIv7Pws5_hKyl7p2SyqE05S5ALYNUwraa7FZ5xFbZpQ0TDRS4gfrt2xvzHO5mriPQ6R1nY9avbt7bfvKHP34l6vr50Ib1V77z1065XPyyngg",
      "vivo": true
     },
     {
      "titulo": "2.2 - Palabra reservada super en Python",
      "duracion": "0001-01-01T00:13:24Z",
-     "token": "gRPyUWabmyfXIJ11O9hqeOaWVQJV4QlJubBgJ8tKpvARs2OIBCm_mbEOimwzl-rqom3wgUZXFRBUrRH7afobDOU5AztI-ci-02Y2Utb3wCgEfixeVmF9JCNdLWeYQVcLdfn5wOldSF9jAA",
+     "token": "media:_NghCxBYDZJzhE4ke_UacCqP9mlwWRXOTGSWofJ-TRmAhGvkYG8lrBxQO6-LBI-a3ACJfEPciOBQa3e00HeJ16esecB79tF5Jr0E6KdtGsjjwIJHD3jM4KCvU1IuY-czpB6UPBp9Vwc0Jw",
      "vivo": true
     },
     {
      "titulo": "2.3 - Tipos de atributos de una clase Python",
      "duracion": "0001-01-01T00:22:47Z",
-     "token": "8DhNBFVwifCALyJParRuRtgHlPM6-hhXZB95i9FPRzHOPAUX3JlOemU6fxs4XCXgUHtSU7xPhMlKTMcyGzN-34UFQTKBcgneRp9G0vJdFSaEaiCRq5MpQ38_124vIFhtYGwFw2WoAHBF7A",
+     "token": "media:VO32qIGU2Dfgivx74euXWj5pdK1p9kjuxpcB83mPlm4BKdBK3fe3S6A84Gab7c4zASaevxkMN2bcGlYl6-ce_lxHMZqts12WH5e8VD-YN-6AXzHKYtup0jZM6LC0r55_C_ostjAiL-oQTw",
      "vivo": true
     },
     {
      "titulo": "2.4 - Métodos de objeto de Clase Python",
      "duracion": "0001-01-01T00:18:53Z",
-     "token": "2r_nWQ2iImkSL4FRyHPQPmzwtfoGlQ_g3HMPmkWfYrMsy7zd8dSev2JxZZzkj5juEqYr09NKcS3ThXGvq_-rPP-CRbz2VcRzDNu8EmJdu-hl7zTVJ7mamSOCF-kkCQBLBKK7yw12-Uredg",
+     "token": "media:mLyAJQGx9YSDm26Ddg5qhP_FiD9ZJIE-W4G268le8eZlxm_W7JTV3CFSAbwVhAQcuoKrATRkjhi12g1nfXHpq1ZQBPfNWw4KFrICToWFmv2M4ZGFY9oOD4BwHAHoAjJKfo5WAK-Comz_4Q",
      "vivo": true
     },
     {
      "titulo": "2.5 - Decoradores @classmethod y @staticmethod en Python",
      "duracion": "0001-01-01T00:12:35Z",
-     "token": "P3UcqtOji0xqZ_568orqsHlPrNUfRB4ZricdDcNNbCCj0LAEqHZgzP0KEui9MZtKaOSKNip-p4likVqKPn_7Oj5AjMz05VSVcRu4cjL8mxlXxYmcJxQXoXZTCnO6YNJRB-4a9ypzHL-l9A",
+     "token": "media:vbLeFM8o1MsvgqjocAGVjQMnf-DVc9ddxIKDeHjMDSTh7xrDUlI4NmmQ_byUhq-SfLihoavKJTW2Qq8koI0kF2fFtsvvmuCZPC_bsuK03twFTO8Eljcsli6UpAys98BDCUioVn4des6n4A",
      "vivo": true
     }
    ]
@@ -101,41 +101,42 @@
     {
      "titulo": "3.1 - Creación de la estructura de clases del proyecto",
      "duracion": "0001-01-01T00:05:43Z",
-     "token": "Hszdq4Jzw3JlO-wtziOa9CToEhgIx-w3S8kFmE0rKaXlIjIOXyoiNcj4J1y76cTdXLLvGSdmLq6oMXBT0TYVG9H5iTp1Xqi9LuUpSqrGbRXH-Y4TllbRroXypPE7Uz4JKLpuo8ghMOBQEw",
+     "token": "media:2tj_at30zIC3v2msG-3o7yGZ47uS0cRNzd55eNm47y0mlY8Z-eNEG_poSsWHxAcPCI18NkKm2Rfmynu0iTRrDKzlO6xmHS437bD9zDlS_cgzUWiChtXdeB-B-KGejr0WmlM4VV4GzdfvOQ",
      "vivo": true
     },
     {
      "titulo": "3.2 - Diseño de las clases y métodos de los menus por consola",
      "duracion": "0001-01-01T00:12:00Z",
-     "token": "GmOLCiYLn0QJ2--x7566PQrrvFVdelUIciSA_WygrNOyl6GUe5pvVPE5ERdkTadgt8Qjl40-xhE6CwMk5sWFs8NYs5mkN81vS7Te2Ffjzz1rfLUCYu2_Y53JU0e_eNNV2rTfGChQamfoMA",
+     "token": "media:t44gSElqv-cguEylaJB3sb3DUu16fVnJPs601kRb2kSJUWzLewSb2duhnbSOnypCu4eUbvPgzuFr1PCxAq-rErq5VIIF4kT-bM8n2aIr17SFdSmQMtxKsvFcyogVHE381KAhFKR0tx9mSw",
      "vivo": true
     },
     {
      "titulo": "3.3 - Creación de la Clase Base y clase de Contacto",
      "duracion": "0001-01-01T00:09:09Z",
-     "token": "yUN5suFo6shbglo6Gb-BEXGkTjVcxSfbAn0KkEtfOD6x5jh-VjbKNvX8A2VPhZebdaVMaLredN_womsQBOrz9Ej_K5GoIvQohb6L7e0JThX5gknXTxcM5zhDvwijSZKH7AUSaiYqWaGj8Q",
+     "token": "media:JsvMnOV3JqpHhqDuPkavgsqaieJpWT2QOlRZco2lsmMZfF4Q0qhGW-zLUMYhTVtO2Ecw3xQMdgOnQoSnNk2Z0FLIVwejV6vUn80CAK3EyIko9yC1LJmy2Kc41jQyTUG3ibZRo6xoI_FwkQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Configuración del menú y archivo principal",
      "duracion": "0001-01-01T00:12:00Z",
-     "token": "wC8hl0QxRreKh7yUF7rVE7sEAQG4GyEP4rgS3Gbo_eOtE0DvyrNTPg-ph0qXPWAryXHlYT8yUTisyCSeB0RW7R7B1CNPNpmXGbsSv4bP8AWZfD0bl3UedpUAxtS2o1Hq8UORQl6-rPJ1PA",
+     "token": "media:PLz2FQjBIhJ7CIYtMilg-EnJq608hTxbaIZCzaVFs1DULy_9c51E32YXo1QLkr9Q84LzfhFlRHZ40KzwSDjiy2cF_TzyrGnZ1VDv19kwG0UZ2ZPMp2RGtWaGBYZPSKSwfWOztoQSktFcQA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Actualizar los datos de un Contacto",
      "duracion": "0001-01-01T00:05:08Z",
-     "token": "CHFZIxhP7Tc0Dk8MEfFfKziGUd4XOrV9FRFE-07etgc4YBqA0S0GcJtX5nhyfGzkSi9qpJg5F0H2qD7wUTIffizJplHEIcB5WVKk9V3zuhqvh-KPuDpvIF656n9x8MLTiwW6NarMjRpCbA",
+     "token": "media:jBXlK1fbLrC1dK-NrcQOZmU2vGCEsc2ygKiye1X6YUwWYwhN-i8iqSjzgbZWpLoGdD4f2hbol941wAh4Tb2BIOI-rZhMgBsBBub_OkTPqNsBon9RTC7ckF7zTEN4kLprLkNQmB_uzzQWUA",
      "vivo": true
     },
     {
      "titulo": "3.6 - Búsqueda de un Contacto",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "HVmikxKuY8xOTndmZoshIYT3HQnxWwc0bSpDaYJPQaD4f9JZtuVJf2zMZucu8T_fRD5v_g3ZU1vns0rKc8Virn_Sk-1a-KkAlN-ahRoRQObiBlFfdSMIlPmJPbIk3NEBgOhVTiYIc8jpqA",
+     "token": "media:048qZAHvniXCEbPA9JS1cIfNQVoi0oUIObxWYxe1_a3AaBYMs61cOctXUsHRMkFM-6f6Gsx8uBgYcCL8AtjsU68C_Rk11t1tfc5r2cA101DBnv39kRYS1ylG7BPrbwKH4w_PXrVb6g7XQg",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-05-26T10:35:54.721039Z"
+ "creado": "2023-05-26T10:35:54.721039Z",
+ "pendiente": false
 }

@@ -15,73 +15,73 @@
      "titulo": "1.1 - Bienvenida: conoce el sistema que vas a modernizar",
      "slug": "01",
      "duracion": "0001-01-01T00:08:55Z",
-     "token": "demo:legacy"
+     "token": "media:DqPgYfZAAXDfBa47QNMIyujdy_lxp2QOFwISPrhZVHtQZTVRPS3fackx1QQSRB1ihtz6qj1kmxJYt2VeqTLE5MrnLZ2d-_9V653fuqC35QdF-8v0mXBYGaIxp-5JTOJjrMjtm3Z7EQ"
     },
     {
      "titulo": "1.2 - Comprende tu monolito antes de migrarlo",
      "slug": "02",
      "duracion": "0001-01-01T00:06:41Z",
-     "token": null
+     "token": "media:TaUlEB1GAtg2fw-Ya2yZB07amQc-4ZPQ0d1uGQVNGF8Kp_aiKs0mqaCIKJEX10l-LBreJ_y9xIy_8xdhCHa74A5rbqwz7HGS2xCz2_h088rcI69-wvKYF2bB_dzUz_LM-LhL4ddTUg"
     },
     {
      "titulo": "1.3 - Descubre qué hay dentro de tu monolito con ayuda de la IA",
      "slug": "03",
      "duracion": "0001-01-01T00:05:22Z",
-     "token": null
+     "token": "media:lztIHdcMQNM-aFI1LUfJAW8v_3AKKHpCn8HW35sYd-pz5lrJwJjjvDA_Imxcr-CymenUf6gsvalxcvai2g44fKb27Mv8-Ow9cuyWU1hHHGTlyDUydEY_rMGJg9ICndRanhIc74S6ag"
     },
     {
      "titulo": "1.4 - Identifica qué partes del monolito conviene separar",
      "slug": "04",
      "duracion": "0001-01-01T00:07:02Z",
-     "token": null
+     "token": "media:xWgrWk8LXcbv0Tr7uQnWkF-tHpXGMQBH2MgIhu-SB8Z7rRyD1PT9OtaD4eIHeBcJ91QZIK1pBVFQzq6nTCyuuLg2MQyD0OMMo6LCvpdsPTZosPhZsJElvlDXnUHd-69mGyJyVqMaqw"
     },
     {
      "titulo": "1.5 - Documenta la separación del monolito con ayuda de la IA",
      "slug": "05",
      "duracion": "0001-01-01T00:04:51Z",
-     "token": null
+     "token": "media:-rj7eDx3bC3QMl_wKc1f1V_tfKHmvyXndzXqZT2fGr_lQBszrH0JzqTreD_uvTFIclq4wjhhyQAgaSS7LHpub8DJbE1n3pHmrkfkB4UU_VcoxPO44Br5N_JGXIYh2Rj6Ibw5b5pV2g"
     },
     {
      "titulo": "1.6 - Crea una red de tests que proteja el comportamiento actual",
      "slug": "06",
      "duracion": "0001-01-01T00:06:25Z",
-     "token": null
+     "token": "media:YelqcOT02wLi1Td9sKFQ4-V5jppo3p6Y57ytMxMJCJCWkViyRMjujcaRpxmGqrEoOQhbWvjARozUttABi62XC6HRMib3fRZGtf01D-vaSRKE1yo2GVLrCz3vD2MzM8_8iEkqXOpO8g"
     },
     {
      "titulo": "1.7 - Genera y valida tests de caracterización con IA",
      "slug": "07",
      "duracion": "0001-01-01T00:04:19Z",
-     "token": null
+     "token": "media:J7IoWlk2vNMcV6Shj6-z1CN_AF6xSy1MtMsS34lpb9LxF12ccjqNG-YCvmwo6z87fC7HYwW4e8H70TW4H0jdOrod17H85Fr-kif8R7eGP9GK9k0Xf6TxZ9vcnVZVXxADHJY8CHV3Hg"
     },
     {
      "titulo": "1.8 - Convierte el monolito desordenado en uno modular",
      "slug": "08",
      "duracion": "0001-01-01T00:07:19Z",
-     "token": null
+     "token": "media:k4YOIEkMTjxhNJK6HkjsLgaRulH54fQRbNA5eLCDYMO1fXVUT6d2PDcmzVuFqXntD2T84ascJ1u6uoNITkZH8L8SUZPaNPGV2Rh-PV-H8GLop7pjZMT5-ufslPm38QUvfK5ANm3V_w"
     },
     {
      "titulo": "1.9 - Refactoriza tu monolito por módulos con IA",
      "slug": "09",
      "duracion": "0001-01-01T00:03:56Z",
-     "token": null
+     "token": "media:i3dzjkK4pM2pCVfy0k2Tzo-fIWUUZCkWhQm7-7ElvQx8NSEfo4tcPmeL9MPtBkzyezFNXb6s4K2GqRaYbnZMXj83j82BdHur7UB7K600ZfQrHQb6ZzGGLcjG3mgZ14q33LdwuG8Ytg"
     },
     {
      "titulo": "1.10 - Planifica la migración con Strangler Fig y Feature Flag",
      "slug": "10",
      "duracion": "0001-01-01T00:09:21Z",
-     "token": null
+     "token": "media:b1rvLsP1xfGR0sSiO__vwoAqb6NmqvqYt-DMBz9FrSPiAYByKwp-mOj3nlEFLyK8eKtMrR4izEVWHbd_VExiLFzZ9iWHWg3MtF1UcfYgk-eogzW5ZK4Yopo48K3ISN_tMCD3_21EyQ"
     },
     {
      "titulo": "1.11 - Valida el plan de migración antes de ejecutarlo",
      "slug": "11",
      "duracion": "0001-01-01T00:03:36Z",
-     "token": null
+     "token": "media:9vj_WvhPI_8u_5JCSljd3rPM8wMo_VVZOps9xLrisRM_3d5kwU13JuH2SpjOhBUpLaHpmZ0ejfWB66k-1deRfaQQlX3TUatlGBRNLObvUl8rpgy581hLKiU6Xug070ASJOyMdc4hNA"
     },
     {
      "titulo": "1.12 - EDquiz: Repaso del módulo",
      "slug": "12",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": null
+     "token": "media:JNZmq22R1Y9j5ot0EoSQu-t5u8AhCzXYYWPfjuff9FV-pvVMRC99rHodycOwwijCWuYczxAkXrIKLWC1x0adERQjHQ7MY7JMQgSWZhGtWkg1lVo4zLbQFdSrspeDYFHeKzzgmXkTZg"
     }
    ]
   },
@@ -96,55 +96,55 @@
      "titulo": "2.1 - Extrae tu primer microservicio",
      "slug": "01",
      "duracion": "0001-01-01T00:05:55Z",
-     "token": null
+     "token": "media:r1YEGMlQZxu3e559BzAt9GcuGppY9n1abMs9FhgTIt_L29nimRiZ96t2CPUNn_k8CjL4YEKWhSSscnhRahb36o-obDKLgnv5Hn2Yy6Az13AaokQPrizawluE1g-wCGUVzgEzvEKlcw"
     },
     {
      "titulo": "2.2 - Implementa tu primer microservicio con ayuda de la IA",
      "slug": "02",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": null
+     "token": "media:G8R8m37ucPZKtfY0McbMjfsitHYeyPVNjEwYtso7R_Xbfg27RMPkhjxWOMmDE-qxq6FrtgIYbFSYNMosOXsAeHTsi0jXJ-w1Pf-XmwcA5y-ewc0Law8Pi6ZBOOGr80nKm0Nk0F97SA"
     },
     {
      "titulo": "2.3 - Separa la base de datos por servicio con el Outbox Pattern",
      "slug": "03",
      "duracion": "0001-01-01T00:06:29Z",
-     "token": null
+     "token": "media:tQ2YYsDEdGbFqFca5txgf9rr_UiBZop5VjviPW98kKgFFSVUnxVIhEtSlWrdUmvVeZDEnKRDAOxCIeuWdpMWbb4jugNKw2vNXooIyZDHM2RNGqxi9hHhpmt5K_HghZj8dHmLc6zSEA"
     },
     {
      "titulo": "2.4 - Implementa la migración de la base de datos con IA",
      "slug": "04",
      "duracion": "0001-01-01T00:06:40Z",
-     "token": null
+     "token": "media:5aASL3U063rKDGjtGYBg_9H9OO4_jWewc6Q8ARQZNlsLZ78U8BMmHSD-GRlsLja5CXK6qz2L9dJZ0YwOEBG-lABSbtwpbbl5_WjnKHNEGHi0QnbmxFnkia3XhUacuoSUjcLkzYE0Zg"
     },
     {
      "titulo": "2.5 - Conecta los servicios con llamadas directas y eventos",
      "slug": "05",
      "duracion": "0001-01-01T00:10:11Z",
-     "token": null
+     "token": "media:tBrTvkxArjvF18YRsEH973nPQT7P38-z6WTEeML32suGbRsTJ5OhAXFaI00tLBPX7ZHCiadi5rn8JIx2fBn8cfjHyWysX0uXOKm8YSPOV0dVGiZBTDVdjhvZQ1bjVWkk3Mg6bkZRqQ"
     },
     {
      "titulo": "2.6 - Activa el nuevo servicio paso a paso sin romper producción",
      "slug": "06",
      "duracion": "0001-01-01T00:06:30Z",
-     "token": null
+     "token": "media:vWwcizRnjYnBPe00j1GODMdiWijhlkHduNHD3_9pFHTrC86uiheLrpyLsMGuvNYcDNnMnjF1iwfeZnHhNAnUyPIkDzJ7dMst3J9Pp5i9Cqupn1Ul1uKe0TxucnKnzFUAV6c1TTQORg"
     },
     {
      "titulo": "2.7 - Monitorea y valida la activación progresiva del nuevo servicio",
      "slug": "07",
      "duracion": "0001-01-01T00:05:52Z",
-     "token": null
+     "token": "media:C5YZmF-orsUaCOacpUbm5sjY6oV_Er-pG0xOSJmUDo1pDupCaDXIjPlpSBuOrbUwcQCPDUHWcc3Sjk2AuMXyYTD12BISeWVGovNjfesEomk_phgyeQwfrnjt6-FRVLp258sdQFYQrQ"
     },
     {
      "titulo": "2.8 - Elimina el legacy con confianza usando observabilidad",
      "slug": "08",
      "duracion": "0001-01-01T00:10:08Z",
-     "token": null
+     "token": "media:eQ0VqMoQg_JVGUqoXdm_8owbxqS204F04gcW1LTnH_7Rg5Fm1gEY1n2GQVu9Q58dTpGm6j5aIkH852cBOWDgubKt9hgDWn1lkeSX_-DSpTFQ4wFKAn6Fp3VJzq0lVayAoVJCSy1dtA"
     },
     {
      "titulo": "2.9 - EDquiz: Repaso del módulo",
      "slug": "09",
      "duracion": "0001-01-01T00:07:40Z",
-     "token": null
+     "token": "media:ZExBoYZMIDSdSDePWJa0VLH7dBwD9e-LYGggHsIoEGFFLc94CdksE7zLDlLXuSGp5YL86G-BddU-P61RZLTuS4tVPdB7XAd2SrCmM8i-h5TswLPyu4GmD1wyNJcR7tCqUvadO3P-pA"
     }
    ]
   }

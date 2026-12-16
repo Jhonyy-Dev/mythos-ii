@@ -13,35 +13,36 @@
     {
      "titulo": "1.1 - Factores que influyen en la fijación de precio",
      "duracion": "0001-01-01T00:07:47Z",
-     "token": "V2-IcmmAgzBhfRuhRc0r51zHX-xQWemViJaglAp5vZ-Jq1KSWE1LXGlJfNITDmpy5R5C3kb2nzOFGqO2n4pGlVGr2vBrvC2ij0jO2LV6Xo72pYYkqGk_obXFML6otIlUFw5TWGBHSH-dOajkJVWv4w",
+     "token": "media:Jfp8fKnIIR5iMh0mBJA4S-8wIVMfEvV_aOF1aK6J6F4SaenT5LoOfb0-wpkPiGwLeAohCn368-O_24vY1Z6wC9RC40efz-bUvRW8uyy1KSRIFwmth5khz0XoQkQcjwhtavKrBzqv65O0xuWgRzMBhw",
      "vivo": true
     },
     {
      "titulo": "1.2 - Enfoques en la fijación de precios",
      "duracion": "0001-01-01T00:04:57Z",
-     "token": "8uBVANIiSQ_XgG1f5n85XYbejLQkaykCv8YVfFCPOOOojwDpnIHGDZ5B04UpwepfooKkTb--e4XUqWZYtNj02oSmbeJ5A789wa40lhaLPU14WwSGriPMzk2w7QA2sbisiBj818YcZ-ETI8xgWs2KjQ",
+     "token": "media:Kc2g6uYohBrMqjJXpURza4NeawMv_WKgiJmW5LXItt5n8L57v-p69EAa2R398dLqABWxZ4Tbm0HWJpy5CnGvYo_C2TrSX01qTTu-1LxtAmseZTwhMc9URvGVouQtk4CnSDX9eXuI7gXspZfWFLwzCw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Costeo largo y corto plazo",
      "duracion": "0001-01-01T00:12:06Z",
-     "token": "jvspS_PQRSBt86bFle7SnHmkjbdpwEdfjfE3KCRLaAdOEzPm19uzuh3SLT-i9tAfiQx8PIyepgaPSHlFbe6-Zg5WHV_nKK-gShcbrq1t4snSXQ9l_rMEqqTz1cPM6J-qZDYz_9x198oRzpDcni3VjA",
+     "token": "media:JM8mOvshy_XhtvtOMJlkquOnE8KkJ8E3_NikOYCQo8VQZ09E1UhGWRMUxJOBXPoBByNsKwg2ps99Slb_4D_LIvrdMJdfw950bA73u2HccNc7KLlgGkKUlkcoEA0SaEAlLAv7fBRYPMGaWvweSto2vg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Análisis CVU",
      "duracion": "0001-01-01T00:13:38Z",
-     "token": "g0YenUzpCQKLyqeZ66LnEhPl8Fmq7yLa-i2XDpkxTN5xprR5lF_MBeGwXH7xskqCAfAux2bTIDYl9wGPLD-geQCpuAIN1syFdd1tuDRGd697poQVieAaTjshWp6p03IwqRRY-rXV65Dstt6jxHPn4g",
+     "token": "media:IK0nmY0oVJ5uBVZjgZNFxc0deGmMcnBSzuqbPmeSGCn6MHxv1pHSEonjvTf4--fAE3Q1xTSPPprmY6d6YLvfQICvdiL4LSJUM_pZhZ-00SzjLOM66ilemu2Igy7qHqHB6GrzLWCRknxCkPm7r4xAwg",
      "vivo": true
     },
     {
      "titulo": "1.5 - Recomendaciones",
      "duracion": "0001-01-01T00:02:25Z",
-     "token": "pVO5eOTbRE0x3eurwkOtrkp6SjPAb7wlT6ZbUOMOyIGWi6yvem25DmVEmpESKHwKlsgXDbg8AqYNMpvHUYyiidCQdWShtIji7Y9hHJBN09a22GODadpfQJQsEpqh2L6LzCBrjElRn4MaiHPva3r5jQ",
+     "token": "media:PGJ8GD7mmtfihrCAjxUqoxIRTG6KZPYtqLGwhdE2S_w-86jP5bKD5Ai7eOE-6IqV6Of_WroaL6SUCOZ0w3uLOqAV5oKk4faD1cVwB78FhNLIVvHSYbIWEa-igm8fUj1ta_gJhdT8WTbcVZ1QwH9sXw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2018-09-01T12:55:39.866539Z"
+ "creado": "2018-09-01T12:55:39.866539Z",
+ "pendiente": false
 }

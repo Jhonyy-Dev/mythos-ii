@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - Introducción al curso",
      "duracion": "0001-01-01T00:10:03Z",
-     "token": "ZfLpOJRQuF3BmUvS_swfLQIG9pOLC9eWw0avwspwoW0HGabgZGEfd_8GlQ2F3Crq4UT09RIgngsDqH8z4ajhghgIGpgHn2DcyVDkSiRiSTTA9XAf78o4gIyIDAW4cf_-GhcR-pGW2g",
+     "token": "media:b0BQwi8tLEVHfbihpirvB3Fanj9fH1122XO6Qof9nCSoxfxhYnFCny_ZpcLRJZA8Y8dqsD7BXxphrUCSiFAOgW1JKu4Yd5BRaFe4XpczOJqPZSX16qbm94ExMzjeMpXSaG7jwDwl_g",
      "vivo": true
     },
     {
      "titulo": "1.2 - Guardando datos de una reserva de vuelos",
      "duracion": "0001-01-01T00:10:26Z",
-     "token": "t9p9zV6qeXqzI_yrjSCkusKxm6D0_yIrlNF52kgI1yB4qJOBI34xAvY9lYGkBtJryVlkTioRi9rKiqZJzdlpXBPf1X9HPPxiHyy0vU2KeqnOtrxgjiqn2teS3C7og5oz2l4eoE2ctg",
+     "token": "media:h4Bjih3fiBAa-n_z1znPnwH-66UYl0akv6jPicR2VIu6zfUncU5KdpL9vhG67L5DEIn33sAS6I4NzsALtul_zRmv1fHr11fwJy83ggkFOxVburwapMBcPI-k3RDS-HoE5zRSaYUkAA",
      "vivo": true
     },
     {
      "titulo": "1. 3 - Introducción a la persistencia en BBDD (Parte 1)",
      "duracion": "0001-01-01T00:06:51Z",
-     "token": "5gXKla5eL7ykhpZiT9CqSCdv_w9Si1l2SveJMYk7b8dWqNqvzVQxIAinBpIvBGEh1mVwwuYRY1LIcAaRuYStedw4VsMG8R30sVic47G1AbTVGbHPs0RJ5fitmxFKb-3ZywE9uFVXvg",
+     "token": "media:uCZcJwYbqw_KeU_vItQmY_PgfiKqO2aUdJ0q-s--706ui_PpISPBzdLFdAMlV9WpH3SK1kTI3aliZlWNQOi8mb-49oy9iVQMLfg07GUT_DEZ0SpPCAHlC8Oi1oGs3XfooILVH0YE6g",
      "vivo": true
     },
     {
      "titulo": "1.4 -  Introducción a la persistencia en BBDD (Parte 2)",
      "duracion": "0001-01-01T00:04:40Z",
-     "token": "AyrgwnmR81iwkIBfLnTFVjT3LgdvbyGy1mlYCgBdE40LgAjgxMfMBt2NRoeSZzazewZWdeCNaTSW5CgkyE9pZUTGhPOGeukKnbXNd-LafCFVj_UPdxHE4HPxR1awlWv2gKzobPCK9w",
+     "token": "media:uuBF7_M71QOgyKvJ9ideeYxpPBeGr4rX3Jz75_xymVCmngRif7VrYnzy-UhrmzydtDZ5hdxSMfbsvvLWZddr2dE1CDZ0HQ7TlleQYiMAWGC3jZPdvkUOxXByh-8ANdcxtKouRxR-gw",
      "vivo": true
     },
     {
      "titulo": "1.5 - Conectado contra la BBDD (Parte 1)",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "A8YDMtqGZWaO7ar4zEsl7zlzbddHwrmlzRtxfPcVH6UYOtliRFP3hH6N-RHjZySul-qpW0VGQ4kimLmzczOEzUK60e2DgCN7GRAFyqNc2hkEaruTkXefN_nLLtB87mYUi5uPfjI1rg",
+     "token": "media:TsygpBp3ygRgGJG_oTPpRRX5hmFKE1pT6_APMykPvy2UU8z7cf0lVTc8ZSZm-r-jSdeAG-HeQcw240XTsAR5I1VcbHEuFHgnjRta9BDEM3l0RkjZ572aPdp6gHqVe_KPT8kkR-1Tkw",
      "vivo": true
     },
     {
      "titulo": "1.6 - Conectado contra la BBDD (Parte 2)",
      "duracion": "0001-01-01T00:08:09Z",
-     "token": "7kvDXp5GbnC4r6gLQBqg_wMuTmTsVSEp1an9vv1y5gJX3yNfuwGluzgNW-9KBHjs02VIQd_dalYlzdUcxL5i_8xqWEXN7uFF2F8_JBYjaAziLm3PMx-Hjfgt0--tyvzLd2cBTE6QyQ",
+     "token": "media:nPwNCBcoiHnGfJOVNVXVKQOHL8KOd7gZlvbHyvOLnKgmIZbSvkyUsnAGBHrPLh8SsYL9ziff3JHLeM-16Jz6N4bWs11jqZrK_kw9uTwMczCxL04V7ajHfvRKUCNt3kjlV6vhTy10nA",
      "vivo": true
     },
     {
      "titulo": "1.7 - ¿Qué es JPA? (Parte 1)",
      "duracion": "0001-01-01T00:05:44Z",
-     "token": "pDwfW45BhocentZbx-65tSSApYU-PtzOBlNt5DYmquLIwcRH6WtlDwGvQy3sZk57VCBg247jRIQ5zXKe91b3aA9wQDTUOD9B7Cqh-_y90cF1cdzuiqyB81UTndJ0mizALVICguhDqQ",
+     "token": "media:QHst5lIN3pB5R0voiFs8ltgUBLVVP8nU0zS7P16CYANL1X-j3fv_wf87hStufKEQH8JhOlj9HEU6T45mVgXvf5idQfs7LcaYSDoB6IEAqVFtSAeR8xvIrFih504jG8uAOFSx97jbOQ",
      "vivo": true
     },
     {
      "titulo": "1.8 - ¿Qué es JPA? (Parte 2)",
      "duracion": "0001-01-01T00:09:28Z",
-     "token": "QeSs-jdYcBAA80O2pnHbXyZMBcEK0ksny12HMUHgS1PZ_kLjgNi-fSFJACaVOawmJLPEwBuIEseU2tdWefVMdCcl7lEvHfysVOYQjOZgergOIwsUkH01mFK1YFyA8OgGOUWvaLh_sQ",
+     "token": "media:cAv2CR4N8Dbdh2lOk20cA7Ti2u_h44C6unUNrqkZEDZ0BWNPAUfeMrp2zWQlDHX33KDk7KrlusA4GMa-cZdsWnLgrPJV5ovGfMXHQ0s1KLS9xyXrAdPTDpo0a3_PWepRx-ouHAuLQw",
      "vivo": true
     },
     {
      "titulo": "1.9 - Accediendo a la BBDD con Spring Data",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": "52tZ19llh3xSOGfr4TSV5_g3lvwgwzSx7_5ZRKfK9IuCQ438h4HAw7kkkHXXNEy_aKBogiAJfZL20aA4DPEBjzSXMyeXAIFhQsSmHXy7lLj2YtbylwQoHpHusLRFIu-PyyJAoOtN1A",
+     "token": "media:g0wDACYNa66kG6bimHdBEF3FbWDbKFcMq8i-yrHtXuFQJpTHGgCTcu5dFwAv-5g3LKci1PcPxwvTHDt9yU_ZNeuCft0eUjWYFo5IcZWe_BnMCYlAQuQVGSlTRfSCrYdE_t_9AoGDCQ",
      "vivo": true
     },
     {
      "titulo": "1.10 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:57Z",
-     "token": "TqMkrUOK8Uu4Z85YudeKXgjPHrRmqEjPCiO8-la5ZOGTuf_b3O1Cd5aUlUnK3O-dMloOA9P-YoCqS6qL6emgb0o3pHz-5P-bxkcVqG-bcWB4T_0Ds-mU8m0rfDapHMcxQSOLRSOxGA",
+     "token": "media:XpL0dYLx_olTIvkiowvxFc_W3xsoRUx1W2BSNKMNnBotqyHqtgg0tjbEOxT_muYzBJO88cLi1oyxd3_VF96ws0PDq7FJQby3bHU_ViTGa_MVIqLe24iib1-MmlT0PH9H1iIQSVWYtA",
      "vivo": true
     }
    ]
@@ -81,49 +81,49 @@
     {
      "titulo": "2.1 - Trabajando con entidades (Parte 1)",
      "duracion": "0001-01-01T00:08:12Z",
-     "token": "wjb8FmSmkHC-M-M_zi0zMUFBNxgsDqjboiWRMTUk2jPXCEqMSbMsUAVWwH7tWmI-MlW_cqOJDbQSYT6ElHPa1_v9-FB7ofR3_I7T9Q-wF1sOV0lpaiK_tvLP_Z1trIUE04ov1MmxlQ",
+     "token": "media:ytPkRDHozOdvM3WWKkZ9ji6U_lsfpk8SPKYXwoiFElriBd4uCkkinmyQW9PgQkGEJcfGf_cZR35Xj_mzVrSNs3qXSa7Fqx5KSntTHSfq8DjGXxSQhU1SwRNSY7gChbvjzMwmAOFSgA",
      "vivo": true
     },
     {
      "titulo": "2.2 - Trabajando con entidades (Parte 2)",
      "duracion": "0001-01-01T00:07:39Z",
-     "token": "m4Kw4rknQSQ2Uf03kIovgn0KzB2Ef1Hoc65zwqzE4g7XaQnsR5qmUnH67zznwBlx_5aQuXKKbfcc9hLLq1p-5QH2PDnUfTIXiLmK6JVf6wftFYwnrkxr-SFxRjGLAvfpw6sW17UohA",
+     "token": "media:6vDLCyTDTs4QG8XKGM_MExoe5hTu0_7JinSADnJUefnngJg2TCn3ikr7yxvjZrlTTS2HjjNxMREHivHLYfAUKF0n5TTj3YuSNkYSLvo0thAodJkyElKHhhWMYQEjwFqUjDSEcbNGXA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Relaciones de las entidades",
      "duracion": "0001-01-01T00:09:16Z",
-     "token": "OKkQiK_j7Rwxn5z7FuqfgtaWUg6w_Y05axstcwTtwWef91UPYXxs-XR5zCxurP4R1Gl6SKY9T19M2SXmQY42SAhNEoavyLJKj-C5GxgDW0vuOZ2PgJSc1Wf9PzysfX0Fitw191Bx0A",
+     "token": "media:9edw92RT6XqKigH4lHyO_QBTN67r2S2jZPbjoxePMIRx8gAM2GafQDfagv24W43MB9vtXJXI6jEswCqMjhcg-7O-RQLw-ms4FVRyZ8_IlJ9Dtu9vusvo8PciXL1qOtCPnnfudevKTg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Definiendo las restricciones en las entidades (Parte 1)",
      "duracion": "0001-01-01T00:08:44Z",
-     "token": "tHblAO7iGEJyJh0l3sCbOpAiF_nYlliafbV1VKHeJRxK1dXn17y3E2RMhvlD2fhPGJ5gO9dR7BpjIDjWiBbo4JJKmYgY_lrzRcPOSJCwW-nSFN3abZkxSnMuA7bfcTPZAey97-xH4Q",
+     "token": "media:7ia0wKW0MPifzMYQpqc5mjZt_Aq6PbYItMarseZUJy5fa1OBd44DRNwpZU32dJA2wewc0kRR0LY14_VTwFM0L7tjQWYOwrABLrYR5ZEFf1b1L3mU9dzUO88Vzo7uRaOQVcKnwUWdYA",
      "vivo": true
     },
     {
      "titulo": "2.5 - Definiendo las restricciones en las entidades (Parte 2)",
      "duracion": "0001-01-01T00:09:05Z",
-     "token": "xXY6zFRkmfQDO14fGw-eaf85bI88hpL90xj-kCxSfh5n-KuC4_dQbdZtUHHJFplZW4IujI9E7QEO8C2pFPrJYwKzwpE-CoobKVBSmeSDIuHoYaUFQ9PXeHEG5kRvyVXNAwKJBMXibg",
+     "token": "media:uGihngZb5qt01K4BUHe5GJfMTX9erfM9CeX9fPVeq2k6MBXA-_U_WZyPg3zSE0cPzbhu-ZnjomOUzxU7SI07XPqMQXwsNIESgEFL8DWhALULKSLY1ix9uO88pMpxb1ATb2zsMi5riA",
      "vivo": true
     },
     {
      "titulo": "2.6 - Herencia en las entidades",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "Y6ATEih5KjQNsFORmufEwlD-DmYqXh11KAM63BcRtg2XH2-IAagKZ9W15IFvrbX7z4BtOEBcm_qiGQ8GM0XNsi2uJzY7Z3tFUKBKKiv6-oTv1T4oHlpzFFIQMT9063iVoaGlgpUyvA",
+     "token": "media:j6zZEojbv8fde_GdGRktGoSen-CBh0WgL3J3Gaz66i1vEEzwfa6Nh2c9o9iJgvNIoa7xnKt5UntiK3BPZ47cjK18t7vIaM2dekuGxRxSjq66_mDpL_8mWMbDpNwuH8LoMG5KJ8FcGg",
      "vivo": true
     },
     {
      "titulo": "2.7 - Escuchando los eventos",
      "duracion": "0001-01-01T00:10:55Z",
-     "token": "RTipiBvbqhoukqLCJaVRdRORb6FmOOxzAYKhis42WMrGguTigjRwv9cVZGbecZ1fvMnHkc2pNq4DvdgLyDGVC4Adc4ErFn9mTHZMimsRvEIQT8drOm7_g-T4A_RhJJJS9u6iMcXsoQ",
+     "token": "media:ih_SRAw5OwION8WTqwryPfo7KXjz_Q2GmsGeEQ_iIeXWd_gxbTbc7CDpNS9qHvzxfxxRhhWGo7vNnWjPdsp1BacsnTGbNx7InChs6U1lRZ2lmvRW9Bt_bwMtKOMrpBtv85knvYh0XQ",
      "vivo": true
     },
     {
      "titulo": "2.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "ri2VxR-1ASGfFXVrtAiG2RW66NDtXZphlVzupjAJpvnBzfyEhpcclpxJ3Ny03yDto8Jbd8FLeZ927HzrOqTnx7jmxj4vI-sIISsJ-gXyDk7fPIYrKUzhmNblDM4n0Vzby9Q3X-yMlQ",
+     "token": "media:Ngh_Fort1w6yWK49s8bsklYicxVppJrSCi07U-Q45xa0vyxb-1Y7j41KYZ49IyIkcteXQFiAHNeMctrgR5Apn-k2l5Rm8osI1OVz3fWaGprrppSP0GuZiCW4iGeqr7jpNSzsxCSE2Q",
      "vivo": true
     }
    ]
@@ -137,67 +137,67 @@
     {
      "titulo": "3.1 - Patrones de diseño asociados a la persistencia (Parte 1)",
      "duracion": "0001-01-01T00:10:25Z",
-     "token": "6rOIW4foxxotH0YFzqWruYGDkdq1-28cGLVv_qpTMXwSHJpKljjKv1ApacHVxV_bjJeZUj81S4OP67VQWkmTTtJK01guOSYp4xNbieWKNFXpugHfdMC_iXJnk-tWLmnKTTZjK1mipw",
+     "token": "media:rKxdRN6h3RPQXv5UupAFIxDxFjEQEcyEbSw2q_oERPgVkbmApRi1chJ6O3ca9C76YyK0f-v63b90LdErdiQdfg2SCh2D7bDSRS_WvBycDM06VS8oBCLzhRF10OXHcGhtvB_I2cQmmw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Patrones de diseño asociados a la persistencia (Parte 2)",
      "duracion": "0001-01-01T00:05:31Z",
-     "token": "LTqSSY6DfmrSYGlD_f62KcB_2XiWi46ZIOO6CUYYEXWlJx6xjAheFLc5lo-ER0qsKWEiNLrT2K9PqmuVSdUvPyC3VZSU55rMZhihFIDMLC6xe_KxLI5dN_DCMnsptQYzU9SqiYKcAA",
+     "token": "media:zXT1td9tI5SioTJg0QL-uOfAvySifY6llmVIqO9jLlVO_yu962vB9eIhyx2l001HpeqA8HnsWHR46fJn9PxhEjU5mpHSAbd5z3_Ka681KjG51pEWfbAgCrn4Y3l9LqyqCNllxNEdIA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Uso de los métodos predefinidos (Parte 1)",
      "duracion": "0001-01-01T00:07:38Z",
-     "token": "tH6L2kAcUOYFr9ErD9d7MMB08ecCfO0BLPJDF-vVccX_-6zNeH4xcJr5N-pXIaBGoDMYX3zhx8la8Jd4YBeRdVaRdX5EvetaIcPq6Rilcw7K-IBF2bij26WvPP8JRG8Yi2L0mpkXfA",
+     "token": "media:3hUomre5s9TzC2zlwu5T6xxXZWfH_7_Ck5UR5iaQaXn9LXzFJpAFPJkMeyi2cwwS22Dyrt7Zxa2UJGeFc9tZpYSAP2vj1tHbSk5nr9E1aHanfgsU0WlcAcyVojrRs5s-XIbgHMd1Ow",
      "vivo": true
     },
     {
      "titulo": "3.4 - Uso de los métodos predefinidos (Parte 2)",
      "duracion": "0001-01-01T00:04:39Z",
-     "token": "ciOWykCw3lSV4BqIX3lhKWaiEkcQZ8Yv55uU5PuidSQOz8tjXxtmlQb7YvLY82uOHzotlE0iXzv5H9SsP2seIsqs39NirLHgnHDusiaZuCCwEdojtpioQkdDgF6PWpjV0SB-YVlVkw",
+     "token": "media:X06ygUAW-fbE0HpE9f2NNrVaHwNEM0gMZoTMXgACwLklraSQTuLNdqAnZPVIXDezavuuGVLUpAT7IU-9qjzTZEpmGruG05hWrBnNpYFNBW1fok1-VJ5u_04pJNBezYJo71zcm2xOxA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Creando métodos custom (Parte 1)",
      "duracion": "0001-01-01T00:05:18Z",
-     "token": "R-XJ3xoJKiHco8paPG17QO16A94dSJzzwI9tcYAbO2j4jgSqoWOxRt7eNcOQ8zyMoT6DgLyJWVgGH30AlSNr56jYo74-Kh6hl2HknZDcFR1j0Fj2xNpwiIbUVtu3-fDg0YsXPWDpJw",
+     "token": "media:OncLCkKrMVnqYoaRFhAA9k2Bz-husO6S4yH9uCiqq3zAHhCwOYtyOlbcEwRp7owc9lusf__v-6oWnbdYok166kAYvsj2nt8JcJFSKYL32IQ7DleHMk40FJxq_aV5H1F1p0ItMzkwBg",
      "vivo": true
     },
     {
      "titulo": "3.6 - Creando métodos custom (Parte 2)",
      "duracion": "0001-01-01T00:07:48Z",
-     "token": "_n5e5jia261dGH2uALb4-mj1jgHXVnkk6R0MKeuDNXKRKF9U_SBLT8lPq90Dmj24w3d7sBP5Cj5QWoh3JxYAkMXXmxGxU6viKwEIcI_n2p5f3nsRBdgz1OttnHUPQz-Cl-0fKifmZA",
+     "token": "media:qjs0Y-5DR5sTC7qMQ0d44c2figKuVTG4H9fBD60c2i1aW8M169xpMhmQ6vf0DgzyBZcYbRT8_4Smu1SOLVGkqsHaqFYSeOnJo5AfYwPSUpwgm_u0qGKSPdvW5R-SGdU1WMnzcZPC3A",
      "vivo": true
     },
     {
      "titulo": "3.7 - Definiendo queries de manera programática (Parte 1)",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "m93BCDLDSWK_8_kDdCnRn5xZ636yxEWeO-hr9rlHLXYDA-pVgwfg7Hwr_2bebfarEgZmuJ5WKoMLB7anhHWn35tOsiT_U-11pZ98gszfwsh6Oy8VSVB9DkLCx-fNhEymKZRQAf5w0Q",
+     "token": "media:tOHVHQb9m2EqR07wBWciCDKMw7pGndIpyvH6KkQN6FTQ3KStyg-x6sPe4oGI5MursZUdhN8cLBKX0WQJm7Ok_czuGjcNbojEabSkR309PxPLaGxGmiJpVt8j4SrmVvju73EcO_E8HA",
      "vivo": true
     },
     {
      "titulo": "3.8 - Definiendo queries de manera programática (Parte 2)",
      "duracion": "0001-01-01T00:10:01Z",
-     "token": "229ctZ3bzOp2nEkxOlUv_vlfCPuiFwcd1W7rjhM7vAY2QBEFh_04X0Qgfe-EXvuT17HxjVq0QynbE2m502OzWQBBHQFO-VCW-cu81bh3xTBeFRQmAVmpdAD0ZD4ssFGJy3CVrWUvAQ",
+     "token": "media:ubgeZLvG3Uo6Q6O292ni1QPTMwy9w9kAkWkDzGruZWwH0Lo0QDlHkvw2K14dqirm1nsYrN2oQPBaeSpGg1IaeeH3wdKcquXhhbgcpeDw9OCBEvNIRX6Gc3Mry-2y5kVE68g0xsIC8g",
      "vivo": true
     },
     {
      "titulo": "3.9 - Conceptos avanzados de las queries (Parte 1)",
      "duracion": "0001-01-01T00:04:36Z",
-     "token": "uaoGoDgjDoiBkLD5Gei7tId4CntDTlCNk-2h15bSXy--5tm4AjrpUHWnuRR-S0fiVVKexi_EnI-Pfjon7pN8tMcGPBLkYqmlCQlNHMZ6MVFJwqLGiBx5T86Whfi2xNiE3pe32B6U4w",
+     "token": "media:YpbC5VdDg3q9QUuimitJJqAudiVwkXVuPMDIyRtZ57Rnvabpr_TlYjnrhfFFGZdvuzugXO8QUZI5GUQeAjIdaPySwjbs58_8FBz7X8n2h5Y1SDSjeGGuWz72ONPbx2gdipFWUS6Pog",
      "vivo": true
     },
     {
      "titulo": "3.10 - Conceptos avanzados de las queries (Parte 2)",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "u08FeivmS0egT3RLOlkr6rlTpIqlZWb12opU9JSmWHo1rJjw-eFm9qrgox8yqDCYe8WuF5HOKSlm-6I3B4lf0ZCNt44ZABAz82N8viy4cilJnQs8EwLmCq0Qm9Dcl9uIoQPlguwh1w",
+     "token": "media:NcemAJnzg4UpEtr44qpfk_gGzkHcPzggOeDT04i0VdUhywbZH32sn8Nk1ORNPMSq9gEWW4dYZdQar7XIZZ8I8x9F1M4GdCfH2XyrH_6WkcEPJzV-XabhG40-ZKHsLbAt5MAUiq5mBw",
      "vivo": true
     },
     {
      "titulo": "3.11 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:35Z",
-     "token": "_QA8cC_lhWj_5P7C-VWD4QUlh-IzfDsR-1sjXxv6dvYLxXM3iudvarPxhDXUtQHz5T-f9-XFVwls6oZ5zegpgrphCIF07AfeSEQKpI3MMgWlM55cG0zGDMGrBCay0ArxgzAyQz2deQ",
+     "token": "media:N9YzQtgov12Tn05cE2Ii7VOHFvFHpbZDAfAkKuSMkBZyKCWqJbKdTh0qC3xJbUouihIX7lxvvUVnPi3uaVKeljP92JA84-esPNKFzWqJfntaV0x2Aw3PaUCT5GBeLdU3tG0UHu0q1Q",
      "vivo": true
     }
    ]
@@ -211,49 +211,49 @@
     {
      "titulo": "4.1 - Manejando los estados de la información (Parte 1)",
      "duracion": "0001-01-01T00:10:47Z",
-     "token": "e2NloBKrW3jEzMXvh62jfFAEyCVHvl2nIfSgIc99dl57jptbHIp_DKn9hbFxo5Qjw4sgojaHZ5jqhOY6uXtzQ4c_uaD3q8nQ3QmsrKa1uGSIh-Q7a4imzi_nbc_unklASXnAX38UJw",
+     "token": "media:v-e0d1mxz5RVc2DBnpJYsEbmKFRSC3j3UJyukxeGwLRgvxmZfGJMFAbzZoX_56TLZnYKb8T0L0_s-NQuMlOs74S3c-Z10LwGSEjV3vgOnUWYllLWOhtm6p1Apfhbhd2A0B1ZI60aaQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Manejando los estados de la información (Parte 2)",
      "duracion": "0001-01-01T00:10:43Z",
-     "token": "4xgPZlCwf5nPbgDtlVrfcCEveL0mDTe3nqF7A5BQSxB3igsVJEG8nFvNZL4SMqiWCxkfpx_4Apm4xMEZIYAxddnZCIcZtFf5NyXpOQd-YKIcHWF17NtFcgEOE1HUDfgaZAtXAAvhog",
+     "token": "media:IHV_Hc051DNoBh893v_kDHsOv1uJyVHJyzRVQ-1uW_P-3BzDlrDvf8UfTCvqCntV9-w16SE_n6EIV3uuhEmD1jyQI524cvsa7IJwa8zHgpCG36h_Pu3P534R8iS9cIAFrF7V8EHlPA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Manejando transacciones (Parte 1)",
      "duracion": "0001-01-01T00:06:26Z",
-     "token": "LB7Oyh_3K_n4C9iv8FfUPSsqnLDjd4dmcKllyULeWOPsu8_Zd1elePLT6y4F-N5dv89ZyaByRmG_a4ZwvK5ARFTYJgLELJlD_slsAaHgHr44WaZ6pJA22Dd3OABu_fXZxAe4f9HFwg",
+     "token": "media:pQowvIyOru1_1Ej5b-d8zfo5qdmTcrwMaTler4EAic5ZPjiZiHhht-tuxRlB5nHK6_B2e0CaZTIGYAjmMxvoTznYEr4wjeXR-sj1a9oeRaV0iFQt08au5fOnOyrKwyklF_njQt5_0w",
      "vivo": true
     },
     {
      "titulo": "4.4 -Manejando transacciones (Parte 2)",
      "duracion": "0001-01-01T00:09:37Z",
-     "token": "xquWB4TvS9JXSS-34LCgY8SElNbES5CBlnV7qepzXAWjsrHoMFyKgDKZiSNQTxmgRI51ky5EnzuwRweg9QFL-kRbro177odn0oKDiRl6Iy1D-d3kpak7jNgtUE_1-wXv8xPjHuNF4A",
+     "token": "media:6Tn6buoYYUMDSgfiInt-yGActsvIU7IrABSHaGUW3hhqs-Bw5sqwMQoNW1xgUbQtp6C4X8ogeUDpTy4Ix2Ds90oZGrY-H5F23vMDa64RUPWISinWPZEgZWH9SwyMdRz33_wmk-jxXQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - ¿Cómo funciona la persistencia en cascada?",
      "duracion": "0001-01-01T00:10:45Z",
-     "token": "kEegux2ScqfFk92qkSW4IG01109Xw7SRHjJMulBJqixQzaIRszydU-EbyWa7klMH06-kGIDpucNM2OjoLH_LIKHo5IOWcTRlOJjWULdhfuOaC36UKEYGN7FvtVhPlaKzBnhl65RdJA",
+     "token": "media:TG044bXBbR0SxpMFyGle4D9SP_4fArq6th1P791QaU9QAf3AMvDhBtY5S5C4_5tFkoc6iwoBuuK5DlrrEnXU8d81IYb9lRTGPR_idN--gE8t4-a4BDK8Lb3OOlsnEV2PCFIyRE5BJQ",
      "vivo": true
     },
     {
      "titulo": "4.6 - Estrategias de locking (Parte 1)",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "uwZt5YlUSEEk_oIa5D5LQ8XGnMY-KpI2nvkZnBeiISeSze7TraTZfv4S3angJDat037fcQzRSVj8rPZIM6wx7gZh556ZNGrJ72EFFMOl5dO6aF26oN83STC6NaW-UeytYre5sZ4yiQ",
+     "token": "media:xNpJyaHKP-i_UBoB9dmdgf4aEzsqsLFwd2QDvtOP1FWQb7XqowTwojIb7-ARRKgSRY-nIA5BvTd0dxUFkAQR8ZkFY59ps2PXhXPEmU5xKozrv1qIUOxIbDpKYXrwqfYhpsXDA2qZPw",
      "vivo": true
     },
     {
      "titulo": "4.7 - Estrategias de locking (Parte 2)",
      "duracion": "0001-01-01T00:09:11Z",
-     "token": "-SrvjebFIp7cbDCqNsWWoZIZ8cyvkCpAMzmsfhC5Jllnj_-4WbxgmuYTGPC_UDuldoRmOzzul2kOaub8rWRKNzutaH30RFllI5dPlBTnoBMVGi3T17_enV1d5CcJ_wbusEwHwC31Ng",
+     "token": "media:Dw7eni9Rqxj_YJIzMvv57aHBjXdMifjaJaYdCTguZ38mBJnB1Oz5uNrp_xdQZw4Mefv-pWDJl8FPIcu2Rz0Ni2STZZ2AUsgOovd6_96G6v6DQkw7-QCVWzbNbdwqdVNewXipAzrA_Q",
      "vivo": true
     },
     {
      "titulo": "4.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:35Z",
-     "token": "M1cD1HeSBBWN8q2XbcAzeT4kfi57rgGl3heDmUzO01Uk7KUYJzV29JNJx9rJs_QPSRThiwmK6s9Y_Pn8IaMR98gEOD7SuayxPldQaiIUQI-FHEq0j8J2rdU8wrn17gtGAJOsG8p4Lg",
+     "token": "media:Ofr-r17yrqyDrEXEYPbaE_0_GxHOkZ3KcYD8Wr5Oq4cnHEV7a6Vz4YgUc727KP3-9tILhJoQeMozYwhEKjKX8WDWW3MNho8G-i03ESwkTccCubHMMit2kg1S05q1-rW9t2gE8SsCug",
      "vivo": true
     }
    ]
@@ -267,53 +267,54 @@
     {
      "titulo": "5.1 - Evitando queries innecesarias (Parte 1)",
      "duracion": "0001-01-01T00:06:37Z",
-     "token": "7MuNN8DD1PI9DRZgzj7uSy_FQqKKbpa8yZ6fIMwRywSlrreAhDhay1bv4RJa4z-Tn1mW_8RB5aUoSpRK6s332YWLzEUnvpaGLe-qkjYOfQsRcPf3DdtuE34R-p4WRIe2uyTF4G3NiA",
+     "token": "media:z53k08Wf7HWi4_x9iJ43stnIpVweaplUWodPmcuG9dJWC-kT0uY-1YR3zO6JBipqCU6e70bmfa8B6WXP9mDf_XM3vFjfaG7TKQrhZd1PS7reYiaPZTP5zOseZH6cFh_gr6gcH0TBGw",
      "vivo": true
     },
     {
      "titulo": "5.2 - Evitando queries innecesarias (Parte 2)",
      "duracion": "0001-01-01T00:06:20Z",
-     "token": "W5feAR8OzArjmZp_qlNnA5-a9kTZLQmYpgVIcqesS6m0ywb2D6ak-6hiZ-Rew7q1Kxtnl8HDEZt3NFGMgzSCz3msdsQKjmd81IFjMo7c7Mox6JZ_gcp8d0hLNsYKds3O16h-oqVuWw",
+     "token": "media:i-he0yRvTpBgG9kvpXm8sh2GbLPHhAcHiEL44670k_18kjS9LSiiLo3zx_1PnNVAl_yRn0DvCelJAUjoe8ROHlhUMUY0Dc3rOdHsrzHmxUNriU2P0hjpbEVzRGrXDjdbPoNY2or0fA",
      "vivo": true
     },
     {
      "titulo": "5.3 - Ordenamiento de los datos (Parte 1)",
      "duracion": "0001-01-01T00:02:20Z",
-     "token": "6c-FMmPE9U6EPGc_YmeC_teY8Q_wVZTTBU-etPye2dcF3o-SKrKXbScPmhSbtbkwLE2I5pidMPNgY6t0JzLvXlcpBZwzY7xKPbhSNndrjYxA8hmyo2koml3VT6wvxabjkrFdvMBkdw",
+     "token": "media:-tNmk-zAsDPnBhSh1YFYUhj3TK6buabpcMxezRT7_43SE_Oie0trwagljpT2WgYP6eOsOOuK7bagnI_bIZAsup24HZr_n4RqfUZ5VomCeCduyqMeDeBywPKgHzcz5GPSBEJksosCCg",
      "vivo": true
     },
     {
      "titulo": "5.4 - Ordenamiento de los datos (Parte 2)",
      "duracion": "0001-01-01T00:10:23Z",
-     "token": "h9yCPGsoCfqOd8ybgPMaHSkz4HhiM-JSOHobPDOUQYWAnMtx_Sl76aIoDtYXFcb1I7AsA2cKhbGbQHE8Tg33EQWbtj16O6kXPhdEES_nvu-uEUGH4VIPG3LTq5PvE3DxIifQA9UsCg",
+     "token": "media:V8Eo4XkUZY4KusB8sLCOETV7UrQBX5X1Emb9k_YNTNUFtpY1rvuBf8n9N2Fze5uFIQjHhPSGPsdj8nGU6SjuJhblTZ9lK3t4mpEqO23mlPuqQsf-miG_qmf5agq75s80kdY1d5mAng",
      "vivo": true
     },
     {
      "titulo": "5.5 - Paginado de los datos",
      "duracion": "0001-01-01T00:07:57Z",
-     "token": "ohEILYv52KSL_B7yqxgDjhctLk1bz4Cx8XPYH_Za5N9QTopwrYdmKddjl6IkB0cIuJL_iFohyiaY_X0ZCxhiDRcUFty4EwOB4Fa5jVod9Yg5miXa6c0Pugdhb03ev1VOKor4pmFraQ",
+     "token": "media:Q7oHMvpAAbp6rAEW49IJWv-UV74gXA_tmSILvVX2vHZfuvCH_1_XxhPgAJ6eMzh78g5VM9nu5520U89Y43mwPNNCh51nrJ0z3P7gTPQqFh0h1b8BL90eP19pdANp3HzS0Y0YFPoyfA",
      "vivo": true
     },
     {
      "titulo": "5.6 - Generando o actualizando la BBDD (Parte 1)",
      "duracion": "0001-01-01T00:03:01Z",
-     "token": "sefNAoNvfBBOqeef8K62tq5R6Bi1azMRXyZvZbLmTCFNhoiGylskWIM8s-5xTLxQxFzWa8DxR4C1qk85EDWW_2FEU2b__oByZZKPlS3ma-evHY03GVIpOxx7-NtD9loBaCk5AXbBMw",
+     "token": "media:Efx8pT7IxnDtepqs4Y8E61vEBOxoxITFh2hrBsPEwLhlkzHySmuFRSF7usGMMcaRtRcSP1n7LXtooX8RB5p3qb9TIoyGM7yCrx8CRaJFXZU71hxPwZ6CR9S8VdzMfEvfjsQHj4Jpmg",
      "vivo": true
     },
     {
      "titulo": "5.7 - Generando o actualizando la BBDD (Parte 2)",
      "duracion": "0001-01-01T00:10:33Z",
-     "token": "1_9PlNH5-y-PzQ6SnL8TU-5_h7x1KUVbQSRWqBJ8I_Ik8Cb-mJeLsL-ArWpya2_RTcc62-tjsKKVyzsr29HsCNTdZfOjfBm1AYzx-nFkkDO9LrCYbGV0SKh_zn27iXOlGTIGQYeneA",
+     "token": "media:1-_khJNiVcWkDJBgI55IohxF5qmnt3UjcIDfnGdmSTCQ2hyTwcu3x35LrTRIeyau55ZP7RjwMB5wR2mm7_1bfOez0lxv_fPe3ShMYiQRErmnlA-yOiN8N3FOaGQ5SlutuGSRYih3wg",
      "vivo": true
     },
     {
      "titulo": "5.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:13Z",
-     "token": "uuXpIe7d76RU-sZ6tj9f7vz_qCC8kmS0fhq3TZy8KRRlbvWr1YVqM97hrwsKRRGbj4zw4ZDCqWNbMrq24eJYv_9MSpuasJhicwFnigBsba1V4fSBLHT1ilkRQT6k7KA6ivB-PUPmsA",
+     "token": "media:jrX8LI764pZ-z-wSep8YhfSMLXdV5n2gfmAglkeXco1QchxwF10dGU_ewbX-wBILMJ-bYkNnOw3796t_88u8bo_Wi6xXndptqpRjmbGeW-eD0esjulDj40LB7g0M18hwf6wYDbyudQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-11-17T14:08:04.083003Z"
+ "creado": "2023-11-17T14:08:04.083003Z",
+ "pendiente": false
 }

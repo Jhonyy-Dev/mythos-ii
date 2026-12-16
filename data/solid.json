@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Invitación al curso",
      "duracion": "0001-01-01T00:02:52Z",
-     "token": "TkUiVGMB_Q1TvIxuXw_LR2cGS1gS7zbyIYK-gggeJz3fBeJKAWtfwjmk3nx2EkBX3gcmygvoopU3zK9Nuu3WPSFz_5GQmm_c3phGSECYeU9ASWS4qioRk9FIxyq7xcKixQhy674",
+     "token": "media:bkFB9rOXQfawFCIvx9cc63_vcNVv897avmT4BHGKeGeCtPJ7dkC32WYYWbZ72dPNIcmL0HY7eY5TkjWGYYkUUul-g0SZWshUCic-bykZXhHlhuFHKBl2zxdKB4yohzC5PrOV050",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es el Clean Code?",
      "duracion": "0001-01-01T00:05:35Z",
-     "token": "S44I-MRlYPrJzR8zAhwhZWH__pGcYrSGuxTmKfcOoPQvP-qtSDMtnwsa8Td5pLsmLohogoQD3Kh7chZrINRaIwEl-7e3J3KDgV3cucQcq6-c30fhhji9r24bX0cCFen0FTZCpjY",
+     "token": "media:rN_eKUBGlq9xk8j1C2vZMqc4_HAJDeB1vZk4ljLud81k5Z2vwgOfeeZVHE5EOs6nmo1uKZWvrkPCAYEZX_GzgbfKoX3BMNHCCvHDERZQUmc95Eejcq1yZHuvp3Mz1CPekTsDYCA",
      "vivo": true
     },
     {
      "titulo": "1.3 - ¿Qué son los principios SOLID?",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "9aula1q6r_WWTssn1Osc7MqR9xqqW8mnwmcT_hU96vkGw5x6V03TeDxCx-wRgZnJjP0tMIu-0T2-eL99aokhhTHAAzS2Pzzo0-zw8ucajFQ4vYVOrsF_30N8U90k0OwnjYTxbCI",
+     "token": "media:X2zutUCNocxjRzjH1J4sJqJ8hM68s9Koll2hn6fH2b_ar_5k-14pTDMNvI6c79rhnGz2S6BgnXaBMRWqDgzZ9hbsVAk71Tij8yp--rBzPelBB91rQQU4WLy-OL2l8lp3OeEpR-c",
      "vivo": true
     },
     {
      "titulo": "1.4 - ¿Qué es el principio S?",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "gHH2KlOAXqo9Lt5L0aHNP93_IudcRJOHGkqHGF12tCQN2Os4835ju7LyveNO2ppIWfoByZ5wON3IOfl9ZIUW8fpzh1_bphKxqo5r0dF_yECd14ekp2XYEHXHSnoSURFEbXcXfE8",
+     "token": "media:A1pHBTzVy73AgQV_OrrGgHWHJznK9S3VJmu6UrlW-DnOhCwDa2FZyNmpb6SQ3JFqQ9JRdYkLIAolZWGYmZmkrZ8nVaPWs3QQVaYwptuAxSNVEyJOcFWYUp-3IjehudINwalrH9w",
      "vivo": true
     },
     {
      "titulo": "1.5 - Principio S en golang, con ejemplos",
      "duracion": "0001-01-01T00:12:36Z",
-     "token": "BbJJA9PBzrE8GoLFSeYVSk1rlIc4QDlsNQMe0auezKGOJ_bzQ7dJvwMTtDNmdQS-xpPzGTBBs3G_HXneEhFJKmrA5vBaR6ak2FOeUunSvMgGQ-G1EvO9Vkt2ErbpShmWxH84uEE",
+     "token": "media:8trN2FJfGvK2BQqkvT0ahOdz67JakoKn4iNghzpEanzFSX9U9PqH4J6Y09YDXsD9mlPfs90FqK8VrqWGVBgvF4at4YHnwfWYY5603p65HdWrCLBDGSIHxyI_aofrNiU4sFlS3C8",
      "vivo": true
     },
     {
      "titulo": "1.6 - Principio S en Python, con ejemplos",
      "duracion": "0001-01-01T00:10:06Z",
-     "token": "7KJ3MRia7smkkKamUwzZqJlRaUZM9lGD5tItvhOfBxtRUeoeJAB3hr0svvzDdMhdXuZ8eSklvl_TeDTMkUymTDOzAZdorRnPtoMOgz6SgANw5-cFwPkhkgctbmiyDU4ZHRQC8oo",
+     "token": "media:M5cPRRdZmnw7k2bSQt7TRYGHy0otPHvtODZ6JdWkeM8IlwzpisrRllNfUQfda_hou3Rk5_kCOMdRU6eVO0yADzCzVnywYshLot3W_ujx9DmYoRJmP9OofrbZ1QOYXW7KmTv2Bcw",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - ¿Qué es el principio O?",
      "duracion": "0001-01-01T00:04:02Z",
-     "token": "A-qBkttC8FXzL8yzkswwcdXyBh2FNTSaBtnYWL1H3R-NcBr9XVZLq0wQkZMH8lb3mXZgBEnuUeOpgi-VXSA2T7tIA8ZJA2RquVFZsKNw67IcWLww8hJcO4Nqds7SGszCI9W5pOo",
+     "token": "media:2p1GoWj48CLyTSOfE8jtkuDtq7_4zEXTNbV4RxfXg3sPo-ZwJCJPOjgX44QbjcEKyJ4iYU4WLyHmI_wz-wEndEjppztR2GGeLCaN9QoIV0KGlf_XuBKL0hr-S03n6xSYCg4_N-A",
      "vivo": true
     },
     {
      "titulo": "2.2 - Principio O en golang, con ejemplos",
      "duracion": "0001-01-01T00:09:13Z",
-     "token": "vE7C2xllYApWvULdgDISxpv_u7afig6LHNTAX9my-YRXyTS3AEu2YikjTTIqVSiFVnFd38MCYYHEBITuOhcpjJsGySw42DGY4xrcpFGJ2IHKg-7-f4NnPWjfVXAIyg6zbbfWDL0",
+     "token": "media:9pgtjpCeqEkWgGvavU3efh1cFFTLX72DxHPPuWR6TC7hUZsFepaodE0xrp1eAslrveObUfXrC2Gn0boGN1sIwD_wGNz9dGLy_TKtVJra3npMdNTmqpAwh7fuRu7eogms3xkc80g",
      "vivo": true
     },
     {
      "titulo": "2.3 - Principio O en Python, con ejemplos",
      "duracion": "0001-01-01T00:08:19Z",
-     "token": "XD4V-djEsDf-qmMIpwnHkp8IkFWy6yzOHeJ12Vr3sAZHdDJGk8Ss4F19orZ2u56bnCqTaARUzkJRDXZlR9k4d3vyOAYaOC0eKvYSGF1yPrwh7VUVGXAIlzZ8ekLXytuTIRYE0KY",
+     "token": "media:pMQgyDAVrMU9gHUcTVEXMzR_e_dowTTHZ_DDAxkwVfRBmiqOub7oWd-El5mhux2MtSWTwCFW0R2YckotZChvfOKv37-ykG9ki971DqVIUzzFGzellPujbuWoAb9inocGaevv_uI",
      "vivo": true
     },
     {
      "titulo": "2.4 - ¿Qué es el principio L?",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "8bkSeuZ2-ork1iwm1UHaEqbI8g2GdmDRnv8F9EmW9wtq8d6cIO1gb3SLki0QIFOs1SoSTv6BKgNbQS0VW-r3VOF3FNS8v3531tqcn908aEJffJrNJaUHkizRrbDx6AVDBUqxM2E",
+     "token": "media:QhnA2tx86EKQuGZ165FGhq4tam4ARg-2k_OwfTgPh8AxWmHTYpu7Br-przwfq2nQq46eiu25wf5ARXmZ70PBMYDfYu4N0WXMvpFk4Wli6wsGp9Co_cids22zGofm3vxVeNA19cU",
      "vivo": true
     },
     {
      "titulo": "2.5 - Principio L en golang, con ejemplos",
      "duracion": "0001-01-01T00:10:13Z",
-     "token": "AArP2-G_HtTK2VvvNzjJcrpS9VaVjEPL9NdrpnwC4cCtHdxWq2DFyNllU2d7CS9zljd6Wu6H-w-wPv3PUkYqtPf8KewYU1_ntB5u1q8GRvFqa0hMTBhWrbjiUpTeV7FS-9MMnyI",
+     "token": "media:iff3I3dnK3k2DcTg1GXvpV3LDcJWh5vxmV59VBczifcrUTCYMzN_KMU_Kh6yZFvvaIKam9_HPqsLQFsu1rmDXjPRfvUiTj-d9Rz2AzRe7LXElE80pHnRQ9R86nECi9aWWX48XF0",
      "vivo": true
     },
     {
      "titulo": "2.6 - Principio L en Python, con ejemplos",
      "duracion": "0001-01-01T00:08:29Z",
-     "token": "Vdc-MGQtrwy8HkArgnI_J8W94qaUNKfC8H-iicvVkm5E4NOETx8_qy7pAquWWTCAP9b0JhC9-ZKSjNxGuQCN4bxGC4bjA3J5oB-4_minI30awetuCxb9tnzQMmfi53EdYegVDi4",
+     "token": "media:WbKB10-7GYPB-6G1fsntJhpLxgIP-ylX2B_cL-Ue9dq-9TFERlfMHD7hWe1P8GH0OoFI9MzsZy69xKaO6cPeSaEN6Rzdow8I-rfCjIvyd978elHJclCQCX8EacrZrKF_eFcdF2A",
      "vivo": true
     }
    ]
@@ -101,37 +101,37 @@
     {
      "titulo": "3.1 - ¿Qué es el principio I?",
      "duracion": "0001-01-01T00:05:53Z",
-     "token": "S04fvFkxGc9oOLPLDYOnZiwar3JvI9bc4mMjXplOTlTsIfDV-WZf5_iqOncrMsImFmZMHjd9gVV3LQ0sP6mqNxmqxU34epUhWit99n3Aq1E0vJAK8YeZtMjzsqePDKcjzGXgXD8",
+     "token": "media:81Y_gkPQpDgKbTclqKKjDyAQotjX7Nhqsi06Lt5wmSQfHA0eYMRoy0W3dHLeRbMKco9TTIInvITPJ69nNwgV87snRzC3Zxp9SHFQi0s1Vhs8QstL-5qpvjDq9W8dfjIJgpLPMmI",
      "vivo": true
     },
     {
      "titulo": "3.2 - Principio I en golang, con ejemplos",
      "duracion": "0001-01-01T00:07:24Z",
-     "token": "6s_Mn5ZXvzo-1h61-ia0a3hp4HbK7jt1KXT-v1dBxjn6Ms3mYsIbdgCUp2hXwk2zG6GQ2YFy9H6WmGM_I3SrENU0g8r-r-yl9LrB3_1bGUqp4IVbSth_pGgV7GNkkTLfRraZlwc",
+     "token": "media:h_JjHhxnaETUp57Q4bjH85-CBj6zrm63lfDoQZOn3U5UXYS3bQ-Lb5FEZLUxJ5K6a1DjWO57x3ua9u3JG43OIcrVsL85m6pciOpFl7KjHLD-7VmAderGtGxHKEHfcmJoZaMDHSI",
      "vivo": true
     },
     {
      "titulo": "3.3 - Principio I en Python, con ejemplos",
      "duracion": "0001-01-01T00:07:44Z",
-     "token": "7k6ls3GcOFNy7jZ1avGfS5s31QTLECY-fZGc5H74nO-LnX6yxVLE3oaRs1wwTnDtEKCTOe4aDVRMV5xsNoqcHI2Ll6FQjRHeuxPtvJ9n8fkfkxhbyyLmxZTWxKxbXviD5SuKGzU",
+     "token": "media:0-rqZoCT-mq9eWlb7tFB8c4vfCfdrA7JNxSHTUMhuJRUTy0LdJDjUD1KeKSI-NRvS5zGXTsNb0RF0uDKtaH3K15ruZspRMzpEGJ34mZu5LiycEM8ejb_eN3ivP8vyco7mbvwz_k",
      "vivo": true
     },
     {
      "titulo": "3.4 - ¿Qué es el principio D?",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "358aKO2neJNJ_cB-QIepInFwBzNTAnxhTxeilSzbVXNsH9y7KWp4iCaAK6bTbP4gqxqnv0AdYo7SsHY4-8bx77w2DexLBGkKbSCAJVU0dDjNjVyX_PilTe7cZCjYmn5C33Wxai0",
+     "token": "media:aIyM9BYzD1M1F7lyoySnY-kyPsK_pej3NKSJYRnUDH7alTjIhsn6U65lwKeoDxpfm5R0E3kwy9mxI-9HcFi1nMfQQkRn8OgvlfvCVU1X5f8ad1znjcSL34rFes9OuAQh6jKMgTM",
      "vivo": true
     },
     {
      "titulo": "3.5 - Principio D en golang, con ejemplos",
      "duracion": "0001-01-01T00:07:31Z",
-     "token": "OznxuCu2V1Go3AuXWHUYj63_-VBEsiT_GGhQlUd74eSLEpFkwx4ToJyQ0TT1GJ7vchxty77LTCVEEEKPCPlhJKRuBLc0my_laNCS80lBahJAHZHmlxcXNpAopzJyhNbM3yNB9Ew",
+     "token": "media:BcMec9NpmqiPYvorc7LjC4PYxqjG2fN8Ddnm0b-YuNaIreF4PMJcWFyvphEU8iXv59qFDtT1Mkakb7B8Np_YZAg31-tkPgXOOU2Cfu8hYgEJ9e8BnCqr47aaUO8kxfFwQogFC6w",
      "vivo": true
     },
     {
      "titulo": "3.6 - Principio D en Python, con ejemplos",
      "duracion": "0001-01-01T00:06:46Z",
-     "token": "OVNzdZq1IRpf-02uKEg_hwoi1VtMYcTB532EZqkOI5KgEcnjl5o4gKa7-969iSSuFv_5dzACeDugihUSUT12L5tgDh1K8RZk8wS1QkF90X0Bo18U6L3oHWn_YENaQl-SP2sKMoI",
+     "token": "media:uo1Vi7-t66AzKDPxHMRcPpehT1Of5_JrHpKMk2z6xUk6TqwlFnXlw5AnY0MpNRiTv50nn6-BpoJy4xrMe8chn_qrkMNQZt-ySgGejckNIdQMGLQZIEN2LJEPu8anfyZ4O8H560A",
      "vivo": true
     }
    ]
@@ -145,37 +145,37 @@
     {
      "titulo": "4.1 - ¿Qué es la arquitectura hexagonal (De puertos y adaptadores)?",
      "duracion": "0001-01-01T00:11:15Z",
-     "token": "K6TzkT-KIFMOr59DwsNWTOp2IDukb5hgDaaHyYy6PipYvd-sNeDRaTapjr_SgAKec7dJORPDsHNZ30T-5POiwDbjOKPvXl9Cy_o8jPrgvOLHXIdd_UFz9ZNM16ofO8hL3YRKFlo",
+     "token": "media:V11Q3ZVm3qTSH8JupinwXodSDqLZg6x6AgcYEwm63z2nnJ8BREaFZP0IGcVfzJ_xp71KPorLYQ2KPUgx79dhyN_8SOWnf0F0rUTorEANWnsqpS_OecXm5QUrPIiRC_NdFU5hc0o",
      "vivo": true
     },
     {
      "titulo": "4.2 - Vertical slicing para organizar las carpetas",
      "duracion": "0001-01-01T00:06:40Z",
-     "token": "EW0SjBhUPc-05vqlxxXnYwfu8LYD6J8G74SswWCP-RsQ1ucPWRgc6QOwivqMzo43DrhNSzNT30obYwZqe10seTeqZemQ-EpmTHqlJ95J4oH1pT5ktGkzCtIrX9b0QaDoeZSDmcw",
+     "token": "media:VS_5PXf9BZ61cHy5o3iMOA6caDp7F2Egu0F5A1gSG3jVxUAd-0UVPVSRZHpaz3ZwKh55RJTDQ5k11M7iWVs0X6gzOm9zNYt2eBFfOEiFE8x7VG3KtXd9sKLud0JWAOBh83hbQhA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Presentación del proyecto (Parte 1)",
      "duracion": "0001-01-01T00:03:33Z",
-     "token": "dU1caAMLxHN_IYLY07td1ccjOuslJxL8P1lfFKdmEs-Js__YkeO6tGaBYNNwURJowkPikh5PUdyYOa7XqOLy5Y_eYGLMTgxTHHpROX5kslqSwaiCCabTlQU5XlSUI7uS5t5ANg8",
+     "token": "media:TcRQoMrX_AgTPNBHNSDijw272ygCE8FpItz649yjwCGhVUDuu8p3_6X9_mUd2iIySSgGiya8T00_NW9-D_TkIDcuOk4FaFAkRP41rglChQWNDXy9cDZZ7GZrdzL_FXFWsQKVbpE",
      "vivo": true
     },
     {
      "titulo": "4.4 - Presentación de proyecto (Parte 2)",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "Ww772kShMYB8WwWUdRkQcyGxxlnxvlLPQ19nv51MFhRytUVB1zMM5-R0_Qiq-ngaqpHQkkZ6IZ-_-Md3xf0TEnC3ZT92ZE5t5HvmmTSvpWoN4fGBfAyuAQ3AjMEE0dJpC6BxlYY",
+     "token": "media:ZWYaap0EVaUua2-zVFmM7al8Sw5hja9DdHOosU646txZ6lBX9qDhKeeo-xammAa-IZ0UVAZCF2qVjezJ37b7dM0Llm6_yF9XxD2ndLk4d340PnDuMttYrHpyIp3NEAl-cS_arH8",
      "vivo": true
     },
     {
      "titulo": "4.5 - Handlers (Parte 1)",
      "duracion": "0001-01-01T00:10:09Z",
-     "token": "S0sBzLEUVuc0UKx0OUDNR5sTYqVRxea6JU7cTSU-uWRt6QHU-Egy0b2DZtjQnbMwJ5Nh-OQVZ0O9ahsOgCDa7s0SdvgiutsJZi74L3_7hShh1xMWjanvd-ULlQWZuSPlzkd1TqQ",
+     "token": "media:RIkzxNb8InE447fRmNpEojX2nDTzIpOAyW6nndW0UFBvU3UV6V8fH6p_NbZaxSEc_s9HlVTwPdtMigcmFWmnQHy73U2V09HFOLCxtfGj1Ve9lIhn3vz2aQ1GfApJLVLXQDzQZF8",
      "vivo": true
     },
     {
      "titulo": "4.6 - Handlers (Parte 2)",
      "duracion": "0001-01-01T00:07:27Z",
-     "token": "E-1ry55WFWYQZLQGvzN2IKnbvWl99JTSYdfpen5CnE-dLm0iKX7bo-72bwqtAmeXSTVN0o2BGKICMpkfN0tjndiK05AzcZTJJP13Vjx04IEAGrrSU10ododkDJW03KJZ4mNvAY0",
+     "token": "media:uso8PhJjPetsHilColgLLEezBbMLF_pKU-l8DbjDqVPeECfCpQJDi3AorSmiAVf_5ZqEkbO33exXcmbByuWvXtfwiNhFKp0BfIqUii-1QY12oYfFFZXtPlE25mJPTFNbe3iKI1g",
      "vivo": true
     }
    ]
@@ -189,37 +189,37 @@
     {
      "titulo": "\t5.1 - Capas del proyecto (Parte 1)",
      "duracion": "0001-01-01T00:11:26Z",
-     "token": "4OewGy6g9hcLXITWZFSLOJqqk2KNCa8PW1XR2eSm9e-SlHQAFSf3iuMwlIpUhmeQVYefWONaZ2Lw8j2UfIvXOA4GB4cfnhUaR-XXsz2r8VvKoEIvYaEDcdf0VsnD_jfwixBqNlE",
+     "token": "media:9ILLorj7ZYeMRvb57cHctUXalwCkwGwUS6pjr0ogSnevxDlmpypgOkF7p5uNjOTq8_B-uWb5uR5elaQsv2Cd4GwWjJHP2EDcdAlUHxitrYCqcIPdk3l2JqMIzZATGglQHTRSbPk",
      "vivo": true
     },
     {
      "titulo": "5.2 Capas del proyecto (Parte 2)",
      "duracion": "0001-01-01T00:11:30Z",
-     "token": "yVYxUUjYwtkvNjBDQ0itmi6Nt-zYfidYn1268HmB3Gs4h9B4FHhRowPlS_4S4ptBbvusRMkM32krHkOOXUuQHSWxWxdKIwBysyWi0QguUhH_lugR8Wh_bIcoOMxwKGShpUoVEk8",
+     "token": "media:tWOXd_JxnhandUmg8Ocw7I54elmH7VDde7oK4HdVIvvqmo727ebM_uwLRN2UN0O2GKVVJqxgu7QUaJd2v_1EBHA2d9FE9-3s_b-Mi8RIfwPfY75_qamzcle0N1kM2tHpFarPofw",
      "vivo": true
     },
     {
      "titulo": "5.3 - Inyección de dependencias",
      "duracion": "0001-01-01T00:06:42Z",
-     "token": "lBNydKqqKODZkMmtpRRgbAwUS_yzGSqxoiGiKqc3cSOC7Yd_fUE_S9d_a4TS5zBYCFRNOjMEghyeX520E5ky5evFwsESJMU18cQkUn979tSIp1-IW9UBUqetvmb4gJr_ig4n7kE",
+     "token": "media:uFst2RifyDingLkD3gYck-_4izQBi6wKj3w4R4DeYCWVNZ0qvQeElG7qGc9iwtFkEyo743XFXi4qvBNubI8qVrda9GDyOZ_6YhXEFLkIUUrr4pdYVIHmfgP2QXDmmLWOH3dKehM",
      "vivo": true
     },
     {
      "titulo": "5.4 - Testing (Parte 1)",
      "duracion": "0001-01-01T00:12:43Z",
-     "token": "a0oXgV8gFMAU60MkvghDMu7kLaojf7yKJ943CLRIjUbGg74OG_BmuinmovOWDJGC7CFTS5vEitnuWHCDV0dOm4TL4afjZvEO_2Io59M_js73wgbte7Oaklrr52s4Q88UH2OJJtg",
+     "token": "media:mNYIfAX0HIsX03TNHC7CNKOxbgCNZzXVJjACAo0wiD7pfZU3bZ8gQfrpfMCZNfgGWTlV6YLxQQ3OGA0IeqmmspXU40AIR2WBn0dBbMbLpWSJ94lRw5mmmpIoeFBbe4V0BiooP8A",
      "vivo": true
     },
     {
      "titulo": "5.5 - Testing (Parte 2)",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "rQ1X_qpFN_1MO18KLAe9aMuSVW13Mo7LlYhtoDw6bkta73gW4QRgQXDhBOolXsdbPYX8kgUQ928A8D0hOxbpawdaBQNytTtBZmBGr4Uny2JiD6w94ZEpWATwbLlCJI4HfVSeR4U",
+     "token": "media:xZGTOwAuz8pXbD9zUkbqwrpzvVxohuVlbzwNm4FNRLswQyb2kX6ciX_7CbW1LausvLvYt6vY0SqsdXKh49mM3Zlc6wSQK1bck_AxbQ6WDDmVCIiTWeam-F2oag1zWCVM_A0rLzQ",
      "vivo": true
     },
     {
      "titulo": "5.6 - Testing (Parte 3)",
      "duracion": "0001-01-01T00:07:07Z",
-     "token": "CwzdTWaVCdoIIoN8NoYrZY_MQFtgsRNjLcrG3FbQIlmQXaHfMfGAAOnKdCGwDy0rdpBnaH5D97PxCSFqY0nIikuqFGxVJAftDixZJIBhYW6ioV_4hNhsK08p8FOEgSz_pHsJb-I",
+     "token": "media:3-REzJJPl9pCGI3NDM156X4t1wEpAbpyPl0CAb66-LoRIreTqCQ-W-dG0XldM0vN2JAEskdtUSb37MB853yrkzy2n5MjSlQ9PuCjqKLQTOOmkhcC9PpeTh5sly3XPF5kHyu5rbQ",
      "vivo": true
     }
    ]
@@ -233,35 +233,36 @@
     {
      "titulo": "6.1 - Presentación del proyecto",
      "duracion": "0001-01-01T00:10:36Z",
-     "token": "hZ4Qxh2jO9z4yVLERt51QFh9gMAk6eO7dOLDcXix88XnqQl73FWQatzpVlXmS7AZbs6SxHwQEoNxMt_eM_oggNhnJ40yehXZzTqZvKo5AZxlgHA9821B-JqPpwP8lPRGfLFRhgc",
+     "token": "media:4SVCB49U63euO9u1NxxYMsSv8KBK0wu8oOR7bbYnl7y6OhG7UcFlGx1ygxMTdErXs4RyUMvUD8RuNm_z9FMhLx8WaaE4mWVpWRKLIqYMj4feU25YqDqIZWThDhjk8pj7r--c7O4",
      "vivo": true
     },
     {
      "titulo": "6.2 - Handlers (Parte 1)",
      "duracion": "0001-01-01T00:08:06Z",
-     "token": "8Hk7bGsULDMLqIshaMxbJz1v_p7zCQXXExpZQB5qlDnCYUtk-b0w-uV1NL4OnWb9iqN4r-OyURT0FEpooSdSbu2xBW31dyeSxx7piTwCD9v6K8hFskYBJLQ5xc9_HD5bKJir0Ok",
+     "token": "media:pPofYpmLXAbX10zKLY4U8IHffdjuN_CiT4sOqWiqSgqvj564aOg3PCvhXZRPh6FIF0bB1pJwUq_Reb04EkOb_L2gX-iX7etEZIZNSyPNYmER8RpwO4qDLopbPWWn3Ym37oEOTEA",
      "vivo": true
     },
     {
      "titulo": "6.3 - Handlers (Parte 2)",
      "duracion": "0001-01-01T00:09:16Z",
-     "token": "TpRXa6fBwQ01gKIaXNyD2nT-yyva6KK2KKai9ILg5wWT3pXWry2eJFHmjptmVxmMCgVdeTQSNdHyYfMdI1DchVfauLnzUbXl_mfVBq422yhD4X5UQQRMtg7atBdBl0Inm14ItQc",
+     "token": "media:gcBTJRHoMMtInMaGK6_Bg3NAAc-850Fwc7Tlza7Gv4CeSA-bbawDjhrSRrrTMQWNPqvgNOU5Elw3zQjV7TXO2oTiOsorvAYfMuWuf9Akv9gPp_yQUbS3b-kAWqEgl_37aa0NUmI",
      "vivo": true
     },
     {
      "titulo": "6.4 - Introducción a Domain Driven Design (DDD) (Parte 1)",
      "duracion": "0001-01-01T00:06:09Z",
-     "token": "tVzBvVoRKGjwlsi0ibtH5mX9UatIXiChpIYk2OZVn6kZRrcZnxRhtGwhJE0xcA7j2KJicguscy_DMtXfC6tBHv0NXlK2bqBDb-9XJU9eMJTLzETINUbpYkhEhPBJF0GEJYBhuKk",
+     "token": "media:zrjXUdnKJL67Cm6ZlskuMutOD_-Xi_TMxJWJr7Lw88Cp-qpnEHVbFA1FBGO5N1Tpbug85XyLTkVuivEHzolX-lsQTxelkLEzpLe1MrkNjVyZYRAcii0KawLMZFKIvGZX6cIuT2k",
      "vivo": true
     },
     {
      "titulo": "6.5 - Introducción a Domain Driven Design (DDD) (Parte 2)",
      "duracion": "0001-01-01T00:06:36Z",
-     "token": "VKwBw_ShDdzC3eBpvzW_a3SiaB7cctF24c7HoZoS6itkGiEYzVoEIrymfe5jNqAAy9vUl5op8tiFVCcnpzCfd5Z6Mlai5Ne6WKrXG95HKGrC6ZY1GjmVEK_m6Kl1kECI5CFPkjA",
+     "token": "media:2gjrVOwXA2T8KEj3jKBL1uyNKah-0AkrHqjjDMs-KjkZ5cH_cuJPajqQFo_yoxrk8xDq1lenzGfK29Bso3Hd45OG9hHYBegkhwS7swwEUsUTlxVKP2qEnS-GphZfjldjPNFqmYY",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-09-07T09:11:59.268692Z"
+ "creado": "2023-09-07T09:11:59.268692Z",
+ "pendiente": false
 }

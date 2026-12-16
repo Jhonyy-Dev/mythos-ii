@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - ¿Qué es Laravel? Opciones para entornos de desarrollo",
      "duracion": "0001-01-01T00:07:40Z",
-     "token": "2_n7pMBcGm5CQIjtFSc6ROxhzNs_tSFfEtcDLWOkfUr8gknoR0Rd0PC7GQzSSqBeFeHvEgX4pT6DMJamp3lXRm32ddhAMNC4QK7NqPwxJ9weckL_ncjvA_TU77M0xj6pBu239yPX6Q",
+     "token": "media:JjAjSrpNospZNpgVQneMqIVTf6z7ACsAPsSDTmPzwfQa5_rB8NbAn2Ynh9Rw0uENUakApO7h2JnTyBNhDZY0Z6UH5cA1pelleKPTAZ0Msmugueo0p-9CCCSrJD3FqvpbX5zmywDbxg",
      "vivo": true
     },
     {
      "titulo": "1.2 - Novedades de Laravel 9",
      "duracion": "0001-01-01T00:10:08Z",
-     "token": "8fvM4zIKk2bCGV-xPzN9kj5zHxHpwf3VQDqzNRa11k-3Xz76EDQxRWx_Lg-YsD1dnOj54IN4i2tXxA4gPvqCdAhMEJjFDPHfQyoCkSmPHSOk4qv4GEVbhIkym-XmQ1-o9Ptr_HmH7Q",
+     "token": "media:eccpX3h03yvU16hQkpu85ujCWAi1xe08LwzGMoUH1reGqt-Xh_IWZhPXyHL6YbTbcJFP3piOAwlAUgEVUMrkd6TYzhovgZ6HajmBh0dv8g1H8EcnaBiB-lY8yKOHtzCp-w6xvVnPyQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creación del proyecto",
      "duracion": "0001-01-01T00:03:09Z",
-     "token": "tIkzgErJqZhqe8W2UFwEtrKFvY9badV9kQQ5xA5ZApNyivxUnYSPtTqHofEAEaEfKomsaQhUPN2oeZoWIQO6QIkh8GPVyUxoka0y8n7lWW4uOHMTjXjyA0R3WgXZ9Nud8MaiaCS8ow",
+     "token": "media:CcP52xQOEFK6d-Lfx0ArbiwB9cxIqt0y2mTJs_8DRbVjctMtwacWWXBZvaqjnVRjY_fO-3QApcNQcrV8GTn9xgeZZZUsgDJFBfNTSRmUJy6WQpv1_N6Da7tjuBuXRoDFBVZqxprkiQ",
      "vivo": true
     },
     {
      "titulo": "1.4 - Manejo de rutas",
      "duracion": "0001-01-01T00:10:37Z",
-     "token": "Q6POyB7tQXfe0kFqjJ4GXzJIHX9rR80M7OtQWZ7yP0sRCvMQt-IXODt9nc96gexL4dSbj922IQU5IkKt7KrPg2X9MG6KK0JWZG5JZD5QH-QhRP5yFnO43omqknvV9ZYOxOyvb1S3_A",
+     "token": "media:Hynv7H-K6618eZrbi6QYELoDC8FZk3JIauOxLywIbLCKqihE4XeDRdrbhVYQIWKtl61RVV9wHNM4u5vAzF4BJo0k_3dsBFvjWnv9ys7gzMD0mdgRU0oo7JT9JNb3tppRd74jEjAm0Q",
      "vivo": true
     },
     {
      "titulo": "1.5 - Introducción a vistas: el motor de plantillas Blade",
      "duracion": "0001-01-01T00:10:28Z",
-     "token": "D5pYQ2uQAd2O_mFe3LNsVPu4GKYmHnTbnXUpIeNgxufIy5zjXXiY3GYU9mEcMCYxJMqE1RA3Ck5KagSG0NoOwd5O2MSSNA1LnJ6pIO0SGCrLZqnU2Dkoix_uEBvU_vaDP-NQNsFPbg",
+     "token": "media:PuoJuTxi_tQa4s4kHPJCiG7FbPK_eKVBLMCiGbZnynBJjoktVMS_E8BcLnmmhv9F5WkO2GgjgSCa9mLYpTv3PA71YBlwCUHbUZ2NxrSkNOWPGrpn2_6A-8Dre1TdDKn_mXmEhCk0mw",
      "vivo": true
     },
     {
      "titulo": "1.6 - Incluir Javascript y CSS en las vistas de Blade",
      "duracion": "0001-01-01T00:07:32Z",
-     "token": "dwpqwFZVdOS_H73bxHraMEO_q8AG8PISHp7ldnyxA-7SjGD5qE27rEhXR-ssAdYWhWsLIay5qckuZZv6_76aatx0Ur0erVIayNqDCTuM2VDb-49-yTuAv_kB6eiUqv3zpwuOGNv_Xw",
+     "token": "media:Pnv0Q_ZoTEARHm-vLaYOzOdg1Q8fuXb5KUx2bgLbzFvvoAlFzllxu_OtJUtRl1BSuT0licJEbg_Ge8tJj1-eWi4AbemE0nCMbMFCCcRNbR3x5t4LmeNsb5RTxco_GKAki65KolKZRQ",
      "vivo": true
     },
     {
      "titulo": "1.7 - Pasar datos a las vistas de Blade",
      "duracion": "0001-01-01T00:10:20Z",
-     "token": "D93QEgHA4zvykIRkMIsoHMwwd0hsyvf3HoIFowHD0PWuv82niyT078CRbYPb2WYWzP_qhug6BdynyxP3Og1m_CzfcB4s3HKKpYEcnxegI_sZ3Pl0-k1GCOz3UVdX0GRN8SAcqH8XHw",
+     "token": "media:-PJmTsRKdhYbVXmJjy9fBukMPTshcqf27c2cxSjtMr29_EdBPL5j8ddHGfwZP5ohigj9fZpPJPVZnmmQiIdaWmvMQztV-dzmgsAqxGKufeiRbT2HeowYvOIfEbp_SvS21HEWmRlZPA",
      "vivo": true
     },
     {
      "titulo": "1.8 - Manejo Artisan: el CLI de Laravel",
      "duracion": "0001-01-01T00:10:10Z",
-     "token": "BCmfWwVSmA5vYlzJLRhTvQcvA4OXvf1fGr-97CFSp5ENCzR5Uq0k6ywdzvTsGGVYYLQOHXk89CT_rbyc93DtTkp9NOOsCDXUDVZykPH2vhpgq-igy-hn7UDa-LdB9C0OyiFnd38kKg",
+     "token": "media:3ERv4PEB0qK5JAx09LHpj_FLiJHmzRMk-HDyheMGgAwfCajmb_K0mTbUxPcbYoDrghlW1HB-I4VME2T2G3_Jl0A2FBL34BG_p-qG7XnTwAAPTcyfhC_0gf6h8GKfWXDJF7edWiWThA",
      "vivo": true
     },
     {
      "titulo": "1.9 - Controladores",
      "duracion": "0001-01-01T00:19:26Z",
-     "token": "8DLchABVh6DxNy_8NVpNVyr4bV22hafe5zJdEX22pBmTfIs6kVgZYVPF1QTwnG7wygPuWVcfkbVYZv-B3PTe68NtGwM97DQwIJzDvAfKlYIQVAIqt0E5xdXhjHb275Z0tJSz3QSYUg",
+     "token": "media:fRl_z76TWKMiGDTxLr7UoL1eR6sNnSHZcNIYgC5FtMI9OElH84mdw9Dnw5oj7B7Ho2f60KqhV3sXLFh-1iiyBegQahW_pHh0BgprHZwsATSY2-ByzYjPgcOAXCYFKXiUE3XvIO9DGg",
      "vivo": true
     },
     {
      "titulo": "1.10 - Consola de lenguaje Tinker",
      "duracion": "0001-01-01T00:04:33Z",
-     "token": "3EHEw7LuctdeI2V5KQRWUSzbr8w10NLp_dy7rBwUY98u7jfjXjnR45VwFuBtCJz835NjPgEa04tQcc7iMa72OnA_RJy1JeBq6_M-O_6kndz5zOBqWrudM13-BwK7r7MVwAbSPDUIRg",
+     "token": "media:v9BzCFMvbHEMLnVHKbm4Ld3Mu491-bhBD7FIm2rkqBpYmecz9L7dZ7peX5AlSeXNzEcdAnxgdHhEd2b9b8BQX5Gei2xCxrN84996tuvpIFDg5StGJOUZxBNfJuR6-AgA8sEVGsck2g",
      "vivo": true
     }
    ]
@@ -81,67 +81,67 @@
     {
      "titulo": "2.1 - Variables de entorno y conexiones  a base de datos",
      "duracion": "0001-01-01T00:11:33Z",
-     "token": "Xz9GbwKIj3ikUbYOJjrIbekD8OwiIlr7nePLUGq3SurrAEqbPhS__56rchAE-sbiprDiVLRnKdrBFWJ9PMiylE1ZWxzGyJNUQWkBs6J11Zcu9VkyQBb1HC3wZAU_wC9C7ovBnKjUfw",
+     "token": "media:LYv6vJ-uLCGrEYaW5orofrRC6VwrI4-kbsVyfkGpkxFpvGTvURZSU9IXzuvsU0vFcXFHr6yga3I9l0yRbH0S2RbLmCksGnjf-e_GMCSgi0nwkp-YtdtzBTiO6wJkLSS0qyAGwCsMew",
      "vivo": true
     },
     {
      "titulo": "2.2 - Migraciones",
      "duracion": "0001-01-01T00:09:37Z",
-     "token": "5WQGin4g1mLFkD9-tIz5B4_7cjyxz1LVXHjc_0wJAGIIZL1o4XeMLf7zaoXG50zI-Ej1kObMZ92M8ZnGvpgJ8FW-c0hbMmj1s3lWwaEizM7ZvdK_WMKlMBfm2Ri_TPZfvqqO_c3CeQ",
+     "token": "media:5Du5lOFWSqmmwXpSVFSDmzazXmTdnmOut9brNRZV3oRVnQP5L88EY1yp1alqneByFzD5l9Xp-XIuo_1UGeFtu-oML5sr9FUtDyQkKebYhvbHxn7-RuxBeJCZz57OZK_3hZa7IAhFRg",
      "vivo": true
     },
     {
      "titulo": "2.3 - Recuperar información desde la base de datos",
      "duracion": "0001-01-01T00:07:39Z",
-     "token": "M-M7xVFEj-IJ1zT4zFydONJQy2481lNXYJw3N9v-kOXh9giHPwHP43DOVGiPSgEDgo3j00ItfWabsi84qCXhuz48aMaWSvH59VycVoTcvwiQ1DMXbfl0NrWxz1QE5eXKLYetXR7Qmw",
+     "token": "media:ZmvzWqa67jLCZOlbQPsgJucZEr_SZ2ntrX-Mh2VgLVQKvXfLOeyrmPq4BgVJXywO_bs_CorEUtC0VXJU7lGZyhp2EJRvIpTknvXUjVbVbz1aPQV0z1gSoeFfBCiODENlYyYaH4492A",
      "vivo": true
     },
     {
      "titulo": "2.4 - Introducción a Modelos de Eloquent",
      "duracion": "0001-01-01T00:05:14Z",
-     "token": "ftKRjscSkg-EJhywau4MpSiUnGrRWv0iTMtLcKVPuiHJV0Qj1uUhTRvCQ_pcBtUOi68lYF3k8PiVxK2GP_GB7Cp6A6bIXJvsiKqMIOtaFK4IoJpIHPGT-_4b6NcWX5sR16VB-5XX7A",
+     "token": "media:i4rv16P3SChohX0Lr1yx6fvSAxBAoETBkq4JXPK5Km2Ic88eC90BcWqqD-i6iUF1XuBhwKYWDu1-a4yUFIBY86I7yHgNHVXxU0pxNqzlBEf0pknvMkYmO-6bK88B6Z0WWQ6_3YQm7A",
      "vivo": true
     },
     {
      "titulo": "2.5 - Factories",
      "duracion": "0001-01-01T00:11:57Z",
-     "token": "X9luJUCik7uvgThDCCJfHnlX_TUi5_foZdi5GGrkl_rc8oLCP5AdwpWzOos3HzBArASpCnUxLJV4nfFuIFZkKParJSRsqqqw7EbOk9GsrocjLv-QYUEB43ONQSJsPsW1CtIPzwh0pw",
+     "token": "media:OusbAZDQ8ldFp8emQeJh2QF4GHUBlQ5bmKwBYf0jAlL-FDHDnqffV7oogDZmfWOZ0N3XuFWaAD042yNgjDqtY3K3-j0DPcu-5LGvbZ5_l6iq6bmH3G5RtOliCx8ak2sNyunPUv9zyA",
      "vivo": true
     },
     {
      "titulo": "2.6 - Seeders",
      "duracion": "0001-01-01T00:07:22Z",
-     "token": "nZ0IBAu3jGYlUtTtfCNeGBJSBtBZ969m-yjl6CsqLoe9iG8ImFKyENv-WK-kt3HlTGq6N01VAnJpm9Tpulg92qlCujr14iXkrPQfxxRs6cSaw3qoYcGdgIHtOyqDcwa046GgyYrhUg",
+     "token": "media:XZRblSGDWmjuIBzp8bDUOWS9x_YqkKbugRG9Jgdwk7Qd0zga3IfUesgpHIGIg1R3DkEDEXC2Nf9H6ycBOS4asChxzfQZU-OG_0rglpjPgX4NpPW3EhAaDVIEgzcx61t5rR-X-VpMiA",
      "vivo": true
     },
     {
      "titulo": "2.7 - Creación de registros en base de datos",
      "duracion": "0001-01-01T00:16:49Z",
-     "token": "rKAgO6I8Vau2C6VPhm0NYhqXN8IxZzuZNKpOwcCWiTM0dAAaZ_SajmYNxQ8cOqmcZuek6p4Li87kl2LIjTVZt0dUWo41jZduqgfaz2G-khxQ4UKIVwbCHQDMO6e9-tZvsoC2_AQXcA",
+     "token": "media:or60apbHXAwS6Picm355ELIazlA1fg9GjukU3PhwEX1Z5Mz35NwfcTG86LP5XnPrC0RS7kdLOX1IJVdH_G2A2RgsCERu1FlpXwzdQEAEBysBChiQxsqhbEkh3Nwfa4Ef2pFrg1I7Aw",
      "vivo": true
     },
     {
      "titulo": "2.8 - Route Model Binding",
      "duracion": "0001-01-01T00:09:22Z",
-     "token": "D2vUSMuSZ_kdx2ZVVbSkKm3XX6iwhWabizWJa-AbrNqgcUYQT5nrEEEsz4YdWDbqKZf_Xc95TgRMB7Y_wK5tBMSVxYxQV0pFFug31wSUdewa-AGjVn2kzEAmP_sWt3iu1lgbaZDTaw",
+     "token": "media:KUGD5VBpVPqsk9geQCyjfuQtWjSQPlYsc4f3IwqYTKmwJMg74-FdwFssmgRN7AMk2_dGbjViouKoOqBBf5WzJu98XO3gljavGF7LWyZ2WaoZ_jX82SC1KvjgDygqmSr9bBVDVqo0FA",
      "vivo": true
     },
     {
      "titulo": "2.9 - Actualización de registros en base de datos",
      "duracion": "0001-01-01T00:09:26Z",
-     "token": "oCRqTwTQFQi_BDmahKWgNCevwqQnX2bMziEpjcvEXKdASLU3gFGJym_4itlUoqdI_4qh3p66_6Kq6lN0yvvdReHboj2EgGL0vuytcSJDFkNAHeGL79dEBdTaQ_aJD1QhftfIUd3Mhw",
+     "token": "media:qwPZpNoi_y5bN4r0DO6M-ffsd2LnAKCo8F_JW0QDr3EH97WGOX6tc9WrpXmW4S0bYEcklKjQZnYgWTMAJnZW6Kr-RfXSzSp__5Aasfyityo4_0IbN9aD7TT-xNJkurtBZMaulE_RdQ",
      "vivo": true
     },
     {
      "titulo": "2.10 - Eliminación de registros",
      "duracion": "0001-01-01T00:07:40Z",
-     "token": "1OXzdxRRsnwaakNzs5UWsMoHX76PaGkWod3Ha_xPwColw4AbWm7-HsFC6oHA1InqVZ9bpPs86DkFrtTvKOaZz2wSLfpl7wB3eMZn9QqZ__RRBdiW7ktVHtFzo-4B2YVGs1QzDX-N4g",
+     "token": "media:9UiitePM-GzB4DNRRUEhtag3d1ldlN_f9GQbg7sZJj0ln7B4NsS76qaJwmCh9Mr07sKLv7hsJT07y5eWVyjByQkKWNsEN6ac3ZKkcKI4_OK471cJDGgYT7Cj1uj0xRre9558N1fwXA",
      "vivo": true
     },
     {
      "titulo": "2.11 - Manejo de relaciones entre tablas con Eloquent",
      "duracion": "0001-01-01T00:14:07Z",
-     "token": "DP246WCKzoUajuBwgI4ToH0e6O_ukDkCIis_YnY59ITVaRSY0TH7OFSOygPs2y36ScE46Z1Q-byRXAqmIkOE6o3lUU3iFCY58ld-dHEmm8CvFZp4QCPBeyGiJZbXG20BaNjdTJLftA",
+     "token": "media:4P8jtHffTLgDcjYaJI78FnuNbk_D5dcv8ZswVU4HgRM5ev_3hD919Kgfo97HtrqIw_cVZVcQkjWAtsx6QQXJcxUq5TZkKdD7Sb_V4Dqh3xALtlKaz6cI51uhJ-aRvZ5CgPMlfk54YQ",
      "vivo": true
     }
    ]
@@ -155,49 +155,49 @@
     {
      "titulo": "3.1 - Compilación de JS y CSS",
      "duracion": "0001-01-01T00:10:48Z",
-     "token": "Roi626G5jjEzoOTjFTiFL1s_Vetj7CvXnjVjvzWWzmHOH3PDMTq-G4dDmVBFIVfbngpj2lCPWe9RfcSOqmD1u_i1r-ozjXA889VEtns0B1vln02F2fYdnlK5l6CDfqQ6sPy0g0WdvA",
+     "token": "media:j0a7cq0ecR8lho_8T1pCVVyTYpGb0IlqcDWFH4nR4xnII_J-Z8yZPpTzV1xlkzS82-eM2db8NAeMqESI_H_kJRTl7yAe_48jYZc3eudcD2tFwaI_f3m85xWCuF03mqt3EjiY9ROUrg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Instalación de frameworks CSS en el proyecto",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "siVbuBS2JIALt1pqmSboUWnh-NlKBLKuj9ylCcRKJIBKOFWf-M3JVRihYJgyGzHLKwtzJXttNsZ4_Qvnx9qvuHs7031pOfburXOoNLcbalfTyPufAMhfu3-e-GXDxf20PJIBJTjltw",
+     "token": "media:dKD8VKsO5qzloy6L9z9kFCp7IjEb_c2zaeK28DZpuUkQ4QhahSClKEX5yoNBfH8uhuvYST894X8DHfjCM4SPyNTLcLn0L2A--yj52ENgg2L8y8NFMzao1hDRmyB_YAINXB520vqoHQ",
      "vivo": true
     },
     {
      "titulo": "3.3 - Layouts con herencia de templates",
      "duracion": "0001-01-01T00:11:08Z",
-     "token": "eXoBMvN2aYf30cDLqrCNNsqTWizI1QwZHfMNkVCNpDRR9WyBlVAZlLyLzjBI9BfHTgPYGTg8zs24557NJFBJrMn6O2wwm8duczpTjo7zMLExP5CGLfdqdCld5Aq5sT_JYcTr1fX0cg",
+     "token": "media:8hlY6CazJPQFnECydYqvMDiafUPb1EACxLsk0qINvXpmwoyx4B-GDpjom6Fohl2E1S7FTt3IGyB2vDbb-O-gVs9p_g1ztjLNheY0RJ_-5tgO017bS39YiFWz9vnELn3PyxVzlbDFQA",
      "vivo": true
     },
     {
      "titulo": "3.4 - Layouts con componentes",
      "duracion": "0001-01-01T00:09:58Z",
-     "token": "ViP2RZSJQPqTk6FRHLPuK3o1o72b1LEBABaGO4l7EH_-AHNFof_OhdYDAN36xhAjuguT_6HXHnZBOzS_MRjQi0e4yM_owerteGDV3Neaw5GzqYnfsW4FGL1PdQy-3Fa4HsDwaZKmkQ",
+     "token": "media:iHp0zVZZ3hE4T5sMQ_j67IceqHh1XUH1eiVJkxCFwY9yZjG6uNG6XXSiIPkdpByE5dFoPbOivI3uefebyaGPUejdXQ0BwFyDic5l2tBiEcMGcBB4bTWIt232_znFNKgMIpk0h-5LFA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Renderizado condicional en el componente de navegación",
      "duracion": "0001-01-01T00:04:27Z",
-     "token": "_mXeAoRTn1I9onagOrDG3-ttqL42pRLq5Fm2_9TlUF6DHzC7mX2teKcNUAvdBksQ1YSMxQtokkV-EbF7P8qn49nBXBD-rK0TEbQOULF61pGudgsQZzMVFs96Am47C2_tpaVbyVIBtQ",
+     "token": "media:xeVGmYmuYsjJqq3xc2ZnNQubkyo2KrC0eEiVq0k2ASKNJaHUBuWhwWBw7JTklwFqwtD6BSN2HuSvDRHrr3KMzo2gcqEHBnFBOjKHLUhxQcLJemYApUfW6boLuC_wV-RPUxu1iz6tkg",
      "vivo": true
     },
     {
      "titulo": "3.6 - Componentes reutilizables",
      "duracion": "0001-01-01T00:07:48Z",
-     "token": "5UELHfL96P9Tz187NqmFNv57V8Qi8_m0c0GDIho0761tfXFanEY6YuJgtmJ-4JlLh2BCoifyrLLL6VNTaV3sLRrxfb5qscyH1gggrtRnMFkNQlT5-V7PSIJXBXm7y3CJr_SkaIdDoQ",
+     "token": "media:rPV1G5m_hrtg72-5RUIK3KZ9HMIvxXJkEFjWZx5lMZa8BBp027ngWYzdvyrEbg726RvYmHZXYDK1UqVBZ7MNR7ddutZ1bN3qzxWg3CxED0xdVm5OVx3O1fSPPhKUzlTT-PUvf56CWw",
      "vivo": true
     },
     {
      "titulo": "3.7 - Hot Module Reloading",
      "duracion": "0001-01-01T00:13:01Z",
-     "token": "iTW-gFXJiwmJwOSrzXZnkInldOGUnrlf4ADGng3Gkxze9Im1o29eevg8XG-ABZI184H8unRrV6zXgEpQe9pmGf7r0KSOqGrz4DFpYtJZ0Gx3Mbugphx125sENVXFm2RjksyfzpKVmQ",
+     "token": "media:xcZq1M1ilTl7EbYLOtuH0BCORS_N3UlKik0ov8m_XXSv2U77baLoO0P5OBogpTZBg8dzbcygzlM1U_Et4-ecKMapWBGqN7nh0s9A1oehWqq_eaaaROJFQ6PBhlwVrrbsCjXs0mq1CA",
      "vivo": true
     },
     {
      "titulo": "3.8 - Directivas de Blade",
      "duracion": "0001-01-01T00:06:29Z",
-     "token": "vECSZ30bFJEdLmi6e28eB1ac8Amqo7NBN3_kR-col_Dny_dCkX15jYcRsHRSOJo4C9N6gpgoXyh68B5n1nxDyj1kIDDUdp7_5H7Qb4D600U0OdJV6pNAZrgjy9KiBZe8I82XjD-f6Q",
+     "token": "media:HpF07lZlvLAA8tHMegzpilxAH4XlnYIPzs1lbooY4ZnGZ18xzAJpdgCN7Hg20YUKxPsd476IdE7kE09EVoG0XbERYbn_lB80rbzr2-GfLAslyRZ2_2jpQizr65T--7BSVM7BLDGV0A",
      "vivo": true
     }
    ]
@@ -211,49 +211,49 @@
     {
      "titulo": "4.1 - Instalación de Laravel Breeze",
      "duracion": "0001-01-01T00:11:42Z",
-     "token": "Og4lsDdevolIxho5MlV8_5bLEIVkTw_se8ZrwfKiDJf5SiqDrCxDAsRw7HEjdMnxmT11ypWXJLJw4uVBPyXC0YTuXEaet29FbmabN8O1pS_9Gxg87mevjWy6CJ6GlEmAZkXFy7IK1A",
+     "token": "media:Kj3oqKy82gbg0OhaUfCpwO215zG4d_-JEWuLSbaSeRBPQGsSWLTFfI5rMicmkaR6F6BJ9hxfQbXwcBphVYGVMlOdOHe-wr1soQztvSNiKOS7fPFSgMEAiDdMg_cOuJOHueR5CpZOgg",
      "vivo": true
     },
     {
      "titulo": "4.2 - Ajustando Laravel Breeze al proyecto",
      "duracion": "0001-01-01T00:19:16Z",
-     "token": "FC_C3E7_Ggh3__b0JQa-ees6FE1-SAy84b53jxh2aIuak_ueJ7GCqSBYOq-KiOs9Tc01kaTdGmVm6ZnB6gyEG6_Sa6orryr637oml9HVRkjLGGSIeW6MDpHUb-yJRJDqbuQiRRs8VQ",
+     "token": "media:ODaMwTaIERcp-MdIBDcWnUwsJ68SgoPfZEXCXBDUj_rHpBTpKPscnP14II0wyv9dzyl3JJY7hAWqvgf5ZZFfj3xsh2GRE-PonTRF6YRT7kScHsY0LZQUcsJbSCRBhDmjv0VDAOy-Dg",
      "vivo": true
     },
     {
      "titulo": "4.3 - Layouts dinámicos",
      "duracion": "0001-01-01T00:05:05Z",
-     "token": "d0nptAa6TKFB3NlDfPfPRbfK_s8KSOC9FnT9RVehE_8uB3_6DOc2qHEQ0grsbssdUibTIHRHsVbh_vUmzuYD5mH7ZLdhi5tIN6wFlVenVcbHGKrLn9vMSn5i9iosIkI3rTjOBzA6TA",
+     "token": "media:inS9BSUWDPKGWvFcLclmVs9LxKDLfwCNXiazoSHc-bZedGiC0R7DfFCDRzcjZxlMspw_H2WpksVtKAfPA029QT0e6VFz3eA_oz9eBoYQAuJ94rujdGoNi1JtOo0kNmOsP0smKd7ZKQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Validación de formularios",
      "duracion": "0001-01-01T00:09:48Z",
-     "token": "_y_acwriBeq6b3h8A9mEBYys6fwoLDhTQ-Esft9OC8Iu60xi4xRvbKVJKgiR9xSLG7FhTuFvj6bmtnGGGP9f5QzcCSLi7zraxa9wqifN2EvCqTkKYkQ-3YnVBq8t5VKzc4sWUSlanw",
+     "token": "media:aWelMvEMyPry9xJat_pfOE6c-3QQshtzUEyvC-wo3_YaTikLCVqkkllBDRYXR-384kK2oLGxzXkmdH0zpIxIac8CK1GvnfGNofNh3IbSv1byaTo2nkZJ6UOawrouPAd_VlrzFyr_fA",
      "vivo": true
     },
     {
      "titulo": "4.5 - Form requests ",
      "duracion": "0001-01-01T00:04:32Z",
-     "token": "bWqUgYNIdLaFBWUaU6hP-YkwwZTDa8OveyO7f0Fxlnx9yzGwuhQ38piQkQJjLUZY-BQUAf9xYgJGN18VNtIen3l1bCKu0TFyFIDGb9tRuFKF3SKSXd_81EckQh7zQXXFmb5nFHlN3Q",
+     "token": "media:aluf2IaFfEirCEP5O9grJ-Nud_b2D7Zlxr3GQj8J936Nt5BxXCcXTkIchVRuNAkHcLGvm1ouaPlzqF1-YOEus1bgcHPBIzkUMKW33FzQUrQFUH2lgtVh71YmLOQf0-os7UyUChPaTQ",
      "vivo": true
     },
     {
      "titulo": "4.6 - Bloqueo de acciones no autorizadas usando Policies",
      "duracion": "0001-01-01T00:12:25Z",
-     "token": "uX0h9Rr3QYCSAqOt3rMtR5FraQ20qXH2POqxECyrxIDptuSfgZCUCvI0X6QzSZQgY9F6IQnTt-_-uwZUtfBzkOXMpgIrFLNVXmpqmP1jdk3luvxN4GKgW0Mlj5NMOSI74aArCs7l6Q",
+     "token": "media:yaws4QTxvsa8qEgiyOxy8MZ7Xu53QlCkgqKvv6sO2hBsVP2Szp06X0xw4wF1Tk747qN8GNGkc1TaQnYqDKh9mFpETjOzqEAJZNr3cknS6hODIAuSZbMdl-u9bqdj1AsJXu0-hyLE9Q",
      "vivo": true
     },
     {
      "titulo": "4.7 - Uso de Middlewares ",
      "duracion": "0001-01-01T00:10:37Z",
-     "token": "RUSAhjZJIFyzqf72kgaMORGT8Kaxiu4ROkKOifiT4NAq-irJwGZfLmDA2_HDEDoAyIbK5uUs2NW4P5Hq8oACE2c00vSRh1ubwVOFCfF4DaWUHOA8KTvzjYgpUq4g1sZEfIeYC1KtCQ",
+     "token": "media:4gbj_bpcUWdRQ0Uc7k61GjJ_1UNlM4UnZBPn-m55FS6pt70Hu_CLnZxl8bXlqlveYM1gwG7l-PGDMFcu6SmXv2i1VQ5QHFvqittuu-VRDBmAZaFteIAB1toJwmLFXgIN5OUgoQeCbA",
      "vivo": true
     },
     {
      "titulo": "4.8 - Consideraciones finales para puesta en producción",
      "duracion": "0001-01-01T00:13:12Z",
-     "token": "SvWgauP_LeRDItbndhrtNnQtR3WZ7aaNfrvGXYlMBZhAGzHzyhmNaAHpOp3hvsYkqsClz6CHKfCq6q-18nfZOCCm6gffpeO5U1om8PaUjkbNUUz62PMysK47u5voFuog2H18AdlmcQ",
+     "token": "media:UWpVNEMqLeRuN6B8L4W6m0A9Xr9yZyXOuCbQAFhA7SXlKOhdYU6nD8hJTnFZZmewCAMfVqQxkg3YKZA1Pq0fwm8VvfjizrbTZPqWie9R8XV44Nf9Tcho5uEquTBGRr0EBFrOFuNObw",
      "vivo": true
     }
    ]
@@ -267,47 +267,48 @@
     {
      "titulo": "5.1 - Manejo del front-end con Vite",
      "duracion": "0001-01-01T00:15:46Z",
-     "token": "Lya9cKT_s24qzunvD4m-VelmeRG59IFIGv3i4cRPcEvgWk1uW4z5CISPX8m01-rbLWKwKNedzz6nmQ-jDxcFRmYwWQZ-g0PHxHFjXV_AoWYR-1He1f-nChdpa3pG90POMmrkyd1e1A",
+     "token": "media:01eZYkHKfCM4ld7yiP67D7omTJKXLy_EwEacC6C7qLKWHxojDL4dDLkA9uiauD3Lz1_df6lP9FnkbWExLV_6oqc6FqLEgpbZ9P-QNFN-x6LonjuIVt0IiyYhlHQo0FBfNv01IaSygg",
      "vivo": true
     },
     {
      "titulo": "5.2 - Menos archivos de configuración ",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "s9i6a9O4G0PU2Vfk_I0awjYHQsMAqFZ4YkeZdOXGWWm_UXRyaK0kFjBbm11w5B6RS8kPMYfuVOOgdK5SolMKDyXPHeNlT9D0cfPV6GYnKnHRtYlynsEDyEizITzJFN2fO1oSxjcSqg",
+     "token": "media:atlEXoaUSe46FRmrX8XpqZ8JJ7axjtDFQHdMOdWJ6zWBzcPJXO0pKubbPwZ226-uTN-JSyhmkCAFvccT33AVLrTg4LYXwgq8LdKjBVETqNHiO9bq5gUP9CPZ5JSF9aYFIVwByhesow",
      "vivo": true
     },
     {
      "titulo": "5.3 - Cambios en los archivos de Middleware ",
      "duracion": "0001-01-01T00:08:39Z",
-     "token": "qLE-0-zu1PU-xw4ivmJNq1HtZj4zkRIMv-V0jiB_C8GK88F_tJttO-YZw-xyp5JgJ99r9vLulGZyUCzIKDJNxIB0emxe21U9cRnwTyPqZ3nHR25TLTA469UH5Ff7--s6Y4tQd6j-EA",
+     "token": "media:5VYs5R9eDAqG1hdZbb2eS5I9azSITRm0S59LE3El7Gr66QVdRYrShjcRFyOx9dsPje3gj3y1kNTLsYwsAA_zwRdBLxreJN29DbRvbQ_lySkwLWHgXBcNjAVy3biIW190jJhaBmAg_A",
      "vivo": true
     },
     {
      "titulo": "5.4 - Cambios en el sistema de Programación de tareas",
      "duracion": "0001-01-01T00:03:25Z",
-     "token": "onOYk-6-ktWd6r-NE_p9ZGI1rcaw5NnFB5UgwLRytUXKKjsu_OugUidxF_llr_ZajBMod3BJ8ZC8ldk-WjQUVMVvxjU_2UgGjcRg20VdMhFtbWDdAnwpqcun6ceiTl1zFH9XA8n-wQ",
+     "token": "media:I69DnxythXowfJMT2DJcKTMoReJOUCFZc9bM_cMxGHxCEsz5gBnYbpxcagQYlgJmrlZR9TNN031xbBuj0M-I9ffDBBlGL51VwUCO0TztWupf-QigVWWDx0DZZ7nD9SdaNfowD-Y-yA",
      "vivo": true
     },
     {
      "titulo": "5.5 - La creación de APIs",
      "duracion": "0001-01-01T00:02:44Z",
-     "token": "aAwIdxYNZnxu-U3e6BPP_YgAZMGu7IH6nRvdeRcX3H-Gwq8-bAV1-N7IR107xbrIlmoDWfux45Qohs4wdrRgiraEkcJZ2EsM-z90C1QsWt1Dx-T8X6VT5-lxda5kGNMy43O1AwQitg",
+     "token": "media:cmcyShJiusYK2fSz2_4Y8E7oNW1RMlnrLMcO2SuomsUo0h7Ug9LC7iLdyQbxIx4OAVln5r8BSo9_Sl6S_PaMH29JLKt3DPxC1_2MGFcunmXP4RhWLWApmyo2iSGs97CsGtqKXuVsxw",
      "vivo": true
     },
     {
      "titulo": "5.6 - Establecer límites en Eager Loading",
      "duracion": "0001-01-01T00:10:13Z",
-     "token": "f8cNChPyK682Gk5urQPEMKGoM061obANhoh1G5DOPJazfw6pr9h5zUCco62dMlF6t735i9H8HHC5tGybXIR4x0PNjkWw1HSVua-fvpCB0tHLRftPJcRcSgvqymLyEpTYK3ceglZvqA",
+     "token": "media:YX3a9pqR2X8tAR9ur5XBPk6BWSu3tXwYrgxcf_pqkNJ7EavyOoUzP0IX02T3Di14spBaEOrgzLkqfdtif2XnFzMTUuYtDcN0sgyg65O3ffF4n2fbc0l2YREny0k76TYT7MDL6xFfOA",
      "vivo": true
     },
     {
      "titulo": "5.7 - Memorización fácil ",
      "duracion": "0001-01-01T00:06:11Z",
-     "token": "dJU9fmgTN-nt8L337k-vlqlk3NIG0WpeCosH3Z7tYllPBChd3agoy8Xrw1v8gcxkeyEMty4cuZR0S0pub643vz6RfyqDyrkhA7GsTcuVqIJ08gQAllWFMGR7TzSczyT-ca5whx-bsQ",
+     "token": "media:XsLVUonnI2pyWHjDa3YFjIsy9fC2oX57r85Zcd9_dr8JRyXiDhp6kWiNg5PtIiRRVlgqg8GF4xSa5No2PLhcnV3n_NQFKXINHWCxSsmXffPk-DF2sgWfKMoqQgJv2pXIJc6c_Wb_cw",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-07-24T18:31:33.678133Z"
+ "creado": "2024-07-24T18:31:33.678133Z",
+ "pendiente": false
 }

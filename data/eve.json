@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Qué es Eve y demo de ejemplo",
      "duracion": "0001-01-01T00:09:22Z",
-     "token": "h-Y1DhkJYa2YDIfu6ORmPb9yEhK1KKVoNPbgalcYqF5Cb0Pt0-szx4LL95NBOqZYeekXaUUNU4WFotg_zwXoWbLpYCJ0J1ovAlLAkJLa45MjMBH8tSWM3ziAmKKZkhFY06zkXw",
+     "token": "media:tkaXHr_hI7AJ1fnCOe7gvBbeIgJM-yq1mv5OXNnSFZepGXMn2XVK4cCB7UAJBb80z9puYkdy0AoBxaCvZyRSWgrvqJhA1BZKkCyyAD0E03U9b2dN_yetgAo_RD_-cLFWGPs1Rw",
      "vivo": true
     },
     {
      "titulo": "1.2 - Mi primer agente con Eve: Estructura base",
      "duracion": "0001-01-01T00:09:35Z",
-     "token": "NQ-mNZ8C8dpUDHtG8fz5w9ji8Ou4nL6VcwQRc7i7ea9U8kCDEyAtzzu6u1rY9m_LA7pgBY2uas7hsFqQOdV9Jv0gtlsBL3R7Dzh5wCmIyPvrFipImBnRZhQsTsVBmK3SUKWNjQ",
+     "token": "media:P8OLZktjcu_zs4hlQPfC36xILp3DqsVzc0gMei8nBQYuFbyQbFfgMuGHd8Pj74PZMlcXMj76zxGfI4XuMS97alVPelSbe1jXf4qTe8e1uOJ_msAOVGKjNbfUnoOFn7g1vgUY6w",
      "vivo": true
     },
     {
      "titulo": "1.3 - Mi primer agente con Eve: Instrucciones y prueba",
      "duracion": "0001-01-01T00:08:28Z",
-     "token": "ItL6_i2ckqh31_xT84qO1WiPhWomV8Z00JwiCDF4k9Mrnhs3yz2jQB1pCORItPxk4WFvpkyG315fZWPBaKqKqjVTPjrjNGrKPhH8fevfXbIOigQCqLAV8KmY42PKN7wCOeRDUg",
+     "token": "media:slR94ME-5DL7Vwzup83EWQcgEKZrl3n3EhQznMxUVnHysoGlmpoO4huWE5o0LmrNgX7Q22G4tClhLN_DRqC2xJvkPISYBrhOCHuqLIk_BDS-pQrycLCihqIYA_emz0sK9dc3FA",
      "vivo": true
     },
     {
      "titulo": "1.4 - Tools integradas con Eve",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "c9Gjc0qlmC6sTQNHC1yxI8cVnxIhOP3a6Umv4c6K2QeEF-Nl6T2ap7PURgW3NP7RBzeegt7S1WEGCqvbYF_yYiakGwCt4SyxvGG7sK6CUEuvX8XKje6XgSLeCIfk2HqtCTB6aA",
+     "token": "media:xO8j7ulwX7acSbKf3-WYi0HHFqyD0euPdkYaRQ-NG2SkWQTfr--jiG0Jg9-w_jVYNUAHzeJVJ685UkKi2Zs_paE1vF0feJrPOi_jiu82s5OXsuurWI0VEtWUi07C1efAxWIrPA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Estructura del agente: canales y tools",
      "duracion": "0001-01-01T00:05:52Z",
-     "token": "9brYWfXjZYR_lS06PY08HvuY6huGvUoiGvLFqlSSmQz9FDQtjeefgX5uymB9kHNcJTFXYtfMIIaqVViMQdbURrpOOgg917dGkI2yyxzdKzKCwwG9TCv8N436GB0a7R-qAHASlA",
+     "token": "media:S_bgLxMpWwGWOOEZZ9iJCe07Nr4QU2bK9JXD_ffjdLYOy4TGa4IQB9DAFcHAeaaTe4poRe9_ZBX1T4lsEOQ84x2eddxDu6_XqMv9MMlOBCMZ6ZlqOrT_E5fTcfEhAqF-MYKMAQ",
      "vivo": true
     },
     {
      "titulo": "1.6 - Estructura del agente: subagentes y skills",
      "duracion": "0001-01-01T00:08:07Z",
-     "token": "1ugkSQAQ2Rx6FEyH3dGTvI0sAZUC-qs8dj8c1ldZt3wsjpP7FHGk80DvpVSVoRZWRld23w82q0JDW-w1zZmNoACSievWxIUaeK4TppK4YgZ_-Y__7KZjpvkVCD-dkCC9kRom-w",
+     "token": "media:z9iF0Tn69Ln5psYzoN8RLTfSBc1KQ_GCS8B4xbJEfC_S2RR_9t8xIKRM5XoAHrnrD35JYSyP2Vs9yyvaAyvKK_hdggyIjeZLN_ChFnF25wPrmY-G116D82OELydvNVoHY4tm4g",
      "vivo": true
     }
    ]
@@ -57,31 +57,31 @@
     {
      "titulo": "2.1 - Instrucciones generales",
      "duracion": "0001-01-01T00:09:23Z",
-     "token": "fHMdu_KWrZxVYTAMzwtO_5MxFQAxTugi-P4s1EF9E4iSDi5RbZ1kXZ4fwp49YT5N6ZSJu_iHc7wGs43U3MTO9qs1f7iw5I541W7phSwmbYYFNboERBNYbFEKifXhNselKaWTsg",
+     "token": "media:jK0iKyG6v4qoNQQUm-Y-7ww6XV4TM2RG0R6roI0MJDCSWiURqkKLo8QlCZdsmDvpZNF3zaMpFxUc1IdoYqu46r4pVXXJi4VMwT16RHQ6SMBGa-bvdXBpgeg01G7wyTgp1jEX7g",
      "vivo": true
     },
     {
      "titulo": "2.2 - Herramientas (Tools) del agente: Creación",
      "duracion": "0001-01-01T00:09:58Z",
-     "token": "9rXIbN9QFIuSAzo_UtyQO6yjdr8DUurCEmUKrkrTBtucxJPHRf0VjYLs8L08omkW8VHXNmuUGJt70vWK0kxItEp7qy6jk2AvfQQUDtKNmA1e3Echu0xqUcc0pMATKocubdnVxQ",
+     "token": "media:YFPf59QowgamRrtl4CK7MOtup6xpa1V7ON86iiOvGoWYPi3z0Ye6eu6gGedFjRdDwHnskE3N3PsU4jh2fTculhxqCt80caarOekpIk6MDnDWv23RszPU4N_WFSep8Wuqcvq3ug",
      "vivo": true
     },
     {
      "titulo": "2.3 - Herramientas (Tools) del agente: Ejecución",
      "duracion": "0001-01-01T00:03:10Z",
-     "token": "54pSHyO3w4qY2BDCzX2lpTcwEq76qt3jr8bVbVQvPOms6Z4rnUhZCM7DnX-KVn0v8abjBmmcvMPxfMkKL6zxSscgzmFoX0f7OiZEmo40rG566s8WEcxhjSPibW_6N57aNnAHWQ",
+     "token": "media:KTEC587Pxrpjq_gGMUT7GuMAMYD9LrDAtu0r8AMRVzZ2gChMNRqNz2LcLyMBttOH2KnrXz891IJ60Qm9N4h0gxWi6PnOIZ4Vc1JPeqspkURlfDi-QmRRB0CGwI8_5DIRVQbk-Q",
      "vivo": true
     },
     {
      "titulo": "2.4 - Libreria de conexion a APIs externas",
      "duracion": "0001-01-01T00:06:42Z",
-     "token": "Ht20m_rgrh1VJcLYggDX7sdnHyPsEevfiSFTLTIqw4fkgY1wW8gO4mIW4GFx9TJte5Kck5fIsXXyJjHdLGnLibno7LPye9xg0QEETWvbOppN5UVtImApELwdKxZuQOO0LnUn-g",
+     "token": "media:ZNqYv0mFL_OWDuCeKReumxNh_dlUPE1sxKG20r5yqXwh3Za3PkeSn9e5Jio0h5lZPqgSBnAGkl65aORH-dwBjqzJyWuBWjdDCEuqG5enBwMvYrsKTbZ5rDQpRqKMJaEzIe3qmw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Subagentes independientes",
      "duracion": "0001-01-01T00:10:51Z",
-     "token": "_ZhNWfVzgdqVczOKEI-GIFUrzDO_z91YhZ6eGZ1bGsCUygqFY5rP01yIK5_DZGhj-oHpe5Mln7yPy61b8qebyK_iOYpGz_q4-dUt8w88c0aMDiFrB5rg6BZVkdhcEhE1HmzmrA",
+     "token": "media:6KaRyY5x0f5n8fKk_gzco1NoF-cBLZvN7RXK_l-KCwy2RzTywajYdXjjfbOfFhyIyeO2xAYRTtTRH-6KQ2f7QThm-g_Z8kj3EL1ieycIinShAnP-96nAGepGUcDEfF2N_cy1eQ",
      "vivo": true
     }
    ]
@@ -95,35 +95,36 @@
     {
      "titulo": "3.1 - Despliegue a producción",
      "duracion": "0001-01-01T00:07:37Z",
-     "token": "E2peHvdzLntlwwjJcORaq8NQ9-EXRAAsv5AAPJFGhQSimybm011vhmE4v8x55lhCBhTlQCXtJ_Km82CPLtdCNqWPM5RUkrwGmsQvKx6AGW1hp3ek7VkbOxx8dn4ovOFuKOfr2Q",
+     "token": "media:1DWajvhRWcLSnWY40rZa9zGDb6uBTveaQjttw4crQMh_dtDOPdH4YyYWOwVnrNvcXp8aSCBlqysmQ-JJDusBzKN7RQ1a0sR3zM5ALiXOaRpdba3Gki0sCzIm9rEM7IqCgg_sHg",
      "vivo": true
     },
     {
      "titulo": "3.2 - Conexión con Slack: Configuración inicial",
      "duracion": "0001-01-01T00:08:12Z",
-     "token": "r9vYYtqkKYTAxASw7PLt-lYAQNaIMalY3bxbklySVU-B6NYdVkqGsU3HjsWJ_aLoI7rJqy6Dx3NbOYluOKooYwKxLC5nl1moXgg1qiTyimBWAuyqvy1Xb3SsRWCGCsBQJXuLJw",
+     "token": "media:3xhAj-xgiofjSArr9Cl_EUt8UOVG7JU6a9NcgRypguPnCtD9S3u_W7cTotA2PVue1Yav5N8DsEeQHE82aSDFFQzUCNqQ-N3WmDdjcYgVOi03hEzItLs3MMUMuDQgSVN0WDgGGA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Conexión a Slack: Despliegue y prueba",
      "duracion": "0001-01-01T00:03:21Z",
-     "token": "mrWqtSf9awl6h41uWUm_cXYAuHflB5M7nVTNvHQmga4SyfrQsl6Szd8s8mcwxBye1OeMC8n1rscT4VvrqGAw7yBLPQX91YQoNQELJd6idzjRRiraZMtMSsTS4skbJAgA7K5SHQ",
+     "token": "media:C8UIGcKcFXUYuTuZVui8X-4SoVtflZZmOkKf39Q94DhxAJrNxDHzyOf7NLGHvHIeYB1gYPj2Q-o6tEqQFtZw6hX7lZgLjtxVDyaFwoaR69AK5P7C90pIhA16W742Yj-G8FtwMg",
      "vivo": true
     },
     {
      "titulo": "3.4 - Conexión con Telegram",
      "duracion": "0001-01-01T00:08:16Z",
-     "token": "u9ejrWlGrBmAP3hgo-WHhD29hQgdEUCqK1OgjTxv1JXVyw7xOcH18lREyBW4oE82Envg_rg4i637h5shyhG9UCggUjxK1a7hVbkgJjoM7oQPckAsENd_qVw4GKfPJwj2J488NQ",
+     "token": "media:o7VcBg887vI4CWYnQ6pmQBfoIcDvkR_tH2VdKGheuBWcboMf_vQzQi50_0On8r4hIjqEWC_w3oL4TWDp1L2dRnjbqjliBoht-Iwfkv0j4SJgOL3y9SZahJDDvB6JU_ZMee9l3w",
      "vivo": true
     },
     {
      "titulo": "3.5 - Configurando schedules en eve",
      "duracion": "0001-01-01T00:09:39Z",
-     "token": "ZX0llPuRcwc-rYp74kay9rIP0sQkpKOvkhdZu8O7Wqe9g5-JhZ7eueRJ3AkzueyF2cyFnI3C3YJ0MP4YMEIkaJ8NG7lkFBapXZZvmdtwS-DL3Lqxdwp_JOfLAKEoIJ49J8SMUA",
+     "token": "media:N9X92DJ5vseCcJnIE_xCktr7TZ_agi1hyMdvUHqZsqXFXn2rdQW8qYdOpOij4YGSRIsTEGRPTShSKFWml13QVx72ozcSy3rdg-EiRjDVxxhnK-EP2Hcg9alMkz5Q3Dx4QszOhQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-07-27T12:44:33.323492Z"
+ "creado": "2026-07-27T12:44:33.323492Z",
+ "pendiente": false
 }

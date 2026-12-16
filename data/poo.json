@@ -13,59 +13,60 @@
     {
      "titulo": "1.1 - Bienvenida al curso",
      "duracion": "0001-01-01T00:02:00Z",
-     "token": "rSjx7nlCL2phYXGkZ3UmY9Du9GQdgzE8U107Z87izEEzAco3KIrV2HzmPMc3pWuYiRWHJi-s2Ij-WavtiyG5VngATGF_iyHpD7x2I7pgasQhT_awbuanhrP5-0zcffKgZgm5",
+     "token": "media:_UC2ukoP-a_9QLnRgdJTfHBbpbI_ppWAes6hsaf0A_8EqqWATK4yzdnHGwIfsXC67ET8dm_K6Xbi3GiF6XfeE532NMWCRWI6l8gPRyGIxlvBXklkLwHSedW8fREOO4t-ga1d",
      "vivo": true
     },
     {
      "titulo": "1.2- ¿Qué es la programación orientada a objetos?",
      "duracion": "0001-01-01T00:09:53Z",
-     "token": "ijM0bFbKI6PGWYO3wR52XZCQD9xBADx6noHd31hBQTXmuu4vVaPdioAnGosULHqmiW0P5vzVQRoHID8p9zU_ZaQB6wOQQFISWBJauhBdaD792lap49GePMieemsApSXKafpx",
+     "token": "media:OCmxbI2E5cKYIZf-hPV0wMWjhwRwIFjAGNzk8F0t8dZS0Fnqi1NYILtHSOz7jC2YOjYQMevqkHmfZeT2grQd41vIPLyo55cJIUQmNMt0aYTE7bX8UJ4lfVRFJLZDs_T-xuhr",
      "vivo": true
     },
     {
      "titulo": "1.3- Clases. Parte 1",
      "duracion": "0001-01-01T00:07:23Z",
-     "token": "BbMuw_m4TRpha6ZJk0nP5oKcsR-S1yJyDt8hptUurL0XgHOsYYJXXi4W_6IAbX5dJJtxUNA1YaKqo0qy5KVhEEyhETNj2mwSUhyox4YJXYzEUVhG5VIzRuOCb4FRRfAYZVVz",
+     "token": "media:8z9d23XcI8OD6guAKh71eaUpX145HvWDwGATUivhyo2inAgVAhcIcqmhqki89dPFReHYdJXPAum9Y96fcd3oDL-N-ujw7-FA3X_-MqHPZ8jRi_JBeb1TVP5WqHz7s4_16lZa",
      "vivo": true
     },
     {
      "titulo": "1.4- Clases. Parte 2",
      "duracion": "0001-01-01T00:08:27Z",
-     "token": "qIHUWKuI1vAZFOYaHdAXPdIYJSl8kpepBtvXQAdhGuezD7fS8m2x8FKmW2u2RpACPxACZEiRoh1dpChbvY7DFre2o78L1kkG55-BHdGj7F4gsEqqzKlBWKAcCxUwhy-7qDPX",
+     "token": "media:K63NO2grx6GPZdT5XvhTchPgQnEdB0izs1DdPrIHsdGKXNf1dRP3_jsz02KKP4yM_cg_ddsfoVSYSVTwRhrAFjgVwCd8q4RCO5EZ0vkNEETj6jG9cDoyXzS14HsE0hL4s4SN",
      "vivo": true
     },
     {
      "titulo": "1.5- Objetos",
      "duracion": "0001-01-01T00:04:50Z",
-     "token": "ONUX4IgMCyOjB03Mv8in3aWwqKSKE9yU0s_PxfIsLOEsI6XONwXAI8DUbFKouA6UXaPvQ7pbRkVeCKx8R2CR6m7Xc2rqQ4NWhNhczODRKAkCmqm-tJUi1hOZDOWcHQgaFEBM",
+     "token": "media:h89cKJ6tBYKoga2hSXkiNNOffP7YfKIV5x2BKGDnHGzsoyzMmYItaPWhAts55Kq64rr89jb99D6QQpeS5HiqctHKDQKyeWY6inMzFuIiPMHZVhIrd-Cn_-ihXy7D9Mw_KgkS",
      "vivo": true
     },
     {
      "titulo": "1.6- Abstracción",
      "duracion": "0001-01-01T00:06:30Z",
-     "token": "NTPVVjjNekGPf6aD4G83eYWN27Z5PiPwTY5NwMYnm78vDPJo3XAJX9iqY15c43zSDqgdKz1h6aV8YXwy-Cw4VSm3I_d9yDymhZmiC-iAvScNeCqebvoSTwkdv71k7yFuo-Jd",
+     "token": "media:K7Vkbx0bkHx-TVAOW5q4UlpJPSRu12p8jRTPUHaCqBoLwcGMNmOy4xj1s-RM70J2VOL_2rDALrGw8n5Au_-qTeDJQmqUHOLX748d2qmcgxUQpMoVuKzYuvpYBoqENObknMgU",
      "vivo": true
     },
     {
      "titulo": "1.7- Herencia",
      "duracion": "0001-01-01T00:09:11Z",
-     "token": "CD-zEOalRfIAhqX0KxgKPPxbTkR7hj_BNPU2SEE1jRgXxzInaFpKC4X-Ut7WUuuCQf7SMk_47nTHNRQ8OyBv15w8GRf3l3X8dNa83xV3z9QvgX1kn1eK5GEHLrPUQVgDpcoq",
+     "token": "media:RYURQLoQ3j-TFUNFr-yEiZfVryhMU5EeVij99TCHqoMllcyJWp8se_s1dRI9-ndJhjg8Tq8RSxiaL0BFObHQ1Owo0zLgGsml0YShJD44WzajOltwDWOERm0M6YW0B_LB6nW0",
      "vivo": true
     },
     {
      "titulo": "1.8- Polimorfismo",
      "duracion": "0001-01-01T00:06:37Z",
-     "token": "02v7n0a-5iDMKKLBsmaQiODFcXLRhGmq5Ico6_EYhZhK1hSwiTFv4Ab9yZjgbW80kS7ouajx8poLW2md3K9V469FDM4MEEyQg4_HQb6l5b0PhcP3torpo2rHsq6LfWQj8nAL",
+     "token": "media:N9Nv9dZA_t3D0KuCxBiZU7UNeq3-U4upeYWimso0mJkSm-XHcutU1ezpoxIn466pqQSpIvGlgTVdu8zO_xRy3g5mWTt4Y5Y3RypigvF9HlDZ5vQMPM4tPoeVLuATeAQEiFvY",
      "vivo": true
     },
     {
      "titulo": "1.9- Encapsulación",
      "duracion": "0001-01-01T00:08:07Z",
-     "token": "yhhxmbtBovsnepuppmBkEnqIavHQw2rRoOgquC5XpaCBNkDhFKitOGgXBbO6ZKWEfCbJHFefII1g80GUjtYuEJFtSb3MxaAY-hUv2zsYoIbGbeLyvUaz39H88cPbr0dx8igE",
+     "token": "media:TgF7A2p_vWrY_xY4BJ2mzKmWQKcGEZs_kiCfu3t2kv3O9BenkZTgRAjWKSwWcF72qTgdDB5sIKtgRiIWN3YqhGvCoN9Qw9r8vXY1BtT-HpUX7bHd1zVyopObXAdinZ8jHLR2",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-06-06T18:17:47.99185Z"
+ "creado": "2023-06-06T18:17:47.99185Z",
+ "pendiente": false
 }

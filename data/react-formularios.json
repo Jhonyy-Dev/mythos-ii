@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Presentación",
      "duracion": "0001-01-01T00:01:13Z",
-     "token": "oY-9o8x2InHuqYjsL1-zrfs7paEH26ZpgUMuUYSe0anSYiIzzCjBDAUGsKT2mbyhdJS5itcTxuiqAlqqdc9qSBNwLJtICb2iTXXnN5Z1zDxw44QRP-37o5scmPWYfTwYFiI6_TdKU_ID_VYqRJGaeBg",
+     "token": "media:qdS9NnOmFiX8XvyzcAtm0EQT6h-Vv5OJoDWQ4anW_BP30rAqltZxDDM-uKSXA1MLrEPnqyEnKSydjkq95s3Km8OpliczlsmTRoCdUJjFvl9N9lHTunAk766PKEK_64d8mMOZRyGH6pJdVnfgwpotKBE",
      "vivo": true
     },
     {
      "titulo": "1.2 - JSX en campos de formularios",
      "duracion": "0001-01-01T00:20:20Z",
-     "token": "eWfq60Dro1LRwL89qQr9Td6Jt2G7XGzKIeHhHmKbqb5eejo3fwAO1hgUDHRWqTLnrBpXtR3s7Vg2UDl6mOVNG3JvPlqF1oZOufX9l0FyRbnEajqbmovJLEkwI8M49-rcywBmbOOUhjav_BaCcHO06PE",
+     "token": "media:W_7-XmhuxCg9GG7dSAy3vXjSaHoVW6Duj1MK7qxRa2zoFa65GlAtYcpVwTcTvdbB6Vfz-OXeGzfQFkH1mBIJFBZ8_fy2Lv4HOyXBInGChNjKKhi3aXN9WYcupallmN4GfQdMVl_olERBQmIAzQtaqxU",
      "vivo": true
     },
     {
      "titulo": "1.3 - Eventos en React",
      "duracion": "0001-01-01T00:12:27Z",
-     "token": "kzGDVkt0mq2fxHS_zElFTBLKe5lyTh_-kbidcv-GjSokEa-oj7gDPfTKVXgy30W03put4sqP_teJEVogh1TDSwIY9LCwhc1Aam6w9VK1XmqNaqSkC1TGbZE07kqMaZPx7ldTSrET3LSv24-F8w_5DhI",
+     "token": "media:9d_la5o3ZxX9FBoIXkdSMuGxXE1ajkJ58cDn0LslfqYkD-jeXVhSHWLwuYRmkWYG7cmb98TxBFokfPt2M4iBs33oQTPy0ASPqbUyuBbDXLm-mAHoxSjHXXvN5LR-OKdbIHuJUdqHoFSQKJ6QUTK1IRg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Uso del estado en eventos",
      "duracion": "0001-01-01T00:05:44Z",
-     "token": "hx54WjwFF0gDB1jiqrasg14dhj0QsNoCCGyjS906wMnulY2nr9jk1X9q8o7F6ejdkU6hEcKUu8WZCy7NmGyay-9KTfjpV5o05soiRbHqHF7UJFuG6SzlBsn4t7WujmAgf5P4kHnjVJkcDb9329_VNOM",
+     "token": "media:YHlvFTMjPbU6u6IUHwKVvufDPwVoDBwZNWfEfjv-eo4R1lbxQ9tGmEFYKWYQIiC475yc1JOdqQrEBSPJ5Zc8z-ajo8FaNjUJGp3gO2XmDujxYP2LiEbn2jrtwjyfbPd5xKJCCRtgE4SVuNZBecKOnO8",
      "vivo": true
     },
     {
      "titulo": "1.5 - Componentes controlados y no controlados",
      "duracion": "0001-01-01T00:10:38Z",
-     "token": "PSwRz7y2d_5kJDsyaiSTo-F1f-qLIFMASrexDlF7wLO_Gbfg81mgZyJKLD8FxSlFWwKozS2cTT9EkNQTL4lvx1DBv_XZOpJ4upz1GzZXEEYF1uKXdwX7Jf8fXzIZI284Vsj9jD4QRI5NGAhhO4t57aU",
+     "token": "media:WAyPHbTX0DuyKdQsnQWsG0LHDEHttZjkUJNuULg28jt_d19sMuq_QRrAT1y4JkJIUSv8PV41rPqhxpHoLC83otPnVYiIj3X9NNrtYgcVsY7leSJ4wX_IPePajw4qmtUWV6Wj_plxFA34wVEdW-6VhbE",
      "vivo": true
     },
     {
      "titulo": "1.6 - Ejercicio Login",
      "duracion": "0001-01-01T00:16:45Z",
-     "token": "dD59n_9plOTPti81DW45uVZ7TaZ9o8EwbGXaPmxjqSf0kHcba_xKv7ie_u_KMwIWGYbFUJd_VSpOk7GT-jN8crJEyakREuxL9taQl_paBQpVL5pCa2gZODQf1NEq7NzPFb4zuGJEuKXcQmtQ4yv4yNQ",
+     "token": "media:QSnwwvxgAkCSkztSReN_ohOnsLbLbyPQwDOj0k2dGKVjiQgMRlFa98g3Ev-b0DklA0DFYRZzcjfV3y1LAPJXDg9cct9FrnRxYmyQ3BERMDRv8h5vqUsqgOpEqyE5lSP4YUxm1YiMOwSQSH7ZeJ6PHQg",
      "vivo": true
     },
     {
      "titulo": "1.7 - Transformando componentes controlados",
      "duracion": "0001-01-01T00:06:09Z",
-     "token": "yCyvtco4VjIrdJr2HwaUhskqAFt9t3n1DgxRCT9iuhRRJXEAl1bU2ex1r33tF07xvarVwf2Wuwrpu5DbUQiFIevK6lcoE3bTwr1WiBk_IWSydvzNpvS-ykpTf5RMLkucfZWi83FI6swTdtQrPy2R8nQ",
+     "token": "media:2-O-DyE1gisBDGQMwMC1kLfqkCZs2NznxatqBtScX5m2akB25wDu_YQHSapyX3VUB5gYcwJaTQjPgIz0nCHKWYzXqj8ToLvEAdm2Q7nuUBIRMagM95ZSD9bcGx-Cxr_AR8SvY_E-waUtHgwMZwdGCfs",
      "vivo": true
     }
    ]
@@ -63,43 +63,43 @@
     {
      "titulo": "2.1 - Componentes reutilizables",
      "duracion": "0001-01-01T00:09:06Z",
-     "token": "czewKlDVOBt1rPust85whQ-wvhepUT7Do5kB4jkNp31W8ZJogMgTaZR3xIDy6oMu209VFlUkW4JFeAZyoYlXTZLnjCe-wvdDrTh2rP-GnU03vinxU9yH1JZ4QcXFQWdC8bKIfjhXskzyciVvRewI_DA",
+     "token": "media:0Rd_T2rE8GX6KBAkXqtzuRDaBAwPsheosnbtytApXTwNcN5huPteux-YCanhkPg41YzG58gmX2tvTx75VZ7sgdUyOqUny764zrKNL9qQguxAcqu78HBZqFl0UhWem9D8vyBJ4XgaxTQ2z1yQe25mnmQ",
      "vivo": true
     },
     {
      "titulo": "2.2 - Componentes estáticos",
      "duracion": "0001-01-01T00:03:50Z",
-     "token": "NrXeBrh1pPFOCgn9T1r4vcgiiMe_cBXYyGnA-6BvbrgSWZ09AjQ8A9WazVlyP0kUSgEMDMdRSIQUEqqL8zPqCObhyYO1Zqs0H752kzPHEeIrrpMFEc8dtnDT2AhwOwfaKnY-d4GpNzofZWUQ7krBvyM",
+     "token": "media:BiLkPi_EigqcZjQ8Wd5FGPk-dchl8_DPKWgZtWCTvozh4_rl2ynyHyYBAZm2UbWxTrbxXHdZzin_c2TVpN6KNFZfhuct2aNaeLgeDGC07w58HEdTTp2qE_r8TQTJuprPlqliKfLVV_x5SqhKW8sKiQQ",
      "vivo": true
     },
     {
      "titulo": "2.3 - Componentes con hijos y contenido ",
      "duracion": "0001-01-01T00:08:19Z",
-     "token": "wS63-DKqWATCr2NH0aMlKV8OmukvhsnS0K_UUydBt9NnykLvV8Qyr2GExSBY-84HHEQ5q2VGe_Q6qYk4QX1T7B9ox2u6KfyaX79xAnfsVNQvqCV4hTQnyS15Pk_bUuUIrPqU1EsBeqY4e27JwXQD3o4",
+     "token": "media:iTezYFfWbyB-DEiwEVbgo4GaRTblwTrYQx2POnuXsGKBsj_AV8gcjvqfnqKftbhNkT4PfNVP_n9WzEuzw1WJxOMGVdu-kZqjRsc8HuSct1S2JpUEcCLYvF3lU4_LGMlqNopZGe46OkSQ-J1nZHGyvlg",
      "vivo": true
     },
     {
      "titulo": "2.4 - Custom hooks para formularios",
      "duracion": "0001-01-01T00:09:56Z",
-     "token": "0uKDMyDhKthFWSFjaHRgUCq3MKMSBcQQ1bAdXRwoXLV8lY44uO4CFNErZqlFM6VcUyLI2ndKJx3oKKYOctywpxsKvimz0ZwMARoCFg4j8mH7s9cjle1FF3cKe3C0YIorAYFyxe4L7GwQ1uU6uk5lXD8",
+     "token": "media:jxmrpuECBm1KtjoGz9nwsekwjOh45yfMqVAmHrf4_fNgFD2LGi-VMV3gCFPu6MnoBtR-XtkcU2MGIaKsb6KDragdHAdJ4REx7fKBP8eFiRVQWY_zSdHj7trlS94DmDjickUd5ZrjEH8ZOr9uediPuoM",
      "vivo": true
     },
     {
      "titulo": "2.5 - React hook form",
      "duracion": "0001-01-01T00:10:23Z",
-     "token": "8fFjQPDjmYxMV4Ji9ZK200YqD2se_B8WtISz9B9Y3pFuC_vvfFzl6b1ETv11GbI0VCsNpUGofKSM43pgxgEd88kXyZJ6Td0AHco227EA03FBve-p62Fgq1ngZGs6aF8s0xfrYECHgF7Nfj_Koi_g18g",
+     "token": "media:k_Su3MunELJwaIEHgcrxdZsABuMzQB7kITUs19j_qkNSHdxNPerxmZUC4PHMA4NKKNTLx6EF5deMUQ8Tu036-xwEcgDK02lYNd6wUWx2DJJmTUOGby9LvL5ABgEiGLJ4OZNMjrc8vKJi2JEsumNLXiU",
      "vivo": true
     },
     {
      "titulo": "2.6- Validación de campos",
      "duracion": "0001-01-01T00:10:07Z",
-     "token": "K_FwtOo8uGUES9cmxF8-N4MZmOoQ3cSJprR2DCUEZXME49rNOntU94Bx6nG4LDPJpWz_h5Fmw3z8YJqGeSRbWZKsjIpRDugMVCrNM3vXZPRRQ5ko84M8vH9GJifEdua7_kkOiponfZtnY8Xf8TasR0o",
+     "token": "media:L-1qpf6e8NI7ym_DohCAVN9XbHGcT5KD9S-Rahbn-lJzo2kG7P9L_Ylf0d2rqSdvY7W0RqxOyuE3Cp8VBegtq_Vipnk80xY86SYuLNtcyu8k--VpGHW32-bseTN09zr-cX5lNawS-MJ_cFSXTokAd1Q",
      "vivo": true
     },
     {
      "titulo": "2.7 - Validación y manejo de errores",
      "duracion": "0001-01-01T00:05:50Z",
-     "token": "3Vuw_Wy65y6UWexcjtvbiUJfvVmYV7DO8GWW77oBb1HjsBB3S4uTuIqpUtoOQcBTeXunp6iOEI9G1Kk9XQFCzGu7zi7afIXTy6a73eSYxisN5Kw0T2NRKF7uHyZ6ap_HjLVmUux-1bPMeJk4ThLg74c",
+     "token": "media:EOfwoCZ1EiWFWtJsteJKPyBy1zmX4XM3L4qULrIHB3J4m-h9r1LhHqgfZn3gexfW3SwTb2GOCr4YEv9d1muHzrSpY9pDpff-FvAID3RyOJ8ku02ae6K2gF_FuYejCI6FrFQtKacy-Fuag9RFBpJq9dI",
      "vivo": true
     }
    ]
@@ -113,47 +113,48 @@
     {
      "titulo": "3.1 - JSON server y componentes adicionales",
      "duracion": "0001-01-01T00:14:26Z",
-     "token": "dJRKrjA5BvM8Y5MN7zJUWdURr2y-0BC6dRiahP0HHMueFF7vD1WwXEdXqbiR_9SFOUd3lRv4OiwkTvNFZZCWeRCD2HwdVxDWAO-gZx2Pb10gDQkackcTaHSZwtixlMPCrpUVn4cTKPTKn9pUIbpNiGE",
+     "token": "media:4T0u2msZurQwaGzngmHtdpPKSMlFrve72tiTjF-POUnpy7q42LXOwmrG5V31lKqd1Qpu7MS2J8EdnyVxV5wwuKLtt2Bh2G7kzLajodfXa_bqRuUp_x3ApGlkwhYgCaIpNezPvfMKwg995Nbi_ThgVj0",
      "vivo": true
     },
     {
      "titulo": "3.2 - Componente select",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "Sk4FisBQXhUX7Lde924aF2LaQSUxVK8LaBrKbUZ9VbiD-acAVCO_g_77hp_SA1VKON5Fr16BQ6Im8BGdGBnGN0s9Q7hQ4T_qph8hhL70hkUbEjb-yAquXVZ3U05BOwlE9VJ_ijQ_aWXJGzr4CbDbku4",
+     "token": "media:HESwnltM_D5Gt7wFq8VA4xsFXv19xupi7RpuS9owzWEBC2bdDVyWU4A-g9VFdiaK8NELa6MoCJ3ZsPon0TlOwngjhiglLRtijSHPMx-4k4zsbv7ENTzJiETS3W0ThwXcP3llfNz6QTI2Gq7zuu_AByA",
      "vivo": true
     },
     {
      "titulo": "3.3 - Componente field para el checkbox",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "0wSNgmUb043Dh4H83TubikAiU2mzjLsa88muLxbrbiPKUg2j9J9BvaRBkD3Em8mWt-Yj8LXx6zCPhXqHrUBMXLiCI-cX-hcxr3CX4Eb8fe2c9kJxfJiwEYsrGrkqMuzUUdsuA4lkt0C6THTw_CDF0nc",
+     "token": "media:LyKxnbzAe7oS09Fzpf9eNyRrWzYkn8pr9-PAZF34ToMY_jslBbV-x6hn1ghX7c37sQBvIRZ-22Za6VYSxXc2PSqT7cskMpTp5ad73kiaVcZBjX1ATxCjWqVTFxoqX_zw_h9THzhmayq5qf_CS4mgkug",
      "vivo": true
     },
     {
      "titulo": "3.4 - Envío de formulario",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "MI3nRsuwPxAbXwPsXGJKZEQBILi9tww4a79d-bwuN7LuYBkidbU9J7sIkfBhBCRssy5Qq-dkzt4ohIBElewrVsDMccew3xP9Opo_qW-ZGehgMuZii19Zzmsfe-qkRj41TllYd2g8CihtteZTJOFXFks",
+     "token": "media:kP6x8urhDIzImDQAPyJ5lYGmsQnoS_Uf7euioapZJy85BCUSD-NALhxk4HZ6sgsHOBTB911tgBT5KsjZjnHV6UhsRMy71-gwR86SmBtOiYUy92aWGQxgQJXlal4kCQ-Gihto-JPWn1cEwTEluX7QApY",
      "vivo": true
     },
     {
      "titulo": "3.5 - Fetch y método POST",
      "duracion": "0001-01-01T00:10:31Z",
-     "token": "poVBb8USdtCDeFGIwnfH4iQlXnitSZLxvi3G7QmpQO6F-fM6UE63Bhj8NuCvcUszXoaCW-2mA-NXZFJ69r9Brp7zBXiiM0GFDuwDNHwiRG-FuvW3o5NwxG0wt5yqgRIZs0nawU5D4UzcUxxKj500Am0",
+     "token": "media:iq-bp93hJxaliHDZ93nNe0hA2lE9nQKgJ1Whws1iILOQAjzolLENJdcVNq4KUcDOUXGZEe2h5RRLH8mgcnwk6JDpUB_0z18LK7z93VOccUeSGVmuPkSvcplZvLdrY_PPDw4uo_FTVkbRwafyj0N5IGU",
      "vivo": true
     },
     {
      "titulo": "3.6 - Fetch y método GET PATCH PUT ",
      "duracion": "0001-01-01T00:15:54Z",
-     "token": "WBy2hEQL1IufCl3F2g3-GntsdcultDsSBybMqgYDcQW1XAvuCe8Ao_eCUvU4m8muWW2b_g3SRAz1LVLioTFCbE_HRKcn3jC7PATkeGor2UamvdtTK5TJYto13UGSM78A-Xw6jEXs3Jb4aI_85E5LiiQ",
+     "token": "media:ckzFu1TUwSoCeWlbpCnegreyZsfdHTtQL7Dwho6fxi5-EYd7CiNlNZOTjRxIayt8-YRzAmjrt5FhjSk28CdjZVvyE74XH9eRxLlPimlI2mvpuwuKWQkbhn3T57Weba8_W2Gwhgru4NPl4PZQ06IQJHw",
      "vivo": true
     },
     {
      "titulo": "3.7 - Librerías adicionales para formularios",
      "duracion": "0001-01-01T00:07:43Z",
-     "token": "_1bZ2j4q942LGeAnyfTafq_c9bBEBCw4SFaN3vsCL5kTTj-2gj4QRUlGCup6tTzwc356WqzOOveb-MJ2Je_xQmnGdzbUjJrjh5leMlkEWmOh4yxlMqIV4ystt60t2PRO-D0llGF_7SVpXyfOfD8P0aQ",
+     "token": "media:JDtaob9DfTmGISP_CZoNyYws7Q2Afud8PB6x3LbS_FyheOsvg4fU5yFSeeseEx7i_hqTaUlvyAIzDig3hbsprRyihKX_N5ofbzKA8Nsi1Y1ClySjKSoAZm8-NeyK0jG0Tnxe4TAde0hNfI-13KtPaUY",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-08-18T19:17:33.028535Z"
+ "creado": "2021-08-18T19:17:33.028535Z",
+ "pendiente": false
 }

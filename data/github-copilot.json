@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Qué es Copilot, qué plan necesitas y cómo cuida tu código",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "1nsNLDFw5wD0IGohWp-zN0OsbMYY5YTRWgv3w__zWPjb22LXteTGZjfXb7JsU9J0knIacpNWIwldvKqZVTMj2kvMCuRXoVYD-KBsQXlvA4NalY4KEQZv1B4MZjZ2EiU6jkWCxwgxZUFTyjP3srZD",
+     "token": "media:84v7vtC47MksDj4lF1D36XX6ccecFox78RiNpJX4rrCGLO6l7JnDVOJq5PBcN7h6BB8OyGQtQOTRZrw6VNEtmxg56rpu6AsPBE3xadAeXWkOXuAjVDK5mExum8ikI5IC7IqqIT4oHxj3DwAcwyHF",
      "vivo": true
     },
     {
      "titulo": "1.2 - Instalación y primera configuración",
      "duracion": "0001-01-01T00:04:48Z",
-     "token": "rTyKf_XQ9ObWDgxGsY3AddoWG8RlvqQb-q1quZ_wHMKhFXMNdVDbnds39dERw5NO2K6hl-sW6XJbagPlauBv3gic55dfPfXRvcWipqvPTJ9r_5Nw9or8qTyPFgTukJ9uoEaU8JHlzf7TCeEhJYXz",
+     "token": "media:INceiQiGpC4T6BYxtX3cs61pAmzwtK1TOZexhHP5tJaUMBUompxFJt322ovYI3vpyEf08z_MUmQSNnnm-eGDSTeWieiAZGw7LLxJTlSPFAndI2H5Q9iW-8Q-wIwi_yFDgfKnRRQIpnFw9f2L7DGo",
      "vivo": true
     },
     {
      "titulo": "1.3 - Completions y NES ",
      "duracion": "0001-01-01T00:09:12Z",
-     "token": "St15TJCHViE6mpzxLXtA7NhaNXDqkZHq1e_3MxAnCDXnO-QmCxV65TqhE40-guRdoSVDO0FsJ_s_JMX0X11il8t5c-h8qrdO1QCu_zsIGsOxbHO-coBqPRQVKiA6KaEFwVBrvgsgmkm2AFAUywid",
+     "token": "media:qzlvwSCya2Im5YuqplcphAqnA6cPAlwK8X3qnqiZTy7CpCRA0ONV9eCa3YDaGpEuBLQNz8byfzmgMAhwJlRRi7i3vegBAHbdyoKJmvHI54nsxoy9cVjc-u3HHuyceS0aX3mgELWDY0a_wce6iftv",
      "vivo": true
     },
     {
      "titulo": "1.4 - Ask Mode",
      "duracion": "0001-01-01T00:05:48Z",
-     "token": "azzgFVNiLzn0ouIQH6QtD5Gg1TPnTO3hvYIqDiBzZHjoBG98aQ1r1vNWl1HLJXw3y4L4o0RVxB_DnIQD14mtjT3mN-0XEoguH3yZ5oM8no7wdnFjqFv1RA21Aw1kmVBR1QWBzi13LAkNfE-EyF_p",
+     "token": "media:7gjFyBcN6SWcnV42YNbNKDf_zYwkEvH9FfUhe7odHJjcZ-5o_Sc9gttkH40JFAej8huHmRivsZn58Mb7hcp_b9HIGa1DpPzyRXMjBotOL1C90lUL7uH7zgx0BA0Aenq1jAfSTJZstoBjyPtznjyf",
      "vivo": true
     },
     {
      "titulo": "1.5 - Copilot Spaces y Copilot Memory",
      "duracion": "0001-01-01T00:10:33Z",
-     "token": "1JHZTf8-zvi1iJOW2iTzoBfeGeEmIH36yX3k1UszWOr1MVR5gURtEpi4fD8gfA7IsoSzk4QOdil2EH9tdEHyW1YcgIBscBz_xMIEwiJxsGqN4nsy7ip1sF2fIJUyQcEPS_9SHy3l1bHKDE2fe_JE",
+     "token": "media:0ama7DYPEnKBJd34L-xqc2BHjWDZKkSzL9ha9ot-7tLocTG2RaGS5ZSiKdLB87Es9ZZqc7Uj8HBJ-oEdY3WCfbdj_x__f5rBfQ7j7vVdLVKvGr7Kj5oY17QA388mp5zvsDmwYSJWLUyp0ACIvBaV",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "3Owhh_L8od2w8xhIk9bWSR6-1eJJEtL9JgheZ-vNRhPgmucDBpnLV97NbqN8FMaD6iLcubRQ5v3Bu3tF-i3zUeg7tZ_YoBaBJnvfw9MneWmvUqHI24vtdAOZuL5GJf5uFPooWB3b6q1h909dA9s7",
+     "token": "media:8BjFX43yX-0x2kfm9q2g04b4vmmqP5qG86wyfAynS6pgIDeldAvvWj57SLXGj3250iyamulwP7324x2LoipIbxXDBrBax5UTM6Mj6l4e2zwxUwtUjvakku3-gk4XkgwhWJv12zGcIlmiEV11Cv2o",
      "vivo": true
     }
    ]
@@ -57,47 +57,48 @@
     {
      "titulo": "2.1 - Edit Mode y Agent Mode en acción",
      "duracion": "0001-01-01T00:10:51Z",
-     "token": "rOuci0o0hVJVC_FmH6DDJ3HV_J6SR_R-pM9FBIKATPUx8kQy1v0tik3YqJR8F3edolJL2zd-M_Ee7UFmQb58ayTTXmpVSvNkUPQQYCrmYTJcLT2oIykN2WrEBO6MIABG997HQP29KSh_fSZKbQA9",
+     "token": "media:t1664Kadjhyy5acAGQ_D57F1QbnUNt6oMBnHhaQ3tniIAL-_GNhrqPb86YYVZUcsSn4nPLwCqPIkGhze_dh9TCOKhyUNAVuCeqCuGwTwGptFpGBAfvMvgwIYKfAAYjo8YWph_VEr8FCsRnEeXY2P",
      "vivo": true
     },
     {
      "titulo": "2.2 - Plan Mode y custom chat modes",
      "duracion": "0001-01-01T00:08:10Z",
-     "token": "4LoEWWekfYpmkPMwQrxxLO7a3L6XqdblZoR0YuywHv6uAQ_7vaL7oYWBwErMr4iRsfwZf4IcNl6aR71gE-t_DLefm7xQQLvY46zwBACCDGN7VUnmp-zpcJNpmQU2fIbU3DnlMRatHrvOGH-5IeU9",
+     "token": "media:1VMG8OSL1WZhmXVzOQvp1MKe-prX1Q-bVnPTWq9Jrd00llstQST7sit-shVZ_AQw7PjCDyfmyAnyZYUtlrrBMBvAvUicJw_YI32FTFx_Y_jviMceesYe8Q2KhSqwORPZiT4G384FEElQnEkjZuvC",
      "vivo": true
     },
     {
      "titulo": "2.3 - Custom Instructions y MCP Servers locales",
      "duracion": "0001-01-01T00:08:51Z",
-     "token": "BZyS1BmHFOhV8j5Isn9D3nyDA16wW08PGR5tx87v5SqtHKiVN4IuMZpP_YrAaNy5wMcktDGBOe_VoeltVV-4ZrHzYOWTLuMOce6WKofEHmJsmPf8ouniPW_2eKuVc0tZrhVcQcdJ_Y4pmRU6gjnT",
+     "token": "media:2sUi0WWsQKoEpUnHZQWiEUeVuN284YP-jeeg17duIjZS9sI4cI1D44dPUPBlThEiXwu8ys3BJrW7elmzxggNxt6WnsneikUg1k6-4OppS6alNTKwIRrclfCfAMcsXTpnJ-TO8HXYFKqkfSsvTCHm",
      "vivo": true
     },
     {
      "titulo": "2.4 - GitHub Copilot CLI",
      "duracion": "0001-01-01T00:10:12Z",
-     "token": "fFqVHn0KoBzsOuqsIKdH-49Q301HxVGWDbXQJWwdMcfUIKCvwVOSjcuGkHy8uc6Xx-ZM3RAwVsprHhGuVPSeVMYHuTyyYMgBdFvfG1HAjoRKbtXvXoy-yskLpC3L5YfdbQfI1TvHt_aCdjJorX7j",
+     "token": "media:RikRlWWfEHr9ky6r7JU_jT27JyNAc7NcDrQfIrh8tcl7TY8gk2pq54GPxE4DwQHQDJshHBz9gRw5ydTKVcV48UrqsZlErIN1uTZ3S1OTqigZGOu0IxwBPdEJ79PlcViS9Xc4uM9Ntbx80SNXvsL2",
      "vivo": true
     },
     {
      "titulo": "2.5 - Cloud Agent en acción",
      "duracion": "0001-01-01T00:10:25Z",
-     "token": "uoYMPezIiqJUQibP1mCRGORuc6Vo2tbD4_Ro0I8kuUMDHJWL9bhnkYOi0CjiptRuArczEBqmcPy8qjI2mFDGls6EIjxB7BqBRNpKif6zoZbGAUWc97G-ERvbxA_73vKEr6jvs9bzaWS0slDWbgK6",
+     "token": "media:WGjBGsNqPdhkq5xr2DTJCbKxkj1Rzzai8l9o3T8ZIBS8noaLr6u8Cb3YXa2oN8H-Y6FT_cxsQajOdezbbhXFT5Nb-ce4VRRJLwrhTw3xPUosUp_iPtetQb7H1r0jweupHXd2uKof1CP-IuNX0cG6",
      "vivo": true
     },
     {
      "titulo": "2.6 - De issue a merge: Cloud Agent trabajando en GitHub",
      "duracion": "0001-01-01T00:07:04Z",
-     "token": "OFsakvmaqSwHHz4qSSq5V_Yy5qnZqA5LnYfm9NZFTxaSM1hL-B8lJCRU1NAQw0P0erqJwE60HCbyL8cRjQP_Gp1gmi78Gez1OyV657cXMELSnbIUq9aO7HWzqEBCS0XQyfq9eY7FuTDZuZMooHVa",
+     "token": "media:k2EaG3EQLI9DLY7z-dq94XCRtKKaCC7xqFa4XukHQzFf5cxQlMfqZ6NmTr7bZxGbFWzgNKjeKY3Okj_iBK40RBKSRykuXX1NPQw4IOK_4XHDetSoRc88SGFYXvm_UVmhkIH7vgZAXbTAtBFdBHE-",
      "vivo": true
     },
     {
      "titulo": "2.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:18Z",
-     "token": "PYuASXV5cJ0J4XBpvc8Fy7cbZY6Mrq0OYtvsmu41ZDqEm8oaAhBAFHuZA9O_Tgvuv2KmyWHU7p16Qm9x73PkunIkoT8D9D18whDu81BDYSRN6rEw8tOIFgYBtw98GQC_QZgIXo2zA9gVcMfTuRg3",
+     "token": "media:ZvJKBBLLBcqu3QqVGMA7JXxpJKwUdxOl0-xIu2S5YLb5s6-gDKjBuU5SwlPBu5bUf0PmnWb1wIjzm3ehpKQfYT8xhJGbRgFP7aQ7on5s1AsfdXhhP8qzetqprrRb8mQlpXak4rwluy9rX3DOvkb9",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-04-29T16:30:53.283635Z"
+ "creado": "2026-04-29T16:30:53.283635Z",
+ "pendiente": false
 }

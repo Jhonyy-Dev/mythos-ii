@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Introducción a la concurrencia con python",
      "duracion": "0001-01-01T00:05:47Z",
-     "token": "zEMkIgDLmJYa1mLhDJCOeVHdIgNqRVpQ94tsEURwjzJqhwaNNb_nqjnsDM_BDUo-oKDDv01wLE8-rNV4YyezuTNWkLqRgzmms5IV44EozJqZ88OEXoYISmXq6MLkNJIkbhXqGXR-nHWBcuWV7RIRtRj7",
+     "token": "media:4iLKxsse4Qc35yP2DAMGG-W-tDI1NbhDtOfP1tGr5YVkLIHahUf5ROgsoAGA42p28LfnauEmO4vFHZTpnlJ-GkLiaA06AAwMewqJwYEiZ0Kd_zWc7rSiTBW71HVyOnBddPnm1kG05FcIz-AEYtFs718S",
      "vivo": true
     },
     {
      "titulo": "1.2 - Creación de un thread en python",
      "duracion": "0001-01-01T00:09:51Z",
-     "token": "9_Qk5PNVpHVhJ9Z5e-b8nDM-hFf8m5b3W-J6uElAV68jNSOzcGMNqlMZsvyY7BDL74cgO5vrluduuN2hfaUIEVF2e0U9chOQJmP-pFBpFtDa3wzuXI25HiZHtwfYgTSZe0PgxGEQ8Px1GScDXRoeQC7I",
+     "token": "media:lwHI2KeXz0MalzW6VuNZVLHC5XmpW-f9jWz3uO5LIvh5VzD_7Z4D2T0H6qnFBJt66NCgkzHUJkiEHCWrqwaMg3PrQrE9Tcq-1hACfUAZMckgKxLWaOiM6OBfjjG_HCdxHrbAVK05-8DSqw4oND30EjwH",
      "vivo": true
     },
     {
      "titulo": "1.3 - Problemas de concurrencia: race condition",
      "duracion": "0001-01-01T00:06:40Z",
-     "token": "bD5zU-jneoW8C3M3vfTbm2XOODLbB1DBwEE60DxaqaoJ19Z4Yvc86SIwfNMJh0YM2vNmB84eh_eFnQkCqGwpx-4Uw3DXWrdjktNt-8bQ2H6YKCh3D6P9mdKI-s4Oko8zUZD4QcF2NhzUM8ejHFMTFiWv",
+     "token": "media:-G-_p6hriWrcnAwPre_lhoLSd6l3UsM-DVUaw1kHSTNDiKf7EHOSG2Cvu-8YDPL-ysUBgvfcGEyskobgo-lWWNgyyvjMrBFpxacrl1NJMAg-KNaZ5azyq17IVEatSY8x9kubIrTxCPoFJFUcxzq2IJJk",
      "vivo": true
     },
     {
      "titulo": "1.4 - Problemas de concurrencia: deadlock ",
      "duracion": "0001-01-01T00:06:04Z",
-     "token": "FjILEu9qYy5VPVfQ7r6VfhiVJCpI1eRN2EzpkStwkkMaebbn927w_iUWODm38aR6e-TUz5qOovkz3bTxCcMJUFfwMnz_26dkmHetekXGTEAr_w3L599_Z9BZssR4x3Cr9hKzDT9sG59iM8C-TEQvdtKg",
+     "token": "media:hIOOP5pjV9xkoEgLQGtg2X4f43OEhjxr6Ge40FnktdRWE1_oeNmqctdDdTx9BeDDi_bSjSMGyyJjUOND24YnGD4I8hx-DxL1NY9JEOu7M2FeCURxPvImlpDt63-H-UGqEUUr0n5G0DDa91G-_d90LZHf",
      "vivo": true
     },
     {
      "titulo": "1.5 - Problemas de concurrencia: livelock",
      "duracion": "0001-01-01T00:05:37Z",
-     "token": "oBKjpWNv_vAJq1ctwVMTNJefO5uLneWPgVa4x_FeKkBxme6UmRsR-X2FdOU9rCmdr0AarRygMpXF-xya6ztnYwYz9DopDnJ-WmQT1vcoqhrWjJcw0jAc4ebvOunHoOilZC6mFog1qXMn_vu_-0FjepDb",
+     "token": "media:CB2iTfRAeJTOQd69gy3F5AKro4RKqbJ-u9bpStwH7qp8stkbLZmHfObN4r8PpgR91TlQFSIXficjO5Gs-e-JoeIq6I_Q08QJRFJ8hnySdC7cTAxR0uMgUjAz55elPnH7NVsw3eLEOUGlKo4z_4f-tkaL",
      "vivo": true
     },
     {
      "titulo": "1.6 - Qué es el GIL de python",
      "duracion": "0001-01-01T00:07:46Z",
-     "token": "yMGUbEpLS7fe81-VkB-U-4yjHN7iQw3FhrdJQnLJsPb8XLUwMi9HRbVHVrd6wFoSbUbPDCe0HN99FdHoRUelkB8kJ5yjBPOqXIEqASWw1cKYyoZoa2yWwgQCxSzrKNIQc2voR9tMlgY9zWuDjV5WpDeB",
+     "token": "media:blot4kIRZXjob2zEwpvtKAtEih7d6xH1fgVhojwO3b0hpQVxGtFCVkn6PRmpRwa13IXUgdZccZv9LMnzzpg0Rlga4xkLdkbEtFl7h3oLX4XgpaaogsHhwcyOkHX8Jsi72I9PetBEyhJJnNJFQlT_aE_D",
      "vivo": true
     },
     {
      "titulo": "1.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:40Z",
-     "token": "7GHxGFal_kNObZPIPbRe-svvLBiCh0BrXLu2fL3b3h5mo7ZF2c41EOt3sZxlEv4xQ44iPqNkMITKu4vUJZpaO0sGJBijP4PsFxNPHosy-2IjIF80i9jXrgokqYu-8pEentVh3yEo03bwXPG6ISyIMhgR",
+     "token": "media:que0L0Fb-j6vNByF5NP_fLPOtONU-yuFzUydhQe5bEDcgWbuXInO6-pCG6X-DVek-NgzZy3pK0XbeQ-QqmsK2eINHtrGcK-iHIupIFYF1vadwAA9KlYHzhhKT5EYvzflhYIGZ-UtcUsbQCI_wv-7cdKg",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - Uso de callbacks en python",
      "duracion": "0001-01-01T00:07:35Z",
-     "token": "8fLxW4W1weK-0DJyGP2PihmXXN-KefCmAjzXAPvHZs-TVCoxbU3OTYrqBpjFmiP3nLJTFJdQ5O3sME9nwN0B-bvpEK2i4tZfd5Umanujrf2ptV8pSftjH9POSXpO5wBP10AALPvbyw73xH-2fdJry2e6",
+     "token": "media:5GN6uzFEAvVJkYG1DtSRpfamPBpdKTgWLuHey_tq10-0Uk5w_gKX0i_IVfomrt-Jur7Vc9m6lZq0qfVmSRckoFU-VJ4KwTFOMeDj5OjETnf2TmquyB9S-V932CMLfpIL6p9THTBDGeT2fhx_kRQe-RAE",
      "vivo": true
     },
     {
      "titulo": "2.2 - Uso de futuros",
      "duracion": "0001-01-01T00:04:26Z",
-     "token": "kGkkbeGeM37bTS7Uw1-UTwrQbssRYT2Rt1lPby4mPy8hNBSTkK8xFS0R89zvhoe5lao3vTBamIkPmehruPKGuOmtTzbSQeNR2yzYwYh9rP1ASEEjffoOjUw7Fz415nWz_CdbvEHMKzN6EB1BzmjMvvpj",
+     "token": "media:63rqYF0FDlQU-z6ZtaLSueYljiXiZhtWjVY_rEvWFK4Pr1varabpJJM2ek1Or1dERGs2lh92n6DIOLPVKFwWIo1KIASflcfsBXyuIM7D8Oci3QRhFnEG8uXjkNwR-dU5oTvzwxirUcOHD3i2uUXnXYok",
      "vivo": true
     },
     {
      "titulo": "2.3 - Uso de async en python",
      "duracion": "0001-01-01T00:05:34Z",
-     "token": "5QjxqLhB9LmE8mw9bZPaqXubeyoHgSJMkZl-LL4T-8utZMdlAnRGQKakekVXu0dIE0XWE3Fvls0XoIVMhvYSMw6DF009VlI8KJY74TuwPG81WAlvxdz4xhCMFodijSDSXce_vHx9Y4s5cgG1E6fgS8a2",
+     "token": "media:0SlucGIK01iz_QYwj4NkuD9Yge_jBZ-UcByOem29jx0ls-5qebeznbfO0GEpt_9-GdnJazf79r1YuAGI_2gcXmCFWyzLrSsEszPpEZeBDGhkq7Ldci2vc4zU2MtokJ90Zuti7ZAAVqQbf8Z8ci_7KqrN",
      "vivo": true
     },
     {
      "titulo": "2.4 - Uso  de queues y semaforos",
      "duracion": "0001-01-01T00:07:45Z",
-     "token": "rMQYLmf7JqHevNM9yW8yhcuwyZYSWaxShtWHGkQ4I9a38ABORCsG-CIeN-stJino2y5GpvsakBw8_OhCvUXjEA_LPOqcd-yIQ6dDNR7kz4p8iYH4IRQzGHA7g3di3uS801DdwphngH47_S9V5QIax_kO",
+     "token": "media:Pm4ZZqySHbMdRnoggy8pyopg4dbES5hkdxuETtFt1nEVVd886aEpp_k2Co9oMDrFbwr74WoY-fec7Fne6klQRX0adCRGTtyG2IjnGbNiYrnbLvBNgiLPCDwoCwm9tw3AZgtjDYoGXdhatUyPBJTEJDuG",
      "vivo": true
     },
     {
      "titulo": "2.5 - Casos comunes",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "VLnoAGAIX-O9ou8CLSw71DZdStvPpcwSj-o2Q12MFJHjIUX0pHfoW9cC4m8s7_vZYtYO9DOdirMRqJ-fAWRyDxXZETfJA3f08uBq9PhAEdY5Y3eDD9SwdhyFryxx7NMEwlX6NLb6n8J6RQhmbjj8Aql7",
+     "token": "media:ns3JlcFJsyWMDb2q3FLHZxQ8rfL7Z8fcRvfLhrGS6493tBGGkCjmhjhRERcqRbQm9XrNj5NH4Hc99QT2PsFFet2y4Q8UZTBT2lXrzJ0SlLQPbrlsVLOerv0cdLBLVJgAwNe0UM5p2G0L7IYKRq0sCCQz",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:38Z",
-     "token": "Jkpz6CryobziGcI73rmMVJbj56a-wTdRX-LjFdtmH9zb5ePybxXgNGrBmf4sNMEegekjw_hDGfofTTDNPs8zBhMkk_zUddn0lEyOMnGswitIMUjMaK3BrpoyDeH7WHMh1e5cd3iKkEWH4v8mP1VO7E8u",
+     "token": "media:Buswd1Y3Z3wNGPRzY6deB5ERvegb6i-TooqoNpvCL3SlFeuAp4MFLQkwYs2R_5v9Grj4P31cM4FGR-bwKZ9WSlOuWg4Zy4pt5nLnVWIAYK-mxmSdmNAhzrSexdGUlTPwduMppLRLZU_WEwNzWzvsVcF7",
      "vivo": true
     }
    ]
@@ -107,41 +107,42 @@
     {
      "titulo": "3.1 - Problemática a abordar en el poblado de datos de ofertas laborales",
      "duracion": "0001-01-01T00:06:54Z",
-     "token": "wfjr7gDMbjQeJCRNykjVj9oo-PqZb-sd77-7zmYRXCDalfW_IjAQBMK7HQWNDbJ6XFcCgQgRMkTyg93QanjPQUZCE9__dFnn5m1YEmRRr1oKQ-NmXTkl_-9cfLqdetXla_FO5o6NHm8KtY6P6oHMd-4M",
+     "token": "media:gLeTYrH_rcX02DaNI1g3g9QVHquiTvjOkOI2T1LQJrSatku3q7U_b6h-8ZDmqVjadl7lWZCueyzbr5doYEe8KzROheR9CNkDuMuwNLfO3AkON0PSSx2N1CTXGjo4rs4miTq5GN2wrqqfu-8YuOvMaqwj",
      "vivo": true
     },
     {
      "titulo": "3.2 - Creando proyecto base",
      "duracion": "0001-01-01T00:08:07Z",
-     "token": "i1ZaJvCiuqT4TWUeGFCMqYNn2apP2K-ph5AfdKiKmBb42px0KQATdFACGswhbB2AGaDGpmewxjBtF8EtqcIkwJ_h7f110HjmmbeRLCyjIpbOkm12giTio73LHqxJ-Z2Y6KhyTXU8FP2IaWJjp8PVohjF",
+     "token": "media:8h7g5-b9_wfXBdmMkWNgLl0q5KvYnhic8Gd4YfeMPrdUvVxWzvBDzMJP1NOYh4A8nod7OTegwon2jQSc-xoQTH0LXLjRIYSD2X7oIhklG4CoRrAYZCfbk7D2VhmEtQETKT7ZkChHIO7d-sxFab2_TwRm",
      "vivo": true
     },
     {
      "titulo": "3.3 - implementado tareas asíncronas",
      "duracion": "0001-01-01T00:05:17Z",
-     "token": "pab7mmGa8z--xSBomBkHGsosv8aCWMKTCW6EAxEJgLwcGUheTz6cN58TbWH2obahJ3xkicleJnwAneUHLIjJB7_aRdVB-bBsP5SAcDY0zgAwAkvddJL8xLPocAgVbqsQEMKyabcztFk85n-ssy6YtAJS",
+     "token": "media:pU6_W3eP_hrIxgrWQcwO7j6M5zHT8dBidgGJ_UTSqQY_yzZwxGHQTgoqPZmg3Nyi2WgJ52dl7n5hwb0HmXihXefJKGTCRUpGUBSsk5H6WGmfT5O4lk6bIznFzN6ky38touWvvmC9SOdh03fcSLmmmc_o",
      "vivo": true
     },
     {
      "titulo": "3.4 - Probando nuestro proyecto",
      "duracion": "0001-01-01T00:08:01Z",
-     "token": "zz3Z9z0FK50X1n8CPpQRt1tVPpBup8fcohicAfHGq1iyU4eHVOEtFYsaLeRCWSumRTqt_VI4Gj3srkuc7rIbHgLRyDadSW97jrkZPA8XYLQts5venELVEIpEVNWjtHJ5Um8LO8quFShjJD5Mm9hKdYm_",
+     "token": "media:xOLqXeP-D3JrV8txR29i_cSBZFAcTPNMurvf_3Wjn8w2xfoY2XYM50aib0QQeS2WhU1tBzQ242k3aHroCRrLnZZ5nvZWo2TNms2R2r0--eyt2HMlYyDwTp-cj4jWmpv_WM_cfkvs7ZwLODbwanUc5M9b",
      "vivo": true
     },
     {
      "titulo": "3.5 - Conclusiones finales",
      "duracion": "0001-01-01T00:05:36Z",
-     "token": "5lfFrDClaIF6bdY8pNu6qKI3a3COyNCIERPZ4Ry2_4bKb7KkCDriz0ypurUKQwt41pIRgWZT0A4g79nUetAp82ZVfclqsEYtcs_2OikGBOCFdFFVrgsphmsqI8rSmoK6DGxj5MpuD0WvI4sKgLD8mFKP",
+     "token": "media:BDLTN8fpRz4lk8JF3kK5_oX7v55XHr0iC2b8DryUKl_Yd5iIntnHbZygQ2HB5cDj1JTPEO29eaLkDUEfkM-xe_JTQGzHCLUtu0hSXKbAIJfM29apho4psVRUP_kwQHAme8WZiYGmnZa4oTxR9wByeT3R",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:09Z",
-     "token": "Zvo81ye4XJTrPgvulPgUsi4zFi1N1-Kj1CIBGCE4MQmiE7LB8qhnUcw0faysY8u4bomT5ZHEytVl9L-f-W5rEK9YRSbTj3b-erBUa1HbKF1mT7IUaAam6Qe-jWEnLe1dsraflVWTiUe1_2SlAfoStaRb",
+     "token": "media:yz03ropiO9XuwlsEXLBIHP_fMv83TtPdUlXQfgSigufasUU2m2TRalC778WCYdS6UCwHhJdsumRxVomb0BrJRq6oDGXMOcWa_LrXvBIVFwOlfXJix3TMXYVzZCMZ4-iPD0J2OFKf3qGP2q10xrnzf_A_",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2024-02-13T19:52:59.689911Z"
+ "creado": "2024-02-13T19:52:59.689911Z",
+ "pendiente": false
 }

@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Bienvenida y revisión de los requerimientos",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "Vrf8KoMsQE5K2P3EVHyFk5CNe_gRamuIDTS0Mij5zbJHcoHZHriEcRDekTmjGkPuPuc_NjJi21cVEn5rO6qdBhjGC0Z_6ogPj41NY3LR43wOc8YHsfn-XFXXMlpGu4lKZ7Nh_bT8qMM4yNeY",
+     "token": "media:8_OUym_ifDlDP0VfNZS-Fi11BcrfE3E1qkdnZTgaLP9ed499z_xiGR4sShXFlL5tj-KvARTYNMHEBWkK7gi9QYYbeiMkcaUvNBQA6I3Ag89iHmMc_fGiJRY4sfg4piyolGSEq41iOwtnqlKA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Arquitectura Hexagonal",
      "duracion": "0001-01-01T00:05:05Z",
-     "token": "x2kcgNsW3s4BSARKutsFIEovW-zjWovJEC8jZBUDurGg4zEhir952RiKyRkvjwyo-LpTLVdpa5i0DUHg5PO6_jFUAiQeHkgVEj1xr0ySDnbrI1B-oZYkQl60cvGZ3udmnlXaEQbazPUPtOos",
+     "token": "media:OgSe993Jo9v78gPKcZgejsV5_MyUbeDXBPHjO5OkZlLqDUxzlyf15JKyDdQ92r9ipHWFOl3dFcM1-ptyZSu-6LVJ7U1QHzsXijGt8MQtXBVET3f3BifOyewbQggejQBORVGv9rZDB77CU7AY",
      "vivo": true
     },
     {
      "titulo": "1.3 - Estructura",
      "duracion": "0001-01-01T00:04:50Z",
-     "token": "y8GGJPBbx2n1ATOwtbBx2hoBeuDxQ7Y-mg5vFo0KNcI9Eh90rlzrqTbA0MLRk3QhoViWVGZpuqHGuAVP5XMRsA4yNto8UjlybBp5umLyebFfGjJBles3ghnEFvq5hFzIRnR49kYsS_ry5luv",
+     "token": "media:0Hv_i7EdTgFzxBjMqz0SJg1_LujjITI_cLl9ugYqXf24ARHXVBOHAHCG5hxqDrG62dVZnU36ZXOSRgKnS3LXyEr04AoLYVM0bN13omYsHWtAFOpCwkxmIy_fxdtZ19z-dAYwvVAms1n4ZYSc",
      "vivo": true
     },
     {
      "titulo": "1.4 - Implementando el paquete User (Parte 1)",
      "duracion": "0001-01-01T00:20:30Z",
-     "token": "_ZmCo84p2kimw4lAM9JtS1GtcEXMJcY2n6RcFB3TktoBvbIi_moMJ8YTeERr0E0K6DD6it5565YpGC6WwnhvzLNR8Z0KqHLN3MkDkxDpdG-WvZxvj8mCkZTB4lP5uZ6ZmjibOCEopSvZrIvs",
+     "token": "media:tHAcns7mVxGZaEurFbwWz9SDGl75BoUbdrv-yaraHctK1w_-aYwjlMRngh1NDN0iikZWCGSvBVJL1ssdCADlYyVe0yi1IYKkZ2g7qMNzwQhz6_gYJfcke28kmOQRFwVW8OzTHIQQm4Ng7Wqv",
      "vivo": true
     },
     {
      "titulo": "1.5 -  Implementando el paquete User (Parte 2)",
      "duracion": "0001-01-01T00:11:41Z",
-     "token": "J-tUTCWXWVlww_ghthqMs1YXwrsNB83TNd7ShCptzCU724XqcZ3stCB8q8wKoNSAIl7asiw-tM2bplH49u-x2Wn7_oJlOlT-gLMi_GE-T5foDD_6yVwwPFYrG_YXd8gZHy36fDT0RlEgUiAu",
+     "token": "media:kRTy02bxxbe0Gbk2-O2ivzFBPPBRuI5mHzMi9jHOgCABZA2R2dxoc1bPAu2VxJYAlMryhi5F0FEyxQ7ZqSYVzJq0r9ldIdu3K5rODERdzs5OPMQKUZ7TYju6EtLfOtjjHCaVFcn-khFkVOtt",
      "vivo": true
     }
    ]
@@ -51,43 +51,43 @@
     {
      "titulo": "2.1 - Git y editorconfig",
      "duracion": "0001-01-01T00:09:29Z",
-     "token": "gKSHggcvJqq7LI7jwMz0_0GnPW_z1gbPK3sXG5hbxJgJYHy06fZEbA0gPpULVZQuFK8jsAWWJC7cma2cqB_lformSKaYZ5I0ZyyVFeeXZFMlurkyDb995KOGCAtdHccGYR296DjRvbqvW0NC",
+     "token": "media:9N6swHslR5aIJ4wbS3S8x6G-kcMGQyekaHhGkmLYEdaHLGbHkc41z4jnCjCdgTbrh5WgdsH_va2aTzyBp4mbo9Qm8yvEZTJ-w_A3fKztuj0DohAHzhq2l-lXpO15-M23j6fOiy79FBerxyZK",
      "vivo": true
     },
     {
      "titulo": "2.2 - Environment",
      "duracion": "0001-01-01T00:08:39Z",
-     "token": "jfwxRo80yMIbOeYdIRIFfWB3u5mItCNzcf73EvJ8t_MHDD2aDRKeDpoI660VZdUEZiIz5rZWWIKrx-yx4Ty0rnaNSj_V0LHJMutODkryK4xokF9aJMrjjSTKbSBswvDr6OgYJFuIz8T-DPbI",
+     "token": "media:AxEg699VqtksGTDX1IEN9ViSyJsEjVV17SbkTXu42aeYEm4q6b5-gApguhk5M78QtIUS0gFpOZf7nnnG7aPR7mDT39R4Ly9_9WVIgiIG_yCrDQ8XIO3kfjqmEqBAqseaUGQF4r_EptQ85ekm",
      "vivo": true
     },
     {
      "titulo": "2.3 - Base de datos",
      "duracion": "0001-01-01T00:09:14Z",
-     "token": "uIGacisJwZIiXmyGutHjKVKMWvK6etsv3xib0HtHyEheproF2YEiVsCe3mpBlN8emLYWQ5dh8QM3DoEEndzG-PQKIFojff1Ezf17Wm8P2gYv-f1tA_kwrgYQ_V7M9vYFByLl8aPmQIdewpjO",
+     "token": "media:ev886PFoof5D_t_t90-7uS4u9-wt9MFcGM72qPyB5VjBPxoiKunWJcp2VeRwJQnxTGJH-_-buutGzIDINJvgtI7IgN2wH-ioSkoBDD6pnyp-E8MycRZwITOjK9kUWx8Sf_yrELBp-V_Ijiog",
      "vivo": true
     },
     {
      "titulo": "2.4 - Error personalizado",
      "duracion": "0001-01-01T00:06:58Z",
-     "token": "Y0r3_dEs4cLPO99WgUYd8diAxqGKv-9fS0uMqoj9zt7dnDtsyo6LBq-UT5qSdVpFwdXpC1B5QRFBykf10msrsUprfi5PiggsTVVoqYzJN3nbZP1L8SwEmln3LwnWSuLjjUHPTEyx3hVBDNej",
+     "token": "media:VJwKRr_TbG9yIwqj6ykGlbvVRB2lc5Hmc0gZjnAnKKhKDcVg6y8MqoD0ACo6_Zfc1fxRckwpM0NYe_pvxIoSCU-5RghDJZVJBjZBfGJztlw_69nsln7-vwl-131DZMPuUoPBUp9u22H5VMEw",
      "vivo": true
     },
     {
      "titulo": "2.5 - Response",
      "duracion": "0001-01-01T00:11:58Z",
-     "token": "jPX-xNNDILQ0DoB2Ab5j096G6EBl9VULi6HBXwAYLk-OdNh2CoOT_66hof-UwQl1pFemhCnK8gW_LBAd3y2n6fPZj9DflRD1FwCTCBeyQTNeYdP7UQyQmpbaXnrhSP2Zf9hdrOMtevp6_agN",
+     "token": "media:3jeTR08F0QpMaUNbNBgWVhsEPDAWCi7Qter8GpN14XG0AobinPpMnFELoEyScznVSkzOwKNwaA4x5VDYKiih-19w_LzbcGYXPY0HVZDPLfViX_ocKGAnOlGzJev9X4BjY6jAM8WnQQ-8-8Sh",
      "vivo": true
     },
     {
      "titulo": "2.6 - Echo",
      "duracion": "0001-01-01T00:07:22Z",
-     "token": "IgEXkjt9a1zITpXTPJXAfiO_187MayhK7EoPEWWj4qGSQmDhUi8-YHlye1FXLqKkaxCPH5HbUeN1bFv2BVS5EVbvUNQ28q_NnzmEYwQngO9zCXNn6BSjaeuXuUpbp4Ax7Pna2NKN3eKeCHEC",
+     "token": "media:rIYZgH_OHP3VGAp0PY4F-TQRvCEF-A250crVsBCGP2o0u73bWBF2Ir_8ouewwW4xXbh4L0ETAtjD0cK3rBS8-G6qkbTQ_z6ElcXo-ScIA77CO3wbb3AF6alf7T4RSxHlStYAvc8Ao9wOoKnm",
      "vivo": true
     },
     {
      "titulo": "2.7 - Main.go",
      "duracion": "0001-01-01T00:06:53Z",
-     "token": "s2OqAdteVYmzTiWMyXYeVN3-R6KD_wSRI9x_WtdLMQrGr3BPbDB0nAqRhkeHhcmsRMZEFkjpzhe0J74z5SqVRyPY-I478HGtim35g6H7EjD5uh3pbvlc4bbKw-JdMQW_bJ9PHxcoO2Wt7XQk",
+     "token": "media:J7DVJCW9zGTudBe9nGlfFCUC4dovd8nXWh6zgwVEOyvNqw43oR3apnzOW_dTG4bnhGC6At9cfBkFyeTOWiZF7y9KoJ7aNkc6GuTkMd85YwVKMxRtliALJWu9f9WRZCE6zZIRqzV5jrPxoEvR",
      "vivo": true
     }
    ]
@@ -101,37 +101,37 @@
     {
      "titulo": "3.1 . Paquete Users",
      "duracion": "0001-01-01T00:09:46Z",
-     "token": "472KYkOoMEc4ezwXnj3LtVkpgXLbETNOKFuy6DsiHhrSjhknupmuIfyQ2_aP6wDcEPkhUIE6hhSqKzJYbyQta2HKRCq5j2ETbk5FQpPV2W3l4mI0nsCEK5xTqyC3RGnNEVlAlP827SeUWoYu",
+     "token": "media:ZZRuvQ4i7EEMujNu3fVnUHqBYBJXn2aZ057afQtzEPssIElY8jeQ0SRIERRbxS36BQWpjQNcP_HIiwKdy30wbqyZfhtI2U-gwDoh-jWT9O3MpbhqGaZRr7g2kz_fYoRRKKP1mbjHSECtgRhz",
      "vivo": true
     },
     {
      "titulo": "3.2 - Implementación de Rutas",
      "duracion": "0001-01-01T00:10:42Z",
-     "token": "5Bop8Rljj2bUfVcuiq4p8sT5lYUPmi8d8zlWjDqemaKVdkYK65fx7fa5obghQGwfqV6bNIYlgwWQ7HjF-NQKMyAZSO9bCD5zCVzQFBeJ-Twx2DiUaqFLKXomk-8Z3f_PL-IxImUylOb3BX4S",
+     "token": "media:mm4emNAPvVN0tBjGJ2NQrDfVrbGXpNmLbaUrHFUmFOuNwsi0FJuiCepY6Ng4QGACJVQeUzeLhR2dc9EbKS_3lUMf_E0m6CejY-dswV92rAR-DphKwbgQvxTX_qS1gDaYl9qFWUv_gpvVIdox",
      "vivo": true
     },
     {
      "titulo": "3.3 - SQL Builder",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "n-sFt6h-zcLSxja3MOLDhMFj05ltoLpgbaQ9o-xbv3GSvcN-fKh3uRwwdykQEyzl8GPe7PjCYFak4TwyGQUd9NEtdZZs6AvbZm9vCNObPHl5oJ8W_ys1kKsBBWXHQQ5KfIZLiglSCQBqYwS9",
+     "token": "media:aPH_kr_xlk7cTlvL48IJu7rFJViZYNlpNNUbZt2VU3tZ8bGztVBfBuXaZB0Guv3wQKf3Cops7xdkgzf_HsGoeXLU1t3dkkNgLORE03gz-RqG5E9fqeenxOJETvq0t4YNiyr0tucEcBcIvVOw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Paquete Products",
      "duracion": "0001-01-01T00:12:06Z",
-     "token": "sVjjorCuvhARIvhdVNsqAgk5X00i7NmzaRhwDnEyLLPjsF1S0K2s6vUY38YvzfKE_B4bnP4qZ3GM-UR2w6NO8U2BJ5I-9O7PZuoLy-B104F3sQbFWSaFJuo9zXRJAn3P7IxGCxr1dB9ehxMT",
+     "token": "media:KCkw9zt7UO62dWTIwGAlOZ_GHh5uwr9pteXUiFKF1NCcF6TNjzaVxxmZW4EvaJmewZFiZocVKGfRFj-NdK8pJzXjqMB12WDJabv9dTcs-AQ3DHH77LhKqZvrSDSeAWy3L2NpKge4ccTOcSo5",
      "vivo": true
     },
     {
      "titulo": "3.5 - Paquete Purchase Orders",
      "duracion": "0001-01-01T00:10:41Z",
-     "token": "rSBNOBvZZ6pHfGYRJGPBXRfBFmMqU1Do9hbXn85CRXZ2eFS_Wndh-7laANsMuTmrDR61BDv2H6WK8sHxdaDs5an4pxEGHuv2bTuK-G5F_uBElU-o4iAn1vvbz-ZSHFZlwMsAD98FHtwmUWrC",
+     "token": "media:fzPjL0gb3vaZmbeoyt2KMnTG8GQrQvhPJ-G_SmM4r2j_F0Nj97zc4TLy22s5s-Gt6KP3oeelhvInqMSgveUrXij21A4XhTg7RBf3dOqOfz0KbYfDNPDiskacmiOy4btneST7_wsn3Trd9xI6",
      "vivo": true
     },
     {
      "titulo": "3.6 - Paquete Invoices",
      "duracion": "0001-01-01T00:15:24Z",
-     "token": "W72YV1E4ZWvOi-MAG7rYzrVFtPXGLwmE20hphBjd_VwJFweMIrBpZWwInMZ_oEWnAYh8Gs5H3er53Vwwmv79xCNPAx84f2yf81YlfgpdpV7lW3dASFLZb_GOji3L-yEa4wz15XUDjdPBkopS",
+     "token": "media:DVCUiqZJ7k9pISQRQ0jckum0YEFVZVD_VBrEUxXhnqzH5LElAaDQcxZj0x9VmypzfqvRMEpe7RNjmlk-cs4-7oaK2ejhsNfQhPGztgSvqI_upSDHEefq146drKYENURPEvlEuWPG7au_Q4_h",
      "vivo": true
     }
    ]
@@ -145,31 +145,31 @@
     {
      "titulo": "4.1 - Rutas",
      "duracion": "0001-01-01T00:06:05Z",
-     "token": "MQvtvt9DUqjSYX7-UhJfRFl4nJTgze_5N3yuuJbBK245gtkuP28JjsrpFaODaJq9bpQCCfMQkRzm4GSIJ_XY2y1BDgK4hxawVctp5ZNfBHbXVU8i8zHvh-IWbTkFGQPYu078ynY98SV_6NTM",
+     "token": "media:o9dtNnYBz5Pj-mZFiBm-UKAz0-pPmhCqcpcljb9hFys_McVdrecDzJnZfnTXV99V66XR3QTg3CT-0BAESpGHfC6WOtbMO3pKCiUa50Q7DI92g4MkF6OmzKF5f-wk-jOrp0XeRTQGlG55OHZY",
      "vivo": true
     },
     {
      "titulo": "4.2 - Migrations",
      "duracion": "0001-01-01T00:07:16Z",
-     "token": "LXZci80MrSu1J9eY-BheZ9mokAIUGQ-UxwXoF_7tUJSQFEJEjGLxlpk7NPO_FkxDdk-vpOvi2mWDH_EmPlUYmGSnlXmLm7ItDRjckFqN0EZiIY0MXpgYwydfeo6TiEOxpKV2DJqK131XgGn5",
+     "token": "media:ORWhaFiQWXElWucMWVf_Xd6xS6fWJ-Lm_ynLO2qaUW7AHiRa3cEJxI2vRTXs-jCZFF4yzmM3BWMAJ4iHrTWqMU6uXlMV48YoSOSrZ-RZiJaz0jkEtPxD9zutjU11BmjKUxfbH7MA9_whM2nh",
      "vivo": true
     },
     {
      "titulo": "4.3 - Pruebas Postman",
      "duracion": "0001-01-01T00:14:44Z",
-     "token": "K_zWhs2Z5bFuyHxQL7wwIsIc40IDtlym6oLefmhdIR0Jn21QhxpWoC-4yG3sr5Q5j6eEJxyAN_2DaPAWyXtbrXU0DdLgv3CN8Ks2n4QhoTfzHIg0dLTn6gdgWIuFmQDtECleS3R1HQmc2pqw",
+     "token": "media:sPKxrQXeq4oKuR5rdDLslhop6mOxn1tJyyX91oAtBGNJogFAh_0OinPGMY5mwKb_3HgUTfamA2r5aGUsit0OJZdNOTYPIi2o2ExaKQGCbasSw8XyvhcZKRpt4iQHXC_qqX77nPDasxIDd42x",
      "vivo": true
     },
     {
      "titulo": "4.4 - Login y JWT",
      "duracion": "0001-01-01T00:17:49Z",
-     "token": "1B2xO7uVqUqE24Y3EdvEILmV-r282rc4Bd7ZhdIVlrIxaUwtCi98GK1DTyc_qrh-MDi0t9LB8g3ZgI_whBb9QoqqgcY4mXM525OjwUOIUtg33KWijA5Li85EgLdpRvcoz7Cc0UWf9n6ulCNk",
+     "token": "media:FwrkxwIQS9b8oHoDtewt9_9xeg5os2R-3xRjKVR9JNA2k5A_p5QiBXznHQq3Noj_B5GYbhFhM1jZ7quUOQJkMK1rvKWX7HXTaPvAcf730wzC6n5nkHrATVyDjR20-80W9-kqFdu4FWJ1cDOi",
      "vivo": true
     },
     {
      "titulo": "4.5 - Autenticación y Autorización",
      "duracion": "0001-01-01T00:17:19Z",
-     "token": "6I717wxFyeC6OL44DEGaYb1plaA9Efav6ZfW7Et4Ix50Dp-rDHoOveGH3VC-Qa-4Xf6Q31I16Dl44_LLInBXgDENz-R32G8kh1QvXe_Y9cbSnqbl6BqcA02cQQgczcbgLF2egky62LHRJoSF",
+     "token": "media:0wlFwsqJv3ZStfTIUcsrQZLntrTurgmKxx7OsAaOEYk9eSKnHeWoiiHEW-SaLYZfrWyssCxaGDGG4hxpc8VeHXv5sWA1Cj2dJm-ewczLmuIWBM_o4eh6kzj0KgcCklkUCDXn4aFDawopfYNc",
      "vivo": true
     }
    ]
@@ -183,31 +183,31 @@
     {
      "titulo": "5.1 - Configuración PayPal",
      "duracion": "0001-01-01T00:13:58Z",
-     "token": "aQtM_RpulDsO2NYdFPxNgNIUsP6S6b2M7xdl1rjfc0LRLUYvUvS8t1g--l3vi2cykQB9P0t71f1fq0cSQZo7CJ6t3JfPmhu_HmO5QpiS8ec7umryCXBfyzXVEJ2875Wf17pPulY71FhwvsHv",
+     "token": "media:JP5r8w9QWZhRjMvLIyfNAHf22ahkQYLXuZnBdw23HouDJFQ4Q0X4qDmg7RQ9Gn42AxDTTmCNHplZerEebcTOQrAJBlu_EJqai8j7N4L9gzl5vgz1-EPEMFqRk29IoxjammB7X5sKP6yUajIi",
      "vivo": true
     },
     {
      "titulo": "5.2 - Webhook",
      "duracion": "0001-01-01T00:07:29Z",
-     "token": "x9ece3x58i3o9arno8S-I_48UzqRHolcIAW_vYvq3vIajgfJfDgMMGl06b9h2TcyWG67p7NQ6ntcYKjvyktVGMPuoDzALz2aqlfNBKXz0LhFiRlJ-yZ-Eu-TX5PkJS4NZHf1zAGKJOtDXhXj",
+     "token": "media:RDVVW636Z0o1_8--cYZaiDoxWZlhWey3ykeuQMi9TLUxjdpCE_fQV1r-D0i6l2Tmkn8x7Ar_7qV566IWKl1OBBuXuFiZvS_VX9ziwA-hEvLN-y_lUGMeOzf540HGqQ-hjN6OYsxo6r92R5z0",
      "vivo": true
     },
     {
      "titulo": "5.3 - Paquete PayPal",
      "duracion": "0001-01-01T00:15:02Z",
-     "token": "kC2_t6Hsx-KM1BinZzAsKThnz_jx7Tt0Q_1b8MIs52wO24-BztmoHKieMyuC7K06k-dM89a6T4iKel5EpKNLh9BHufUUE9RBF61sE-EPGW6-qWZ4njGmSn8rvmDwlUJkdrTC_oyXrpARh2Nh",
+     "token": "media:TiEoCLTQS-5AywI2V7jFdXX81oN4eYQ4GzLc2rgJJqB7ELFmwJWp3JnbAm1sthbvgaYq73i-aPmie6gCN_mLSB9ZECFr-9XAyxKhybWhdzMzvdcZpBiQYLYlBk5rxv4hve_Hl7ttGXPSI6rm",
      "vivo": true
     },
     {
      "titulo": "5.4 - Pruebas PayPal",
      "duracion": "0001-01-01T00:17:02Z",
-     "token": "32ZUFjhnv3Arz5x5V-7qsFZascle7opn3OIbNkdJWbZKQesUX_gj5YhCCZw_ZIQO26aOv-lTb2e728IRiP1nBEFa81v5amijhxIHNjcQg9QtfBkRE560h2nkkXWKGx7Qu2HhPRl2gLXLnJ2h",
+     "token": "media:Su0g38o-_JomJ9f0hbpJiArgAUTGqTTBVhf4E-RYVq7FNWXK9iA9dihjVPXARojkxI5qqiiTOgvE9BE3CH_NI2ul-xr9GDnguSL8Kal5txh8jeFTtVMWfQZ9ubmlpobgLJnz_sNmXoXdWpFy",
      "vivo": true
     },
     {
      "titulo": "5.5 - Informe de Ventas",
      "duracion": "0001-01-01T00:12:12Z",
-     "token": "Bx6CpYmfQkLEZF6NYziuLXmJ2c8lH7ot_h2M1ceBwf3qvMmOOaZJ-eIriR5fPtVWpG1giF0dB-MJRspuQL1Sko7TePkIRIHsyRLxS6EEZj0We5igxPiKFwj0QD5IAkQXOSfhzmq1_n1toaT_",
+     "token": "media:79N5h1_Vnql_MDNjRDGLAFcV9f1oDvUPbBXlylnhvPFH7rOqeKn59ccwpEFAfupYYjn7BqeGnonrQlusun0ryf7VB_Mi_kvwEoKYJ-CIUBOxld0ZYHxuVI3z-8zks0Q0-wEXXNaRJTFyeT1a",
      "vivo": true
     }
    ]
@@ -221,23 +221,24 @@
     {
      "titulo": "6.1 - Configuración Digital Ocean",
      "duracion": "0001-01-01T00:13:15Z",
-     "token": "u4K4qXqWkqKxTW5CdNNUn4PpAH4p0F4YpY2Ihx9AfXT3U2AobGsvLtrcO32Ov4755mSfzzPqlkud9KfBK9jcJ9KFSuLjOH6Lrx5-qIg08mHR9o7_IBbgNR6RPPNYwRaak-4g4s31EBMVVAfU",
+     "token": "media:imVhJ89km00a_-3hCLYlXCCf0rbnbSBQJvvshd4pp4XwKVfZbCrckx7vcc8hjpQln-BgoIpG59PGkmvp0rKrueWbAq8KCtlvKfjKYCwxz4YW4JkStNBlRwK8lUOasne8HrN7Fe7drZOa4_-1",
      "vivo": true
     },
     {
      "titulo": "6.2 - Add configuration",
      "duracion": "0001-01-01T00:13:32Z",
-     "token": "WQxhJi7_W8UvNoMFMz7kEWtGE4bg5wEIUKnYdAZRnlLLXOLqbdwQ8q5oQy19xp4q3sjdOua-OmQFqQZQ30qkRkmxADNQG1vlL-NbhDiDvfAxcMAsvLG5YAFHg36xrknU30vQ-dsahvF5msjh",
+     "token": "media:yCQgNjMOnWiqKcsYhZfSwdcpuaK0w9InOvIKKy5R_dR1HzOrVYsly5_RLG_855BRuDKecNXtgKJImVq4RTx1abs70wcWc05jAMZWVeIXZaHEq0tXidyEMO14J8R5NlnXyiTzWPY7b835gORf",
      "vivo": true
     },
     {
      "titulo": "6.3 - Subir app",
      "duracion": "0001-01-01T00:18:50Z",
-     "token": "3cO3vNxU58zxfDPjXswxTJS8rbxF3n21Q73d6OV7_LrG--2jSJfacEdbt-M-3Ep-QUaXlgAppdago_jD6Y-Q6y9tGzoW8bA1JgOL5wNJzyVXcGoCXpQL6L9iFPV9nnxX3qLd57q0B9ki1b_4",
+     "token": "media:Uw2LJGtppr9JZvSYs6vDq6eyV--fteocDrvIZxlII4kJabSI97Hp-Y5j28gsitc0Bw07dFtE9p3NKfTNpZFD4M0-tVRIYrOHoxoVhYKJoo2MuIKBRixhR44HAYKjrBkR4rzfz77T5YmXpXJN",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-09-14T16:08:57.146955Z"
+ "creado": "2022-09-14T16:08:57.146955Z",
+ "pendiente": false
 }

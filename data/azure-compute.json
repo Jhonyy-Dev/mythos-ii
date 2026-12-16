@@ -13,61 +13,61 @@
     {
      "titulo": "1.1 - Introducción al curso",
      "duracion": "0001-01-01T00:02:39Z",
-     "token": "givyrkRdLtheLldH1NswlF6X8ScfVjf5PzOxvLvEdHekfJYzbSJboAMHGCiA_eXXWP2HrYf4NmV4FaU6ACdFiyloXue42riIiTeBHYk3oKwpYpEz3pZ2T_NETkjsgO7d4ec74797MuDzRekMnA",
+     "token": "media:N3kIqiRhH1n4W4m0i6XG7CZt_flshMocjiPJmbkRtjIOkyLv_dkJ7cnV1dd2Nwiq0oKPo9IYsu9R0PPltXBZLGqG2oB0qc71gMW4N71GmSNY6hNaf6VbSNODizpZJuvld39JVfM7Vw0W3RbeEw",
      "vivo": true
     },
     {
      "titulo": "1.2 - Introducción a Máquinas Virtuales",
      "duracion": "0001-01-01T00:11:53Z",
-     "token": "EZAATPqaLpWMD7D4yaaPSV4T3gT6342bfclHFkPSOb-tR1wsYrT7QKYKnVEu9FxEhbtEKE21vUFsHeOI9ziXwkAolHfR2QC1whR8o4cZXsU3wDR_pLCL-0WCO266wwtzmoq8i9zqAQ2J_XFc_Q",
+     "token": "media:J8KmVrpLgbNlJ7Z4M5-h5jtjVEZfU1MnYutvi-AtU9we-Q2EmpCInN5EafDwtnm4k37ByaACBZEN6qUPGRKHKUARXtStJT9xcmbnDHmyUDof2voNyYtc3cG0NQioRBXtaQJ_op1wya-qPtizVA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creando una VM desde el portal",
      "duracion": "0001-01-01T00:08:17Z",
-     "token": "aR8d7LTf3Irh8VuT-wY19BDkJaGLKhCv1aXnWjGVTt-7ctaxnFZlTON2nCFvMJ32il0puR7ND3mQOWTqI-K9i89qEueDZM-Tiwi0OKvYkts8gljb5APueq4f9MRAw4GwP_Y5YeiZ_8d5nEEmAg",
+     "token": "media:ZAp_GVZ75nuD5XmZNtQMLS1tX6ywH3kzfpI5rZttnH6beXPgbYL6tlJNMwhPwkzkR0wvLL5lbDZrOsDc7tkE-bsl4NVZXR7srU-igS2kXjpYHw94X3EPKOvYpt3fOVsE05_qrVdekopQgLj68w",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creando una VM con PowerShell",
      "duracion": "0001-01-01T00:09:18Z",
-     "token": "xD3Aoc4b_DtTRgPY4sB2hb12CPXi430fPmjPuotQO9M96trzYUX-vbKeXKEKvx12gEVsBt3_y5J6igGNgR2ZU-z1D0NH9xBatbHcHvyOWPml7s8f-klR2htcxygDkynV6Pbpy9GuL99OFIDCvQ",
+     "token": "media:IwzHEyNRL9m9UutCDlPRogyHcUd0BPiYz08gXEu_YY5VFEA2S85bpjjfN7YMOiu6Fckm_knqaiNngWFSpe-GnRB1jcVkGQ2PvGnEfaUuYo93aHi4qxUM0G2lwCuQ5ZPE88Pst458rpW5Q4oIzQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Creando una VM con Azure CLI",
      "duracion": "0001-01-01T00:06:52Z",
-     "token": "8FR710WOzVYNgrlXOVLT1Oss2KbZtDKZ05GVDbhhVB6-aBvhA0Ti9RbfY0M8MgkUw66bFa5wmK1Nu5mVE_hCtFn6Q6Y0pVa6YvQw6djIyXtWXlqVOvpM65BdUCSLUhhAWe7ZYJTrmC3wQzP_aQ",
+     "token": "media:CR7_XQdUT6fpyORsRPSrP8Zo7dtzaGkqnRmsSVu1RPb5auT6nr2XEK--VAI2T0wBuGWBvHu-WL-MejbvfnqisEfkeLY5SLeGT2go0Pz5F5jKsEgwWfVkmgQfgsj2sSBjyE3eufR_EjMAg0UmEg",
      "vivo": true
     },
     {
      "titulo": "1.6 - Creando una VM con ARM Templates",
      "duracion": "0001-01-01T00:11:51Z",
-     "token": "Vs-dwLx4sRzhJPftUq6EIXB1oRKooCerA36N1wwKtJesblESGSWUCGOYbrSmvIhlkH5_JWg8PLc2nSiK4fyrG6wMXovxa4H9pMYjpvhw3lIeKT2FR2u8ty1xSgWXtEibKX2BzqeB4HRlwnVD7Q",
+     "token": "media:Cr-Knyd14D9yMhDpDMzblpO4KV5WjBhL-DxinDNJ_VFJa7hk39SNpR6D2YkrecWWX1i-PaeDBgUdfVPpKIND4GoyxIl8O_SgQIKAzzzvt8r6pGuU0qlLDr6UygXVqtEYEhoSYMuQGxo8PzA_7Q",
      "vivo": true
     },
     {
      "titulo": "1.7 - Conectándonos a nuestra VM",
      "duracion": "0001-01-01T00:05:01Z",
-     "token": "KKQxSNbL5VmLXw7qhHEbV3c13i9GDaQnSh_yht2nkMNXhXaMwp3hiaHpHuw8sTWqO_8I3W5YpWW0FRSl7PPhnsEBvIEC6BQmSrF0Tt0sB0Oqb8IItBWRNY1czMlOHLoL3lcI0ElR5cMTf5Naqw",
+     "token": "media:4-Hh2jpgdi9eg3_QRyjyCWjr_Qm8oxD2N7HFPDYsQOQ4z8dnvTD392-svSBv-f0epdDq1MffWAqCMu8LfQM2DdVsKbPlnFwJWWru7LyJtSLKFWgvIW0SS8i9Q2wlDsO3MFOBf3pUE-i0fbx90w",
      "vivo": true
     },
     {
      "titulo": "1.8 - Imagen personalizada",
      "duracion": "0001-01-01T00:12:41Z",
-     "token": "jbYPpq1Sfy8d2TYRKjOuN3A91kPzwszJPJkSCSv_ztMjh8NJK1MjiINrOrFrrz5crECLhKdu8ZC4umommgNmm4waXoc0lUoA8C7Koj75zDKbjUzztkcKEs31_PxCU93Aqkq9XDQoRVhlLwTmbA",
+     "token": "media:qrAK1zA-6-Zt1Vefit_h9_wU30QKbKt0Wjji8NHmPf1-0zZey8pkZNOzhgEZ_A7TWgzvVzJo6ry9_neIGZpWQgsURoryIAN2d50BKchLa45qrDxduPp7_peizWiBwI4uey_25VU0NkGdtBX2ww",
      "vivo": true
     },
     {
      "titulo": "1.9 - Discos manejados",
      "duracion": "0001-01-01T00:07:59Z",
-     "token": "7TRJDwLHoXgu7eogrev-ydALCy0wzLYjk0MRPxeJPl510sawyTEfFwJETvoTunPaLE-RW7_ALdvLioJFuVMzWpWQPXUsLkwAEmVP3m5GUwnx-2yD9fC5gkkZh10oKNPun47r8qWGZaU-pyidKg",
+     "token": "media:-WetKXs38gAASW8Qf3gXD3xg4wVbaF8x5nmzH8buij-cgOgM-yKP6h8oevOk1XPLRv6HKtaFiILoaKG4kCTvh0XYhMzrj-c_YUZJVVIYJ1SFmLvDzEuxlKODgAH5o2KStfUUXyf5-vmg_Cu20Q",
      "vivo": true
     },
     {
      "titulo": "1.10 - Scale Sets",
      "duracion": "0001-01-01T00:09:04Z",
-     "token": "SFg7aoIC28f8XX-nP1PMlljANkYBAjoXv_owoSWOmSD9EsgLtQKrhedKlllD8In0I3EndYkQrzTeKWEOfsgjgza6k9alT9Zx-E-40Va5vkNWMccN7xgKb4qVDE-ilNwR9MCX96fc-PoBGrJNsA",
+     "token": "media:QEfXwGkOvw9828IwFmEY7VQi2RV0-nkWaQ8Rj8ESWjyUg1gfFHfknhRsbx9xk9EUeuHuDUv2bUd8pOkAHsmEhUMrcVI-f8VhCt78aAcfH-SxXLlLYP63UXM5kWxMa_FQ0Eznv8KPwsXSugFlBA",
      "vivo": true
     }
    ]
@@ -81,49 +81,49 @@
     {
      "titulo": "2.1 - Introducción a Docker y contenedores",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": "7CvWcTv5aS827-X0lOzBXpG-ZimIQckNJs3-OD1RgEXLnHfowtnOJM3n4xs8O8ZslFEi8cFXi433Yqk7A9XsbMY64ta9fMa6JzL4cIeXyJzk1xGTxYBBKhS0IIuLuiYOYm6z9iuEU5o194Ur9w",
+     "token": "media:baGpPQXOfQuF1kc4_v8jLoO-8OgrAlOHNcPubXIpT5asbsxaTGOzQwhQJPzzPfLlwNNhcpcvSkfAR59hRMsJt4bMu0IlN2hZ15Z2NiJtEdmC0Mpe4cupFjSuoaTUXSWBgMtQ_6vqCd7Ly35tVw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Introducción a Azure Container Registry",
      "duracion": "0001-01-01T00:06:48Z",
-     "token": "evQqYwyFbnzGxA-8jIz98e25MdoEp5gG_RmyuJo6ryvEskNHI-gcTWreZ13yqk-RuzBlIpylNagH6mJwXZG5VyK5y_dbbr_x66PTKxbD3f03qH2TH6S4xBvjMtzm5R3cO4L7g5TGBNnh8lij9w",
+     "token": "media:leDt8pf83RBZxuEuoogSxY4mVEO_DjlHc5UULygmmi2T_W6ZA_jgeYrlHlCN4GAtmPGYzlvFQ1RJ9sl_TmTct51SuaUOKDT7u0uzjy82G0VKbB6l4sdN319sIG2yjsb-Hx-cGivevNlTgBsxCA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Creando un ACR en el portal",
      "duracion": "0001-01-01T00:03:37Z",
-     "token": "56L4Aw3y90RIjSnhNkR_dbtauvsQqkYtOwyAleAJnRCj04DIdmN9ZFZynHEWIMsoWdf74SqnCoTJmlX38_b1vRMrGbgRl8PoaaIUkAlzbJOeIakiJU_h6W-DupCfkWFZv_PqhJmHzB2-97EwRw",
+     "token": "media:zrrownPOrYAMMySNSC2hFRglOxXwOZrJV4JR3GlAvLTzJUeJLztODIWijOBVPkPSAFOhauvzk1ob4hTYIp-X-FfkoOaPL96dgBCI20NwuVJxJnMFl4KXGBNn6EPuYSGFbI5XHL15KFcfV6oX5Q",
      "vivo": true
     },
     {
      "titulo": "2.4 - Dockerizando una app existente",
      "duracion": "0001-01-01T00:07:56Z",
-     "token": "QMqxZ2IQ_B0sK7YqtoXmv0z0xINuMsd_vpEfgYf2vWQwZJ3yTnS-mf9tm5QtGV9yrYmvdr9qmhdVD7i7FBDlwfk0Ljg7CgCz_9Pd8jPj-NLBQ-HzAE7bgjoMrRaF9B0iuh-S_QQ0QP6TQjX7iQ",
+     "token": "media:xQpFHUqCvdlNI_QFwweKvM4T90rvfX19f2mNSEtmWJMlHQn3kFSE3Vz2XvrGTDA1qLvXnYXUqmGA2o_y2xml0eJi5eGQ8wfAARAAkhdK7H8Z6cBUQItcgFxblLa-qagYJooNurQHpGRhnFy-rg",
      "vivo": true
     },
     {
      "titulo": "2.5 - Enviando y obteniendo imágenes a nuestro ACR",
      "duracion": "0001-01-01T00:06:28Z",
-     "token": "E07kApgrNTnyFGhEmkA0HL692tN64iSxnojnx4MjVpoi_QhJsCHPgtrqExw_NypO-V9SZXLdnZLKM74zuqpFcNwkoa6h5h1Ji0YZODRzxqVkNaYNqcEzN9NEsQVgABatw4Wz_RlU24EIkgU3Ag",
+     "token": "media:9HwNG6pDE4PkNh-wrwZbfphPZdNLhv94Rh_lmkZaEcSjO4gJmoXtaRE6iPpM1WhHGk5y1w4MIFDCh7d5hryP7HeDlB3t4V-apPci-czOcG98Jd2Mc41UcPNev-Z6raNvgmgZVwi3rl3bPCVyIQ",
      "vivo": true
     },
     {
      "titulo": "2.6 - Introducción a Azure Container Instances",
      "duracion": "0001-01-01T00:06:24Z",
-     "token": "d9Hcmfj17sd0e_CFKuQQOfnFDY6YwTbBpvCzyOsqVu-VLl7V8zhzGSmRjNJU1RrXgoNtPPJIvtCnkr0tPsJj_PWbQ8dYHZmgFVOxycDAMiU8fwFlG56_eDlN8Ihl_oqrLKrbfk453MWa8vYCYQ",
+     "token": "media:REZg-ni_GQ4uACKCXX7e4SSwTqMho43ChyvTnQoQ3hPjSGMMqeN-B2KtdLejzD4YTz0rMcb0K5azzBbOrZvKm8g_-cQBVHeJTu1w5bl2uYGSgZ-O82VkR2bousaKeO7R7cy19Gcuzz-BQqmAfQ",
      "vivo": true
     },
     {
      "titulo": "2.7 - Creando un Azure Container Instance",
      "duracion": "0001-01-01T00:05:40Z",
-     "token": "CKeJ2hcDwHIpf41Yaw1v8R_bi9dTXJIz9F1k5f4jR1kCeAhFf6NIdl3QwyofvzwOL-fCMAgBB4S6lesn7_-GYn8W-aQ02d59ts-PrN1gC6Rs79c7bSWiU1yB9Gb4DkgG_E26-GYX3rHzLduD_Q",
+     "token": "media:L50zd_DMIpdmB4tyNiDn4uIEebT6WjWHBpl38P9WZLf_iaUt7E9nDUJUpOFKHnyDdNkgDPJKgsm5NliPxPLFVt2ihYXncKBbhmT54IPovkzn3jXOWWGvFEVOHMtFuYeHZinGf96IyKsj8sDpjQ",
      "vivo": true
     },
     {
      "titulo": "2.8 - Azure Container Group",
      "duracion": "0001-01-01T00:10:22Z",
-     "token": "40_nuLCCQlYIOZbpkpM138sdZSZopVMLDzURX8jtv_arJprbrI_GfqT9K_EPwjYdVSiqZp5aWDm7N24I7slxCQAe8SzLvLxYSpfKQMoyQLkKvCq-jNXxx7NyPdTuUDTc6ow3Z_985Mo4X0et4w",
+     "token": "media:226ms2jfdF1GWTh3NZYKiSf_Awe0Kef1SFBh2DsVhcIUKGHjrHndM6J50KypRFkAkNPdxa-9jmgeB6H7-ikhKfZwIqFtAGB86UfvmUZZSzlA67fFtU4hgB7_W0XmzP8Gnk2nPUsp49W-HODdRQ",
      "vivo": true
     }
    ]
@@ -137,61 +137,61 @@
     {
      "titulo": "3.1 - Introducción a Azure Web Apps",
      "duracion": "0001-01-01T00:16:12Z",
-     "token": "MHodHo3iGnF-YJiP2mYFeFeYRm32JGwkid6IVrzaXIp1pQYzgn_R2FMhYF3r-0E42K-ZAYWzWU_NKZyEOe4667bCDETYHZryHw0uinhoaaK57gac68bLTh8JUK2amzVAeZFS-ec_kl9wa9laHg",
+     "token": "media:y3Y5EZ6VYpPOnHVV5yyRDrnEriap82Jj6EivlsJd8I4xD6iyKYvb9sAUFtQbi3Q-QOppwaYpbAxfZfyIR-RmRMIxYzkPLZ3lAae9elUf794zipzLfRdwVGbVru5IWEqUblkVHWDnAPM68x_A1g",
      "vivo": true
     },
     {
      "titulo": "3.2 - App Service Plans",
      "duracion": "0001-01-01T00:05:03Z",
-     "token": "JFdpkFeNPGANKmzUKQx0gaAouwy1NW7LCjNWAdPFg8n2EnkJiqjEP4zWOgmHAFGwox8RIU7vXruGOTxCnds7zEdtmVWs6uCRvg8KXk4inNuYzfAq89s-8CR-l2rbnN72wJ7i1xqndVhVaWfy7A",
+     "token": "media:E7WKQc1kND7Sc80jThaywO8NtyzGrtto7nRMHnKneL7oYvCGijN1LNRHx2dcMceNufboT2UGeCKg6UvuxDj86CpwnOHRkl0QlHeGPnEI3NCdRQCDsEc5ubyTUJUooRQx-0ksTPR621eT1jVqOg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Creando un AppService en el portal de Azure",
      "duracion": "0001-01-01T00:12:22Z",
-     "token": "03gcG2OXhlsrZWS1glMpVf8K6ME53F1aEFrtvoRauNF1GCZTtbc3zLHpt-H2A-gwatoflpsykhEJE1Uc5BPNUlqszDxscCAFW-5LOBjxdYpVgqSWh2XwrOFmDgRMeeeVmnXRykCANkvCptAjew",
+     "token": "media:kZE0JXiZReu_W2320KNX1fC1a4DFJBPVcyewWo0Hzd6RX6lY9nsBkSNSSjxHPr17y0mDb9dUKNXhCoPL3q9x33E376cybGRH3KTl_glcIBSRyp2cMdXnJJt_pvxfJTT4c4QDvxFsCr-9RSHx8Q",
      "vivo": true
     },
     {
      "titulo": "3.4 - Creando un AppService con PowerShell",
      "duracion": "0001-01-01T00:03:53Z",
-     "token": "xhEngl57ZkyeraWIhSHjz3GXtRdJe4KxhxweeEYdbRPa44UNm3bZso0czo3ADM1007Cy13WhAgWF8sqvSKlTBDMNwNOVlGyoRE8Zx5QrvFu18VXoyX0Edk1TltKOVodJ0XgTsEP8gUXAoHP4fA",
+     "token": "media:ORIQy7veuLrrkNuHdQ9F_0RGKknS-4iKPmeHPFsFb7tzI8VS3GDCEhkQgMkDReuKNAbyPIMNrxGTSRbx3zlJVahZQyLEpzSqJBGKQugNSeuWcWWsS35AGh2RGYJLs_dLgrZJu0qtwdtmdf5_DA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Creando un AppService con Azure CLI",
      "duracion": "0001-01-01T00:03:43Z",
-     "token": "BJMZVMIHxqpDwpXrhyLWQxVbH_4GZf3UXM7dC2hT1ARjasVE_xlV4a0u6T98lPsgwh2R3Udjh_5_HfszdtJ7ipirRGgIWESCcaB9deiWbEbRLo4j6n7f46_IK6KvD82G14KJrzSVg8v-rxLq8g",
+     "token": "media:sBstmmbpXmxqcsQ_2z9sbU-TDNJbRNuTlVCMjVOW7Q7bwRaHWoTrC7hUO1NGHe1-a6UPQ5aVIlnBWHqcY2kyiOMrBVU8iAIv2HD20I12ek7fi5AOU5SrDcqsWw8mogYBhf1xuyr6SkGhsW470g",
      "vivo": true
     },
     {
      "titulo": "3.6 - Creando un AppService con ARM",
      "duracion": "0001-01-01T00:07:47Z",
-     "token": "rlPj-bbTqQN-XkPMR7C8PKONkkOYQqyNynOfyu8noRk7oTymhGMAzXjR8F1AIY5n4HvVxJBhQtk5iqpm5J4h7Crn0vGhH1rBNOiLEzAiLeN7CzC_ZR5D1hL-KdEreKxIb-GR0Pmu-fOlRszLXA",
+     "token": "media:svHKcvCVOH82ji96wvppK0cjhg7F1cZqozgEfzIuTHgrsw2hk6b6B56dNg8t0C1U3XvSXRI5Xv3Ka14WwPEUW_GmYveCkdl5vzvmvmgExvNbZRrDyYcZHLZHp6sVTjxSj4wdpRZT31zcRxFRPA",
      "vivo": true
     },
     {
      "titulo": "3.7 - Desplegando mi AppService",
      "duracion": "0001-01-01T00:09:01Z",
-     "token": "TYAQeNecNMGan01L2MSHRDOa9cnuQvexOLeuv6INFVklUFEHK_2V42KI4zQQrzvy-lkUhOosAmbtxF-JZtA-1-GWGhU0V-BojKSLq84LLsa-4V--y54aAm5uaH_vLrl3gDMuRGhg_LgZI2HIIQ",
+     "token": "media:QbFmxS4cdsjXuOzTpvwk8eB7QCxFPMbGRopVIDZefIi_CbQenjj0FohspMVX0rM7IgHBaYFylbsTTs29keqDhewNXq_Sdl2TpI-KEUFjSpKUDTJQ1pDeMUQLB5kILFo0khC8ExLPA_l7LLc6EQ",
      "vivo": true
     },
     {
      "titulo": "3.8 - Deployment Slots",
      "duracion": "0001-01-01T00:10:23Z",
-     "token": "04N8ce0F4oN-pyneIEjHVIM2pj-qMv5j8UMKYzdRA1yMxQEZxIjGcvxTPcw4G7Yif9lIvpNWpQbmYwZQNQBBWNH3OVwfBpYuBw5TUV6HpVsqLl5-psWVt0S21oXaQ__H65ZiaYF9VweUIb5QMQ",
+     "token": "media:2q1uZl5U60RBkYfo0Kk59eexLfmXce2j41LgzDrub999QpWlKS5Ui9hkrMgMR6FnjI7DabQ60JMxIZXQVwEz2OLoX5TIIDiY8I9_X6HBQJLwGIraGsszF6gvK0Wcw1cPQPg9LtV4QLCHlu3SIg",
      "vivo": true
     },
     {
      "titulo": "3.9 - Custom Domain y SSL",
      "duracion": "0001-01-01T00:05:53Z",
-     "token": "Ar8DwvZ7s5Uq1A52zWmRiohvvhHp5wTyHwHn0zMR8NL9icjU-F27rFCYbdHL7IJ9PYv78cSJ-AYMaLaI3nATPHep-eFBSJpD0qeuyZTlF86rzBS_sWDM6Dtt-a1QLtnMSBZjSTey7eUazX5PqQ",
+     "token": "media:bJ3pZPXOOjiXpF5tronzCg0gXI_Q96DwXQg_Qd37Jdrki5CjP6AXOAv5anC9WyRKsAySDncusg-F6MZOKSk3U_6WELnjVilUaf54xpSr2IyEZHLo1q3uxko7GfhvSeFAFkowFqwzxHL_vH0pZw",
      "vivo": true
     },
     {
      "titulo": "3.10 - Opciones de escalabilidad",
      "duracion": "0001-01-01T00:08:55Z",
-     "token": "dyeZwifv-kl7AAPpt0ByxfE_wtNKRCI9MDJu885mkbqpJ8I3JcK7TMz93c-LUCpn7culoArDNAY2EUAVR22o1srClYO8C_-G3Sq-lQMn-JlIT9Pu3RdNEXHI617m9l9LgCzTOs0_EAxDvCyrzw",
+     "token": "media:3qNeYJafhxDc0D0JQVB_mbhTH7lLDx9uZiF0xHh1q6xtnNJiVaBNo-KW3TuwDvCDp7S-05PdVvSSJ9SkU5G6897_RhKgcgE0QuH1BAt0gsNrfGpGXbpUAPsO8JOvV8W6_Vv4xrYB8jLYqzIU_A",
      "vivo": true
     }
    ]
@@ -205,59 +205,60 @@
     {
      "titulo": "4.1 - Introducción a Azure Functions",
      "duracion": "0001-01-01T00:12:25Z",
-     "token": "itP-cT4MeGiZ6afTOK_3Dj5mnJfWiDQob_tazx-jlXqG4j4EJ0rCTK_XbdGtbliaQCNkuzr20epB5Gl1OM3ryXStUf2D_Nzf4EVTr0zTnGA_Ugvv_QY4AOqaEht4EgxX0Ewrf7dxc3HOfGha-A",
+     "token": "media:LoL6GqBLl-lg8ZIoN-GGIDPhrIdDYE5h90wDYJxI6pUhB8mjZs-er1Q2BX-X4fhvYOf1K6pqUcCrQ9-MUe0LUCEIoQ-ofrCuyQ4zRiv-aKNNeIVUZYwqBUnR0dJlrsjjddghnSzIGCDmCrG4xg",
      "vivo": true
     },
     {
      "titulo": "4.2 - Triggers & Bindings",
      "duracion": "0001-01-01T00:11:01Z",
-     "token": "JFJDo7I8ZIrRV2LfNQG0KlHyGmI_KWr33U1eBbSlAIOqYw0E0t3g1BTNPdXM33pvsOBnDKYvk2x8I96xjRt2ABdy7uSAIGyGDeFY5m-WR0K9sKRXFnFyeYM7cm_Vs_ROQkgsjlfTUSIwumXI8Q",
+     "token": "media:ITR2iewSmnO5V2xOhO5CfNMqc3Wv2sS9zUvp2V2KPf1jCxpYaFqwatVltfrs2B4XNldCfsLxhBKPX6vbu3aXDGCAZKu75FKx_QjLZD3jLFxjy2PhyWBWIUcbnALkywuPkIDLR_x7cfBofY1CyQ",
      "vivo": true
     },
     {
      "titulo": "4.3 - Creando un function desde el portal",
      "duracion": "0001-01-01T00:10:42Z",
-     "token": "nFGlUuTgnu8HQx31OX6L9_9LA4mBp3Cz6yFua9YSPr1_dzlK_YO7jnzSkgSg_yEZBTG1PlWHS9mg8O1OaZkkW_Fmx6yUti1CD86wEictZWW0dMfr-A50vyfXrRP6hQnxxRCGYN5AqZiih23_Ww",
+     "token": "media:729V9-wWXGK1-CkzVq2eQ8ragkr8uyzAr89SWKh_DzpfogLbPf2Gv1ST062UH4myLIebkYMr6MUJ9P0xsDIqSY72eCWKTcDHAbsL8UChEJ2DMJJxKNo-7FDZi8LMlaL5caFexVmCUMx9EeNaPw",
      "vivo": true
     },
     {
      "titulo": "4.4 - Creando un function con Azure CLI",
      "duracion": "0001-01-01T00:15:17Z",
-     "token": "GQucFPTlU4kQ7cMFsoEwgyoT1mm2d6H40MbXtW0mz-vLHFpn8L3YC0mmtUT3wonslPuz9HpX9drpRg24uYIWOW0jufDjTAMNMz1RItUwApoZIh5rwu5P5PCv8aPJp8_uhSdUgCF65MRps2_bHg",
+     "token": "media:XEgTYuraFEzQuDkOWyarmvCA6e3XwYcZ77DxmHU9gfEVNj-G5StyVw0v2gduQeK2isD6c1Y_UTCcOeHhddv3UA3zUGd-kL6x6ob9s3jplAGl7WYJb1EsGZkal2KptH_WntnVGKi6aJoILeycWw",
      "vivo": true
     },
     {
      "titulo": "4.5 - Creando un function con PowerShell",
      "duracion": "0001-01-01T00:04:49Z",
-     "token": "TrTHQgK9Cp_wc1aq20m8rEIMLIQJ2nKaKvp4E-eEcxfr8Hz8r-nPCV1kIlU3HFaXL7eUKbGlV5EzZTyxcfcyROd1PdJ3sgO-_Ypf8s-wNI29KGdfuEFEUAt4zaauDLmVRlofk36CkmHuphGUZg",
+     "token": "media:5594NxpLVf7jdP6YXuQxduQISEoQjFbr35pTrdf_QGuBga-PjIq77E7E8OHPyTuDfDJMOYyBYKqow6aCcgxneG65H4xMhwBis9ubA1hRskOp_wzTtBBOr_bys3memqkb5OCBiv5Oayhgnua57g",
      "vivo": true
     },
     {
      "titulo": "4.6 - Creando un function con ARM Template",
      "duracion": "0001-01-01T00:06:01Z",
-     "token": "V5zzhuMJym6rebKoMZIHct0C2-qETEvMf4F6DQKxnk-oSeRryb5lNsBg2PunlLDaZeK4zk-tKNyYC9lhbilLb8KrHYnd5up010YEjnlOxZ4-jfqLozi3v6HTIhb1SatGD11WxkdU0LFpeeBwow",
+     "token": "media:fjmiT41IH_FebWNUkDZNr2TrfXmtQPiF3aVeermoq5aLAIDZZ9zRZHwzRN_IAv-GjHOtUNrwQuIEHIIShj_udi9oslcpTuKkVmQ7e5DdzNfGoA996onojSE4tMVejtGV8OEfjRKjw7hy0kxI-A",
      "vivo": true
     },
     {
      "titulo": "4.7 - Ambiente de Desarrollo",
      "duracion": "0001-01-01T00:08:40Z",
-     "token": "pbgftHESoSWAjWmuhqDSj0p3JC2Cu0YgIt0KngClD5e3dA-5rC_3-SQ8PXiTeit1G8jRJjSwJM2IhyN4DKZZTHPl7eonhLj0xdXWAn94sEH55hsbO5DQo_eLkhA4eCr5fxoV3jNLf_q1TQ7W2Q",
+     "token": "media:yWO_ze9hELmMlSrjn49A5AK3GP2v6ZUV5KoSXZeMEh_Z7n1SlNiEA4a7rq2STXV_43EAVxzQcy0xBHgV47eQGOKp9JY3zgy01sia77MJ-Fre8_YvDUrbeyGI8ZgIKGWLdHR0pOigyAALQHXQqQ",
      "vivo": true
     },
     {
      "titulo": "4.8 - Durable Functions",
      "duracion": "0001-01-01T00:10:31Z",
-     "token": "zdkZl--sd1jTiOfBq-NZOniddZZqEoOT6ral37L5TxZ-L7mB9-1-1UOu67KE46wqV221IOkl9h6hQWr5EviObb23DBsqfA0bENTjEGQ7BduM6X70HzD21FBulgvFfcYTqz4awXDL06fVFUj_jQ",
+     "token": "media:Dd-8FMg15bFafwiQbkAF2dtTo2kiXyHMu9CR7qik3Blx3mpw-hGl1vtYuSVoBkBe2sfEkee_Mo9LNnnpw_9hu2cNEcW7RmNyJRgBHjrwplg-WGhwhIcNdQsBFW67nxPRS-0o5MsgUB9cCXuULQ",
      "vivo": true
     },
     {
      "titulo": "4.9 - Cierre del curso",
      "duracion": "0001-01-01T00:02:45Z",
-     "token": "v3MJbPT9fLjqL80EdlAxYjIeRJWJ4Jn9l5u50VgesOf1EbX3yJF1qtg1yepykwuE3OxmNC267ItTTKgoN9_CAV9ZI_huY-bpEFRL8susxi3e-8aU2jA7CqnUcDCmxqB5g_Y0wYnM23arfdEViw",
+     "token": "media:acRpn-QW6vUn8RXepKnXPwRYmHRnxl6GY41RzUwjUiYXEO5x4Ccm0Z3oYKNOmnVx8FE1hz3-0ZNH5SWYZBAjMrl_Dp8hV7LCjkTll0x4cG3t_JU0qpU57-C0JMjCYh_VjqXELzF3s5JLnGskBQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-03-18T17:35:59.03764Z"
+ "creado": "2021-03-18T17:35:59.03764Z",
+ "pendiente": false
 }

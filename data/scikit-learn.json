@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "snDnOWAVs0lIt_2R70yovdumrlIxYzjr_hw7fckkBdleURpRwsjNSkvCgX5v1GQdwF8zOoYpnPsfCiWo47cD7kgaarJHbUns_Dce-kNwBzT5BZreeiFZNWdbUjVBIYVfFgl6ijnDlDqT2kiq8Q",
+     "token": "media:OE_eF206Om0C3gUikIregZ9hx-Q3UH43_Jl8qnakmESEbwj0fLV6Km9e5pEi7mPk9phdjkfK59lw44h2IL0dKw5mcSjfXzTgep77fULfM_dLTBmal7GeXaHzTVQYSFdmOMK1ToIfhG6U2QVnsg",
      "vivo": true
     },
     {
      "titulo": "1.2 - Que aprenderás en este curso",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "w_cWtA9Fy9gVOA3_h-5yctdGJcX11Uk496oIoI8AxL_9-jpxGzjZspR41yNI18uk1ZrpwDMpnttxSFItGnEjgU5JIuiwjDauDVGHP9htEgYWRKMpgW5wMs-KGZ1pCarxqAf-T-pMBVs8aq3d3w",
+     "token": "media:RaWAbz1ygmLfq_PS9fedb4z_JnQHGuKQasTA4RHeNZWynhGJA2V2bMZl6F9F2NOEDsALWBDWtkXCf_DyPDpmIp5FCXy80civV0larW9gvLUB0FJq97XXDkhGbCERq-QiN_cvtCGeBoyj_ToNWw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalando y Configurando scikit-learn",
      "duracion": "0001-01-01T00:10:08Z",
-     "token": "qtl4xh5m56Rh4ehK9Bcga6QfibxuBW41zafSIH6Rm-KLprkL6Y_Tg19l8sbGkInhP2TkPBZa1c5M4Ui-UxW-EUZXTU_CeIkZS_qd3juTFk0dzLe8CpJBzNS8w9mQNngDKl38h8JgT5nfAO4amw",
+     "token": "media:p-_bDgO0ldhACKoMVyVISgwvzk2PB_LO2veNNynEpIrfhZxr2kRvLo4PjsbtdLpUyHMpZKRTEkHg6cfyMlPNs_6Y8Izln0hVOR4ZE1GAeP5FvxszRphVUJkDFNewhRdXdLL6jk5x-CP3UHAGPg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Conceptos Fundamentales",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "KTti6xrPeCv8MaWSt4P0qhOkG7E_7NMZmzjEq1s1DwEQBaWPjXFwIJ8YPQAPZtc1Dwjizh0CGHzYR6pscBe-Sq5ocoR6MN62RwSVuc3DNLfLY7CLesP2GH1GSI6iIZ8q7NHQBsGitkLSmRymAw",
+     "token": "media:WANa8QITpExdlwSi2gi3rjMbKFj92ucv0jo6aHG9e79wX90rhSYtyM82XFC59EYNzt8L6MGHrikAnvsDYUArgcM-P5lNTjt16kdpe4nd1UbKCBDY-vMhXAojMo4NzLPY_lzroiVMB3ed3f6xUQ",
      "vivo": true
     },
     {
      "titulo": "1.5 - Creando tu primer modelo de machine learning con scikit-learn con IA",
      "duracion": "0001-01-01T00:10:12Z",
-     "token": "dvrm5iOIalwnD2-LexzokH7G23gqzpYPQueZH_rN9Yo_qKM0IrabW-HEv1vy6Y1_8JKa1Dxtr9a6o6edqVL-HCa-0qRI7dENzJ8s73OCnngQgRw4mKrcRacmoNLQLeX6hhE-8fnLm0LFRhIxrw",
+     "token": "media:tB10XCyhXiQ8FWva4xl-yWBSDHZHqvb9irNXhajguZESYPhMb2zWixLsVibvWb6fr5yKb26iIkZpSPfF83XltgtAmSl-YO7ih3EEfsmYIKDlIjR4qLhtJuX3wjWTIuXPJlBQeloU4o9QlCDZwQ",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:16Z",
-     "token": "8cOPBzqppb1uR9HVtl9Y1Ha2o-TsQWdqLYWKXxPn4mYjMfeZBDyStTde5jIi3REbIq96HV8w_g1t2FvXEHyZ2i3VNOZbtxtkfgKv5JRYOre0gk-_Xc5VN1u0GNz6pxOgtrfQ8VjVRqGnAs7Dow",
+     "token": "media:LzSrk1rIKrSdaGShisj8INCPPgSiR4sWMdC-IVRV4a3-bH3a0m91g1iOAbk9n88kALoI0TbI_92E4LCxLDAHYVO5OOUe_M-0oeC2aFdIGTz3akw94Do48cJjcoXCVXRQKuajY3m58AGV-cmOTw",
      "vivo": true
     }
    ]
@@ -57,49 +57,49 @@
     {
      "titulo": "2.1 - Preprocesamiento de Datos antes del entrenamiento",
      "duracion": "0001-01-01T00:08:55Z",
-     "token": "Jqr4hhhloM_hjYZWgiZ3HtQFjmEwoirR4bWB5FkX13QtW5u-TZQzKVl1gqKSlpox1iKowc6cxtFg9au7pBIooK7kY_aPeBUzcrVe69oqmyx3vpCn95nNbvBKUehxZCuDWsyYpReniAcumodkog",
+     "token": "media:Th7t4Rduj8Dg1WelSu3OWeM-XwZtjD3tQaKNXy6074ZWUB7E5r917kiq1bpWnt7IvSHvk5D5N8o0T7MzUmrf2yauv2VbEJUCWIyZXCFi5tezgVAiYJYhs7b6ZGBZm1RqVrRI2eQ8rqJCupgygw",
      "vivo": true
     },
     {
      "titulo": "2.2 - Preprocesamiento: Distribución y correlación de variables",
      "duracion": "0001-01-01T00:04:15Z",
-     "token": "beV8pkqzP6xQPKdzO9K2ETDZvWiGyMJGsvyVM-ViuFhesDE1ImRW8lutHTZi0mlzxZi7HVqhOBJJk4jaT45eQnHXhpmIrH3UBSYG9lTbtUyCDwcbdz76qTfB5_ZkLiX1J_dvecxZLNRKUf0ywQ",
+     "token": "media:ysLbvMqoRBSPrITnC5t_RyurNz-uKsSZgBGZ0JfIujgBKNAMInJMseyxR5Y5fZokKoqbxQf8RvOFKSJV3pWj-lQdBBBsFCWgfRGebzUfGZVbCGSoFeMOAuonJBluGFZ5iMgGGnUvOZh6g-EBHA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Regresión Lineal",
      "duracion": "0001-01-01T00:08:39Z",
-     "token": "6MEVD_BiAhV3cAURLPYE56rs9oewkoeA3LUV2SBVLA0yPTgo7casultFMPs-C5wz80TxCMPgyQEqfe4Nss-OBRO--wv2vzNAswU2mLvUgty5n_TWjLcCvVeiiU0p-7bUcvSI9oSYr81c1jt3cg",
+     "token": "media:dEtlXqx8DrOtKPKYLs_w4SXQxVQCib3-v7ai_1cYXCIzN-JN58K0XFjsWki8ONmWs8vj72Qjuo82MD7b8CfH1f10BJB-x7zFfgkrZz5t4hHsIiMUi2ZFY2AjBWXJJRgi2ZylTtfZIhCXlP6f6A",
      "vivo": true
     },
     {
      "titulo": "2.4 - Regresión Lineal: Implementación práctica con scikit-learn",
      "duracion": "0001-01-01T00:06:43Z",
-     "token": "RnpjeCLshFf4ZT_f1hjiXYU2XShkOxi_rCc6sPuKAXxmkY-tFG5t4xyU1FvLTEzu3_eKFm8C-JmjZA7GgmbRFxSEK6LPnKJFgLYyj7kmY_tWGlHzVocDGj_Y4TnXSkTjziXgwCg82086e7UL4g",
+     "token": "media:g6Nr1vIOknWycRzjm8MrdP8GYN7HiArVE9Cur6YRAb_Czj0bCiOtKkPwneMiWK-SdpJ3ZezX-c97u6-XxXHyBt3nC774KsIPGYZ-14tjZKUyArYKg7U_X1cb2PVzdZrXimunwkPiseusEAkw2A",
      "vivo": true
     },
     {
      "titulo": "2.5 - Regularización con Lasso y Ridge",
      "duracion": "0001-01-01T00:06:41Z",
-     "token": "N89gH452fD-OdckFWswn5V70eeVZVC6v56P9OwVRQj-d3Xn-z-wSStvlElcfnO575_4FUzipOTvBkRJApB4GCKpUiB1i3JVtBhGyBQJdJResI2jpzYC4CDTupRVzVrrKc5FW0PBRkqy9KH2NtA",
+     "token": "media:hFAJCnoehAoPE9Cb12HhQ111ITTklgo1X0VTy8MV2kW5MOA6bIqqAgnvJgm9iGYJ_qq0uERHv14GhVUVNwxcKSGe0_xLwifkMXA0Ktg-3WOub1HtvTb0hD79swU7ABwEak5JMU4QwsKwKLS-IA",
      "vivo": true
     },
     {
      "titulo": "2.6 - Modelos no lineales para Regresión",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "EaDkOttBNQc3shZ8Mg2pF25pvuM0SQMyChZ6ZoecZM_trJxVtYrtnfe-tGT1gy5JGXCwnB-CcXU49EPL8aW80LTAwLRroLF0yCU2rSyyrBXEhEqk-9wm3XlI3PYOglx1501xeLTtVZ91BjdBDA",
+     "token": "media:3nCIzPkXVgLvTrus0KQJoIxA4laETTa-Cd4WjZviQcZfv6S_zXl_nmM6JUBnb7nmjB1QKOoEQKEsQhofahH5mW_5j9ft8hH3M0Gqv_828njjN0TQOCPDBE1rDTpVzYsk773WtxmVOoTXq82CJQ",
      "vivo": true
     },
     {
      "titulo": "2.7 - Comparando diferentes modelos con ayuda de  IA",
      "duracion": "0001-01-01T00:09:32Z",
-     "token": "yAEYwhHEB-rV86gCQIRRJm0xGGpKrXF583YMKHW8W340Vt556im_M0j_K36yi-etg863kTnf6Y95dO0Uz0JNvprMl-W2rIsEJqiYdHYd6yzm8Abd9GsqkQE_uiY4fWGYmUdPziUBaculYjYhjA",
+     "token": "media:xWrY1jqCs1P3rLsHan1ie56vdDKxODJy9dtnpACNd8JPSWXUimyVkWICsx4AbcBkx4Yudrdok_RAYNEP5X_Uyg4i-92LlCSlsQDPsRfsliAz8pAyMpQGQYc-l_yIADs7ddH0BMB5lreyUu2i3A",
      "vivo": true
     },
     {
      "titulo": "2.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:20Z",
-     "token": "gYt0Djw99jpMJGLsDOU1tog_bLfXxhf-lz7SJ915_ql-n0oN3R6tW8Gi2ogNj7XDpqpcSIf503MB0JURje8X1UftMwcrXY2PRs4Ka_IW--IK8aWkyVHwkJd-8J3pzH-wf7LgLh1c1nsM-T_8HQ",
+     "token": "media:RBKZ67Xl5i9ZCXtT8rNr1gDXfrFvqWLO4aV2aFb8SyYznIJMmlVB57yxygRpMAFahsf22VlmTgAQb4UiMiNUA3gKFobDlBP8X7Cd-pGQF2ZB__AnGh2l8kmWewQwmglK_TMiXeTXexhVp8JeYw",
      "vivo": true
     }
    ]
@@ -113,43 +113,43 @@
     {
      "titulo": "3.1 - Diferencias entre Regresión y Clasificación",
      "duracion": "0001-01-01T00:08:45Z",
-     "token": "bG101exWtRPtdBcPwLKiUOi99V0ZLbCL857-aIKx8Ps4PIDd5m0LZrHtQgy8pOox62_5kaKiV4JuSB-2nCgu_msGkvHsZOeaquO29IaA6lVuOK_yXEtfmCHhP0YHqQ1P6Jok_IB5gtbUP4mswg",
+     "token": "media:ehKlGASK6Hz-SjL7dWKE0nJOfATZV-oh0-7mxCdq5fto2v3h-1-OEsK4Xn-3YVJahI4D0UhoQxdla_eO1teijhpTC9juqUzgG9JvBc4HixGtnGDcpjEl-c9HMW5-w1zvMq7JWo7f-eSvnh7Edw",
      "vivo": true
     },
     {
      "titulo": "3.2 - Regresión Logística: Preparación de datos",
      "duracion": "0001-01-01T00:04:57Z",
-     "token": "GrRI3HxTteKHCMeX7bGdrcAilnMX_YJwK8eT-N9XNRvopgSwuNlP4gIS6Wqm8bh6gzln9GWb8An59klO3mmS0NmHDMdy-dw9bTIGhnvOi0mDkzZpKQyphv503t9CrIx-q5tHdWTP0D1iThkSJw",
+     "token": "media:Hz8phgtvrNvkkadoFEtOpdHzo3t3MypBf-8cT_nD1ehWGrnAlFQlshcvutSd3h6myjp8ST2l2W8wZKdotkaktaz-eWz9WylBw3163EohexQTVIc3Mk2c9akGIdOsJXqDx5YfMULC251sNRTbUw",
      "vivo": true
     },
     {
      "titulo": "3.3 - Regresión Logística: Entrenamiento y evaluación del modelo",
      "duracion": "0001-01-01T00:07:55Z",
-     "token": "BlaX-2BuTBCYzDoTKnKxHwPhHqmt8KMFyK2l4oyY6N0aUC1JY6E412IricRIxsOUiFhy2ZoqFvtZzu7hao9IULmW3GdgUjt6nFPOnHgjHgIzq3Hw-UoUJD42fUCh40OXj1MCovtEY0UyHDcYPg",
+     "token": "media:DpluwE2pqWJzlDRjAnMiwEFf-OQJdQySr10rHKgoXV-LRCS0BjOCP7UeY6Za8fZK6lnRQX4z93lKn1Lm_mjtK9fQeX9SJfzDYDfgf3ZGxCx9VWdggtwGArbNqGo6R7vIcpeLWNMZ3muQ22W7dQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Modelos de Ensamble",
      "duracion": "0001-01-01T00:08:55Z",
-     "token": "_o7O012-s63L-n--H3GJ_LQqlNPOJJjv7JO0DybCzoTFJ1mYBHZbpVF28f-sDt8ISXORL05bm6X87FiWO5GoYyZkPFjzu4VSCb7IZ5z6eJASuEy9OqwAERZj9I-BK6KU10XbNRbt4Ua99NNV-A",
+     "token": "media:F-UoTHiTkCTmR8ByhZHfvlCaCHRm-PoabyiD1IJ7j1MMxdYdN5blu1rpk9HCWfc-E8yt7mkceVXuIEajfaTBuQ2sjyORWITthz61H-nKCOa-9UH1uwSWE6TKB2WXD021eRxgdnovGHt4YhG2jw",
      "vivo": true
     },
     {
      "titulo": "3.5 - Modelos de Clusterización",
      "duracion": "0001-01-01T00:10:58Z",
-     "token": "WcEO3NrAdE8yRt4ohp5KM_0WdfhpSeWF8zApKPfyi8Jx6bCGg00Uw2UV0lDWBrfRGNhcsEWCNhPoyxamqz6c_7n7S3kXDwtbgQMxYedSbgLo5H06qyPdC8qjvxXZaKBG83KeSsRcHEa2cjHmFA",
+     "token": "media:yhnGiM18xToi-cjrvJuLE0Y7hG-gqlNw7TJpRJkEb1u7D9XHS8oO6ejjcDX-np0fq8vB7h1p5yQigcs2XbpBQh4vsSTvr5sPS7HdCFLeVwDfsVWpi_CCRAUXShavQBNvK2UMThJ9kvs4f-C4kg",
      "vivo": true
     },
     {
      "titulo": "3.6 - Comparando modelos con ayuda de IA",
      "duracion": "0001-01-01T00:06:17Z",
-     "token": "mjABS1AeTLxxkBOzb9_jdo1PnZ2IubH2_GvMyg6oVQMLUSLYgMGvRZO0gbvd3lmsmkvxUxv5WY58CkWJcf8-DRNqrq2u-sSB1nUu9ylyvgwneYknwrSJqKO9QVaDu-goI8JnJp96QoYnxwKEsA",
+     "token": "media:eNBSJiXFKx8n3IX1hYUET1vMrCITOV-h86CbOqC4K4E8vcMKNE2Ut5fnKPSdIRRTWIIoewpFPnbTzx7W5LRiOiSGp3-grhex7wOdV0qcTPdBcTu8Kcdlw_qvGOHP04IdRd7v7eOzSKfQVoP6rA",
      "vivo": true
     },
     {
      "titulo": "3.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:05Z",
-     "token": "LvtSI7NgmtLKEq7Uh9-KrNLMKb0PjCHrDgNiDznCkqyU07ErjEnsvutdzlEQTpsMEECRnvlegdJaykRtlhwwsJI-TTd7CFI2U9LQD2nRmTfN6MJclNAwK_qG8rCjFo2osnUqHafkrOo1crQA8A",
+     "token": "media:AdP1_CXUgdeo7yOriX0Yx-I4G3BqvPZt6TbF35-Eiu4vDKsubtOa94EKZa1P6_YdWbJfYG2KlQ4_im82Z6qHFXNsaNk4lgg4rdK8tWeJjlhSGeZtYsFnBU5QnhNvSTyQfD6oRPQWVKoSqIZrnw",
      "vivo": true
     }
    ]
@@ -163,41 +163,42 @@
     {
      "titulo": "4.1 - Uso de Gradio y Hugging Face Spaces",
      "duracion": "0001-01-01T00:07:03Z",
-     "token": "PPkwb86TK3XDW0O68lcI5bLInpGFwaE2_6I3ELgccZ4hvoOOXdB6LMMdVb3BFUbo07FJ4onMHEcEzDsxowAJmjnGXDqLZFll7c13y6LLfYezkVvBt90V1o5SkakTS-o5orgqi7KFhcyc6IOINQ",
+     "token": "media:vfnUFRArQUocuFYWuZyAWpH-x27cZ5QHOc8V9r1BR-omFJsFIt-nZMI0IGJirrbs4MpEkUCegYf1j0cZSv5h__q4UfwURVYvQBoVa1oegHV8K2AoKwW-k7PB8o4_OuGHH5ZrwLlaK9IWMCuqqg",
      "vivo": true
     },
     {
      "titulo": "4.2 - Creando tu primer web App con Gradio asistido con IA",
      "duracion": "0001-01-01T00:04:34Z",
-     "token": "Q9PDQj_JGeKm-WErY8aE7IFD4BXTWUp197-YgEZDKgwKjQDRrHzyqKofMh6j7LZgpgF5z3fP202zrXCORwHftkaaD_9gQBSjsAwVWbmRdCJf6x-Fbos6Dn1F0uEh3-PvogjQduV5TniNcc3A0Q",
+     "token": "media:me34tjpBq5Z1nt3Y2q0KI4NAEajJzPzaqJJJDU5xSbY3xa7g7n6bxqeGHuAg-wuERgzbgBWh3pcHdY8M7g5wtjRj8RA-ueamd7IuVgozkCpk-KITuDv3QunC9sC2KGNdOgJfghUaP24GPAw8XA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Integrando un modelo de machine learning con gradio",
      "duracion": "0001-01-01T00:06:02Z",
-     "token": "O6YwP1fS9jANBuYshcdC6T1ndUavQj-GUJ42PUOa_KyF4BYBrscouGuz8zPfKp-dLlK2DKU0uap_E7mR60xm_fY5L6OPcQCHZc0MLwROy4UaRwzmZmkMNOCyhKndiWVWDLKkhr9GZOa-Xr-Q0Q",
+     "token": "media:RkQxQjye2pbd27BZe46vfYgFQsA8CfyGx1A7fPEQI6zn6E9oYvuo8B2w5yic4JsV5QaKQnfJErOLHFD5lcBCbT3wOWH3ITi_wmOFEGqUmpxZHGNxwSjusrgrlkvvZbkzernPAr2Yg_24qZenJA",
      "vivo": true
     },
     {
      "titulo": "4.4 - Creando cuenta de Hugging Face y probando primer space",
      "duracion": "0001-01-01T00:05:55Z",
-     "token": "SiLBnjwga-g3_4m-EmTLPodkE1MEX8Rn0SPCozqltjHX16et7lHzcCMYAAoW65Jci8-codjteDAg6ySHXILvXQupkp8FzyRJkTqh9uRu-_TkgtneB1Bbgdoq981X7k1g1RBpjDUWwqSrRU4sjA",
+     "token": "media:62ifvWEWWdgsSVkAW2LyoCOsLj5CXNnCG9lNb3J7LCWxN9mExkOHl9dlx-1nBKhWsVwl8aBw5XzT7hIvSzGbo791BpZbW-L6pPgLpQiJ0kR91BM33f79xgk6-dVfxLeMYyHnlcLQPflQ361OTQ",
      "vivo": true
     },
     {
      "titulo": "4.5 - Publicando proyecto final en Hugging Face",
      "duracion": "0001-01-01T00:05:46Z",
-     "token": "nGTaxuzEkjdH2UIfDXCtKE3BIHW2AP5pot92yt0EktPcsCu5JfxEcAw9nXMATbaZUQqOnLI864g5pFKPUYF9HL8kAkvTzQky9e8gNAkVE36eWlDc-jjz0Yi9EBjNukDpadwtdGdgyW6o75G7AQ",
+     "token": "media:KMiZV16NF-OsuNhTjsaXAXotRA6jAjdtIcMpbk-sO9DABZLSHlQb6hCmZfRKfFWjNxmtXMLf9LDZg1sL_BAnHDxbm7_kAcHpGe0Y6wFfXe6MtCctnovKD-Fhk7mkzYlyelYwauM2ArzBZgg9Jg",
      "vivo": true
     },
     {
      "titulo": "4.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:04:27Z",
-     "token": "a9qQ2cTnmkqgfnHkjb3lJi--L9XtoQpvXOLBHSzgzLXL_XAWWTX2rmzIlhboFi2q5sDT9OaI7yT7pP6oWbd_SAabe39euE0O5lyOHiFQqdOKEQOtwBxDF25zycvUg_LAk7Ky2N9S-C2i9zFV6A",
+     "token": "media:aGOHFM32kNwiiCg44gM-NracTfJKu2SbyWJs1O3p9IfXtlZWxyAKDuYpcrvyV86c9qdklZg2iaQzQqn3cMVClvKCStUWD2lEG4dpYOsWJ0AmGTzzfS3TFliaPDAU0fOu3fYEnckB4grvqhWl1A",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-09-16T13:51:40.578881Z"
+ "creado": "2025-09-16T13:51:40.578881Z",
+ "pendiente": false
 }

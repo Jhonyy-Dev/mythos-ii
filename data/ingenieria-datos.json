@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:04:13Z",
-     "token": "pYaMWto1orGXEXBIUGFRU_zHEaj628SpOcJS4hG7HHPzi7wp9c-LYzJ4j5xtihVBO0KSumRlmd2FT7auIq_Sb1BFABaLxyxsenaUuj1et7wZdHKJy7wr3eRZsF9cruFLj4GiHX6OUaA-CHNVazwTBEk",
+     "token": "media:igg0kof0RetlTgG1ROpmkibreZE5x878XTfikv1TwAeKk896gXWv_MY528eb2GSaHmwxxAry8ewk2lSZnIaQzsg26iqwlAyyoLHsg4Nn2qT_0-g6j8_j5VJcSNqkybEncMm3BvYuosDpUsXyvMFjRSI",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Cómo  convertirse en Ingeniero de Datos?",
      "duracion": "0001-01-01T00:07:43Z",
-     "token": "Uu23nmRH6HQts_lkXQb80JWcM4lrUkVBJ90XRoljHgn8JZ-_tIjS0YUpYaS6mvKnirvvY6WhO_pJSnbjCAu4_zt-1u6ZU2O8EGVvv2WDdA470XAU85cG4xBE8hlpR5GtP85Hq3hUGYK3RTXiG9BGYdI",
+     "token": "media:EZ3SVses2yPfFkuhg-wXc3-rBzyd-1QvK7F6n65l1-c9g_cXQ8nt9JQVRN_NwsBVLl6pJUn1TXVPc9wajJyaNoFPBRmv7UOZDK5fIKhMKxPTaztE3WXIdT0mpWHJGJwYiZbRVIbScknT5PD5hPMJ77o",
      "vivo": true
     },
     {
      "titulo": "1.3 - Ciclo de vida de los datos",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "YR02UbyJNjfLpzFr-DRlo1AYCgaJgd7-skKfkMGELu9jXMHDD1pzTan8H8F7A5vlQQCQQJwp7tQFi3sTBLrZsU-xJcX3C1LVzvllDAdiOBbUmf5hPBBe9aMxTlGRlO_GvV9u_kClcSGimRP4g2FsPD4",
+     "token": "media:XAsRdZqEZmoaiGS02a_h_ZBnH6bDwAH6AmOU3x0J9ENYzDA9Aankxtq-qW6XSojZeiPD3KVP6ZbrdJikSMsZNSsMAZ2c_Gj880F_cYeWXyp5m5BBpMUjVrfBPiK7HS52IWdnBnCO64fiehJpFzQTeBY",
      "vivo": true
     },
     {
      "titulo": "1.4 - Tareas de un Data Engineer",
      "duracion": "0001-01-01T00:04:35Z",
-     "token": "EFmjBnEShOlUihJpXIVq0knzsnQhgrT--ev9UhaIfAS7-pjf-ba27Nd9LX63REaLA9YSXZnlieXz1_BXAZn9dZ9mTV8PCSDiI36dhNINASfClMaiUIYjXVZzT8V-PIZQszz5eEKG-PHOS3vmHAy7fs0",
+     "token": "media:IKhdyuIQxvO8ONDQD2qRdydiT7yDkz9ul8886SIRrHEqHM2U2qN1PDSd7FUm9SFMQ6i9fRdT5nFkoTfJwuldtnLM3GQ_jIXL-iJpJcU4R6SiHLZcS3kRKgPhBMbRmFfIXhbxJB9b-LQdieBFObpUQAM",
      "vivo": true
     },
     {
      "titulo": "1.5 - Qué proyecto desarrollaremos en este curso",
      "duracion": "0001-01-01T00:03:18Z",
-     "token": "lLXDNEVDyhTHA0jUe6EIPqqJILnRUhkDCzBE_DCaHS5znafa6aLfmKpgwqc0wvRJFInxR22GDdnWNO4BEHjnOAJh0P1lICILRkx4steRZFx8t52l_vAHTAqtoAGqhQtR2cnAbUehF5o2_qqjP-baJ28",
+     "token": "media:El6lzgKaqUsSbnV2sOtqhe7HoRm6d2YQAZiWfsnKLTJ8SPkuW7Rtk6T3VMpnYDx810GT10v52ZIS3MuTzFp6wu0bwWLdYkeeiquLJgUzjmUvtCweFs1C4GLiF_OZUbwXeOM21ArQkeAwyfQPsoJJIFo",
      "vivo": true
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:39Z",
-     "token": "x4-2A8pJtrL-QDxU8aTwwBH_vwwX_C1hyVj0GzaG4dKsjqrSezSXaO2-u2_joKZNCVRagdvhtT6wNMkArw83npk9a8f-Px3N21KOafxmnYvacK4U5mD2rHWBm5MT4XcjAHk8yLJJTPIjvF3iwhsqgWg",
+     "token": "media:aAXJz5JhXzpgUBgPZk7qWgZHbj217xWNOMfrx3f9MhPPGY1Yb7JmQpNL--63smZvLK9LsilPexNdGunEvNmIHwfnH1uCb81R8Ji--w5inIiLZK15VuIH3ehcV4OPJCbzXoDzz-nRB_O-JJoBEf7-rnU",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Qué es un ETL y su  importancia",
      "duracion": "0001-01-01T00:04:11Z",
-     "token": "dcor5YX6xBP2rG95ETmycswUXjwg_AZ4BloGwoVr_hC1v_w1TQ32YGokSCyhe_nzd-zWSPSR3VTjM-ou_IgLMhkQc1j3bZkh5AeR5nJfM8oz6KnGOvexk8S7eD9yAWMBQmPntb6Vr6Spw58Bgiya0Pg",
+     "token": "media:ofZW0u9WKnIquIIT3FdgfBwyCT4kdtb9EaJipfOReFajIi9Ga_K03lclM61UKe-XguQYTznYqw4lxAIh45XkjSLYvLmmlKg6l7QEw1ah0WGE75YEzyId3-HIqN2sB-M77g3bD4hlxvkDI8vzZ8tT9q4",
      "vivo": true
     },
     {
      "titulo": "2.2 - Fuentes de Datos:Base de datos,API, web scraping",
      "duracion": "0001-01-01T00:07:51Z",
-     "token": "AtFFtEld9JS2MDX4xjSqA1GrGJ3xsSYmVb361pkpxVUmoISH7HZevgZNCRw1RA6zg9HVJhORgvCt96uNdKQwqkcb-MB6OP8Np0IScDybfJwlUUVSNyxMaGKXBQI0DHzj-okdLFQiIayPkwADbT-uCb8",
+     "token": "media:-YvKZftfIXIvzOwN3odWlKrWgOoDlfg1KRPsX9nVxREPZtSTf_CFh8XdLJvI7G025ydv82vKh-zoD6uN7MEQ_AfFZ80gyeFt-YnT4e6Ulh-ykBMRQyHpyea6479JNgdm1vbjfJr2JFQe7yAW4cCtcd4",
      "vivo": true
     },
     {
      "titulo": "2.3 - Formas para crear un ETL",
      "duracion": "0001-01-01T00:11:34Z",
-     "token": "mN_vYzKOOEnZ9mjJhxI_Bns2ahv4n93i5HCJ50lMAI_sUwql10HWQe8_GDcb_I-_bspinPqcS7FnuxmcuC-Tkc3bzBI6pJHOkEsPgrxr6qmerTctghsWsELJnyAQKLiNnifrG5vNWYUgFZLYQv--SeA",
+     "token": "media:0gN8TgVRoLgO-zgVytly83LJvDiMVQp0eVYiZ97gwpU10uS26JKJrpenPOR1suk2YNgusZ8c8uel9wgxXPcwRsTDVm2uty2_KZXZ9HTUpYoSZDMGHMHhT4_6wcC8hBjqsc00953M2AoQEiZZ7CMCTxs",
      "vivo": true
     },
     {
      "titulo": "2.4 - Extracción de Datos para ETL con IA",
      "duracion": "0001-01-01T00:11:13Z",
-     "token": "iFrRnbVDhBFxAcp5qEJeNaFoM3ZaPheMMLgw_3gLk4Oy_Baa4A5gfEFaP3cUyIvA2x24Bgvc5evxiTQUfCdc49Rj5Zzf0Q1ZLWAjXmIqRBpisxoyGuXglYg4gT9cc9hm41D6Jmz87VbMO_7vuiCIiC8",
+     "token": "media:MiTp9pbEzywuca0a8O7oR_jBtHas5wMScpjWZPtcJ0M_l7KAju_L8wpi09EGYEgLe6jZU74u5aPXPxGgCNCdiLjppR-KO_JuCiMMkPFp3JdWTNtR5FdRzTZwacTBsaqejXhtNqW6fSFebLf2cacz0fg",
      "vivo": true
     },
     {
      "titulo": "2.5 - Transformación y Carga de Datos par ETL con IA",
      "duracion": "0001-01-01T00:10:20Z",
-     "token": "bVmxvEyA3cFYZuNmioitvAljdUa4_-3FjYm7556509juhkM4jV8Rztp9YnoL32kIoph5S4pyohecY8RC-kAxcBGQmXZumaG7Ask3vj6g5YzbVB3xM9cRyNDMzeUY75QPPt7ZGV9spgVT6qE3P2Pu_Ik",
+     "token": "media:kWzh8ZpjRe-LzxvY6UGHgRBRDUs9iNLM-TqHdkGohTF0MLHsYCrXeutL7O72QYrA5g2yvvzw0GZ3uFMFWOug305EPbRGBYBzso54-c7qRAGAv6PPdemLrtDQfYx8zpcNnoVrJEd796uSaNzWJ7u1Epg",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:09Z",
-     "token": "jBR0qPxd9-t17o-FxVo16VG_aeiJV8iysifHAUlBkrKu5itHrOxAJjGxPjf0_AiAqJJC8Zq6_aIwP6ScRDBhk6VhD-DXuGl6Z7AXQCge6ZceBH8HFa_VSS4G-eNUtqaaS_cboorEatOqVDltg_kSMJ0",
+     "token": "media:qkGer68vhsA8fLJyGmHfK3xn1nbZeZJ49djeMKBbtzQuQFZFtHg5XHW44QuLa2_S4OVzdn4jaS3j5rEI5neLUhl3zU5dm2nI07Mg-iE8BeSmrThEP78WBIAOd094YowA0H3puZHnKCi53Y6vFjsnroY",
      "vivo": true
     }
    ]
@@ -101,37 +101,37 @@
     {
      "titulo": "3.1 - Herramientas para automatizar procesos de ETL",
      "duracion": "0001-01-01T00:05:58Z",
-     "token": "q_50iGfQ2HdaloEbQNiW0M3z4xOL5KOSgr8okFYl0YaMxpq4o0Tns9Dih_gYsrZGoZ4NxagqTC8WLUF_pgcUB5Csb-MB7Dbymf99L_4PxCSFgoBa0IwcVYSVPBy_iJLO3VIX2cbBu4q_iT7F_VXGtRE",
+     "token": "media:cT--pYI0sM2U16lQt6K-5UY944IRA0lE7VW6KiMF1jS1A1PIY_WK0RQ7v8xweVpFwcrNcOBsZM8hygZYFvw-rll2WZ3d8QTOgVPpsZm1tvbskZpyoH8l02Gw7yWLBWd3EvI0piXdBm0c0g48Dq-xetc",
      "vivo": true
     },
     {
      "titulo": "3.2 - Uso de Apache Airflow",
      "duracion": "0001-01-01T00:04:30Z",
-     "token": "vKrTfJylgk-Cz-W4QasRJYup9z6bNt-MgzCTT6Qo50KXwDVXYh1poTLP1Knw6fB9iZ8Y9iSvE5mQkDe6LV4m3stN9O6PuTsemw4jhr664tRPVtvvwBp5IM21Hl1pn-ameRgTR0B8gsXf71YLQkY6oUQ",
+     "token": "media:eflUAeGHsjdY1xDbGPFeJTBfOqijgOqQtISgXcXX_O1jLU67NlU-6dB-fJclFx_QfY7MRSFvvl3K-j26T1jNUi3YBVVRoAVLGdAT0Xv5HsxVB6dOrU84M1-nH9RnNQCBg81H74mT8Gx7ZIEkv76xHz4",
      "vivo": true
     },
     {
      "titulo": "3.3 - Instalación de Apache Airflow",
      "duracion": "0001-01-01T00:12:31Z",
-     "token": "-CppfVwTeRMdxEfPxUtfKj3Gmi4EIERzgZlKvnKwMj2HnNLd_QhkVPpjA3bFpsjo6jnlFdw7Y5ytVpQlapG-m_YG01UNyVYriN5z689PVzqq8H3edbQDioxcBzKttHUp_OmtB92C5IBKkjvrxr6aVmE",
+     "token": "media:e5Qx_gOthvh2LD3uXoczQlXiG51YN5V0MBlINQ6U94OWSjSNZqJcRIofewn9ky_6rz-k4xQ6m-wE-g0Z4M4G04dRV6ZGir9CcGzz0fWB7l_hCEZA7_-EngCx-QpZow9LqvgoccdAvWduAmaklOXaMDI",
      "vivo": true
     },
     {
      "titulo": "3.4 - Ejecutando tu primera tarea con airflow",
      "duracion": "0001-01-01T00:07:42Z",
-     "token": "L5r9TI1YbcjlyI3FrvlW2t2alzvgAECnaY_Z2Ama5nwQhcpsz_qmzBbpbt96OfCqoJKqri3KPszFs0on6ffYWftnx84PTLf9WwMEMb3JG4NJrAG79oCwQx84wvjwJ_2WqXe6E0OVJvB8t9UAH762z6E",
+     "token": "media:yTpemts4tMCEROxjJqsMvMAUxaA-aEJ1jT_YvkzRD0tuulJ4lY5vmZ0doWuDtN8_uNq8rJltUhQxSVbFWlq424gFbJg10A828MSBTgK56LW3Org7WUeDqwebT9Hr2DCdgLR3ENZVto7KAZGIu6zCivw",
      "vivo": true
     },
     {
      "titulo": "3.5 - Creando tu primer ETL con airflow",
      "duracion": "0001-01-01T00:06:54Z",
-     "token": "JjJBsHFlqzQ46jwsC9PGsBCiwEohx2EVwrEE8VANw6Qc7wc6MOJf_HOHa9TWFFybepOwPdJZxLXb0KrnuwDyN_MvSQTHfXTSaeuPP3BcXV2cFRPWqRhfSywUkFXhFov3DDHnIJc71PlDSJFpTB3X13o",
+     "token": "media:BFUlXzIRCtrtDjKRlpS2qMFejHEEi-kBFz3No7pUkgPyDBzpEm_IU9ANV9ctscMprElgNTwZPHhm6r4kMga-grLUco53-EtbeWFC9CxxVEoh5dUxlwU3KDfIVaR3LUHKiIqwU3rTj6AHgBCIAVTq2eU",
      "vivo": true
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:33Z",
-     "token": "P48ygetrVf_7wUTw9vesH0FfOERpi9LEMP27m2ZUT4Q90fRLIH8jo9BmqDet0EVc0T8w0TzYXMt0aUosx4OVJX0rzqIuLOXokAw59_uKIwh-BT65nJrczm-XUcAr3DsdIU_sfLEs_G50Jl900pAmoZo",
+     "token": "media:WweR2IwV7muiCCvnmyHCVWRxMu-_ScAUlU8WYAnzR1Fr3cAsVf5GCR3UlQ4zK2EA9m3s47hVsdHYxJhk0y-CG7h4epN_6PhahACBiV-cMLAod6T5aHR-P_7nHAcSRMMUasjvIWajVOZe9FdzOaCxsNk",
      "vivo": true
     }
    ]
@@ -145,47 +145,48 @@
     {
      "titulo": "4.1 - Tecnologias para procesamiento de Datos para Big Data",
      "duracion": "0001-01-01T00:09:05Z",
-     "token": "D-6JHy13yG8Lz9aLmWJE81rWtaY2VQRa2CsAlfR-E2Mwa01R9Nral22cj9dELhMkYhEOjjT1bsChh4pd-eCAejOR4w91RfpeWXnAwBzUGj8dg4RFpsWI73wxv10_3-lj34dcr626iCtwTF8Jz5ZTx3Q",
+     "token": "media:280NaxEOEUW8ndgHrWVhW7roRh3Qk38AtTrFT7T5T_ahduh_yXAlBiXte-McoRx9TfplyZSPGHWOOm-ynRAi1fco2N0uGxlOk6J7TwxnatEPZwF3zd7c4qoX3GP6rqWrZgOCxmCnmNpk8ZhFfVG4YGc",
      "vivo": true
     },
     {
      "titulo": "4.2 - Qué es Spark y cómo utilizarlo",
      "duracion": "0001-01-01T00:04:15Z",
-     "token": "1kpkNieWO330ec801tQgxrbPgGPXFAlxgnWV_1NTMtIdLlbJ2UtKbAyrsJaXbTp1OAMlXv-NwKWwulFtao-ulMhi2bs1YNJFHQl27KcXUF7EVbcoNpIV-CiIIcfk7OOduitZINT40_fgyr7tvf7Khjk",
+     "token": "media:mHt6graXIGoBd2r2CaC_xFHtPpaLihM8iulEUzmGMwwCE9HjBBpraPKvrcf04GFiye5ZeGFCC-ATUhTehGStEre52FOU3FXb6tcnn1NioXgEjPoJIkx_pkIyDrXnvHLd8bDhsJmyQheG0Y8ExyVcBwA",
      "vivo": true
     },
     {
      "titulo": "4.3 - Extracción de datos con PySpark",
      "duracion": "0001-01-01T00:09:10Z",
-     "token": "uUki6fQA0kpd18CS55vj7h-N2yhSVxfppzrlwMOMPOOWQgxIoqIuD5kbihrD7pA5lW2L-78EOO0dubkiid6ixLDiLeSQ_9rbWxIHUQcn60Ax77-EMH9ulYstCa1Y--cOrJOwc33166_gG606Wag4uoE",
+     "token": "media:co1VneTqqWEQz3qwnizBp1mHzgWMdoytsyyuDI7yhkuhg9kVNNuEMwD6Xpbo7VQ2Lx1wPKFshoz3WTLEOvTW5kb8leMUbxpvAajAsoJ9gIl7bW9Y6CFJQDihFgLu5YAnnSJnnVWgdzORq_20m2Wf0Z0",
      "vivo": true
     },
     {
      "titulo": "4.4 - Transformación y carga  de datos con PySpark",
      "duracion": "0001-01-01T00:09:07Z",
-     "token": "EVmYzCn8zkjdqX5Swp3F1xtIbk4Z6mE6EPnaqQLJXMdKdS0hqC6-hFFG96XeFbRRwKqoTW-caTswGYitA7mdzIJ9eMM4Z99cZTQ-ctKcJxcL4nh1IjNRHxIUp5jKJenifw7_8IPhG0BEJm2sXq3DsRQ",
+     "token": "media:Kkh70EGTGngAwVIBBsd11y5dXdpwst0n9suQsFipK3d42hJq6dfPNDOs9TwvTUj5sVB6UVcJ5OEKfJGTMK2GdwCKB0llWyyXjX1hJSr6ZVQfUsYqtaLk6YKoB7ApLt7kc6iapsKEUw590bQAG-aUpcs",
      "vivo": true
     },
     {
      "titulo": "4.5 - Uso de Spark con Airflow",
      "duracion": "0001-01-01T00:09:43Z",
-     "token": "FfowWfGsG_6uyZ9u2nRsnDzM0SQj1yzGNB6ouSwwxcym5XkXxKHDZbfW5-paMv2hN6gbRvvD-qXq7FnhsmaOD1_dOR7PaKOvAc17TeAj4HiIoyrYyt7D11NI9w4eoTxzvxYcfDToMIFyrn74nxJ1KRY",
+     "token": "media:_pZwx76K4yeHUgJfDRwS_No7Bml5QrrY6peG11eSBNmdB0LOV-u0JjlEh1J5AR3Fdpaa76XigfZowLHGhCdeOImFGR87lYglxEHbO2x99mjegOXaCi3sopZGuK5kUeC3t8lUykrlCGnQBsE7eXJGEd0",
      "vivo": true
     },
     {
      "titulo": "4.6 - Ejemplo de uso de Spark con Airflow",
      "duracion": "0001-01-01T00:08:32Z",
-     "token": "KA2Swhk1mpTkuekjfRbGO_1zdB_k0bVsDYsQ538ysysQdngZyVTJVM0GJIebc7UlxuVQvfdu88GcqifJdeBUyycl2fLXiVDssc9OPwNFVPz0AOf--YLmgqsJRvdMGDGmyKbAv9GbS1KCq73tw38sUIg",
+     "token": "media:74YEPBrNzKm2uEHBdTUncfs1DP74Jy3ZZR28E0sYuNKEBZtPGoWeM9h6BO2kVzexeoflnojyk0s-yjSWsKdaHw1sHdR58Hz4fuIU0q4ZKsq4A7nXDZ1P2JAPOGsxBOU58EVcjQicSAd047gCGbhLSmg",
      "vivo": true
     },
     {
      "titulo": "4.7 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:16Z",
-     "token": "3OyWqxJLs-KvuLqWIssStp_q8-7cyabiSlkfCGOfK4zznLABoPzB44SrgJh7ZNUzot64VeT4xmZ7T9v8Z92fERImkx-Ghjj-Levjc8R887RkazLFUgnbOwjBgHVDFRMb0uxm0ENsXif-xUVkdZ8Rg08",
+     "token": "media:qcMqeYH73Sh9zM7Lxm7HgjEicCbTmifDF4I7WUhi94dFY2E_Px2whkIJgJou0RuQWkg4Vy6E0--6ff95fqjQUWVhA4dBUExONgoKaBFdP82ifGFHXFdHP082W32QZlNU4PhUk9Cy-BltUsw9Ow45c38",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-05-23T14:20:23.698419Z"
+ "creado": "2025-05-23T14:20:23.698419Z",
+ "pendiente": false
 }

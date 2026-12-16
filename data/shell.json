@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Introducción y bienvenida al curso",
      "duracion": "0001-01-01T00:05:06Z",
-     "token": "xtmEZK8jMkeY0O9Xo9W_Hi34z6wyn6KXBI3yCsP8SUwiZJqQ5KED5HxX0zbJ4Mz9mruR3tekhQa7bHEgAw8CorIKetkP61JQMx_x9vj8UfrNFuFzNRWjdgnWE-U5-D5trF9rTPo",
+     "token": "media:pnhR5NFBSjFfDFO2EntKmAkVJlkgeM-1KDmLgWohCW2pNJgylm7o9rKm7eQ8Y-99SDPE83cUywKCz3n0JuCstjiV0Y5gd2P2Py5L8zm7soqFQQZHbKd7Ib52ieVewonPwXHALhI",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Qué es shell?",
      "duracion": "0001-01-01T00:05:10Z",
-     "token": "k7mpKabm0wY_gSs9Yh8VbqbrILUM--yoZxm2HGTj_2YgV6p7JlZxpO2NgM7gwZI9l2bMua_4wAgr4axpVcD4y8Eo3pk7He7A7wNPOtZgn3nkdGMS9UCebZqAE_GJE8WKVQm8lj8",
+     "token": "media:EwsxkLwAgw5nNRz2S8wg8g7WReOEybnN--CIjxgTUZfOuJAWWMQk-bxuX7GioZKKld018TOr00hY-M4oV7qmogaytIvpjt8YjvGaUgxCqBKViPptQsr1Hh8NRxbxCisERzKjXi0",
      "vivo": true
     },
     {
      "titulo": "1.3 - Comandos vs bash shell",
      "duracion": "0001-01-01T00:05:39Z",
-     "token": "KaeZjKtnZTmGgH3US01p4XPp2OAcchTbb6B2WE3W_1dk32WAKupyST5VfwkFJVW7F4vGOan7N0uV_Ime-qDlaV3U4GPQig44uql8q3lJNfyDbO3ml9GT-GlaFOGk0Yn_jtKibSE",
+     "token": "media:tzarQ26tznqi34BqwEJJwnYFjcT1jbRJ0_h-GdLaq9R1jutWXK6f6HBIWZfctGnHaQ5I4qxqprmHfoO-X4HpjzlztAL2YKHWnc92FYbFt2tVY2ONch4jXlRczTd4f0uZ-1yqG10",
      "vivo": true
     },
     {
      "titulo": "1.4 - Aprendiendo a usar VIM",
      "duracion": "0001-01-01T00:10:40Z",
-     "token": "-fg94SWZumm_pNco8t8H_hP6617PbRjPfp6n_U-iKHU6RC-kQ32cBtQi53yOE9F0aS5eJCyKBlyU85vtzPm097nQz0C9IWoWngvhzhyY3hRM8uB1HRfB2gUDVDwdWQdN8_8QeTc",
+     "token": "media:F40qQ3oMVf0XJVBbgdbBfeyhx-5Rk9cdrsC4rDMLNVLWiyVsjoiCnOJihk9Ai2PcKuSHDaKNj1VA0aUm0kim8m02Cd_1XQmlmF_skXC24VM0l3JgWVbeCdwXd8gO1tYLgDlb5Es",
      "vivo": true
     },
     {
      "titulo": "1.5 - Configurando el entorno de trabajo",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "mTGyNIXpGa8onThFVwoHleHMX-_LEnaPJ_QVfxqk7Xg7geGOHVxV5uqeg_FxThYcSCLuYlEmqXSyuCi7hHlstXahuvsOILKsC6sIJUBtobv1xp_eu9Roj-EsWYi58SU4lORsphI",
+     "token": "media:PxR0Qaw37v6PXj5EknYeIkFkCBBKH2a8utyK8u9zvWz15SEVHImJ6KH5e85QWkEd_tlUz0ITGxTp9eUOfyhss1-YpJFBIu916ufEtMAaQeKoUGgid1sZryirLaz6zMrkL3DfPMA",
      "vivo": true
     }
    ]
@@ -51,61 +51,61 @@
     {
      "titulo": "2.1 - Concepto de variables de entorno",
      "duracion": "0001-01-01T00:05:46Z",
-     "token": "N4ktUosJ1LXYSP4fMh72obNq-NAH7EOxcvvQQcjBJLqy8P0tPUlPkhin75oI9pzC2Vhbon0jS8pzhXDSKyo6_viISJWrCwboE-xBcTfS-x3UetMTbHU7M7UiiHOpsNieGnZz038",
+     "token": "media:3jrIPrWUvsms7zveUIWe8-DsdOwaK2xvLsACmtY_pLpPmBv88EJKuG8K6u0YG3HU5_tNZp75VP70lZMvoQT9Tn8Gv9XPZUjBJv1bDeOGJuWt7STkaHBB8zMhbVrZnq5OhfMo-5E",
      "vivo": true
     },
     {
      "titulo": "2.2 - Entendiendo ENV y las variables globales",
      "duracion": "0001-01-01T00:04:21Z",
-     "token": "RNJrFwHm3t3tYcaBp1XcG3WQXtn5Y_bKPagHzecLok-7gOBQdc2bmAJvbc904IkrVGyPMkqiSQzs1SgBWluBovXjpiA39ZQEbFd1xQrhBxExXqsVZNaeEzzqneEKWbc2BcEfGnU",
+     "token": "media:2l60kGewISBOUR7kq9S4jClmlphOtzWeQe-08HgzHf_pAjxTfAXQagzajstZMhGzNoPvTrGv_b82MAiv0G1dr72C2Adu1y0ap2pZYEWCbK63KoF9E8dll9hCuNQ8MYFy7aAdt1c",
      "vivo": true
     },
     {
      "titulo": "2.3 - Entendiendo PATH",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "XddCsZQc4cpzuF7PtDFom9MwRd40F5ceeme9y2HNOFhrJfcIH2-2tAB6c2UHrjXmWWroNmfTZ2lAUczeTKd-V1Gtgg4QHBzLDJ1qbHKtnD1XIixe84pS2LLXfCO9WPzuMCKVX1c",
+     "token": "media:KOM5nqVLhJVXX7kpnrLL9fxLOGp8X9FOaYdoabj-yD7HURIhXd_yx0F_0QGvDlolj3B2OtQXxevxwstApH5gZrtvLfU9YQwZo32Jq9MkyD2dpxNzrtVyvniRmYBeriAS5EBrLgQ",
      "vivo": true
     },
     {
      "titulo": "2.4 - Mi primer hola mundo",
      "duracion": "0001-01-01T00:08:46Z",
-     "token": "yjON1iDzoxrf_4VPaaSCG3SPNn2ZIjC1MF_0WN3XyqzbyQ4Xa7GX_LIBfTZsa3MVcRatwaitS-LoR7t05UhHeg9UUF6ebH90ueOahkZX9qL9ivMVHP3sUmHdOuf4yOoX-6LVFyA",
+     "token": "media:aLiL0wMad_cVnBWL03RFherIxtIgQAAeKnnc3upNr_Qr4Cfh-IK_HfGzQjvVg5zkuM1Nq3hTgmfJyKu4xc_tDLqdLJLbQDTl0XRfqar-DTteRQOYUSkLD1U2PbaEiDhNk0u0vNY",
      "vivo": true
     },
     {
      "titulo": "2.5 - Exit",
      "duracion": "0001-01-01T00:03:36Z",
-     "token": "pGyxlpepJLXUXz_av2am3soKGdFWefsGLXb65-FSUf6mB9gGulu8flXfUkGmVoRMafqodCseI4PALvKsyXKzKr1RaXb9HjopGbjuwqmqBZ9-71STNaVckCvmeWaXksubnr9uLig",
+     "token": "media:tmtgXVRdIJwluN3yh_ZfTlJR9AgU8NSwQ5cUd5X2RFlK53bqsFP8cTOsMHvRHdKw2s6Mxff9z5teKXHL1yMCxjY_LkG6bk8P7BmlcL1Sv3IqOTPYxfu25vYBpWjSGT8dojRC7n0",
      "vivo": true
     },
     {
      "titulo": "2.6 - Comentarios y declarando variables",
      "duracion": "0001-01-01T00:09:19Z",
-     "token": "u1fk0m_j48-ffEPx4PNE6MVQF5nvcCgdpNb7q-dNJXPKo-3ThNCmcLXJUBzYy1W04RNGyqX8g2bcR_YatZ3YruOYihL3Bq6WwLnrV8cjf26JwUawTd8hXMA3AbqgsbhMbik3XSc",
+     "token": "media:gkav0cd_2_NWX1Q8pBSfGFknyFS8DV-h3JhsKW5eBpKYW2T-CQH4yYuCQ7EIJWU35GqhW5bKqxjuo0yFYbvGD1ja8iPCkRWnQlsHlDa8LEtF-F7cstYZ1nHj67Sg6u6XUtMQzGw",
      "vivo": true
     },
     {
      "titulo": "2.7 - Operando y manipulando las variables",
      "duracion": "0001-01-01T00:09:28Z",
-     "token": "cbb-N1hAUjDVKxXO4hv5h-oCAgac1R8HazuOkr2_eVewkPP_kx9Rgrm85FfWzzu_eA4pKeKR7LdF2KM3M3ELD1NAhfAdIpiaIQCxc9yQIJWnCKeai4THi1nN4nR8WD4lgPeg5Xk",
+     "token": "media:6G4-FsRw5Swk0OOS24ZO2GVOeNZDr7Nbr6zAgihg6qe8xAYEFnixWYnDlNwNcy4U42-j3_JqTxflztO2J0cIxZCxIUhcpjtUzKzkl1-x8ebFu5AfaWuQJmgIOdgegqVr34urnRA",
      "vivo": true
     },
     {
      "titulo": "2.8 - Concatenación",
      "duracion": "0001-01-01T00:05:33Z",
-     "token": "YYObjs2HuyKVsZ2BVjGnGM6Q2-tUMLoIUMvLUeFd2G0ZP3tecmo-MyJy3YmHHuDrT8zrx0JTX5TCnsTOVCc1gWWwh4mZpd3KUgj2y77_IDS2JiRfQ49lxgg0HwmIDiNySzLTng4",
+     "token": "media:uPoar9azBFq-LMJeuwQZHDXlrxw1ZjOzhYauE-Ht3b1y63o1WLx2LrdtEpuBXGCzIaL4iZWRU56OEbi5b0XzYMwFcOJmcQTWCwhBNYfRpQiMSjrXnNvfL1sqEq1sU6XxTW6RE8Q",
      "vivo": true
     },
     {
      "titulo": "2.9 - Definición e importancia de la programación interactiva",
      "duracion": "0001-01-01T00:04:30Z",
-     "token": "ms2BaBtCGKYm6bXb4nS4bpdXS5tPPuv2V4NcdfNhAb9CoOs5O4pmTxEcsxjxmfSL5X64v_7bidcytsrTA3FhWsWiLP0ZeN_uAwwTsIX9QgND6q5wjpisXlKl7z62ASa_cMQae2k",
+     "token": "media:vLiGoD978kvhapbsAg1uZm3NhHIQFOqWuQ7kZfvfCgSq7By8j7qesok6V1ugY7Uj9TJBTTvujEY0yzW97ZTd_Ms2YuFa-wfmFMvulfoEgFz8kJDJ1d1XaCnRBqWa06eWzNTgVlQ",
      "vivo": true
     },
     {
      "titulo": "2.10 - Read y parámetros",
      "duracion": "0001-01-01T00:07:14Z",
-     "token": "iCsqKMj-y6C-bYUtUSTDOp7I2TE3abrUFilyA7S9KX7qKthroC9yiom9oKOXYa4MM6PIWSBKPBXhNCwZaAEkYBOh66ikQwp7xLumPu_kPhhO7cD7q3AltgEn3gWOoG5k970GSnk",
+     "token": "media:NxF4KVMgtaEU2bEXMuOSxvT4-Va_8_WKphqV3jqPRJ_6L3oN5AL_UjYUgBXNVdaGi7OrHTWy2eOTE1wqnzupD7XZZOHrfemLK5ucZCogA-UqD-4opyzvnwP6_mgr_dIZekDFxlE",
      "vivo": true
     }
    ]
@@ -119,37 +119,37 @@
     {
      "titulo": "3.1 - Definición de condicionales",
      "duracion": "0001-01-01T00:04:09Z",
-     "token": "uZkBl4WuVfq7HW-N9TJci3aJ6I0asvxzPpSiSlpktlt46enuakb6-VkenZ2ZJdSVWWulvdgRHcD3xGUxX3XIOCWKrVy7PtiqZqixlvueToOlEYifHF1EA08-UZdrFWYROrUPb20",
+     "token": "media:zIK_6El-8rZMaVFzg-URk2H7P3JKfzGQIhPXFtQKjjbB3KtDhnpWvhykMlii1CoJi4DThaOpMxQcejrj1jfzGs1KIU8XiDGUxUK2AwsfzUZRaqWTzvwsqLOI7oMn1M68omutGag",
      "vivo": true
     },
     {
      "titulo": "3.2 - Sentencia IF",
      "duracion": "0001-01-01T00:15:15Z",
-     "token": "xs2E8KZWL97wstCz_bgAIfHKSV2Xpw-S2MxYRN1NOROWnIJvp6FoU1hAFBx-u0qhPaagpLOa5ugJq73Csiat_JKzk-FTN5lrGQjMLQ3RE5fLWqh9TTD0M3cKaA55XEOM2lgmeiQ",
+     "token": "media:nymuDuyQcprdgTGUgTFN705Mp8Oe6r4pOfwot7A_0Yiu5pU3AL8pR3HLxaZQp-Le6OO-qt48ED-UCYhn1uP4XnF6drBj4dqMfTcxMgY_gzU8AyiZpeYNrAfPt8qco3AVjzZhL84",
      "vivo": true
     },
     {
      "titulo": "3.3 - Sentencia Else",
      "duracion": "0001-01-01T00:02:52Z",
-     "token": "jdMwk_gYmOgC39ruQsm5BLM9_QrcUt3OFIdHQHL21sS_lBq2h-rhNRkQNBnCfH5hmySFVkwvcte87SV-X3hqlz0mqsHgy4rXzv5N9jOKN_-VkenPo4prjXbys_b_pGEPiFsmBuo",
+     "token": "media:joKlgGHfRRTlVGH6EbjeRBKWARgqLveDQ8s-EcX12IPLuhVoAfqQMBkt311pV1xpn2TcYzxVV42OLaIgSdEy3d9AEcBf_xPicYHjH03N9UUwVsIZcq4p4el009na5Y7ba6kN0sk",
      "vivo": true
     },
     {
      "titulo": "3.4 - Condicionales anidados",
      "duracion": "0001-01-01T00:09:02Z",
-     "token": "nYFGsI5W_pJFgQ8SVS_nWz9fCei84VhyeYiikftCZtXhScW3qWB0Yj-9rFkFDtdiD31wnvIpWVmFBo9m_ABCzTpvMG_iDRBi0lBWE0Rem5gFVcH4RLBI9O2sNhlz5HOQm1Vsmws",
+     "token": "media:gq1Gax3CSEmUMCAaHWR-Kr46j9owH1J9j2hPqqhs-NWu_4zymUmkYp-5SOLMWrCvfPYkAz-XB0jB_ujivulnXvREKHA3rj_MmO1VuHKxNVQQd1i3JaHy_LgyR86GHskrWnGjXQ4",
      "vivo": true
     },
     {
      "titulo": "3.5 - Case",
      "duracion": "0001-01-01T00:04:43Z",
-     "token": "Edtz1J4Q0IBmHLtjoF6knIFrTd2GTnC0pANOeJigfgvQ-Tz0E2fz27uEajmpCDXk1oHYGBWbRQ9QBf9Hfd4ZlMaWBguROD6bxBrN017GA9mjJP8xB0N3xC17QgcJI7QbPa4BWWs",
+     "token": "media:dr1hhs_pW3ohQUkBO8ThLGKIB_Q7BOVWrxXLdRpETFkf0Bjv9h-oJmgfW_ZeOhGrBC4k_rko350fVcjxOMzB-3QZm7ggeG8YNI-DWikK8aF33QdsK2s4c_P-knLUU_mCbwYByjM",
      "vivo": true
     },
     {
      "titulo": "3.6 - Resolviendo problemas condicionales\t",
      "duracion": "0001-01-01T00:05:22Z",
-     "token": "wHv21Oxqk1l6enI78aNGpIBTbcPIWL426kLln7Pb26dvGN2CP7IcsVrBs2kM1kG2tsRMaO8WcBRku4HPtxdrhmrn9N4_cgfjGpl_7D53CSdnPja3JiEABdFctZFw7afcUuDYG7M",
+     "token": "media:qWuLKmmXq4nLUW9Gkd1H3fHSL6kADnvjEoQfnR4IpzD98s0Faddn2YBsgQnY_mE518ycaKZ1N0MvXqMGQ9XhBkpG_NHLXJVtWUY3de1-PzKO_woA0h5y5uNEHoBq6IJH2HfPTEc",
      "vivo": true
     }
    ]
@@ -163,31 +163,31 @@
     {
      "titulo": "4.1 - Definición de ciclos, listas, arrays",
      "duracion": "0001-01-01T00:07:38Z",
-     "token": "hcY6SDBR5HzkeVP-jwQuAx4tLvoEghz_ga9_eGMjGS1v75bv6HZij9I-tCbyFIsiw2maQ4zA22ZI8wYR3BuYtQLIBOd4U78z5dGUJjKNUDJ7oZ0h-2Py_WAekIN9tcjPoVwaeK8",
+     "token": "media:-3R11Bwj4GGq-DQFSNBwTxQ_Nw2yDsNZMwwj7rwTehrXPPGmk_H-EqlPGy4Gw1udrHwgQ6mVdBzkTj-HNRF3bK7U8hyiKwwYwFe_W8KhZNRTK9pl6CPsfbkCcbmiBQuod6qBZNQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Loop for",
      "duracion": "0001-01-01T00:06:47Z",
-     "token": "DI-U-1SCnA2Zj965i4pYrGgJxOAZVeyloe3eZ2hcOfihwrFwLFEvyueoutn1Tpkp0dGfPpYh3vqPonGoQ30-_vSZ89A-KOX-PurL8zBItv6LWIjDuYPz10lCBUAKpB0F2C6Y1N8",
+     "token": "media:7PkQwQBr_3fFhe7nXrpRczZDhjy-4wFKzyk3PvredVA0DVfIo-JOfqcvLdnYfDPeQfK6iOS5A1LT_AMbXtNS2JPIJifGtGH1jZjUbCWJQQ_ddsKuv-x9J-lhzEzSwNTZpiaiT24",
      "vivo": true
     },
     {
      "titulo": "4.3 - Loop while",
      "duracion": "0001-01-01T00:04:54Z",
-     "token": "Fdf9hPsW2vzUuhhNN8looEYhhaUwCgwVxvyH9Ri03Rvvmj1_V5D_Dpsw1ivm4bnEHJdYDXkksn-bTvG9km8bvickDJfrZJy72RoLqhJW4HDDttw-SCNar2Y7L35UY_Yo1PMbhno",
+     "token": "media:IOdgU3KShHd6gl2EpH-NVvA5wS7DIK_OIUuqbQhS9bghZ5Qj3rHR9-9YKp_ABxXFlJzkfGYCzrCj_C27oiNgunmlnUEhSuE4hFJ8oBE5a2YKu9nJ7GPjHCCOavRDq8D4lstj1oQ",
      "vivo": true
     },
     {
      "titulo": "4.4 - Loops anidados",
      "duracion": "0001-01-01T00:07:52Z",
-     "token": "bl-z_qeKdLc8H6R_Nwc-hBXAZOITsi5OQCuE52bbFUjCLE93he3ZysLsKVC9BcVCH8CBTZjvWH_nOlkU0LwrvnOm-sDQcIF9CUlqiOVPKthg8UkTwQbkd5Sh8abrsaskYLTbnsM",
+     "token": "media:cEeHkuEKvagsNRF6xfzmKJM1zcxG3J2k6tYMW5DlLgsnbZYtXbHQu6Z3ewXAzUoKzUqN3nN8xQ4MjVIfJRdx-t1TzBB_roURFyJoyE84uunzeSNfQGQ4JBSOwJtQTu-j7Py7v8A",
      "vivo": true
     },
     {
      "titulo": "4.5 - Ejercicios con loops",
      "duracion": "0001-01-01T00:05:10Z",
-     "token": "_ap5QWwE3A5CNQ7NenzJh6k4_Wi8SIAQ83TXvKtARsrUeBBi0nSIbFbN1rvee-XflgvVFXurCbOmihbceDLHQd1sRR5spNUw-hu7V3dOXOkaa1RVScvs6lJWewC9upGK8N9t-c0",
+     "token": "media:QuBuvRR9kfbBsPXBLCfEnKoAY8y5xlyVU1gldP8AnDneFR0lv_LbAOa9X6dDlClJe7DE6MVm1slNGoO2d-cweD9OYThha1HHy4y_qEEAyyYDxqBd5JkMdCp-MWADZkCO0dp_zKY",
      "vivo": true
     }
    ]
@@ -201,25 +201,25 @@
     {
      "titulo": "5.1 - Definición e importancia de las funciones",
      "duracion": "0001-01-01T00:05:16Z",
-     "token": "_w0VAsIkOPvqxGsqmRtB2xfOdipQja2U3idTIIMRxvA_PUAhBPrhAVU3OsN5bA11dkmru1Q3SR6468EjA-ioMAdP5c76D61Rh3oMYOt_OPeUvJq9piXjpkzkXtWxpxSDG7jy2Hc",
+     "token": "media:EZBrzEIwrXJArVLwg8lauNQ_GLeS4mwghNM9Lw-2KvbJUexoG8C5BCh3onhbTe5Gg6R7ElsYI9eYSZ5cxZZLbFboM4riCxf0jy0SbJCYitD_LGd8Y47TzyVvFdsY98CO2noJQGg",
      "vivo": true
     },
     {
      "titulo": "5.2 - Creación de funciones",
      "duracion": "0001-01-01T00:07:09Z",
-     "token": "EZrOKrv31d9U-N75hsCtkC3mrcHYRX3J6T_01cWICn2p6KDyDwucHw7961qEqcv86EjNNbeZMRvEAMY9pAbSbRP7T7oaPt10fEUoZrxhaUyb68kOOthDNSyntYCFSLx3j5rGqi0",
+     "token": "media:JhuNm2WMbeOkGZSiwAGhiZoPYcnFPi83r9px5Ycm8nEFy6rx7Rle5qcP38Ty2aAgj2EqsaB2VUkOK1ydl0H7vnblpSZE0AfWWTIibpmln8NMToi-_l08oL9nsNbloPFRlXD3Bss",
      "vivo": true
     },
     {
      "titulo": "5.3 - Funciones con parámetros",
      "duracion": "0001-01-01T00:04:11Z",
-     "token": "pddNszcY3QGRPgzzF6o0aelymhDhtRoYFvY9hhIuMOBdwvPoHYWZn245Rjzl53tahD83iYXb9caaJdxNKQnwVCI-3OZhmu7v7NJIBmgblkP-3W9jCnShLUdWvU7NWUvlzv-Ge54",
+     "token": "media:M6bo9dITNEcQEdep5h9SDHr2TAzet3cOq436rXxD7HMTrDqCp8lFoSa2mfii1J56Orw3_NXq4J3z08eRq0lBN6D8vav4nYcez3Lmy2ObBI0cpS-tAu6h2C1iWb6vbfQpnwNHNa4",
      "vivo": true
     },
     {
      "titulo": "5.4 - Resolviendo problemas con funciones",
      "duracion": "0001-01-01T00:10:19Z",
-     "token": "WUyWFF_NQrMjegsmnCXGd3XVawlPDH7dYYqCZH8OSz1DtToZfnAd9N27hvBjhFhs8czHqvVrRUikoU4oE9AuYuIEAixOYJpAaw-6Pc_m74v6NGB2dBEVL6oAfoBUuvjPyZ-0QB8",
+     "token": "media:Kun4xIPggyidYqxW0Bdlm-4lN4MKlSqOFIpeN8POos62V8ZhTdrAwNn8FxeJw_WlUvowyCNLStcWzCQATqOlwovQphBlNwRzu7r6u-UMyf5tZXntqvhRoaaU6jxAzH3fC0Zb_VQ",
      "vivo": true
     }
    ]
@@ -233,19 +233,19 @@
     {
      "titulo": "6.1 - Introducción a archivos ",
      "duracion": "0001-01-01T00:02:59Z",
-     "token": "hfSL81boFmEXHeDx1_IxLZh-xK0L2IL47gMst2iWAKxC7NzjfN2VPeLoIvnM-mDLoxTmNtsMzqL6OEjYJ6pwAadasuT_9Jvq1SxW4cB1dMQ9SgB9Z4G9AbMVWp0fxePvPs61eDk",
+     "token": "media:sRa14U5rE_urs6HWg0PYGRQf5MYv5Oqw297JeNkqTWRHa2O1r3PM4GzKuNvKkGHLGw643MP2phcyll1o2ICRIRE4YbLr0IlAnV_S22fMMBAOJIWQ0sORQBN2iNORRe33eVQ1SAE",
      "vivo": true
     },
     {
      "titulo": "6.2 - Creando y escribiendo archivos\t",
      "duracion": "0001-01-01T00:10:24Z",
-     "token": "f0RTPwTn17YaHUxq3GzAMAyjcyoYu6C850QV-RKtoc7Nr-aie0N1wxnWnA6Bf7HkfnZixyw31mhR0YY7X7iQPRLp_wfW0Lnqnh0XsAwsbqbD_D_4i0T21JQsVwFz1hqIUzfSO9A",
+     "token": "media:Cv6QJLsFIZE1zvODboYOzZwH-H8HGW6dKV4FpPThMFto5x8jRwJQTDXd39shSzhYvWXs65rLO1xwwToZBzj5nJFW7VBjgDlL3_yU7fWOAP-hxrjE4Nw4WE3zGFCkYxwqpw2Z9RM",
      "vivo": true
     },
     {
      "titulo": "6.3 - Analizando el contenido de lo creado",
      "duracion": "0001-01-01T00:05:15Z",
-     "token": "JoolxRNv_A9SpgZTeeqSn-IT0id6ado3GGeSOFS9p73kn_NvHE5EkBALrE1-cHh55XWygtBvQ7u-4cn3ZSdbTxd_7h8vvmo-3KTqg9Gow53f3d42QJM9GotWStAtLH1_Pqzi-VM",
+     "token": "media:J8ybQJB8XXGJXoU7eL8X1LjhPqaoZhzT0H6bj2VjJCHYVwMForMHEk1aoeUVQCZVS8wnDCNq2QbAZZ9CS7N0nI3cSI9pfF6rk21gcWdu806pnwpKjW_cGn6wkLb3Ugu75gIu5K0",
      "vivo": true
     }
    ]
@@ -259,41 +259,42 @@
     {
      "titulo": "7.1 - Presentación del proyecto",
      "duracion": "0001-01-01T00:02:12Z",
-     "token": "Da19ShF5sfgvKkPfFaM6jpolYN8peMvhLswgFAsYbWYGKNyJ-EPWo2UoBXxIG3j9644rIZjQGJgPs8SWOUUiDrBvtody3-6vMo0lv2iFmRoPxroyucrxlsi5tsP7P1DECR4S0VY",
+     "token": "media:bXGIhldOdgryqRNK6YQBh7gh0ZTAJxFKEj_V4B_HcMoiGhIrn1fr0nUj-W9uhgsrbgZ9xA3NqviOH_mJVkcp7B4G7InZAXS7ZIMCaAutLDLaUwWidI9oZwQrfae7rPaZKOjBvvY",
      "vivo": true
     },
     {
      "titulo": "7.2 - Creando un menú de opciones",
      "duracion": "0001-01-01T00:12:57Z",
-     "token": "j9KyVDKghsZ9pevNVl4yGifQmzupKhel9Z1MQHSPqRHOhqwCiC0CxMXyefq-xBqqDo8F5EQ1pmT6kfJuub82kRpPLg26HAGLx_vo7ig36xtJ8kBjJVzfdJmefVzmaCIhuVJUY00",
+     "token": "media:hirY_unJloZd_UUKcAYOYPNbnRbUs7iOJAAXbHu4h875jxySJ0pIbRZ3ZbX3Mz3-aOs3X21_QNKrcFWy5TCNcQyg9g9AKoe8Fcvg0uo969iPgUK19i5hv1oyIZXsHxXCnI9KXu4",
      "vivo": true
     },
     {
      "titulo": "7.3 - Opción 1 del menú: IMC",
      "duracion": "0001-01-01T00:06:39Z",
-     "token": "HfykyY2Hg1qxhGTcjM00rtBl_Cvs6cMLSKi2zX8O8GGKQ0p9ahSXnm-yFvGyE9-U7ngNfF9F433vAemF103e1XHa4I5_tu7I_YrnezMS1EDEYIh9byApVZgCYZqWziZPasVnoi0",
+     "token": "media:7O0ov0cQesjNuGcKN8DFZTyaQXcjUVR4wm9lD3fZWlmkpDskYEJS9_Jcc5F3pP6JAkkgaYflUirbiYnV8jsCHimwPgkvUM6tE2g8c95VjfY-x16f6XIkKF1V3nSCyTSDopQTMSQ",
      "vivo": true
     },
     {
      "titulo": "7.4 - Opción 2 del menú: Calculando Áreas de figuras geométricas\t",
      "duracion": "0001-01-01T00:08:16Z",
-     "token": "GWJVfTxNBcPVheb1cY0H9bVe0v-jABBmJiucn5KStWbh3Gv9PzaZEx0zoq5lJ0cE0C9FKDg3VxV197QPOZt6d2jJ_qa0NmpmspfolYNPiqnYwGR8bqs1soQTdNUp2xZ7DlsRN4Q",
+     "token": "media:KPPqxR3DyzGW0N5yu78mKVlIuNX7JT8eGbGptn9ZkfrbXkPA74Tsz8rrXBSvWCa7NSv8egYrw_d77bX3BBttwSZaYeZI1LJGydUiPtR9GTtU9mnI49Ke6r7kVL3YYVZYssha-rk",
      "vivo": true
     },
     {
      "titulo": "7.5 - Opción 3 del menú: Operaciones aritméticas\t",
      "duracion": "0001-01-01T00:09:20Z",
-     "token": "oyQbstaM8_wDZc7ALdcgSG2EWOv8y7p3yxE0B-pn5FQRkJI-wQYHFX_myenX_1pkZ-SzRd5Ll3oeUtjqprGprP1GWslHPn5C7MZCKtrpvnLYQU3HzqCWhO9p3vANVBP1-o_CqfY",
+     "token": "media:VYWVWrPOPosUmVd3Orm039JKuqo7i7JztODsLeN63lgJlNoPj5uXKBUzIWgzmcVjR9hZVc4-im5sHXPP_SxgBRAJJsuu249Xm1a6_ft0j71K800hEYCcwGag-noIFdrySh1Dtsk",
      "vivo": true
     },
     {
      "titulo": "7.6 - Conclusiones y fin del curso",
      "duracion": "0001-01-01T00:03:36Z",
-     "token": "RHJWRbX5BrjD1TauOnrG_raC2BKfh6G-hAt006WDrh5wVIOueHJ6woHFZUJOS-WHiqVj-idOi0_Ys7w8SaAov8E5xCbQkXADAESZicvrG0HuUVMEwQjXUloZs5hi11lCC44yFqI",
+     "token": "media:VNDpCiYA4H8G0hFNH0OmcOQbxO6-zCTh8xMTEl8-0hp3DM4qhR8ZqNst8L21GRNRcI2VwrjAoYcx0JxKXGgmbw7aYGowFcS1EUClSVTN4MovgjIbBFq4j4v9syr0CMZ5PPDA028",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2020-11-25T16:10:46.76506Z"
+ "creado": "2020-11-25T16:10:46.76506Z",
+ "pendiente": false
 }

@@ -13,25 +13,25 @@
     {
      "titulo": "1.1 - Introducción al Curso",
      "duracion": "0001-01-01T00:01:53Z",
-     "token": "55lmO5qRl4czkrqI9lYnEt4JNroL447xGtf8K0vz_3JApYgSdceNWYdBg78nGYGZ4d-RnibrlrcpZsfJz6kPLYFdHcWbR1OLyLsDgai9s19ziFGFbTfeqC2xXWiZGzWOau7NchuHbA",
+     "token": "media:4XAlvfxkzvqCoRairHqPfrwvpGqSDeUEnXFizkq_aaYikGFY8DUelBT1Nn-Q9dryhPGEyg_WO9P3J7BXclWnAb4fXSv9qo_zCsO5gzoOazznuA6y0QJfmRPn-1hhTe86Dg4yXO8aXA",
      "vivo": true
     },
     {
      "titulo": "1.2 - ¿Cuál es la importancia del testing?",
      "duracion": "0001-01-01T00:05:28Z",
-     "token": "_fyFKmg_Tf53crR6lUoIoS2wOH6HyqkUgzOLh8F7WYr15tYCRhAJwg4cpA5NtdcRqaqclkHwrV-rbC63oCa2bmSn1XQho9_eCKaAClPeGhew4LFm8YL5KVLMQ6x3QsEyhVeUNa1shA",
+     "token": "media:i5M1xGhEqaMKtO6RC6q3c5uIL18o67xNrnVAnuZE-Xmvw8mQgC3FcYE_WFnIo8BWe2wDj84r2zZz38nIaRPUlgZWCYh_N2adgxr3GnWs64bdoDQLmpkvZmvrObwQ6g6RGmIjPCFGnA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Conceptos de error, defecto y fallo",
      "duracion": "0001-01-01T00:02:03Z",
-     "token": "cjxp_T8SQdk4vXbq1_3dGtgclbJf6ESCd4ddMCxYob1XXVb7mwJsF2veoI5jBuDYW_Qs_1yguz__TGpYz3OHrJ1LUfZaBPv1YTDkNjedloHWo_nLvkO8f9YFnJbrqsMhtncGAPiqrQ",
+     "token": "media:XzcIt6g_Cp0xXcTmTTmQHxw46qxUMRWI0vudCDTaWN33PBKOuK-2n0f8A6R_5uk1_XAFJFTg3bnpiDhsO3lRQ_1bkIURKlNV0gFGtgLu_k2lCr9C0PIy70K3s1uK6ygj6seKadrwZQ",
      "vivo": true
     },
     {
      "titulo": "1.4 - Concepto de calidad",
      "duracion": "0001-01-01T00:03:05Z",
-     "token": "KoGVJp4QmfEwzXL1OJZ5F04n-9_C1tDIiAtbgYbo-2xaCXouK4PHaF-b_VFGdHG_ivrvx_oQx21GLqrNY9cmlfAaYFH3H-EQ2jxqbH5b3nSkp5G5IZEQkQq_cn9NYhfHSUR3DXHaHQ",
+     "token": "media:UL1DaY0KBHY0LtRubUGBwZ0lLN9511eNWnNcLNqLkZ2dyQAvhSeVCDmeRxzQz0bVQrVlSHOsTyVSF9L48tB5VfuXkFmmSrej0yP1iDqzzerP5GnCUkwfvT223koFRsNLf6MUmzzQjg",
      "vivo": true
     }
    ]
@@ -45,43 +45,43 @@
     {
      "titulo": "2.1 - Planificación y control",
      "duracion": "0001-01-01T00:05:20Z",
-     "token": "Hp5wa5gYcUKFD6O8r-xaEQ9MxlV6ofMy7Y01SyAAY3Hw5k3XaLUxVsN3Cdowctwewp5aIOI3wTnEj4Ou4iCYPguOG17LK08jWn3PGUXq8ycXh8T6TFTI0R2r70Ajf8t_NhOtYQTMVA",
+     "token": "media:6db4gmmYtrQnguZzO2ET_TQWoV9E_PlObNNR44PmOK9eTRQvMOJsCoz9CQGnuk3GhCa7ARu7rPkx-PWkZ8CiCxahi9j6NUXX18ca1uVj5DDQK4oBDtW-iHr1OXOg8SPwotJ8HJ8Y4A",
      "vivo": true
     },
     {
      "titulo": "2.2 - Casos de uso",
      "duracion": "0001-01-01T00:03:48Z",
-     "token": "lNPkKH-Z8QRANEC4ifvZICIVcN8IubRBvAZ3yVsiVC3eOJem3NskeaSJ55tRcyU7FPmzIqV3DNh2T78g4uvQZmc94PlRIdQeDAORSycMc1iKXTeYjWZlg3r7bA6p1FZwmUDwNaRnbw",
+     "token": "media:E2TvksbAd0I7y_ecC-8ZYMQ6aeFqtPTlSDTanmr2ELXyZq6clZNNLbubpqgRUwrYcq7WGF2hIE0T1cSqgme-pW2ow9uJm56mnSzROYSVhGpT7_oyortccewedWfFJWXTnW20J7BabA",
      "vivo": true
     },
     {
      "titulo": "2.3 - Tipos de pruebas",
      "duracion": "0001-01-01T00:02:55Z",
-     "token": "BjhfdOrI0TDtk9l6IIjVowwkoDMnLnjTaooSjDDHwg56nLTTd3znRfv2mhLo2Z-p-nvJOAxXK4YVnhtGibl0e_CfJBIFR5FKelCpswGkmEAI2SL2xZVmCIH9Xe5xKJogM-0wDEKDHA",
+     "token": "media:VRlJpj6BcZSAtkgLmJ9SVq-Er3_XP9WjhmaHqESlTItkRsQhEXFb0AD_B7KIEEURNpSFGyO9-86PJjdMnScR7P2ATOK9MJpylvs9Hx95f5QZ7i5lhueVJoTgfNwjFzn7On6RHD2RSQ",
      "vivo": true
     },
     {
      "titulo": "2.4 - Pruebas funcionales vs no funcionales",
      "duracion": "0001-01-01T00:08:20Z",
-     "token": "YWuxlHSrHpXWx6xgCPIStDu5p9gufsZhPSUT5Skcxqx-pUB6Nvm1WyX878bbhv4XE1ZeHgR4RT4tqTg-fbUjDD9yumLpedcrtGFLz-g3TCtgcs5pBl1gSP2yJnHAvDpEjHTPvn9Q1A",
+     "token": "media:zrd8sUV564Jyy3F7rSPC2TfJsnXwBGBjoaksyxlYq1gTMC23abwSAubZbeTlMWzFUKgdRF77eCT01-QKI5_BzXjTAx84eiUziZHNFjFEkVE3Fh3avjf-n70v0SNuITgR2gSKKHiIuQ",
      "vivo": true
     },
     {
      "titulo": "2.5 - Modelo-V, Cascada y Modelo Iterativo",
      "duracion": "0001-01-01T00:04:27Z",
-     "token": "F0ns6JndENZiGlB1XD0OSe4BQY2X9g_udp8ocwChIpHHhWf3ffFCQGKKT4_lAexbatGpI_NXUIzGhkv2myMSSMCT9qdP-F8UEGhfXJqNa1PasoS9x8pQknQQEuk__xwEgOLjVZ2_KQ",
+     "token": "media:YYOxdKMRD7NhdFYm_wm4WdjUPJ3WulcOumRHWyFhrCnbYZUYxNsoGQHlmmQW3am-NUCArWxL_7EHtAlJuCxAio-gUFoibGbNeRZFM4MgfUuaVIKdhKFdu3TdJFYjDa3WCwQeuYc_lg",
      "vivo": true
     },
     {
      "titulo": "2.6 - Scrum",
      "duracion": "0001-01-01T00:12:01Z",
-     "token": "88KSmk8JflPV7YCZby71zuu_ewLKLd3LnqpFOqOUc7C-c0vYoXZTrce2M1AiAgrreZ2J-qVCw5lpxU-iMqcJDbaIy-ML1kerVboa1IhUHjrFsItdoZetzevmWKGgP4oS_HlpwbzOjg",
+     "token": "media:lqyB05EuS_MgsTVw2HiIOEAQMr7UpzIvB61zi3ImFEpsuIRho9gPJlBxHBoD4Pqi9mBKrDd9vNwiHUentkKHav64ZoeQWb2tjzqnqXJDDhJ2JB3q8Yn4KWBpV0ZlXdBaJDzMDAkxqQ",
      "vivo": true
     },
     {
      "titulo": "2.7 - Historias de usuario y épicas",
      "duracion": "0001-01-01T00:07:01Z",
-     "token": "CXLi-xA9-1Pf7rAjSMkboML8WEd64H-97SSOig_nxmel1Tjv61SLDNfLotVtEuob7d5pTB4q6ZCnHoi_B3qBnKTCb6zP74Z0WSS49ZeCzfMUfBYHmQ0W-EEvQJRKy5faM9g_exQ93A",
+     "token": "media:G_czRfqpvAcxnvvY5McDdPWugaoif90g6u29XypdmuWyepG78q1PEzjgIJaGzyM85p6FKlqBneFZ92a9Nb30o1go0HnsEADqNhKxXBnPeqoBG3hp1iYcr2jyWRd8MW1Fik27I7Vjpw",
      "vivo": true
     }
    ]
@@ -95,31 +95,31 @@
     {
      "titulo": "3.1 - ¿Cómo crear casos de prueba?",
      "duracion": "0001-01-01T00:05:19Z",
-     "token": "eKtLGE3iIRc8mZJAcoaB5Ogb37jd2fzd_CIeAtp1F3HSfB71qVFCOC34s4cXcgeW9QARwzGIg9-vr5wtukJRsgESu_qEBsQj4pXQ8P1KL0DJHzZJet6bNiwmLZbahLmSWiENhsXYIQ",
+     "token": "media:MCy-GyZt083ml-sffdIHE8u7nfEWxk2hegIic_k0G2Xk3O2N0Gx5AUALimAJTEf7a-09-Z-z6n1-XP7OIdXuzFfOoxFCX7s2TvH_Vi0LmawkGyvucYYUvkmW6WCaAsebYLssTAd3eQ",
      "vivo": true
     },
     {
      "titulo": "3.2 - Ciclo de vida de un defecto",
      "duracion": "0001-01-01T00:03:14Z",
-     "token": "v2HIgVN65SGOumigPI_HAzISVuMFoJi9Q04RyE11PQh3ymdxVucT0SL024aOAEQhd_CFpuHYviG_Zr5ZsihcrtS4i9QSiam7wUjtDQgUvtIo8g8Gzjf2LFeMYXt-EB-pnPCi6xS3_Q",
+     "token": "media:jcL0iq2uqMNscF02dYIUsW4CQvZI1FXVfxpSG_op375pBiVnzJLmxirMckIWwVqfW3OPj2XDnmXOoNFoilXWEa-Ez9yu04-sozjb1nbPlG49QDC204G-cL7XlU_gVSwUw22gMDo1jg",
      "vivo": true
     },
     {
      "titulo": "3.3 - ¿Cómo reportar defectos de una manera eficiente?",
      "duracion": "0001-01-01T00:03:46Z",
-     "token": "BK8RzShoBTMOLwkyIS-T6peM8xDKPcriPVIPxq_EvX4fWN5b6-5xd7Q5Xq-2ZquAlq34A4AlY3ggHlBsx04UurwnE2mJhenxMQ3hXw_SljgIMa7ryk_McjUHjnuugmXlY2BiHQUyqw",
+     "token": "media:vj2_pEIuKsFvLOY7JYgMd63krgBQQGKALwydGF-URYZAnjEk8tH3-ni3X6HMb6P1d-1vrEb7-NSPrIDB7XkSyDDzcqsy4gQmieCoJmkXTpL6guGNDc12yk9h4Jdgv1jg0i-aEJyZJw",
      "vivo": true
     },
     {
      "titulo": "3.4 - Severidad vs Prioridad",
      "duracion": "0001-01-01T00:03:39Z",
-     "token": "brsUdvMkE0_WcP8vzaSxKnNjMzwN6wirqsFQBczogs3jB26evZzArGWp-R2kZct6MXE89OXJqdz0L0KZcq54vsYV35CVwG7hcv0OdQd54hdcyKxo6A0PsA_4R5Pd1RLu_P4XJcm5KQ",
+     "token": "media:n3KyittGZmZVQig6QcKLtafXKI5x-C8RKwbnDQCgijs6ODoVW-zgb_83eKJ7NEA89jFkiTWHX5MPxOswpHF17fm6YhOG4ScUBVRp8lZFF8cDYAUVB74MjziH7XW5pkZd-OkIjfrQpA",
      "vivo": true
     },
     {
      "titulo": "3.5 - Roles de testing",
      "duracion": "0001-01-01T00:04:48Z",
-     "token": "f47q8mkwj_4t3XqBWlVisJij5_9YyQb_P1ORXkZEKRS0Q9-COgcHz0wHBZu73oTtVZK6yBB7HnZmHQXuGOaIww_3M3Qdm0ezauM3kcA6outY3gHqX3ow7CxEsDu_qG3MdBkCrxyt4A",
+     "token": "media:9-xjZDoNNw_MiAwM_yCSneY1WnTNm3Au25biC6xOcgyOm1uZrMg6PfrYO7CPV7MXAFj3QOgJ7omm__wGUOYZ6m7gkDF7ttUs6ba71OUH3EQYFrRRBvkwTa3W8LhgvJqlJsY5MtcpRA",
      "vivo": true
     }
    ]
@@ -133,29 +133,30 @@
     {
      "titulo": "4.1 - Unit Tests o Pruebas Unitarias",
      "duracion": "0001-01-01T00:07:17Z",
-     "token": "ghCnGyVCAWJ2nHRZyEHnk-CYvQAXi2TvMpP9i6fxuCMyBzlHeKTDk-fabqt2KGMhjz1ED34hRDga_tEaCyYZCCxXy8iorCMPyUKxW44LaoOaie_WA-ZZejKeuOdpZbb3qjH8FTCWbQ",
+     "token": "media:bVn_lXjMqjNfIhI5vgeP-LN6eTwTjeiVnGKTrIxRUcAsgxL6UIQzgFXaHAkViy8aSBI_uL-BB3hlMp9pjNJFPgsvvLkzzpzn9o98H63o0NHYiAFiqemwR1SZUMA0XPapvI8vhWNxzQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Integration Tests o Pruebas de Integración",
      "duracion": "0001-01-01T00:11:54Z",
-     "token": "hkRAJKhLDQjwi4C0qgWQTP-huS3FrRPKdq56s5eikDtXoS7E7fbZHNsf6QN9JlYDJDopo3qD5cc2BgCi0dH4bqx6BX2qe6j9OpVvlxzkTr6k6gpI8DOFnTvFkN_ioni28HVcTZY5rg",
+     "token": "media:tDDahxu_Q9gcWIBk6ZhC_vyMaaJqSLl4UyeK5UgGUEEFDa7UyANLOo4bSQjsJga_swH8O2SSOcOzgzTo9df2LRar0uXwoKDD7hCI7G-ew4MVcUgJEjM5-8ESMW4GiJOwvncoHuzoCw",
      "vivo": true
     },
     {
      "titulo": "4.3 - End to End",
      "duracion": "0001-01-01T00:09:49Z",
-     "token": "B_yM5wJpmeIzKuNLajROpM8rUnasOOc5Gg726a0j-z_uIZzMqmMnnoDmjXX8CcOzzLtfNAXuC4ZfnOXQp1dPbkPY-h13Wm9Lej8p0wAtSfbV15ES4uWe3akwaGoO1et4UAoMEnVmdg",
+     "token": "media:mblxh2aexitiJadyZ3YGACyfE9G7ENL9TCWqZI3XjzUTD2y2WdbsDbMB1kFg_0huUwg2abGJgQBD0njyksiepBvliZ-W6lLpRjT5lFXS_K0xM8qYxBHJDoIDKudqcjOdvQEaXpZkmg",
      "vivo": true
     },
     {
      "titulo": "4.4 - Conclusión",
      "duracion": "0001-01-01T00:02:57Z",
-     "token": "MVCloEq7OadJ_bR-umv6g9pnCCeXIjR-_8w10opaitpLwli8N3azjvEddj5oWWWOdh3Iic3PVHQa_7RoqGE3HLp9tC7SCOOQAR5k3unpoRLz9i5u-39D5ccBy6elv_E2stiZKOrEPA",
+     "token": "media:VBdAt4d0HG4gKyEwjGRIdCzMVgGpwgnuFDZexGZc59YlKEzWBNWxBGJtXeVhHBrMgEQiyC5q6dB0MuM7v2d11PIC3w7yivLDlel189y8zXAim0LUehkh8nq0kPYZVPDQt_DBIMFv3A",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2021-02-01T12:06:39.585756Z"
+ "creado": "2021-02-01T12:06:39.585756Z",
+ "pendiente": false
 }

@@ -13,43 +13,43 @@
     {
      "titulo": "1.1 - Flujo de trabajo de Elastic Kubernetes Service",
      "duracion": "0001-01-01T00:27:05Z",
-     "token": "BBoTuFADmy26ktVZRZGw93mXU4QN0Gh8fqChONzV61K2TIwBZIRMrt_5HZFNbLx3nXNAkuYMg5yt1KtU4bdPLtkdLYGxjAGYAlQlVyRiCVKJ5Mn5XV756RINrk_NRwVo46DogdS37nYHeb7pDR0",
+     "token": "media:kQtccuBPUrsiLvztegGe2YY0OvLmLRAZnPRGqhX7evmW85zyzHMl0R5RUn5-7CReCY9wU6w1Lw1yMQmcFGryXo9JOnfXkOzomqva_UifexTojQnN1-pCsCzyggZdy9DqrvM5LyTItip77a4pKVY",
      "vivo": true
     },
     {
      "titulo": "1.2 - Creando un workspace con Cloud9",
      "duracion": "0001-01-01T00:15:24Z",
-     "token": "OCapQChuVQLG3pK5NK51p6d342ECeitzsDrJjXKuwawX1wRLTheCjAmQ5ATY2JLTWfzV9_gBGiZrZGhURr0YVSTlFTIyninTh-comnqVeDLwWgcqau-lXepO_do0VOCf2ML8IqIUqAjRphwQEHg",
+     "token": "media:neOJifUoNFlh9SMdC1UpcuCQdRYXqfoQlS76GYnVrq3TXKTfxm_YhjYATlJ8G9iCLZWSdQTfVRvWQG1H02fRJPvsWL08q0-r8CwO92Fz2YaJU0j1gNE-gePxIit1qiaPJ-UygEEtGU3xL6jULXM",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalando herramientas kubernetes",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "IyhpQioKake-uYBm6ZIV67NNswCzWkgmBbHor-4N4NGQGm35lyxoYkRR727WiittCWEaXiYwTits0dg9EQsLQjKZ7Ai3zCNBVjzPqVhT04n_pR_Dzn6u3LwRoEmeANWm81-BpCfD_lRfS9UTYW4",
+     "token": "media:7uQlhnjiUBRG0N9fQplaRi6nMUaTHkSjwIZNJ0QF0MW8tdHwOuyhrkAFsRadccDKybx7z_q63eRbJhdWGePrB42ZQTXcLvaUGlb5z8_2A53HzpXrU90XR70qlwncP3JV7Zk1jagFZ7AAPnz0_-E",
      "vivo": true
     },
     {
      "titulo": "1.4 - Configuración IAM en nuestro workspace Cloud9",
      "duracion": "0001-01-01T00:09:54Z",
-     "token": "_ac0ciy8zkzphKsAcTjUeOck7IPv4_a23onmRakfdwpzhTdp5sF5jQFvC39t6wskUo0JI6XIqkJGEgvzTE9hj7vlGKEz19c8YVN2dpegX17OSNHyypR0xMwYQXY_6EQ3hoS9zSsvndE2JjlJW7M",
+     "token": "media:IHIgpXgAM0u749hJiPco7teHOY9p567sXdzbwvu849qm7IApKsK1DfoCrnpAcrBevrB36D9XdZoEkLOhHIcIZFZWGxs0b_Qom99YzRBlPmpLBx8G2R9fzmSTfktgCefUEuG7X8Y9ZcJ0M8I-eVk",
      "vivo": true
     },
     {
      "titulo": "1.5 - Configurar una llave de cifrado AWS KMS Key para almacenar tus secretos k8s",
      "duracion": "0001-01-01T00:02:12Z",
-     "token": "z7aoNoMsZYy32m2yZCqERStbZs-vAIAlDtpDYXxXiZOk-pcDzZWSR83-IV2QE_h2L0zp1dVrDjUU-HL4HuXF-ioGZ3yxDSnqi5mlAYh1a9ln3r_q8lFDalDzT7Mdvj8vVGpr8buFLgmUiqtIDtA",
+     "token": "media:xZjukY9S1NJlHNPrugtESQsUnl2_Bkfxbr4NZONk3qY2JUlxNgy_sqFfxQ7cuYIx0gX7b2D5bvVwp3FmvI3xEu0FvK2o-vGn-HFw8UX9Lt-rh2RgaY6QBNJDV4SGcrnsEAWYCSoaqwQT8Fj_I-g",
      "vivo": true
     },
     {
      "titulo": "1.6 - Crea tu primer clúster EKS usando eksctl (Parte 1)",
      "duracion": "0001-01-01T00:16:34Z",
-     "token": "9w2QncQCgSui7lTY2hiruRWR23KBqmDbKrNSY4k69v9QiyRG0nLrvl-8YYXb-Kkh4Q9-Ghb0H-TXBtthoJ9vMG8NCgE6ayEgkQW4XkzX_yJlNn4t6zq7wslBkUQ2r1rNiSB0_GoLrlwLaj1rB7k",
+     "token": "media:tr_CM40MrJ9bZnNvvZAUQdpCB4W-fxTlupj6-G1hstGx2yvaJGUixJpW7OATx2H_FTyNkhQo13dx6L9LHzdUb_ZbG-GaUxEW1iKXIIBNMzUSGqno_F2Bie1GHviQBXsLxE_pPGpiOKSBCNICdGU",
      "vivo": true
     },
     {
      "titulo": "1.7 - Crea tu primer clúster EKS usando eksctl (Parte 2)",
      "duracion": "0001-01-01T00:10:57Z",
-     "token": "1Jcs5u2RFSZWwSmcR9gXP6A50xOCr7XXu19TGcaK4z_rxQ7tzVjOu5qUBtvetqpQI64fdZ78yczuRuu10d9wefAkg4FkQkOjiHL3MGeHwoxmQC0_Phg7sTk0aVjyJiPCHFrysQLmJrPvnUWoOdA",
+     "token": "media:BXgV5W6kUVxPptB8A6aTOw6V68hGxYQVClyJgL_xokwv4UgcA-uVZexadPaPL77YFPlAt_dzy4WFTuhxLCP-vVORc93SE2iOhWVU1KNxEg7F6n451brqMMoSh-6JNLMEzuZx1r5rzVOxqR_U7RQ",
      "vivo": true
     }
    ]
@@ -63,37 +63,37 @@
     {
      "titulo": "2.1 - Despliegue el Dashboard de Kubernetes",
      "duracion": "0001-01-01T00:15:09Z",
-     "token": "XpaPzQMVpojcbBY9tFk_Bzsgal_VXi80HfKEmCLrsa68UI-eEPDEcTSJ5Dflo05g2xC0fxjlVXEMEeqjjxgt7t66bCcX1E08JR9txYAw8m7Lh5BgQrTzNHa6I_0REWlGT-NcSfTKjX0UpsJjv20",
+     "token": "media:PIaZCr2MxqyLFl1Fe0M19adxB45Jb2QpCZlWGp15iUsWu0bkl8BzRZ6bm7XaXQt7eeONryJcwyozv1SacOWQUiMU5t9e4ccyCG87foRlD6msC5yvZpFAjyZhbSUByk_7i70h3D_NVdZL7APFBh8",
      "vivo": true
     },
     {
      "titulo": "2.2 - Despliegue de microservicios",
      "duracion": "0001-01-01T00:19:42Z",
-     "token": "IAFWjBnDjfzg_dAhraA9p_5F1h616XwBqCxqrhibKGQnTrN-FpvUGSY_vpvV5PzT-KXEOuPgmK83iZKQQyG9dsIYxWIbhljv9-IwZGuPOkuecZn1_gB421vP9DviU4yV3GA75qQCPklR_cDvlDU",
+     "token": "media:J-Q_fN39k0TyNBWl3z9h9RphinWUSwtViAtztj5x-8Dc83rgUMbFDj0DjMsAqdWITzBsRFYFplC9f0CDcr3Q2LqGvwhABrkPJVo5kp1eOUkHejAc6hIw8onvTfzuVHU8CJ6J6nR7BYTccuiWz58",
      "vivo": true
     },
     {
      "titulo": "2.3 - Cómo usar Helm para desplegar un servidor nginx y un microservicio (Parte 1)",
      "duracion": "0001-01-01T00:20:10Z",
-     "token": "65EkP3U0jLHEkph-Ul-XhShup6OuUEOgzUDRy3pCgbi0pCd8oT1pZMMzO7o6A0SZ0LG8cxzcou880TMQZs5SaqgnHQBuFBZL3JOEcgjOYGUN9NBVvKIRXqMnU5AyADSRwvZkjUbPzzxrs5TYGEQ",
+     "token": "media:OzjA5Mu_EWGG4T-ERMIkWwTQvm0E_NvrHQyvbgTRTfJjFqMtxv-kskYFi99VxxfEKCmdyx7hDVgfro71a3eNPf065rOTLvgSNYdUJBt3FLFxX2CQRhtW2sLBhK_CDwPImbgM-z7WeYM8ms1HS4o",
      "vivo": true
     },
     {
      "titulo": "2.4 - Como usar Helm para desplegar un servidor nginx y un microservicio (Parte 2)",
      "duracion": "0001-01-01T00:06:06Z",
-     "token": "io8PDLxj-X8RMpexfg0bkt8atpwCmIBrbwSzitTm-dXi5WZvgZ-sp_-TRjgZUZvtxt6Jygz4zEbENrrOAjOAV-PvFy4cbCL3BQprHL9q7hTtp_eZ-0uZyQ7FFmuz1EMxwwFsa5PkhI5N9JWW3eo",
+     "token": "media:Hg6EcwkU-22ACtBF-quVjrN6fta4eZt_AlUme1H0NpOaXzCAM2jyK_Qsv3-ydP-wHBlm19dC7z__Qf2ZLwLl1V-wM6HsHC2N_spw5QV_lkJXokXhfEaS5p1XLRsNAq_VuYV9b99AGPYHc95pxq8",
      "vivo": true
     },
     {
      "titulo": "2.5 -  Como comprobar la salud de estados de nuestros pods (Parte 1)",
      "duracion": "0001-01-01T00:19:08Z",
-     "token": "taT3bg8mRioSJNPMCVPwn64hpTTO7CrYTanhPE07Fj3radYsAYwLqkNMYpxIeXPXrl8-VXKOc0OIZPeQS7V_nHFYFidQ9-z1iD2sjRhSBuJMtA9jp_VmEmoIOLy7V6dASKgUsJhZzkIFHC58Vm0",
+     "token": "media:ElIoLuGIew4DMYVbvVniSx1pOzbV8xgeliEopjVO44SPMt0qy6QeDRCuVCr2ARpiHoOH1qIqf3KA_k2jEbtIPLegifR8tMXNZHfP0qpgYB6CT98uCK3Jvp0DV7YeO84uLhzdq9y3gNVmhWvdAio",
      "vivo": true
     },
     {
      "titulo": "2.6 - Como comprobar la salud de estados de nuestros pods (Parte 2)",
      "duracion": "0001-01-01T00:20:25Z",
-     "token": "sFZKz_FHFe0osuO1m5oh7Wm9T6-ZHkyB7NHHT9lr-SB9LD0togMrKZNjzrCRxaQxsDSPyq-KJ86Hib1PETW1jZ4sTTSTTLMcuVWruvSTQhEKVB0x3n-8O-mMJANUraVAw4GBfKmBAHNp8xGAgHY",
+     "token": "media:NGeOSxIeWFlLenFivhRY5cgWPCad9AbUD_Fhi7sc8K1ePwhoPWnhftD05OGwG1sAUU6XkQ44vt0i0uxXjBONl_bTwRTv5Q8bmN0YwQJsq7LWVEK7BpKTesA54jWVr-hQzjusj62ZQUNHELhzI2M",
      "vivo": true
     }
    ]
@@ -107,31 +107,31 @@
     {
      "titulo": "3.1 - Configura un Horizontal Pod Autoscaler (HPA)",
      "duracion": "0001-01-01T00:05:58Z",
-     "token": "G-buYo-s4AZZBx7cm787J71kY0MZRCy9uvTJYZFumxwCc-Rhepx0HP2UyGRJzPehdwMrSr1naWEJo_jLF0rvL2T5iL0YPb22V4lwIjj7BXdof-aIfuVXSkiLfDUKzRjpxGkR6DGkSksLA07RW-c",
+     "token": "media:oyncXPh4bfZWKAXXF2DH-p0BaQ46ItBvimSsr3Vow8HaQvo1VKlb2SEt7pp8A4n65U0jcoCYkS4jD0TL45-G13v1r-_YVhaj6mrEDBEpTgvAXdlYdxXyoHaHPoc_8cT9dECU62SQHSd6aXLrNw8",
      "vivo": true
     },
     {
      "titulo": "3.2 - Escala tu aplicación con HPA",
      "duracion": "0001-01-01T00:10:22Z",
-     "token": "Gc3GqG2Cn_HvkV76x_8CyaQyCs7FfhghSrb767TgOlqzBEdQLMEZz2TyKoufg6BKvdBWCAM1o4UALTmkfx7oqSA3ZBNxe4zj9uHaOxNcTBhCGEKEkyxhpUPliVJ8l6BE1jaqtrW3FcgxbgIMSfI",
+     "token": "media:kiilLkLCzig0OPUHpJMwslbLx2rUsPnHRyYiiJDe869x8JhEhM9qTzfdEummLTycwCD3FVq3C0-ZUt6v7VvGSi9RvNfYXn5OHqL4OFAGDTaTz234Hmez7__mmg71VSXwOhwIPJ063jRnbDm-7Ik",
      "vivo": true
     },
     {
      "titulo": "3.3 - Configura un Cluster Autoscaler CA (Parte 1)",
      "duracion": "0001-01-01T00:15:10Z",
-     "token": "6HHoM-9GE3_PixgvbOpbs_DAZ54I6GVauEe4m1h8WPOI2brXgeeJyMUmY8X0GDY8tw0NhwXNEnPPOhqRVz_J0PXqDuZtqwjZQ2W2KLlYwLRSyq7yMIRPa5CE3-FTYDtcCYjGBpb0HP3HvLVyDHg",
+     "token": "media:Vg6NENfzuWs8b0p-uEniNkXkzshjNiqmnGXdrPLuqRauAJgV35z3xzerJsl1Bxy_1SfJsf-8Y19H0fqcNcZwcC9ox8xXk9wGML2Zd1TndC4jVAQ4qNlv9od9Wt5dSVGRIOQQ0Ztsrv8t1Sw5ZrQ",
      "vivo": true
     },
     {
      "titulo": "3.4 - Configura un Cluster Autoscaler CA (Parte 2)",
      "duracion": "0001-01-01T00:11:26Z",
-     "token": "8x0hSHuVwXai9l3SQEQ4Ose3ZkHT8TCHlzhg6e6fV5_yazXrpRHdmPUcuBo18EE_rqKsKNGmLQAS_WH9BKoHgsjaplA-K2WT3p0C3bmnE2ufmvahtu-e2t-i-4eCgB1GLZ2Y4jFITubXrN4mNLI",
+     "token": "media:Vq4rlaos-dIDuMAcyL7lcTqFd4VSBN2VnkxWo06YU0RDK7ivi50goIfsp2wy-QWhYLUFAOJI_Jo7qp4fchKeJLtT_7vYZHN2U91DYM4B45WjpmJi7GEaNQWhezYOHPVBqkUvZHrgehxCUrkwiMY",
      "vivo": true
     },
     {
      "titulo": "3.5 - Escala tu clúster con CA\t",
      "duracion": "0001-01-01T00:17:16Z",
-     "token": "vVg_rQ4MPNAGYROeY_4vgxn6RvmS1BNjHnRXBbmcYROmpN1asNg1JcmJWfRMSwkFyK9q9EucGJMsWKl9F1M1aTXIBtFJ5o-eLMJ53E4j5EGcQVQ-MSKduIcdIFQevXif_SmRtKw_8NVzaCJt4WQ",
+     "token": "media:SjCAUV4HlEwEcA3tY0DopZFrgZKEI17cUhK0KxJvqOjO2ZGXtKitHuEtPefOZBc-2scfCDVPUNjeu7G1oiKFINncTWUTlNasyormW_wVWcNjwpxdBtwjHuBdud9f1WFu0IeilIXbXLG5Zw9xYnY",
      "vivo": true
     }
    ]
@@ -145,37 +145,37 @@
     {
      "titulo": "4.1 - Aplicando el método RBAC de k8s",
      "duracion": "0001-01-01T00:08:58Z",
-     "token": "CFdnBNzG0H2bmjYn_f5kDaBn9RMEtZxEHZQ38BTMWxrUdfIEH3CMFwG0GVMZNtr9jyLCvErUF423Ts0GrWkyFl81MPHCdjGgKJz3uh4gywtXP1rx8X8EqOM4npWy1Q5M7iawvQ3WOQ3vXYN0tOI",
+     "token": "media:rljvGqXVizG6ZyERiZbuaGe6s6W3JDk0ETwUXS3xG1eO53jSFoXsju5ojac4Ox1qZGL6n3PQIQ7PpLsOtT6c43O6wm9DGdqzUQhzOyjCVBuf51XOqPF-JVfHwlcwhlDoU2bPKe25N4cjnoUlfQQ",
      "vivo": true
     },
     {
      "titulo": "4.2 - Instalando pods de prueba",
      "duracion": "0001-01-01T00:05:31Z",
-     "token": "fmD-HCROGL-kkJCDp7wyaK8WhKI9LLr04lrVj5xvehnZ_NoE7dKbD2WdTPQy56xFpmnCtC78Bzx4qHToUsXd8qqNaAWUI_1oditdStp6w9CfuDaS0C518WPhqidHcRFVl9cqjqJzghDO5EqAwCI",
+     "token": "media:dj5PNJciM_20clZjukyKNE_3yOtZNFToV1JMpSZUoKy1MTRcZgFnsqPiCkHACfiBJRvEusigX6ESQIGEMdpCKOdJoLcXo6KlHeFoHLU72sYaJ80BuvCsbm67svEVZgqiSc0eloHoToEERMJRAjo",
      "vivo": true
     },
     {
      "titulo": "4.3 - Crea y asigna un usuario a nivel de k8s\t",
      "duracion": "0001-01-01T00:20:12Z",
-     "token": "dj2nc_VBJPXsUIq0nbje00xS6OXAPC8OMUmI78vIKE6GcxUpdMI86HVoHWhyOJ00JaQWlPdDTpSjgTPbq9SSldwM56brdcmAhEk2NecnRaJCTQwRq1U730VpD2Kfi0Vx5K-0PeNBYfiNEsx7sKA",
+     "token": "media:Wa9XLGLlgBStZ0LcfG-bs8NJCh3PYCIk9bD8PY4U-wV3v5NU63lLKamXx2A2cn-hISR2mop2KM27sWsMru4WIuWkItx5FZfq2NAH4lEIUvRW7-JjuvkNOyVor5btFFumrFAHtGG-Qmoz7H7DaKU",
      "vivo": true
     },
     {
      "titulo": "4.4 - Crea y vincula un role en k8s",
      "duracion": "0001-01-01T00:10:15Z",
-     "token": "tLca9DLIDw8zh2iAbVUkGUPCF1tmoRfhSqnPmv4GKnkohTOOyP8rr9fFMxjKIsN-_53p2-Z5qTAbB5Opsk6gpOfsKIiquWmDbCajbBW-4stl_XKhqQuLfvJpleuxaaAwQKUvGVqQsAmSbqB4DoE",
+     "token": "media:nIdRwpu7l8A4wWBhX3OQEMQXlcUK-ek782glgI87E5FqBjd3m9-VQQvBQoVeD0NuEQzFUKUc8NZl3_l1BJs6DI_RFlC72gs6a1ud32BX0lkrc5nmdPE8j0u2MVKkK1WaJXrDzoZtMqLXGRNAu-I",
      "vivo": true
     },
     {
      "titulo": "4.5 - Creación de las entidades IAM: Grupos, Usuarios y Roles",
      "duracion": "0001-01-01T00:14:47Z",
-     "token": "XKqF6E4IwhQklGjI4cqfcqkGKHX0BkDwR2chhWTAmduD39rqgJA3SwKMLaa8EVfkLcb9n7jNhUQbEQerYv1ZJBMvP9iFHx7a_EhOOBAt7FHDgobYvfQ0vhbUtn46RuZB2elOBT5ZioQ1Gi3rVCI",
+     "token": "media:N21CenRHPlEK4T8wrgljsjnbDVnenMaj2Elg6dgqLI-_1YljhiY3zp1bHTCsBXUoETJQm83wUnOQ8zwS4NNtPzjpq27cooxYXIgWXWQjafcbucUmDLKMqOiOt_0rnDQtC2YG45kJN3fE9nqr-xo",
      "vivo": true
     },
     {
      "titulo": "4.6 - Configura Kubernetes RBAC y Kubernetes Role",
      "duracion": "0001-01-01T00:21:53Z",
-     "token": "fce_9mniXk0s9tB9P1gwHldSFVqcTKF2-9yzx_4uCAiqJtZs-lmLI8d4FsXNHBeS1DtfioP4m3hepconN0zgM_wI3FVbF1hDE0MrnHljq3wppF58eU5GIFKXx72NGEz-dZ-8LDj5wrq1Yi8j9So",
+     "token": "media:kf9hym7mJp2G8I7cdOYgYkwTU3XtJtDYNXC4Vr-kZODykq2d0iXzYBS1Th7CYJry8g6dhkSGhZw4K-9LVRBAwk3cYKpfqf_qHD8ydjIfAlVrVo0ECQDsqrTqS3_61qYajiAOEbfQMtfWxxhLCfM",
      "vivo": true
     }
    ]
@@ -189,37 +189,37 @@
     {
      "titulo": "5.1 - Configurando un proveedor de identidad OIDC e IAM Roles para la cuenta de servicio k8s ",
      "duracion": "0001-01-01T00:11:04Z",
-     "token": "mKqTKrKF_NQ82-P3hQZWr_GuBXnkbj5twJqWHY_glD-eABuUT3axr26FZiMEbAKZMOSVqlAkgG0T8rrin98aiejICywrJvUntW6OiNUNgeQ6WaNeB6Ytcfy_Xwl8EC57I9rIL6xtqqNzAFpybzM",
+     "token": "media:vVwiCPrCBk83okloTM6p6RDHaheGamZOfhqep79pMyWdVCRFTJ5UOWE43e6PZ76qC2jkInx6QEWI0CBA8dNzRxuIDBYTezlqqKrYgS6Mbf1Ez__z2Rl6XoumpB0KAXW4MSH9Eb8d3yJE9A13On8",
      "vivo": true
     },
     {
      "titulo": "5.2 - Desplegando un pod de prueba para validar el acceso por federación OIDC",
      "duracion": "0001-01-01T00:12:26Z",
-     "token": "CxcFy7TMRnWoPKiO7kSqbFuoFIWyYX1tcjSwWgF-QLsH1mhMQ0hjzY2YBvzUTxpul2411AjREt4pEff6ajK3rLB_sDC8HAwbMVVK6zCKUuhFBo6q74GDpm6mInaa634ehN1NTVxYjR50kDCGW2c",
+     "token": "media:b5WeGRaxGn0snotS_kznaWRJn8l5qcu_Iz8mWONdJrPt6Ud90K3AyT5ZyAaOIMfDaC7giKDlJXgjyvsW978MNWKP63Vg659JUwcxi7Fao9YUuZ6X6j3dYtpgvl6ytvlIy0B9xd-YSzlQ6lxt_IA",
      "vivo": true
     },
     {
      "titulo": "5.3 - Configura Grupos de Seguridad para controlar el acceso y tráfico de red en los pods",
      "duracion": "0001-01-01T00:16:15Z",
-     "token": "BANuQThmzBh26LdqA6CiITPPwgDK0fkZe_Dyl2rieweRLQ9O5CWbtvMWnO2GdBTXe1Y0SzKBaQtSUKNUYD-Ea6jXPM-3yLfYOkUC4vE0eOa1A5mO9p15eLYWU_Sg-lHNu8pmSwa5qOyedEuUoFk",
+     "token": "media:0x-ab82WhERMmqBJZlZmhxgdmcMy4STcnhVG8Gzq2om6HIJwUSSDSGWRvq88wTCtfDklK1Qbh9lmTw7bVLuUsO2yU2oeMNNMfA2IB486WIE3PzvbDi3AD0hwRSrYrevBR4uS7Y2PKyM0KYZrXHc",
      "vivo": true
     },
     {
      "titulo": "5.4 - Creando y configurando una instancia RDS para la prueba de concepto",
      "duracion": "0001-01-01T00:10:52Z",
-     "token": "DW178tUJk1aWEQkBf8PTerP5Wb95TK8pO5L2netC3lry-2ohh3g-jQ1tPYfNbwk389jnYeaGmtkdCpArEr9XIPuaJYKHe1egXy6mlXntmFA6YotlOaExxRzC1uDrRZZzQI-TgR8wHxnT9ds5Vx8",
+     "token": "media:WUu1lCHWa-j1gnCT3YWuXlIRsvkT4QGSI_IEa3N3rkLYncEkRF4f-BtHLNcUQgymrRjOKK2FtfOoiuoaY-CHBSKuTlHKmGOu7_4xZLAe_xmdjxWpKgLBwPyAaCbbbK6kg5VFmwVYxld5Wz8VNQM",
      "vivo": true
     },
     {
      "titulo": "5.5 - ¿Qué es el Container Network Interface (CNI) y como configurarlo? ",
      "duracion": "0001-01-01T00:11:42Z",
-     "token": "Dlb0PBrHtM_7hUcu4Asl5y4pbH-ZJoiq4GNx4dANpNz6tha48q7JaA76P-gLRYE1zpG_5lvnsE_lfEbn3Y_j1MpkPNhvJLkq8t3FA_b31dJZjljfz3qye3i9iCihfnDxcNEK-8sUrAyE2VlRunE",
+     "token": "media:eDnHvGMblmyhebvCnxD7wM6XkBmVs7QSGpjExntk5fJ7VK3HzEQb6JrYKbsmnSR_JLDy3Bw5CN3daUBpvMGZDHw3-8ouPt_UEc5iM6WJG7wjWVcltPkcjuDAf3xOqO01fLicUtZk7_Smw36t0EU",
      "vivo": true
     },
     {
      "titulo": "5.6 - Configurando una política de grupo de seguridad para nuestros pods green/red",
      "duracion": "0001-01-01T00:22:38Z",
-     "token": "6603FQndfECwJ4MsJg0vzlXkm_KRHBZuyODN3CPyJN_7Q4apoCsq2jffHKbYqZs7WUHyV4tXWYRnMGvPWA5EvPPK6MZqsPKvaxxntIdCR531oHUIHtyit_rf0jNrVIM8ST3-An8dVXSGAKZcrd4",
+     "token": "media:OfE3ZattFYq7o_GEcQobs2xGfIqVyax3xkXwFnXyd6gMHltQCshdlf2hq4HTF7lbJlRTivVB76rMieIqzRKrEDKyaVf1b_NhK5zy4p6-yyzjgm87YYHWkRu8HW88oQ7syKhoBUGyp9LLjWWWKIc",
      "vivo": true
     }
    ]
@@ -233,37 +233,37 @@
     {
      "titulo": "6.1 - Conectando aplicaciones con servicios (Parte 1)",
      "duracion": "0001-01-01T00:11:26Z",
-     "token": "kxs4GqfvepEbTS5uyXN3wygBThwhhm_x7geHc_a1SUxa3ety-sGLsGkDt81BQozRLiua08rTMc4NycvPyE1cJW8-d7rd5p13i4c7_eZMOxONtrIzLSKmCeRYQJh3abF-ZT_a8JniItGBLXNC3hQ",
+     "token": "media:hPNc2W1Ayc4OZvIZzirvAKikTYu5FNkE1h4AqJJLFvgh5dUeaewHYx3B4QrmY1Wk_h5sjmbXwpfiWd89HxK-RtNweXDjJcfULu1gFni9UvROMW6jpGFE3PkVlXXXuBszWbuTqEyjACp_FHVvRRk",
      "vivo": true
     },
     {
      "titulo": "6.2 - Conectando aplicaciones con servicios (Parte 2)",
      "duracion": "0001-01-01T00:14:04Z",
-     "token": "kgvJ3OUJiSymaKKkhNJdu-_2xD-6zYmwa-7b2SvliCGrH2rmXqhXGeRGmVAs2_aCtNsIwLyHAyjsMIGOg_9LkKy0i_HqA2Qy_GGnLfJetgANj0ap1ewvqqZz47IZmPj5GkxX8YBppgZ0Zh-3RMk",
+     "token": "media:n4L6FMvQody6akg26Bw9zQKPiaGPgUatDSFU1bQimqk6TGTDKa6vAM9CunHuZW-t4Ch8khvjpYniNAwTHUApnhSPOreUkOrsnXDLBB58jfZVS6VrgO7J20IXsBjkhjxBEkYVbdJ0cV69oUbSK90",
      "vivo": true
     },
     {
      "titulo": "6.3 - Accediendo al servicio",
      "duracion": "0001-01-01T00:10:10Z",
-     "token": "4Gohdr_JTU5Odh121UKz8J9w5kjuJOwJndEUOX87ZBNUP0xSvO9RkYIa3UPmrPAUlPEd8zAxTcax7gSWY_bq82fLYYqI7QVtOAE3nR0jD52wOZP3vd7U3oaFqLEQ-kwfBQA_B3VDBAest2pZrZU",
+     "token": "media:K8pwsBlNkzr4SfOzIV3Gx4V_jdRI2PtGjRbKUvz8i4QPXcnN4pBU_-z737WrA_cCBi5uIuL60FlLpSRHYr1KGftbvbKyhrc4bkkiB3MlWIsidpWOMHs9DxND5Tfenv5rTMdGygz0d5xCJH5FJxA",
      "vivo": true
     },
     {
      "titulo": "6.4 - Exponiendo el servicio",
      "duracion": "0001-01-01T00:06:44Z",
-     "token": "NBVy2HwPPK69kIXbfQm_BzLXFv4_XRmHIja1D8GpPZ0xHgTj1SRjLuObtU4tVOe2OQHADLjzRyQbuxHTeh-E04xNfnJ9vWG5-JI6-vK5-8ty7F_yzUw1gWvHklQSOLkUcuo_V6sCB7aALg1b6lI",
+     "token": "media:HZ2BRikxoCxnkUH4WeJ6r3rTb_Kj-Z8b7PFAk7i40qvDK3fhKuBop9NRGNmZOkGhS7GiT3qnaBx72vF-P3yrzhaqYJg8-x2IfgX9ICfnbrmeBuevTWLU8NW3qj_KAX6GM0cb1Tx5u1xyH7k43iU",
      "vivo": true
     },
     {
      "titulo": "6.5 -  Como usar Ingress Controller (Parte 1)",
      "duracion": "0001-01-01T00:20:38Z",
-     "token": "IfNiej9mQRD6t6HZkAdZ4ySUgSQ5C-oR_ae9WwPi-y4wXmnIkumk2YYSSrXEwPkZREsr6tbeRTyKcUMCDrdjT8tKMoC57VR2UhwpoIe4Y__U_XHdEjXFoRAKbYco7Z2e6visrJ-jvO3lHsJna_U",
+     "token": "media:NbP_Mye1XNW3TW_rVUZf_7OJlMZ6QCM8Yt6c2HGRbTDuFB93oYJfvaeidzztwtc08ap2wZsA6N3hCrIVE9oA6y3D8fDjZHspaSV8RCc_XTtWBKkx7nfIODT10ZNx_jd3k_prFaj5uObwuM0DyvU",
      "vivo": true
     },
     {
      "titulo": "6.6 -  Como usar Ingress Controller (Parte 2)",
      "duracion": "0001-01-01T00:26:40Z",
-     "token": "RNJ6x3qFYObkm0y2M2DyHzq7BBkCyMPNKjoFzu6oR-5wsTsHfDXGViPWXPAbY8WsyT1gLDYxurCIjWZOiJWVGUX9C-fBSl8BGnQOulOV-EMgjd1oKxNyt-_YKPsLAxDJbViVKA5TOh_qcecCWjA",
+     "token": "media:XPD8n5YM3Ui_s7uFk3XALMu8SQE7ZEPELKbtYu9GePe8t1R6kxvpvyGXmGOeaG7-J8IzR_WcePcUeYGmQ9zOyaEFpAPsunF6m56L62ICY4eIIm0Yg1CIrWslGIpKMrm2D5g6o9bowz_oDWXy-MM",
      "vivo": true
     }
    ]
@@ -277,47 +277,48 @@
     {
      "titulo": "7.1 - Instalando y configurando el proyecto (Parte 1)",
      "duracion": "0001-01-01T00:13:36Z",
-     "token": "ZN5aB1OXJh0GF-WQ426q6A1AHKy4nzHdX0Jsae6MpBFK_tHBTuJaaekoEtAjhWC3JhWCYKFVHPcXOU17o_rsFXU59yf9aFudVglUGKtM1rhn7vo9lN-yussqc7MDqYPgzgdrQbJn_4mbY2UACEY",
+     "token": "media:DBS6mLk-e4Xa0caPz0e51kZg4hVIxR8-fZgVhIvcMyATEiNA66suknOjNJ3TlBBnVX9W5Dk4a7EwB19XfQT_pxWkGlEjRMp72kTES74VDENhwBGeBFoxfaXQrD2cY0xWtObRBdeu2JhuzSm0pP8",
      "vivo": true
     },
     {
      "titulo": "7.2 -  Instalando y configurando el proyecto (Parte 2)\t",
      "duracion": "0001-01-01T00:15:01Z",
-     "token": "oBHEM4CYwTc430hOhhAoN95MZ8okmu9DSZotl_DYABsYRw-23b4iZ_OEC0h3V3fnthZ1dcz_wq0a4ZOHnrbmANDC86dT_D5lRQnTxzfAvecpYzog85WQeqffCWAjV0zmf_PI3dMixLlOYUOlc9I",
+     "token": "media:AY-ko7WXe0HjzaCyRcjfmG5gdH5-zdQw8LqKyIHPElJvFB8kGvP59R1B0Y5913yeOCoySqpXnMcrsAWA8MeFfnrQB3tgsGdcYruBGcpCHJi2W2LfzwP3PRk3JpVJr-FB2K7_2b5aws18DIscTNY",
      "vivo": true
     },
     {
      "titulo": "7.3 -  Creando el cluster eks y seteando el archivo de configuración",
      "duracion": "0001-01-01T00:16:26Z",
-     "token": "TAcT7V80Tfgnw6ykz7dHt0XVhErZRLGCBoND_mEqVmbox7KrAaHiD2DJb-dmOviAawEpWJiVOqDJU-jizTzDGMPC2mzmda0xisAcbQ9UVNg0yoKxpRQxbPK3N24CrTplCgURYIABaQoSuaQtjpM",
+     "token": "media:Qni4eE3tm4CYwajsu4teauAMgHQex_iaTiKtFBFxMTW5PwrUFGib4Ho5nJVSvbq5bhpzJiBdsfrUvcM5bDdOCah9kC7OflAlQkcMCuBYb0vqczMIplH6Wi_XtDz-H1OYvuT2tOH0UKUMRD5z1XY",
      "vivo": true
     },
     {
      "titulo": "7.4 - Desplegando GitHub Actions (Parte 1)",
      "duracion": "0001-01-01T00:08:10Z",
-     "token": "Tplc6vqttl6HrE7FVFORGAQZzhaJbZMYySTYmFncArmJw2MGFFCfR3z7663SNAI_UAYxvhVZyaGCT1SfK06FrP3wYWaiPfFJkC3tcMcukLk1LDQS2PzeP5JIogpE9b7Sfkn1CEndszv7P72RjEc",
+     "token": "media:Eg23XHIg0-ZlZHZau_l5JxG46tiMuIMBUD1GkSzmrkvpsnAZpLh7ztWxNk5i9oFiTBgnlt5fpEpyLVDYwtEyhonoksNZ8diSFcI7rHBSK-vR0kPr2PbC1D3W1lk4F_PpguPfL7T1tlLY2sRBEq4",
      "vivo": true
     },
     {
      "titulo": " 7.5 - Desplegando GitHub Actions (Parte 2)",
      "duracion": "0001-01-01T00:24:28Z",
-     "token": "luL_uClxBRRazU3w6arr7dKp0d2hDl3Tvnhh-_Pkl_8CHAwbtgP8lChBgIFtGQ4Uf0Wjn-SH9ropzUL9hqbhBpCcKgugZ64ZMFL3g_z3sOp2QqYVW9aH0jLY7qoK15EtJjqC8sXd65iNIKzEA6M",
+     "token": "media:pz_pC7mHPj8_PZuvhudKxt35JmKLDgGtJvHrq6QpN7pEvMuZxVtubZYGfUIyroe_4kCrhr37Sj65SFa9gtMkBrBJbzoxBU4Ck0jqk73pEQ2CAlWKlz7FFjADB1v-7RqZBQQB-5TQhb9rBPeDJKE",
      "vivo": true
     },
     {
      "titulo": "7.6 - Actualizando el sitio web y validando pipeline de automatización (Parte 1) ",
      "duracion": "0001-01-01T00:15:30Z",
-     "token": "GSCNgZjBZ1uXI-BVatc-0OdJvD_VGF5xXh2eYE2W71dPPPtDQFXuIsBYn1blrDcpGQALl-H1qpIcbMXxRCxlibP1FNHJK2_lqDp_osetbMhN6ABPZMGT5QfAKh1tUtcPXswqbvM-JO3qMReRh4M",
+     "token": "media:Ch9a1s2NuGvdjWXjVppiNJ5zURmzeePcXRrmQC-Dn_oQW75OXQz4p8vxF_HOVC6bFmB1jUVmUjmDKYno853WKQuMTR2PyUbb8kfLEOnRVfaORh-0JRaUVOVLkzED_5Mb_E70q-OytpW0CL_sJpA",
      "vivo": true
     },
     {
      "titulo": "7.7 - Actualizando el sitio web y validando pipeline de automatización (Parte 2)",
      "duracion": "0001-01-01T00:20:20Z",
-     "token": "dxdXqn2bSp9luwdD6U16orrQ_4b0fyQbOdSw0WE_tiNLEbaVHa3hu2s2X1DVHhXY2af3UB-PviAoofAdHkmyT-_Sr2tJC_7Atq3jfZ-ZmWI0PQb1pBrRasMBMMRB9c_2NMBMdmtBQEA1bbFvPLI",
+     "token": "media:zh8a7rJKvTgf32D53SZQIhTzD7RLWqddDFpgXFK8eDStP31WyuL67MScp8melqSKFVHHUguSxnR9nX9_QBmivF9jMxje2MXDodfAWkGCBqU9_JkO3DI7t23dDGzMtk5CIC-yoh7kc_xp1H3cy54",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-01-21T16:49:18.405856Z"
+ "creado": "2022-01-21T16:49:18.405856Z",
+ "pendiente": false
 }

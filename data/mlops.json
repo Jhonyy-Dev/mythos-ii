@@ -13,37 +13,37 @@
     {
      "titulo": "1.1 - Presentación del curso",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:S97io8Ilp35HcVnFGBmuBNxg5CJnAoFPWPtTdZJ3UhHev8xLUuX0leRA9N0wHvzNaNfaIA1hN2cYChT4GSM1UixW2BRfMqB9e02Bwiu7W0qBC5d_qEYbDHiHzw2aWN-0P4KcUT1M",
      "vivo": false
     },
     {
      "titulo": "1.2 - Qué es MLOps y por qué es importante",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:XIsrZzXddZg8xB2ZcMmR04yCAVCBpyMwS2Jm03_ftXm6oiS-252I6m3Oc9dSle8F9W9K-eZIXZJod0cMHGYUlazsA5DqHbgRV-r-zDOtFv7rNqYGvfyvFWWu6yqUnqIAXaFboZaP",
      "vivo": false
     },
     {
      "titulo": "1.3 - Uso de MLflow en el ciclo de vida de MLOps",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:VGd3qguV_wEN4RMFMH4qpn5QtT89GkfN0EA53yMYIa4GFhiT6KYB73-BwzR6_DkntLk6B1tXzf8OWDKJKNwIhBJF-8qdnw_fe7WGQSBfxlOT4qLVWN3JNnWvtufe7cXv9QMfEgwz",
      "vivo": false
     },
     {
      "titulo": "1.4 - Registrando tu primer experimento con MLflow",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:P86JFem3hAWlcYgsHwl2RgYtsfjgt4_Ndb5KOMRfw4UfNVj67s1zERbRflfqLtkw4bmPYRRy15raJ_s7uDX0eG9toF15uqgXQSZUno4KJ1sjovVVEhPI-2K0uuG3AxKl2rinDdiX",
      "vivo": false
     },
     {
      "titulo": "1.5 - Proyecto Final",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:qOoZ9ElQVfCKZhtvDEZkrKMqf9dLylovzOmUhdUh52MhAcdVoG59XeHks3RDLV6YyUjB_7cthNBr6uzkSxV_jZPcL94Wv7sZTvuXEr5U0R54wqfX3ob_4FAGkle32ak6SmFXiOc1",
      "vivo": false
     },
     {
      "titulo": "1.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:02:39Z",
-     "token": "vOynugy0EBPYmWNkgYUN52X_JLYhEShB1DmzCEPiGo5Q6jfBXG4RhDz6wTiGT0HXAjkIPhWlpStWwVH655xqOj9wl62wS3ujTrZip_zSgxJktSH4Hqfwz3mYcx49ovcFOConci6B",
+     "token": "media:J33HmcGRZou3KBZhxJE3arc7g2Hi9v44YlV839hQwSmNJwNoEeTXLompAs0QZry4VWY8MTUx9aeKKgSH9fzZuhdUBySW-EjOyK5U17AYHzOh6h68y_rVKODprqG6biWpkIJVL7he",
      "vivo": true
     }
    ]
@@ -57,37 +57,37 @@
     {
      "titulo": "2.1 - Tracking de Modelos",
      "duracion": "0001-01-01T00:09:33Z",
-     "token": "i54JXFKJs_i9jxFFHUStctHyqyMXhuti6qokXtLYsXgCTr5waq0AMcv-wg0b6bN0jvKiqQKxkYCqKguMmoHn9ScQSPSm-tfxsr6wBP2ESYFFkK4_6x8ukeQnAeEUL7JnCWfaGQC8",
+     "token": "media:kAJu0HscpK736PxGQ3fq3slNVbRXgLRTJ0rBe4CiAnEv32qTk8n4pB2FoSnAhTqSI5fN1bzigJEx734GGtgPnxwC6USKvL8EPW9UsEieZ--jpw9BVokUG9DbBNff-SMYpGF8Hfd4",
      "vivo": true
     },
     {
      "titulo": "2.2 - Métricas e hiperparámetros",
      "duracion": "0001-01-01T00:06:35Z",
-     "token": "yeqCqNlBxFCg7o_ufK0e9Kp7-jh1CdbUzQ5W1xwRQs19w4-B6mejj8Y7UnvqEANp5NCqZu16qLFZE-hrByeQVoLid8DR8SxUUl026yt_q2v3gjLJrWnPur45qXCYag-0Xnewt-1j",
+     "token": "media:ue87Yc5-L8ybMD6rRbTDJ-4TAC64uV58F5NTxlY6NA_D0ZBtyKzv-WuzSo5UCk6dVQjV9YhCUkYUCB7_SraqRfUiYXVC6c1nZb3XeVaPDy7ZQtKlVKXjhCHic2Z9gGJcrb_19WT6",
      "vivo": true
     },
     {
      "titulo": "2.3 - Optimización de hiperparámetros",
      "duracion": "0001-01-01T00:06:06Z",
-     "token": "iNdDWzpfWoxPJ1ocC-KI_BIKk7wfPuVpCtl7iBhIhpcQ_4nkRk1xcOasnVo00M4dHXSbszNIYgUds2vfad6BPYOmgesdGLLG1ytpEmsuj1EEBqVqp99sBGFY0LRsV8wLjSwspE4R",
+     "token": "media:X-lInyhQBcKihx8bnHOmeAuyCiTAF4UDcEOExHCQL9oDbfwwcgGPlFHggfhwkUYzp_WlSWDbMqSQYCzlU7_CNZHB6joQMEQxrxzhxmZsnhBs9wVkbfR2z3UZ-eJOCtfD4jQmUM4i",
      "vivo": true
     },
     {
      "titulo": "2.4 - Creación de experimentos",
      "duracion": "0001-01-01T00:06:50Z",
-     "token": "c6-E4GmhD2fpOanAX0QDM6MoxoHVMEjNPGlpTLNS2yX4aZPfuhEm0hGzTtUth1MCx-QYorPh15bfen7lMx0AQUf9W6jyPfAgfPG8oMwttYUhUobnNyBARRTx4z8DEJg0KdAnI1ue",
+     "token": "media:UZ4lUWOVRaT-gRejqJD3vWPSz5AtqQjHyvZvMRBCzDQhyhkuD2EjHlOIXD3qUoZgqIgGrfd1dsR_PmTA1ybW894oYRx8N8aMgg0Z8PvAx6LeuBGUqYGKHIK2z67CDyeNEyWkIRTq",
      "vivo": true
     },
     {
      "titulo": "2.5 - Promoviendo modelos a producción",
      "duracion": "0001-01-01T00:05:41Z",
-     "token": "-57el8fHIdlDP6VsShgV3WIyhSMYq14VOiBYh9wROYmt9bz2WE0ZO1SBJAN3w_VNB_J_QYKjpmcskG69_5Lt8SZEBVU5ftZ9bm7zbfrEyu9C4kFVlPVluoSMKik338MdK8uKVKKK",
+     "token": "media:MDa3S3O3Khn7TyezQ4_7omCk85z1_nX5VPPnIo4JlN_ILY7B9ExfKRye6Qyu859grS_x7kRcma6wsIFEyEUrq8deJ8arG9s7PztuVZFZo9-acBdpQM7rNZHg8mx1R5Qq4tB4sPFB",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:29Z",
-     "token": "5rlql77zSXDss0lGvRCopCTgUSNX4sLB1GOnKDmINAgq14Z3CUrMUABpjiklQhSh1E6SV3teSIh26UDVE49-I1tPIG7mNVzE3lTZiYgC8xs23VEM74s_LAHV9WbSn_3GM9l4KUbw",
+     "token": "media:Xg29rQsnwzf11BeocBjJpDOnmHbNk5rYCbdgbTzeyvtC2eRC5n9JMZXjtB7iABXNIa5BHIfzpAQxgAygaNiLTbpZLhUb_hkBhuF-2wFh04x5EZhzF96OAq6VPqvohTXwB5y4Jen-",
      "vivo": true
     }
    ]
@@ -101,41 +101,42 @@
     {
      "titulo": "3.1 - Creación de una API con FastAPI",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:I8g2ITkIp6Yv3HLuTJ0DDHQ1BNkDGSk_VcVnkxAMOktTkJMTW3b2toGpL5U-fJEPi-E_9yxwOxnIvd33U8ijgdFBp1iUpBRfwGiDslfHGgkn1VW0qUY7aACdWh59jNEZKhBO7BiB",
      "vivo": false
     },
     {
      "titulo": "3.2 - Integración de FastAPI con MLflow",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:fqL6wB4Jabthf79qUuhwypT9urDR1RnHQDE9I22u19vOwD3bMbhbczLyL9scdDkYUfpGZKYSHbhRcJ5LWynHBaoF28vrzcJfKdUdSinWAn3xQ7aaxeVWbsnAkcUuvUJA_We2bvqh",
      "vivo": false
     },
     {
      "titulo": "3.3 - Uso de Docker para distribuir el proyecto",
      "duracion": "0001-01-01T00:10:02Z",
-     "token": "uGw0tMyHwNkCE0pLfPLsO_BVZK0x64pRjp5GSJtWVn0htMLyVlFMf_Xr6_-KBd1Cx6-PAsz1xQyhYOIkTXWU6F-3r-P7ArokHHo7hgcDBNrLmA0H0zUvD_M8xmXAPWpYUjmoKuz7",
+     "token": "media:qTOZNyHLAHtQtpchcUaAVq39WXjsHkcUuP6n6UId4WEl5pbgNxeXTflSoRSG9IjvGGs5zT0lSlBmPF-a9qVVqUcIOqV_E4uLGhNlRf2CD2mu1x9IHO86IjcN3WzCBuXHoV7j4i6Y",
      "vivo": true
     },
     {
      "titulo": "3.4 - Despliegue del API en Digital Ocean",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:Ojegb_7fufY2VOA408Z64PIGNumHdsj_-sd8KseAxKwSdyHFRc4XhDyfldT6WZUYye7dGbKEvqRmXCBGutgkA698wj79jtEtZKkVvwIc1DSquu3BmFPQuuI3xLXjctp0NNdPOKZ0",
      "vivo": false
     },
     {
      "titulo": "3.5 - Prueba de consumo del API",
      "duracion": "0001-01-01T00:00:00Z",
-     "token": null,
+     "token": "media:3oUDrmkSUNHNAHdUwNEuZ8J5pluXppTVW4ykUQiWTm2I5Pipv8uoajOnzPVTC6h-5ogN-J_e1fogBEIgrkCkcpKL5Z_0SLjTppRpSYllpfwAsoMmYz9jHek1cDLU7Sc4kIQfu_KL",
      "vivo": false
     },
     {
      "titulo": "3.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:03:42Z",
-     "token": "CV6i1W2q3Xft0b-owCdT0SgPhYkllZO-8zkUA2mekRksCobesv1B6hOIwKvl6J2a0x6vb_OrySmDRkXgxzPGoPStqKfBDDR3IwyfY4av-vXWXEbiasKgJWL3fFzMMttqe1V0-bJz",
+     "token": "media:oC7JPlM8kue8VjRVmpSV7_RF67FrOw6b6f2z4abkhp6wB5W1JO0hl1dgv4jCx9l1bcmuC5bgf8rWk0wTB9Jdy34PY8VPMne5dBJgsE8xo3V9q3_AS5ROqG1r_hOByJae5U_bgpbH",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2026-09-07T14:30:20.129719Z"
+ "creado": "2026-09-07T14:30:20.129719Z",
+ "pendiente": false
 }

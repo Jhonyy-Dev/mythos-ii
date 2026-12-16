@@ -13,31 +13,31 @@
     {
      "titulo": "1.1 - Presentación y requisitos del curso",
      "duracion": "0001-01-01T00:09:13Z",
-     "token": "2VIlTyRx_s8tfuJuWyrBxtCUGbcxwMfWqqf95gFYvvhIojXWYHA90Fpp-_0d2ldxBeds8_b8P1azLrSgS7m1pfUK1eKP5N7f3kceZVtna8-cyOT1PQVgOhli4ZvzyXmqlFtVCa4hA7WTBbI",
+     "token": "media:wvDRpgIHAC6kF7mP6AKOwnioLbkuo2jONJDr4nBWrlYW1r0MwnTWrZJOMKfzxcreYw6qt6gchZ-FJ5EXXMB8oX-DwmSLC5qpE8ZCBi4g4tkbG9e6HMhI9a7LUfNTwrQQeN18CZ6dLLFkl2M",
      "vivo": true
     },
     {
      "titulo": "1.2 - Creando nuestro primer proyecto de api rest con Django puro",
      "duracion": "0001-01-01T00:17:51Z",
-     "token": "4QQ0Vf4WPjOKTIM0Rbp2Y6u7DMk6ml9n-RUn7X2uqxRxuCm6iyPdGbXBU6V36Dy1mcEPYvTEItbbfSuk1Xx7siieR9DoWnUz2sJp3QlI9oU4WI5H0nVrLEOiTGZStTAfsO_OKiUKnWZorjU",
+     "token": "media:_RVWd7SxFU7OgIbuCX13oOEb6bvkm8c2utIUCfGd1H8bXUR4l2ilpkQ1Ln5v1fS717IMWAEWQoMC2D5lTKHvpgbnMe-e1enPYDg8nkomfFeylfUhJ06SdNCRBMu5J4R4VN-Vib8QVywBHpQ",
      "vivo": true
     },
     {
      "titulo": "1.3 - Creando nuestros primeros endpoint con django",
      "duracion": "0001-01-01T00:14:10Z",
-     "token": "RZbd8u-tInKupaGnw2nkp9XT5Zx_RkvtLB50j4Ds6EYNQu_XBFp2UP6o_IyNyXK52y5r5i5_dS5atXkP2IhriiTXMe15f3xDDiaFWlWBNyRnXMjdWT6oOfR0NETfcWAWe6-1AzVyfmYE8P0",
+     "token": "media:evX5XP2IljsD_wugtNqkeVvzNSpCwTuJAS-xaEZKnKnBDOrICYyq0uUYGT_-pHU8XMOZ5IrrJiBr-xN-zRKkXo1ITEyfIjIdlQR2Xa-siopj183A0BIqVvGCPLMOHYfkHHlrFc52eQ-4ji8",
      "vivo": true
     },
     {
      "titulo": "1.4 - Probando nuestros endpoints",
      "duracion": "0001-01-01T00:15:53Z",
-     "token": "hKpjTckqmDn8QCd9oWdOlQfdLFQKY4TUKmzXNu0uByK9_i0nYuhJPBG4XbbfFbtvgy8tjxMXwgXWgbESbhjkP78Xy-dJp6Jcm9iAJIT53SDd5wk3Tz4pdEEzMJu2UGl3q5eA7kK3eRmYTaA",
+     "token": "media:dARJij8rLXoQNzMmptS7K82cwfen7Vmzz4mmlGRZPk0nIbUsheIDyeA-YsFDRJq31d07Dd5-yDzyjy3eTHCpcDM786YF7iqQmyHs6550zX6jBhZlSGsiMkpy1YyCd_CqYANzTyNABrlzypw",
      "vivo": true
     },
     {
      "titulo": "1.5  - Introducción a Django Rest Framework",
      "duracion": "0001-01-01T00:11:48Z",
-     "token": "7dqpfH_GsWfHA1O8Q71tcZYd9WIVAYQrqJmTp1-DXFkd8c3g6ubP-QBwtD2a9jdxxEmQoKU7TCO-bihkH3I0C3u4-9viTSy9Cu9AMSqMaVgYtOEvIlpjirag7U8_OGpORYUVqs096U8ISqQ",
+     "token": "media:FmZgOsah23YBeEJHQPtQSlQjpHNftcSsX_UemxtqT_0e7jzUhbNkeVW5hmjzzoIclsXh0-yuPugGX7wOi6_tV91K_-pYvp8Kl47msRJToBuZBfdL1cJKVf9xnbiCBnFpDACxDcmTdklFQXw",
      "vivo": true
     }
    ]
@@ -51,31 +51,31 @@
     {
      "titulo": "2.1 - Introducción al uso de Vistas basadas en clases",
      "duracion": "0001-01-01T00:17:57Z",
-     "token": "cC2gnp28tFlf-PRbjQyyAoeB1C4TPCCzF7p8qxn6p_piaSy4K4QjMLwqui8z4R4zBgRZV2ystA6REfPRSi7opycfmiKsPI2gPvOPAtGkLvENYgn2syO1nz-g1K4q2kdlCPLp_UOWaqJY3-I",
+     "token": "media:dUQ4prM68aM_Osqk2-Ao_h7jHRav8dBGMCWoA0Cb1FMO8-CMAcX9rWnX5aRALFKNsmhV7gjhVuopKEtCvPVVtiNeFSFq5VKe7yckzBvFsT5oNnX5cfOcBz8lOfFYqFfSOrrNdSA3UfhQWVM",
      "vivo": true
     },
     {
      "titulo": "2.2 - Creación de Serializers",
      "duracion": "0001-01-01T00:10:33Z",
-     "token": "fBv5MDvA25bJJ3iZb2OzksM9L9PuATQuf-EFjE2pnbZNdS7TXpMJdRbNJtyWKmy6mn6lWsuxQkE2V6rVpEGX5aIHSQnW0_XrL_oI-UqeYRusw5PRufWU_AjC5BmJYeykZl7u1xvdW5yW0_Y",
+     "token": "media:fORCT9Q33ij-APsTsZUuHWj9G9KfSa9ZHpdbUZ10K-TnClc9C8SvjXyFRoIrZBMiYrf9j_a07YQcdyix6pH_8BA4ZwKnuHJ874lzOGfmfoL0D_-QYfv4is8uIE1g3v42c2CnKYNHre21hGc",
      "vivo": true
     },
     {
      "titulo": "2.3 - Método Get y Post con Django Rest Framework",
      "duracion": "0001-01-01T00:09:24Z",
-     "token": "SmwKRLkSa9wkb8m4_BcJjN2NFLEqPL6_g80XR_MKVeNaWSG-KPIvjKE-I4Shs9vdKr8N6gtJ37pycLoP8ddlCQfYKnKRNRr7EN2YFPXlfGV7TmKj2rmHgLC7UT7GDTm1S5ZTEjqfMLgQxH8",
+     "token": "media:29qU0OlBmNyyu3aAvrR3eO5b5q6-RUWn4IVWOAsYxogQmcT2nKnCdb6MVd242oDL-KkA_dJQ1ZZWYTBBTq9zzx2byNv2TsuV5zGaKDTksoAq6JUKM8S-vva7Wy2UZevwRyEtLZGmP5TmIU8",
      "vivo": true
     },
     {
      "titulo": "2.4 - Método Put y Delete con Django Rest Framework",
      "duracion": "0001-01-01T00:11:44Z",
-     "token": "-g9Ig1VFjwZo6Rk7JXxZp2OhKsKv62pbF5Pgqh-tzyBxAXjbuQLUaQUqsCRAzan2RugHGjlKvfwrRZV8kQafY02n_6NKS6yOj7bpVRw9B0YPnPeXSEtrBYHkMFCx_umsZ5xplUZIJ9ZNZw4",
+     "token": "media:OPSmXmb8SdTkWglaOHFOyOF7LsVom-bhJ41TMPnmH6vWOwLDIG0RF8AhoVjUA5QDqYzuz2G-6FltJGsW8icUb4QOUEOrln674rMXwpZPTR_8Gs0Qz2DMXDb3Uf7z46HDOexfQou8YMlmvUo",
      "vivo": true
     },
     {
      "titulo": "2.5 - Modificando serializers para retorno de datos personalizados",
      "duracion": "0001-01-01T00:09:21Z",
-     "token": "oVb21yr6bzzIHsS91xxb0tR_qKbJDC_MhOcEMPVRIkIvsjeZfbsU1rvlCpRL0VsU5vI7gQNLIVlqA2iXWxTrWQsug_AXtuFFQUv0aVGbW3Nrg0Jw0vghBBy-l0puLVELmrVqLt7dzIKMdOI",
+     "token": "media:cMSxrBudG7GvutzkvRHRUG7TAo0crvFHQVOJgA6gZXsNv7_zkAF6FR5gvmIBRf9G0bz3T5vY5O_N06BbUA2BslsKso29mwAzJxjGKJhp6hQPYrFBBH-RP74jAPXsx33ymix-nioP0xpgY7k",
      "vivo": true
     }
    ]
@@ -89,31 +89,31 @@
     {
      "titulo": "3.1 - Introducción al uso de vistas genéricas",
      "duracion": "0001-01-01T00:16:34Z",
-     "token": "OPuk9mLI5i-9V0EFjocdKlhACayGG2rkM_gHkkrzSVf0-HeKgNFd4rkHS70uS-HLsKGwQKE782KqpfR0RkVL2DStobxHSu_nfxg2BnwZaRVjhTFUigNNYbPmcjs3J8JX69H-osvZNqR5Ffk",
+     "token": "media:LAASc6WrclBBsuT0aQFc0x2E3fhvsltN6ViLCLXjZW2IZcFZ5Jbv1rIKFWvpZcqbByJKuzQTcfhH0y1RtO2t3_eONBnFhUJvVcTM85puzccZ4o2HImPPmZ2NrdDyY0Z7AQVoohkhwsKbUq0",
      "vivo": true
     },
     {
      "titulo": "3.2 - Método Get y Post con vistas genéricas",
      "duracion": "0001-01-01T00:14:45Z",
-     "token": "1kbzZ8PC_yhHedIqrK08edfgksw_aKIeWJ-GnfNIzJ6y-6zmTaWsBVAO8TZ2ad_zGtJ-2YgoGpfUdT6DaU72cgpCjQViS0bcgYHXBpxHeod4BElqsQNCRiTXWlo2Q0X76XR1bPHfd7aLrpA",
+     "token": "media:DR8b529NhpIHhC001hSLCpLVkn4OB7cm9VhvVDmSwDaEQNm_7Cf655Kkiq2Uxvp5wHDvYcN9GdG-QSKzplvQMeHdQw9lqJ1IguIyBqGH4t63YyVrTBGbM_Gzfh_vkewyZZMlIWEERfbXmGg",
      "vivo": true
     },
     {
      "titulo": "3.3 - Método Put y Delete con vistas genéricas",
      "duracion": "0001-01-01T00:15:24Z",
-     "token": "HnH5DCzdxN_0AEhcac8yN78YgzKHBpwGH7MVcWsId_CMx9X0apUHOgHGh2mMqlAiIywtKbtAtfXgRf0NknwP0wxPoAFZM0jJVZC_neei6I4tuBT1nNDG__ZgYTlva81baF5wKHXhycGn45w",
+     "token": "media:3PXTX00tkQawJi8vbzhAv1fLTbiWR03bFBDkW-j0r__PVSb_gi-Qm-HxGX2W8ck1jbGX0nD74E4RyF_TIpaipOCHWV8iG7AQ8X_uLK1OyylRcWNGJlPRUxLrryCMcSe4r4vmmlFUfNDdWI0",
      "vivo": true
     },
     {
      "titulo": "3.4 - Creando serializers para tablas relacionadas",
      "duracion": "0001-01-01T00:23:10Z",
-     "token": "zTmV0H2ijvYpfgWvlYDa2z25f2YdMLWqAIMvJa-9tw7BBD1EboBEgbKuBNeBCI5c9NEz5Cu_5np8-qCCmcvn1NPe_rMBq0mhKx1BK6pT5GOiEeOpRf4xm31m-Ya83gal2N_NSuQy59n1r_k",
+     "token": "media:QE6kyyHBfTWBOdKPWCYg6fA-vEvQPBBmyxB9sbJQNbOnYX8wKsd7_-f9yhzgQaoNFuWGe3u3vXPE-GUCa0tBR7f2b8-v_So68Hg-12DrEgizCA_V6ciggpVA0L66Th1L3wV0PpJpT62sunk",
      "vivo": true
     },
     {
      "titulo": "3.5 - Uso de viewsets y routers",
      "duracion": "0001-01-01T00:14:25Z",
-     "token": "NhsfPTuTn_00dZ6mduhhiMbnL8zHqwcJArz77a-wmqCb3KGDqssq7rvcCQ6N2J3zWlxdIcFj7u7iN8fea8vo7bLUQu6Uk7gJUrefqOFtyZiYzNIIYBOzhoLLDR5p1vTYCU6wKiNiBMx4J-0",
+     "token": "media:WnwA-HpVsVp-Vrn75RlbsIs2E1kK2O3nkS2TvGSFSYBwQIxfi-5v2fA_lUInLW_DteS-cK0Qgq8MVPLhU5EeA1eFs3YaQXzva18WWbg5tHNtRKHgnyTX9TPgZWS61v3E-4nk6u90jC71Q8I",
      "vivo": true
     }
    ]
@@ -127,31 +127,31 @@
     {
      "titulo": "4.1 - Creando Api Rest para usuarios",
      "duracion": "0001-01-01T00:18:48Z",
-     "token": "eoz8gY6gaIQzBxujQ_o00GD1uQtGC0l5HqL3X3O7pCVEeOrYrxOFaMD6pcxOmm-D1QXN1gmuB_f32HMLh_P6ybn-N_PdfUX1y4cd2nom5CJ1To_5cDmfWbLQtZaYI7YWkLFVT7N1EOJVP0A",
+     "token": "media:3WvjHoFOCBMottIiZUJrqDfuLNqJQ_UARumcyP9fH7WQAll_oOsgWAoRGl8j-88EVDCbMZP2OHBddPFiTVkcdx-xS1BVrMZ0sTBAQfSZKnYfgPQxZHfBcsWaAaeBvlyqLXZRNlZgQUVxw7k",
      "vivo": true
     },
     {
      "titulo": "4.2 - Tipos de Autenticación con Django Rest Framework",
      "duracion": "0001-01-01T00:09:26Z",
-     "token": "Q2IeB5lMkq6pJO7JCsCVPIiaqXk-xOwat0GT08yqapcxxXaj8fcC0CdEhIfoI7FFDUqv0R80FHL8zXqJxOvutm0YLbD-2EQ9hE4BssSCGBhT64tHsW13CnRK-p1U_lcYXky7q5LYAuIyt4Q",
+     "token": "media:XZQR7L20f2BA0aHgbS9Xwg-czK8YNLv4S-4gDxvr-0gENzlLdMVoYoJLVCtWnUgKjCP1AzK5LKDpMx_yZ5forG4jADkczaYMWtt0fzSmjM7qgK4yFYiBJogv880HJWsS_9D_KISXtSfdW34",
      "vivo": true
     },
     {
      "titulo": "4.3 - Basic Authentication y Token Authentication",
      "duracion": "0001-01-01T00:16:21Z",
-     "token": "Slg0-_8wk_DMn7Yv8LyQpJPMdakZy5lvPJkVYyk6FLrIvbL68yFOR05xFRgDifoTeJ1uHP6wVlIILqVCwD42peuFQYPVzHSeyjNAt3RIfqPKNxrRHqCBsuOs8b4GgwhJ_maZ6codaLBeVVc",
+     "token": "media:6x8lry5DhNuwTSA8lVNAQ4kf_86q1TIQu5HmpPk3D5wOn27kgl5WhBV5_g5o9p8oMQaoaAx43LytgNKrijb0lcX86pvWizCBUVqLtDvdjxigDqqVC42pxXGLOKcQWBDnUG_zvP9v3rUmbWg",
      "vivo": true
     },
     {
      "titulo": "4.4 - JWT con Django Rest Framework",
      "duracion": "0001-01-01T00:15:34Z",
-     "token": "lcueEAwam3x2CA77Fl4gLtSc-gtK9AgmWdh0v85xZOGekfWWfO5CGbI6_u0mZ3QdlHqvEHfgGBFW5QL05YYc5zbAkpRLnrsdRGqIoRqOvGB5PsantQXIfotAnMRvWuvfSCpfjTs9QiXob8Y",
+     "token": "media:JNwrb2U41fBhXAjIm7tRB01RgdRA94KHPwbYEAUM6t3V3kh6uy53LVnD_Jal38R5Y02Lcn0q_u995ZuP6azLfLLRbkYMIB4hrisRECj_1G5ZkqCmbhO5Rt8E7OtLZgN5y6ge6teBvxBTthw",
      "vivo": true
     },
     {
      "titulo": "4.5 - Personalizando tokens con DRF-simpleJWT",
      "duracion": "0001-01-01T00:16:12Z",
-     "token": "CiVo625y0DBhDtH7ezbtuNhZcgWojvT2pwRYbQxXAPsatnbPvmPyWO30LjYebDYj0uY87uncOZMRFROcLTFD7xd4QxyIzOm3FAGBnj4FiTGgeLYMPZULLzBet8xn-iRidSlNGQKVaWNSg9U",
+     "token": "media:3OMQUSkBIhaULygZKIN2hyipixFIkB9RPrwp69tW4YwbQ1oeZI7O2KlVMu-AawYiabptx7pm7RcU46-fmoDhPWDLB88XK2VG7V-UI-RIekNKYEmcocCrHW3_u6cUfCbDTj7LArhiL0t3fo4",
      "vivo": true
     }
    ]
@@ -165,35 +165,36 @@
     {
      "titulo": "5.1 - Documentando nuestro API Rest con Swagger",
      "duracion": "0001-01-01T00:15:20Z",
-     "token": "QxhPIu3y74WCJYlSOmOZU63_AhNt3foqBrCvqBzZpZat5brEJdBG-a2OPY_Rgd0xMCeoma3gk-iwVWDmyZbcz5FnPEz4M1J5zRynLXmk2_OFvYdj7eg71ezBlYN45FVgCxbVVJNUfTqj59g",
+     "token": "media:QkzebyOlRtu0fcN5h1t5qLlLgGNj0Z2Sbvugj1KjOftIXuMmP2OiN3HXJoygRIqG5gtFFsI5dmRgbtK2CX9PAFnE0mWG6YGyiyf9Ohz66NPYzw9c1ekkvgt9ldmVLA8rP66sCuul0_K7vRE",
      "vivo": true
     },
     {
      "titulo": "5.2 - Configuraciones necesarias para despliegue de Api Rest",
      "duracion": "0001-01-01T00:19:29Z",
-     "token": "73laVR2bkqVZJ0ZjnkTqtCA0Py9Oy9EPuH89Gxbhfp1JqEqbWj9A2PhMZ1Aw1-_K1O2AeqthsJencIvna-qjKI6A7Vgln4k-3zngJ1R7PzINow4e_VMolmYveYypTuxI5fUjNu-D1b6F6do",
+     "token": "media:uz4Q-3YHLiRKWbndnbfYGMGb-87PxDEx5CFEp70kJrUBcLhDXZ2RiidE24u5iRNiE3QwyN8Ya8YO3l5HgfOD47nt7GgWr5466i_fJJO1br_-POgsDJJ4PsLVumv8fusSKhWxRQKbusNGsz0",
      "vivo": true
     },
     {
      "titulo": "5.3 - Configurando Docker para despliegue de Api Rest",
      "duracion": "0001-01-01T00:18:57Z",
-     "token": "KPxFIoYlRhedUgxuB-ax8o-5R_vtIv36kz52hrf87r2O1X4TF9H1MZraBxcRg1NbCD35to-R0IBgC8iq1xpKM1J2-Gwugje-RRW0nf9k2SiV0GtvghO52f7UGPs9s8RtBXXTs6c_YA6JxlM",
+     "token": "media:bF2BQ7i98CnIShhw9jTQ-R1cRGkqqmMgzC4aN7B0Pt95GUmwgdbsXO9IcLDoUpK6XWhHNc-UkrPlSI05EvyVlP4wjGzFOAd6v0sblLlIapZ4koi5Y2rEz1pwDZcO1r567lLgefmeJUv7k68",
      "vivo": true
     },
     {
      "titulo": "5.4 - Uso de DockerMachine para crear servidor en digitalocean",
      "duracion": "0001-01-01T00:10:56Z",
-     "token": "Dfmxr6iuKtSnZytBEq8ccKtsR-UO1ult5DxMgW03Jp2H_hTkFaFWJhGDgn6RVQjSpYW3Mv5TVtKqL06_uHC-XD0Azl7flmWKZgVYzTdEFcwv535nEhthEhD9yIeZn-DVb8WGvjOD6h_wC6A",
+     "token": "media:a0PitBedFmLutM06g-LBymkI8qSknXZs2i6XmZwlGqnPFxsTryq0CIDwIgHsf91XsTiUZPNAHbrdeb552h5z3D0S1BrVtNHTuyVU4LpBb226BS2NsKopB9X1LG2wtpn12xu2Uz9IelHZa-c",
      "vivo": true
     },
     {
      "titulo": "5.5 - Desplegando nuestro API Rest en Digital Ocean",
      "duracion": "0001-01-01T00:17:42Z",
-     "token": "VdYPCw0CEvaNc22NZQodVw5p8rJY7DcbTcE0E3CDlZZWZSLJCKJRdYibcrn8qJ3TrWwz1N85bJ238KRFOt-eL32sNLUNBOtJxLUoKfuU7ByNCHViUxt7X1uazWSLe4g48OSA4EkNh01YAqs",
+     "token": "media:9_jgAdERo7j2ZvKAd7Z_BUhemZMCjlI_-YMgCSoDQUSMEGKFYz38ROnoBPRfd6tm1oLS5Sk8FLNbXAgMNIbZi-xFiuw8BLVsDiM58N16hLjJwj_rQ7H8hJnVr8twZ0f3e5yOPjteXwm4SQk",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2023-05-12T09:59:26.044335Z"
+ "creado": "2023-05-12T09:59:26.044335Z",
+ "pendiente": false
 }

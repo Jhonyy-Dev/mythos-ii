@@ -13,55 +13,55 @@
     {
      "titulo": "1.1 - Previa del proyecto final",
      "duracion": "0001-01-01T00:01:35Z",
-     "token": "H3OjUkP0EETWCA2MAlwOgCKF8uNejDe0DccsXlMOrZfk-4PHc5MPbR1OmngKGJvU4CfO9UvKlMdkSoWXw593DJPRxfPwgxUPxoH8WDBFvwYsAkg6ex8i3IApYgXbntXQ_a-fcwfSLTUqsXHs",
+     "token": "media:PywNxdi7rxcj1kbksyPs3I_tV46FHz7yis0qyDQUTag6ki4YowC3c3_ciGXl6wtPuf8_2mQba-vcJJMlNRXtjrBKdI0ITMXFBtJPNKVQ5fi4eV_M9RWco94BH31RhLK3dDOcHY6D4TiUS4fs",
      "vivo": true
     },
     {
      "titulo": "1.2 - Introducción y explicación del proyecto a realizar",
      "duracion": "0001-01-01T00:05:23Z",
-     "token": "cK-PG2IkSYafAJxjdAXM8sSyLoh9gcr8TDsxxQkmfc5iM9_Klld51Dcu4roAplxleSMe3JGIpXpNkzxJvY1B10uYYBSLTULRFLSUFy4cNcgVXt0pSBo6cavK12RT_KK52AkS3BzV0Lh7H-nP",
+     "token": "media:urKqYWGJQCJzxqW3HLzR2SM3_8dtYjE59mWIi4MkCo0St9EyU8ehGUbPRn2-xau0qdTeiwpxjR6ZHSi0e1t3LaG2QwwcH-pA77IdldJXFyJ718cXa2GdQR6Q6WOBxBcAdynERO9M8m4G4CCA",
      "vivo": true
     },
     {
      "titulo": "1.3 - Instalación de herramientas para el entorno de desarrollo",
      "duracion": "0001-01-01T00:02:09Z",
-     "token": "XAb9px47dJ7prO0sOMx7LwLnxyDm_7UekwmkrDCuaJB_PXkW85v_ajhB2d0_Qh9ci5UA7CLaWOY9lof7QsHJEMv2RckVpuI7KejZEi0lAxOsvh1sHS8sQisQ9DKHGh-axnAPZg7TlkcrbKxN",
+     "token": "media:Zo8X9xkPBlT1QDS57e-lV7anq7WpT6i8jhhKl-tbEEjnTak_uwUwmvghS7eeDhMgwcrTh2KoZqltnjLI2Kco20bQds-l7q7a2KE6kC-6pQEhJBqyw5y99XYysHPqu29W0efw4B1M9KOyHq5J",
      "vivo": true
     },
     {
      "titulo": "1.4 - Creación de nuevo proyecto con Laravel",
      "duracion": "0001-01-01T00:13:44Z",
-     "token": "pdPu3tkaPL2ZslMtKKEgrXUD0lkjssAxQyuiCbb1oP5dJC9GEilD-8t7VGzkIm4djXXHn_hhRGOeqUR3Lyh1AcJ_avY0OndqTbTNs6z9vIJbVrLqecLzI1CcrMcnxfdrhxe3tGmIrv_QdUMQ",
+     "token": "media:rDTatO490_b7hFw9BYIxpdvE_QP-yj7OjdJYEJB7Qf4sCeWVPdiV2m-K6_h8K0gUIflI4-beRfperP8Cz0OgtJ6l6ic9vJYILW3304WTk-_qwoMT2a_AVjEdApMbespcOUBt6Rrl6lRlwnqA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Introducción a Laravel Sanctum",
      "duracion": "0001-01-01T00:12:43Z",
-     "token": "8kZTA2VG_KLfd96FXuE9zQK2DIiLCBlM26Nie9O5LBS0O-Gi_fX0EVLhcg9z0pN18czfec9YRJ3Mid8qurbzkO-zcDiKCHyxgOTOCWkDNCwW_6k-Ip_087DsUade2sLV1jczstc60Ji3J5F9",
+     "token": "media:4IvR3DvoAxzN2jSm5UjQlNG3wFUpQUTcSiSVLXl8kMrNZDtXe9H1w6xe866HTn9zqpfHgJvi_OJH3C1-Rt45f__Bi-Xyo_kkq-2ftw5QXEiCsILYxTFW0NrlSINpJPdHVde09_QQ4N0S_jq6",
      "vivo": true
     },
     {
      "titulo": "1.6 - Primer end point del API",
      "duracion": "0001-01-01T00:11:08Z",
-     "token": "Aik0b8tl4hcsTyZDIureRiyQPEYi-cHKtuGmNAFKTAQP5W3jNcC_16JjksGUzDn-SkhJ7vVUllHCUPF9M96lLIK7QqIyj1fqv1VOiA4CmmejoDeGoAdpGuCtI7_j7hY_0SncwfDtJhkd6sws",
+     "token": "media:TP659vFBLyDRQYeBcY7jtQXIa2iD7Kmtng3b-_H_f5G36dnxjc1aaiU616y0qGNs52SvbQqTBB_vlH0HcYnrk-s5dMB7OXOzacc11a5ELqIwBL9XzjrZBXf3gcSLzLSjnrTsF_7WunyMmezQ",
      "vivo": true
     },
     {
      "titulo": "1.7 - Autenticación con Laravel Sanctum",
      "duracion": "0001-01-01T00:04:01Z",
-     "token": "DUhEOFwMgkBuPrQ6S1jT2alT3Vhx1mWksFvyhbNvVWghIs6T_1P87-keDCsfeRoKP_OGPDbFz2fN4v8lVTUs1bU-anpCCvmI4EZcJPTwTHJzcVj42SUSpzA9lpR1Beg-HJ8KvslsYy_2mgOr",
+     "token": "media:d6a0eukL_Z2z3isDhRlzHixqtcHIymY5Pbbf_ulvvT-7sXThisFjBKdZz8Z_spwsKxJzTf1EorCy6XHaHEpK3zIli9S_4t7Z_DeuQKQW2hcAn39SAGwHlD1yrOPq_CH5jW9m59hBMU9iWotX",
      "vivo": true
     },
     {
      "titulo": "1.8 - Manejo de roles y abilities de usuario I",
      "duracion": "0001-01-01T00:15:01Z",
-     "token": "D50sKAokfcLZ-FTim_YkbyGQ-ZMuYMCxdRDsZOgkmPS93rhecEY4USRQ0f1iav5h69vr-gwpqXL2O1KR5tGoTETM5fVJBXl8C6z6Qc50gyfhNd1ZXUjBIm5Uufy4K6B2OXP9pmIXNdwmKf3L",
+     "token": "media:fD6K231rpWiMc9rL2ZRUZFOoIRNaAOt4sHogfivxNqG9m6lqpN0_9gSiBHzjLkrT2xmEtvF9HyFMXERsjyORfoA_Egydw3KkAozNWY9qXlxHkar0bMtX6HRh40FJpwpu0_A80Gwerd0Y1s-F",
      "vivo": true
     },
     {
      "titulo": "1.9 - Manejo de roles y abilities II",
      "duracion": "0001-01-01T00:06:32Z",
-     "token": "b9aGpE0YVKmxGSJwinWdZURDChiScY-vZ3hxAxANzVtcJqTD8XyYh8ZzLnS_NxXLKM4Lsqk6E3JTuZ9qlqlli9QN2S0lgt41xaJQXznPEZrb5WVs85FeKXvyivaAmBEGTJ2S69gd2pDZceAV",
+     "token": "media:1n59TripIC2_QgYpM6NftLaKHsWSsp7G8do_D_p9wLsjxGNSLkmtBw7xgd2JK8LY2SZembQqV6X1lA5M_k0nEja9ZPXXzPSG2LPAvDGTUap2ntGPDEdfIf8aM2cjcpdhajQDAI3rFf_vTcqK",
      "vivo": true
     }
    ]
@@ -75,61 +75,61 @@
     {
      "titulo": "2.1 - Listado de restaurantes",
      "duracion": "0001-01-01T00:15:01Z",
-     "token": "yL0Q4kSDawE4iQKNg95jsXaHq1VhNoRb7uDDb_8FTCUaJomCqGJR4PnuXLOWgy-b_8IeuWusM1tJnet5ZtwIItA2wT0-2pjC1hXx0Ns_E-AifZS4M-rz-PsebBRnEpzm6u7ZN-Pm0hrzLKEZ",
+     "token": "media:GzFfLLrzKIE_n65oiYUi8onDrorgx8QOZTDy-rGT9AeZRVUIpsnGpz87XJDMkNACD1VIeQxTrUClg-ohn9XKOJI77_Y105QtaevcnKQDObh8lT43w_ctHlROkWD6K6lxSZB6CX7OlyGhwrc5",
      "vivo": true
     },
     {
      "titulo": "2.2 - Agrupar rutas y variables de entorno en Insomnia",
      "duracion": "0001-01-01T00:07:36Z",
-     "token": "dPiAV1IOsALPhsj_Ox-Jak7Gc5kyxPL8YgCcv8SUAXoKYc4vl9MwAAieiqbZeqdJgBVl1BvObJP7nIQxhBzA9FNDHCLAvWEXPDQ5iRaBAMS1uKVNvhQJq7LzK-5MBaKamkUgXPFgGnBbomIT",
+     "token": "media:uV7q97TboB7ku-DNNagv5WE3BZnuY7U224ZIesFE5aT3ALFV3C5ITdXOYXBm1ltEmpI0R3VVslFmAX5PYUrLlZZmVcV3sysrHqj0Bo5gUIXVs6CVUn7egZo1e5A2uETMYls7YGWqDYzWhe3Y",
      "vivo": true
     },
     {
      "titulo": "2.3 - Filtro de restaurantes por: categoría y populares",
      "duracion": "0001-01-01T00:13:42Z",
-     "token": "F4o4wLwop-laLcrGzFN7EM7N61g0jmcxWtTzH8iT3N6J75MAtn_YCsF1-x74fLw4w-VDJBubMWPIx76dCUKZzqAZz11jV2vg5Aem2gg_Bdr_v-2YpnFGLZivFV-HuYVq868Q_UKegZp0iLMv",
+     "token": "media:4wd3MejxrarjrqBMTFbrigTVAuSsT8zSRtMRs42SjWntBaAsMuMRhE3Q3ASeVQItTYshEihU0BTpZty4XPKv2p6EYzmkF0IXUsvABOIOsqY-o9BC1MRgzeGt64QvgAcpwkcuFCKO1y-DHRps",
      "vivo": true
     },
     {
      "titulo": "2.4 - Detalle de restaurante I",
      "duracion": "0001-01-01T00:13:39Z",
-     "token": "0ogcYkB0bbgJMw6fqcwBAaTTEE-lyTypbQm5ew7lNDeQjVqInO5HQSeBzDRxotv0qBAAbCCO7rk6MckcmWi8zAreauWlZzDReaUELrWBk-P2kU9A-EqchZykzWaW2GUiHbAaJlrE6wgQ6ilQ",
+     "token": "media:G15gPVuo3J-GyA3oQucI3yq9slQ8yWepU77ST8yXCBJcUuzdNxm-9Ly14ncUEWOYrfMF1RY68xvKqLJhyd3Shl9bYcUt-jOCQs9zNlzyxYfrsRq3UIUpCzQqGl9lmfcaZOVB5NI16J3oJGGE",
      "vivo": true
     },
     {
      "titulo": "2.5 - Detalle de restaurante II",
      "duracion": "0001-01-01T00:14:15Z",
-     "token": "F-6KZ5u0Z9r3An88Bv1CKYc7gTN3LDLS3NQiPFyZOObKuQd7qnPAqpDPMmj-gqNRByd5zcELtJPTAMcvc7Np2vo5SzkJI58eECwMTJyiNj4dRoOCUoKnS6hZOoGz3FrvDyE65bxGcjgOjm_I",
+     "token": "media:2_0L8l1nNkVGIPA7C4KX7rIAS-SvBySMOMG6-mh4Cc_CpNLkTAMEBJPYH6LbOBFEot5mhFTGMw2Y8zCOQKdZ0QGPwiBcF8VwE0fjTiC91vIfJgCOqemxKqW3PWtkwGY2N5FjezwPpjyP7xD3",
      "vivo": true
     },
     {
      "titulo": "2.6 - Detalle de un plato específico",
      "duracion": "0001-01-01T00:09:29Z",
-     "token": "ldUorL0E7LL3b4yT8aN7DLpQJvBtER5uqvOTQAtk_CNrohxOpt5XaXXfSZusWZXGdAcjKGc19B3mjevFJVW9pDHhiE7diLheK5hpb-3CwwZzsvL5VRHE3DfuFijSckm-3AYInLDvvqICXLMt",
+     "token": "media:dXpUCwQLyoIu2cY_jzAjiVLYtixSObjMDB_U8W1KYfe7WgGV7Ps3Zq00N7LmBO9mfneisy2e5gihc03iRMnZDZd7RnTE_DyFZ52KkHS5k5z2o28woaI5gd6XKf_1SQWpJk5GRfsQW3shsc1U",
      "vivo": true
     },
     {
      "titulo": "2.7 - Carrito de compras I: Añadir items",
      "duracion": "0001-01-01T00:14:23Z",
-     "token": "Gkh6Wl5QHsOp8PHhda311MXqf4ZXMCGtSZ7mDQLUKRqtiAVN94XkgXCyRv44lHDIESBZnx5G2Htkjj0I6T3aAy7U3lEZlvxpaW6nE9batWZdM9aCb02tcB9jxmOJwdu65gys8WGwfKhN_3WO",
+     "token": "media:7RsNNGs25pbWNbku9ukVyYAJlZXVfvWe2TH7tShJPFsE4Kzc2Qo4sEycPYHItHdn2cbFBcVvFmld2mswhN0TWL-D9-uWsQrrSIoHhWTLa5cWy0ElKdQXP23lmx90Yiiut_S_M1SvAnpfaQyF",
      "vivo": true
     },
     {
      "titulo": "2.8 - Carrito de compras II: editar y quitar items",
      "duracion": "0001-01-01T00:10:19Z",
-     "token": "9xbUVLkA0hBYUOClESpRWcPaMsdFuWqlfqXUfv8PsZmCkeIHAptgcuakwTZsgJnZcLjDGYUo9XCrEPnRL4HrOiESe_bezSgewZ7pAqnsUrwEtPleHbItgUEB131jqB-OQCOLbw7ayuMu7TWi",
+     "token": "media:ZcgIoWlP2AQilGCg9Mr1j12rm8XMoq2KmaO8YCcBQKaYTT3ZShjMTN7gJCJ6-aTSIizOfRtA6gj5KfxvVBVMx2iq-SkCBq2ZICsdQKPHQB1ZvokJ9iwY3bD91bDIzTaNL7MWGaYgIRjTtKer",
      "vivo": true
     },
     {
      "titulo": "2.9 - Validación de requests",
      "duracion": "0001-01-01T00:06:55Z",
-     "token": "f6P3rHIG7i4uxg7LY_ytbwKtyZK1gDU0w4l4eElmZrgRBjHaQndI5hKLZAP2mXoesC3R5AVZ2k0IaLOn9P7St2CNyMziuMxwiLSG_baXKLJwF_7mzjHd0OWNlaIqkefDzgklJvzFrpF-k59f",
+     "token": "media:5g63jkQZDLJWVgKwyvUhPlKkCD4x9Itgn7eNVzDtIu0Edc1H5NtXARamspGh-0sLDyYHRLoNnEAXdKkpR_95pTqVScIRBaO6_zFA2CtF_E9VZUKqDLMgyZKbLof9pvZmFcNi83bUAnMxFFv5",
      "vivo": true
     },
     {
      "titulo": "2.10 - Creación de pedidos",
      "duracion": "0001-01-01T00:16:46Z",
-     "token": "VoWT3V4y-mu-C6krGsgRAEFHgftwdmdz2VKoU2xwvECtdSdngwNgw8WimbQ28-ekJSsE-ESJbUhNru6VCWF_PszpValuVWKu4f7WoGrdXCzFsbYbbH0LcpR8M2CQGvkLIoLiZnImJBsIcgkn",
+     "token": "media:aMT7ldKPrF3PXcWz4meME5jmpPT8eztzlyyZOjmloGg1iYbgoIkWov1wZoCcWPaCYQRPUqg4lt0RvlaH8_9zhu5fI2sTBprfqoQo-b-ROzqM6d0AXlloCB85wMYKdMnawNtZ9E7b3E0g7iXi",
      "vivo": true
     }
    ]
@@ -143,41 +143,42 @@
     {
      "titulo": "3.1 - Estado del repartidor",
      "duracion": "0001-01-01T00:17:22Z",
-     "token": "5-uDCeS6m9LFQdVYtRyC7Dqak6eY5_BEyOcuXGPU-kx09YlHZBIpr6yOPcDJTocIoeT1yuOnpIgJ0I3vMeI_U2tSKAyssHv6UqvPaZAm5uEF9jtVgKOGMDcpZXQpdPOGgyt7tLYAJjYjRaMi",
+     "token": "media:eJMzQKhOSbk-Na-UKOQS1MDK8WnJPKqL5B_HBu8dYaR1TleYZ3TGbAHUV3dINwST5XcqRVheHVgW6pnRbrJbOmC3p_oVx66gu7v9dzlNJ3ahre0mM8AJTvcOOWsLO6dtuMeWOWgRwlBxDKPh",
      "vivo": true
     },
     {
      "titulo": "3.2 - Ubicación del delivery",
      "duracion": "0001-01-01T00:07:07Z",
-     "token": "Sq9zcOsuNNn4aJ7Q_8awrxROkaEoPkIYnTEhgE4Aw7WX8gZ1xqWE9aVosAzOdk2T0EFAeOysbjA6y_PYeU-Sbl1zbdg8Vu1RMrR0M2Jy8xbiGZFGaRNvVeRCp041YXWN0_W1wDCcronT6dH1",
+     "token": "media:XYcBZNOYKMKdciQr5BxzN0Rv87zu9lVJCvpAyDdXdBrslCdYvymubw5DVwNjEkUydGP5flLRgnjcwqkU4Dw0YfdcypCccyzEGaD1Yd9IHBAaWplQpV05qM7X2ycLBDAsagu9eh1Cm1Xg9-0i",
      "vivo": true
     },
     {
      "titulo": "3.3 - Pedidos disponibles",
      "duracion": "0001-01-01T00:15:19Z",
-     "token": "-3U2j-XQc2FGRfRD25xWh5R2q3F31Go6ASKhv4zGPt9N6gYFMcz-hDdBMs4OJHC5HL0q40BPF-Cga2x4pvwCpduO0Jhvk8zGLW12feEjPQ_bNL8_2zMSfpx-lMNOGffg8gkypBUiU9P4Q5yx",
+     "token": "media:GdCRn_5C8b-7bka0Ey-bu6lARY_2P_vdwlo7yHT5a1MrDMFnX81FyPhKIe9XGmYqWLccrCAOTUFzvH0CIHDiZGuGhGOnGaxMhAZAiR6GoMGPEZAjTG3ggL6zz2D0W_MaKO0M37ze-JNG_Pgj",
      "vivo": true
     },
     {
      "titulo": "3.4 - Aceptación y detalle del pedido",
      "duracion": "0001-01-01T00:14:55Z",
-     "token": "5rA6mBngLW9Fo5uNipq_1Xad1xilWd2BKwcRSQdlSpl8wHigMXVv6BYU4zZT06NSrnsJwG4Eww3HyOVZRxYWGPhtddz_isUKVsL2K0iduArIsQb68TsKvXOpHIabE1x4nzxMYKYPcc0fQn1F",
+     "token": "media:DFmoLhVRBUz0Kw0kX1XH3I-qjv_iavFmP7nstozrijR5LU6O2lBtt7PVnjf99ElHU-A0aqqQbQzNxF-7hm1yLzG66GhZlVa-mkkNPGudT9BML-96szWyeLG41U1diKRK16Vt-ecF6Gd4LZG2",
      "vivo": true
     },
     {
      "titulo": "3.5 - Cambio de estado del pedido",
      "duracion": "0001-01-01T00:11:54Z",
-     "token": "nMxcq8nRq87FCmwGdaWCi5-FWHlYJiofWnIUq7i-wEx1tSpUBhwQbZYUQbbrbzg0AMsiokzw-BgzkP6sr_qivuvQLn8Kr_r03GR49WlDm0CoXtbOsOc7CLz9JTMXL6T5pEEz1PGY7ZPPpaEN",
+     "token": "media:ZDlUO4acJc730h0cEmWGMZkZwspj98i11j4WWsY8NO_AcY6qTinCA3EpT4xzIx5iJQljNbYWDim3I1cpCnn_AW-iowe_xU5LZBMiF8E7Lu-OKIl9RNotMnwxXewspKQVubvDlIGo-a9Rq3f9",
      "vivo": true
     },
     {
      "titulo": "3.6 - Resumen y recomendaciones finales",
      "duracion": "0001-01-01T00:10:47Z",
-     "token": "dnCIzIcAGlEOVDpIOU-4YeEJ5AqXHdo2eUzYSKGoxPIFEsQwmi2YvvuuS7Ic2e-dfk2UiSittss62eeVfhX77qXH1Sx8OgvvGYuMET24nHcRXBuip82xva2FEelrCZsVGW4PeAwWrRgfc0zy",
+     "token": "media:81Tu9BBjFpTCivbGGpTDk7-LkZUJbLzZZCIEIOU8PBVeKuQQ-J8wghAVTn2Ajoh621JLnWGlcoHD8MUp5Ul_gA5DwYMdpIsZ1XBkUXdu0fLDaIPkoDefgpQGRuBleH9QBSAReB-Y4le5akR-",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2022-12-21T10:34:44.051226Z"
+ "creado": "2022-12-21T10:34:44.051226Z",
+ "pendiente": false
 }

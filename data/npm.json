@@ -13,49 +13,49 @@
     {
      "titulo": "1.1 - Bienvenida",
      "duracion": "0001-01-01T00:03:41Z",
-     "token": "l7tSSZRLwW3G92p8bcQKQDybfCD9eI0k9jc8IvOSFUBVLIU3T40LQOBiehQ9fVhJ3WLJw3ER_r1oIityAXmuLv7QGSMBrTUMpIs7MWkowY6VHZVMufUv-8vQKfhuJQkxz_M3kw",
+     "token": "media:blek2VaEs4gc9NMdA8ZC_D0AyMofFNWIK7LCBoDOI-pXyVYVTKFE1l_fqkSm5IOo5KQEMsujNpunCsFhKgQr9YoAd8q8TOFO8gC9n-WvLJ2dlB_ueMWg6H_T84aimafdAYg7RA",
      "vivo": true
     },
     {
      "titulo": "1.2 - Fundamentos NPM",
      "duracion": "0001-01-01T00:16:57Z",
-     "token": "4xDv84z99zVN0cdOhewvltJWgocSpnnSLdvoc0ZKW4HJZWZNbfFDaDTVs5QPCvnMNS7QaB6cCU005tLS1OUPF7eGLZxUiNEA2r3_79865hStgqi0U9qZvBVwcm9y72rDJ2Y5Fg",
+     "token": "media:HqULDJEXsQm2drsnZGyKYgnsBX0n9P2s5ktUuXHYGpvJR-tkmdwlNs-gIhLjHDd3uj1xmEvfpzPlyqq5Z108e8sDBOmiA0B8yLi50C47PbXeyeI4xcxo3b59fl-ymsMmzh9bEw",
      "vivo": true
     },
     {
      "titulo": "1.3 - Inicio de nuestro primer paquete para node",
      "duracion": "0001-01-01T00:07:39Z",
-     "token": "sUb2fc2pNK_TZ542Ve8kQeqzJulybRS3wlfucZsFeYah7Pciq4uCctHYqK1NeumWC7pTTODOmxAz3XxaR5laIpSXnKMjwkm3mv61W6kLmY6reYZ1F_OCkImgyUL436yF4-CZlQ",
+     "token": "media:BqgGaIW77r7DVKX-4N0g8N-IGtZ5TIOW2BbplS6Gl1ZIqav0yjiLnIrCAMgs6DEFD2Jle6EdNB3sEX5WDv9t2ErXWbIgaoUaIbVAtJZPG-G8K8ZBeHxiFMgzfSCk_GgaMdiFjg",
      "vivo": true
     },
     {
      "titulo": "1.4 - Agregando funcionalidades a nuestro paquete usando el método tradicional",
      "duracion": "0001-01-01T00:11:58Z",
-     "token": "a3zR5m6FB2czgYsRJvsefgVB5wVLI5sFyBEdJlBay4w8AzjehTyn8Ne4pZUz1gw1jCY8uOb5LLmaic32m6-jGK0uw6OgMGVRnXvODLeyYBFaHR1D0U0ThNX0raCXs70ZO8nE1g",
+     "token": "media:l2gdfQ_2RDnchZTbdURGvTTd1-GhwReLr28Up_LIl-rgP-cz4JslMX5zsNRTKEWrlDqEPiHadfTM5Q6wXCkIds1_Zd2WTKLf7pickRWfMPeLLNmZp709Y8rLYooSNZ0B8izwTA",
      "vivo": true
     },
     {
      "titulo": "1.5 - Publicación del paquete en el repositorio de npm",
      "duracion": "0001-01-01T00:12:49Z",
-     "token": "uKazHdSotac1Dde6g5oNTH10r8_udbDRG13WF0O9GyVVlGU1d_NCQxT4beSYFtfX8KEZqyij0-h6KEh_hzLKKn_t5utBSGfQzMX1EPXjrUE87OJ2zukxs0Kg_dls-m13AOsHiA",
+     "token": "media:mFwQv0xuSofjGT9gRbHh4vH3VXPP96ta7fTJFan7DyBA6CNzFY3fRfTDS0Ih7a92YMYPYt1x9T0xkL8JRUPJszd0fj6bVCQXWDyG2l12VDOP9gfrbwJH8WBCE6GI5PVQyZqnjw",
      "vivo": true
     },
     {
      "titulo": "1.6 - Configuración en github para implementar CI para nuestro paquete",
      "duracion": "0001-01-01T00:18:34Z",
-     "token": "eu_1IOzpEYKnRt8li3Mm9gu68ppEXXmZ_U3GbvFZwgs58GCsqcOMYXGxwz8skzzOVjqit5R6QP3W_IwmhiVBWKhr82uUDAXdLBz0CfM9_69qff50CYl9o6EmLT58kC5ie5BW0Q",
+     "token": "media:QG5A23xvVK04OOJz3BsQWefzujci3mQNtOd9i9FuwKrE7pz2lni4Ky3ZfaN6259MjyniIWb0wziFY1ztQ25tmTxXBBQVin5J2ATHqEs6574KpIsulpA_pjMoCJew7R7GnjDZCw",
      "vivo": true
     },
     {
      "titulo": "1.7 - Testeando nuestro paquete ",
      "duracion": "0001-01-01T00:03:31Z",
-     "token": "_k1YcrwkMAj1X5bztIYkQYl0txQYG-8YcNFFXePrbtH77n1AJtDlc6CkTF41i8ibHcWlsSyyiAvxIJ2RRWeCvImZQzzwhus-zMhN4wpqNr5LSpskxoJ-dY_VqqT2rMHYqTm46A",
+     "token": "media:IBSWV9Ru4Gj77Q3GDyisc_6XwUVyscDEnzs9AkT-F5cC2CvtMnNR-rRQ_kUHM681B393qptGVLJv6IkKvOlYB_KeeeBa4YBQ64AAQDKD4xIiS9vcH5gzCIwR4zjqtP2DykWg0A",
      "vivo": true
     },
     {
      "titulo": "1.8 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:05:13Z",
-     "token": "FeybXBUjopOK6PSj969BGCTtTYEixrz2jNrg1sR6wQzAMYgeJ6mBWMY36uu5oE-DXTZ3vZViYZ8as8lNwMX8oh25e_XLLgfrLWWHbzFelm0fJyOhHonm6ane5yfOJ4DSA5SBJQ",
+     "token": "media:rEBoVbx_F0QsK6qckgiAWWNc5id55XTEonNnbZhyKc9-2ohT7VnTdC3ik51MA6laWcU5H3tckexaUAjXV4tjp96OPbSPTY-w8z78GPlV_wkrVPJ2N__SYjvt3ailTtKe5fctpQ",
      "vivo": true
     }
    ]
@@ -69,41 +69,42 @@
     {
      "titulo": "2.1 - Generando la estructura inicial con vitejs",
      "duracion": "0001-01-01T00:12:12Z",
-     "token": "Unjqha0-z5OtXqAIAR9AWt8FFJm787F_XNm392goU-8CVOZnmRjklY2BrdkxF8mZ6JwYIj4c8reJo65DFXJ14ewtyyBd5gPoQMo5lHm1rS61iolsZm6RiEUpJ5fN1hpg4BGpVQ",
+     "token": "media:kZ6KzAEl7Oc0JW63rJArG__piy_ItHJGTPJqX0VRMSCx5qR9uhBTkgZ5ZX6nSVzwAcMfPHNxA9IB9xzfouqK7e3jBinXfTazgMJuKFHZPe4qmPhJYHYPV5Mc0m80FzMQNSq28g",
      "vivo": true
     },
     {
      "titulo": "2.2 - Configurando y organizando nuestro paquete",
      "duracion": "0001-01-01T00:14:43Z",
-     "token": "xM02j6Ujtqb1Hzq49P4ieN_2-hXkGrxgbQAuCmzW-f9LEoEbPFAk38xFNgA9vksSwqLP5aJ8hHhpZt5n9XqpM-ztBXa0Dpfq6ysfjuuVWARTHZwIRfze593DsefplV3ipbfK_g",
+     "token": "media:fFHTlIpH08APSySqKNVquJiuY2a0X3yQ1Al4qGnPKM2I39OA3tx5sUc2R1zVOrLwysbMxTy-V44gz9Xc2aP1BZBTe7NZPGWg5CZJMG-5vZjNSDhxi2hCgbx165MaTVbEwYjY5g",
      "vivo": true
     },
     {
      "titulo": "2.3 - Accediendo al repositorio para alojar nuestro paquete",
      "duracion": "0001-01-01T00:10:59Z",
-     "token": "1p7g_QIpg2zrUnQctbcA4ygmVuYQK05R8S-OKFpLSMt2koTsyJ7pBihbyWSyymYd_AGbGwlZLU_dgM2mJVLMIwSrTeSr0YA0cn5ke8_Zaepkov3AB-gKah7nq3Z5LLrCpAiLlQ",
+     "token": "media:1njBqa2-h22QbTC98iRPYvqgLl-Dzps64xjtsjB7u0Xf4Qv-mhI8a9WafgRc8swNMmoSth8kt6n3TqXTiFIzmSvNsL0dI5GuIcXU99b5a2S7iyzyJYA3Z-UIVeTuQRWmmtB2IQ",
      "vivo": true
     },
     {
      "titulo": "2.4 - Validando del builder para nuestro paquete",
      "duracion": "0001-01-01T00:12:44Z",
-     "token": "w15p-z6bh2HSSXgu1Eb-44WAF_0ptT3rcKr4EYmAHVJxZQu82qERTJMN3EbTrQSBo7dwdkHnbz7kK2o7lqaD5QSlhvqwlOHJhIyZkXdSnqGs0lUyN2KsfY3B53tM48ODTBBASQ",
+     "token": "media:-pFKPJxAg_ZGoQEXp687yvahHb_2vdqZ6di8zVafR0D3Y7Z3slqCEUnzBRiH5V7CFf4FFGwzq3VUclDWHid6OSFG1P6XIIQhr3FqOrV3HHcP05_IuR8G_zqNi79ick_4xBMK9A",
      "vivo": true
     },
     {
      "titulo": "2.5 - Recomendaciones y despedida",
      "duracion": "0001-01-01T00:04:52Z",
-     "token": "GNt4hnvsr3b10EPh4WMX2Eewx5XV-R4zbjdEcNZM80BH22R0yz83JpAiN9GVf2vJijQfWjij1UsN5gkgPUYpnEIJDFae51lFZz4VkZePYvefaQe6OGhoXhOaNAo0rJRSJjRf0A",
+     "token": "media:1QNCCSbkk4sR2vj9pAeB98r1IpxfqDO8MQY3zRlCGGskWw9YSBTx_XPHJIEAPDxcaNjRum58F7obdEyHNb4a78JQpH47_AixaKdTm0XPZBA3UvcPlET00p1VlratW9Qk2YoDug",
      "vivo": true
     },
     {
      "titulo": "2.6 - EDquiz: Repaso del módulo",
      "duracion": "0001-01-01T00:06:18Z",
-     "token": "l4vT_16c7xv47zsHRV0ku2K0PeAe7iCHbZGsxGE3ipOkNKSTbYX6HziZSdcQqMwnz786lODks6p9J3h7pdBS-lzQNerYvI48Dja5KHRKGLYVADPaVQOFZd5kzxDBsbF3K_rtIg",
+     "token": "media:0gJrJVUEWaGnt8I_agHqx3kk5w0VNf1ITXdqt-0EdtrwVWiPHbp3hb0bDMGSwTZiKtqVHWvbb20D6I-8FvZ81bKshSqkOyE2girHHYcf4tSZZJjWorGBs2gJxfYWFet-Hs13LQ",
      "vivo": true
     }
    ]
   }
  ],
- "creado": "2025-01-15T16:47:18.094292Z"
+ "creado": "2025-01-15T16:47:18.094292Z",
+ "pendiente": false
 }

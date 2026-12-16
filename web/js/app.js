@@ -262,17 +262,42 @@ if ($("#curso")) {
 
     $("#curso").append(cont, lista);
 
-    function abreMuestra(b) {
-      const token = b.dataset.token;
-      cont.style.display = "block";
-      const marco = $(".marco", cont);
+    function pinta(token, marco) {
       if (token.startsWith("vimeo:")) {
         marco.innerHTML = `<iframe src="/video/${token.slice(6)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
       } else if (token.startsWith("demo:")) {
         marco.innerHTML = `<iframe src="/demo/${token.slice(5)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+      } else if (token.startsWith("http")) {
+        marco.innerHTML = '<video controls playsinline autoplay muted style="width:100%;height:100%;background:#000"></video>';
+        const v = marco.querySelector("video");
+        v.addEventListener("error", () => {
+          marco.innerHTML = '<div style="display:grid;place-items:center;height:100%;gap:10px;text-align:center;padding:20px">' +
+            '<p style="color:#9a948c;font-size:13px;max-width:40ch">Este navegador no pudo abrir el video.</p>' +
+            '<a class="pastilla-vidrio" href="' + token + '" target="_blank" rel="noopener">Abrir el enlace directo</a></div>';
+        });
+        if (v.canPlayType("application/vnd.apple.mpegurl")) {
+          v.src = token;
+        } else {
+          try {
+            const Motor = window.Hls;
+            if (!Motor) throw new Error("sin hls");
+            const hls = new Motor({ maxBufferLength: 20 });
+            hls.loadSource(token);
+            hls.attachMedia(v);
+          } catch (_) { v.src = token; }
+        }
+        v.play().catch(() => {});
+      } else {
+        marco.innerHTML = `<iframe src="/media/${token.replace(/^media:/, "")}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
       }
+    }
+
+    function abreMuestra(b) {
+      cont.style.display = "block";
+      pinta(b.dataset.token, $(".marco", cont));
       $("#ahoraTema").textContent = b.dataset.titulo;
       $("#ahoraDur").textContent = b.closest(".tema").querySelector(".t").textContent;
+      b.style.color = "var(--brasa)";
     }
     const primera = lista.querySelector("button.muestra");
     if (primera) abreMuestra(primera);
@@ -287,37 +312,8 @@ if ($("#curso")) {
     lista.addEventListener("click", async e => {
       const b = e.target.closest("button[data-token]");
       if (!b || !b.dataset.token) return;
-      const token = b.dataset.token;
       cont.style.display = "block";
-      const marco = $(".marco", cont);
-      if (token.startsWith("vimeo:")) {
-        marco.innerHTML = `<iframe src="/video/${token.slice(6)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
-      } else if (token.startsWith("demo:")) {
-        marco.innerHTML = `<iframe src="/demo/${token.slice(5)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
-      } else if (token.startsWith("http")) {
-        marco.innerHTML = '<video controls playsinline autoplay muted style="width:100%;height:100%;background:#000"></video>';
-        const v = marco.querySelector("video");
-        let hls = null;
-        v.addEventListener("error", () => {
-          marco.innerHTML = '<div style="display:grid;place-items:center;height:100%;gap:10px;text-align:center;padding:20px">' +
-            '<p style="color:#9a948c;font-size:13px;max-width:40ch">Este navegador no pudo abrir el video de muestra.</p>' +
-            '<a class="pastilla-vidrio" href="' + token + '" target="_blank" rel="noopener">Abrir el enlace directo</a></div>';
-        });
-        if (v.canPlayType("application/vnd.apple.mpegurl")) {
-          v.src = token;
-        } else {
-          try {
-            const Motor = window.Hls;
-            if (!Motor) throw new Error("sin hls");
-            hls = new Motor({ maxBufferLength: 20 });
-            hls.loadSource(token);
-            hls.attachMedia(v);
-          } catch (_) { v.src = token; }
-        }
-        v.play().catch(() => {});
-      } else {
-        marco.innerHTML = `<iframe src="/media/${token}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
-      }
+      pinta(b.dataset.token, $(".marco", cont));
       $("#ahoraTema").textContent = b.dataset.titulo;
       $("#ahoraDur").textContent = b.closest(".tema").querySelector(".t").textContent;
       $$(".tema button").forEach(x => x.style.color = "");

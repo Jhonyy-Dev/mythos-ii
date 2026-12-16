@@ -1,4 +1,4 @@
-:root{
+﻿:root{
   --tinta:#0a0a0b; --papel:#f1eee7; --gris:#8a867d; --linea:#26251f;
   --brasa:#ff4a1c; --panel:#121210;
   --display:"Instrument Serif",Georgia,serif;
@@ -342,44 +342,49 @@ body{background:#08080a}
 .sello.reciente{background:var(--brasa);border-color:var(--brasa);color:#fff}
 
 .tema button.sin{text-decoration:none;opacity:.62;cursor:default}
-.tema button.sin::before{content:"🔒 ";font-size:11px;opacity:.8}
+.tema button.sin::before{content:"ðŸ”’ ";font-size:11px;opacity:.8}
 .tema button.muestra::after{content:"video";margin-left:8px;font:9px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brasa);border:1px solid #e0102b55;border-radius:4px;padding:2px 5px;vertical-align:2px}
 
 /* aviso de autor */
-:root{--alto-aviso:38px}
+:root{--alto-aviso:62px}
 body{padding-top:var(--alto-aviso)}
 .cabecera{top:var(--alto-aviso)}
 .hero{min-height:calc(100svh - var(--alto-aviso))}
 
-.aviso{position:fixed;inset:0 0 auto;z-index:56;height:var(--alto-aviso);display:flex;align-items:center;gap:14px;
-  padding:0 18px;perspective:220px;overflow:hidden;
-  background:linear-gradient(90deg,#100c0b 0%,#1b0f0c 58%,#2a1009 100%);
-  border-bottom:1px solid #ff4a1c66;box-shadow:0 1px 26px #ff4a1c26;
-  font:10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#cfc8bd;
+.aviso{position:fixed;inset:0 0 auto;z-index:56;height:var(--alto-aviso);display:flex;align-items:center;gap:18px;
+  padding:0 26px;perspective:280px;overflow:hidden;
+  background:linear-gradient(95deg,#a80c22 0%,#e0102b 48%,#ff4a1c 100%);
+  border-bottom:2px solid #ffb39a;box-shadow:0 6px 34px #e0102b70;
+  font:500 12px/1 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#fff;
   animation:avisoEntra .7s cubic-bezier(.2,.85,.2,1) both}
 .aviso::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(100deg,transparent 20%,#ff4a1c14 45%,transparent 70%);background-size:220% 100%;
-  animation:avisoBrillo 9s linear infinite}
-.aviso-txt{display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden;position:relative;z-index:1}
-.aviso-et{color:var(--brasa)}
-.aviso-sep{opacity:.32}
-.aviso a{color:var(--papel);border-bottom:1px solid #ff4a1c66;padding-bottom:2px;transition:.2s}
-.aviso a:hover{color:var(--brasa);border-color:var(--brasa)}
-.aviso-sello{position:relative;display:block;width:20px;height:20px;flex:0 0 auto;transform-style:preserve-3d;
+  background:linear-gradient(100deg,transparent 22%,#ffffff2b 46%,transparent 70%);background-size:220% 100%;
+  animation:avisoBrillo 8s linear infinite}
+.aviso-txt{display:flex;align-items:center;gap:10px;white-space:nowrap;overflow:hidden;position:relative;z-index:1}
+.aviso-et{background:#fff;color:#c8102e;padding:6px 10px;border-radius:5px;font-weight:700;
+  letter-spacing:.16em;box-shadow:0 2px 12px #00000033}
+.aviso-sep{opacity:.5}
+.aviso a{color:#fff;font-weight:700;border-bottom:2px solid #ffffff8c;padding-bottom:2px;transition:.18s}
+.aviso a:hover{background:#fff;color:#c8102e;border-color:#fff;border-radius:3px;padding:2px 5px;margin:-2px 0}
+.aviso-sello{position:relative;display:block;width:38px;height:38px;flex:0 0 auto;transform-style:preserve-3d;
   transform:rotateY(-16deg) rotateX(7deg);animation:selloFlota 6s ease-in-out infinite;z-index:1}
-.aviso-sello b{position:absolute;inset:0;display:grid;place-items:center;border-radius:4px;
-  font:700 8px/1 var(--texto);letter-spacing:.04em;color:#0a0a0b;
-  background:linear-gradient(155deg,#ff7048,#e0102b);box-shadow:0 0 18px #ff4a1c66,inset 0 0 0 1px #ffb39a55;
-  transform:translateZ(6px);backface-visibility:hidden}
+.aviso-sello b{position:absolute;inset:0;display:grid;place-items:center;border-radius:9px;
+  font:700 14px/1 var(--texto);letter-spacing:.06em;color:#fff;
+  background:linear-gradient(155deg,#14100f,#2c1209);
+  box-shadow:0 4px 16px #00000055,inset 0 0 0 1px #ffb39a99;
+  transform:translateZ(10px);backface-visibility:hidden}
 
 @keyframes selloFlota{
-  50%{transform:rotateY(16deg) rotateX(-4deg) translateY(-1px)}
+  50%{transform:rotateY(16deg) rotateX(-4deg) translateY(-2px)}
 }
 @keyframes avisoEntra{from{transform:translateY(-100%);opacity:0}}
 @keyframes avisoBrillo{from{background-position:120% 0}to{background-position:-120% 0}}
 
-@media (max-width:900px){
-  .aviso{font-size:9.5px;letter-spacing:.1em;gap:9px;padding:0 12px}
+@media (max-width:1100px){
+  :root{--alto-aviso:54px}
+  .aviso{font-size:10.5px;letter-spacing:.1em;gap:12px;padding:0 14px}
+  .aviso-sello{width:30px;height:30px}
+  .aviso-sello b{font-size:11px;border-radius:7px}
   .aviso-extra{display:none}
 }
 @media (prefers-reduced-motion:reduce){
